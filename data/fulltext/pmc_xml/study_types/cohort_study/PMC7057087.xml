@@ -1,0 +1,605 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">Mol Genet Genomic Med</journal-id><journal-id journal-id-type="iso-abbrev">Mol Genet Genomic Med</journal-id><journal-id journal-id-type="pmc-domain-id">2232</journal-id><journal-id journal-id-type="pmc-domain">mggmopen</journal-id><journal-id journal-id-type="nlm-id">101603758</journal-id><journal-id journal-id-type="publisher-id">MGG3</journal-id><journal-title-group><journal-title>Molecular Genetics &amp; Genomic Medicine</journal-title></journal-title-group><issn pub-type="epub">2324-9269</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC7057087</article-id><article-id pub-id-type="pmcid-ver">PMC7057087.1</article-id><article-id pub-id-type="pmcaid">7057087</article-id><article-id pub-id-type="pmcaiid">7057087</article-id><article-id pub-id-type="pmid">31960620</article-id><article-id pub-id-type="doi">10.1002/mgg3.1137</article-id><article-id pub-id-type="publisher-id">MGG31137</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Articles</subject></subj-group></article-categories><title-group><article-title>Copy number variation in <italic toggle="yes">DRC1</italic> is the major cause of primary ciliary dyskinesia in the Japanese population</article-title><alt-title alt-title-type="left-running-head">TAKEUCHI et al.</alt-title></title-group><contrib-group><contrib id="mgg31137-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Takeuchi</surname><given-names initials="K">Kazuhiko</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6855-6425</contrib-id><xref ref-type="aff" rid="mgg31137-aff-0001">
+<sup>1</sup>
+</xref><address><email>kazuhiko@clin.medic.mie-u.ac.jp</email></address></contrib><contrib id="mgg31137-cr-0002" contrib-type="author"><name name-style="western"><surname>Xu</surname><given-names initials="Y">Yifei</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0373-6772</contrib-id><xref ref-type="aff" rid="mgg31137-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="mgg31137-cr-0003" contrib-type="author"><name name-style="western"><surname>Kitano</surname><given-names initials="M">Masako</given-names></name><xref ref-type="aff" rid="mgg31137-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="mgg31137-cr-0004" contrib-type="author"><name name-style="western"><surname>Chiyonobu</surname><given-names initials="K">Kazuki</given-names></name><xref ref-type="aff" rid="mgg31137-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="mgg31137-cr-0005" contrib-type="author"><name name-style="western"><surname>Abo</surname><given-names initials="M">Miki</given-names></name><xref ref-type="aff" rid="mgg31137-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="mgg31137-cr-0006" contrib-type="author"><name name-style="western"><surname>Ikegami</surname><given-names initials="K">Koji</given-names></name><xref ref-type="aff" rid="mgg31137-aff-0003">
+<sup>3</sup>
+</xref></contrib><contrib id="mgg31137-cr-0007" contrib-type="author"><name name-style="western"><surname>Ogawa</surname><given-names initials="S">Satoru</given-names></name><xref ref-type="aff" rid="mgg31137-aff-0004">
+<sup>4</sup>
+</xref></contrib><contrib id="mgg31137-cr-0008" contrib-type="author"><name name-style="western"><surname>Ikejiri</surname><given-names initials="M">Makoto</given-names></name><xref ref-type="aff" rid="mgg31137-aff-0005">
+<sup>5</sup>
+</xref></contrib><contrib id="mgg31137-cr-0009" contrib-type="author"><name name-style="western"><surname>Kondo</surname><given-names initials="M">Mitsuko</given-names></name><xref ref-type="aff" rid="mgg31137-aff-0006">
+<sup>6</sup>
+</xref></contrib><contrib id="mgg31137-cr-0010" contrib-type="author"><name name-style="western"><surname>Gotoh</surname><given-names initials="S">Shimpei</given-names></name><xref ref-type="aff" rid="mgg31137-aff-0007">
+<sup>7</sup>
+</xref></contrib><contrib id="mgg31137-cr-0011" contrib-type="author"><name name-style="western"><surname>Nagao</surname><given-names initials="M">Mizuho</given-names></name><xref ref-type="aff" rid="mgg31137-aff-0008">
+<sup>8</sup>
+</xref></contrib><contrib id="mgg31137-cr-0012" contrib-type="author"><name name-style="western"><surname>Fujisawa</surname><given-names initials="T">Takao</given-names></name><xref ref-type="aff" rid="mgg31137-aff-0008">
+<sup>8</sup>
+</xref></contrib><contrib id="mgg31137-cr-0013" contrib-type="author"><name name-style="western"><surname>Nakatani</surname><given-names initials="K">Kaname</given-names></name><xref ref-type="aff" rid="mgg31137-aff-0009">
+<sup>9</sup>
+</xref></contrib></contrib-group><aff id="mgg31137-aff-0001">
+<label><sup>1</sup></label>
+<named-content content-type="organisation-division">Department of Otorhinolaryngology</named-content>
+<named-content content-type="organisation-division">Head &amp; Neck Surgery</named-content>
+<institution>Mie University Graduate School of Medicine</institution>
+<city>Tsu</city>
+<country country="JP">Japan</country>
+</aff><aff id="mgg31137-aff-0002">
+<label><sup>2</sup></label>
+<named-content content-type="organisation-division">Department of Respiratory Medicine</named-content>
+<institution>Kanazawa University</institution>
+<city>Kanazawa</city>
+<country country="JP">Japan</country>
+</aff><aff id="mgg31137-aff-0003">
+<label><sup>3</sup></label>
+<named-content content-type="organisation-division">Department of Anatomy and Developmental Biology</named-content>
+<named-content content-type="organisation-division">Graduate School of Biomedical and Health Sciences</named-content>
+<institution>Hiroshima University</institution>
+<city>Hiroshima</city>
+<country country="JP">Japan</country>
+</aff><aff id="mgg31137-aff-0004">
+<label><sup>4</sup></label>
+<named-content content-type="organisation-division">Electron Microscopy Research Center</named-content>
+<institution>Mie University Graduate School of Medicine</institution>
+<city>Tsu</city>
+<country country="JP">Japan</country>
+</aff><aff id="mgg31137-aff-0005">
+<label><sup>5</sup></label>
+<named-content content-type="organisation-division">Department of Central Laboratories</named-content>
+<institution>Mie University Hospital</institution>
+<city>Tsu</city>
+<country country="JP">Japan</country>
+</aff><aff id="mgg31137-aff-0006">
+<label><sup>6</sup></label>
+<named-content content-type="organisation-division">Department of Respiratory Medicine</named-content>
+<institution>Tokyo Women's Medical University</institution>
+<city>Tokyo</city>
+<country country="JP">Japan</country>
+</aff><aff id="mgg31137-aff-0007">
+<label><sup>7</sup></label>
+<named-content content-type="organisation-division">Department of Drug Discovery for Lung Diseases</named-content>
+<named-content content-type="organisation-division">Graduate School of Medicine</named-content>
+<institution>Kyoto University</institution>
+<city>Kyoto</city>
+<country country="JP">Japan</country>
+</aff><aff id="mgg31137-aff-0008">
+<label><sup>8</sup></label>
+<named-content content-type="organisation-division">Institute for Clinical Research</named-content>
+<institution>National Hospital Organization Mie National Hospital</institution>
+<city>Tsu</city>
+<country country="JP">Japan</country>
+</aff><aff id="mgg31137-aff-0009">
+<label><sup>9</sup></label>
+<named-content content-type="organisation-division">Department of Genomic Medicine</named-content>
+<institution>Mie University Hospital</institution>
+<city>Tsu</city>
+<country country="JP">Japan</country>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label><bold>Correspondence</bold><break/>
+Kazuhiko Takeuchi, Department of Otorhinolaryngology, Mie University Graduate School of Medicine, 2‐174 Edobashi, Tsu, Mie 514‐8507, Japan.<break/>
+Email: <email>kazuhiko@clin.medic.mie-u.ac.jp</email><break/></corresp></author-notes><pub-date pub-type="epub"><day>20</day><month>1</month><year>2020</year></pub-date><pub-date pub-type="collection"><month>3</month><year>2020</year></pub-date><volume>8</volume><issue>3</issue><issue-id pub-id-type="pmc-issue-id">353793</issue-id><issue-id pub-id-type="doi">10.1002/mgg3.v8.3</issue-id><elocation-id>e1137</elocation-id><history><date date-type="received"><day>02</day><month>8</month><year>2019</year></date><date date-type="rev-recd"><day>27</day><month>12</month><year>2019</year></date><date date-type="accepted"><day>07</day><month>1</month><year>2020</year></date></history><pub-history><event event-type="pmc-release"><date><day>20</day><month>01</month><year>2020</year></date></event><event event-type="pmc-live"><date><day>12</day><month>03</month><year>2020</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-07-15 15:25:45.067"><day>15</day><month>07</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2020 The Authors. <italic toggle="yes">Molecular Genetics &amp; Genomic Medicine</italic> published by Wiley Periodicals, Inc.</copyright-statement><license license-type="creativeCommonsBy"><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="MGG3-8-e1137.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:MGG3-8-e1137.pdf"/><abstract id="mgg31137-abs-0001"><title>Abstract</title><sec id="mgg31137-sec-0001"><title>Background</title><p>Primary ciliary dyskinesia (PCD) is a rare genetic disorder caused by functional impairment of cilia throughout the body. The involvement of copy number variation (CNV) in the development of PCD is largely unknown.</p></sec><sec id="mgg31137-sec-0002"><title>Methods</title><p>We examined 93 Japanese patients with clinically suspected PCD from 84 unrelated families. CNV was examined either by exome sequencing of a PCD gene panel or by whole‐exome sequencing (WES). The identified alterations were validated by PCR and Sanger sequencing. Nasal ciliary ultrastructure was examined by electron microscopy.</p></sec><sec id="mgg31137-sec-0003"><title>Results</title><p>Analysis of CNV by the panel or WES revealed a biallelic deletion in the dynein regulatory complex subunit 1 (<italic toggle="yes">DRC1</italic>) gene in 21 patients, which accounted for 49% of the PCD patients in whom a disease‐causing gene was found. Sanger sequencing of the PCR product revealed a 27,748‐bp biallelic deletion including exons 1–4 of <italic toggle="yes">DRC1</italic> with identical breakpoints in all 21 patients. The ciliary ultrastructure of the patients with this CNV showed axonemal disorganization and the loss or gain of central microtubules.</p></sec><sec id="mgg31137-sec-0004"><title>Conclusion</title><p>The deletion of <italic toggle="yes">DRC1</italic> is the major cause of PCD in Japan and this alteration can cause various ciliary ultrastructural abnormalities.</p></sec></abstract><abstract abstract-type="graphical" id="mgg31137-abs-0002"><p>Analysis of copy number variation revealed a biallelic deletion in the dynein regulatory complex subunit 1 (<italic toggle="yes">DRC1</italic>) gene in 21 patients, which accounted for 49% of the primary ciliary dyskinesia patients in whom a disease‐causing gene was found. Sanger sequencing of the PCR product revealed a 27,748‐bp biallelic deletion including exons 1–4 of <italic toggle="yes">DRC1</italic> with identical breakpoints in all 21 patients. The ciliary ultrastructure of the patients with this copy number variation showed axonemal disorganization and the loss or gain of central microtubules.<boxed-text position="anchor" content-type="graphic" id="mgg31137-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="nlm-graphic-1" orientation="portrait" xlink:href="MGG3-8-e1137-g009.jpg"/></boxed-text>
+</p></abstract><kwd-group><kwd id="mgg31137-kwd-0001">copy number variation</kwd><kwd id="mgg31137-kwd-0002"><italic toggle="yes">DRC1</italic></kwd><kwd id="mgg31137-kwd-0003">ultrastructure</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>Japan Agency for Medical Research and Development </institution><institution-id institution-id-type="open-funder-registry">10.13039/100009619</institution-id></institution-wrap></funding-source><award-id>JP19ek0109410</award-id></award-group><award-group id="funding-0002"><funding-source>the Takeda Science Foundation</funding-source></award-group><award-group id="funding-0003"><funding-source><institution-wrap><institution>Japan Society for the Promotion of Science </institution><institution-id institution-id-type="open-funder-registry">10.13039/501100001691</institution-id></institution-wrap></funding-source><award-id>16K11210</award-id><award-id>19K09886</award-id></award-group></funding-group><counts><fig-count count="8"/><table-count count="3"/><page-count count="11"/><word-count count="6261"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>March 2020</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:5.7.7 mode:remove_FC converted:05.03.2020</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="mgg31137-cit-1001">
+<string-name name-style="western">
+<surname>Takeuchi</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kitano</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Copy number variation in <italic toggle="yes">DRC1</italic> is the major cause of primary ciliary dyskinesia in the Japanese population</article-title>. <source xml:lang="en">Mol Genet Genomic Med</source>. <year>2020</year>;<volume>8</volume>:<elocation-id>e1137</elocation-id>
+<pub-id pub-id-type="doi">10.1002/mgg3.1137</pub-id>
+<pub-id pub-id-type="pmcid">PMC7057087</pub-id><pub-id pub-id-type="pmid">31960620</pub-id></mixed-citation>
+</p><fn-group id="mgg31137-ntgp-0001"><fn id="mgg31137-note-0001"><p>Kazuhiko Takeuchi and Yifei Xu should be considered joint first authors</p></fn><fn fn-type="funding" id="mgg31137-note-0002"><p>
+<bold>Funding information</bold>
+</p><p>JSPS Grants‐in‐Aid for Scientific Research (C) (Grant Numbers 16K11210 and 19K09886) from the Ministry of Education, Culture, Sports, Science and Technology of Japan, the Takeda Science Foundation, and AMED (Grant Number JP19ek0109410).</p></fn></fn-group></notes></front><body id="mgg31137-body-0001"><sec id="mgg31137-sec-0005"><label>1</label><title>INTRODUCTION</title><p>Primary ciliary dyskinesia (PCD) is a rare genetic disorder of ciliary function that affects approximately 1 in 20,000 live births (Afzelius, Mossberg, &amp; Bergstrom, <xref rid="mgg31137-bib-0001" ref-type="ref">1995</xref>). PCD is inherited in an autosomal recessive (Afzelius et al., <xref rid="mgg31137-bib-0001" ref-type="ref">1995</xref>) or X‐linked manner (Olcese et al., <xref rid="mgg31137-bib-0019" ref-type="ref">2017</xref>; Paff et al., <xref rid="mgg31137-bib-0021" ref-type="ref">2017</xref>). The symptoms of PCD are diverse, including <italic toggle="yes">situs inversus</italic>, chronic oto‐rhino‐pulmonary infections, and infertility, and can vary between patients. This heterogeneity makes the diagnosis of PCD challenging, particularly when <italic toggle="yes">situs inversus</italic> is absent and the other symptoms are mild (Sommer et al., <xref rid="mgg31137-bib-0024" ref-type="ref">2011</xref>).</p><p>In order to identify disease‐causing gene mutations in PCD, we made a targeted next‐generation sequencing (NGS) panel of 32 PCD genes and examined Japanese patients suspected of PCD for single nucleotide mutations in these genes (Takeuchi et al., <xref rid="mgg31137-bib-0026" ref-type="ref">2018</xref>). Although it has been reported that 21 PCD genes cover approximately 65% of mutations in PCD patients (Knowles, Daniels, Davis, Zariwala, &amp; Leigh, <xref rid="mgg31137-bib-0011" ref-type="ref">2013</xref>), our previous study revealed a mutation in only 10 of 46 patients (12.5%) in 7 families (Takeuchi et al., <xref rid="mgg31137-bib-0026" ref-type="ref">2018</xref>). It is estimated that 15%–29% of PCD is caused by a mutation in <italic toggle="yes">DNAH5</italic> (Zariwala, Knowles, &amp; Leigh, <xref rid="mgg31137-bib-0029" ref-type="ref">2015</xref>). Since these data are based on European and American populations, it is possible that a different gene may be the major cause of PCD in Japan.</p><p>Copy number variations (CNVs) affecting protein‐coding genes contribute substantially to human diversity and disease (Ruderfer et al., <xref rid="mgg31137-bib-0022" ref-type="ref">2016</xref>). However, CNV analysis in PCD has been very limited. Marshall et al. (<xref rid="mgg31137-bib-0016" ref-type="ref">2015</xref>) found clinically significant CNV in four families with PCD. We hypothesized that CNVs play an important role as the cause of PCD in the Japanese population. Therefore, in the present study, we analyzed CNV by NGS in 93 Japanese patients from 84 unrelated families suspected of PCD and found CNV in <italic toggle="yes">DRC1</italic> (<italic toggle="yes">CCDC164</italic>, OMIM 615288) in 17 families. Moreover, we examined the ultrastructure of cilia in those patients. Unlike studies reporting normal ciliary ultrastructure in subjects with <italic toggle="yes">DRC1</italic> mutations (Shapiro &amp; Leigh, <xref rid="mgg31137-bib-0023" ref-type="ref">2017</xref>; Wirschell et al., <xref rid="mgg31137-bib-0028" ref-type="ref">2013</xref>), we found particular ultrastructural defects in patients with CNV in <italic toggle="yes">DRC1</italic> by transmission electron microscopy (TEM).</p></sec><sec sec-type="methods" id="mgg31137-sec-0006"><label>2</label><title>METHODS</title><sec id="mgg31137-sec-0007"><label>2.1</label><title>Ethical compliance</title><p>The study was performed in accordance with the principles expressed in the Declaration of Helsinki and was approved by Mie University Ethics Committee (No. 1363). Written informed consent was obtained from all subjects or their guardians. The methods were performed in accordance with the relevant guidelines and regulations.</p></sec><sec id="mgg31137-sec-0008"><label>2.2</label><title>Patients and methods</title><p>The subjects consisted of 93 patients (40 males and 53 females; age range, 1 month–67 years) who were clinically suspected of PCD from 84 families. Genomic DNA was extracted from peripheral blood samples taken from the forearm of each participant. DNA samples were obtained from probands as well as other members of the family whenever available. The patients have been referred from many areas of Japan's main island and Kyushu island (Figure <xref rid="mgg31137-sup-0001" ref-type="supplementary-material">S1</xref>).</p><p>The diagnosis of PCD requires the presence of the characteristic clinical phenotype, such as chronic rhinosinusitis, otitis media with effusion, and bronchiectasis, and either (a) specific ciliary ultrastructural defects identified by TEM in biopsy samples of the respiratory epithelium or (b) a mutation in one of the genes known to be associated with PCD (Zariwala et al., <xref rid="mgg31137-bib-0029" ref-type="ref">2015</xref>). We usually perform TEM and genetic analysis; however, some blood samples were sent from other facilities without TEM having been performed.</p><p>For CNV analysis, we utilized our NGS panel of 32 PCD genes (Takeuchi et al., <xref rid="mgg31137-bib-0026" ref-type="ref">2018</xref>) or whole‐exome sequencing (Kano et al., <xref rid="mgg31137-bib-0010" ref-type="ref">2016</xref>). For the NGS panel, we designed primers using Ion AmpliSeq Designer (Thermo Fisher Scientific, Inc.) to screen 32 known PCD genes (<italic toggle="yes">ARMC4</italic>, <italic toggle="yes">C21orf59</italic>, <italic toggle="yes">CCDC103</italic>, <italic toggle="yes">CCDC114</italic>, <italic toggle="yes">CCDC151</italic>, <italic toggle="yes">CCDC39</italic>, <italic toggle="yes">CCDC40</italic>, <italic toggle="yes">CCDC65</italic>, <italic toggle="yes">CCNO</italic>, <italic toggle="yes">DNAAF1</italic>, <italic toggle="yes">DNAAF2</italic>, <italic toggle="yes">DNAAF3</italic>, <italic toggle="yes">DNAAF5</italic>, <italic toggle="yes">DNAH1</italic>, <italic toggle="yes">DNAH11</italic>, <italic toggle="yes">DNAH5</italic>, <italic toggle="yes">DNAH8</italic>, <italic toggle="yes">DNAI1</italic>, <italic toggle="yes">DNAI2</italic>, <italic toggle="yes">DNAL1</italic>, <italic toggle="yes">DRC1</italic>, <italic toggle="yes">DYX1C1</italic>, <italic toggle="yes">HYDIN</italic>, <italic toggle="yes">LRRC6</italic>, <italic toggle="yes">MCIDAS</italic>, <italic toggle="yes">NME8</italic>, <italic toggle="yes">RSPH1</italic>, <italic toggle="yes">RSPH3</italic>, <italic toggle="yes">RSPH4A</italic>, <italic toggle="yes">RSPH9</italic>, <italic toggle="yes">SPAG1</italic>, and <italic toggle="yes">ZMYND10</italic>). Variant annotation was performed with Ion Reporter Version 5.0 (Life Technologies) using data integrated from a variety of public databases. One of the main sources of information for calling CNV segments is read coverage, which reflects the abundance of any given reference DNA sequence in the sample.</p><p>For whole‐exome sequencing, proband DNA was amplified with an Ion AmpliSeq™ Exome RDY Kit (Life Technologies; Thermo Fisher Scientific, Inc.). The samples were sequenced with a Proton PI Chip version 3 and the Ion Proton Semiconductor Sequencer System (Life Technologies; Thermo Fisher Scientific, Inc.). Base calling, preprocessing of the reads, short read alignment, and variant calling were performed with Torrent Suite, Torrent Variant Caller (version 5.0; Thermo Fisher Scientific, Inc.), and the default parameters recommended for the AmpliSeq Exome Panel (low stringency calling of germline variants, version, April 2014). Variant annotation was performed with Ion Reporter, version 5.0 (Life Technologies; Thermo Fisher Scientific, Inc.).</p><p>Alterations identified by NGS were validated via PCR and Sanger sequencing with a 3500 Series Genetic Analyzer (Thermo Fisher Scientific, Inc.).</p><p>Nasal and exhaled nitric oxide (NO) levels were measured via an ANALYZER CLD 88<sup>®</sup> (ECO MEDICS AG) according to the recommendations of the American Thoracic Society and European Respiratory Society (<xref rid="mgg31137-bib-0002" ref-type="ref">2005</xref>).</p><p>Nasal mucosa was obtained for electron microscopy. Under local anesthesia, a small amount of nasal mucosa was extracted from the patient's inferior turbinate. More than 10 cilia from each patient were examined via TEM (JEM‐1011; JEOL).</p></sec></sec><sec sec-type="results" id="mgg31137-sec-0009"><label>3</label><title>RESULTS</title><p>By NGS analysis, significant CNV in <italic toggle="yes">DRC1</italic>, with high confidence (&gt;40) and precision (&gt;50) scores, was called in 21 patients from 17 families (Table <xref rid="mgg31137-tbl-0001" ref-type="table">1</xref>). All 21 patients had deletions in both copies of <italic toggle="yes">DRC1</italic>, with the length of the predicted deletion ranging from 22,561 to 22,582 bp, with a mean of 22,575 bp.</p><table-wrap id="mgg31137-tbl-0001" xml:lang="en" orientation="portrait" position="float"><label>Table 1</label><caption><p>Calls on <italic toggle="yes">DRC1</italic> CNV by NGS</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Family</th><th align="left" valign="top" rowspan="1" colspan="1">Patient</th><th align="left" valign="top" rowspan="1" colspan="1">Sex</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>Age</p>
+<p>(years)</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>Length</p>
+<p>(bp)</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">Cytoband</th><th align="left" valign="top" rowspan="1" colspan="1">Confidence</th><th align="left" valign="top" rowspan="1" colspan="1">Precision</th><th align="left" valign="top" rowspan="1" colspan="1"> </th></tr></thead><tbody><tr><td align="left" rowspan="3" colspan="1">1</td><td align="left" rowspan="1" colspan="1">16162 (III‐1)</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">25</td><td align="char" char="." rowspan="1" colspan="1">22,582</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624799–26647381) × 0</td><td align="char" char="." rowspan="1" colspan="1">75.8799</td><td align="char" char="." rowspan="1" colspan="1">83.5775</td><td align="left" rowspan="1" colspan="1">†</td></tr><tr><td align="left" rowspan="1" colspan="1">17002 (III‐2)</td><td align="left" rowspan="1" colspan="1">M</td><td align="char" char="." rowspan="1" colspan="1">23</td><td align="char" char="." rowspan="1" colspan="1">22,582</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624799–26647381) × 0</td><td align="char" char="." rowspan="1" colspan="1">75.9125</td><td align="char" char="." rowspan="1" colspan="1">83.61</td><td align="left" rowspan="1" colspan="1">†</td></tr><tr><td align="left" rowspan="1" colspan="1">16163 (III‐3)</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">20</td><td align="char" char="." rowspan="1" colspan="1">22,582</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624799–26647381) × 0</td><td align="char" char="." rowspan="1" colspan="1">75.9125</td><td align="char" char="." rowspan="1" colspan="1">83.61</td><td align="left" rowspan="1" colspan="1">†</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">4D4C4733 (III‐1)</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">16</td><td align="char" char="." rowspan="1" colspan="1">22,582</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624799–26647381) × 0</td><td align="char" char="." rowspan="1" colspan="1">75.9125</td><td align="char" char="." rowspan="1" colspan="1">83.61</td><td align="left" rowspan="1" colspan="1">†</td></tr><tr><td align="left" rowspan="2" colspan="1">3</td><td align="left" rowspan="1" colspan="1">17B630C2</td><td align="left" rowspan="1" colspan="1">M</td><td align="char" char="." rowspan="1" colspan="1">5</td><td align="char" char="." rowspan="1" colspan="1">22,582</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624799–26647381) × 0</td><td align="char" char="." rowspan="1" colspan="1">75.8953</td><td align="char" char="." rowspan="1" colspan="1">68.1978</td><td align="left" rowspan="1" colspan="1">†</td></tr><tr><td align="left" rowspan="1" colspan="1">342E9543</td><td align="left" rowspan="1" colspan="1">M</td><td align="char" char="." rowspan="1" colspan="1">1</td><td align="char" char="." rowspan="1" colspan="1">22,582</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624799–26647381) × 0</td><td align="char" char="." rowspan="1" colspan="1">75.7308</td><td align="char" char="." rowspan="1" colspan="1">83.4283</td><td align="left" rowspan="1" colspan="1">†</td></tr><tr><td align="left" rowspan="2" colspan="1">4</td><td align="left" rowspan="1" colspan="1">J03</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">64</td><td align="char" char="." rowspan="1" colspan="1">22,561</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624795–26647356) × 0</td><td align="char" char="." rowspan="1" colspan="1">44.7066</td><td align="char" char="." rowspan="1" colspan="1">60.0954</td><td align="left" rowspan="1" colspan="1">
+<sup>‡</sup>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">J04</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">61</td><td align="char" char="." rowspan="1" colspan="1">22,561</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624795–26647356) × 0</td><td align="char" char="." rowspan="1" colspan="1">44.7067</td><td align="char" char="." rowspan="1" colspan="1">60.096</td><td align="left" rowspan="1" colspan="1">
+<sup>‡</sup>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">0D389546</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">18</td><td align="char" char="." rowspan="1" colspan="1">22,561</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624795–26647356) × 0</td><td align="char" char="." rowspan="1" colspan="1">44.4337</td><td align="char" char="." rowspan="1" colspan="1">58.5747</td><td align="left" rowspan="1" colspan="1">
+<sup>‡</sup>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">1BD3A017</td><td align="left" rowspan="1" colspan="1">M</td><td align="char" char="." rowspan="1" colspan="1">42</td><td align="char" char="." rowspan="1" colspan="1">22,561</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624795–26647356) × 0</td><td align="char" char="." rowspan="1" colspan="1">44.7067</td><td align="char" char="." rowspan="1" colspan="1">60.0958</td><td align="left" rowspan="1" colspan="1">
+<sup>‡</sup>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">16039</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">32</td><td align="char" char="." rowspan="1" colspan="1">22,561</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624795–26647356) × 0</td><td align="char" char="." rowspan="1" colspan="1">44.7061</td><td align="char" char="." rowspan="1" colspan="1">60.0936</td><td align="left" rowspan="1" colspan="1">
+<sup>‡</sup>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">16052</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">12</td><td align="char" char="." rowspan="1" colspan="1">22,561</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624795–26647356) × 0</td><td align="char" char="." rowspan="1" colspan="1">44.7072</td><td align="char" char="." rowspan="1" colspan="1">60.098</td><td align="left" rowspan="1" colspan="1">
+<sup>‡</sup>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">AEB51AF4</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">7</td><td align="char" char="." rowspan="1" colspan="1">22,561</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624795–26647356) × 0</td><td align="char" char="." rowspan="1" colspan="1">44.7061</td><td align="char" char="." rowspan="1" colspan="1">60.0962</td><td align="left" rowspan="1" colspan="1">
+<sup>‡</sup>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">16149</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">54</td><td align="char" char="." rowspan="1" colspan="1">22,582</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624799–26647381) × 0</td><td align="char" char="." rowspan="1" colspan="1">75.9125</td><td align="char" char="." rowspan="1" colspan="1">83.61</td><td align="left" rowspan="1" colspan="1">†</td></tr><tr><td align="left" rowspan="1" colspan="1">11</td><td align="left" rowspan="1" colspan="1">17028</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">3m</td><td align="char" char="." rowspan="1" colspan="1">22,582</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624799–26647381) × 0</td><td align="char" char="." rowspan="1" colspan="1">75.9125</td><td align="char" char="." rowspan="1" colspan="1">83.61</td><td align="left" rowspan="1" colspan="1">†</td></tr><tr><td align="left" rowspan="1" colspan="1">12</td><td align="left" rowspan="1" colspan="1">17059</td><td align="left" rowspan="1" colspan="1">M</td><td align="char" char="." rowspan="1" colspan="1">21</td><td align="char" char="." rowspan="1" colspan="1">22,582</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624799–26647381) × 0</td><td align="char" char="." rowspan="1" colspan="1">75.9125</td><td align="char" char="." rowspan="1" colspan="1">83.61</td><td align="left" rowspan="1" colspan="1">†</td></tr><tr><td align="left" rowspan="1" colspan="1">13</td><td align="left" rowspan="1" colspan="1">17061</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">11</td><td align="char" char="." rowspan="1" colspan="1">22,582</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624799–26647381) × 0</td><td align="char" char="." rowspan="1" colspan="1">75.9125</td><td align="char" char="." rowspan="1" colspan="1">83.61</td><td align="left" rowspan="1" colspan="1">†</td></tr><tr><td align="left" rowspan="1" colspan="1">14</td><td align="left" rowspan="1" colspan="1">18003</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">12</td><td align="char" char="." rowspan="1" colspan="1">22,582</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624799–26647381) × 0</td><td align="char" char="." rowspan="1" colspan="1">68.3116</td><td align="char" char="." rowspan="1" colspan="1">76.0091</td><td align="left" rowspan="1" colspan="1">†</td></tr><tr><td align="left" rowspan="1" colspan="1">15</td><td align="left" rowspan="1" colspan="1">18046</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">11</td><td align="char" char="." rowspan="1" colspan="1">22,582</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624799–26647381) × 0</td><td align="char" char="." rowspan="1" colspan="1">75.9125</td><td align="char" char="." rowspan="1" colspan="1">83.61</td><td align="left" rowspan="1" colspan="1">†</td></tr><tr><td align="left" rowspan="1" colspan="1">16</td><td align="left" rowspan="1" colspan="1">18047</td><td align="left" rowspan="1" colspan="1">M</td><td align="char" char="." rowspan="1" colspan="1">44</td><td align="char" char="." rowspan="1" colspan="1">22,582</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624799–26647381) × 0</td><td align="char" char="." rowspan="1" colspan="1">75.9125</td><td align="char" char="." rowspan="1" colspan="1">83.61</td><td align="left" rowspan="1" colspan="1">†</td></tr><tr><td align="left" rowspan="1" colspan="1">17</td><td align="left" rowspan="1" colspan="1">18097</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">25</td><td align="char" char="." rowspan="1" colspan="1">22,582</td><td align="left" rowspan="1" colspan="1">2p23.3 (26624799–26647381) × 0</td><td align="char" char="." rowspan="1" colspan="1">75.9125</td><td align="char" char="." rowspan="1" colspan="1">83.61</td><td align="left" rowspan="1" colspan="1">†</td></tr></tbody></table><table-wrap-foot id="mgg31137-ntgp-0002"><title>Note</title><fn id="mgg31137-note-0003"><p>Confidence is the log likelihood that the called copy number state is not normal ploidy, that is, two on autosomes (reflects the likelihood of the region's ploidy number being different from the normal ploidy of 2).</p></fn><fn id="mgg31137-note-0004"><p>Precision is the log likelihood that the called copy number state is different from the next closest copy number state (reflects the likelihood that the precise ploidy number is correct). Analyses were performed using either the PCD gene panel (†) or whole‐exome sequencing (‡).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap><p>Initially, we performed detailed analysis of two families. In Family 1 (Figure <xref rid="mgg31137-fig-0001" ref-type="fig">1</xref>a), all three siblings (III‐1–3) had very similar clinical courses. They developed rhinorrhea, nasal obstruction, and productive cough when they were small children. Chronic rhinosinusitis was observed and abnormalities were found on chest X‐rays and chest computed tomography (Figure <xref rid="mgg31137-fig-0001" ref-type="fig">1</xref>c–e) in the three siblings. None of them had <italic toggle="yes">situs inversus</italic>. Erythromycin was started in III‐1 and III‐3.</p><fig fig-type="Figure" xml:lang="en" id="mgg31137-fig-0001" orientation="portrait" position="float"><label>Figure 1</label><caption><p>Clinical information of the two families. The pedigree of Family 1 and Family 2 is shown, respectively (a, b). Three siblings in Family 1 presented with similar clinical symptoms. Chest computed tomography scans in Family 1: III‐1 (c), III‐2 (d), and III‐3 (e) and in Family 2: III‐1 (f)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-3" position="float" orientation="portrait" xlink:href="MGG3-8-e1137-g001.jpg"/></fig><p>In Family 2 (Figure <xref rid="mgg31137-fig-0001" ref-type="fig">1</xref>b), a 16‐year‐old female (III‐1) was referred to our clinic with a chief complaint of persistent posterior rhinorrhea. Otitis media with effusion were detected when she was aged 1 year. Anterior and posterior rhinorrhea started when she was a small child, and productive cough developed when she was a junior high school student. Nasal NO production was 67 nl/min, which is low and compatible with PCD (Leigh et al., <xref rid="mgg31137-bib-0013" ref-type="ref">2013</xref>). Chest computed tomography showed an infiltrative shadow in her right middle lobe (Figure <xref rid="mgg31137-fig-0001" ref-type="fig">1</xref>f), but she did not have <italic toggle="yes">situs inversus</italic>.</p><p>We designed four sets of PCR primers specific for exons 1, 2, 3, and 4 of <italic toggle="yes">DRC1</italic>, respectively (Table <xref rid="mgg31137-sup-0002" ref-type="supplementary-material">S1</xref>) and examined whether each exon could be amplified. The bands with expected sizes (513, 515, 357, and 521 bp, for exons 1, 2, 3, and 4, respectively) could be observed only in the parents (II‐3 and II‐5 of Family 1 and II‐1 and II‐2 of Family 2), but not in the four probands (III‐1, III‐2, and III‐3 of Family 1 and III‐1 of Family 2) (Figure <xref rid="mgg31137-fig-0002" ref-type="fig">2</xref>a,b). Sequencing of PCR products of the four exons in the parents did not reveal any deletions.</p><fig fig-type="Figure" xml:lang="en" id="mgg31137-fig-0002" orientation="portrait" position="float"><label>Figure 2</label><caption><p>The results of PCR to amplify exons 1 and 4 (a) and exons 2 and 3 (b) are shown. Four sets of PCR primers specific for exons 1, 2, 3, and 4 were used, respectively. Bands with the expected sizes were observed only in the parents, but not in the four probands. Lanes 1–5: III‐1, III‐2, III‐3, II‐3, and II‐5 of Family 1. Lanes 6–8; III‐1, II‐1, and II‐2 of Family 2. The results of PCR to amplify the region including the whole deleted length (exons 1–4) (c). Bands with the expected sizes were observed in all subjects examined (c). Lanes 1–5: III‐1, III‐2, III‐3, II‐3, and II‐5 of Family 1. Lanes 6–8; III‐1, II‐1, and II‐2 of Family 2 (c). Sanger sequencing of the PCR products revealed a 27,748‐bp deletion with the breakpoints shown with a vertical red bar (d). The deleted sequences are shown in red below</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-5" position="float" orientation="portrait" xlink:href="MGG3-8-e1137-g002.jpg"/></fig><p>Next, we designed PCR primers to identify the deletion breakpoints so that PCR produced a band of approximately 400 bp when exons 1–4 were deleted (Table <xref rid="mgg31137-sup-0002" ref-type="supplementary-material">S1</xref>). Bands with the expected size were obtained in the four probands and four parents (Figure <xref rid="mgg31137-fig-0002" ref-type="fig">2</xref>c). No bands were observed when normal subjects without the <italic toggle="yes">DRC1</italic> CNV were tested. Sanger sequencing of the PCR products revealed a 27,748‐bp deletion with the breakpoints shown (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NC_000002.11">NC_000002.11</ext-link>:g.[26,620,908_26,648,655del];[26,620,908_26,648,655del]) in all four probands and four parents (Figure <xref rid="mgg31137-fig-0002" ref-type="fig">2</xref>d).</p><p>We performed PCR to clarify the length of the deletion in the remaining 17 patients from 15 families shown to have a deletion of both copies of <italic toggle="yes">DRC1</italic> by NGS. All of the patients showed bands of the expected length (~400 bp). Sanger sequencing of the PCR products showed the same breakpoints mentioned above in all 17 patients from 15 families. Details of all the variants detected in 43 PCD patients from 35 families are shown (Table <xref rid="mgg31137-sup-0003" ref-type="supplementary-material">S2</xref>). The geographical distribution of <italic toggle="yes">DRC1</italic> families was not different from that of non‐<italic toggle="yes">DRC1</italic> families (Figure <xref rid="mgg31137-sup-0001" ref-type="supplementary-material">S1</xref>).</p><p>The 21 patients from 17 families with this <italic toggle="yes">DRC1</italic> CNV (Table <xref rid="mgg31137-tbl-0002" ref-type="table">2</xref>) consisted of 6 males and 15 females and their ages ranged from 3 months to 64 years. None had <italic toggle="yes">situs inversus</italic>. Measurement of nasal NO production was possible only in six patients; NO production was extremely low in these patients.</p><table-wrap id="mgg31137-tbl-0002" xml:lang="en" orientation="portrait" position="float"><label>Table 2</label><caption><p>Prevalence of gene variations in the Japanese PCD patients</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Gene</th><th align="left" valign="top" rowspan="1" colspan="1">Number of families (patients)</th><th align="left" valign="top" rowspan="1" colspan="1">Percentage<xref ref-type="fn" rid="mgg31137-note-0005">a</xref>
+</th><th align="left" valign="top" rowspan="1" colspan="1">Number of patients with <italic toggle="yes">situs inversus</italic>
+</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DRC1</italic>
+</td><td align="char" char="(" rowspan="1" colspan="1">17 (21)</td><td align="char" char="." rowspan="1" colspan="1">49%</td><td align="char" char="." rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH5</italic>
+</td><td align="char" char="(" rowspan="1" colspan="1">11 (14)</td><td align="char" char="." rowspan="1" colspan="1">31%</td><td align="char" char="." rowspan="1" colspan="1">8</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH11</italic>
+</td><td align="char" char="(" rowspan="1" colspan="1">4 (4)</td><td align="char" char="." rowspan="1" colspan="1">12%</td><td align="char" char="." rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNAI1</italic>
+</td><td align="char" char="(" rowspan="1" colspan="1">1 (2)</td><td align="char" char="." rowspan="1" colspan="1">3%</td><td align="char" char="." rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CCDC40</italic>
+</td><td align="char" char="(" rowspan="1" colspan="1">1 (1)</td><td align="char" char="." rowspan="1" colspan="1">3%</td><td align="char" char="." rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">RSPH4A</italic>
+</td><td align="char" char="(" rowspan="1" colspan="1">1 (1)</td><td align="char" char="." rowspan="1" colspan="1">3%</td><td align="char" char="." rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">Total</td><td align="char" char="(" rowspan="1" colspan="1">35 (43)</td><td align="char" char="." rowspan="1" colspan="1">100%</td><td align="char" char="." rowspan="1" colspan="1">9</td></tr></tbody></table><table-wrap-foot id="mgg31137-ntgp-0003"><fn id="mgg31137-note-0005"><label>a</label><p>The percentage is calculated based on the number of families.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap><p>In 11 of the 21 <italic toggle="yes">DRC1</italic> CNV patients, TEM was available. Among all of these patients, except one (#18003), certain structural abnormalities were found (Table <xref rid="mgg31137-tbl-0003" ref-type="table">3</xref>). The percentage of cilia that were abnormal in each patient is also shown (Table <xref rid="mgg31137-tbl-0003" ref-type="table">3</xref>).</p><table-wrap id="mgg31137-tbl-0003" xml:lang="en" orientation="portrait" position="float"><label>Table 3</label><caption><p>Clinical profiles of the patients with <italic toggle="yes">DRC1</italic> CNV</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Family</th><th align="left" valign="top" rowspan="1" colspan="1">Patient</th><th align="left" valign="top" rowspan="1" colspan="1">Sex</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>Age at diagnosis</p>
+<p>(years)</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">TEM<xref ref-type="fn" rid="mgg31137-note-0007">a</xref>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Situs inversus</italic>
+</th><th align="left" valign="top" rowspan="1" colspan="1">Nasal NO production (nL/min)</th></tr></thead><tbody><tr><td align="left" rowspan="3" colspan="1">1</td><td align="left" rowspan="1" colspan="1">16162 (III‐1)</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">25</td><td align="left" rowspan="1" colspan="1">MTD (7.7%)</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">17002 (III‐2)</td><td align="left" rowspan="1" colspan="1">M</td><td align="char" char="." rowspan="1" colspan="1">23</td><td align="left" rowspan="1" colspan="1">MTD (25%)</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">16163 (III‐3)</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">20</td><td align="left" rowspan="1" colspan="1">MTD (7.8%)</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">4D4C4733 (III‐1)</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">16</td><td align="left" rowspan="1" colspan="1">MTD (23%)</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">67</td></tr><tr><td align="left" rowspan="2" colspan="1">3</td><td align="left" rowspan="1" colspan="1">17B630C2</td><td align="left" rowspan="1" colspan="1">M</td><td align="char" char="." rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">
+<p>CA (16%)</p>
+<p>MTD (9.3%)</p>
+</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">3.3</td></tr><tr><td align="left" rowspan="1" colspan="1">342E9543</td><td align="left" rowspan="1" colspan="1">M</td><td align="char" char="." rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">
+<p>CA (17%)</p>
+<p>MTD (67%)</p>
+</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">3.3</td></tr><tr><td align="left" rowspan="2" colspan="1">4</td><td align="left" rowspan="1" colspan="1">J03</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">64</td><td align="left" rowspan="1" colspan="1">NA</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">J04</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">61</td><td align="left" rowspan="1" colspan="1">NA</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">0D389546</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">18</td><td align="left" rowspan="1" colspan="1">NA</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">14.0</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">1BD3A017</td><td align="left" rowspan="1" colspan="1">M</td><td align="char" char="." rowspan="1" colspan="1">42</td><td align="left" rowspan="1" colspan="1">
+<p>CA (42%)</p>
+<p>MTD (11%)</p>
+</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">16039</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">32</td><td align="left" rowspan="1" colspan="1">NA</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">16052</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">12</td><td align="left" rowspan="1" colspan="1">NA</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">AEB51AF4</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">NA</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">16149</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">54</td><td align="left" rowspan="1" colspan="1">NA</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">11</td><td align="left" rowspan="1" colspan="1">17028</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">3m</td><td align="left" rowspan="1" colspan="1">NA</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">12</td><td align="left" rowspan="1" colspan="1">17059</td><td align="left" rowspan="1" colspan="1">M</td><td align="char" char="." rowspan="1" colspan="1">21</td><td align="left" rowspan="1" colspan="1">
+<p>CA (8.3%)</p>
+<p>MTD (29%)</p>
+</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">16.5</td></tr><tr><td align="left" rowspan="1" colspan="1">13</td><td align="left" rowspan="1" colspan="1">17061</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">11</td><td align="left" rowspan="1" colspan="1">CA (5.7%)</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">16.8</td></tr><tr><td align="left" rowspan="1" colspan="1">14</td><td align="left" rowspan="1" colspan="1">18003</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">12</td><td align="left" rowspan="1" colspan="1">Normal</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">15</td><td align="left" rowspan="1" colspan="1">18046</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">11</td><td align="left" rowspan="1" colspan="1">NA</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">16</td><td align="left" rowspan="1" colspan="1">18047</td><td align="left" rowspan="1" colspan="1">M</td><td align="char" char="." rowspan="1" colspan="1">44</td><td align="left" rowspan="1" colspan="1">NA</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">17</td><td align="left" rowspan="1" colspan="1">18097</td><td align="left" rowspan="1" colspan="1">F</td><td align="char" char="." rowspan="1" colspan="1">25</td><td align="left" rowspan="1" colspan="1">
+<p>CA (7.7%)</p>
+<p>MTD (54%)</p>
+</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="left" rowspan="1" colspan="1">NA</td></tr></tbody></table><table-wrap-foot id="mgg31137-ntgp-0004"><fn id="mgg31137-note-0006"><p>Abbreviations: CA, central apparatus abnormalities; MTD, microtubule disorganization; <italic toggle="yes">N</italic>, no; NA, not available; TEM, transmission electron microscopy.</p></fn><fn id="mgg31137-note-0007"><label>a</label><p>The percentage of abnormal cilia with CA or MTD is calculated against all of the observed cilia cross‐sections.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap><p>In Family 1, most of the cilia were normal (Figure <xref rid="mgg31137-fig-0003" ref-type="fig">3</xref>a–c), but axonemal microtubular disorganization (Figure <xref rid="mgg31137-fig-0003" ref-type="fig">3</xref>d–f) was observed in some of the cilia in all three siblings. In Family 2, although approximately 80% of the cilia were normal (Figure <xref rid="mgg31137-fig-0004" ref-type="fig">4</xref>a), the remaining 20% had defects, mainly involving the transposition of peripheral microtubule pairs (Figure <xref rid="mgg31137-fig-0004" ref-type="fig">4</xref>b,c) and singlets of peripheral microtubules (Figure <xref rid="mgg31137-fig-0004" ref-type="fig">4</xref>d).</p><fig fig-type="Figure" xml:lang="en" id="mgg31137-fig-0003" orientation="portrait" position="float"><label>Figure 3</label><caption><p>Electron microscopy of the three probands in Family 1 (a, d for III‐1; b, e for III‐2; c, f for III‐3). Most of the cilia were normal (a, b, c), but axonemal microtubular disorganization (d, e, f) was observed in some of the cilia in all 3 siblings</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-7" position="float" orientation="portrait" xlink:href="MGG3-8-e1137-g003.jpg"/></fig><fig fig-type="Figure" xml:lang="en" id="mgg31137-fig-0004" orientation="portrait" position="float"><label>Figure 4</label><caption><p>Electron microscopy of the proband in Family 2 (III‐1, #4D4C4733). Although approximately 80% of the cilia were normal (a), the remaining 20% had defects, mainly involving transposition of peripheral microtubule pairs (b, c) and singlets of peripheral microtubules (d)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-9" position="float" orientation="portrait" xlink:href="MGG3-8-e1137-g004.jpg"/></fig><p>In a sibling of Family 3 (#17B630C2), the following three abnormalities of central microtubules were observed: no central microtubules (Figure <xref rid="mgg31137-fig-0005" ref-type="fig">5</xref>a), one peripheral microtubule doublet transposed to the center of the axoneme with eight pairs of peripheral microtubules and no central microtubules (Figure <xref rid="mgg31137-fig-0005" ref-type="fig">5</xref>b), and two pairs of central microtubules (Figure <xref rid="mgg31137-fig-0005" ref-type="fig">5</xref>c). In the other sibling of Family 3 (#342E9543), peripheral microtubules were disarranged with no central microtubules (Figure <xref rid="mgg31137-fig-0005" ref-type="fig">5</xref>d,e) and numerous microtubule singlets were observed (Figure <xref rid="mgg31137-fig-0005" ref-type="fig">5</xref>f).</p><fig fig-type="Figure" xml:lang="en" id="mgg31137-fig-0005" orientation="portrait" position="float"><label>Figure 5</label><caption><p>Electron microscopy of the two siblings in Family 3 (a, b, c for #17B630C2; d, e, f for #342E9543). In #17B630C2, three different abnormalities of central microtubules were observed: no central microtubules (a), one peripheral microtubule doublet transposed to the center of the axoneme with eight pairs of peripheral microtubules and no central microtubules (b), and two pairs of central microtubules (c). In #342E9543, peripheral microtubules were disarranged with no central microtubules (d, e) and numerous microtubule singlets were observed (f)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-11" position="float" orientation="portrait" xlink:href="MGG3-8-e1137-g005.jpg"/></fig><p>A variety of structural abnormalities was found in the remaining four patients (#18097, #17059, #17061 and #1BD3A017) (Figures <xref rid="mgg31137-fig-0006" ref-type="fig">6</xref>, <xref rid="mgg31137-fig-0007" ref-type="fig">7</xref>, <xref rid="mgg31137-fig-0008" ref-type="fig">8</xref>): the absence of a pair of peripheral microtubules (Figure <xref rid="mgg31137-fig-0006" ref-type="fig">6</xref>a), no central microtubules (Figure <xref rid="mgg31137-fig-0006" ref-type="fig">6</xref>b), and ruptured B microtubules (Figure <xref rid="mgg31137-fig-0006" ref-type="fig">6</xref>b–d). Peripheral microtubular disorganization was prominent (Figure <xref rid="mgg31137-fig-0007" ref-type="fig">7</xref>a,b). Central microtubules were absent (Figure <xref rid="mgg31137-fig-0007" ref-type="fig">7</xref>b) or increased in number (Figure <xref rid="mgg31137-fig-0007" ref-type="fig">7</xref>c,d). The cilia had an additional pair of central microtubules (Figure <xref rid="mgg31137-fig-0008" ref-type="fig">8</xref>a). Some cilia were lacking central microtubules (Figure <xref rid="mgg31137-fig-0008" ref-type="fig">8</xref>b–d) and condensation was observed in the center of the cilia (Figure <xref rid="mgg31137-fig-0008" ref-type="fig">8</xref>c,d).</p><fig fig-type="Figure" xml:lang="en" id="mgg31137-fig-0006" orientation="portrait" position="float"><label>Figure 6</label><caption><p>Electron microscopy of #18097. A pair of peripheral microtubules was absent (a). No central microtubules were observed (b). Ruptured B microtubules were observed (b, c, d)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-13" position="float" orientation="portrait" xlink:href="MGG3-8-e1137-g006.jpg"/></fig><fig fig-type="Figure" xml:lang="en" id="mgg31137-fig-0007" orientation="portrait" position="float"><label>Figure 7</label><caption><p>Electron microscopy of #17059. Peripheral microtubular disorganization was prominent (a, b). Central microtubules were lacking (b) or increased in number (c, d)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-15" position="float" orientation="portrait" xlink:href="MGG3-8-e1137-g007.jpg"/></fig><fig fig-type="Figure" xml:lang="en" id="mgg31137-fig-0008" orientation="portrait" position="float"><label>Figure 8</label><caption><p>Electron microscopy of #17061 (a, b) and #1BD3A017 (c, d). The cilium had an additional pair of central microtubules (a). Some cilia were lacking central microtubules (b, c, d) and condensation was observed in the center of the cilia (c, d)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-17" position="float" orientation="portrait" xlink:href="MGG3-8-e1137-g008.jpg"/></fig></sec><sec sec-type="discussion" id="mgg31137-sec-0010"><label>4</label><title>DISCUSSION</title><p>DRC1 is a subunit of the nexin‐dynein regulatory complex (N‐DRC), an axonemal structure critical for the regulation of dynein motors (Wirschell et al., <xref rid="mgg31137-bib-0028" ref-type="ref">2013</xref>). The present biallelic deletion of <italic toggle="yes">DRC1</italic> spans 27,748 bp, including exons 1–4. The deletion starts at 26,620,908 and ends at 26,648,655 on chromosome 2 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NC_000002.11">NC_000002.11</ext-link>) in GRCh37 [hg19], which is different by only a few base pairs from esv2657536 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NC_000002.12">NC_000002.12</ext-link>; 26,398,037_26,425,785del in GRCh38.p12 or <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NC_000002.11">NC_000002.11</ext-link>; 26,620,905_26,648,653del in GRCh37 [hg19]) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://www.ncbi.nlm.nih.gov/dbvar/variants/esv2657536/">https://www.ncbi.nlm.nih.gov/dbvar/variants/esv2657536/</ext-link>). A recent report of a large deletion in <italic toggle="yes">DRC1</italic> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_145038.4">NM_145038.4</ext-link>:c.1‐3952_540+1331del) identified as causing PCD in two Asian patients (Morimoto et al., <xref rid="mgg31137-bib-0017" ref-type="ref">2019</xref>) supports our findings. Thus, this CNV is likely relevant not only to Japanese but also to non‐Japanese Asians.</p><p>Among 84 families, we found this deletion in 17. Since we have identified disease‐causing mutations other than <italic toggle="yes">DRC1</italic> in 18 families in this group (Kano et al., <xref rid="mgg31137-bib-0010" ref-type="ref">2016</xref>; Orimo et al., <xref rid="mgg31137-bib-0020" ref-type="ref">2019</xref>; Takeuchi et al., <xref rid="mgg31137-bib-0026" ref-type="ref">2018</xref>; Tanaka et al., <xref rid="mgg31137-bib-0027" ref-type="ref">2012</xref>), <italic toggle="yes">DRC1</italic> acts as a disease‐causing gene in 49% of these Japanese PCD patients, followed by <italic toggle="yes">DNAH5</italic> (31%) and <italic toggle="yes">DNAH11</italic> (12%) (Table <xref rid="mgg31137-tbl-0002" ref-type="table">2</xref>). The high prevalence of <italic toggle="yes">DRC1</italic> may be caused by the high frequency of this deletion in the Japanese population and non‐Japanese Asians. The minor allele frequency of this deletion in the Invitae cohort was calculated to be 0.31% (6/1,930) in Asians and 0.012% (6/49,832) in Caucasians (Morimoto et al., <xref rid="mgg31137-bib-0017" ref-type="ref">2019</xref>).</p><p>
+<italic toggle="yes">DRC1</italic> is not a prevalent cause of PCD in non‐Asian populations. According to Knowles et al. (<xref rid="mgg31137-bib-0011" ref-type="ref">2013</xref>), the common genes causing PCD were <italic toggle="yes">DNAH5</italic> (15%–21%), <italic toggle="yes">DNAI1</italic> (2%–9%), <italic toggle="yes">DNAAF1</italic> (LRRC50) (4%–5%), <italic toggle="yes">CCDC39</italic> (2%–10%), <italic toggle="yes">CCDC40</italic> (2%–8%), <italic toggle="yes">DNAH11</italic> (6%), and <italic toggle="yes">LRRC6</italic> (3%). The percentage of individuals with biallelic <italic toggle="yes">DRC1</italic> mutations is not available. In Genereview (Zariwala et al., <xref rid="mgg31137-bib-0029" ref-type="ref">2015</xref>), <italic toggle="yes">DRC1</italic> was classified as an uncommon genetic cause of PCD, but its exact prevalence was not reported.</p><p>Another important finding in this study was that this large deletion can cause various ciliary ultrastructural abnormalities. Previous studies reported that mutations in <italic toggle="yes">DRC1</italic> produce normal ciliary ultrastructure (Shapiro &amp; Leigh, <xref rid="mgg31137-bib-0023" ref-type="ref">2017</xref>; Wirschell et al., <xref rid="mgg31137-bib-0028" ref-type="ref">2013</xref>) or at least an absence of nexin links (Wirschell et al., <xref rid="mgg31137-bib-0028" ref-type="ref">2013</xref>). The structural abnormalities we found were various and different between the patients, but they can be summarized as central apparatus abnormalities and axonemal microtubular disorganization.</p><p>DRC1 is a central subunit for the assembly of the N‐DRC, which forms a cross‐bridge between the peripheral doublet microtubules of the axoneme and plays a crucial role in the regulation of ciliary beating (Heuser, Raytchev, Krell, Porter, &amp; Nicastro, <xref rid="mgg31137-bib-0008" ref-type="ref">2009</xref>). The N‐DRC has a role in the assembly and regulation of specific classes of inner dynein arm motors and may also restrict dynein‐driven microtubule sliding, thus aiding the generation of ciliary bending (Wirschell et al., <xref rid="mgg31137-bib-0028" ref-type="ref">2013</xref>).</p><p>The observed abnormalities of the central apparatus are similar to the phenotypes of PCD mutations in radial spoke (RS)‐building proteins (Daniels et al., <xref rid="mgg31137-bib-0005" ref-type="ref">2013</xref>; Kott et al., <xref rid="mgg31137-bib-0012" ref-type="ref">2013</xref>; Lin et al., <xref rid="mgg31137-bib-0015" ref-type="ref">2014</xref>). The connection between the N‐DRC and RSs could explain the defects in the central apparatus. The N‐DRC appears to connect to the base of a radial spoke, RS2 (Lin, Heuser, Carbajal‐González, Song, &amp; Nicastro, <xref rid="mgg31137-bib-0014" ref-type="ref">2012</xref>). During interphase, a filament composed of DRC1, DRC2, and DRC4 appears to bind to RS2 (Song et al., <xref rid="mgg31137-bib-0025" ref-type="ref">2018</xref>). DRC2 is reportedly crucial for stabilizing RSs (Bower et al., <xref rid="mgg31137-bib-0004" ref-type="ref">2018</xref>). Thus, the absence of DRC1 in the patients could loosen the attachment of RS to the axoneme, resulting in central apparatus abnormalities that are similar to those observed with RS mutations.</p><p>Heuser et al. (<xref rid="mgg31137-bib-0008" ref-type="ref">2009</xref>) divided the N‐DRC into two regions, a “linker” domain that binds to the B‐tubule of the peripheral doublet, and a “base plate” domain that binds to the A‐tubule. Oda, Yanagisawa, and Kikkawa (<xref rid="mgg31137-bib-0018" ref-type="ref">2015</xref>) described the detailed structure and location of DRC1, DRC2, and DRC4 proteins in the N‐DRC. These components start from the linker domain, span across the base plate, and end near the hole on the inner junction, to form a central scaffold for the N‐DRC. Taken together, the loss of function of DRC1 may weaken the N‐DRC and its attachment to the peripheral microtubules, leading to axonemal microtubule disorganization.</p><p>
+<italic toggle="yes">Situs inversus</italic> was not observed in any of the 21 patients with the <italic toggle="yes">DRC1</italic> deletion. Among the 43 patients in which disease‐causing genes were identified, only nine (21%) had <italic toggle="yes">situs inversus</italic> (Table <xref rid="mgg31137-tbl-0002" ref-type="table">2</xref>). The general rule that approximately 50% of patients with PCD have <italic toggle="yes">situs inversus</italic> cannot be applied to the Japanese population. The absence of <italic toggle="yes">situs inversus</italic> is reasonable, because nodal cilia, which underlie the determination of left‐right laterality, lack the central apparatus and radial spokes (Hirokawa, Tanaka, Okada, &amp; Takeda, <xref rid="mgg31137-bib-0009" ref-type="ref">2006</xref>).</p><p>Lung disease and lung function are reportedly worse (Davis et al., <xref rid="mgg31137-bib-0006" ref-type="ref">2015</xref>, <xref rid="mgg31137-bib-0007" ref-type="ref">2019</xref>) in those with inner dynein arm and central apparatus defects with microtubular disorganization ultrastructural defects, most of whom have biallelic mutations in <italic toggle="yes">CCDC39</italic> or <italic toggle="yes">CCDC40</italic> (Antony et al., <xref rid="mgg31137-bib-0003" ref-type="ref">2013</xref>). The limitation of this study is the lack of ciliary motility (waveform) measurement and lack of clinical data on lung function or respiratory microbiology. The clinical features including lung function as well as ciliary motility affected by the <italic toggle="yes">DRC1</italic> CNV should be studied in the future.</p></sec><sec sec-type="conclusions" id="mgg31137-sec-0011"><label>5</label><title>CONCLUSION</title><p>The deletion of <italic toggle="yes">DRC1</italic> is a major cause of PCD in Japan, and this alteration can cause various ciliary ultrastructural abnormalities.</p></sec><sec sec-type="COI-statement" id="mgg31137-sec-0013"><title>CONFLICT OF INTEREST</title><p>The authors have no conflict of interest to declare.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material content-type="local-data" id="mgg31137-sup-0001" position="float" orientation="portrait"><caption><p> </p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="MGG3-8-e1137-s001.pdf" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="mgg31137-sup-0002" position="float" orientation="portrait"><caption><p> </p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="MGG3-8-e1137-s002.xlsx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="mgg31137-sup-0003" position="float" orientation="portrait"><caption><p> </p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="MGG3-8-e1137-s003.xlsx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="mgg31137-sec-0012"><title>ACKNOWLEDGMENTS</title><p>This study was supported by JSPS Grants‐in‐Aid for Scientific Research (C) (Grant Numbers 16K11210 and 19K09886) from the Ministry of Education, Culture, Sports, Science and Technology of Japan, the Takeda Science Foundation, and AMED (Grant Number JP19ek0109410).</p></ack><ref-list content-type="cited-references" id="mgg31137-bibl-0001"><title>REFERENCES</title><ref id="mgg31137-bib-0001"><mixed-citation publication-type="book" id="mgg31137-cit-0001">
+<string-name name-style="western">
+<surname>Afzelius</surname>, <given-names>B. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mossberg</surname>, <given-names>B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bergstrom</surname>, <given-names>S. E.</given-names>
+</string-name> (<year>1995</year>).<chapter-title>Immotile‐cilia syndrome (primary ciliary dyskinesia), including Kartagener syndrome</chapter-title> In <person-group person-group-type="editor"><name name-style="western"><surname>Scriver</surname><given-names>C. R.</given-names></name></person-group>, <person-group person-group-type="editor"><name name-style="western"><surname>Beaudet</surname><given-names>A. L.</given-names></name></person-group>, <person-group person-group-type="editor"><name name-style="western"><surname>Sly</surname><given-names>W. S.</given-names></name></person-group>, &amp; <person-group person-group-type="editor"><name name-style="western"><surname>Valle</surname><given-names>D.</given-names></name></person-group> (Eds.), <source xml:lang="en">The metabolic and molecular bases of inherited disease</source> (pp. <fpage>3943</fpage>–<lpage>3954</lpage>). <pub-id pub-id-type="doi">10.1036/ommbid.220</pub-id>
+</mixed-citation></ref><ref id="mgg31137-bib-0002"><mixed-citation publication-type="journal" id="mgg31137-cit-0002">
+<collab collab-type="authors">American Thoracic Society</collab>
+, &amp; <collab collab-type="authors">European Respiratory Society</collab>
+(<year>2005</year>). <article-title>ATS/ERS recommendations for standardized procedures for the online and offline measurement of exhaled lower respiratory nitric oxide and nasal nitric oxide, 2005</article-title>. <source xml:lang="en">American Journal of Respiratory and Critical Care Medicine</source>, <volume>171</volume>, <fpage>912</fpage>–<lpage>930</lpage>. <pub-id pub-id-type="doi">10.1164/rccm.200406-710ST</pub-id>
+<pub-id pub-id-type="pmid">15817806</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0003"><mixed-citation publication-type="journal" id="mgg31137-cit-0003">
+<string-name name-style="western">
+<surname>Antony</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Becker‐Heck</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmidts</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Onoufriadis</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Forouhan</surname>, <given-names>M.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Mitchison</surname>, <given-names>H. M.</given-names>
+</string-name> (<year>2013</year>). <article-title>Mutations in CCDC 39 and CCDC 40 are the major cause of primary ciliary dyskinesia with axonemal disorganization and absent inner dynein arms</article-title>. <source xml:lang="en">Human Mutation</source>, <volume>34</volume>(<issue>3</issue>), <fpage>462</fpage>–<lpage>472</lpage>. <pub-id pub-id-type="doi">10.1002/humu.22261</pub-id>
+<pub-id pub-id-type="pmid">23255504</pub-id><pub-id pub-id-type="pmcid">PMC3630464</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0004"><mixed-citation publication-type="journal" id="mgg31137-cit-0004">
+<string-name name-style="western">
+<surname>Bower</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tritschler</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mills</surname>, <given-names>K. V. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heuser</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nicastro</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Porter</surname>, <given-names>M. E.</given-names>
+</string-name> (<year>2018</year>). <article-title>DRC2/CCDC65 is a central hub for assembly of the nexin–dynein regulatory complex and other regulators of ciliary and flagellar motility</article-title>. <source xml:lang="en">Molecular Biology of the Cell</source>, <volume>29</volume>(<issue>2</issue>), <fpage>137</fpage>–<lpage>153</lpage>. <pub-id pub-id-type="doi">10.1091/mbc.E17-08-0510</pub-id>
+<pub-id pub-id-type="pmid">29167384</pub-id><pub-id pub-id-type="pmcid">PMC5909927</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0005"><mixed-citation publication-type="journal" id="mgg31137-cit-0005">
+<string-name name-style="western">
+<surname>Daniels</surname>, <given-names>M. L. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Armstrong</surname>, <given-names>M. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carson</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hazucha</surname>, <given-names>M.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name> (<year>2013</year>). <article-title>Founder mutation in RSPH4A identified in patients of Hispanic descent with primary ciliary dyskinesia</article-title>. <source xml:lang="en">Human Mutation</source>, <volume>34</volume>(<issue>10</issue>), <fpage>1352</fpage>–<lpage>1356</lpage>. <pub-id pub-id-type="doi">10.1002/humu.22371</pub-id>
+<pub-id pub-id-type="pmid">23798057</pub-id><pub-id pub-id-type="pmcid">PMC3906677</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0006"><mixed-citation publication-type="journal" id="mgg31137-cit-0006">
+<string-name name-style="western">
+<surname>Davis</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>, <given-names>T. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenfeld</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>, <given-names>H.‐S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sagel</surname>, <given-names>S. D.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name> (<year>2015</year>). <article-title>Clinical features of childhood primary ciliary dyskinesia by genotype and ultrastructural phenotype</article-title>. <source xml:lang="en">American Journal of Respiratory and Critical Care Medicine</source>, <volume>191</volume>(<issue>3</issue>), <fpage>316</fpage>–<lpage>324</lpage>. <pub-id pub-id-type="doi">10.1164/rccm.201409-1672OC</pub-id>
+<pub-id pub-id-type="pmid">25493340</pub-id><pub-id pub-id-type="pmcid">PMC4351577</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0007"><mixed-citation publication-type="journal" id="mgg31137-cit-0007">
+<string-name name-style="western">
+<surname>Davis</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenfeld</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>, <given-names>H.‐S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>, <given-names>T. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sagel</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>, <given-names>S. D.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name> (<year>2019</year>). <article-title>Primary ciliary dyskinesia: Longitudinal study of lung disease by ultrastructure defect and genotype</article-title>. <source xml:lang="en">American Journal of Respiratory and Critical Care Medicine</source>, <volume>199</volume>(<issue>2</issue>), <fpage>190</fpage>–<lpage>198</lpage>. <pub-id pub-id-type="doi">10.1164/rccm.201803-0548OC</pub-id>
+<pub-id pub-id-type="pmid">30067075</pub-id><pub-id pub-id-type="pmcid">PMC6353004</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0008"><mixed-citation publication-type="journal" id="mgg31137-cit-0008">
+<string-name name-style="western">
+<surname>Heuser</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raytchev</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krell</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Porter</surname>, <given-names>M. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Nicastro</surname>, <given-names>D.</given-names>
+</string-name> (<year>2009</year>). <article-title>The dynein regulatory complex is the nexin link and a major regulatory node in cilia and flagella</article-title>. <source xml:lang="en">The Journal of Cell Biology</source>, <volume>187</volume>(<issue>6</issue>), <fpage>921</fpage>–<lpage>933</lpage>. <pub-id pub-id-type="doi">10.1083/jcb.200908067</pub-id>
+<pub-id pub-id-type="pmid">20008568</pub-id><pub-id pub-id-type="pmcid">PMC2806320</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0009"><mixed-citation publication-type="journal" id="mgg31137-cit-0009">
+<string-name name-style="western">
+<surname>Hirokawa</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tanaka</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Okada</surname>, <given-names>Y.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Takeda</surname>, <given-names>S.</given-names>
+</string-name> (<year>2006</year>). <article-title>Nodal flow and the generation of left‐right asymmetry</article-title>. <source xml:lang="en">Cell</source>, <volume>125</volume>(<issue>1</issue>), <fpage>33</fpage>–<lpage>45</lpage>. <pub-id pub-id-type="doi">10.1016/j.cell.2006.03.002</pub-id>
+<pub-id pub-id-type="pmid">16615888</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0010"><mixed-citation publication-type="journal" id="mgg31137-cit-0010">
+<string-name name-style="western">
+<surname>Kano</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsujii</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Takeuchi</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakatani</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ikejiri</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ogawa</surname>, <given-names>S.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Fujisawa</surname>, <given-names>T.</given-names>
+</string-name> (<year>2016</year>). <article-title>Whole‐exome sequencing identification of novel DNAH5 mutations in a young patient with primary ciliary dyskinesia</article-title>. <source xml:lang="en">Molecular Medicine Reports</source>, <volume>14</volume>(<issue>6</issue>), <fpage>5077</fpage>–<lpage>5083</lpage>. <pub-id pub-id-type="doi">10.3892/mmr.2016.5871</pub-id>
+<pub-id pub-id-type="pmid">27779714</pub-id><pub-id pub-id-type="pmcid">PMC5355724</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0011"><mixed-citation publication-type="journal" id="mgg31137-cit-0011">
+<string-name name-style="western">
+<surname>Knowles</surname>, <given-names>M. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daniels</surname>, <given-names>L. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name> (<year>2013</year>). <article-title>Primary ciliary dyskinesia. recent advances in diagnostics, genetics, and characterization of clinical disease</article-title>. <source xml:lang="en">American Journal of Respiratory and Critical Care Medicine</source>, <volume>188</volume>(<issue>8</issue>), <fpage>913</fpage>–<lpage>922</lpage>. <pub-id pub-id-type="doi">10.1164/rccm.201301-0059CI</pub-id>
+<pub-id pub-id-type="pmid">23796196</pub-id><pub-id pub-id-type="pmcid">PMC3826280</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0012"><mixed-citation publication-type="journal" id="mgg31137-cit-0012">
+<string-name name-style="western">
+<surname>Kott</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Legendre</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Copin</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Papon</surname>, <given-names>J.‐F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dastot‐Le Moal</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Montantin</surname>, <given-names>G.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Amselem</surname>, <given-names>S.</given-names>
+</string-name> (<year>2013</year>). <article-title>Loss‐of‐function mutations in RSPH1 cause primary ciliary dyskinesia with central‐complex and radial‐spoke defects</article-title>. <source xml:lang="en">The American Journal of Human Genetics</source>, <volume>93</volume>(<issue>3</issue>), <fpage>561</fpage>–<lpage>570</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajhg.2013.07.013</pub-id>
+<pub-id pub-id-type="pmid">23993197</pub-id><pub-id pub-id-type="pmcid">PMC3769924</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0013"><mixed-citation publication-type="journal" id="mgg31137-cit-0013">
+<string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hazucha</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chawla</surname>, <given-names>K. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baker</surname>, <given-names>B. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>, <given-names>D. E.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Knowles</surname>, <given-names>M. R.</given-names>
+</string-name> (<year>2013</year>). <article-title>Standardizing nasal nitric oxide measurement as a test for primary ciliary dyskinesia</article-title>. <source xml:lang="en">Annals of the American Thoracic Society</source>, <volume>10</volume>(<issue>6</issue>), <fpage>574</fpage>–<lpage>581</lpage>. <pub-id pub-id-type="doi">10.1513/AnnalsATS.201305-110OC</pub-id>
+<pub-id pub-id-type="pmid">24024753</pub-id><pub-id pub-id-type="pmcid">PMC3960971</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0014"><mixed-citation publication-type="journal" id="mgg31137-cit-0014">
+<string-name name-style="western">
+<surname>Lin</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heuser</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carbajal‐González</surname>, <given-names>B. I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Song</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Nicastro</surname>, <given-names>D.</given-names>
+</string-name> (<year>2012</year>). <article-title>The structural heterogeneity of radial spokes in cilia and flagella is conserved</article-title>. <source xml:lang="en">Cytoskeleton</source>, <volume>69</volume>(<issue>2</issue>), <fpage>88</fpage>–<lpage>100</lpage>. <pub-id pub-id-type="doi">10.1002/cm.21000</pub-id>
+<pub-id pub-id-type="pmid">22170736</pub-id><pub-id pub-id-type="pmcid">PMC3307805</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0015"><mixed-citation publication-type="journal" id="mgg31137-cit-0015">
+<string-name name-style="western">
+<surname>Lin</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yin</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>, <given-names>M. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Song</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Nicastro</surname>, <given-names>D.</given-names>
+</string-name> (<year>2014</year>). <article-title>Cryo‐electron tomography reveals ciliary defects underlying human RSPH1 primary ciliary dyskinesia</article-title>. <source xml:lang="en">Nature Communications</source>, <volume>5</volume>, <fpage>5727</fpage>
+<pub-id pub-id-type="doi">10.1038/ncomms6727</pub-id>
+<pub-id pub-id-type="pmcid">PMC4267722</pub-id><pub-id pub-id-type="pmid">25473808</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0016"><mixed-citation publication-type="journal" id="mgg31137-cit-0016">
+<string-name name-style="western">
+<surname>Marshall</surname>, <given-names>C. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scherer</surname>, <given-names>S. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lau</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paton</surname>, <given-names>T. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stockley</surname>, <given-names>T.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Kim</surname>, <given-names>R. H.</given-names>
+</string-name> (<year>2015</year>). <article-title>Whole‐exome sequencing and targeted copy number analysis in primary ciliary dyskinesia</article-title>. <source xml:lang="en">G3: Genes, Genomes, Genetics</source>, <volume>5</volume>(<issue>8</issue>), <fpage>1775</fpage>–<lpage>1781</lpage>. <pub-id pub-id-type="doi">10.1534/g3.115.019851</pub-id>
+<pub-id pub-id-type="pmid">26139845</pub-id><pub-id pub-id-type="pmcid">PMC4528333</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0017"><mixed-citation publication-type="journal" id="mgg31137-cit-0017">
+<string-name name-style="western">
+<surname>Morimoto</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hijikata</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nykamp</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Inaba</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guo</surname>, <given-names>T. C.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Keicho</surname>, <given-names>N.</given-names>
+</string-name> (<year>2019</year>). <article-title>Recurring large deletion in DRC1 (CCDC164) identified as causing primary ciliary dyskinesia in two Asian patients</article-title>. <source xml:lang="en">Molecular Genetics &amp; Genomic Medicine</source>, <volume>7</volume>(<issue>8</issue>), <elocation-id>e838</elocation-id>
+<pub-id pub-id-type="doi">10.1002/mgg3.838</pub-id>
+<pub-id pub-id-type="pmid">31270959</pub-id><pub-id pub-id-type="pmcid">PMC6687623</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0018"><mixed-citation publication-type="journal" id="mgg31137-cit-0018">
+<string-name name-style="western">
+<surname>Oda</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yanagisawa</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kikkawa</surname>, <given-names>M.</given-names>
+</string-name> (<year>2015</year>). <article-title>Detailed structural and biochemical characterization of the nexin‐dynein regulatory complex</article-title>. <source xml:lang="en">Molecular Biology of the Cell</source>, <volume>26</volume>(<issue>2</issue>), <fpage>294</fpage>–<lpage>304</lpage>. <pub-id pub-id-type="doi">10.1091/mbc.E14-09-1367</pub-id>
+<pub-id pub-id-type="pmid">25411337</pub-id><pub-id pub-id-type="pmcid">PMC4294676</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0019"><mixed-citation publication-type="journal" id="mgg31137-cit-0019">
+<string-name name-style="western">
+<surname>Olcese</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patel</surname>, <given-names>M. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoemark</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kiviluoto</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Legendre</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>, <given-names>H. J.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Mitchison</surname>, <given-names>H. M.</given-names>
+</string-name> (<year>2017</year>). <article-title>X‐linked primary ciliary dyskinesia due to mutations in the cytoplasmic axonemal dynein assembly factor PIH1D3</article-title>. <source xml:lang="en">Nature Communications</source>, <volume>8</volume>, <fpage>14279</fpage>
+<pub-id pub-id-type="doi">10.1038/ncomms14279</pub-id>
+<pub-id pub-id-type="pmcid">PMC5309803</pub-id><pub-id pub-id-type="pmid">28176794</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0020"><mixed-citation publication-type="journal" id="mgg31137-cit-0020">
+<string-name name-style="western">
+<surname>Orimo</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kondo</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Takeyama</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abe</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miyoshi</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Honda</surname>, <given-names>N.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Tagaya</surname>, <given-names>E.</given-names>
+</string-name> (<year>2019</year>). <article-title>A Japanese case of primary ciliary dyskinesia with DNAH5 mutations</article-title>. <source xml:lang="en">Internal Medicine</source>, <volume>58</volume>(<issue>16</issue>), <fpage>2383</fpage>–<lpage>2386</lpage>. <pub-id pub-id-type="doi">10.2169/internalmedicine.1961-18</pub-id>
+<pub-id pub-id-type="pmid">31118369</pub-id><pub-id pub-id-type="pmcid">PMC6746640</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0021"><mixed-citation publication-type="journal" id="mgg31137-cit-0021">
+<string-name name-style="western">
+<surname>Paff</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loges</surname>, <given-names>N. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aprea</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bakey</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haarman</surname>, <given-names>E. G.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Micha</surname>, <given-names>D.</given-names>
+</string-name> (<year>2017</year>). <article-title>Mutations in PIH1D3 cause X‐linked primary ciliary dyskinesia with outer and inner dynein arm defects</article-title>. <source xml:lang="en">The American Journal of Human Genetics</source>, <volume>100</volume>(<issue>1</issue>), <fpage>160</fpage>–<lpage>168</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajhg.2016.11.019</pub-id>
+<pub-id pub-id-type="pmid">28041644</pub-id><pub-id pub-id-type="pmcid">PMC5223094</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0022"><mixed-citation publication-type="journal" id="mgg31137-cit-0022">
+<string-name name-style="western">
+<surname>Ruderfer</surname>, <given-names>D. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hamamsy</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lek</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karczewski</surname>, <given-names>K. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kavanagh</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Samocha</surname>, <given-names>K. E.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Purcell</surname>, <given-names>S. M.</given-names>
+</string-name> (<year>2016</year>). <article-title>Patterns of genic intolerance of rare copy number variation in 59,898 human exomes</article-title>. <source xml:lang="en">Nature Genetics</source>, <volume>48</volume>(<issue>10</issue>), <fpage>1107</fpage>–<lpage>1111</lpage>. <pub-id pub-id-type="doi">10.1038/ng.3638</pub-id>
+<pub-id pub-id-type="pmid">27533299</pub-id><pub-id pub-id-type="pmcid">PMC5042837</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0023"><mixed-citation publication-type="journal" id="mgg31137-cit-0023">
+<string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>A. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name> (<year>2017</year>). <article-title>Value of transmission electron microscopy for primary ciliary dyskinesia diagnosis in the era of molecular medicine: Genetic defects with normal and non‐diagnostic ciliary ultrastructure</article-title>. <source xml:lang="en">Ultrastructural Pathology</source>, <volume>41</volume>(<issue>6</issue>), <fpage>373</fpage>–<lpage>385</lpage>. <pub-id pub-id-type="doi">10.1080/01913123.2017.1362088</pub-id>
+<pub-id pub-id-type="pmid">28915070</pub-id><pub-id pub-id-type="pmcid">PMC6047068</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0024"><mixed-citation publication-type="journal" id="mgg31137-cit-0024">
+<string-name name-style="western">
+<surname>Sommer</surname>, <given-names>J. U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schäfer</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omran</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olbrich</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wallmeier</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blum</surname>, <given-names>A.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Stuck</surname>, <given-names>B. A.</given-names>
+</string-name> (<year>2011</year>). <article-title>ENT manifestations in patients with primary ciliary dyskinesia: Prevalence and significance of otorhinolaryngologic co‐morbidities</article-title>. <source xml:lang="en">European Archives of Oto‐Rhino‐Laryngology</source>, <volume>268</volume>(<issue>3</issue>), <fpage>383</fpage>–<lpage>388</lpage>. <pub-id pub-id-type="doi">10.1007/s00405-010-1341-9</pub-id>
+<pub-id pub-id-type="pmid">20652291</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0025"><mixed-citation publication-type="journal" id="mgg31137-cit-0025">
+<string-name name-style="western">
+<surname>Song</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shang</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fu</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lou</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grigorieff</surname>, <given-names>N.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Nicastro</surname>, <given-names>D.</given-names>
+</string-name> (<year>2018</year>). <article-title>Structure of the ciliary axoneme at nanometer resolution reconstructed by TYGRESS</article-title>. <source xml:lang="en">BioRxiv</source>, <fpage>363317</fpage>, <pub-id pub-id-type="doi">10.1101/363317</pub-id>
+</mixed-citation></ref><ref id="mgg31137-bib-0026"><mixed-citation publication-type="journal" id="mgg31137-cit-0026">
+<string-name name-style="western">
+<surname>Takeuchi</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kitano</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kiyotoshi</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ikegami</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ogawa</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ikejiri</surname>, <given-names>M.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Nakatani</surname>, <given-names>K.</given-names>
+</string-name> (<year>2018</year>). <article-title>A targeted next‐generation sequencing panel reveals novel mutations in Japanese patients with primary ciliary dyskinesia</article-title>. <source xml:lang="en">Auris, Nasus, Larynx</source>, <volume>45</volume>(<issue>3</issue>), <fpage>585</fpage>–<lpage>591</lpage>. <pub-id pub-id-type="doi">10.1016/j.anl.2017.09.007</pub-id>
+<pub-id pub-id-type="pmid">28939216</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0027"><mixed-citation publication-type="journal" id="mgg31137-cit-0027">
+<string-name name-style="western">
+<surname>Tanaka</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ogawa</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakatani</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fujisawa</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Usui</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Masuda</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Takeuchi</surname>, <given-names>K.</given-names>
+</string-name> (<year>2012</year>). <article-title>Primary ciliary dyskinesia in two siblings</article-title>. <source xml:lang="en">International Journal of Pediatric Otorhinolaryngology Extra</source>, <volume>7</volume>(<issue>2</issue>), <fpage>59</fpage>–<lpage>63</lpage>. <pub-id pub-id-type="doi">10.1016/j.pedex.2011.11.003</pub-id>
+</mixed-citation></ref><ref id="mgg31137-bib-0028"><mixed-citation publication-type="journal" id="mgg31137-cit-0028">
+<string-name name-style="western">
+<surname>Wirschell</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olbrich</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Werner</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tritschler</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bower</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sale</surname>, <given-names>W. S.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Omran</surname>, <given-names>H.</given-names>
+</string-name> (<year>2013</year>). <article-title>The nexin‐dynein regulatory complex subunit DRC1 is essential for motile cilia function in algae and humans</article-title>. <source xml:lang="en">Nature Genetics</source>, <volume>45</volume>(<issue>3</issue>), <fpage>262</fpage>
+<pub-id pub-id-type="doi">10.1038/ng.2533</pub-id>
+<pub-id pub-id-type="pmid">23354437</pub-id><pub-id pub-id-type="pmcid">PMC3818796</pub-id></mixed-citation></ref><ref id="mgg31137-bib-0029"><mixed-citation publication-type="book" id="mgg31137-cit-0029">
+<string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knowles</surname>, <given-names>M. R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name> (<year>2015</year>). <source xml:lang="en">Primary ciliary dyskinesia</source>. Retrieved from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://www.ncbi.nlm.nih.gov/books/NBK1122/">https://www.ncbi.nlm.nih.gov/books/NBK1122/</ext-link>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ccm.2016.04.008</pub-id><pub-id pub-id-type="pmcid">PMC4988337</pub-id><pub-id pub-id-type="pmid">27514592</pub-id></mixed-citation></ref></ref-list></back></article>

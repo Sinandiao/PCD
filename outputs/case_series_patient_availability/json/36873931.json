@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Pathogenic gene variants in CCDC39, CCDC40, RSPH1, RSPH9, HYDIN, and SPEF2 cause defects of sperm flagella composition and male infertility |\n| PMID                       | 36873931 |\n| DOI                        | 10.3389/fgene.2023.1117821 |\n| Publication year           | 2023 |\n| Country                    | Germany (Münster) |\n| Study design               | Observational study / Case series with molecular characterization |\n| Total study population     | 10 individuals |\n| PCD population             | 8 individuals (OP-series) |\n| Non-PCD/control population | 2 individuals (SP-series, MMAF only) + healthy controls mentioned but not detailed |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides a detailed Table 1 listing individual patient identifiers (e.g., OP-122, OP-1516 II1), specific genetic variants, clinical phenotypes (respiratory symptoms, situs status), diagnostic test results (nNO, semen analysis parameters), and links these to specific patients. Individual case descriptions in the text further support this linkage. |\n| Main limitation               | Some data points are marked as 'n.a' (not available) for certain patients (e.g., OP-122, OP-11 II2). Age at diagnosis is not explicitly reported for all, though age at semen analysis is. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 10                                      | Table 1, Text     |\n| Age                 | Partial      | Individual | 8                                       | Table 1 (Age at semen analysis) |\n| Sex                 | Yes          | Individual | 10                                      | Text (all male)   |\n| Birth history       | Partial      | Individual | 5                                       | Table 1 (RDS column) |\n| Clinical phenotypes | Yes          | Individual | 10                                      | Table 1, Text     |\n| Neonatal history    | Partial      | Individual | 5                                       | Table 1 (RDS column) |\n| Situs abnormalities | Yes          | Individual | 10                                      | Table 1 (Situs row) |\n| nNO                 | Partial      | Individual | 6                                       | Table 1 (nNO row) |\n| TEM                 | Partial      | Individual | 4                                       | Figures 3, 5, 7; Text |\n| HSVM                | Partial      | Individual | 10                                      | Supplementary Videos referenced in text/Table context |\n| IF                  | Yes          | Individual | 10                                      | Figures 2, 4, 6; Text |\n| Genetic variants    | Yes          | Individual | 10                                      | Table 1, Text     |\n| Final diagnosis     | Yes          | Individual | 10                                      | Text (PCD or MMAF) |\n| Symptom onset       | Unclear      | Not reported | 0                                     | Not explicitly reported per patient |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 10.\n2. Number of individually identifiable patients: 10.\n3. Number of patients with individual clinical phenotype information: 10.\n4. Number of patients with individual diagnostic information: 10.\n5. Number of patients with both individual clinical and diagnostic information: 10.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 10 (Clinical symptoms like chronic cough, sinusitis, otitis media are listed alongside diagnoses).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"We identified ten infertile male individuals...\" | Abstract | Confirms N=10. |\n| Linkage | \"In individual OP-11 II2, we diagnosed a homozygous transition... c.1675G>T\" | Results | Links specific variant to ID. |\n| Phenotype/Diagnosis | \"CCDC40-mutant individual OP-11 II2 presented with situs inversus totalis and bronchiectasis.\" | Results | Links clinical phenotype to ID. |\n| Diagnostic Data | \"Individual OP-1516 II1 reported neonatal respiratory distress syndrome (RDS)... nNO-production rates below the current cutoff value of 77 nL/min\" | Results | Links diagnostic result to ID. |\n| Table Data | Table 1 lists columns for OP-122, OP-11 II2, etc., with rows for Gene, Mutation, Age, Semen params, Symptoms, Situs, FEV1, nNO. | Table 1 | Provides structured patient-level data. |\n| Genetic Data | \"In OP-3257 II1... insertion c.680dup... In OP-3957 II1... donor splice-site variant c.501+2dup\" | Results | Specific variants linked to IDs. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Figures S1-S4, Tables S1-S2, Videos S2-S9).\n- **Content included in Markdown:** No, only references to them are present.\n- **Potential additional patient data:** Likely contains raw sequencing data, primer sequences, antibody details, and video files showing motility patterns which could provide more granular functional data.\n- **Requires further review:** No, the main text and Table 1 are sufficient for A1 classification. Supplementary materials would enhance depth but are not strictly necessary for basic patient-level extraction.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides high-quality, linked patient-level data including demographics, comprehensive clinical phenotypes, genetic variants, and multiple diagnostic modalities (nNO, IF, TEM, Semen Analysis) for 10 distinct individuals.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Pathogenic gene variants in CCDC39, CCDC40, RSPH1, RSPH9, HYDIN, and SPEF2 cause defects of sperm flagella composition and male infertility",
+    "doi": "10.3389/fgene.2023.1117821",
+    "pmid": "36873931",
+    "publication_year": 2023,
+    "country": "Germany",
+    "study_design": "Observational study / Case series",
+    "study_population": {
+      "total_population": 10,
+      "pcd_population": 8,
+      "non_pcd_population": 2,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article contains explicit patient identifiers (OP-xxx, SP-xx) and links them to individual clinical phenotypes, genetic variants, and diagnostic test results (nNO, semen analysis, IF, TEM) in Table 1 and the text.",
+      "main_limitation": "Some clinical data points are missing ('n.a') for specific patients, particularly regarding age at diagnosis and some diagnostic tests for earlier cases.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 10,
+      "patients_with_individual_phenotypes": 10,
+      "patients_with_individual_diagnostic_data": 10,
+      "patients_with_linked_clinical_and_diagnostic_data": 10,
+      "patients_with_pre_diagnostic_information": 10
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 10
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 10
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 10
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 6
+      },
+      "TEM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "HSVM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 10
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 10
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 10
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 10
+      },
+      "temporal_information": {
+        "availability": "Unclear",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 lists chronic symptoms (cough, sinusitis, otitis) and neonatal history (RDS) for each patient alongside their final genetic/diagnostic confirmation.",
+      "limitations": "Exact age at symptom onset is not provided, only presence/absence of symptoms."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "We identified ten infertile male individuals...",
+        "section_or_table": "Abstract",
+        "interpretation": "Establishes the cohort size."
+      },
+      {
+        "judgment": "Linkage of genetics and phenotype",
+        "original_text": "In individual OP-11 II2, we diagnosed a homozygous transition leading to a premature termination of translation: c.1675G>T... CCDC40-mutant individual OP-11 II2 presented with situs inversus totalis and bronchiectasis.",
+        "section_or_table": "Results",
+        "interpretation": "Explicitly links a specific patient ID to a genetic variant and clinical phenotype."
+      },
+      {
+        "judgment": "Structured patient data",
+        "original_text": "TABLE 1 Clinical characteristics of study participants... | OP-122 | OP-11 II2 | OP-1516 II1 ... | Mutated gene | CCDC39 | CCDC40 | CCDC40 ... | Situs | abdominalis/ambiguus | inversus totalis | solitus ... | nNO (nL/min) | n.a | n.a | 30 ...",
+        "section_or_table": "Table 1",
+        "interpretation": "Provides a matrix of individual patient data across multiple domains."
+      },
+      {
+        "judgment": "Diagnostic testing linkage",
+        "original_text": "Individual OP-1516 II1 reported neonatal respiratory distress syndrome (RDS) and was diagnosed with nNO-production rates below the current cutoff value of 77 nL/min... Semen analyses in OP-1516 II1 revealed asthenozoospermia...",
+        "section_or_table": "Results",
+        "interpretation": "Links specific diagnostic test results to a patient ID."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality, fully linked patient-level data suitable for constructing a PCD clinical screening dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "36873931",
+    "model": "qwen3.8-flash",
+    "content_sha256": "edeefafdb328bc37135d33180f1e11b2182e731bc8547dd09831fee6d1084c0a",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:54:06.235049+00:00"
+  }
+}

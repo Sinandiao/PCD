@@ -1,0 +1,152 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | The expanding phenotype of OFD1‐related disorders: Hemizygous loss‐of‐function variants in three patients with primary ciliary dyskinesia |\n| PMID                       | 31373179 |\n| DOI                        | 10.1002/mgg3.911 |\n| Publication year           | 2019 |\n| Country                    | Not explicitly reported (Authors affiliated with UNC, University of Washington, Yale; likely USA) |\n| Study design               | Case series / Clinical report |\n| Total study population     | 3 |\n| PCD population             | 3 |\n| Non-PCD/control population | 0 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article presents three distinct male patients with Primary Ciliary Dyskinesia (PCD) caused by hemizygous OFD1 variants. For each patient, individual demographic data, detailed clinical phenotypes (respiratory, neonatal, dysmorphic), diagnostic test results (nNO, TEM, CT, Spirometry), and specific genetic variants are provided. Table 2 explicitly links these findings to 'Case 1', 'Case 2', and 'Case 3'. This allows for the extraction of complete, linked patient-level records suitable for a screening dataset. |\n| Main limitation               | None significant for patient-level extraction. Some temporal details (e.g., exact age at first symptom onset vs. diagnosis) are narrative rather than tabulated but are extractable from text. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 3                                       | Case Reports section, Table 2 |\n| Age                 | Yes          | Individual | 3                                       | Case Reports section, Table 2 |\n| Sex                 | Yes          | Individual | 3                                       | Case Reports section, Table 2 |\n| Birth history       | Partial      | Individual | 2                                       | Case 1 (neonatal hypotonia/apnea), Case 2 (full-term, neonatal distress). Case 3 not detailed. |\n| Clinical phenotypes | Yes          | Individual | 3                                       | Case Reports section, Table 2 |\n| Neonatal history    | Partial      | Individual | 2                                       | Case 1, Case 2 |\n| Situs abnormalities | Yes          | Individual | 3                                       | Case Reports section, Table 2 |\n| nNO                 | Partial      | Individual | 2                                       | Case 1 (43, 52 nl/min), Case 3 (54.5 nl/min). Case 2 unable to cooperate. |\n| TEM                 | Partial      | Individual | 2                                       | Case 1 (normal ultrastructure), Case 3 (normal ultrastructure). Case 2 not performed. |\n| HSVM                | No           | Not reported | 0                                       | Case 2 explicitly states no HSVM. Cases 1 & 3 do not mention HSVM results in text/tables. |\n| IF                  | No           | Not reported | 0                                       | Not mentioned. |\n| Genetic variants    | Yes          | Individual | 3                                       | Case Reports section, Figure 1, Table 2 |\n| Final diagnosis     | Yes          | Individual | 3                                       | Abstract, Introduction, Case Reports |\n| Symptom onset       | Partial      | Individual | 2                                       | Case 1 (apnea at 3 weeks), Case 2 (neonatal distress). Case 3 history is general ('recurrent'). |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 3\n2. **Number of individually identifiable patients:** 3\n3. **Number of patients with individual clinical phenotype information:** 3\n4. **Number of patients with individual diagnostic information:** 3 (All have genetic confirmation; 2 have functional diagnostics like nNO/TEM)\n5. **Number of patients with both individual clinical and diagnostic information:** 3\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 3 (Detailed histories of respiratory infections, situs status, and neonatal events are provided for all).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"We describe three male patients with PCD...\" | Abstract | Confirms N=3 individuals. |\n| Case 1 Phenotype | \"A 33‐year‐old man has a history of recurrent sinus infections and recurrent pneumonia... CT imaging... demonstrated bronchiectasis... nNO had been measured at 43 and 52 nl/min.\" | Case 1 | Links demographics, respiratory symptoms, imaging, and functional test to Case 1. |\n| Case 1 Genetics | \"clinical exome sequencing identified a de novo hemizygous pathogenic OFD1... variant: c.2789_2793delTAAAA\" | Case 1 | Links specific genetic variant to Case 1. |\n| Case 2 Phenotype | \"A 16‐year‐old male patient has a history of... neonatal respiratory distress... recurrent ear infections... recurrent sinusitis... recurrent pneumonia... At age 15 years, chest CT showed no evidence of bronchiectasis.\" | Case 2 | Links demographics, neonatal history, and respiratory symptoms to Case 2. |\n| Case 2 Diagnostics | \"He is unable to cooperate with spirometry or measurement of nNO... He has not had electron microscopy assessment... or HSVM.\" | Case 2 | Explicitly notes absence of certain diagnostic tests for this patient. |\n| Case 2 Genetics | \"identified only a de novo pathogenic variant, c.2862dupT (p.Glu995*), in OFD1.\" | Case 2 | Links specific genetic variant to Case 2. |\n| Case 3 Phenotype | \"A 32‐year‐old man... recurrent sinus infections... recurrent pneumonia, and situs inversus totalis. CT imaging... demonstrated bronchiectasis... nNO level was 54.5 nl/min.\" | Case 3 | Links demographics, situs abnormality, respiratory symptoms, and nNO to Case 3. |\n| Case 3 Genetics | \"A hemizygous pathogenic OFD1 variant, c.2868delT (p.Pro957Leufs*2), was identified\" | Case 3 | Links specific genetic variant to Case 3. |\n| Linkage Confirmation | Table 2 columns labeled \"Case 1\", \"Case 2\", \"Case 3\" contain rows for Gender, Variant, Laterality defects, Oto-sino-pulmonary disease, Nasal nitric oxide, etc. | Table 2 | Provides a structured matrix linking all key features to specific case IDs. |\n\n### Section 6. Supplementary materials\n\n- **Supplementary materials mentioned:** No explicit supplementary files (e.g., S1, S2) are referenced in the text body as containing additional patient data. Figure 1 contains electropherograms and TEM images.\n- **Content included in Markdown:** The Markdown includes the full text of the case reports and Tables 1 and 2. It references Figure 1 but does not include the image file itself, though the caption describes the content (electropherograms and TEM).\n- **Additional patient-level information available:** Unlikely. The core data is in the main text and tables.\n- **Classification revision needed:** No.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides comprehensive, individually attributed clinical, demographic, diagnostic, and genetic data for three patients. The use of clear case labels (Case 1, 2, 3) and a summary table (Table 2) ensures high reliability in linking phenotypes to genotypes and diagnostic outcomes. This makes it an ideal source for constructing patient-level records for a PCD screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "The expanding phenotype of OFD1‐related disorders: Hemizygous loss‐of‐function variants in three patients with primary ciliary dyskinesia",
+    "doi": "10.1002/mgg3.911",
+    "pmid": "31373179",
+    "publication_year": 2019,
+    "country": null,
+    "study_design": "Case series",
+    "study_population": {
+      "total_population": 3,
+      "pcd_population": 3,
+      "non_pcd_population": 0,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Three individual patients are described with distinct identifiers (Case 1, 2, 3). Each patient has linked demographic, clinical phenotype, diagnostic test results (nNO, TEM, CT), and genetic variant data. Table 2 explicitly maps these features to each case, allowing for reliable patient-level extraction.",
+      "main_limitation": "None significant for patient-level extraction.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 3,
+      "patients_with_individual_phenotypes": 3,
+      "patients_with_individual_diagnostic_data": 3,
+      "patients_with_linked_clinical_and_diagnostic_data": 3,
+      "patients_with_pre_diagnostic_information": 3
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "TEM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Detailed histories of recurrent infections, neonatal events, and symptom progression are provided for each case before the final genetic/diagnostic conclusion.",
+      "limitations": "Exact dates of first medical consultation are not always specified, but ages at symptom onset are often given."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "We describe three male patients with PCD who were found to have hemizygous pathogenic variants in OFD1",
+        "section_or_table": "Abstract",
+        "interpretation": "Confirms the existence of three distinct patients."
+      },
+      {
+        "judgment": "Case 1 Data Linkage",
+        "original_text": "A 33‐year‐old man has a history of recurrent sinus infections... nNO had been measured at 43 and 52 nl/min... clinical exome sequencing identified a de novo hemizygous pathogenic OFD1... variant: c.2789_2793delTAAAA",
+        "section_or_table": "Case 1",
+        "interpretation": "Links age, symptoms, nNO, and genetics to Case 1."
+      },
+      {
+        "judgment": "Case 2 Data Linkage",
+        "original_text": "A 16‐year‐old male patient has a history of... neonatal respiratory distress... identified only a de novo pathogenic variant, c.2862dupT (p.Glu995*), in OFD1.",
+        "section_or_table": "Case 2",
+        "interpretation": "Links age, neonatal history, and genetics to Case 2."
+      },
+      {
+        "judgment": "Case 3 Data Linkage",
+        "original_text": "A 32‐year‐old man... situs inversus totalis... nNO level was 54.5 nl/min... A hemizygous pathogenic OFD1 variant, c.2868delT (p.Pro957Leufs*2), was identified",
+        "section_or_table": "Case 3",
+        "interpretation": "Links age, situs, nNO, and genetics to Case 3."
+      },
+      {
+        "judgment": "Structured Linkage",
+        "original_text": "Table 2 Clinical features of current cases... Columns: Case 1, Case 2, Case 3",
+        "section_or_table": "Table 2",
+        "interpretation": "Provides a tabular summary confirming that all listed features belong to the respective numbered cases."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains fully linked, patient-level clinical, diagnostic, and genetic data for three individuals, making it highly suitable for direct extraction into a patient-level database."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "31373179",
+    "model": "qwen3.8-flash",
+    "content_sha256": "52483b9ca89af9e98b98ce4a5fd17acb388ddad643e75588b7201891296dc000",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:40.172790+00:00"
+  }
+}

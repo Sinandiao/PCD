@@ -1,0 +1,102 @@
+Metadata batches 1/60; unmatched 0
+Metadata batches 2/60; unmatched 0
+Metadata batches 3/60; unmatched 0
+Metadata batches 4/60; unmatched 0
+Metadata batches 5/60; unmatched 0
+Metadata batches 6/60; unmatched 0
+Metadata batches 7/60; unmatched 0
+Metadata batches 8/60; unmatched 0
+Metadata batches 9/60; unmatched 0
+Metadata batches 10/60; unmatched 0
+Metadata batches 11/60; unmatched 0
+Metadata batches 12/60; unmatched 0
+Metadata batches 13/60; unmatched 0
+Metadata batches 14/60; unmatched 0
+Metadata batches 15/60; unmatched 0
+Metadata batches 16/60; unmatched 0
+Metadata batches 17/60; unmatched 0
+Metadata batches 18/60; unmatched 0
+Metadata batches 19/60; unmatched 0
+Metadata batches 20/60; unmatched 0
+Metadata batches 21/60; unmatched 0
+Metadata batches 22/60; unmatched 0
+Metadata batches 23/60; unmatched 0
+Metadata batches 24/60; unmatched 0
+Metadata batches 25/60; unmatched 0
+Metadata batches 26/60; unmatched 0
+Metadata batches 27/60; unmatched 0
+Metadata batches 28/60; unmatched 0
+Metadata batches 29/60; unmatched 0
+Metadata batches 30/60; unmatched 0
+Metadata batches 31/60; unmatched 0
+Metadata batches 32/60; unmatched 0
+Metadata batches 33/60; unmatched 0
+Metadata batches 34/60; unmatched 0
+Metadata batches 35/60; unmatched 0
+Metadata batches 36/60; unmatched 0
+Metadata batches 37/60; unmatched 0
+Metadata batches 38/60; unmatched 1
+Metadata batches 39/60; unmatched 2
+Metadata batches 40/60; unmatched 2
+Metadata batches 41/60; unmatched 2
+Metadata batches 42/60; unmatched 2
+Metadata batches 43/60; unmatched 2
+Metadata batches 44/60; unmatched 2
+Metadata batches 45/60; unmatched 3
+Metadata batches 46/60; unmatched 4
+Metadata batches 47/60; unmatched 7
+Metadata batches 48/60; unmatched 8
+Metadata batches 49/60; unmatched 10
+Metadata batches 50/60; unmatched 13
+Metadata batches 51/60; unmatched 13
+Metadata batches 52/60; unmatched 13
+Metadata batches 53/60; unmatched 13
+Metadata batches 54/60; unmatched 13
+Metadata batches 55/60; unmatched 13
+Metadata batches 56/60; unmatched 13
+Metadata batches 57/60; unmatched 13
+Metadata batches 58/60; unmatched 13
+Metadata batches 59/60; unmatched 13
+Metadata batches 60/60; unmatched 13
+Unmatched: 36712068,37546962,39229081,39605510,40321264,40475651,40631331,40766356,41279745,41332697,41646686,41727625,41757021
+Classification pending 2902
+Classified 100/2902
+Classified 200/2902
+Classified 300/2902
+Classified 400/2902
+Classified 500/2902
+Classified 600/2902
+Classified 700/2902
+Classified 800/2902
+Classification pending 2026
+Classified 100/2026
+Classified 200/2026
+Classified 300/2026
+ERROR: Classification failed for PMID 21514598: Invalid labels
+Classified 400/2026
+Classified 500/2026
+Classified 600/2026
+Classified 700/2026
+Classified 800/2026
+Classified 900/2026
+Classified 1000/2026
+ERROR: Classification failed for PMID 35120987: Invalid labels
+Classified 1100/2026
+Classified 1200/2026
+Classified 1300/2026
+Classified 1400/2026
+Classified 1500/2026
+Classified 1600/2026
+Classified 1700/2026
+Classified 1800/2026
+Classified 1900/2026
+Classified 2000/2026
+Classified 2026/2026
+2 records failed; rerun to retry
+Classification pending 2
+ERROR: Classification failed for PMID 35120987: Invalid labels: ['clinical_trial', 'other']
+ERROR: Classification failed for PMID 21514598: Invalid labels: ['case-control study', 'validation study']
+2 records failed; rerun to retry
+Classification pending 15
+Classified 15/15
+Done

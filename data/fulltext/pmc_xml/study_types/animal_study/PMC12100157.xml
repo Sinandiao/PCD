@@ -1,0 +1,605 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article xml:lang="en" article-type="brief-report" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">MicroPubl Biol</journal-id><journal-id journal-id-type="iso-abbrev">MicroPubl Biol</journal-id><journal-id journal-id-type="pmc-domain-id">3859</journal-id><journal-id journal-id-type="pmc-domain">micropubbio</journal-id><journal-id journal-id-type="nlm-id">101759238</journal-id><journal-title-group><journal-title>microPublication Biology</journal-title></journal-title-group><issn pub-type="epub">2578-9430</issn><publisher><publisher-name>California Institute of Technology</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12100157</article-id><article-id pub-id-type="pmcid-ver">PMC12100157.1</article-id><article-id pub-id-type="pmcaid">12100157</article-id><article-id pub-id-type="pmcaiid">12100157</article-id><article-id pub-id-type="pmid">40415903</article-id><article-id pub-id-type="doi">10.17912/micropub.biology.001596</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>New Finding</subject></subj-group><subj-group subj-group-type="subject"><subject>Gene Model</subject></subj-group><subj-group subj-group-type="species"><subject>Xenopus</subject></subj-group></article-categories><title-group><article-title>
+Genomic Complexity of
+<italic toggle="yes">ccdc40</italic>
+in
+<italic toggle="yes">Xenopus</italic>
+: Implications for CRISPR Targeting and Disease Modeling
+</article-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Nakayama</surname><given-names initials="T">Takuya</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/onceptualization">Conceptualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Formal analysis" vocab-term-identifier="https://credit.niso.org/contributor-roles/formal-analysis">Formal analysis</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing - original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft">Writing - original draft</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing - review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/Writing-review-editing">Writing - review &amp; editing</role><xref rid="aff1" ref-type="aff">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Kulkarni</surname><given-names initials="S">Saurabh</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/onceptualization">Conceptualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision">Supervision</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing - review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/Writing-review-editing">Writing - review &amp; editing</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Funding acquisition" vocab-term-identifier="https://credit.niso.org/contributor-roles/funding-acquisition">Funding acquisition</role><xref rid="aff2" ref-type="aff">2</xref><xref rid="aff1" ref-type="aff">1</xref><xref rid="cor1" ref-type="corresp">§</xref></contrib><aff id="aff1">
+<label>1</label>
+Department of Biology, University of Virginia, Charlottesville, Virginia, United States
+</aff><aff id="aff2">
+<label>2</label>
+Department of Cell Biology, University of Virginia, Charlottesville, Virginia, United States
+</aff></contrib-group><contrib-group><contrib contrib-type="reviewer"><anonymous/></contrib></contrib-group><author-notes><corresp id="cor1">
+<label>§</label>
+Correspondence to: Saurabh Kulkarni (
+<email>sk4xq@virginia.edu</email>
+)
+</corresp><fn fn-type="COI-statement"><p>The authors declare that there are no conflicts of interest present.</p></fn></author-notes><pub-date date-type="pub" publication-format="electronic"><day>9</day><month>5</month><year>2025</year></pub-date><pub-date date-type="collection" publication-format="electronic"><year>2025</year></pub-date><volume>2025</volume><issue-id pub-id-type="pmc-issue-id">479498</issue-id><elocation-id>10.17912/micropub.biology.001596</elocation-id><history><date date-type="received"><day>9</day><month>4</month><year>2025</year></date><date date-type="rev-recd"><day>25</day><month>4</month><year>2025</year></date><date date-type="accepted"><day>3</day><month>5</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>09</day><month>05</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>23</day><month>05</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-05-26 12:26:06.930"><day>26</day><month>05</month><year>2025</year></date></event></pub-history><permissions><copyright-statement>Copyright: © 2025 by the authors</copyright-statement><copyright-year>2025</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="25789430-2025-micropub.biology.001596.pdf"/><abstract><p>
+Mutations in
+<italic toggle="yes">CCDC40</italic>
+cause primary ciliary dyskinesia in humans. To evaluate the pathogenicity of variants in
+<italic toggle="yes">CCDC40</italic>
+, we examined the genomic structure of this gene in
+<italic toggle="yes">Xenopus tropicalis</italic>
+, a diploid frog suitable as a model for genetic studies. We identified inconsistencies in the current
+<italic toggle="yes">ccdc40</italic>
+gene model and discovered two distinct
+<italic toggle="yes">ccdc40</italic>
+genes near the previously annotated locus. Surprisingly,
+<italic toggle="yes">Xenopus</italic>
+<italic toggle="yes">laevis</italic>
+, an allotetraploid species that typically has two homoeologs, contains only one homoeolog (
+<italic toggle="yes">ccdc40.S</italic>
+), making it a more suitable genetic model for studying
+<italic toggle="yes">ccdc40</italic>
+function and potentially expediting the functional characterization of CCDC40 variants linked to primary ciliary dyskinesia.
+</p></abstract><funding-group><funding-statement>NIH/NIGMS R35GM146856 supported this work to SK.</funding-statement></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><fig position="anchor" id="f1" orientation="portrait"><label>
+Figure 1.
+<bold>
+The genomic region of
+<italic toggle="yes">Xenopus tropicalis ccdc40</italic>
+genes
+</bold>
+</label><caption><p>
+(A) A schematic representation of the
+<italic toggle="yes">X. tropicalis </italic>
+v.10.0 genome region on chromosome 10 (derived from Xenbase with their permission), spanning from 32,701,399 to 32,903,294, illustrates three gene models (each indicated by a square in blue, magenta, or gray) that contain published CRISPR target sequences for
+<italic toggle="yes">ccdc40</italic>
+. Note that all three genes are located on the minus strand. (B) A schematic comparison of
+<italic toggle="yes">ccdc40 </italic>
+gene models (derived from Xenbase with their permission) among
+<italic toggle="yes">X. tropicalis</italic>
+LOC101731483 (24,053 bp; Chr10:32744235..32768287 [- strand]) (top),
+<italic toggle="yes"> X. tropicalis</italic>
+LOC108648942 (24,872 bp; Chr10:32780961..32805832 [- strand]) (middle), and
+<italic toggle="yes">X. laevis</italic>
+<italic toggle="yes">ccdc40.S</italic>
+(33,142 bp; Chr9_10S:21823636..21856777 [- strand]) (bottom). The orientation of genes is shown in the direction from 5' (left) to 3' (right) for convenience and is drawn to scale. (C) A schematic representation of the cDNAs for each gene within the squares shown in (A) is presented and drawn to scale. Thick black lines indicate the full length of predicted cDNAs, while ORFs are depicted in colored boxes that match the square colors in (A) to demonstrate the relationship between cDNAs and genes. The predicted cDNA (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_031894196.1">XM_031894196.1</ext-link>) of the "former"
+<italic toggle="yes">ccdc40</italic>
+gene lacks the 3'-UTR. Beneath each cDNA, schematic representations of positions and amplicon sizes for each primer set are shown: Pr1, 3, 5 for <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_031894196.1">XM_031894196.1</ext-link>, and Pr2, 4, 6 for <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_031894493.1">XM_031894493.1</ext-link> and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_031894494.1">XM_031894494.1</ext-link>. (D) The representative gel image depicts the RT-PCR results. (E) A schematic comparison of the protein sequence of <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="XP_031750353.1">XP_031750353.1</ext-link> (top), the protein sequence reconstructed from seven ESTs (middle), and the protein sequence of <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="XP_031750354.1">XP_031750354.1</ext-link> (bottom). Protein sequences reconstructed from different ESTs are distinguished by different colors. The gray (from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="CX941984">CX941984</ext-link>) and purple (from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="CX327554">CX327554</ext-link>) regions contain amino acids 81 and 957, respectively, showing single amino acid change. Other protein regions are identical among the three sequences. The figures are drawn to scale. (F) The left panel displays the alignment of exon 3 from LOC101731483 and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="CX941984">CX941984</ext-link>, while the right panel shows the alignment of exon 19 from LOC108648942 and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="CX327554">CX327554</ext-link>. Yellow-highlighted portions indicate SNP locations. Only aligned sequences are shown for ESTs. The color code matches (E).
+</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="25789430-2025-micropub.biology.001596.jpg"/></fig><sec><title>Description</title><p>
+CCDC40 is a coiled-coil domain-containing protein 40 that is essential for establishing the left-right axis and proper motile cilia function in the airway. Consistently, loss-of-function mutations in
+<italic toggle="yes">CCDC40</italic>
+have been shown to cause defects in motile cilia function in humans, mice, zebrafish, and
+<italic toggle="yes">Xenopus tropicalis</italic>
+(Becker-Heck et al., 2011; Bhattacharya et al., 2015), leading to primary ciliary dyskinesia (PCD) in humans (DOID:9562; MIM:244400).
+</p><p>
+The emergence of gene-editing technologies, particularly Clustered Regularly Interspaced Short Palindromic Repeats/CRISPR-associated protein 9 (CRISPR/Cas9), has revolutionized genome manipulation methods. CRISPR/Cas9 has been established in both
+<italic toggle="yes">Xenopus tropicalis</italic>
+(Blitz et al., 2013; Nakayama et al., 2013) and
+<italic toggle="yes">Xenopus laevis</italic>
+(Wang et al., 2015), demonstrating their suitability as models for developmental genetics alongside classical embryology research. Due to its simpler diploid genome (Hellsten et al., 2010),
+<italic toggle="yes">X. tropicalis</italic>
+holds promise for modeling human genetic diseases (Hwang et al., 2019; Willsey et al., 2024), especially ciliopathies (Rao &amp; Kulkarni, 2021), in contrast to the allotetraploid genome of
+<italic toggle="yes">X. laevis</italic>
+(Session et al., 2016).
+</p><p>
+During our research to investigate the pathogenicity of variants of unknown significance (VUS) in the
+<italic toggle="yes">ccdc40</italic>
+gene (GeneID:100486955) affecting motile cilia function in
+<italic toggle="yes">X. tropicalis</italic>
+, we used CRISPR targeting and encountered significant challenges. Specifically, identifying a unique CRISPR/Cas9 target site without potential off-target effects was difficult (see (Blitz &amp; Nakayama, 2022) for the strategy). Upon examination, we found that the previously published CRISPR/Cas9 target sequence, including its PAM site (Bhattacharya et al., 2015), appeared four times throughout the genome, raising concerns about off-target activity. Further complicating our analysis, the forward and reverse primers previously used for genotyping, designed to amplify an approximately 200 bp region containing the CRISPR/Cas9 target site, also matched four distinct genomic locations. Additional investigation using Xenbase (Fisher et al., 2023) confirmed these four genomic matches: two within the
+<italic toggle="yes">ccdc40</italic>
+gene itself (referred to as the "former"
+<italic toggle="yes">ccdc40</italic>
+, detailed further below), one in the gene LOC101731483 (GeneID:101731483), and one in LOC108648942 (GeneID:108648942) (
+<xref rid="f1" ref-type="fig">Figure 1A</xref>
+). This suggests that the published genotyping results (Bhattacharya et al., 2015) must be mixed with data from four different genomic regions.
+</p><p>
+In
+<italic toggle="yes">X. laevis</italic>
+, despite its allotetraploid genome, the
+<italic toggle="yes">ccdc40</italic>
+gene exists as a singleton found only in the S genome (
+<italic toggle="yes">ccdc40.S</italic>
+[GeneID:108702701], <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_018238324.2">XM_018238324.2</ext-link>; Xenbase, X. laevis 10.0). The predicted structure of
+<italic toggle="yes">ccdc40.S</italic>
+comprises 19 exons (
+<xref rid="f1" ref-type="fig">Figure 1B</xref>
+). The genes of
+<italic toggle="yes">X. tropicalis</italic>
+LOC108648942 and LOC101731483 also contain 19 exons (
+<xref rid="f1" ref-type="fig">Figure 1B</xref>
+), while the "former"
+<italic toggle="yes">ccdc40</italic>
+gene has 22 exons. Notably, this "former"
+<italic toggle="yes">ccdc40</italic>
+gene features six exons that are repeated. For example, especially "100% identity" between exon 2 and exon 16, exon 6 and exon 20, and exon 7 and exon 21 was observed. Moreover, the previously published CRISPR target site (Bhattacharya et al., 2015) appears twice within this gene—in exon 4 and exon 18—exhibiting 96.81% identity. Consequently, exons from 16 to 21 appear to be duplicated versions of exons 2 to 7, showing 96.81% to 100% identity between corresponding exons.
+</p><p>
+We decided to perform RT-PCR analysis to evaluate gene expression further and detect transcripts from these genes. Due to the high similarity between LOC108648942 and LOC101731483 (99.75% identity based on their predicted cDNAs, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_031894494.1">XM_031894494.1</ext-link> and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_031894493.1">XM_031894493.1</ext-link> from NCBI, (Sayers et al., 2024)), distinguishing between their transcripts by RT-PCR proved challenging. However, it was possible to design primers specific to the "former"
+<italic toggle="yes">ccdc40</italic>
+(predicted) mRNA sequence (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_031894196.1">XM_031894196.1</ext-link>), which is 98.92 and 98.96% identical to <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_031894494.1">XM_031894494.1</ext-link> and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_031894493.1">XM_031894493.1</ext-link>, respectively. We selected three similar regions from the 5' to 3' ends of each predicted mRNA for amplification (
+<xref rid="f1" ref-type="fig">Figure 1C</xref>
+). Our RT-PCR results (
+<xref rid="f1" ref-type="fig">Figure 1D</xref>
+) indicate that transcripts from the primer regions matching LOC108648942 and LOC101731483 were detectable, while transcripts from the "former"
+<italic toggle="yes">ccdc40</italic>
+gene were not detectable at developmental stage 28, a critical period when multiciliated cells (MCCs) containing motile cilia mature (Kulkarni et al., 2021; Kulkarni et al., 2018).
+</p><p>
+To further confirm the expression of LOC108648942 and LOC101731483, we performed a BLAST search in the NCBI database for Expressed Sequence Tags (ESTs) matching their predicted cDNAs. We identified multiple ESTs (e.g., <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="CX941984">CX941984</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="AL632867">AL632867</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="CN086103">CN086103</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="CX937961">CX937961</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="DT449052">DT449052</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="CX327554">CX327554</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="EL834361">EL834361</ext-link>) and successfully reconstructed a complete potential mRNA sequence corresponding to LOC108648942 and LOC101731483 from 5' to 3'. Although we also could identify some ESTs that overlapped with all three predicted cDNAs due to high similarity, we could not reconstruct a complete mRNA sequence corresponding to the "former"
+<italic toggle="yes">ccdc40</italic>
+(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_031894196.1">XM_031894196.1</ext-link>). The ESTs we identified were derived from various tissues, including tadpole brains and spinal cords, adult spleen and testes, and whole embryos, suggesting widespread expression of LOC108648942 and LOC101731483.
+</p><p>
+The reconstructed mRNA encodes 1,012 amino acids, which is the same length as LOC108648942 and LOC101731483, corresponding to <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="XP_031750354.1">XP_031750354.1</ext-link> and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="XP_031750353.1">XP_031750353.1</ext-link>, with an amino acid identity of 99.90% (
+<xref rid="f1" ref-type="fig">Figure 1E</xref>
+). In contrast, the "former"
+<italic toggle="yes">ccdc40</italic>
+(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="XP_031750056.1">XP_031750056.1</ext-link>) encodes 1,078 amino acids, displaying a slightly lower identity of 98.96% compared to the reconstructed sequence. When compared to Ccdc40.S from
+<italic toggle="yes">X. laevis</italic>
+(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="XP_018093813.1">XP_018093813.1</ext-link>, 1,045 amino acids), LOC108648942 and LOC101731483 exhibit approximately 85% identity, while the "former"
+<italic toggle="yes">ccdc40</italic>
+shows around 82% identity. Considering gene structures, mRNA expression data, and protein sequence similarities, we suggest that the "former"
+<italic toggle="yes">ccdc40</italic>
+gene is likely not functional. Instead, we propose that LOC108648942 and LOC101731483 represent the authentic
+<italic toggle="yes">ccdc40</italic>
+genes in the
+<italic toggle="yes">X. tropicalis</italic>
+genome, although further evidence is needed to confirm this conclusively.
+</p><p>
+When comparing LOC108648942 and LOC101731483 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_031894494.1">XM_031894494.1</ext-link>/<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_031894493.1">XM_031894493.1</ext-link>), several single-nucleotide polymorphisms (SNPs) were identified in the protein-coding regions and untranslated regions (UTRs). Some SNPs resulted in silent mutations, while others caused missense mutations. We focused on missense mutations to clearly distinguish the two genes. LOC108648942/<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="XP_031750354.1">XP_031750354.1</ext-link> encodes the amino acids L81 and A957, whereas LOC101731483/<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="XP_031750353.1">XP_031750353.1</ext-link> encodes P81 and V957 at the corresponding positions (
+<xref rid="f1" ref-type="fig">Figure 1E</xref>
+). EST analysis further supported transcription from both genes; one EST (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="CX941984">CX941984</ext-link>) contained a SNP corresponding to LOC101731483 in exon 3 encoding P81, and another EST (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="CX327554">CX327554</ext-link>) corresponded to LOC108648942 in exon 19 encoding A957 (
+<xref rid="f1" ref-type="fig">Figure 1E,</xref>
+F). Given these observations and their closer similarity to
+<italic toggle="yes">X. laevis</italic>
+Ccdc40.S (that contains L81 and A990 at the corresponding sites), we propose renaming LOC108648942 as
+<italic toggle="yes">X. tropicalis ccdc40</italic>
+and LOC101731483 as
+<italic toggle="yes">ccdc40.2</italic>
+, following
+<italic toggle="yes">Xenopus</italic>
+gene nomenclature.
+</p><p>
+The Harland group (Grammer et al., 2005) reported a naturally occurring background mutant known as "
+<italic toggle="yes">grinch</italic>
+" in
+<italic toggle="yes">X.</italic>
+<italic toggle="yes">tropicalis</italic>
+Nigerian strain colonies from various laboratories, including the Grainger lab. These mutants exhibit significant ventral edema. Subsequently, the Khokha lab (del Viso et al., 2012) identified ciliary defects in this mutant, linking them to multiple mutations in the "
+<italic toggle="yes">ccdc40</italic>
+" gene based on genome data v4.1 and v7.1. They predicted that the gene had 18 exons, in contrast to the 19 exons we identified based on genome version 10.0 (
+<xref rid="f1" ref-type="fig">Figure 1B</xref>
+); however, they correctly predicted the encoded protein length to be 1,012 amino acids.
+</p><p>
+Notably, although the phenotype observed by Grammer et al. (2005) suggested simple Mendelian inheritance (a single recessive allele resulting in a 25% mutant phenotype), the mutant cDNAs analyzed by del Viso et al. (2012) revealed multiple mutations (Figure 4b in del Viso et al., 2012), indicating the presence of more than one mutant allele. Given our findings presented here, some of their results might be explained by the existence of two separate
+<italic toggle="yes">ccdc40</italic>
+genes. Therefore, a detailed re-examination of the
+<italic toggle="yes">grinch</italic>
+mutation locus would be valuable in the future, explicitly considering the two-gene scenario. Additionally, we noted that the mutant cDNAs and predicted proteins described by del Viso et al. (2012; Supplementary Figure 5) exhibit amino acids representative of both genes (L81 from LOC108648942/
+<italic toggle="yes">ccdc40</italic>
+and P81 from LOC101731483/
+<italic toggle="yes">ccdc40.2</italic>
+), again supporting transcriptional activity of both genes.
+</p><p>
+The loss of the
+<italic toggle="yes">ccdc40</italic>
+gene from the L genome of
+<italic toggle="yes">X. laevis</italic>
+and the genomic complexity (three similar genes and naturally occurring mutations such as
+<italic toggle="yes">grinch</italic>
+) in the
+<italic toggle="yes">ccdc40</italic>
+-containing region of
+<italic toggle="yes">X. tropicalis</italic>
+may indicate that this genomic region is prone to mutation in
+<italic toggle="yes">Xenopus</italic>
+species. It would thus be insightful to investigate this region across other
+<italic toggle="yes">Xenopus</italic>
+species and additional
+<italic toggle="yes">X. tropicalis</italic>
+strains beyond the Nigerian strain.
+</p><p>
+In summary, the existence of two
+<italic toggle="yes">ccdc40 </italic>
+genes (
+<italic toggle="yes">ccdc40</italic>
+and
+<italic toggle="yes">ccdc40.2</italic>
+) in
+<italic toggle="yes">X. tropicalis</italic>
+complicates genotyping and CRISPR targeting. Therefore, we suggest that
+<italic toggle="yes">X. laevis</italic>
+, which has only one
+<italic toggle="yes">ccdc40.S</italic>
+gene, offers a simpler and more suitable genetic model for studying Ccdc40 function.
+</p></sec><sec><title>Methods</title><p>
+<bold>Frogs</bold>
+</p><p>
+<italic toggle="yes">X. tropicalis </italic>
+colony is from our in-house breeding stocks at the University of Virginia, which are not highly inbred but originated from the same ancestors as the Nigerian inbred line used for genome sequencing (Hellsten et al., 2010). Frogs (
+<italic toggle="yes">Xenopus tropicalis</italic>
+) were bred and housed in a vivarium using protocols (ACUC# 4295, 1472) approved by the University of Virginia Institutional Animal Care and Use Committee (IACUC). Embryos needed for experiments were generated using
+<italic toggle="yes">in vitro</italic>
+fertilization as described before (Nakayama &amp; Grainger, 2023; Rao et al., 2025). Briefly, the testes from male frogs were crushed in 1x MBS (pH 7.4-7.5) with 0.1-0.2% BSA and added to eggs obtained from the female frogs. After 1-3 minutes of incubation, freshly made 0.1x MBS (pH 7.4-7.5) was added, and the eggs were incubated for 10 more minutes till contraction of the animal pole of the eggs was visible. The jelly coat was removed using 2-3% cysteine in 0.1 x MBS solution (pH 7.8-8.0) for 3-5 minutes (until the jelly coat was removed).
+</p><p>
+<bold>RNA extraction and cDNA synthesis (for RT-PCR)</bold>
+</p><p>
+Five embryos at stage 28 (staged according to (Nieuwkoop, 1994)) were pooled and subjected to total RNA extraction using Quick-RNA
+<sup>TM</sup>
+Miniprep Kit (Zymo Research), following the manufacturer's instructions. 5 ng of the resultant total RNA was used to make cDNA using Verso cDNA Synthesis Kit (Thermo Scientific™), following the manufacturer's instructions
+</p><p>
+<bold>PCR</bold>
+</p><p>PCR reactions used EmeraldAmp® GT PCR Master Mix (Takara Bio), following the manufacturer's instructions. Each 12.5 μl reaction contained 0.5 μl cDNA and specific primer sets (Figure 1). For PCR, after denaturing the PCR mixture at 94°C for 5 min, the condition of one PCR cycle was as follows: denaturing at 94°C for 20 sec; annealing (see below for temperature) for 20 sec; extension at 68°C for 12 sec. Touchdown PCR (Korbie &amp; Mattick, 2008) was performed, namely, by gradually reducing the annealing temperature (initially set at 65°C) in 0.5°C increments per cycle for 13 cycles, followed by additional cycles at a constant annealing temperature of 58°C. The number of additional cycles required for each primer set was determined for each primer set (see Table 1) by trial and error, i.e., 26 cycles for Pr Set1 and 2; 19 cycles for Pr Set 3 and 4; 17 cycles for Pr Set5 and 6. Subsequently, 5 μl of the PCR product for each primer set was loaded for electrophoresis using 2% agarose gel by the standard method.</p><p>
+<bold>
+<italic toggle="yes">In silico</italic>
+assay
+</bold>
+</p><p>Homology searches for short sequences like CRISPR target sites or primer were conducted using GGGenome (https://gggenome.dbcls.jp/). Gene structure and BLAST searches were performed with Xenbase (http://www.xenbase.org/, RRID:SCR_003280) and NCBI databases (https://www.ncbi.nlm.nih.gov/). PCR primers were designed using Primer3 (v. 0.4.0) (https://bioinfo.ut.ee/primer3-0.4.0/).</p></sec><sec><title>Reagents</title><p>
+<bold>Table 1. RT-PCR primers</bold>
+</p><table-wrap position="float" id="d67e448" orientation="portrait"><table frame="hsides" rules="groups"><tbody><tr><td colspan="2" rowspan="1">
+<p>Primers: sequence (5' to 3')</p>
+</td><td rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">Target regions in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_031894196.1">XM_031894196.1</ext-link></italic>
+</p>
+</td><td rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">Target regions inXM_031894493.1</italic>
+</p>
+</td><td rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">Target regions inXM_031894494.1</italic>
+</p>
+</td></tr><tr><td rowspan="1" colspan="1">
+<p>Pr Set 1</p>
+</td><td rowspan="1" colspan="1">
+<p>Pr1_5Pr:</p>
+<p>CCCATCTCACCCTGCACTAT *</p>
+<p>Pr1_3Pr:</p>
+<p>ATGACCCCACCACTCCTGA</p>
+</td><td rowspan="1" colspan="1">
+<p>8-355(348 bp)</p>
+</td><td rowspan="1" colspan="1">
+<p>N/A</p>
+</td><td rowspan="1" colspan="1">
+<p>N/A</p>
+</td></tr><tr><td rowspan="1" colspan="1">
+<p>Pr Set 3</p>
+</td><td rowspan="1" colspan="1">
+<p>Pr3_5Pr: GAAAAAAAAACAGGATATTTTTGTGG</p>
+<p>Pr3_3Pr;</p>
+<p>CTGCACGGTTCAACATTAGC</p>
+</td><td rowspan="1" colspan="1">
+<p>972-1,336(365 bp)</p>
+</td><td rowspan="1" colspan="1">
+<p>N/A</p>
+</td><td rowspan="1" colspan="1">
+<p>N/A</p>
+</td></tr><tr><td rowspan="1" colspan="1">
+<p>Pr Set 5</p>
+</td><td rowspan="1" colspan="1">
+<p>Pr5_5Pr: TGCAGGAAAATCTACGAAACC **</p>
+<p>Pr5_3Pr: CCTGTTTCACCTGATTCTTCAA</p>
+</td><td rowspan="1" colspan="1">
+<p>2,306-2,618(313 bp)</p>
+</td><td rowspan="1" colspan="1">
+<p>N/A</p>
+</td><td rowspan="1" colspan="1">
+<p>N/A</p>
+</td></tr><tr><td rowspan="1" colspan="1">
+<p>Pr Set 2</p>
+</td><td rowspan="1" colspan="1">
+<p>Pr2_5Pr:</p>
+<p>CCCATCTCACCCTGCACTAT *</p>
+<p>Pr2_3Pr:</p>
+<p>CCACCACTCCTGTTTCACCT</p>
+</td><td rowspan="1" colspan="1">
+<p>N/A</p>
+</td><td rowspan="1" colspan="1">
+<p>133-483(351 bp)</p>
+</td><td rowspan="1" colspan="1">
+<p>83-433(351 bp)</p>
+</td></tr><tr><td rowspan="1" colspan="1">
+<p>Pr Set 4</p>
+</td><td rowspan="1" colspan="1">
+<p>Pr4_5Pr: AAAAAAGCAGGATATTTTTGTGG</p>
+<p>Pr4_3Pr:</p>
+<p>TGCACGGTTCAACATGAAGT</p>
+</td><td rowspan="1" colspan="1">
+<p>N/A</p>
+</td><td rowspan="1" colspan="1">
+<p>1,115-1,481(367 bp)</p>
+</td><td rowspan="1" colspan="1">
+<p>1,065-1,431(367 bp)</p>
+</td></tr><tr><td rowspan="1" colspan="1">
+<p>Pr Set 6</p>
+</td><td rowspan="1" colspan="1">
+<p>Pr6_5Pr: TGCAGGAAAATCTACGAAACC **</p>
+<p>Pr6_3Pr: CCTACGAAAGTCACTGACGGTTA</p>
+</td><td rowspan="1" colspan="1">
+<p>N/A</p>
+</td><td rowspan="1" colspan="1">
+<p>2,452-2,786(335 bp)</p>
+</td><td rowspan="1" colspan="1">
+<p>2,402-2,736(335 bp)</p>
+</td></tr></tbody></table></table-wrap><p>*, commonly used for Pr Set1 and 2; **, commonly used for Pr Set5 and 6.</p></sec></body><back><ack><p>We express our gratitude to the Xenbase team, notably Andrew Bell and Christina James-Zorn, for their evaluation of our findings on the genomic region and consultation about the new gene nomenclature described in this publication. Additionally, their permission to use the image of the genome browser is greatly appreciated. Accordingly, the Xenbase page will be updated once this manuscript is published. TN would also like to thank Doug Taylor, the Chair of the Biology Department at UVA, for his invaluable support of TN and Rob Grainger (Department of Biology, UVA) for allowing TN to use his materials, reagents, and equipment.</p></ack><ref-list><ref id="R1"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Becker-Heck</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Zohn</surname><given-names>IE</given-names></name>
+<name name-style="western"><surname>Okabe</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Pollock</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Lenhart</surname><given-names>KB</given-names></name>
+<name name-style="western"><surname>Sullivan-Brown</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>McSheene</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Loges</surname><given-names>NT</given-names></name>
+<name name-style="western"><surname>Olbrich</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Haeffner</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Fliegauf</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Horvath</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Reinhardt</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Nielsen</surname><given-names>KG</given-names></name>
+<name name-style="western"><surname>Marthin</surname><given-names>JK</given-names></name>
+<name name-style="western"><surname>Baktai</surname><given-names>G</given-names></name>
+<name name-style="western"><surname>Anderson</surname><given-names>KV</given-names></name>
+<name name-style="western"><surname>Geisler</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Niswander</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Omran</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Burdine</surname><given-names>RD</given-names></name>
+</person-group><year>2010</year><month>12</month><day>5</day><article-title>The coiled-coil domain containing protein CCDC40 is essential for motile cilia function and left-right axis formation.</article-title><source>Nat Genet</source><volume>43</volume><issue>1</issue><issn>1061-4036</issn><fpage>79</fpage><lpage>84</lpage><pub-id pub-id-type="doi">10.1038/ng.727</pub-id><pub-id pub-id-type="pmid">21131974</pub-id><pub-id pub-id-type="pmcid">PMC3132183</pub-id></element-citation></ref><ref id="R2"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Bhattacharya</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Marfo</surname><given-names>CA</given-names></name>
+<name name-style="western"><surname>Li</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Lane</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Khokha</surname><given-names>MK</given-names></name>
+</person-group><year>2015</year><month>11</month><day>4</day><article-title>CRISPR/Cas9: An inexpensive, efficient loss of function tool to screen human disease genes in Xenopus.</article-title><source>Dev Biol</source><volume>408</volume><issue>2</issue><issn>0012-1606</issn><fpage>196</fpage><lpage>204</lpage><pub-id pub-id-type="doi">10.1016/j.ydbio.2015.11.003</pub-id><pub-id pub-id-type="pmid">26546975</pub-id><pub-id pub-id-type="pmcid">PMC4684459</pub-id></element-citation></ref><ref id="R3"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Blitz</surname><given-names>IL</given-names></name>
+<name name-style="western"><surname>Biesinger</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Xie</surname><given-names>X</given-names></name>
+<name name-style="western"><surname>Cho</surname><given-names>KW</given-names></name>
+</person-group><year>2013</year><month>11</month><day>21</day><article-title>Biallelic genome modification in F(0) Xenopus tropicalis embryos using the CRISPR/Cas system.</article-title><source>Genesis</source><volume>51</volume><issue>12</issue><issn>1526-954X</issn><fpage>827</fpage><lpage>834</lpage><pub-id pub-id-type="doi">10.1002/dvg.22719</pub-id><pub-id pub-id-type="pmid">24123579</pub-id><pub-id pub-id-type="pmcid">PMC4039559</pub-id></element-citation></ref><ref id="R4"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Blitz</surname><given-names>IL</given-names></name>
+<name name-style="western"><surname>Nakayama</surname><given-names>T</given-names></name>
+</person-group><year>2022</year><month>3</month><day>1</day><article-title>CRISPR-Cas9 Mutagenesis in Xenopus tropicalis for Phenotypic Analyses in the F(0) Generation and Beyond.</article-title><source>Cold Spring Harb Protoc</source><volume>2022</volume><issue>3</issue><pub-id pub-id-type="doi">10.1101/pdb.prot106971</pub-id><pub-id pub-id-type="pmid">34244352</pub-id></element-citation></ref><ref id="R5"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>del Viso</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Bhattacharya</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Kong</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Gilchrist</surname><given-names>MJ</given-names></name>
+<name name-style="western"><surname>Khokha</surname><given-names>MK</given-names></name>
+</person-group><year>2012</year><month>11</month><day>21</day><article-title>Exon capture and bulk segregant analysis: rapid discovery of causative mutations using high-throughput sequencing.</article-title><source>BMC Genomics</source><volume>13</volume><fpage>649</fpage><lpage>649</lpage><pub-id pub-id-type="doi">10.1186/1471-2164-13-649</pub-id><pub-id pub-id-type="pmid">23171430</pub-id><pub-id pub-id-type="pmcid">PMC3526394</pub-id></element-citation></ref><ref id="R6"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Fisher</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>James-Zorn</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Ponferrada</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>Bell</surname><given-names>AJ</given-names></name>
+<name name-style="western"><surname>Sundararaj</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Segerdell</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Chaturvedi</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Bayyari</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Chu</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Pells</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Lotay</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>Agalakov</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>DZ</given-names></name>
+<name name-style="western"><surname>Arshinoff</surname><given-names>BI</given-names></name>
+<name name-style="western"><surname>Foley</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Karimi</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Vize</surname><given-names>PD</given-names></name>
+<name name-style="western"><surname>Zorn</surname><given-names>AM</given-names></name>
+</person-group><year>2023</year><month>5</month><day>4</day><article-title>Xenbase: key features and resources of the Xenopus model organism knowledgebase.</article-title><source>Genetics</source><volume>224</volume><issue>1</issue><issn>0016-6731</issn><pub-id pub-id-type="doi">10.1093/genetics/iyad018</pub-id><pub-id pub-id-type="pmid">36755307</pub-id><pub-id pub-id-type="pmcid">PMC10158840</pub-id></element-citation></ref><ref id="R7"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Grammer</surname><given-names>TC</given-names></name>
+<name name-style="western"><surname>Khokha</surname><given-names>MK</given-names></name>
+<name name-style="western"><surname>Lane</surname><given-names>MA</given-names></name>
+<name name-style="western"><surname>Lam</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Harland</surname><given-names>RM</given-names></name>
+</person-group><year>2005</year><month>3</month><day>1</day><article-title>Identification of mutants in inbred Xenopus tropicalis.</article-title><source>Mech Dev</source><volume>122</volume><issue>3</issue><issn>0925-4773</issn><fpage>263</fpage><lpage>272</lpage><pub-id pub-id-type="doi">10.1016/j.mod.2004.11.003</pub-id><pub-id pub-id-type="pmid">15763207</pub-id></element-citation></ref><ref id="R8"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Hellsten</surname><given-names>U</given-names></name>
+<name name-style="western"><surname>Harland</surname><given-names>RM</given-names></name>
+<name name-style="western"><surname>Gilchrist</surname><given-names>MJ</given-names></name>
+<name name-style="western"><surname>Hendrix</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Jurka</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Kapitonov</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>Ovcharenko</surname><given-names>I</given-names></name>
+<name name-style="western"><surname>Putnam</surname><given-names>NH</given-names></name>
+<name name-style="western"><surname>Shu</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Taher</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Blitz</surname><given-names>IL</given-names></name>
+<name name-style="western"><surname>Blumberg</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Dichmann</surname><given-names>DS</given-names></name>
+<name name-style="western"><surname>Dubchak</surname><given-names>I</given-names></name>
+<name name-style="western"><surname>Amaya</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Detter</surname><given-names>JC</given-names></name>
+<name name-style="western"><surname>Fletcher</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Gerhard</surname><given-names>DS</given-names></name>
+<name name-style="western"><surname>Goodstein</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Graves</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Grigoriev</surname><given-names>IV</given-names></name>
+<name name-style="western"><surname>Grimwood</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Kawashima</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Lindquist</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Lucas</surname><given-names>SM</given-names></name>
+<name name-style="western"><surname>Mead</surname><given-names>PE</given-names></name>
+<name name-style="western"><surname>Mitros</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Ogino</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Ohta</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Poliakov</surname><given-names>AV</given-names></name>
+<name name-style="western"><surname>Pollet</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Robert</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Salamov</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Sater</surname><given-names>AK</given-names></name>
+<name name-style="western"><surname>Schmutz</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Terry</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Vize</surname><given-names>PD</given-names></name>
+<name name-style="western"><surname>Warren</surname><given-names>WC</given-names></name>
+<name name-style="western"><surname>Wells</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Wills</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Wilson</surname><given-names>RK</given-names></name>
+<name name-style="western"><surname>Zimmerman</surname><given-names>LB</given-names></name>
+<name name-style="western"><surname>Zorn</surname><given-names>AM</given-names></name>
+<name name-style="western"><surname>Grainger</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Grammer</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Khokha</surname><given-names>MK</given-names></name>
+<name name-style="western"><surname>Richardson</surname><given-names>PM</given-names></name>
+<name name-style="western"><surname>Rokhsar</surname><given-names>DS</given-names></name>
+</person-group><year>2010</year><month>4</month><day>30</day><article-title>The genome of the Western clawed frog Xenopus tropicalis.</article-title><source>Science</source><volume>328</volume><issue>5978</issue><issn>0036-8075</issn><fpage>633</fpage><lpage>636</lpage><pub-id pub-id-type="doi">10.1126/science.1183670</pub-id><pub-id pub-id-type="pmid">20431018</pub-id><pub-id pub-id-type="pmcid">PMC2994648</pub-id></element-citation></ref><ref id="R9"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Hwang</surname><given-names>WY</given-names></name>
+<name name-style="western"><surname>Marquez</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Khokha</surname><given-names>MK</given-names></name>
+</person-group><year>2019</year><month>7</month><day>30</day><article-title>Xenopus: Driving the Discovery of Novel Genes in Patient Disease and Their Underlying Pathological Mechanisms Relevant for Organogenesis.</article-title><source>Front Physiol</source><volume>10</volume><issn>1664-042X</issn><fpage>953</fpage><lpage>953</lpage><pub-id pub-id-type="doi">10.3389/fphys.2019.00953</pub-id><pub-id pub-id-type="pmid">31417417</pub-id><pub-id pub-id-type="pmcid">PMC6682594</pub-id></element-citation></ref><ref id="R10"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Korbie</surname><given-names>DJ</given-names></name>
+<name name-style="western"><surname>Mattick</surname><given-names>JS</given-names></name>
+</person-group><year>2008</year><article-title>Touchdown PCR for increased specificity and sensitivity in PCR amplification.</article-title><source>Nat Protoc</source><volume>3</volume><issue>9</issue><fpage>1452</fpage><lpage>1456</lpage><pub-id pub-id-type="doi">10.1038/nprot.2008.133</pub-id><pub-id pub-id-type="pmid">18772872</pub-id></element-citation></ref><ref id="R11"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kulkarni</surname><given-names>SS</given-names></name>
+<name name-style="western"><surname>Griffin</surname><given-names>JN</given-names></name>
+<name name-style="western"><surname>Date</surname><given-names>PP</given-names></name>
+<name name-style="western"><surname>Liem KF</surname><given-names>Jr</given-names></name>
+<name name-style="western"><surname>Khokha</surname><given-names>MK</given-names></name>
+</person-group><year>2018</year><month>9</month><day>10</day><article-title>WDR5 Stabilizes Actin Architecture to Promote Multiciliated Cell Formation.</article-title><source>Dev Cell</source><volume>46</volume><issue>5</issue><issn>1534-5807</issn><fpage>595</fpage><lpage>610.e3</lpage><pub-id pub-id-type="doi">10.1016/j.devcel.2018.08.009</pub-id><pub-id pub-id-type="pmid">30205038</pub-id><pub-id pub-id-type="pmcid">PMC6177229</pub-id></element-citation></ref><ref id="R12"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kulkarni</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Marquez</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Date</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Ventrella</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Mitchell</surname><given-names>BJ</given-names></name>
+<name name-style="western"><surname>Khokha</surname><given-names>MK</given-names></name>
+</person-group><year>2021</year><month>6</month><day>29</day><article-title>Mechanical stretch scales centriole number to apical area via Piezo1 in multiciliated cells.</article-title><source>Elife</source><volume>10</volume><pub-id pub-id-type="doi">10.7554/eLife.66076</pub-id><pub-id pub-id-type="pmid">34184636</pub-id><pub-id pub-id-type="pmcid">PMC8270640</pub-id></element-citation></ref><ref id="R13"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Nakayama</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Grainger</surname><given-names>RM</given-names></name>
+</person-group><year>2023</year><month>5</month><day>2</day><article-title>Best Practices for Xenopus tropicalis Husbandry.</article-title><source>Cold Spring Harb Protoc</source><volume>2023</volume><issue>5</issue><fpage>pdb.top106252</fpage><lpage>pdb.top106252</lpage><pub-id pub-id-type="doi">10.1101/pdb.top106252</pub-id><pub-id pub-id-type="pmid">36283840</pub-id></element-citation></ref><ref id="R14"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Nakayama</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Fish</surname><given-names>MB</given-names></name>
+<name name-style="western"><surname>Fisher</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Oomen-Hajagos</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Thomsen</surname><given-names>GH</given-names></name>
+<name name-style="western"><surname>Grainger</surname><given-names>RM</given-names></name>
+</person-group><year>2013</year><month>12</month><day>1</day><article-title>Simple and efficient CRISPR/Cas9-mediated targeted mutagenesis in Xenopus tropicalis.</article-title><source>Genesis</source><volume>51</volume><issue>12</issue><issn>1526-954X</issn><fpage>835</fpage><lpage>843</lpage><pub-id pub-id-type="doi">10.1002/dvg.22720</pub-id><pub-id pub-id-type="pmid">24123613</pub-id><pub-id pub-id-type="pmcid">PMC3947545</pub-id></element-citation></ref><ref id="R15"><mixed-citation publication-type="other">Nieuwkoop PDF. 1994. Normal Table of Xenopus Laevis (Daudin). 362.</mixed-citation></ref><ref id="R16"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Rao</surname><given-names>VG</given-names></name>
+<name name-style="western"><surname>Kulkarni</surname><given-names>SS</given-names></name>
+</person-group><year>2021</year><month>2</month><day>12</day><article-title>Xenopus to the rescue: A model to validate and characterize candidate ciliopathy genes.</article-title><source>Genesis</source><volume>59</volume><issue>1-2</issue><issn>1526-954X</issn><fpage>e23414</fpage><lpage>e23414</lpage><pub-id pub-id-type="doi">10.1002/dvg.23414</pub-id><pub-id pub-id-type="pmid">33576572</pub-id></element-citation></ref><ref id="R17"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Rao</surname><given-names>VG</given-names></name>
+<name name-style="western"><surname>Subramanianbalachandar</surname><given-names>VA</given-names></name>
+<name name-style="western"><surname>Magaj</surname><given-names>MM</given-names></name>
+<name name-style="western"><surname>Redemann</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Kulkarni</surname><given-names>SS</given-names></name>
+</person-group><year>2025</year><month>3</month><day>14</day><article-title>Mechanisms of cilia regeneration in Xenopus multiciliated epithelium in vivo.</article-title><source>EMBO Rep</source><volume>26</volume><issue>8</issue><issn>1469-221X</issn><fpage>2192</fpage><lpage>2220</lpage><pub-id pub-id-type="doi">10.1038/s44319-025-00414-8</pub-id><pub-id pub-id-type="pmid">40087471</pub-id><pub-id pub-id-type="pmcid">PMC12019409</pub-id></element-citation></ref><ref id="R18"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Sayers</surname><given-names>EW</given-names></name>
+<name name-style="western"><surname>Beck</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Bolton</surname><given-names>EE</given-names></name>
+<name name-style="western"><surname>Brister</surname><given-names>JR</given-names></name>
+<name name-style="western"><surname>Chan</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Comeau</surname><given-names>DC</given-names></name>
+<name name-style="western"><surname>Connor</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>DiCuccio</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Farrell</surname><given-names>CM</given-names></name>
+<name name-style="western"><surname>Feldgarden</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Fine</surname><given-names>AM</given-names></name>
+<name name-style="western"><surname>Funk</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Hatcher</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Hoeppner</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Kane</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Kannan</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Katz</surname><given-names>KS</given-names></name>
+<name name-style="western"><surname>Kelly</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Klimke</surname><given-names>W</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Kimchi</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Landrum</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Lathrop</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Lu</surname><given-names>Z</given-names></name>
+<name name-style="western"><surname>Malheiro</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Marchler-Bauer</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Murphy</surname><given-names>TD</given-names></name>
+<name name-style="western"><surname>Phan</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Prasad</surname><given-names>AB</given-names></name>
+<name name-style="western"><surname>Pujar</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Sawyer</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Schmieder</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Schneider</surname><given-names>VA</given-names></name>
+<name name-style="western"><surname>Schoch</surname><given-names>CL</given-names></name>
+<name name-style="western"><surname>Sharma</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Thibaud-Nissen</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Trawick</surname><given-names>BW</given-names></name>
+<name name-style="western"><surname>Venkatapathi</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Pruitt</surname><given-names>KD</given-names></name>
+<name name-style="western"><surname>Sherry</surname><given-names>ST</given-names></name>
+</person-group><year>2024</year><month>1</month><day>5</day><article-title>Database resources of the National Center for Biotechnology Information.</article-title><source>Nucleic Acids Res</source><volume>52</volume><issue>D1</issue><issn>0305-1048</issn><fpage>D33</fpage><lpage>D43</lpage><pub-id pub-id-type="doi">10.1093/nar/gkad1044</pub-id><pub-id pub-id-type="pmid">37994677</pub-id><pub-id pub-id-type="pmcid">PMC10767890</pub-id></element-citation></ref><ref id="R19"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Session</surname><given-names>AM</given-names></name>
+<name name-style="western"><surname>Uno</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Kwon</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Chapman</surname><given-names>JA</given-names></name>
+<name name-style="western"><surname>Toyoda</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Takahashi</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Fukui</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Hikosaka</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Suzuki</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Kondo</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>van Heeringen</surname><given-names>SJ</given-names></name>
+<name name-style="western"><surname>Quigley</surname><given-names>I</given-names></name>
+<name name-style="western"><surname>Heinz</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Ogino</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Ochi</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Hellsten</surname><given-names>U</given-names></name>
+<name name-style="western"><surname>Lyons</surname><given-names>JB</given-names></name>
+<name name-style="western"><surname>Simakov</surname><given-names>O</given-names></name>
+<name name-style="western"><surname>Putnam</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Stites</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Kuroki</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Tanaka</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Michiue</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Watanabe</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Bogdanovic</surname><given-names>O</given-names></name>
+<name name-style="western"><surname>Lister</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Georgiou</surname><given-names>G</given-names></name>
+<name name-style="western"><surname>Paranjpe</surname><given-names>SS</given-names></name>
+<name name-style="western"><surname>van Kruijsbergen</surname><given-names>I</given-names></name>
+<name name-style="western"><surname>Shu</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Carlson</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Kinoshita</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Ohta</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Mawaribuchi</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Jenkins</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Grimwood</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Schmutz</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Mitros</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Mozaffari</surname><given-names>SV</given-names></name>
+<name name-style="western"><surname>Suzuki</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Haramoto</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Yamamoto</surname><given-names>TS</given-names></name>
+<name name-style="western"><surname>Takagi</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Heald</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Miller</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Haudenschild</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Kitzman</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Nakayama</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Izutsu</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Robert</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Fortriede</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Burns</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Lotay</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>Karimi</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Yasuoka</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Dichmann</surname><given-names>DS</given-names></name>
+<name name-style="western"><surname>Flajnik</surname><given-names>MF</given-names></name>
+<name name-style="western"><surname>Houston</surname><given-names>DW</given-names></name>
+<name name-style="western"><surname>Shendure</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>DuPasquier</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Vize</surname><given-names>PD</given-names></name>
+<name name-style="western"><surname>Zorn</surname><given-names>AM</given-names></name>
+<name name-style="western"><surname>Ito</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Marcotte</surname><given-names>EM</given-names></name>
+<name name-style="western"><surname>Wallingford</surname><given-names>JB</given-names></name>
+<name name-style="western"><surname>Ito</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Asashima</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Ueno</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Matsuda</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Veenstra</surname><given-names>GJ</given-names></name>
+<name name-style="western"><surname>Fujiyama</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Harland</surname><given-names>RM</given-names></name>
+<name name-style="western"><surname>Taira</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Rokhsar</surname><given-names>DS</given-names></name>
+</person-group><year>2016</year><month>10</month><day>20</day><article-title>Genome evolution in the allotetraploid frog Xenopus laevis.</article-title><source>Nature</source><volume>538</volume><issue>7625</issue><issn>0028-0836</issn><fpage>336</fpage><lpage>343</lpage><pub-id pub-id-type="doi">10.1038/nature19840</pub-id><pub-id pub-id-type="pmid">27762356</pub-id><pub-id pub-id-type="pmcid">PMC5313049</pub-id></element-citation></ref><ref id="R20"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Wang</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Shi</surname><given-names>Z</given-names></name>
+<name name-style="western"><surname>Cui</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Guo</surname><given-names>X</given-names></name>
+<name name-style="western"><surname>Shi</surname><given-names>YB</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>Y</given-names></name>
+</person-group><year>2015</year><month>4</month><day>14</day><article-title>Targeted gene disruption in Xenopus laevis using CRISPR/Cas9.</article-title><source>Cell Biosci</source><volume>5</volume><issn>2045-3701</issn><fpage>15</fpage><lpage>15</lpage><pub-id pub-id-type="doi">10.1186/s13578-015-0006-1</pub-id><pub-id pub-id-type="pmid">25897376</pub-id><pub-id pub-id-type="pmcid">PMC4403895</pub-id></element-citation></ref><ref id="R21"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Willsey</surname><given-names>HR</given-names></name>
+<name name-style="western"><surname>Seaby</surname><given-names>EG</given-names></name>
+<name name-style="western"><surname>Godwin</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Ennis</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Guille</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Grainger</surname><given-names>RM</given-names></name>
+</person-group><year>2024</year><month>6</month><day>4</day><article-title>Modelling human genetic disorders in Xenopus tropicalis.</article-title><source>Dis Model Mech</source><volume>17</volume><issue>5</issue><issn>1754-8403</issn><pub-id pub-id-type="doi">10.1242/dmm.050754</pub-id><pub-id pub-id-type="pmid">38832520</pub-id><pub-id pub-id-type="pmcid">PMC11179720</pub-id></element-citation></ref></ref-list></back></article>

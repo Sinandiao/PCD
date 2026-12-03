@@ -1,0 +1,152 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | A recurrent homozygous missense mutation in CCDC103 causes asthenoteratozoospermia due to disorganized dynein arms |\n| PMID                       | 35259782 |\n| DOI                        | 10.4103/aja2021122 |\n| Publication year           | 2022 |\n| Country                    | Pakistan (Family origin), China (Study location) |\n| Study design               | Case report / Family study |\n| Total study population     | Not explicitly stated as a cohort size, but includes at least 5 family members tested (III:4, IV:1, IV:3, IV:5, IV:7) |\n| PCD population             | 0 (Patients had normal PCD investigations and no symptoms) |\n| Non-PCD/control population | 2 affected individuals with male infertility (IV:1, IV:7); fertile controls mentioned for comparison |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | B                     |\n| Classification confidence     | High                  |\n| Manual review required        | No                    |\n| Main classification rationale | The article provides detailed individual-level genetic data (CCDC103 p.His154Pro) and diagnostic findings (TEM of sperm, semen analysis) for two specific patients (IV:1 and IV:7). However, these patients are explicitly described as having **no signs or symptoms of PCD** and normal PCD investigations. Therefore, they do not constitute a PCD clinical screening dataset in the traditional respiratory sense, but rather represent a genotype-positive, phenotype-negative (for respiratory PCD) case series relevant to understanding the spectrum of CCDC103 mutations. They lack the core respiratory phenotypes required for Category A1/A2 PCD datasets. |\n| Main limitation               | Absence of respiratory PCD phenotypes; focus is on reproductive ultrastructure. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Figure 1a, Table 1 |\n| Age                 | Yes          | Individual | 2                                       | Table 1           |\n| Sex                 | Yes          | Individual | 2                                       | Text (\"brothers\") |\n| Birth history       | No           | Not reported | 0                                     |                   |\n| Clinical phenotypes | Partial      | Individual | 2                                       | Table 1, Text     |\n| Neonatal history    | No           | Not reported | 0                                     |                   |\n| Situs abnormalities | Yes          | Individual | 1                                       | Supplementary Fig 2 (IV:7 only mentioned) |\n| nNO                 | No           | Not reported | 0                                     |                   |\n| TEM                 | Yes          | Individual | 2                                       | Figure 3, Text    |\n| HSVM                | No           | Not reported | 0                                     |                   |\n| IF                  | Yes          | Individual | 2                                       | Supplementary Fig 3 |\n| Genetic variants    | Yes          | Individual | 2                                       | Table 1, Figure 2 |\n| Final diagnosis     | Yes          | Individual | 2                                       | Text (Asthenoteratozoospermia) |\n| Symptom onset       | No           | Not reported | 0                                     |                   |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 2 affected individuals (IV:1, IV:7).\n2. Number of individually identifiable patients: 2.\n3. Number of patients with individual clinical phenotype information: 2 (Semen parameters, physical features).\n4. Number of patients with individual diagnostic information: 2 (Genetic testing, Sperm TEM, IF).\n5. Number of patients with both individual clinical and diagnostic information: 2.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 0 (No respiratory PCD symptoms reported; diagnosis was based on infertility workup).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Two affected individuals (IV:1 and IV:7)... were recruited for this study\" | Participants and Methods | Explicit patient IDs available. |\n| Lack of PCD Symptoms | \"Both affected individuals... had no signs or symptoms of PCD, according to clinical PCD investigations.\" | Participants and Methods | Patients are not PCD cases in the respiratory sense. |\n| Genetic Data | \"A homozygous CCDC103 variant... (ENST00000035776.2, c.461A>C, p.His154Pro)\" | Abstract, Results | Specific HGVS notation provided for patients. |\n| Diagnostic Findings | \"Table 1 summarizes IV:1 and IV:7 sperm parameters...\" | Results | Individual semen analysis data provided. |\n| Ultrastructure | \"TEM of affected individuals’ spermatozoa showed that the mid-piece was severely damaged...\" | Abstract, Results | Individual TEM results linked to patients. |\n| Situs | \"X-ray clinical investigation. X-ray clinical study of IV:7 showed situs solitus.\" | Supplementary Material | Situs status known for one patient. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Figures 1, 2, 3).\n- **Content included in Markdown:** Descriptions of contents are present (WES flowchart, X-ray result for IV:7, IF images description), but actual image files are not embedded.\n- **Additional patient-level information may be available:** Limited. The supplementary material confirms situs solitus for IV:7 and details the WES filtering pipeline. It does not appear to contain additional respiratory PCD data since the patients were asymptomatic.\n- **Classification revision needed:** No. The absence of respiratory phenotypes is a key feature of this paper's conclusion (expanding phenotype to non-syndromic infertility).\n\n### Section 7. Final recommendation\n\n- **Priority 3:** Suitable only for supplementary diagnostic or genetic evidence.\n- **Reason:** While the paper contains high-quality individual-level genetic and ultrastructural data for two patients with a known PCD-causing mutation (CCDC103 p.His154Pro), these patients explicitly lack the respiratory clinical phenotypes required for a standard PCD clinical screening dataset. They serve as important evidence for the variable expressivity of CCDC103 mutations (infertility without respiratory disease) but cannot contribute to the primary respiratory PCD cohort.",
+  "assessment": {
+    "publication_id": null,
+    "title": "A recurrent homozygous missense mutation in CCDC103 causes asthenoteratozoospermia due to disorganized dynein arms",
+    "doi": "10.4103/aja2021122",
+    "pmid": 35259782,
+    "publication_year": 2022,
+    "country": "Pakistan",
+    "study_design": "Case report / Family study",
+    "study_population": {
+      "total_population": null,
+      "pcd_population": 0,
+      "non_pcd_population": 2,
+      "control_population": null
+    },
+    "classification": {
+      "category": "B",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article reports individual-level genetic and diagnostic data (TEM, semen analysis) for two patients with a pathogenic CCDC103 mutation. However, the patients are explicitly stated to have no signs or symptoms of PCD and normal PCD investigations. Thus, they lack the clinical respiratory phenotypes necessary for Category A (extractable PCD clinical data), fitting Category B (individual diagnostic/genetic data without sufficient individual clinical PCD phenotypes).",
+      "main_limitation": "Absence of respiratory PCD phenotypes in the identified patients.",
+      "priority": 3
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 0
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": false,
+      "evidence": "Patients presented with infertility; no respiratory symptoms reported prior to diagnosis.",
+      "limitations": "No respiratory PCD screening data available."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Two affected individuals (IV:1 and IV:7) with primary male infertility from a consanguineous family were recruited for this study",
+        "section_or_table": "Participants and Methods",
+        "interpretation": "Explicit patient identifiers IV:1 and IV:7 are used throughout the text and tables."
+      },
+      {
+        "judgment": "Absence of PCD symptoms",
+        "original_text": "Both affected individuals had normal erection and ejaculation, and there were no signs or symptoms of PCD, according to clinical PCD investigations.",
+        "section_or_table": "Participants and Methods",
+        "interpretation": "Confirms that these patients do not meet the clinical criteria for a PCD respiratory phenotype dataset."
+      },
+      {
+        "judgment": "Genetic data",
+        "original_text": "A homozygous CCDC103 variant segregating recessively with an infertility phenotype was identified (ENST00000035776.2, c.461A>C, p.His154Pro).",
+        "section_or_table": "Abstract",
+        "interpretation": "Specific genetic variant identified for the patients."
+      },
+      {
+        "judgment": "Diagnostic data (TEM)",
+        "original_text": "Transmission electron microscopy (TEM) of affected individuals’ spermatozoa showed that the mid-piece was severely damaged with disorganized dynein arms",
+        "section_or_table": "Abstract",
+        "interpretation": "Individual diagnostic imaging results are reported."
+      },
+      {
+        "judgment": "Clinical data (Semen)",
+        "original_text": "Table 1 summarizes IV:1 and IV:7 sperm parameters and physical features.",
+        "section_or_table": "Results",
+        "interpretation": "Individual clinical measurements are provided in a table format."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 3",
+      "reason": "Suitable for supplementary diagnostic or genetic evidence regarding CCDC103 mutations and their effect on sperm ultrastructure, but unsuitable for the primary PCD respiratory clinical screening dataset due to the explicit absence of respiratory PCD phenotypes in the subjects."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "35259782",
+    "model": "qwen3.8-flash",
+    "content_sha256": "1745de0b7e7a916c8de79674265ec95c7663f9b72a595a68c318b609fed9adc1",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:53:43.579960+00:00"
+  }
+}

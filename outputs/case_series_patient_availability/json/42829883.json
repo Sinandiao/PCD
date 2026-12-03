@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Variants in CEP135 Cause Congenital Microcephaly and Primary Ciliary Dyskinesia |\n| PMID                       | 42829883 |\n| DOI                        | 10.1002/ppul.71866 |\n| Publication year           | 2026 |\n| Country                    | USA (CHOP, UNC), Canada (MUHC) |\n| Study design               | Case series / Report of novel genetic cause |\n| Total study population     | 3 patients |\n| PCD population             | 3 patients |\n| Non-PCD/control population | Not explicitly detailed as a separate cohort, but healthy controls used for RT-PCR comparison |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article presents three distinct pediatric cases (CH-1, MC-1, MC-2) with individual patient identifiers. Detailed clinical phenotypes (respiratory symptoms, growth parameters, neurological findings), diagnostic test results (nNO values, TEM findings, HSVM results), and genetic variants are explicitly attributed to each specific patient or pair of siblings where applicable. The linkage between identity, phenotype, and diagnosis is clear and unambiguous. |\n| Main limitation               | None significant for patient-level extraction. Supplementary materials are mentioned but not provided; however, the main text contains sufficient data for high-quality extraction. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 3                                       | Results Sections 3.1, 3.2 |\n| Age                 | Yes          | Individual | 3                                       | Results Sections 3.1, 3.2 |\n| Sex                 | Yes          | Individual | 3                                       | Results Sections 3.1, 3.2 |\n| Birth history       | Partial      | Individual | 3                                       | Results Sections 3.1, 3.2 |\n| Clinical phenotypes | Yes          | Individual | 3                                       | Results Sections 3.1, 3.2 |\n| Neonatal history    | Yes          | Individual | 3                                       | Results Sections 3.1, 3.2 |\n| Situs abnormalities | Yes          | Individual | 3                                       | Results Sections 3.1, 3.2 |\n| nNO                 | Yes          | Individual | 3                                       | Results Sections 3.1, 3.2 |\n| TEM                 | Yes          | Individual | 3                                       | Results Sections 3.1, 3.2, Figure 2 |\n| HSVM                | Yes          | Individual | 2 (MC-1, MC-2)                          | Methods, Results Section 3.2 |\n| IF                  | No           | Not reported | 0                                     | Not mentioned |\n| Genetic variants    | Yes          | Individual | 3                                       | Results Sections 3.1, 3.2, Figure 4 |\n| Final diagnosis     | Yes          | Individual | 3                                       | Abstract, Conclusion |\n| Symptom onset       | Yes          | Individual | 3                                       | Results Sections 3.1, 3.2 |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 3\n2. **Number of individually identifiable patients:** 3 (CH-1, MC-1, MC-2)\n3. **Number of patients with individual clinical phenotype information:** 3\n4. **Number of patients with individual diagnostic information:** 3\n5. **Number of patients with both individual clinical and diagnostic information:** 3\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 3\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"We identified three children... Case One (CH-1)... Cases 2 (MC-1) and 3 (MC-2)\" | Results 3.1, 3.2 | Three distinct patients are clearly labeled and separated. |\n| Demographics (CH-1) | \"A 33-month-old white male... born full-term without neonatal respiratory distress.\" | Results 3.1 | Age, sex, race, and birth status provided for CH-1. |\n| Demographics (MC-1/2) | \"Two brothers, ages 13 (MC-1) and 11 (MC-2) years... refugees from Afghanistan... parental consanguinity\" | Results 3.2 | Ages, sex, ethnicity, and family history provided for MC-1 and MC-2. |\n| Clinical Phenotype (CH-1) | \"At 7 weeks of age, he developed chronic rhinorrhea and wet cough... recurrent otitis media requiring tympanostomy tube placement by 6 months... Chest computed tomography (CT) demonstrated right middle lobe and lingula collapse... cylindrical bronchiectasis\" | Results 3.1 | Specific respiratory and ENT symptoms linked to CH-1. |\n| Clinical Phenotype (MC-1/2) | \"Respiratory symptoms in both included daily wet cough since birth, recurrent pneumonias, year-round nasal congestion since birth, and chronic otitis media... CT chest scans revealed atelectasis with bronchiectasis in the right middle lobe and lingula in MC-1, and saccular bronchiectasis affecting all lobes in MC-2\" | Results 3.2 | Shared symptoms noted, but specific CT findings distinguished between MC-1 and MC-2. |\n| Diagnostic Test (nNO) | \"At 5 and 6 years of age, nNO values... were low at 13 and 69 nL/min [for CH-1]. Nasal nitric oxide... was repeatedly low in both siblings (MC-1, 41, 27, 28 nL/min; MC-2, 26, 41 nL/min).\" | Results 3.1, 3.2 | Individual nNO measurements provided for all three patients. |\n| Diagnostic Test (TEM) | \"TEM of airway epithelial cells showed intermittent central microtubule defects... overall non-diagnostic [for CH-1]. Analysis of nasal cells by TEM showed normal 9 + 2 ciliary ultrastructure... decreased numbers of full-length axonemes [for MC-1/MC-2]... Bulbous ciliary tips... seen in limited images from MC-2\" | Results 3.1, 3.2, Fig 2, 3 | TEM findings described specifically for CH-1 and differentiated for MC-2 regarding bulbous tips. |\n| Genetic Data (CH-1) | \"Trio exome sequencing... reveal biallelic, pathogenic, loss of function variants in CEP135... NM_025009.5, c.2722C>T... and #977828, c.3211A>T\" | Results 3.1 | Specific HGVS variants linked to CH-1. |\n| Genetic Data (MC-1/2) | \"Exome sequencing of both brothers revealed an apparent homozygous variant of uncertain significance (VUS) in CEP135... c.1044+3 A>G\" | Results 3.2 | Specific variant linked to MC-1 and MC-2. |\n| Linkage Clarity | \"Case One (CH-1)... Cases 2 (MC-1) and 3 (MC-2)\" | Headings | Clear structural separation ensures no ambiguity in linking data to patients. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supporting Files 1-6).\n- **Content included in Markdown:** No.\n- **Potential additional patient data:** Likely includes raw video files (HSVM), additional TEM images, or detailed pedigree charts. However, the main text provides sufficient quantitative and qualitative data for patient-level extraction.\n- **Requires further review:** No, for the purpose of basic patient-level clinical/genetic extraction. Review may be needed if specific waveform metrics or image analysis details are required beyond what is stated in the text.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides comprehensive, individually attributable data for three patients, including demographics, detailed clinical history, specific diagnostic test values (nNO, TEM, HSVM), and precise genetic variants. The linkage between these data points and specific patient identifiers is explicit and robust.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Variants in CEP135 Cause Congenital Microcephaly and Primary Ciliary Dyskinesia",
+    "doi": "10.1002/ppul.71866",
+    "pmid": "42829883",
+    "publication_year": 2026,
+    "country": "USA/Canada",
+    "study_design": "Case series",
+    "study_population": {
+      "total_population": 3,
+      "pcd_population": 3,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Three distinct patients (CH-1, MC-1, MC-2) are presented with individually identifiable clinical phenotypes, diagnostic test results (nNO, TEM, HSVM), and genetic variants. The linkage between patient identity and all data domains is explicit and unambiguous.",
+      "main_limitation": "Supplementary materials are referenced but not included in the markdown, though main text data is sufficient for extraction.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 3,
+      "patients_with_individual_phenotypes": 3,
+      "patients_with_individual_diagnostic_data": 3,
+      "patients_with_linked_clinical_and_diagnostic_data": 3,
+      "patients_with_pre_diagnostic_information": 3
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "HSVM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Detailed symptom onset ages (e.g., 7 weeks for CH-1, birth for MC-1/2) and progression of disease prior to final genetic/diagnostic confirmation are described.",
+      "limitations": null
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Case One (CH-1)... Cases 2 (MC-1) and 3 (MC-2)",
+        "section_or_table": "Results 3.1, 3.2",
+        "interpretation": "Explicit labels allow distinction of three individuals."
+      },
+      {
+        "judgment": "Clinical phenotype linkage",
+        "original_text": "At 7 weeks of age, he developed chronic rhinorrhea and wet cough... Chest computed tomography (CT) demonstrated right middle lobe and lingula collapse... cylindrical bronchiectasis",
+        "section_or_table": "Results 3.1",
+        "interpretation": "Symptoms and imaging findings are directly attributed to CH-1."
+      },
+      {
+        "judgment": "Diagnostic test linkage",
+        "original_text": "Nasal nitric oxide... was repeatedly low in both siblings (MC-1, 41, 27, 28 nL/min; MC-2, 26, 41 nL/min).",
+        "section_or_table": "Results 3.2",
+        "interpretation": "Specific nNO values are assigned to MC-1 and MC-2 individually."
+      },
+      {
+        "judgment": "Genetic linkage",
+        "original_text": "Trio exome sequencing... reveal biallelic, pathogenic, loss of function variants in CEP135... NM_025009.5, c.2722C>T... and #977828, c.3211A>T",
+        "section_or_table": "Results 3.1",
+        "interpretation": "Specific variants are linked to CH-1."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains fully extractable, linked patient-level data for three cases, covering demographics, clinical history, diagnostics, and genetics."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "42829883",
+    "model": "qwen3.8-flash",
+    "content_sha256": "f216a1e91c1d719a6c4472a9e603fed7da913f9f6bbf061ea4e5d99b6d204a32",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:56:12.928732+00:00"
+  }
+}

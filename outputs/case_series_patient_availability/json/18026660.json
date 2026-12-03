@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Discinesia ciliar primária: Considerações sobre seis casos da síndrome de Kartagener (Primary ciliary dyskinesia: Considerations regarding six cases of Kartagener syndrome) |\n| PMID                       | 18026660 |\n| DOI                        | Not reported |\n| Publication year           | Not explicitly stated in text, but data collection ended in 2004; likely published around 2007-2008 based on PMID range and context. Using \"Not reported\" for strict adherence to provided Markdown if not explicit, though often inferred. The prompt asks for publication year from input. Input does not have a header with year. I will mark as Not reported or infer from context if allowed. Strictly: Not reported in the provided markdown snippet headers. |\n| Country                    | Brazil (Santa Casa de Misericórdia de Ribeirão Preto) |\n| Study design               | Case series / Retrospective chart review |\n| Total study population     | 6 patients with PCD |\n| PCD population             | 6 |\n| Non-PCD/control population | 0 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides individual patient-level data for 6 distinct patients (Cases 1-6). Table 1 lists specific clinical phenotypes (sinusitis, otitis, bronchiectasis, etc.) for each patient. Text describes diagnostic findings (situs inversus status, TEM results for Case 5) linked to specific case numbers. Clinical and diagnostic data are reliably linked to individual identifiers. |\n| Main limitation               | Genetic testing is not reported for any patient. TEM was performed only on one patient (Case 5). nNO and HSVM were not performed. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 6                                       | Table 1, Text (\"Caso 1\", etc.) |\n| Age                 | Yes          | Individual | 6                                       | Table 1 |\n| Sex                 | Yes          | Individual | 6                                       | Table 1 |\n| Birth history       | No           | Not reported | 0                                     | N/A |\n| Clinical phenotypes | Yes          | Individual | 6                                       | Table 1, Text |\n| Neonatal history    | Partial      | Mixed      | 6 (general statement)                   | Text: \"evoluíram desde a primeira infância\" (applied to all), no specific neonatal distress details per patient. |\n| Situs abnormalities | Yes          | Individual | 6                                       | Text: \"cinco primeiros casos... dextrocardia\", \"Caso 6... levocardia\" |\n| nNO                 | No           | Not reported | 0                                     | N/A |\n| TEM                 | Partial      | Individual | 1                                       | Text: \"Somente um paciente (Caso 5)... microscopia eletrônica de transmissão\" |\n| HSVM                | No           | Not reported | 0                                     | N/A |\n| IF                  | No           | Not reported | 0                                     | N/A |\n| Genetic variants    | No           | Not reported | 0                                     | N/A |\n| Final diagnosis     | Yes          | Individual | 6                                       | Text: Diagnosis of PCD/KS confirmed clinically/radiologically for all, TEM for Case 5. |\n| Symptom onset       | Partial      | Group-level | 6 (general)                             | Text: \"desde a primeira infância\" (from early childhood) applied to all. |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 6.\n2. Number of individually identifiable patients: 6.\n3. Number of patients with individual clinical phenotype information: 6.\n4. Number of patients with individual diagnostic information: 6 (Radiology/Clinical for all, TEM for 1).\n5. Number of patients with both individual clinical and diagnostic information: 6.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 6 (Clinical history and radiological findings are detailed per patient).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Paciente 1... Paciente 6\" | Table 1 | Explicit numbering allows individual tracking. |\n| Clinical Phenotype Linkage | \"Tabela 1 - Dados clínicos dos pacientes... Si: sinusite; Ot: otites...\" | Table 1 | Specific symptoms (+/-) assigned to each numbered patient. |\n| Situs Inversus Linkage | \"Os cinco primeiros casos da série tinham dextrocardia... O Caso 6 foi o único que apresentou levocardia.\" | Relato dos casos | Clear distinction of situs status for Cases 1-5 vs Case 6. |\n| Diagnostic Confirmation | \"Somente um paciente (Caso 5) foi submetido a biópsias... microscopia eletrônica de transmissão... mostrou-se compatível com DCP.\" | Relato dos casos | TEM result is specifically linked to Case 5. Others diagnosed clinically/radiologically. |\n| Infertility/Family History | \"Houve dois casos (Casos 5 e 6) de pacientes irmãos... investigação de infertilidade foi feita por meio de espermograma nos Casos 3, 5 e 6.\" | Relato dos casos | Family relationship and specific test results linked to case numbers. |\n\n### Section 6. Supplementary materials\n\n- Whether supplementary materials are mentioned: No.\n- Whether their actual contents are included in the Markdown: N/A.\n- Whether additional patient-level information may be available: Unlikely, as this is a short case report without mention of appendices.\n- Whether the current classification may need revision after supplementary material review: No.\n\n### Section 7. Final recommendation\n\nPriority 1: Suitable for detailed patient-level clinical data extraction.\nReason: The article provides clear, individualized clinical data (symptoms, demographics, situs status) for 6 patients. Although advanced diagnostics like genetics and TEM are limited, the clinical phenotyping is robust and linked to specific patient IDs, making it highly valuable for building a clinical screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Discinesia ciliar primária: Considerações sobre seis casos da síndrome de Kartagener",
+    "doi": null,
+    "pmid": "18026660",
+    "publication_year": null,
+    "country": "Brazil",
+    "study_design": "Case series",
+    "study_population": {
+      "total_population": 6,
+      "pcd_population": 6,
+      "non_pcd_population": 0,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Individual patients (Cases 1-6) are clearly identified. Table 1 provides specific clinical phenotypes for each patient. Text links diagnostic findings (situs inversus, TEM for Case 5) to specific patient numbers. Clinical and diagnostic data are reliably linked.",
+      "main_limitation": "Lack of genetic data and limited TEM/nNO/HSVM data (only Case 5 had TEM).",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 6,
+      "patients_with_individual_phenotypes": 6,
+      "patients_with_individual_diagnostic_data": 6,
+      "patients_with_linked_clinical_and_diagnostic_data": 6,
+      "patients_with_pre_diagnostic_information": 6
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 6
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 6
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 6
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 6
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 6
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 6
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": null,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 lists symptoms present at time of evaluation. Text states symptoms evolved since early childhood.",
+      "limitations": "Specific age of onset is not given per patient, only general 'early childhood'."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Paciente 1 ... Paciente 6",
+        "section_or_table": "Table 1",
+        "interpretation": "Explicit patient IDs allow individual data extraction."
+      },
+      {
+        "judgment": "Clinical phenotype linkage",
+        "original_text": "Si: +; Ot: -; SPC: +; PR: +; HD: -; In: ∅",
+        "section_or_table": "Table 1 (Row for Patient 1)",
+        "interpretation": "Specific clinical features are attributed to Patient 1."
+      },
+      {
+        "judgment": "Diagnostic linkage (Situs)",
+        "original_text": "Os cinco primeiros casos da série tinham dextrocardia... O Caso 6 foi o único que apresentou levocardia.",
+        "section_or_table": "Relato dos casos",
+        "interpretation": "Situs status is clearly distinguished between Cases 1-5 and Case 6."
+      },
+      {
+        "judgment": "Diagnostic linkage (TEM)",
+        "original_text": "Somente um paciente (Caso 5) foi submetido a biópsias... microscopia eletrônica de transmissão... mostrou-se compatível com DCP.",
+        "section_or_table": "Relato dos casos",
+        "interpretation": "TEM confirmation is specifically linked to Case 5."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality individual patient-level clinical data with clear linkage to diagnostic findings (radiology, situs, partial TEM)."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "18026660",
+    "model": "qwen3.8-flash",
+    "content_sha256": "8869a12d8b644190dab8da938a399ac333987c78f54f11a3033806c183cc0e2c",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:51:43.924800+00:00"
+  }
+}

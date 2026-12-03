@@ -1,0 +1,582 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul71828" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13547882</article-id><article-id pub-id-type="pmcid-ver">PMC13547882.1</article-id><article-id pub-id-type="pmcaid">13547882</article-id><article-id pub-id-type="pmcaiid">13547882</article-id><article-id pub-id-type="pmid">42703006</article-id><article-id pub-id-type="doi">10.1002/ppul.71828</article-id><article-id pub-id-type="publisher-id">PPUL71828</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Clinical Outcomes of Chronic Airway Infection in Primary Ciliary Dyskinesia</article-title></title-group><contrib-group><contrib id="ppul71828-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Saba</surname><given-names initials="TG">Thomas G.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4753-9233</contrib-id><xref rid="ppul71828-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>tsaba@med.umich.edu</email></address></contrib><contrib id="ppul71828-cr-0002" contrib-type="author"><name name-style="western"><surname>Zimbric</surname><given-names initials="M">Madsen</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8385-2142</contrib-id><xref rid="ppul71828-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71828-cr-0003" contrib-type="author"><name name-style="western"><surname>McCaffery</surname><given-names initials="H">Harlan</given-names></name><xref rid="ppul71828-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71828-cr-0004" contrib-type="author"><name name-style="western"><surname>Caverly</surname><given-names initials="LJ">Lindsay J.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8658-0867</contrib-id><xref rid="ppul71828-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="ppul71828-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>University of Michigan Medical School</institution>
+<city>Ann Arbor</city>
+<named-content content-type="country-part">Michigan</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Thomas G. Saba (<email>tsaba@med.umich.edu</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>06</day><month>9</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>9</month><year>2026</year></pub-date><volume>61</volume><issue seq="20">9</issue><issue-id pub-id-type="pmc-issue-id">521035</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v61.9</issue-id><elocation-id>e71828</elocation-id><history><date date-type="rev-recd"><day>24</day><month>8</month><year>2026</year></date><date date-type="received"><day>04</day><month>12</month><year>2025</year></date><date date-type="accepted"><day>31</day><month>8</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>07</day><month>09</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>08</day><month>09</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-08 00:07:06.380"><day>08</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-61-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-61-0.pdf"/><abstract><title>ABSTRACT</title><sec id="ppul71828-sec-0010"><title>Introduction</title><p>Primary ciliary dyskinesia (PCD) is a rare disorder of impaired respiratory mucociliary clearance and chronic pulmonary infections. The clinical impact of chronic infection is poorly understood. The objective of this single‐center, retrospective cohort study was to assess clinical outcomes of people with PCD and chronic airway infection. We hypothesized that chronic airway infection would be associated with greater declines in lung function and higher pulmonary exacerbation rates.</p></sec><sec id="ppul71828-sec-0020"><title>Methods</title><p>Linear mixed effects models were used to analyze the association of chronic infection with percent predicted forced expiratory volume in 1 s (ppFEV1). Poisson mixed models were used to analyze the association of chronic infection with exacerbation rates.</p></sec><sec id="ppul71828-sec-0030"><title>Results</title><p>Thirty‐two people with PCD were included: 19 (59%) with chronic infection including 5 (16%) with chronic <italic toggle="yes">Pseudomonas aeruginosa</italic> (PA), 10 (31%) with chronic <italic toggle="yes">Haemophilus influenzae</italic> (HI), 2 (6%) with chronic methicillin‐sensitive <italic toggle="yes">Staphylococcus aureus</italic> (MSSA) and 2 (6%) with chronic <italic toggle="yes">Aspergillus fumigatus</italic> (AF). A lower ppFEV1 was associated with chronic AF, but not with other chronic infections. The exacerbation rate ratio was 1.29 [95% CI 0.72, 2.30] (<italic toggle="yes">p</italic> = 0.388), 5.03 [95% CI 1.41, 18.0] (<italic toggle="yes">p</italic> = 0.013), 0.41 [95% CI 0.16, 1.08] (<italic toggle="yes">p</italic> = 0.072) and 2.19 [95% CI 0.39, 12.30] (<italic toggle="yes">p</italic> = 0.373) after development of chronic HI infection, chronic PA infection, chronic MSSA infection and chronic AF infection, respectively.</p></sec><sec id="ppul71828-sec-0040"><title>Conclusion</title><p>In this single‐center, retrospective study of chronic airway infections in PCD, chronic infection with PA was associated with a greater rate of pulmonary exacerbations but ppFEV1 decline was only associated with chronic AF infection.</p></sec></abstract><kwd-group><kwd id="ppul71828-kwd-0001">bronchiectasis</kwd><kwd id="ppul71828-kwd-0003">chronic infection</kwd><kwd id="ppul71828-kwd-0002"><italic toggle="yes">Pseudomonas aeruginosa</italic></kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>PCD Foundation and GDMCC Early Career Investigator Award. Rare Disease Foundation.</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="2"/><table-count count="3"/><page-count count="8"/><word-count count="4695"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.7 mode:remove_FC converted:07.09.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="ppul71828-sec-0050"><label>1</label><title>Introduction</title><p>Primary ciliary dyskinesia (PCD) is a congenital disorder of impaired motile cilia with an estimated incidence of 1 in 7500 [<xref rid="ppul71828-bib-0001" ref-type="bibr">1</xref>]. In PCD, abnormal ciliary motility impairs mucociliary clearance in multiple organ systems. Approximately 80% of people with PCD have respiratory distress at birth [<xref rid="ppul71828-bib-0002" ref-type="bibr">2</xref>], 50% have laterality defects (including 6%–12% with heterotaxy [<xref rid="ppul71828-bib-0003" ref-type="bibr">3</xref>, <xref rid="ppul71828-bib-0004" ref-type="bibr">4</xref>]), 80% of men and 60% of women have subfertility [<xref rid="ppul71828-bib-0005" ref-type="bibr">5</xref>], and nearly 40% of children experience hearing loss [<xref rid="ppul71828-bib-0006" ref-type="bibr">6</xref>]. Chronic oto‐sino‐pulmonary infections, bronchiectasis, and chronic productive cough are universal in people with PCD (pwPCD) and are significant contributors to decreased quality of life [<xref rid="ppul71828-bib-0002" ref-type="bibr">2</xref>, <xref rid="ppul71828-bib-0003" ref-type="bibr">3</xref>, <xref rid="ppul71828-bib-0004" ref-type="bibr">4</xref>, <xref rid="ppul71828-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71828-bib-0006" ref-type="bibr">6</xref>]. The bacterial species most often found in PCD airway cultures are <italic toggle="yes">Haemophilus influenzae</italic> (HI), methicillin‐sensitive <italic toggle="yes">Staphylococcus aureus</italic> (MSSA), methicillin‐resistant <italic toggle="yes">Staphylococcus aureus</italic> (MRSA), <italic toggle="yes">Streptococcus pneumoniae</italic>, and <italic toggle="yes">Pseudomonas aeruginosa</italic> (PA) [<xref rid="ppul71828-bib-0002" ref-type="bibr">2</xref>, <xref rid="ppul71828-bib-0007" ref-type="bibr">7</xref>].</p><p>Infection with PA affects up to 20% of children and 45% of adults with PCD [<xref rid="ppul71828-bib-0002" ref-type="bibr">2</xref>, <xref rid="ppul71828-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71828-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71828-bib-0010" ref-type="bibr">10</xref>, <xref rid="ppul71828-bib-0011" ref-type="bibr">11</xref>]. Cross sectional studies have identified an association between PA infection and lower lung function [<xref rid="ppul71828-bib-0012" ref-type="bibr">12</xref>] in pwPCD. The long‐term clinical impact of chronic infections in pwPCD, however, remains unclear. Chronic PA infection in pwPCD has been associated with worse bronchiectasis but the long‐term effect on lung function is variable [<xref rid="ppul71828-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71828-bib-0013" ref-type="bibr">13</xref>]. Only one small study has investigated PCD exacerbations in patients with chronic PA infections and found an association between chronic PA infection and increased exacerbations [<xref rid="ppul71828-bib-0009" ref-type="bibr">9</xref>]. The paucity of studies of PA and other PCD airway infections, and inconsistent definitions of chronic infection in prior studies, have resulted in continued knowledge gaps regarding the clinical impact of chronic airway infection in PCD. Similarly, these knowledge gaps limit clinical decision making and optimal PCD infection management. Treatment of PA in PCD, although likely to be beneficial [<xref rid="ppul71828-bib-0014" ref-type="bibr">14</xref>], varies widely across clinical centers [<xref rid="ppul71828-bib-0015" ref-type="bibr">15</xref>].</p><p>The objective of this single‐center, retrospective study was to investigate the clinical outcomes of chronic airway infection in pwPCD. We hypothesized that chronic airway infection in pwPCD is associated with accelerated lung function decline and a greater rate of pulmonary exacerbations.</p></sec><sec sec-type="methods" id="ppul71828-sec-0060"><label>2</label><title>Methods</title><sec id="ppul71828-sec-0070"><label>2.1</label><title>Study Subjects</title><p>This was a retrospective cohort study of pwPCD seen between 2016 and 2024 at the pediatric and adult clinics of the University of Michigan PCD Clinical and Research Center, established in 2016. Inclusion criteria were a diagnosis of confirmed PCD, and at least one respiratory culture result in the medical records with at least 1 year of data following the culture date. Briefly, the diagnosis of PCD was assigned if an individual met at least two of four clinical features of PCD: (1) unexplained neonatal respiratory distress; (2) year‐round daily productive cough; (3) year‐round nasal congestion; (4) and organ laterality defect, and: (1) biallelic pathogenic or likely pathogenic variants in PCD‐associated genes; and/or (2) a recognized class 1 ciliary ultrastructural defect under transmission electron microscopy (TEM). The study did not include patients with “PCD highly likely” [<xref rid="ppul71828-bib-0016" ref-type="bibr">16</xref>]. Subjects without respiratory culture data and subjects with a gap in clinical care for greater than 1 year were excluded. The study was determined by the University of Michigan IRB to pose no more than minimal risk and informed consent was waived.</p></sec><sec id="ppul71828-sec-0080"><label>2.2</label><title>Microbiological Data</title><p>Respiratory cultures were obtained as part of routine clinical care during outpatient clinic visits or inpatient admissions. Culture data from sputum, oropharyngeal (OP) swabs or bronchoalveolar lavage (BAL) fluid were included. Chronic infection was defined as at least 1 positive culture in 2 out of 3 consecutive years with at least 14 days between cultures [<xref rid="ppul71828-bib-0017" ref-type="bibr">17</xref>].</p></sec><sec id="ppul71828-sec-0090"><label>2.3</label><title>Clinical Data</title><p>The following clinical data were collected from the electronic medical records: year of birth, age, age at PCD diagnosis, ethnic and racial category, body mass index (BMI), situs classification (solitus/inversus/heterotaxy), PCD genotype, TEM result, use of chronic macrolide therapy, use of PA eradication therapy, use of chronic suppressive antimicrobial therapy, respiratory culture results, lung function (percent predicted forced expiratory volume in 1 s (ppFEV1)), and number of pulmonary exacerbations per year (defined as the use of systemic antibiotics prescribed in response to changes in respiratory symptoms, including increased cough, change in sputum volume and/or color, increased dyspnea, fatigue, hemoptysis, or a decline in ppFEV1 [<xref rid="ppul71828-bib-0018" ref-type="bibr">18</xref>, <xref rid="ppul71828-bib-0019" ref-type="bibr">19</xref>]). Exacerbation rates were assessed with an exacerbation rate ratio (ERR), defined as the annual exacerbation rate after onset of chronic infection relative to annual exacerbation rate prior to onset of chronic infection.</p></sec><sec id="ppul71828-sec-0100"><label>2.4</label><title>Statistical Analysis</title><p>Analyses were performed using R version 4.4.1 and package <italic toggle="yes">lme4</italic>. Linear mixed effects models were used to estimate the effect of chronic infection status on ppFEV1, adjusting for the quadratic trend of declining ppFEV1 with age. For patients who had chronic infections, average ppFEV1 was estimated by time from the onset of first infection, controlling for the age of the patient. Repeated measures on patients were modeled using a random intercept and, when possible, a random slope for age. Annual exacerbation rate was similarly analyzed by time from onset of chronic infection using Poisson mixed models, adjusting for year of life. The effect of chronic infection was represented as an exacerbation rate ratio: the rate of annual exacerbations of subjects after onset of chronic infections to subjects before onset of chronic infections. A secondary analysis was adjusted for patients with inner dynein arm and microtubular disorganization defects (IDA/MTD) and chronic macrolide therapy.</p></sec></sec><sec sec-type="results" id="ppul71828-sec-0110"><label>3</label><title>Results</title><sec id="ppul71828-sec-0120"><label>3.1</label><title>Demographics</title><p>A total of 32 patients (12 age ≥18 and 20 age &lt;18) with confirmed PCD and sufficient culture and clinical data, including records of exacerbations and ppFEV1, were included in the study. Seventeen (53%) of the individuals were female, 21 (66%) were white, 4 (13%) were Black, 3 (9%) were Hispanic, and 4 (13%) were Asian. Diagnostic information, including genotype and ciliary ultrastructure, as well as additional clinical information is described in Table <xref rid="ppul71828-tbl-0001" ref-type="table">1</xref>. Chronic infection distribution is described in Table <xref rid="ppul71828-tbl-0002" ref-type="table">2</xref>. Only the most frequently cultured organisms are represented in Table <xref rid="ppul71828-tbl-0002" ref-type="table">2</xref>. Among 776 cultures of all organisms from 32 patients, 57% were sputum, 26% were OP, and 17% were BAL. <italic toggle="yes">Pseudomonas aeruginosa</italic> (<italic toggle="yes">n</italic> = 26) was recovered from OP and sputum cultures at similar frequencies (54% vs 46%). <italic toggle="yes">Haemophilus influenzae</italic> (<italic toggle="yes">n</italic> = 70) was evenly distributed between OP and sputum (40% each) with 20% from BAL. Methicicllin‐sensitive <italic toggle="yes">Staphylococcus aureus</italic> (<italic toggle="yes">n</italic> = 30) was identified predominantly from OP cultures (70%) compared with sputum (30%). <italic toggle="yes">Aspergillus fumigatus</italic> (<italic toggle="yes">n</italic> = 10) was recovered primarily from sputum (90%) with one bronchoalveolar lavage isolate (10%).</p><table-wrap position="float" id="ppul71828-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Diagnostic and clinical features of patients with confirmed PCD.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Age at time of study</th><th align="center" valign="bottom" rowspan="1" colspan="1">Sex</th><th align="center" valign="bottom" rowspan="1" colspan="1">Genotype<xref rid="ppul71828-tbl1-note-0003" ref-type="table-fn">a</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Defect on TEM</th><th align="center" valign="bottom" rowspan="1" colspan="1">Situs</th><th align="center" valign="bottom" rowspan="1" colspan="1">Chronic macrolide therapy</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">ODAD4</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">NA</td><td align="center" valign="top" rowspan="1" colspan="1">SS</td><td align="center" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH5</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">NA</td><td align="center" valign="top" rowspan="1" colspan="1">SIT</td><td align="center" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">M</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH5</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">NA</td><td align="center" valign="top" rowspan="1" colspan="1">SS</td><td align="center" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>4</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>M</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">
+<bold>DNAH5</bold>
+</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>NA</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>SIT</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>No</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">6</td><td align="center" valign="top" rowspan="1" colspan="1">M</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH5</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">NA</td><td align="center" valign="top" rowspan="1" colspan="1">SIT</td><td align="center" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>7</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>M</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">
+<bold>DNAH11</bold>
+</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>NA</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>HTX</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>No</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">7</td><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">CCNO</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">NA</td><td align="center" valign="top" rowspan="1" colspan="1">SS</td><td align="center" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">8</td><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH5</italic>
+<xref rid="ppul71828-tbl1-note-0004" ref-type="table-fn">b</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">ODA and IDA</td><td align="center" valign="top" rowspan="1" colspan="1">SIT</td><td align="center" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">9</td><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF5</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">ODA and IDA</td><td align="center" valign="top" rowspan="1" colspan="1">SS</td><td align="center" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAI1</italic>
+<xref rid="ppul71828-tbl1-note-0004" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">ODA and IDA</td><td align="center" valign="top" rowspan="1" colspan="1">SS</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF5</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">NA</td><td align="center" valign="top" rowspan="1" colspan="1">SIT</td><td align="center" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">11</td><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH5</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">ODA and IDA</td><td align="center" valign="top" rowspan="1" colspan="1">SIT</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">11</td><td align="center" valign="top" rowspan="1" colspan="1">M</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH5</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">ODA and IDA</td><td align="center" valign="top" rowspan="1" colspan="1">SIT</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">12</td><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH11</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Normal</td><td align="center" valign="top" rowspan="1" colspan="1">SIT</td><td align="center" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">12</td><td align="center" valign="top" rowspan="1" colspan="1">M</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">CCDC40</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">IDA with MTD</td><td align="center" valign="top" rowspan="1" colspan="1">HTX</td><td align="center" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">14</td><td align="center" valign="top" rowspan="1" colspan="1">M</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">RPGR</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Normal</td><td align="center" valign="top" rowspan="1" colspan="1">SS</td><td align="center" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">15</td><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF3</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">ODA and IDA</td><td align="center" valign="top" rowspan="1" colspan="1">SS</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">16</td><td align="center" valign="top" rowspan="1" colspan="1">M</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">—</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">ODA</td><td align="center" valign="top" rowspan="1" colspan="1">SS</td><td align="center" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>17</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>M</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">
+<bold>CCDC40</bold>
+</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>IDA with MTD</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>SS</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>Yes</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">17</td><td align="center" valign="top" rowspan="1" colspan="1">M</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">CCNO</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">NA</td><td align="center" valign="top" rowspan="1" colspan="1">SS</td><td align="center" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">18</td><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH11</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">NA</td><td align="center" valign="top" rowspan="1" colspan="1">SIT</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">18</td><td align="center" valign="top" rowspan="1" colspan="1">M</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">CCDC40</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">IDA with MTD</td><td align="center" valign="top" rowspan="1" colspan="1">SS</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">19</td><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">CCDC39</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">IDA with MTD</td><td align="center" valign="top" rowspan="1" colspan="1">SS</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">19</td><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAI2</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">NA</td><td align="center" valign="top" rowspan="1" colspan="1">SS</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">20</td><td align="center" valign="top" rowspan="1" colspan="1">M</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">CCDC40</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">IDA with MTD</td><td align="center" valign="top" rowspan="1" colspan="1">HTX</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">21</td><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">CCDC40</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">IDA with MTD</td><td align="center" valign="top" rowspan="1" colspan="1">SS</td><td align="center" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">22</td><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">CCDC39</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">IDA with MTD</td><td align="center" valign="top" rowspan="1" colspan="1">SS</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">23</td><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">LRRC6</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">NA</td><td align="center" valign="top" rowspan="1" colspan="1">SS</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH11</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">NA</td><td align="center" valign="top" rowspan="1" colspan="1">HTX</td><td align="center" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>36</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>M</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">
+<bold>CCDC65</bold>
+</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>NA</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>SS</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>No</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>38</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>M</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">
+<bold>CCDC114</bold>
+</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>NA</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>SIT</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>Yes</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">40</td><td align="center" valign="top" rowspan="1" colspan="1">M</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAI1</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">NA</td><td align="center" valign="top" rowspan="1" colspan="1">SS</td><td align="center" valign="top" rowspan="1" colspan="1">No</td></tr></tbody></table><table-wrap-foot><fn id="ppul71828-tbl1-note-0001"><p>
+<italic toggle="yes">Note:</italic> Patients with chronic <italic toggle="yes">Pseudomonas aeruginosa</italic> infection are highlighted in bold.</p></fn><fn id="ppul71828-tbl1-note-0002"><p>Abbreviations: HTX, heterotaxy; IDA, inner dynein arm; MTD, microtubular disorganization; ODA, outer dynein arm; SIT, situs inversus totalis; SS, situs solitus; TEM, transmission electron microscopy</p></fn><fn id="ppul71828-tbl1-note-0003"><label>
+<sup>a</sup>
+</label><p>All subjects had pathogenic or likely pathogenic variants in trans if autosomal recessive inheritance or pathogenic hemizygous variants if autosomonal dominant inheritance unless otherwise indicated.</p></fn><fn id="ppul71828-tbl1-note-0004"><label>
+<sup>b</sup>
+</label><p>Single pathogenic allele.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="ppul71828-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Prevalence of chronic infections among patients with PCD (<italic toggle="yes">n</italic> = 32; 12 Adult, 20 Pediatric).</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Organism</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic> (%)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Any chronic infection</td><td align="center" valign="top" rowspan="1" colspan="1">19 (59)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Haemophilus influenzae</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">10 (31)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Pseudomonas aeruginosa</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">5 (16)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Methicillin‐sensitive S<italic toggle="yes">taphylococcus aureus</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2 (6)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Aspergillus fumigatus</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2 (6)</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="ppul71828-sec-0130"><label>3.2</label><title>Association with Lung Function</title><p>Using linear mixed effects modeling, there was no statistically significant difference in ppFEV1 between pwPCD with and without chronic infection, non‐PA chronic infection, chronic HI infection, chronic PA infection, or chronic MSSA infection (Figure <xref rid="ppul71828-fig-0001" ref-type="fig">1</xref> and Table <xref rid="ppul71828-tbl-0003" ref-type="table">3</xref>). There was, however, a significant difference in ppFEV1 between subjects with and without chronic AF infection (mean difference in ppFEV1 = −15.33, 95% CI [−23.54, −6.40], <italic toggle="yes">p</italic> &lt; 0.001, <italic toggle="yes">n</italic> = 2). Very few patients had adequate ppFEV1 data recorded 3 years prior to the onset of infection, significantly limiting the ability to study lung function changes immediately before and after the onset of chronic infection.</p><fig position="float" fig-type="Figure" id="ppul71828-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Change in ppFEV1 among patients with chronic infections. Thin lines represent observed ppFEV1 in patients without chronic infection (red) and with chronic infection (blue); thick lines represent population average estimates based on linear mixed effects models. A, any chronic infection; B, chronic <italic toggle="yes">Pseudomonas aeruginosa</italic>; C, chronic <italic toggle="yes">Aspergillus fumigatus</italic>; D, chronic <italic toggle="yes">Haemophilus influenzae</italic>; E, chronic methicillin‐sensitive <italic toggle="yes">Staphylococcus aureus</italic>. Statistically significant difference between patients with and without chronic infections was found only among those with chronic <italic toggle="yes">Aspergillus fumigatus</italic>. [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PPUL-61-0-g001.webp"/></fig><table-wrap position="float" id="ppul71828-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Difference in predicted lung function and exacerbation rate ratio among subjects with and without chronic infections.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Organism</th><th align="center" valign="bottom" rowspan="1" colspan="1">Mean difference in ppFEV1 (95% CI)<xref rid="ppul71828-tbl3-note-0002" ref-type="table-fn">a</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">ERR (95% CI)*</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Any chronic infection</td><td align="center" valign="top" rowspan="1" colspan="1">−0.21 (−4.03, 3.66)</td><td align="center" valign="top" rowspan="1" colspan="1">0.915</td><td align="center" valign="top" rowspan="1" colspan="1">1.68 (1.21, 2.33)</td><td align="center" valign="top" rowspan="1" colspan="1">0.002</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Any non‐PA chronic infection</td><td align="center" valign="top" rowspan="1" colspan="1">−0.15 (−4.18, 3.82)</td><td align="center" valign="top" rowspan="1" colspan="1">0.940</td><td align="center" valign="top" rowspan="1" colspan="1">1.41 (0.90, 2.20)</td><td align="center" valign="top" rowspan="1" colspan="1">0.130</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Haemophilus influenzae</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">−3.40 (−8.18, 1.04)</td><td align="center" valign="top" rowspan="1" colspan="1">0.134</td><td align="center" valign="top" rowspan="1" colspan="1">1.29 (0.72, 2.30)</td><td align="center" valign="top" rowspan="1" colspan="1">0.388</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Pseudomonas aeruginosa</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">−0.68 (−11.79, 11.24)</td><td align="center" valign="top" rowspan="1" colspan="1">0.906</td><td align="center" valign="top" rowspan="1" colspan="1">5.03 (1.41, 18.0)</td><td align="center" valign="top" rowspan="1" colspan="1">0.013</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">MSSA</td><td align="center" valign="top" rowspan="1" colspan="1">5.47 (−3.66, 14.20)</td><td align="center" valign="top" rowspan="1" colspan="1">0.228</td><td align="center" valign="top" rowspan="1" colspan="1">0.41 (0.16, 1.08)</td><td align="center" valign="top" rowspan="1" colspan="1">0.072</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Aspergillus fumigatus</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">−15.33 (−23.54, −6.40)</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 0.001</td><td align="center" valign="top" rowspan="1" colspan="1">2.19 (0.39, 12.30)</td><td align="center" valign="top" rowspan="1" colspan="1">0.373</td></tr></tbody></table><table-wrap-foot><fn id="ppul71828-tbl3-note-0001"><p>ERR, exacerbation rate ratio; MSSA, Methicillin‐sensitive <italic toggle="yes">Staphylococcus aureus</italic>; PA, <italic toggle="yes">Pseudomonas aeruginosa.</italic>
+</p></fn><fn id="ppul71828-tbl3-note-0002"><label>
+<sup>a</sup>
+</label><p>Adjusted for patient age and controlling for repeated measures.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="ppul71828-sec-0140"><label>3.3</label><title>Exacerbation Rates</title><p>The mean annual exacerbation rate was 1.7 (SD 1.2) among those with any chronic infection and 0.8 (SD 1.0) among those without chronic infections (<italic toggle="yes">p</italic> = 0.031, Kruskal‐Wallis test). The mean annual exacerbation rate was 0.7 (SD 0.4) among those with chronic PA infection and 1.5 (SD 1.3) among those without chronic PA (<italic toggle="yes">p</italic> = 0.184, Kruskal‐Wallis test). The ERR was significantly greater than 1 among subjects with any chronic infection, and those with chronic PA infection (Table <xref rid="ppul71828-tbl-0003" ref-type="table">3</xref>). The risk for exacerbation was greatest approximately 1 year after onset of chronic infection but gradually returned to the baseline exacerbation rate approximately 3 years after onset of chronic infection (Figure <xref rid="ppul71828-fig-0002" ref-type="fig">2</xref>).</p><fig position="float" fig-type="Figure" id="ppul71828-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Predicted annual exacerbation rate within 3 years before and 3 years after onset of chronic infection. Data points (with 95% confidence interval) represent predicted annual exacerbation rate in patients using Poisson mixed effects models. A, any chronic infection; B, chronic <italic toggle="yes">Pseudomonas aeruginosa</italic>; C, chronic <italic toggle="yes">Aspergillus fumigatus</italic>; D, chronic <italic toggle="yes">Haemophilus influenzae</italic>; E, chronic methicillin‐sensitive <italic toggle="yes">Staphylococcus aureus</italic>. [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PPUL-61-0-g002.webp"/></fig><p>Adjusted analyses accounting for IDA/MTD and chronic macrolide therapy yielded similar results. No significant difference in ppFEV<sub>1</sub> was identified among subjects with chronic infections, with the exception of AF. The adjusted ERR for chronic infection was 1.71 (95% CI: 1.23–2.38); meaningful analysis of chronic PA infection was not possible given the small number of affected subjects. The five subjects with chronic PA infection harbored distinct genotypes (<italic toggle="yes">DNAH5</italic>, <italic toggle="yes">DNAH11</italic>, <italic toggle="yes">CCDC40</italic>, <italic toggle="yes">CCDC65</italic>, <italic toggle="yes">CCDC114</italic>). Biopsy‐confirmed IDA/MTD was present in one subject, two received chronic macrolide therapy, two had situs inversus totalis, and one had heterotaxy. Immune and splenic function were not assessed.</p></sec></sec><sec sec-type="discussion" id="ppul71828-sec-0150"><label>4</label><title>Discussion</title><p>In this single‐center, retrospective study of chronic airway infection in pwPCD, the majority (59%) had a chronic airway infection, including 16% with chronic PA. Chronic infection was not significantly associated with differences in ppFEV1, with the exception of chronic AF. Pulmonary exacerbations significantly increased after onset of chronic infections, particularly among those with chronic PA infection, with the most pronounced increase 1 year after onset of infection.</p><p>Prior studies of the impact of chronic airway infection in PCD have shown mixed results. In large multi‐center cohorts, individuals with PA in culture had lower FEV1 <italic toggle="yes">Z</italic>‐scores, particularly among adults [<xref rid="ppul71828-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71828-bib-0010" ref-type="bibr">10</xref>, <xref rid="ppul71828-bib-0011" ref-type="bibr">11</xref>, <xref rid="ppul71828-bib-0012" ref-type="bibr">12</xref>, <xref rid="ppul71828-bib-0020" ref-type="bibr">20</xref>]. Other studies showed no effect of PA on lung function [<xref rid="ppul71828-bib-0013" ref-type="bibr">13</xref>, <xref rid="ppul71828-bib-0021" ref-type="bibr">21</xref>]. Little is known about the effect of chronic PA over time. A large longitudinal European study identified an overall mean reduction in FEV1 <italic toggle="yes">Z</italic>‐score of −0.06 when obtained in the proximity of positive PA cultures but the effect on the longitudinal rate of decline was not significant [<xref rid="ppul71828-bib-0022" ref-type="bibr">22</xref>]. Whereas previous studies of chronic PA infection in cystic fibrosis (CF) identified a clear impact on longitudinal lung function, long‐term effects on lung function in PCD were not found in the current study and others [<xref rid="ppul71828-bib-0022" ref-type="bibr">22</xref>]. Data on the long‐term impact of chronic PA are likely influenced by the variation in PA treatment regimens. In our study, among the 5 pwPCD with chronic PA infection, all received eradication treatment at the onset of infection, four were treated with chronic suppressive nebulized antimicrobial therapy, and two were treated with chronic macrolide therapy. Aggressive treatment of PA is a common practice at European PCD Centers and recommended by Better Experimental Approaches to Treat Primary Ciliary Dyskinesia (BEAT‐PCD), potentially explaining the trivial effect of PA on lung function seen at European centers [<xref rid="ppul71828-bib-0023" ref-type="bibr">23</xref>].</p><p>Pulmonary exacerbations were defined in this study as respiratory tract symptoms leading to the initiation of systemic antibiotics excluding chronic antibiotics such as azithromycin or nebulized tobramycin. Annual exacerbation rates in this study were similar to exacerbation rates reported in other studies using similar definitions of pulmonary exacerbations [<xref rid="ppul71828-bib-0019" ref-type="bibr">19</xref>]. The current study identified a greater rate of exacerbations in pwPCF after development of chronic PA infection. Similarly, a European study identified greater exacerbation rates and more severe bronchiectasis among patients with chronic PA infections but no significant difference in lung function [<xref rid="ppul71828-bib-0009" ref-type="bibr">9</xref>].</p><p>Lung function was lower among the two pwPCD with chronic AF infection. Both pwPCD had a negative diagnostic workup for allergic bronchopulmonary aspergillosis (ABPA), a complex immune hypersensitivity reaction to AF reported among patients with obstructive lung diseases including CF. In CF, ABPA and non‐ABPA fungal infections have been associated with adverse clinical outcomes [<xref rid="ppul71828-bib-0024" ref-type="bibr">24</xref>, <xref rid="ppul71828-bib-0025" ref-type="bibr">25</xref>]. However, besides rare case reports [<xref rid="ppul71828-bib-0026" ref-type="bibr">26</xref>], very little is known about the effects of AF infections in PCD. Though limited by only two pwPCD, these results suggest a potentially important focus for future studies.</p><p>Chronic infection with HI was found in 10 pwPCD (31%) in our cohort and was not associated with significant differences in predicted ppFEV1. Other studies have similarly reported that HI does not lead to worsening lung function [<xref rid="ppul71828-bib-0021" ref-type="bibr">21</xref>, <xref rid="ppul71828-bib-0027" ref-type="bibr">27</xref>]. Exacerbations rates were greater after chronic HI infection (ERR 1.29 [95% CI 0.72, 2.30]) but did not reach statistical significance (<italic toggle="yes">p</italic> = 0.388). Since HI is among the most common bacteria identified in sputum samples of patients with PCD [<xref rid="ppul71828-bib-0028" ref-type="bibr">28</xref>] and 31% of pwPCD had chronic HI infection, the impact of chronic HI infection in pwPCD warrants further study.</p><p>Adjusted analyses accounting for factors expected to influence clinical severity, including IDA/MTD and chronic macrolide therapy, yielded results consistent with the primary analyses: chronic infection was not associated with impaired lung function but remained associated with a higher exacerbation rate. These analyses were limited by small sample sizes, and larger studies are warranted to better characterize the relationship between chronic infections and disease‐specific factors—including genotype, ciliary ultrastructure, and therapeutic interventions—in pwPCD.</p><p>Comparison of data across studies is limited by variable definitions of chronic infection/bacterial colonization. Research definitions of chronic infection/colonization in PCD differ considerably by the number of positive cultures, the length of time the infection exists and the interval of time between infections, compromising the ability to compare results [<xref rid="ppul71828-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71828-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71828-bib-0011" ref-type="bibr">11</xref>, <xref rid="ppul71828-bib-0020" ref-type="bibr">20</xref>, <xref rid="ppul71828-bib-0021" ref-type="bibr">21</xref>]. Culture frequency is variable within and across PCD centers, particularly during the COVID‐19 pandemic, limiting the utility of encounter‐based criteria traditionally used in CF. However, annualized culture criteria (number of years with positive cultures) has demonstrated similar prevalence and duration of chronic PA as the more traditional encounter‐based culture methods in CF [<xref rid="ppul71828-bib-0029" ref-type="bibr">29</xref>]. Therefore, to account for the variability in culture frequency and align with realistic clinical care, we adopted a modified version of a validated tool in which chronic infection is defined as at least 1 positive culture in 2 out of 3 consecutive years with at least 14 days between positive cultures [<xref rid="ppul71828-bib-0017" ref-type="bibr">17</xref>].</p><p>The study is limited by a small sample size, particularly when analyzing individual cohorts of subjects with chronic infections. Lung function data were sparse 3 years prior to onset of infection. Exacerbation rates before and after infection, however, were more complete and suitable for predictive mixed effects modeling. In spring 2024, spirometry reference equations were changed from the Third National Health and Nutrition Examination Survey (NHANES III) equations to Global Lung Function Initiative (GLI) standards. Given that data collection ended shortly thereafter, this transition is unlikely to have substantially influenced ppFEV<sub>1</sub> outcomes. The incidence of pulmonary exacerbations in CF decreased during the COVID‐19 pandemic for multiple reasons, including reduced clinical exposures, masking, and social distancing [<xref rid="ppul71828-bib-0030" ref-type="bibr">30</xref>]. Our estimates of annual exacerbation rates during this time period, therefore, might have inadequately captured a typical exacerbation rate. However, the study was specifically designed to evaluate differences in exacerbation between patients with and without chronic infection, not the absolute rate per year. The study was also limited by the variability in care between pediatric and adult patients. However, whereas 12/32 subjects in the cohort were adults over the age of 18 at the time of the study, 29/32 were managed in the pediatric clinical center, ensuring relatively consistent clinical practices. Lastly, the impact of infections is incomplete without an analysis of co‐infections and immune function, particularly in patients with heterotaxy. Larger multi‐center studies would be required for this analysis.</p><p>In conclusion, this study explored clinical outcomes in people with confirmed PCD and chronic airway infection in the context of contemporary antimicrobial prescribing practices at a PCD Foundation Clinical and Research Center using a practical definition of chronic infection. Chronic infection with AF was associated with a significant difference in lung function. Chronic infection with PA was associated with a greater rate of pulmonary exacerbations. Larger, multi‐center studies, with the future PCD Foundation Registry, are needed to thoroughly explore the long‐term clinical outcomes. The impact of chronic infections found in this study suggests a need to re‐evaluate the infection prevention and control guidelines at PCD Foundation Clinical and Research Centers to reduce transmission of infections with potentially adverse clinical outcomes. This study, and others, provide a framework for future prospective studies and, when considered alongside expert consensus and standardized guideline development, may ultimately contribute to improvements in clinical care.</p></sec><sec id="ppul71828-sec-0160"><title>Author Contributions</title><p>
+<bold>Thomas G. Saba:</bold> conceptualization, investigation, funding acquisition, writing – original draft, methodology, validation, visualization, writing – review and editing, formal analysis, project administration, data curation, supervision, resources. <bold>Madsen Zimbric:</bold> conceptualization, investigation, methodology, validation, writing – review and editing, formal analysis, data curation, resources. <bold>Harlan McCaffery:</bold> methodology, writing – review and editing, formal analysis, data curation. <bold>Lindsay J. Caverly:</bold> conceptualization, investigation, funding acquisition, writing – original draft, methodology, validation, visualization, writing – review and editing, formal analysis, project administration, data curation, supervision, resources.</p></sec><sec id="ppul71828-sec-0190"><title>Ethics Statement</title><p>The study was deemed exempt by the University of Michigan Institutional Review Board.</p></sec><sec sec-type="COI-statement" id="ppul71828-sec-0200"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec id="ppul71828-sec-0230"><title>Scientific Meetings</title><p>Study results were presented in the form of a poster at the PCD On the Move conference in Minneapolis, Minnesota in August 2025.</p></sec></body><back><ack id="ppul71828-sec-0170"><title>Acknowledgments</title><p>PCD Foundation and GDMCC Early Career Investigator Award. Rare Disease Foundation.</p></ack><sec sec-type="data-availability" id="ppul71828-sec-0220"><title>Data Availability Statement</title><p>The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.</p></sec><ref-list content-type="cited-references" id="ppul71828-bibl-0001"><title>References</title><ref id="ppul71828-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul71828-cit-0001">
+<string-name name-style="western">
+<given-names>W. B.</given-names>
+<surname>Hannah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. A.</given-names>
+<surname>Seifert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Truty</surname>
+</string-name>, et al., “<article-title>The Global Prevalence and Ethnic Heterogeneity of Primary Ciliary Dyskinesia Gene Variants: A Genetic Database Analysis</article-title>,” <source>Lancet Respiratory Medicine</source>
+<volume>10</volume>, no. <issue>5</issue> (May <year>2022</year>): <fpage>459</fpage>–<lpage>468</lpage>, <pub-id pub-id-type="doi">10.1016/S2213-2600(21)00453-7</pub-id>.<pub-id pub-id-type="pmid">35051411</pub-id>
+<pub-id pub-id-type="pmcid">PMC9064931</pub-id></mixed-citation></ref><ref id="ppul71828-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul71828-cit-0002">
+<string-name name-style="western">
+<given-names>P. G.</given-names>
+<surname>Noone</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sannuti</surname>
+</string-name>, et al., “<article-title>Primary Ciliary Dyskinesia</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>169</volume>, no. <issue>4</issue> (February <year>2004</year>): <fpage>459</fpage>–<lpage>467</lpage>, <pub-id pub-id-type="doi">10.1164/rccm.200303-365OC</pub-id>.<pub-id pub-id-type="pmid">14656747</pub-id>
+</mixed-citation></ref><ref id="ppul71828-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul71828-cit-0003">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ferkol</surname>
+</string-name>, et al., “<article-title>Laterality Defects Other Than Situs Inversus Totalis in Primary Ciliary Dyskinesia</article-title>,” <source>Chest</source>
+<volume>146</volume>, no. <issue>5</issue> (November <year>2014</year>): <fpage>1176</fpage>–<lpage>1186</lpage>, <pub-id pub-id-type="doi">10.1378/chest.13-1704</pub-id>.<pub-id pub-id-type="pmid">24577564</pub-id>
+<pub-id pub-id-type="pmcid">PMC4219335</pub-id></mixed-citation></ref><ref id="ppul71828-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul71828-cit-0004">
+<string-name name-style="western">
+<given-names>M. P.</given-names>
+<surname>Kennedy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Omran</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, et al., “<article-title>Congenital Heart Disease and Other Heterotaxic Defects in a Large Cohort of Patients With Primary Ciliary Dyskinesia</article-title>,” <source>Circulation</source>
+<volume>115</volume>, no. <issue>22</issue> (June <year>2007</year>): <fpage>2814</fpage>–<lpage>2821</lpage>, <pub-id pub-id-type="doi">10.1161/CIRCULATIONAHA.106.649038</pub-id>.<pub-id pub-id-type="pmid">17515466</pub-id>
+</mixed-citation></ref><ref id="ppul71828-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul71828-cit-0005">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Newman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chopra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Dossett</surname>
+</string-name>, et al., “<article-title>The Impact of Primary Ciliary Dyskinesia on Female and Male Fertility: A Narrative Review</article-title>,” <source>Human Reproduction Update</source>
+<volume>29</volume>, no. <issue>3</issue> (May <year>2023</year>): <fpage>347</fpage>–<lpage>367</lpage>, <pub-id pub-id-type="doi">10.1093/humupd/dmad003</pub-id>.<pub-id pub-id-type="pmid">36721921</pub-id>
+<pub-id pub-id-type="pmcid">PMC10152180</pub-id></mixed-citation></ref><ref id="ppul71828-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul71828-cit-0006">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Zawawi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dell</surname>
+</string-name>, et al., “<article-title>Otolaryngology Manifestations of Primary Ciliary Dyskinesia: A Multicenter Study</article-title>,” <source>Otolaryngology–Head and Neck Surgery</source>
+<volume>166</volume>, no. <issue>3</issue> (March <year>2022</year>): <fpage>540</fpage>–<lpage>547</lpage>, <pub-id pub-id-type="doi">10.1177/01945998211019320</pub-id>.<pub-id pub-id-type="pmid">34154450</pub-id>
+<pub-id pub-id-type="pmcid">PMC9194911</pub-id></mixed-citation></ref><ref id="ppul71828-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul71828-cit-0007">
+<string-name name-style="western">
+<given-names>C. D.</given-names>
+<surname>Wijers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Chmiel</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Gaston</surname>
+</string-name>, “<article-title>Bacterial Infections in Patients With Primary Ciliary Dyskinesia: Comparison with Cystic Fibrosis</article-title>,” <source>Chronic Respiratory Disease</source>
+<volume>14</volume>, no. <issue>4</issue> (November <year>2017</year>): <fpage>392</fpage>–<lpage>406</lpage>, <pub-id pub-id-type="doi">10.1177/1479972317694621</pub-id>.<pub-id pub-id-type="pmid">29081265</pub-id>
+<pub-id pub-id-type="pmcid">PMC5729729</pub-id></mixed-citation></ref><ref id="ppul71828-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul71828-cit-0008">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Cohen‐Cymberknoh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Weigert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Gileles‐Hillel</surname>
+</string-name>, et al., “<article-title>Clinical Impact of Pseudomonas Aeruginosa Colonization in Patients With Primary Ciliary Dyskinesia</article-title>,” <source>Respiratory Medicine</source>
+<volume>131</volume> (October <year>2017</year>): <fpage>241</fpage>–<lpage>246</lpage>, <pub-id pub-id-type="doi">10.1016/j.rmed.2017.08.028</pub-id>.<pub-id pub-id-type="pmid">28947038</pub-id>
+</mixed-citation></ref><ref id="ppul71828-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul71828-cit-0009">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Piatti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>De Santi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Farolfi</surname>
+</string-name>, et al., “<article-title>Exacerbations and Pseudomonas Aeruginosa Colonization Are Associated With Altered Lung Structure and Function in Primary Ciliary Dyskinesia</article-title>,” <source>BMC Pediatrics</source>
+<volume>20</volume>, no. <issue>1</issue> (April <year>2020</year>): <fpage>158</fpage>, <pub-id pub-id-type="doi">10.1186/s12887-020-02062-4</pub-id>.<pub-id pub-id-type="pmid">32284045</pub-id>
+<pub-id pub-id-type="pmcid">PMC7153224</pub-id></mixed-citation></ref><ref id="ppul71828-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul71828-cit-0010">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Roden</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Görlich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Omran</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Peters</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Große‐Onnebrink</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. C.</given-names>
+<surname>Kahl</surname>
+</string-name>, “<article-title>A Retrospective Analysis of the Pathogens in the Airways of Patients With Primary Ciliary Dyskinesia</article-title>,” <source>Respiratory Medicine</source>
+<volume>156</volume> (September <year>2019</year>): <fpage>69</fpage>–<lpage>77</lpage>, <pub-id pub-id-type="doi">10.1016/j.rmed.2019.08.009</pub-id>.<pub-id pub-id-type="pmid">31437650</pub-id>
+</mixed-citation></ref><ref id="ppul71828-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul71828-cit-0011">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>MacNeill</surname>
+</string-name>, et al., “<article-title>A Longitudinal Study Characterising a Large Adult Primary Ciliary Dyskinesia Population</article-title>,” <source>European Respiratory Journal</source>
+<volume>48</volume>, no. <issue>2</issue> (August <year>2016</year>): <fpage>441</fpage>–<lpage>450</lpage>, <pub-id pub-id-type="doi">10.1183/13993003.00209-2016</pub-id>.<pub-id pub-id-type="pmid">27288033</pub-id>
+</mixed-citation></ref><ref id="ppul71828-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul71828-cit-0012">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Rubbo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kant</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>Associations Between Respiratory Pathogens and Lung Function in Primary Ciliary Dyskinesia: Cross‐Sectional Analysis From the PROVALF‐PCD Cohort</article-title>,” <source>ERJ Open Research</source>
+<volume>10</volume>, no. <issue>5</issue> (September <year>2024</year>): <elocation-id>00253‐2024</elocation-id>, <pub-id pub-id-type="doi">10.1183/23120541.00253-2024</pub-id>.<pub-id pub-id-type="pmid">39351386</pub-id>
+<pub-id pub-id-type="pmcid">PMC11440376</pub-id></mixed-citation></ref><ref id="ppul71828-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul71828-cit-0013">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pifferi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Pioggia</surname>
+</string-name>, et al., “<article-title>Evaluation of Pulmonary Disease Using Static Lung Volumes in Primary Ciliary Dyskinesia</article-title>,” <source>Thorax</source>
+<volume>67</volume>, no. <issue>11</issue> (November <year>2012</year>): <fpage>993</fpage>–<lpage>999</lpage>, <pub-id pub-id-type="doi">10.1136/thoraxjnl-2011-200137</pub-id>.<pub-id pub-id-type="pmid">22771515</pub-id>
+</mixed-citation></ref><ref id="ppul71828-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul71828-cit-0014">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gatt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shaw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Wee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Solomon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Dell</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ratjen</surname>
+</string-name>, “<article-title>Efficacy of Antibiotic Eradication Therapy of Early</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>20</volume>, no. <issue>6</issue> (June <year>2023</year>): <fpage>854</fpage>–<lpage>860</lpage>, <pub-id pub-id-type="doi">10.1513/AnnalsATS.202210-858OC</pub-id>.<pub-id pub-id-type="pmid">36753426</pub-id>
+</mixed-citation></ref><ref id="ppul71828-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul71828-cit-0015">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Crowley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Holgersen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Nielsen</surname>
+</string-name>, “<article-title>Variation in Treatment Strategies for the Eradication of Pseudomonas Aeruginosa in Primary Ciliary Dyskinesia Across European Centers</article-title>,” <source>Chronic Respiratory Disease</source>
+<volume>16</volume> (<year>2019</year>): <elocation-id>1479972318787919</elocation-id>, <pub-id pub-id-type="doi">10.1177/1479972318787919</pub-id>.<pub-id pub-id-type="pmid">30021461</pub-id>
+<pub-id pub-id-type="pmcid">PMC6302970</pub-id></mixed-citation></ref><ref id="ppul71828-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul71828-cit-0016">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kinghorn</surname>
+</string-name>, et al., “<article-title>European Respiratory Society and American Thoracic Society Guidelines for the Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>66</volume> (September <year>2025</year>): <elocation-id>2500745</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.00745-2025</pub-id>.<pub-id pub-id-type="pmid">41005984</pub-id>
+<pub-id pub-id-type="pmcid">PMC13101888</pub-id></mixed-citation></ref><ref id="ppul71828-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul71828-cit-0017">
+<string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Green</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Collaco</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. E.</given-names>
+<surname>McDougal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Naughton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Blackman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. R.</given-names>
+<surname>Cutting</surname>
+</string-name>, “<article-title>Heritability of Respiratory Infection With Pseudomonas Aeruginosa in Cystic Fibrosis</article-title>,” <source>Journal of Pediatrics</source>
+<volume>161</volume>, no. <issue>2</issue> (August <year>2012</year>): <fpage>290</fpage>–<lpage>295.e1</lpage>, <pub-id pub-id-type="doi">10.1016/j.jpeds.2012.01.042</pub-id>.<pub-id pub-id-type="pmid">22364820</pub-id>
+<pub-id pub-id-type="pmcid">PMC3682831</pub-id></mixed-citation></ref><ref id="ppul71828-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul71828-cit-0018">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Gahleitner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Amorim</surname>
+</string-name>, et al., “<article-title>Pulmonary Exacerbations in Patients with Primary Ciliary Dyskinesia: An Expert Consensus Definition for Use in Clinical Trials</article-title>,” <source>ERJ Open Research</source>
+<volume>5</volume>, no. <issue>1</issue> (February <year>2019</year>): <elocation-id>00147‐2018</elocation-id>, <pub-id pub-id-type="doi">10.1183/23120541.00147-2018</pub-id>.<pub-id pub-id-type="pmid">30723730</pub-id>
+<pub-id pub-id-type="pmcid">PMC6355979</pub-id></mixed-citation></ref><ref id="ppul71828-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul71828-cit-0019">
+<string-name name-style="western">
+<given-names>H. E.</given-names>
+<surname>Kobbernagel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. F.</given-names>
+<surname>Buchvald</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. G.</given-names>
+<surname>Haarman</surname>
+</string-name>, et al., “<article-title>Efficacy and Safety of Azithromycin Maintenance Therapy in Primary Ciliary Dyskinesia (BESTCILIA): A Multicentre, Double‐Blind, Randomised, Placebo‐Controlled Phase 3 Trial</article-title>,” <source>Lancet Respiratory Medicine</source>
+<volume>8</volume>, no. <issue>5</issue> (May <year>2020</year>): <fpage>493</fpage>–<lpage>505</lpage>, <pub-id pub-id-type="doi">10.1016/S2213-2600(20)30058-8</pub-id>.<pub-id pub-id-type="pmid">32380069</pub-id>
+</mixed-citation></ref><ref id="ppul71828-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul71828-cit-0020">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Frija‐Masson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Bassinet</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Honoré</surname>
+</string-name>, et al., “<article-title>Clinical Characteristics, Functional Respiratory Decline and Follow‐Up in Adult Patients With Primary Ciliary Dyskinesia</article-title>,” <source>Thorax</source>
+<volume>72</volume>, no. <issue>2</issue> (February <year>2017</year>): <fpage>154</fpage>–<lpage>160</lpage>, <pub-id pub-id-type="doi">10.1136/thoraxjnl-2015-207891</pub-id>.<pub-id pub-id-type="pmid">27382041</pub-id>
+</mixed-citation></ref><ref id="ppul71828-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul71828-cit-0021">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Maglione</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Nielsen</surname>
+</string-name>, et al., “<article-title>Multicenter Analysis of Body Mass Index, Lung Function, and Sputum Microbiology in Primary Ciliary Dyskinesia</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>49</volume>, no. <issue>12</issue> (December <year>2014</year>): <fpage>1243</fpage>–<lpage>1250</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.22984</pub-id>.<pub-id pub-id-type="pmid">24420929</pub-id>
+</mixed-citation></ref><ref id="ppul71828-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul71828-cit-0022">
+<string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Holgersen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Marthin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Raidt</surname>
+</string-name>, et al., “<article-title>Long‐Term Lung Function and</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>22</volume> (October <year>2024</year>): <fpage>216</fpage>–<lpage>225</lpage>, <pub-id pub-id-type="doi">10.1513/AnnalsATS.202404-340OC</pub-id>.<pub-id pub-id-type="pmid">39447114</pub-id></mixed-citation></ref><ref id="ppul71828-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul71828-cit-0023">
+<string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Marthin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boon</surname>
+</string-name>, et al., “<article-title>International BEAT‐PCD Consensus Statement for Infection Prevention and Control for Primary Ciliary Dyskinesia in Collaboration With ERN‐LUNG PCD Core Network and Patient Representatives</article-title>,” <source>ERJ Open Research</source>
+<volume>7</volume>, no. <issue>3</issue> (July <year>2021</year>): <elocation-id>00301‐2021</elocation-id>, <pub-id pub-id-type="doi">10.1183/23120541.00301-2021</pub-id>.<pub-id pub-id-type="pmcid">PMC8326680</pub-id><pub-id pub-id-type="pmid">34350277</pub-id></mixed-citation></ref><ref id="ppul71828-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul71828-cit-0024">
+<string-name name-style="western">
+<given-names>I. A.</given-names>
+<surname>Janahi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Rehman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Al‐Naimi</surname>
+</string-name>, “<article-title>Allergic Bronchopulmonary Aspergillosis in Patients With Cystic Fibrosis</article-title>,” <source>Annals of Thoracic Medicine</source>
+<volume>12</volume>, no. <issue>2</issue> (<year>2017</year>): <fpage>74</fpage>–<lpage>82</lpage>, <pub-id pub-id-type="doi">10.4103/atm.ATM_231_16</pub-id>.<pub-id pub-id-type="pmid">28469716</pub-id>
+<pub-id pub-id-type="pmcid">PMC5399694</pub-id></mixed-citation></ref><ref id="ppul71828-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul71828-cit-0025">
+<string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Faerber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Kawut</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Hadjiliadis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Hong</surname>
+</string-name>, “<article-title>The Real‐World Effectiveness of Antifungals in People With Cystic Fibrosis and</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>22</volume> (October <year>2024</year>): <fpage>193</fpage>–<lpage>199</lpage>, <pub-id pub-id-type="doi">10.1513/AnnalsATS.202312-1070OC</pub-id>.<pub-id pub-id-type="pmcid">PMC11808554</pub-id><pub-id pub-id-type="pmid">39388639</pub-id></mixed-citation></ref><ref id="ppul71828-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="ppul71828-cit-0026">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Allaer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lejeune</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Mordacq</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Deschildre</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Thumerelle</surname>
+</string-name>, “<article-title>Primary Ciliary Dyskinesia and Fungal Infections: Two Cases of Allergic Bronchopulmonary Aspergillosis in Children</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>57</volume>, no. <issue>7</issue> (July <year>2022</year>): <fpage>1809</fpage>–<lpage>1813</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.25945</pub-id>.<pub-id pub-id-type="pmid">35475304</pub-id>
+</mixed-citation></ref><ref id="ppul71828-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="ppul71828-cit-0027">
+<string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. W.</given-names>
+<surname>Ferkol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rosenfeld</surname>
+</string-name>, et al., “<article-title>Clinical Features of Childhood Primary Ciliary Dyskinesia by Genotype and Ultrastructural Phenotype</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>191</volume>, no. <issue>3</issue> (February <year>2015</year>): <fpage>316</fpage>–<lpage>324</lpage>, <pub-id pub-id-type="doi">10.1164/rccm.201409-1672OC</pub-id>.<pub-id pub-id-type="pmid">25493340</pub-id>
+<pub-id pub-id-type="pmcid">PMC4351577</pub-id></mixed-citation></ref><ref id="ppul71828-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="ppul71828-cit-0028">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ziminski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zimbric</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>McCaffery</surname>
+</string-name>, et al., “<article-title>Respiratory Bacterial Epidemiology at Three Primary Ciliary Dyskinesia Clinical Centers</article-title>,” <source>Journal of the Pediatric Infectious Diseases Society</source>
+<volume>15</volume>, no. <issue>7</issue> (June <year>2026</year>): <elocation-id>piag048</elocation-id>, <pub-id pub-id-type="doi">10.1093/jpids/piag048</pub-id>.<pub-id pub-id-type="pmid">42364173</pub-id>
+</mixed-citation></ref><ref id="ppul71828-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="ppul71828-cit-0029">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rosenfeld</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. V.</given-names>
+<surname>Faino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Onchiri</surname>
+</string-name>, et al., “<article-title>Comparing Encounter‐Based and Annualized Chronic Pseudomonas Infection Definitions in Cystic Fibrosis</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>21</volume>, no. <issue>1</issue> (January <year>2022</year>): <fpage>40</fpage>–<lpage>44</lpage>, <pub-id pub-id-type="doi">10.1016/j.jcf.2021.07.020</pub-id>.<pub-id pub-id-type="pmid">34393091</pub-id>
+</mixed-citation></ref><ref id="ppul71828-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="ppul71828-cit-0030">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Patel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Thompson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Slaven</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. B.</given-names>
+<surname>Sanders</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Ren</surname>
+</string-name>, “<article-title>Reduction of Pulmonary Exacerbations in Young Children with Cystic Fibrosis During the COVID‐19 Pandemic</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>56</volume>, no. <issue>5</issue> (May <year>2021</year>): <fpage>1271</fpage>–<lpage>1273</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.25250</pub-id>.<pub-id pub-id-type="pmid">33434352</pub-id>
+<pub-id pub-id-type="pmcid">PMC8014497</pub-id></mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,164 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Clinical and genetic analysis of two patients with primary ciliary dyskinesia caused by a novel variant of DNAAF2 |\n| PMID                       | 38053031 |\n| DOI                        | 10.1186/s12887-023-04185-w |\n| Publication year           | 2023 |\n| Country                    | China (Henan Children’s Hospital) |\n| Study design               | Case report / Family study |\n| Total study population     | 4 (2 siblings, 2 parents) |\n| PCD population             | 2 |\n| Non-PCD/control population | 2 (Parents, carriers) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed individual case descriptions for two siblings (II:1 and II:2). It explicitly links specific clinical phenotypes (symptoms, imaging findings), diagnostic test results (nNO values, TEM findings), and genetic variants to each identified patient. |\n| Main limitation               | Supplementary materials are mentioned but not included in the Markdown; however, the main text contains sufficient data for patient-level extraction. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Methods, Results |\n| Age                 | Yes          | Individual | 2                                       | Methods, Table 1 |\n| Sex                 | Yes          | Individual | 2                                       | Methods, Table 1 |\n| Birth history       | Partial      | Individual | 2                                       | Methods (Full term, no remarkable family history) |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Results (Narrative & Fig 1 captions) |\n| Neonatal history    | Partial      | Individual | 2                                       | Methods (Born full term); Results (II:2 runny nose at 2 months) |\n| Situs abnormalities | Yes          | Individual | 2                                       | Results (II:2 intestine malrotation; II:1 none reported) |\n| nNO                 | Yes          | Individual | 2                                       | Results (Specific values provided) |\n| TEM                 | Yes          | Individual | 1                                       | Results (II:2 only; II:1 not explicitly stated as having TEM in text, though implied by diagnosis context, only II:2 has explicit TEM description) |\n| HSVM                | No           | Not reported | 0                                       | Not mentioned in text |\n| IF                  | No           | Not reported | 0                                       | Not mentioned in text |\n| Genetic variants    | Yes          | Individual | 2                                       | Results, Figures 2-3, Table 1 |\n| Final diagnosis     | Yes          | Individual | 2                                       | Abstract, Results |\n| Symptom onset       | Yes          | Individual | 2                                       | Results (II:1: 2 months prior to visit/recurrent for 5 years; II:2: 1 month prior/runny nose since 2 months) |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 2 (Siblings II:1 and II:2).\n2. **Number of individually identifiable patients:** 2.\n3. **Number of patients with individual clinical phenotype information:** 2.\n4. **Number of patients with individual diagnostic information:** 2 (Both have nNO and Genetics; II:2 also has TEM).\n5. **Number of patients with both individual clinical and diagnostic information:** 2.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 2.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"The proband, a 7-year-old girl (II:1) and a 10-month-boy (II:2)...\" | Methods - Patients | Explicit identifiers II:1 and II:2 used throughout. |\n| Clinical Phenotype II:1 | \"The proband II:1 presented with wet cough and running nose for 2 months... recurrent respiratory tract infection for almost 5 years.\" | Results | Detailed symptom history linked to II:1. |\n| Diagnostic Data II:1 | \"Her nNO concentration (11.55nL/min) was well below the PCD-specific nNO cutoff value...\" | Results | Specific nNO value linked to II:1. |\n| Clinical Phenotype II:2 | \"The proband II:2 presented with cough and runny nose for one month. Actually, the runny nose initially started at the age of 2 months.\" | Results | Detailed symptom history linked to II:2. |\n| Diagnostic Data II:2 | \"His nNO was 9.84nL/min... By transmission electron microscopy (TEM), ODAs and IDAs of bronchial cilia were not clearly displayed...\" | Results | Specific nNO and TEM findings linked to II:2. |\n| Genetic Linkage | \"Two compound heterozygous variants in DNAAF2 were found in both siblings... NM_018139: c.156 C > A ... and ... NM_018139: c.177_178insA\" | Results | Variants confirmed in both siblings via WES/Sanger. |\n| Situs/Other | \"Due to a history of emesis, he [II:2] was diagnosed as intestine malrotation...\" | Results | Specific congenital abnormality linked to II:2. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Material 1-4, Figs 1-4 referenced in text).\n- **Content included in Markdown:** No.\n- **Potential additional patient data:** Likely includes follow-up images (HRCT, otoscopy) and possibly more detailed lab tables.\n- **Requires further review:** No, the main text provides sufficient core patient-level data for A1 classification. However, supplementary figures could enhance phenotypic detail if available.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article clearly distinguishes between two individual patients (siblings), providing specific demographic, clinical, diagnostic (nNO, TEM, Imaging), and genetic data for each. The linkage between these data points and the specific patient identifiers is unambiguous.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Clinical and genetic analysis of two patients with primary ciliary dyskinesia caused by a novel variant of DNAAF2",
+    "doi": "10.1186/s12887-023-04185-w",
+    "pmid": "38053031",
+    "publication_year": 2023,
+    "country": "China",
+    "study_design": "Case report / Family study",
+    "study_population": {
+      "total_population": 4,
+      "pcd_population": 2,
+      "non_pcd_population": 2,
+      "control_population": 2
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article provides detailed individual case descriptions for two siblings (II:1 and II:2). It explicitly links specific clinical phenotypes, diagnostic test results (nNO, TEM), and genetic variants to each identified patient.",
+      "main_limitation": "Supplementary materials are mentioned but not included in the Markdown; however, the main text contains sufficient data for patient-level extraction.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "TEM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Results section details symptoms present before diagnosis (e.g., II:1 had recurrent infections for 5 years; II:2 had runny nose since 2 months).",
+      "limitations": "None significant for the purpose of identifying pre-diagnostic features."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "The proband, a 7-year-old girl (II:1) and a 10-month-boy (II:2)...",
+        "section_or_table": "Methods - Patients",
+        "interpretation": "Explicit identifiers II:1 and II:2 used throughout."
+      },
+      {
+        "judgment": "Clinical Phenotype II:1",
+        "original_text": "The proband II:1 presented with wet cough and running nose for 2 months... recurrent respiratory tract infection for almost 5 years.",
+        "section_or_table": "Results",
+        "interpretation": "Detailed symptom history linked to II:1."
+      },
+      {
+        "judgment": "Diagnostic Data II:1",
+        "original_text": "Her nNO concentration (11.55nL/min) was well below the PCD-specific nNO cutoff value...",
+        "section_or_table": "Results",
+        "interpretation": "Specific nNO value linked to II:1."
+      },
+      {
+        "judgment": "Clinical Phenotype II:2",
+        "original_text": "The proband II:2 presented with cough and runny nose for one month. Actually, the runny nose initially started at the age of 2 months.",
+        "section_or_table": "Results",
+        "interpretation": "Detailed symptom history linked to II:2."
+      },
+      {
+        "judgment": "Diagnostic Data II:2",
+        "original_text": "His nNO was 9.84nL/min... By transmission electron microscopy (TEM), ODAs and IDAs of bronchial cilia were not clearly displayed...",
+        "section_or_table": "Results",
+        "interpretation": "Specific nNO and TEM findings linked to II:2."
+      },
+      {
+        "judgment": "Genetic Linkage",
+        "original_text": "Two compound heterozygous variants in DNAAF2 were found in both siblings... NM_018139: c.156 C > A ... and ... NM_018139: c.177_178insA",
+        "section_or_table": "Results",
+        "interpretation": "Variants confirmed in both siblings via WES/Sanger."
+      },
+      {
+        "judgment": "Situs/Other",
+        "original_text": "Due to a history of emesis, he [II:2] was diagnosed as intestine malrotation...",
+        "section_or_table": "Results",
+        "interpretation": "Specific congenital abnormality linked to II:2."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article clearly distinguishes between two individual patients (siblings), providing specific demographic, clinical, diagnostic (nNO, TEM, Imaging), and genetic data for each. The linkage between these data points and the specific patient identifiers is unambiguous."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "38053031",
+    "model": "qwen3.8-flash",
+    "content_sha256": "9d22cb197aef5889d0df1eb75143f109a28bb16529ba539bcddf38723061972c",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:07.287030+00:00"
+  }
+}

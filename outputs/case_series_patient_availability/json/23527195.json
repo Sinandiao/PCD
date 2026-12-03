@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | LRRC6 Mutation Causes Primary Ciliary Dyskinesia with Dynein Arm Defects |\n| PMID                       | 23527195 |\n| DOI                        | 10.1371/journal.pone.0059436 |\n| Publication year           | 2013 |\n| Country                    | Not explicitly reported (Authors affiliated with Israel/US institutions; patients from Palestinian families) |\n| Study design               | Case series / Genetic linkage study |\n| Total study population     | 5 PCD patients + family members (parents/siblings mentioned but not individually detailed in tables) |\n| PCD population             | 5 |\n| Non-PCD/control population | Healthy controls mentioned for cell culture comparisons, no individual patient-level data provided |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides a table (Table 1) listing 5 specific patients with unique identifiers (e.g., A III-1), demographic data (age, gender), clinical manifestations (OM, RS, BR), laterality status, ultrastructural defects, and nasal NO values. These findings are clearly linked to the individuals. |\n| Main limitation               | Detailed temporal history (age at onset of specific symptoms) is not provided for each patient, only current age. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 5                                       | Table 1           |\n| Age                 | Yes          | Individual | 5                                       | Table 1           |\n| Sex                 | Yes          | Individual | 5                                       | Table 1           |\n| Birth history       | No           | Not reported | 0                                     |                   |\n| Clinical phenotypes | Yes          | Individual | 5                                       | Table 1           |\n| Neonatal history    | No           | Not reported | 0                                     |                   |\n| Situs abnormalities | Yes          | Individual | 5                                       | Table 1           |\n| nNO                 | Partial      | Individual | 4 (1 ND)                                | Table 1           |\n| TEM                 | Yes          | Individual | 5                                       | Table 1           |\n| HSVM                | Unclear      | Group-level | 0                                      | Text mentions 'no ciliary motion' generally |\n| IF                  | Unclear      | Group-level | 0                                      | Figures show representative cells |\n| Genetic variants    | Yes          | Individual | 5                                       | Text/Table 1      |\n| Final diagnosis     | Yes          | Individual | 5                                       | Table 1           |\n| Symptom onset       | No           | Not reported | 0                                     |                   |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 5.\n2. Number of individually identifiable patients: 5.\n3. Number of patients with individual clinical phenotype information: 5.\n4. Number of patients with individual diagnostic information: 5 (TEM/Laterality/nNO).\n5. Number of patients with both individual clinical and diagnostic information: 5.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 5 (Clinical manifestations listed, though timing is absent).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Patient ... A III-1 ... A III-2 ... A III-4 ... B III 1 ... B III 4\" | Table 1 | Five distinct patients are identified by pedigree position. |\n| Demographics | \"Age (years) ... Gender\" | Table 1 | Individual age and sex are reported for all 5 patients. |\n| Clinical Phenotype | \"Clinical manifestations ... OM, RS, BR\" | Table 1 | Specific respiratory/ENT symptoms are attributed to each patient. |\n| Diagnostic Findings | \"Laterality ... Ultrastructural defects ... Nasal NO (ppb)\" | Table 1 | Key diagnostic markers (Situs, TEM defect, nNO) are linked to specific patients. |\n| Genetic Linkage | \"The five affected individuals were homozygous for the mutated allele\" | Results | Confirms genetic status applies to the 5 patients in Table 1. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Figure S1, S2, Video S1, S2).\n- **Content included in Markdown:** Descriptions of contents are present, but raw data/images/videos are not included in the text representation.\n- **Potential additional patient data:** Unlikely to contain new *individual* patient-level clinical data beyond what is in Table 1, as supplementary figures focus on cellular/molecular validation (IF, RT-PCR) using representative samples or pooled data.\n- **Requires further review:** No, the main text provides sufficient patient-level data for classification A1.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides clear, tabulated patient-level data linking demographics, clinical symptoms, and diagnostic results (TEM, nNO, Laterality) for 5 individuals.",
+  "assessment": {
+    "publication_id": null,
+    "title": "LRRC6 Mutation Causes Primary Ciliary Dyskinesia with Dynein Arm Defects",
+    "doi": "10.1371/journal.pone.0059436",
+    "pmid": "23527195",
+    "publication_year": 2013,
+    "country": null,
+    "study_design": "Case series / Genetic linkage study",
+    "study_population": {
+      "total_population": 5,
+      "pcd_population": 5,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Table 1 provides explicit patient-level data for 5 individuals, including identifiers, demographics, clinical manifestations, laterality, ultrastructural defects, and nasal NO values. These findings are reliably linked to specific patients.",
+      "main_limitation": "Temporal details of symptom onset are not provided for individual patients.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 5,
+      "patients_with_individual_phenotypes": 5,
+      "patients_with_individual_diagnostic_data": 5,
+      "patients_with_linked_clinical_and_diagnostic_data": 5,
+      "patients_with_pre_diagnostic_information": 5
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "HSVM": {
+        "availability": "Unclear",
+        "data_level": "Group-level",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "Unclear",
+        "data_level": "Group-level",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "temporal_information": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 lists clinical manifestations (OM, RS, BR) for each patient.",
+      "limitations": "Age at onset of these symptoms is not reported."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification and demographics",
+        "original_text": "Table 1 Clinical characteristics of PCD subjects with LRRC6 mutant alleles. | Patient | Age (years) | Gender | ... | A III-1 | 28 | F |",
+        "section_or_table": "Table 1",
+        "interpretation": "Five patients are individually identified with age and sex."
+      },
+      {
+        "judgment": "Clinical phenotypes linked to patients",
+        "original_text": "| A III-1 | ... | Clinical manifestations | ... | OM, RS, BR |",
+        "section_or_table": "Table 1",
+        "interpretation": "Specific clinical symptoms are attributed to patient A III-1."
+      },
+      {
+        "judgment": "Diagnostic findings linked to patients",
+        "original_text": "| A III-1 | ... | Laterality | Ultrastructural defects | Nasal NO (ppb) | ... | SI | ODA – IDA | 46.7 |",
+        "section_or_table": "Table 1",
+        "interpretation": "Laterality, TEM defects, and nNO levels are linked to patient A III-1."
+      },
+      {
+        "judgment": "Genetic confirmation",
+        "original_text": "The five affected individuals were homozygous for the mutated allele",
+        "section_or_table": "Results",
+        "interpretation": "Confirms that the 5 patients in Table 1 share the same genetic variant."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains a structured table with high-quality, linked patient-level data covering demographics, clinical symptoms, and key diagnostic tests (TEM, nNO, Situs)."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "23527195",
+    "model": "qwen3.8-flash",
+    "content_sha256": "3631fe48e4d11b9402dbbca0369a554a1ab70d9c3dc566ef12cd14043fa4a8b8",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:51:41.947850+00:00"
+  }
+}

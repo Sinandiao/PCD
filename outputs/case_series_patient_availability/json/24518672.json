@@ -1,0 +1,158 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Targeted NGS gene panel identifies mutations in RSPH1 causing primary ciliary dyskinesia and a common mechanism for ciliary central pair agenesis due to radial spoke defects |\n| PMID                       | 24518672 |\n| DOI                        | 10.1093/hmg/ddu046 |\n| Publication year           | 2014 |\n| Country                    | UK (Inferred from affiliations: Institute of Child Health/Great Ormond Street Hospital, Wellcome Trust Sanger Institute) |\n| Study design               | Genetic study / Case series within a cohort |\n| Total study population     | 70 genetically undefined PCD patients |\n| PCD population             | 70 |\n| Non-PCD/control population | Not explicitly numbered in text, but controls used for comparison |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed individual-level clinical phenotypes, diagnostic results (TEM, HSVM, nNO), and genetic variants for specific identified patients (PCD-166 II:1 and PCD-282 III:1). These data points are explicitly linked to these individuals in the text and tables. |\n| Main limitation               | Detailed clinical history is primarily available for two index cases; other affected family members are mentioned but lack comprehensive individual data in the main text. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Results section, Table 1 |\n| Age                 | Partial      | Individual | 2 (implied by 'neonatal' history and current status) | Results section |\n| Sex                 | Yes          | Individual | 2                                       | Results section |\n| Birth history       | Partial      | Individual | 2 (Neonatal respiratory distress reported) | Results section |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Results section |\n| Neonatal history    | Yes          | Individual | 2                                       | Results section |\n| Situs abnormalities | Yes          | Individual | 2 (Normal laterality specified)         | Results section |\n| nNO                 | Partial      | Individual | 1 (PCD-166 II:1 only)                   | Results section |\n| TEM                 | Yes          | Individual | 2                                       | Results section, Figure 3 |\n| HSVM                | Yes          | Individual | 2                                       | Results section |\n| IF                  | Yes          | Individual | 2                                       | Results section, Figures 4-6 |\n| Genetic variants    | Yes          | Individual | 2                                       | Table 1, Results section |\n| Final diagnosis     | Yes          | Individual | 2                                       | Abstract, Results section |\n| Symptom onset       | Partial      | Individual | 2 (Neonatal onset implied)              | Results section |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 70 (cohort size).\n2. **Number of individually identifiable patients:** 2 (PCD-166 II:1 and PCD-282 III:1 are named/identified with full data). Other family members (e.g., PCD-282 III:4) are mentioned but have less complete data.\n3. **Number of patients with individual clinical phenotype information:** 2.\n4. **Number of patients with individual diagnostic information:** 2.\n5. **Number of patients with both individual clinical and diagnostic information:** 2.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 2.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Two of five CP loss/transposition defect cases within the cohort (PCD-166 II:1 and PCD-282 III:1) were found to carry low-frequency biallelic variants...\" | Results | Explicit patient IDs are provided for the key cases. |\n| Clinical Phenotype | \"Both are females with typical symptoms of PCD including neonatal respiratory distress episodes. In later life both continued to suffer chronic disease symptoms of productive cough, rhinitis and sinusitis, recurrent respiratory infections and congestive lung symptoms.\" | Results | Detailed individual clinical history is provided for PCD-166 II:1 and PCD-282 III:1. |\n| Diagnostic Linkage | \"Nasal nitric oxide in PCD-166 II:1 was greatly reduced consistent with other PCD patients, measuring 50 and 79 ppb...\" | Results | nNO result is explicitly linked to PCD-166 II:1. |\n| Genetic Linkage | \"PCD-166 II:1 ... carried compound heterozygous RSPH1 variants consisting of a splice-site change c.275-2A>C ... and a nonsense variant in exon 4, c.281G>A; p.Trp94*.\" | Results | Specific genetic variants are attributed to specific patients. |\n| TEM Linkage | \"Transmission electron microscopy (TEM) ... revealed loss of the CP apparatus with a 9 + 0 pattern in 11% and 22% of cilia in PCD-166 II:1... PCD-282 III:1 showed similar results with 30% of cross sections having the 9 + 0 pattern...\" | Results | Quantitative TEM findings are linked to specific patients. |\n| Laterality | \"In total four affected individuals in both families were confirmed to carry RSPH1 mutations, none of whom had laterality defects...\" | Results | Laterality status is confirmed for the group of affected individuals, including the index cases. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Material, Videos S1-S5, Supplementary Data).\n- **Content included in Markdown:** No (Only references to videos and data files are present; actual content is not embedded).\n- **Potential additional patient data:** Likely contains raw sequencing data or video clips, but no new textual patient-level clinical data is expected beyond what is in the main text.\n- **Requires further review:** No, the main text provides sufficient patient-level data for A1 classification.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article clearly distinguishes individual patients (PCD-166 II:1 and PCD-282 III:1) and provides rich, linked data across demographics, clinical phenotypes, diagnostic tests (TEM, HSVM, nNO), and genetics. This allows for the creation of high-quality patient records suitable for a PCD clinical screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Targeted NGS gene panel identifies mutations in RSPH1 causing primary ciliary dyskinesia and a common mechanism for ciliary central pair agenesis due to radial spoke defects",
+    "doi": "10.1093/hmg/ddu046",
+    "pmid": "24518672",
+    "publication_year": 2014,
+    "country": "UK",
+    "study_design": "Genetic study / Case series",
+    "study_population": {
+      "total_population": 70,
+      "pcd_population": 70,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article provides detailed individual-level clinical phenotypes, diagnostic results (TEM, HSVM, nNO), and genetic variants for specific identified patients (PCD-166 II:1 and PCD-282 III:1). These data points are explicitly linked to these individuals in the text and tables.",
+      "main_limitation": "Detailed clinical history is primarily available for two index cases; other affected family members are mentioned but lack comprehensive individual data in the main text.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Results section describes neonatal respiratory distress and subsequent chronic symptoms for PCD-166 II:1 and PCD-282 III:1 prior to genetic confirmation.",
+      "limitations": "Exact ages at symptom onset are not numerically specified, though 'neonatal' is stated."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "Two of five CP loss/transposition defect cases within the cohort (PCD-166 II:1 and PCD-282 III:1) were found to carry low-frequency biallelic variants...",
+        "section_or_table": "Results",
+        "interpretation": "Explicit patient IDs are provided for the key cases."
+      },
+      {
+        "judgment": "Clinical Phenotype",
+        "original_text": "Both are females with typical symptoms of PCD including neonatal respiratory distress episodes. In later life both continued to suffer chronic disease symptoms of productive cough, rhinitis and sinusitis, recurrent respiratory infections and congestive lung symptoms.",
+        "section_or_table": "Results",
+        "interpretation": "Detailed individual clinical history is provided for PCD-166 II:1 and PCD-282 III:1."
+      },
+      {
+        "judgment": "Diagnostic Linkage",
+        "original_text": "Nasal nitric oxide in PCD-166 II:1 was greatly reduced consistent with other PCD patients, measuring 50 and 79 ppb...",
+        "section_or_table": "Results",
+        "interpretation": "nNO result is explicitly linked to PCD-166 II:1."
+      },
+      {
+        "judgment": "Genetic Linkage",
+        "original_text": "PCD-166 II:1 ... carried compound heterozygous RSPH1 variants consisting of a splice-site change c.275-2A>C ... and a nonsense variant in exon 4, c.281G>A; p.Trp94*.",
+        "section_or_table": "Results",
+        "interpretation": "Specific genetic variants are attributed to specific patients."
+      },
+      {
+        "judgment": "TEM Linkage",
+        "original_text": "Transmission electron microscopy (TEM) ... revealed loss of the CP apparatus with a 9 + 0 pattern in 11% and 22% of cilia in PCD-166 II:1... PCD-282 III:1 showed similar results with 30% of cross sections having the 9 + 0 pattern...",
+        "section_or_table": "Results",
+        "interpretation": "Quantitative TEM findings are linked to specific patients."
+      },
+      {
+        "judgment": "Laterality",
+        "original_text": "In total four affected individuals in both families were confirmed to carry RSPH1 mutations, none of whom had laterality defects...",
+        "section_or_table": "Results",
+        "interpretation": "Laterality status is confirmed for the group of affected individuals, including the index cases."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article clearly distinguishes individual patients (PCD-166 II:1 and PCD-282 III:1) and provides rich, linked data across demographics, clinical phenotypes, diagnostic tests (TEM, HSVM, nNO), and genetics. This allows for the creation of high-quality patient records suitable for a PCD clinical screening dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "24518672",
+    "model": "qwen3.8-flash",
+    "content_sha256": "303aa478096d8cbe92e018321531b968d59f853808caa430cee78a071a695472",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:18.962541+00:00"
+  }
+}

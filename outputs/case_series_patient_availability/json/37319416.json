@@ -1,0 +1,158 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Whole-exome sequencing identified novel DNAH5 homozygous variants in two consanguineous families with primary ciliary dyskinesia |\n| PMID                       | 37319416 |\n| DOI                        | 10.1097/CM9.0000000000002736 |\n| Publication year           | 2023 (Cited as 2024 in supplementary, but header says 2023) |\n| Country                    | China (Inferred from Chinese Medical Journal and author affiliations context, though not explicitly stated in text body) |\n| Study design               | Case Report / Series |\n| Total study population     | 2 patients |\n| PCD population             | 2 patients |\n| Non-PCD/control population | Not reported |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed individual case descriptions for two distinct patients (Patient I and Patient II). For each patient, specific demographic data, clinical phenotypes (respiratory, upper airway, situs abnormalities), diagnostic test results (nNO, CT, Lung Function), and genetic findings are explicitly linked to the individual identity. This meets the criteria for explicitly extractable patient-level clinical data. |\n| Main limitation               | Limited sample size (N=2). Some diagnostic tests (TEM, HSVM) were only performed on Patient I; Patient II refused further exams. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Text: \"Patient I\", \"Patient II\" |\n| Age                 | Yes          | Individual | 2                                       | Text: \"30-year-old male\", \"48-year-old man\" |\n| Sex                 | Yes          | Individual | 2                                       | Text: \"male\", \"man\" |\n| Birth history       | No           | Not reported | 0                                     | Not mentioned |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Text: Recurrent infections, cough, sinusitis, bronchiectasis |\n| Neonatal history    | Unclear      | Not reported | 0                                     | Not explicitly mentioned |\n| Situs abnormalities | Yes          | Individual | 2                                       | Text: \"situs inversus\" for both |\n| nNO                 | Yes          | Individual | 2                                       | Text: Specific values for Patient I (10.8) and Patient II (2.4) |\n| TEM                 | Partial      | Individual | 1                                       | Text/Figure: Only Patient I had TEM |\n| HSVM                | Partial      | Individual | 1                                       | Text: Only Patient I had HSVA |\n| IF                  | No           | Not reported | 0                                     | Not mentioned |\n| Genetic variants    | Yes          | Individual | 2                                       | Text: Specific DNAH5 variants for each patient |\n| Final diagnosis     | Yes          | Individual | 2                                       | Text: Diagnosed with PCD/Kartagener syndrome |\n| Symptom onset       | Partial      | Individual | 2                                       | Text: \"since childhood\" (Pt I), \">40 years\" (Pt II) |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 2\n2. Number of individually identifiable patients: 2\n3. Number of patients with individual clinical phenotype information: 2\n4. Number of patients with individual diagnostic information: 2\n5. Number of patients with both individual clinical and diagnostic information: 2\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 2\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Patient I was a 30-year-old male.\" | Paragraph 2 | Explicit identifier and demographics for Patient 1. |\n| Patient Identification | \"Patient II was a 48-year-old man...\" | Paragraph 4 | Explicit identifier and demographics for Patient 2. |\n| Clinical Phenotype (Pt I) | \"He had recurrent respiratory infections since childhood... CT showed sinusitis, bronchiectasis, and situs inversus\" | Paragraph 2 | Links chronic symptoms and structural abnormalities to Patient I. |\n| Diagnostic Data (Pt I) | \"His nasal nitric oxide (nNO) concentration was significantly lower than normal: 10.8 nL/min\" | Paragraph 2 | Specific diagnostic value linked to Patient I. |\n| Genetic Data (Pt I) | \"A novel homozygous variant, c.7979A >G (p.Asn2660Ser), in DNAH5... was identified\" | Paragraph 2 | Specific genetic finding linked to Patient I. |\n| Clinical Phenotype (Pt II) | \"experienced recurrent coughing for more than 40 years... CT also showed sinusitis, bronchiectasis, and situs inversus\" | Paragraph 4 | Links chronic symptoms and structural abnormalities to Patient II. |\n| Diagnostic Data (Pt II) | \"The patient's nNO was 2.4 nL/min.\" | Paragraph 4 | Specific diagnostic value linked to Patient II. |\n| Genetic Data (Pt II) | \"Whole-exome sequencing revealed a homozygous variant in exon37 of DNAH5, c.6086G > A (p.Gly2029Asp)\" | Paragraph 4 | Specific genetic finding linked to Patient II. |\n| Linkage Limitation | \"Patient II... refused any other PCD-related examinations.\" | Paragraph 4 | Explains absence of TEM/HSVM for Patient II. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Figures 1A-F, Supplementary Video 1).\n- **Content included in Markdown:** No, only references to them are present.\n- **Potential additional patient data:** Likely contains images of CT scans, Sanger sequencing traces, and video of cilia motion, which support the textual claims but do not add new tabular patient-level data types beyond what is described in the text.\n- **Requires further review:** No, the text description is sufficient for A1 classification.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\nReason: The article clearly distinguishes two patients and provides comprehensive, linked data including demographics, specific clinical phenotypes (Kartagener syndrome features), quantitative diagnostic results (nNO, lung function), and specific genetic variants for each individual. This allows for high-quality extraction into a patient-level dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Whole-exome sequencing identified novel DNAH5 homozygous variants in two consanguineous families with primary ciliary dyskinesia",
+    "doi": "10.1097/CM9.0000000000002736",
+    "pmid": "37319416",
+    "publication_year": 2023,
+    "country": "China",
+    "study_design": "Case Report",
+    "study_population": {
+      "total_population": 2,
+      "pcd_population": 2,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Two distinct patients are described with explicit identifiers (Patient I, Patient II). Each patient has linked demographic, clinical phenotype, diagnostic (nNO, CT, LFT), and genetic data. The relationship between identity and data is unambiguous.",
+      "main_limitation": "Small sample size (N=2); incomplete diagnostic workup for Patient II due to refusal.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "TEM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "HSVM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Patient I: 'recurrent respiratory infections since childhood'. Patient II: 'recurrent coughing for more than 40 years'.",
+      "limitations": "Exact age at first symptom or consultation is not provided, only duration relative to current age."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient I Demographics and Phenotype",
+        "original_text": "Patient I was a 30-year-old male. He had recurrent respiratory infections since childhood... CT showed sinusitis, bronchiectasis, and situs inversus",
+        "section_or_table": "Paragraph 2",
+        "interpretation": "Links age, sex, and specific clinical findings to Patient I."
+      },
+      {
+        "judgment": "Patient I Diagnostics",
+        "original_text": "His nasal nitric oxide (nNO) concentration was significantly lower than normal: 10.8 nL/min... High-speed video analysis (HSVA) showed immotile cilia... electron microscopy... showed a significant ODA defect",
+        "section_or_table": "Paragraph 2",
+        "interpretation": "Provides specific diagnostic values and results for Patient I."
+      },
+      {
+        "judgment": "Patient I Genetics",
+        "original_text": "A novel homozygous variant, c.7979A >G (p.Asn2660Ser), in DNAH5... was identified",
+        "section_or_table": "Paragraph 2",
+        "interpretation": "Identifies specific genetic variant for Patient I."
+      },
+      {
+        "judgment": "Patient II Demographics and Phenotype",
+        "original_text": "Patient II was a 48-year-old man who had experienced recurrent coughing for more than 40 years... CT also showed sinusitis, bronchiectasis, and situs inversus",
+        "section_or_table": "Paragraph 4",
+        "interpretation": "Links age, sex, and specific clinical findings to Patient II."
+      },
+      {
+        "judgment": "Patient II Diagnostics",
+        "original_text": "The patient's nNO was 2.4 nL/min.",
+        "section_or_table": "Paragraph 4",
+        "interpretation": "Provides specific diagnostic value for Patient II."
+      },
+      {
+        "judgment": "Patient II Genetics",
+        "original_text": "Whole-exome sequencing revealed a homozygous variant in exon37 of DNAH5, c.6086G > A (p.Gly2029Asp)",
+        "section_or_table": "Paragraph 4",
+        "interpretation": "Identifies specific genetic variant for Patient II."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains fully linked patient-level data for two individuals, including demographics, clinical phenotypes, diagnostic results, and genetic variants, suitable for direct extraction into a PCD screening dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "37319416",
+    "model": "qwen3.8-flash",
+    "content_sha256": "90c68f8d77430883b07ca614f975cff269fd830a12b2790f7a925340d392139e",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:54:09.610201+00:00"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Whole genome sequencing enhances molecular diagnosis of primary ciliary dyskinesia |\n| PMID                       | 39115449 |\n| DOI                        | 10.1002/ppul.27200 |\n| Publication year           | 2024 |\n| Country                    | United Kingdom (Edinburgh, London) |\n| Study design               | Observational cohort / Diagnostic utility study |\n| Total study population     | 8 patients with PCD |\n| PCD population             | 8 |\n| Non-PCD/control population | Not reported (parents included for segregation analysis only) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides a detailed table (Table 1) listing individual patient identifiers (Case 1-8), demographics, clinical phenotypes (symptoms, neonatal history, situs status), and diagnostic results (TEM, nNO). Table 2 links specific genetic variants to these same case numbers. This allows for the reliable extraction of linked patient-level data. |\n| Main limitation               | Some temporal data (e.g., exact age at symptom onset vs. diagnosis) is limited to 'Age at diagnosis' in the table; detailed narrative descriptions are sparse for some cases. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 8                                       | Table 1, Table 2 |\n| Age                 | Yes          | Individual | 8                                       | Table 1 (Age at diagnosis/recruitment) |\n| Sex                 | Yes          | Individual | 8                                       | Table 1 |\n| Birth history       | Partial      | Individual | 8 (NRD status)                          | Table 1 (NRD column) |\n| Clinical phenotypes | Yes          | Individual | 8                                       | Table 1 (Cough, infections, etc.) |\n| Neonatal history    | Yes          | Individual | 8                                       | Table 1 (NRD column) |\n| Situs abnormalities | Yes          | Individual | 8                                       | Table 1 (Situs inversus/Dextrocardia columns) |\n| nNO                 | Yes          | Individual | 6 (Values given for Cases 1,2,3,4,6,7,8; Case 5 U) | Table 1 |\n| TEM                 | Yes          | Individual | 8                                       | Table 1 (Ciliary ultrastructure) |\n| HSVM                | Partial      | Individual | 8 (Motility described as Static/Dysmotile/Unknown/N/A) | Table 1 (Cilia motility) |\n| IF                  | No           | Not reported | 0                                     | Not mentioned in tables/text |\n| Genetic variants    | Yes          | Individual | 8                                       | Table 2 |\n| Final diagnosis     | Yes          | Individual | 8                                       | Text/Table 1 context |\n| Symptom onset       | Unclear      | Mixed      | 0 (Only age at diagnosis provided)      | Table 1 |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 8.\n2. Number of individually identifiable patients: 8.\n3. Number of patients with individual clinical phenotype information: 8.\n4. Number of patients with individual diagnostic information: 8.\n5. Number of patients with both individual clinical and diagnostic information: 8.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 8 (Clinical symptoms like chronic wet cough, recurrent infections, and NRD are listed per patient).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Case number\" column lists 1 through 8. | Table 1 | Explicit patient identifiers allow linking rows across tables. |\n| Clinical Phenotype Linkage | \"Case 1... Chronic wet cough Y... Recurrent infections Y... Situs inversus N\" | Table 1 | Specific symptoms are attributed to specific case numbers. |\n| Diagnostic Linkage | \"Case 1... Ciliary ultrastructure Absent outer dynein arms... nNO <5\" | Table 1 | Diagnostic test results are linked to the same case identifier. |\n| Genetic Linkage | \"Case 1... DNAH5... c.5281C>T... Compound heterozygous\" | Table 2 | Genetic variants are explicitly assigned to Case 1. |\n| Cross-table Consistency | \"All three cases with biallelic variants in DNAH5 were shown to have absence or defects of outer dynein arms on TEM... Case 1 and Case 2 also shown to have static cilia (Table 1...)\" | Results Text | Confirms that Table 1 and Table 2 refer to the same individuals. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supporting Information S1, Figures 1-4, Videos S1-S3, Tables S1-S3).\n- **Content Included in Markdown:** No. Only references to them are present.\n- **Potential Additional Patient Data:** Likely contains detailed variant breakpoints, additional family member data, and potentially more granular clinical notes or video evidence of ciliary beat patterns.\n- **Requires Further Review:** Yes, if higher resolution temporal data or specific functional assay details (beyond static/dysmotile) are needed.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides a complete matrix of 8 patients with linked demographic, clinical, diagnostic (TEM/nNO), and genetic data. It is highly suitable for constructing a small but high-quality patient-level dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Whole genome sequencing enhances molecular diagnosis of primary ciliary dyskinesia",
+    "doi": "10.1002/ppul.27200",
+    "pmid": "39115449",
+    "publication_year": 2024,
+    "country": "United Kingdom",
+    "study_design": "Observational cohort / Diagnostic utility study",
+    "study_population": {
+      "total_population": 8,
+      "pcd_population": 8,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article provides a detailed table (Table 1) listing individual patient identifiers (Case 1-8), demographics, clinical phenotypes, and diagnostic results. Table 2 links specific genetic variants to these same case numbers. This allows for the reliable extraction of linked patient-level data.",
+      "main_limitation": "Some temporal data (e.g., exact age at symptom onset vs. diagnosis) is limited to 'Age at diagnosis' in the table; detailed narrative descriptions are sparse for some cases.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 8,
+      "patients_with_individual_phenotypes": 8,
+      "patients_with_individual_diagnostic_data": 8,
+      "patients_with_linked_clinical_and_diagnostic_data": 8,
+      "patients_with_pre_diagnostic_information": 8
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "HSVM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "temporal_information": {
+        "availability": "Unclear",
+        "data_level": "Mixed",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 lists clinical symptoms such as 'Chronic wet cough', 'Recurrent infections', and 'Neonatal respiratory distress' for each case prior to or leading up to diagnosis.",
+      "limitations": "Exact dates of symptom onset are not provided, only binary presence/absence and age at diagnosis."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": true
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "\"Case number\" column lists 1 through 8.",
+        "section_or_table": "Table 1",
+        "interpretation": "Explicit patient identifiers allow linking rows across tables."
+      },
+      {
+        "judgment": "Clinical Phenotype Linkage",
+        "original_text": "\"Case 1... Chronic wet cough Y... Recurrent infections Y... Situs inversus N\"",
+        "section_or_table": "Table 1",
+        "interpretation": "Specific symptoms are attributed to specific case numbers."
+      },
+      {
+        "judgment": "Diagnostic Linkage",
+        "original_text": "\"Case 1... Ciliary ultrastructure Absent outer dynein arms... nNO <5\"",
+        "section_or_table": "Table 1",
+        "interpretation": "Diagnostic test results are linked to the same case identifier."
+      },
+      {
+        "judgment": "Genetic Linkage",
+        "original_text": "\"Case 1... DNAH5... c.5281C>T... Compound heterozygous\"",
+        "section_or_table": "Table 2",
+        "interpretation": "Genetic variants are explicitly assigned to Case 1."
+      },
+      {
+        "judgment": "Cross-table Consistency",
+        "original_text": "\"All three cases with biallelic variants in DNAH5 were shown to have absence or defects of outer dynein arms on TEM... Case 1 and Case 2 also shown to have static cilia (Table 1...)\"",
+        "section_or_table": "Results Text",
+        "interpretation": "Confirms that Table 1 and Table 2 refer to the same individuals."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article provides a complete matrix of 8 patients with linked demographic, clinical, diagnostic (TEM/nNO), and genetic data. It is highly suitable for constructing a small but high-quality patient-level dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "39115449",
+    "model": "qwen3.8-flash",
+    "content_sha256": "fd5f91545f9615b49b0f60af662c9c600d771dfe12b5e5f729b85519f55fc09b",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:54:58.227622+00:00"
+  }
+}

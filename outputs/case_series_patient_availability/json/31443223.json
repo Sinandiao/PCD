@@ -1,0 +1,188 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Clinical and Genetic Analysis of Children with Kartagener Syndrome |\n| PMID                       | 31443223 |\n| DOI                        | 10.3390/cells8080900 |\n| Publication year           | 2019 |\n| Country                    | Portugal (implied by affiliations: Hospital and University Centre of Porto) |\n| Study design               | Case Report / Clinical and Genetic Characterization |\n| Total study population     | 2 patients (plus parents as controls/carriers) |\n| PCD population             | 2 |\n| Non-PCD/control population | Parents (carriers), healthy volunteers |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article explicitly describes two individual patients (Patient-1 and Patient-2) with detailed clinical histories, demographic data, diagnostic test results (TEM, CT, Echocardiogram), and specific genetic variants linked to each patient. Individual patient-level data is fully extractable and linkable. |\n| Main limitation               | None significant for patient-level extraction. HSVM was not performed; nNO was not reported. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Sections 2.2.1, 2.2.2 |\n| Age                 | Yes          | Individual | 2                                       | Sections 2.2.1, 2.2.2 |\n| Sex                 | Yes          | Individual | 2                                       | Sections 2.2.1, 2.2.2 |\n| Birth history       | Yes          | Individual | 2                                       | Sections 2.2.1, 2.2.2 |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Sections 2.2.1, 2.2.2 |\n| Neonatal history    | Yes          | Individual | 2                                       | Sections 2.2.1, 2.2.2 |\n| Situs abnormalities | Yes          | Individual | 2                                       | Section 3.1 |\n| nNO                 | No           | Not reported | 0                                     | Not mentioned in text |\n| TEM                 | Yes          | Individual | 2                                       | Section 3.2 |\n| HSVM                | No           | Not reported | 0                                     | Section 3.2 states it was not accessible |\n| IF                  | Partial      | Individual | 1 (Patient-2 only)                      | Section 3.5 |\n| Genetic variants    | Yes          | Individual | 2                                       | Section 3.3, Table 1 |\n| Final diagnosis     | Yes          | Individual | 2                                       | Abstract, Section 4 |\n| Symptom onset       | Yes          | Individual | 2                                       | Sections 2.2.1, 2.2.2 |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 2.\n2. Number of individually identifiable patients: 2.\n3. Number of patients with individual clinical phenotype information: 2.\n4. Number of patients with individual diagnostic information: 2.\n5. Number of patients with both individual clinical and diagnostic information: 2.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 2.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Two unrelated children... Patient-1... Patient-2\" | Section 2.2 | Explicit distinction between two individuals. |\n| Demographics (P1) | \"This female child, currently 7 years of age... born at 39 weeks... birth weight of 3190 g\" | Section 2.2.1 | Detailed individual demographic and birth data for Patient-1. |\n| Demographics (P2) | \"This male child, currently 7 years of age... born at 39.5 weeks... birth weight of 2958 g\" | Section 2.2.2 | Detailed individual demographic and birth data for Patient-2. |\n| Clinical Phenotype (P1) | \"referred for consultation at 16 months... acute bronchiolitis... recurrent respiratory infections... situs inversus totalis... poor weight evolution, recurrent acute otitis media... productive daily cough\" | Section 2.2.1 | Specific clinical timeline and symptoms for Patient-1. |\n| Clinical Phenotype (P2) | \"hospitalized with respiratory distress syndrome... right pneumonia... nasal obstruction, productive cough... sporadic and self-limiting crises of a productive cough and wheezing\" | Section 2.2.2 | Specific clinical timeline and symptoms for Patient-2. |\n| Diagnosis (Situs) | \"In both children, situs inversus totalis was confirmed after an echocardiogram and a thoracoabdominal CT scan\" | Section 3.1 | Diagnostic confirmation linked to both patients. |\n| Diagnosis (TEM P1) | \"In Patient-1, the ultrastructural analysis revealed that most of the axonemes showed a mixed absence of dynein arms... predominance of the IDA absence\" | Section 3.2 | Individual TEM result for Patient-1. |\n| Diagnosis (TEM P2) | \"The ultrastructural analysis of cilia axonemes in Patient-2 showed an absence of both DAs and nexin bridges\" | Section 3.2 | Individual TEM result for Patient-2. |\n| Genetics (P1) | \"In Patient-1, we found two compound heterozygous variants in the CCDC40 gene... c.1989 + 1G > A... NM_017950.3:c.2824_2825insCTGT\" | Section 3.3 | Specific genetic variants attributed to Patient-1. |\n| Genetics (P2) | \"In Patient-2, four compound heterozygous variants were found: Two in the DNAH5 gene and two in the DNAH7 gene... NM_001369.2: c.4530del... NM_001369.2: c.6000C > A... NM_018897.3: c.8209G > A... NM_018897.3: c.11947C > T\" | Section 3.3 | Specific genetic variants attributed to Patient-2. |\n| Linkage | \"Patient-1 showed... variants in the CCDC40 gene. Patient-2 showed... variants in the DNAH5 gene\" | Abstract | Clear linkage between patient identity, phenotype, and genotype. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Figures S1-S5, Tables S1-S5).\n- **Content included in Markdown:** No, only captions are provided.\n- **Potential additional patient data:** Likely contains raw sequencing data, primer sequences, and detailed bioinformatic predictions, but core clinical/genetic findings are already in the main text.\n- **Requires further review:** No, the main text provides sufficient patient-level data for classification A1.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides comprehensive, individually attributable clinical histories, demographic data, diagnostic results (TEM, Imaging), and genetic variants for two distinct patients. All key elements required for a PCD screening dataset (symptoms, onset, diagnosis, genetics) are present and clearly linked to specific patients.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Clinical and Genetic Analysis of Children with Kartagener Syndrome",
+    "doi": "10.3390/cells8080900",
+    "pmid": "31443223",
+    "publication_year": 2019,
+    "country": "Portugal",
+    "study_design": "Case Report",
+    "study_population": {
+      "total_population": 2,
+      "pcd_population": 2,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Explicitly extractable patient-level clinical data. Two patients are individually identified with detailed demographics, clinical phenotypes, diagnostic findings (TEM, CT), and genetic variants clearly linked to each patient.",
+      "main_limitation": "HSVM and nNO data are not available. Immunofluorescence data is only available for one patient.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Detailed symptom onset and progression described in Sections 2.2.1 and 2.2.2 prior to final genetic/TEM confirmation.",
+      "limitations": null
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Two unrelated children... Patient-1... Patient-2",
+        "section_or_table": "Section 2.2",
+        "interpretation": "Explicit distinction between two individuals."
+      },
+      {
+        "judgment": "Demographics (P1)",
+        "original_text": "This female child, currently 7 years of age... born at 39 weeks... birth weight of 3190 g",
+        "section_or_table": "Section 2.2.1",
+        "interpretation": "Detailed individual demographic and birth data for Patient-1."
+      },
+      {
+        "judgment": "Demographics (P2)",
+        "original_text": "This male child, currently 7 years of age... born at 39.5 weeks... birth weight of 2958 g",
+        "section_or_table": "Section 2.2.2",
+        "interpretation": "Detailed individual demographic and birth data for Patient-2."
+      },
+      {
+        "judgment": "Clinical Phenotype (P1)",
+        "original_text": "referred for consultation at 16 months... acute bronchiolitis... recurrent respiratory infections... situs inversus totalis... poor weight evolution, recurrent acute otitis media... productive daily cough",
+        "section_or_table": "Section 2.2.1",
+        "interpretation": "Specific clinical timeline and symptoms for Patient-1."
+      },
+      {
+        "judgment": "Clinical Phenotype (P2)",
+        "original_text": "hospitalized with respiratory distress syndrome... right pneumonia... nasal obstruction, productive cough... sporadic and self-limiting crises of a productive cough and wheezing",
+        "section_or_table": "Section 2.2.2",
+        "interpretation": "Specific clinical timeline and symptoms for Patient-2."
+      },
+      {
+        "judgment": "Diagnosis (Situs)",
+        "original_text": "In both children, situs inversus totalis was confirmed after an echocardiogram and a thoracoabdominal CT scan",
+        "section_or_table": "Section 3.1",
+        "interpretation": "Diagnostic confirmation linked to both patients."
+      },
+      {
+        "judgment": "Diagnosis (TEM P1)",
+        "original_text": "In Patient-1, the ultrastructural analysis revealed that most of the axonemes showed a mixed absence of dynein arms... predominance of the IDA absence",
+        "section_or_table": "Section 3.2",
+        "interpretation": "Individual TEM result for Patient-1."
+      },
+      {
+        "judgment": "Diagnosis (TEM P2)",
+        "original_text": "The ultrastructural analysis of cilia axonemes in Patient-2 showed an absence of both DAs and nexin bridges",
+        "section_or_table": "Section 3.2",
+        "interpretation": "Individual TEM result for Patient-2."
+      },
+      {
+        "judgment": "Genetics (P1)",
+        "original_text": "In Patient-1, we found two compound heterozygous variants in the CCDC40 gene... c.1989 + 1G > A... NM_017950.3:c.2824_2825insCTGT",
+        "section_or_table": "Section 3.3",
+        "interpretation": "Specific genetic variants attributed to Patient-1."
+      },
+      {
+        "judgment": "Genetics (P2)",
+        "original_text": "In Patient-2, four compound heterozygous variants were found: Two in the DNAH5 gene and two in the DNAH7 gene... NM_001369.2: c.4530del... NM_001369.2: c.6000C > A... NM_018897.3: c.8209G > A... NM_018897.3: c.11947C > T",
+        "section_or_table": "Section 3.3",
+        "interpretation": "Specific genetic variants attributed to Patient-2."
+      },
+      {
+        "judgment": "Linkage",
+        "original_text": "Patient-1 showed... variants in the CCDC40 gene. Patient-2 showed... variants in the DNAH5 gene",
+        "section_or_table": "Abstract",
+        "interpretation": "Clear linkage between patient identity, phenotype, and genotype."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "Suitable for detailed patient-level clinical data extraction due to explicit individual case descriptions linking clinical history, diagnostics, and genetics."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "31443223",
+    "model": "qwen3.8-flash",
+    "content_sha256": "bd52c313cf7e4e7a892ebf25f289d998586cc06bcf034fea65b7b36b1e80a15a",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:55.075753+00:00"
+  }
+}

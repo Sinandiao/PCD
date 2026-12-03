@@ -1,0 +1,571 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="jcmm17881" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Cell Mol Med</journal-id><journal-id journal-id-type="iso-abbrev">J Cell Mol Med</journal-id><journal-id journal-id-type="pmc-domain-id">2233</journal-id><journal-id journal-id-type="pmc-domain">jcmmopen</journal-id><journal-id journal-id-type="nlm-id">101083777</journal-id><journal-id journal-id-type="publisher-id">JCMM</journal-id><journal-title-group><journal-title>Journal of Cellular and Molecular Medicine</journal-title></journal-title-group><issn pub-type="ppub">1582-1838</issn><issn pub-type="epub">1582-4934</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10568663</article-id><article-id pub-id-type="pmcid-ver">PMC10568663.1</article-id><article-id pub-id-type="pmcaid">10568663</article-id><article-id pub-id-type="pmcaiid">10568663</article-id><article-id pub-id-type="pmid">37537752</article-id><article-id pub-id-type="doi">10.1111/jcmm.17881</article-id><article-id pub-id-type="publisher-id">JCMM17881</article-id><article-id pub-id-type="other">JCMM-03-2023-257.R1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Articles</subject></subj-group></article-categories><title-group><article-title>A novel mutation in <styled-content style="fixed-case" toggle="no">PCD</styled-content>‐associated gene <italic toggle="no">DNAAF3</italic> causes male infertility due to asthenozoospermia</article-title><alt-title alt-title-type="left-running-head">Wan et al.</alt-title></title-group><contrib-group><contrib id="jcmm17881-cr-0001" contrib-type="author"><name name-style="western"><surname>Wan</surname><given-names initials="F">Feng</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2834-0448</contrib-id><xref rid="jcmm17881-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jcmm17881-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="jcmm17881-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jcmm17881-cr-0002" contrib-type="author"><name name-style="western"><surname>Yu</surname><given-names initials="L">Lan</given-names></name><xref rid="jcmm17881-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jcmm17881-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="jcmm17881-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jcmm17881-cr-0003" contrib-type="author"><name name-style="western"><surname>Qu</surname><given-names initials="X">Xiaowei</given-names></name><xref rid="jcmm17881-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jcmm17881-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="jcmm17881-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jcmm17881-cr-0004" contrib-type="author"><name name-style="western"><surname>Xia</surname><given-names initials="Y">Yanqing</given-names></name><xref rid="jcmm17881-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jcmm17881-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="jcmm17881-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jcmm17881-cr-0005" contrib-type="author"><name name-style="western"><surname>Feng</surname><given-names initials="K">Ke</given-names></name><xref rid="jcmm17881-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jcmm17881-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="jcmm17881-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jcmm17881-cr-0006" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="L">Lei</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6799-4351</contrib-id><xref rid="jcmm17881-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jcmm17881-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="jcmm17881-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jcmm17881-cr-0007" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="N">Na</given-names></name><xref rid="jcmm17881-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="jcmm17881-cr-0008" contrib-type="author"><name name-style="western"><surname>Zhao</surname><given-names initials="G">Guihua</given-names></name><xref rid="jcmm17881-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="jcmm17881-cr-0009" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="C">Cuilian</given-names></name><xref rid="jcmm17881-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jcmm17881-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="jcmm17881-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jcmm17881-cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Guo</surname><given-names initials="H">Haibin</given-names></name><xref rid="jcmm17881-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jcmm17881-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="jcmm17881-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>gordon820@zzu.edu.cn</email></address></contrib></contrib-group><aff id="jcmm17881-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">The Reproductive Medicine Center</named-content>
+<institution>Henan Provincial People's Hospital</institution>
+<city>Zhengzhou</city>
+<country country="CN">China</country>
+</aff><aff id="jcmm17881-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">The Reproductive Medicine Center</named-content>
+<institution>People's Hospital of Zhengzhou University</institution>
+<city>Zhengzhou</city>
+<country country="CN">China</country>
+</aff><aff id="jcmm17881-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">The Reproductive Medicine Center</named-content>
+<institution>Henan Provincial People's Hospital of Henan University</institution>
+<city>Zhengzhou</city>
+<country country="CN">China</country>
+</aff><aff id="jcmm17881-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Cardiopulmonary Function</named-content>
+<institution>Henan Provincial People's Hospital</institution>
+<city>Zhengzhou</city>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Haibin Guo, The Reproductive Medicine Center, Henan Provincial People's Hospital, 7 Weiwu Road, Zhengzhou City 450003, Henan, China.<break/>
+Email: <email>gordon820@zzu.edu.cn</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>03</day><month>8</month><year>2023</year></pub-date><pub-date pub-type="collection"><month>10</month><year>2023</year></pub-date><volume>27</volume><issue seq="80">20</issue><issue-id pub-id-type="pmc-issue-id">447203</issue-id><issue-id pub-id-type="doi">10.1111/jcmm.v27.20</issue-id><fpage>3107</fpage><lpage>3116</lpage><history><date date-type="rev-recd"><day>13</day><month>7</month><year>2023</year></date><date date-type="received"><day>02</day><month>4</month><year>2023</year></date><date date-type="accepted"><day>19</day><month>7</month><year>2023</year></date></history><pub-history><event event-type="pmc-release"><date><day>03</day><month>08</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>13</day><month>10</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-02-26 15:25:11.580"><day>26</day><month>02</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2023 The Authors. <italic toggle="yes">Journal of Cellular and Molecular Medicine</italic> published by Foundation for Cellular and Molecular Medicine and John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JCMM-27-3107.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JCMM-27-3107.pdf"/><abstract><title>Abstract</title><p>Primary ciliary dyskinesia (PCD) is a rare autosomal‐recessive disease manifested with recurrent infections of respiratory tract and infertility. <italic toggle="no">DNAAF3</italic> is identified as a novel gene associated with PCD and different mutations in <italic toggle="no">DNAAF3</italic> results in different clinical features of PCD patients, such as situs inversus, sinusitis and bronchiectasis. However, the sperm phenotypic characteristics of PCD males are generally poorly investigated. Our reproductive medicine centre received a case of PCD patient with infertility, who presented with sinusitis, recurrent infections of the lower airway and severe asthenozoospermia; However, no situs inversus was found in the patient. A novel homozygous mutation in <italic toggle="no">DNAAF3</italic>(c.551T&gt;A; p.V184E) was identified in the PCD patient by whole‐exome sequencing. Subsequent Sanger sequencing further confirmed that the <italic toggle="no">DNAAF3</italic> had a homozygous missense variant in the fifth exon. Transmission electron microscopy and immunostaining analysis of the sperms from the patient showed a complete absence of outer dynein arms and partial absence of inner dynein arms, which resulted in the reduction in sperm motility. However, this infertility was overcome by intracytoplasmic sperm injections, as his wife achieved successful pregnancy. These findings showed that the PCD‐associated pathogenic mutation within <italic toggle="no">DNAAF3</italic> also causes severe asthenozoospermia and male infertility ultimately due to sperm flagella axoneme defect in humans. Our study not only contributes to understand the sperm phenotypic characteristics of patients with <italic toggle="no">DNAAF3</italic> mutations but also expands the spectrum of <italic toggle="no">DNAAF3</italic> mutations and may contribute to the genetic diagnosis and therapy for infertile patient with PCD.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jcmm17881-kwd-0001">asthenozoospermia</kwd><kwd id="jcmm17881-kwd-0002"><italic toggle="no">DNAAF3</italic></kwd><kwd id="jcmm17881-kwd-0003">male infertility</kwd><kwd id="jcmm17881-kwd-0004">PCD</kwd><kwd id="jcmm17881-kwd-0005">whole‐exome sequencing</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Medical Science and Technology Project of Henan Province</funding-source><award-id>LHGJ20200040</award-id><award-id>SBGJ202002003</award-id></award-group><award-group id="funding-0002"><funding-source>the Science and Technology Project of Henan Province</funding-source><award-id>222102310047</award-id><award-id>232102311105</award-id></award-group></funding-group><counts><fig-count count="5"/><table-count count="1"/><page-count count="10"/><word-count count="5649"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>October 2023</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.3.4 mode:remove_FC converted:12.10.2023</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="JCMM17881-cit-2001">
+<string-name name-style="western">
+<surname>Wan</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qu</surname>
+<given-names>X</given-names>
+</string-name>, et al. <article-title>A novel mutation in <styled-content style="fixed-case" toggle="no">PCD</styled-content>‐associated gene <italic toggle="no">DNAAF3</italic> causes male infertility due to asthenozoospermia</article-title>. <source>J Cell Mol Med</source>. <year>2023</year>;<volume>27</volume>:<fpage>3107</fpage>‐<lpage>3116</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jcmm.17881</pub-id>
+<pub-id pub-id-type="pmcid">PMC10568663</pub-id><pub-id pub-id-type="pmid">37537752</pub-id></mixed-citation>
+</p><fn-group id="jcmm17881-ntgp-0001"><fn id="jcmm17881-note-0001"><p>Feng Wan and Lan Yu contributed equally to this work.</p></fn></fn-group></notes></front><body id="jcmm17881-body-0001"><sec id="jcmm17881-sec-0001"><label>1</label><title>INTRODUCTION</title><p>Infertility is becoming a major public medical and social issue.<xref rid="jcmm17881-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Approximately 10%–15% of couples worldwide are confronted with infertility and 50% of the cases are attributed to male factors.<xref rid="jcmm17881-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="jcmm17881-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Approximately 7% of all men suffer from infertility worldwide.<xref rid="jcmm17881-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Asthenozoospermia is one of the common causes of male infertility, which is involved in more than 40% the cases.<xref rid="jcmm17881-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jcmm17881-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> Based on the WHO ‘Manual Semen Inspection and Handling Laboratory Manual’ (fifth edition) criteria, asthenozoospermia is divided into the following four types: (i) mild asthenozoospermia; (ii) moderate asthenozoospermia; (iii) severe asthenozoospermia; and (iv) complete asthenozoospermia, according to the total motility of sperms.<xref rid="jcmm17881-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="jcmm17881-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Due to the reduction or the absence of motile sperms, severe asthenozoospermia and complete asthenozoospermia become a challenge for reproductive medicine. Previous studies have revealed that genetic factors may be the major underlying cause for severe asthenozoospermia. However, the exact pathogenesis of asthenozoospermia is unclear in most cases.</p><p>Sperm flagella and motile cilia share an evolutionarily conserved axonemal structure, which comprises nine doublets of microtubules circularly arranged around a central pair of singlet microtubules, a typical ‘9 + 2’ axonemal structure.<xref rid="jcmm17881-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> Among the intricate axonemal protein complexes, the outer and inner dynein arms (ODAs and IDAs, respectively), along with each outer doublet microtubules, play a major role in the beating of both sperm flagella and cilia through hydrolyse ATP to power flagellar and ciliary movement.<xref rid="jcmm17881-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="jcmm17881-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="jcmm17881-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Moreover, dynein assembly factors are essential for the cytoplasmic assembly of dynein arms preceding their import into the axoneme. Because of the highly conservative and structural similarities between motile cilia and flagella, the axoneme defects not only lead to primary ciliary dyskinesia (PCD), a genetic disease characterized by chronic respiratory tract infections, but also male infertility due to asthenozoospermia.<xref rid="jcmm17881-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="jcmm17881-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="jcmm17881-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> PCD is a rare, autosomal‐recessive disease and is genetically heterogeneous because of various of ultrastructural ciliary axoneme defects, and more than 70% of the PCD‐affected individuals lose the ODAs and IDAs.<xref rid="jcmm17881-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="jcmm17881-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="jcmm17881-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="jcmm17881-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> Though gene mutations that causing PCD have been reported to be associated with male infertility, such as <italic toggle="yes">DNAH5</italic>
+<xref rid="jcmm17881-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+<italic toggle="yes">DNAI1</italic>,<xref rid="jcmm17881-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+<italic toggle="yes">DNAI2</italic>
+<xref rid="jcmm17881-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> and <italic toggle="yes">DNAH9</italic>,<xref rid="jcmm17881-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> which encode ODA components, the sperm phenotype of PCD patients is generally poorly investigated. In addition, PCD‐causing mutations in genes encoding dynein assembly factor have been identified, such as <italic toggle="yes">DNAAF1</italic>/<italic toggle="yes">DNAAF2</italic> mutations that fails to preassembly of dynein arm complexes in the cytoplasm.<xref rid="jcmm17881-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="jcmm17881-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="jcmm17881-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> Dynein axonemal assembly factor 3 (<italic toggle="yes">DNAAF3</italic>) is identified as a novel gene associated with PCD, which is located on human chromosome 19q13 and encodes a 588 amino acids protein (GeneBank ID: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="NP_849159">NP_849159</ext-link>). Previous studies showed that <italic toggle="yes">DNAAF3</italic> mutations in PCD patients cause deficiency or loss of outer and inner dynein arms. Zebrafish <italic toggle="yes">dnaaf3</italic> knockdown causes PCD phenotypes due to immotile cilia with dynein arm assembly defects.<xref rid="jcmm17881-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> However, whether <italic toggle="yes">DNAAF3</italic> mutation in PCD patients affect sperm motility due to loss of the flagella dynein arms is unknown. Here, we identified a novel mutation in <italic toggle="yes">DNAAF3</italic> from an infertile and PCD patient with severe asthenozoospermia and revealed that the deleterious mutation of <italic toggle="yes">DNAAF3</italic> may be the key factor responsible for infertility.</p></sec><sec sec-type="methods" id="jcmm17881-sec-0002"><label>2</label><title>METHODS</title><sec id="jcmm17881-sec-0003"><label>2.1</label><title>Patients</title><p>PCD patient with infertility and his family were recruited from Henan Provincial People's Hospital, Henan Provincial Reproductive Hospital. This study was approved by the Ethics Committee of Henan Provincial Reproductive Hospital. Written informed consent was obtained, and 5 mL of peripheral blood was collected from all family members participating in this study.</p></sec><sec id="jcmm17881-sec-0004"><label>2.2</label><title>Radiological examination</title><p>Radiological examinations were taken to detect the effect of <italic toggle="yes">DNAAF3</italic> mutation on respiratory system. High‐resolution computed tomography (HRCT) (SIMENS SOMATOM Definition Flash CT, German) of chest and paranasal sinus was performed to detect the pathological changes in the respiratory system and paranasal sinus.</p></sec><sec id="jcmm17881-sec-0005"><label>2.3</label><title>Whole‐exome sequencing</title><p>Whole‐exome sequencing (WES) was performed to detect gene mutations. Briefly, genomic DNA (gDNA) was obtained from peripheral blood using the QIAamp DNA Blood Mini Kit according to the manufacturer's instructions. Agarose gel electrophoresis and Qubit were used to detect DNA integrity, concentration and purity. The isolated DNAs were fragmented using Covaris S220 focused ultrasonication, and then, the library construction was performed using the NEBNext Ultra II DNA Library Prep Kit for Illumina kit (NEB) for interrupted DNA. Library fragment length was determined using an Agilent 2100 Bioanalyzer system (Agilent DNA 1000 Kit), and coding regions and intron/exon boundaries were enriched using the TruSeq Exome Enrichment Kit (Illumina). DNA sequencing was undertaken using the Truseq SBS Kit V4‐HS kit on an NextSeq 550DX (Illumina) platform. Sequence reads were aligned to the reference genome (GRCh37/hg19) using Burrows–Wheeler Aligner (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://biobwa.sourc" ext-link-type="uri">http://biobwa.sourc</ext-link>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://eforge.net" ext-link-type="uri">eforge.net</ext-link>/). Single nucleotide variants and small insertions/deletions (InDels) were identified and quality‐filtered using SAMtools (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://samtools.sourceforge.net/" ext-link-type="uri">http://samtools.sourceforge.net/</ext-link>). Variants were annotated by the ANNOVAR (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.openbioinformat" ext-link-type="uri">http://www.openbioinformat</ext-link>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://ics.org/annovar" ext-link-type="uri">ics.org/annovar</ext-link>/) database, the Exome Aggregation Consortium (ExAC) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://exac.broadinstitute.org/" ext-link-type="uri">http://exac.broadinstitute.org/</ext-link>), Mutation Taster (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.mutationtaster.org/" ext-link-type="uri">http://www.mutationtaster.org/</ext-link>) database and the 1000 Genomes project (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.1000genomes.org/data" ext-link-type="uri">http://www.1000genomes.org/data</ext-link>) databases for pathopoiesia, novelty and frequency. Based on Ensembl (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.ensembl.org" ext-link-type="uri">http://www.ensembl.org</ext-link>), the detected variants with a minor allele frequency greater than 1% in 1000 Genomes Project (ftp://<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp" ext-link-type="ftp">ftp.1000genomes.ebi.ac.uk/vol1/ftp</ext-link>) or ExAC (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://exac.broadinstitute.org/" ext-link-type="uri">http://exac.broadinstitute.org/</ext-link>) were discarded. Variants causing frameshift, missense, nonsense or impacting splice sites were retained for subsequent analyses. SIFT<xref rid="jcmm17881-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> and Polyphen‐2<xref rid="jcmm17881-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> were used to predict the impact of missense variants.</p></sec><sec id="jcmm17881-sec-0006"><label>2.4</label><title>Sanger sequencing validation</title><p>To validate the mutation of the <italic toggle="yes">DNAAF3</italic> gene in the patient and his family, conventional Sanger sequencing (the primers: <italic toggle="yes">DNAAF3</italic> F 5′‐ATTCCCTCTTCTAGGTGGTTATTT‐3′, R 5′‐GACTGTGCGCTTCCATTATTC‐3′) was carried out. Primers were designed based on the Human Genome Sequence (GRCh38/hg19) and the reference sequence <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001256714">NM_001256714</ext-link> of <italic toggle="yes">DNAAF3</italic> gene.</p></sec><sec id="jcmm17881-sec-0007"><label>2.5</label><title>Immunostaining of spermatozoa</title><p>Immunofluorescence staining of spermatozoa was performed from control individual and the patient carrying <italic toggle="yes">DNAAF3</italic> mutation. Spermatozoa were smeared onto 0.1% poly L‐lysine pre‐coated glass slides and fixed with 4% paraformaldehyde in phosphate‐buffered saline (PBS) for 10 min at room temperature. After washing with PBS, spermatozoa were permeabilized and blocked using 0.2% Triton X‐100–DPBS (Triton X‐100; Sigma‐Aldrich) with 5% normal serum‐DPBS (Bull Serum Albumin; GIBCO, Invitrogen) for an hour. Then, the spermatozoa were incubated with the following primary antibodies: rabbit polyclonal anti‐DNAH5 (HPA037470, Sigma‐Aldrich, 1:100), rabbit polyclonal anti‐DNALI1 (HPA028305, Sigma‐Aldrich, 1:100) and monoclonal mouse anti‐acetylated‐a‐tubulin (T7451, Sigma‐Aldrich, 1:2000) overnight at 4°C and followed by secondary antibodies for an hour at room temperature. Spermatozoa were counterstained with DAPI (blue) as a nuclei marker. Fluorescence images were captured with a confocal microscope (Zeiss LSM 710).</p></sec><sec id="jcmm17881-sec-0008"><label>2.6</label><title>Transmission electron microscopy</title><p>Transmission electron microscopy (TEM) was performed to examine the subcellular structural changes in sperm according to standard protocols. Briefly, spermatozoa were fixed with 2.5% phosphate‐buffered glutaraldehyde. Spermatozoa were then washed with 0.1 M phosphate buffer (pH 7.4) three times, postfixed with 1% osmium tetroxide, dehydrated in an ethanol series, infiltrated with 1:1 acetone and SPI‐CHEM resin, embedded and polymerized. Ultrathin 70‐nm thick sections were cut and were then collected on copper grids, stained with aqueous uranyl‐acetate and lead citrate. The images of spermatozoa ultrastructure were obtained using a JEM‐1400 (JAPAN) transmission electron microscope at 80 kV.</p></sec><sec id="jcmm17881-sec-0009"><label>2.7</label><title>In vitro functional experiment</title><p>In order to study the effects of the mutation (c.551T&gt;A; p.V184E) on the protein of DNAAF3, we performed a transient transfection assay with <italic toggle="yes">DNAAF3</italic> mutation plasmids. The full‐length coding sequence of the wild‐type (WT) <italic toggle="yes">DNAAF3</italic> and mutant‐type (MUT) <italic toggle="yes">DNAAF3</italic> sequence (c.551T&gt;A) were synthesized and were then cloned these sequences into EGFP‐N1 overexpression vector by restriction enzyme digestion and ligation using CutSmart® Buffer (B7204S, New England Biolabs Inc.). Thus, DNAAF3 was fused with the EGFP tag for expression in vitro and the detection of EGFP protein reflects the expression of DNAAF3 protein. Then, the constructed EGFP‐N1‐<italic toggle="yes">DNAAF3</italic>‐WT and EGFP‐N1‐<italic toggle="yes">DNAAF3</italic>‐MUT plasmids were transfected into HEK‐293T cells using a lipofectamine 2000 transfection kit (Invitrogen). The HEK‐293T cells transfected lipofectamine used as negative control group (NC). In Brief, Lipofectamine 2000 reagent and plasmids were separately diluted by Opti‐MEM medium and then mixed and incubated for 10–15 min at room temperature. The plasmid–lipid complex was transfected to 50%–70% confluent HEK‐293T cells in a 6‐well culture dish. Twenty‐four hours after transfection, the plasmid expression was observed under a OLYMPUS IX73 fluorescence microscope at 100× magnification. Then, 72 h after transfection, the transfected cells were collected to examine DNAAF3 expression according to the standard western blotting procedures.</p></sec><sec id="jcmm17881-sec-0010"><label>2.8</label><title>Western blot assay</title><p>Western blot assay was used to detect the change in DNAAF3 expression in the HEK‐293T cells transfected with EGFP‐N1‐<italic toggle="yes">DNAAF3</italic>‐WT and EGFP‐N1‐<italic toggle="yes">DNAAF3</italic>‐MUT (c.551T&gt;A; p.V184E) plasmids. The total protein from cells was extracted using RIPA Buffer (P0013B, Beyotime Biotechnology) according to the manufacturer's instructions. Equal amounts of protein samples were resolved on a 10% sodium dodecyl sulphate‐polyacrylamide gel electrophoresis (SDS‐PAGE) and transferred to nitrocellulose membranes (Millipore Corporation). The membranes were incubated with the primary antibody GFP (ab290, Abcam, 1:2000). GAPDH (ab8245, Abcam, 1:1000) was used as the internal control. After incubation with HRP‐labelled secondary antibody, the immunoreactive bands were visualized by ultra‐sensitive ECL reagent (P0018, Beyotime Biotechnology) and the intensity of the detected bands was analysed using an Image J program and normalized to the corresponding GAPDH. The data obtained in experiments are presented as mean ± SD, and the differences between two groups were counted by two independent samples <italic toggle="yes">t</italic>‐test. The data were considered significant when the <italic toggle="yes">p</italic>‐value was less than 0.05 (*).</p></sec><sec id="jcmm17881-sec-0011"><label>2.9</label><title>Intracytoplasmic sperm injection and embryo culture</title><p>Intracytoplasmic sperm injection (ICSI) was carried out in the patient with asthenozoospermia. Briefly, the ejaculated sperm of the PCD‐associated patient was obtained after centrifuged at 400 <italic toggle="yes">g</italic> for 10 min and resuspended to 150 μL of medium. The hypo‐osmotic swelling test (HOST) is used to select immotile spermatozoa prior to ICSI. Eggs were retrieved after the long‐acting GnRHa protocol followed by injection of HCG. ICSI trial was performed on 15 April 2019, and the embryos were cultured using Vitrolife G‐SERIES culture media (Vitrolife). The good‐quality embryos were selected for frozen and were then transferred 2 months later.</p></sec></sec><sec sec-type="results" id="jcmm17881-sec-0012"><label>3</label><title>RESULTS</title><sec id="jcmm17881-sec-0013"><label>3.1</label><title>Patients and family</title><p>The proband, 28‐year‐old man, was diagnosed as a primary infertility a year ago due to asthenozoospermia according to the WHO ‘Manual Semen Inspection and Handling Laboratory Manual’ (fifth edition) criteria. Asthenozoospermia was diagnosed when his total motility (progressive motility and nonprogressive motility) is less than 40% or when his progressive motility is below 32% based on the ejaculate sperm motility. The proband and his consanguineous families were recruited from Henan Provincial People's Hospital, Henan Provincial Reproductive Hospital. The patient, with no history of smoking, has suffered from chronic airway infections and rhinosinusitis for 28 years and has a history of sinusitis resection. The patient has a normal somatic karyotype (46, XY) and no Y chromosome microdeletions. In addition, the development of genital organs, the seminal plasma biochemical indexes and the reproductive hormones were normal. The sperm morphology and the semen examination parameters were also normal except for reduced sperm motility. The percentage of progressive sperm was 1.7% and the percentage of nonprogressive sperm was 0.49%. The sperm viability was 46% with hypoosmotic swelling test (HOST) (%). CT tomogram showed no situs inversus. The specific clinical manifestations of the proband and his sister are shown in Table <xref rid="jcmm17881-tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="jcmm17881-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Summary of the clinical features of the PCD family (II:1‐II:3).</p></caption><table frame="hsides" rules="all"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Characteristics</th><th align="left" valign="bottom" rowspan="1" colspan="1">II:1</th><th align="left" valign="bottom" rowspan="1" colspan="1">II:3</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Gender</td><td align="left" valign="top" rowspan="1" colspan="1">Male</td><td align="left" valign="top" rowspan="1" colspan="1">Female</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age</td><td align="left" valign="top" rowspan="1" colspan="1">28 years</td><td align="left" valign="top" rowspan="1" colspan="1">31 years</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Birth status</td><td align="left" valign="top" rowspan="1" colspan="1">Full‐term natural labour with a weight of 3.2 kg</td><td align="left" valign="top" rowspan="1" colspan="1">Full‐term natural labour with a weight of 2.8 kg</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Onset</td><td align="left" valign="top" rowspan="1" colspan="1">Cough, expectoration and fever, the second month of birth</td><td align="left" valign="top" rowspan="1" colspan="1">NO</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Respiratory symptom</td><td align="left" valign="top" rowspan="1" colspan="1">Severe respiratory symptoms: Bronchitis, intermittent wet cough, fever, nasal congestion, and difficulty breathing</td><td align="left" valign="top" rowspan="1" colspan="1">NO</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Situs inversus</td><td align="left" valign="top" rowspan="1" colspan="1">NO</td><td align="left" valign="top" rowspan="1" colspan="1">NO</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Otitis media</td><td align="left" valign="top" rowspan="1" colspan="1">NO</td><td align="left" valign="top" rowspan="1" colspan="1">NO</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Sinusitis</td><td align="left" valign="top" rowspan="1" colspan="1">YES</td><td align="left" valign="top" rowspan="1" colspan="1">NO</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age of diagnosis of bronchial asthma</td><td align="left" valign="top" rowspan="1" colspan="1">12 year</td><td align="left" valign="top" rowspan="1" colspan="1">NO</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">History of respiratory surgery</td><td align="left" valign="top" rowspan="1" colspan="1">Partial resection of the left lung was performed due to pulmonary abscess at the age of 12 years; the nasal polyps resection was treated at the age of 14 years</td><td align="left" valign="top" rowspan="1" colspan="1">NO</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Fertility problems</td><td align="left" valign="top" rowspan="1" colspan="1">Primary infertility for 3 years</td><td align="left" valign="top" rowspan="1" colspan="1">NO</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Smell problems</td><td align="left" valign="top" rowspan="1" colspan="1">NO</td><td align="left" valign="top" rowspan="1" colspan="1">NO</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hearing problems</td><td align="left" valign="top" rowspan="1" colspan="1">NO</td><td align="left" valign="top" rowspan="1" colspan="1">NO</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">History of dust, smoking or toxicant exposure</td><td align="left" valign="top" rowspan="1" colspan="1">NO</td><td align="left" valign="top" rowspan="1" colspan="1">NO</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Respiratory function test</td><td align="left" valign="top" rowspan="1" colspan="1">Severe mixed ventilatory dysfunction with reduced small airway function, but normal diffuse function</td><td align="left" valign="top" rowspan="1" colspan="1">Unknown</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">FeNO</td><td align="left" valign="top" rowspan="1" colspan="1">No abnormality</td><td align="left" valign="top" rowspan="1" colspan="1">Unknown</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">FEV1/FVC</td><td align="left" valign="top" rowspan="1" colspan="1">54.67%</td><td align="left" valign="top" rowspan="1" colspan="1">Unknown</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">FEV1</td><td align="left" valign="top" rowspan="1" colspan="1">1.89</td><td align="left" valign="top" rowspan="1" colspan="1">Unknown</td></tr></tbody></table><table-wrap-foot id="jcmm17881-ntgp-0002"><fn id="jcmm17881-note-0002"><p>Abbreviations: FeNO, fractional exhaled nitric oxide; FEV1, forced expiratory volume in 1 s; FVC, forced vital capacity.</p></fn></table-wrap-foot></table-wrap></sec><sec id="jcmm17881-sec-0014"><label>3.2</label><title>Radiological examination</title><p>Chest HRCT of the proband showed multiple cystic bronchiectasis and bronchial wall thickening, multiple spot‐like and sheet‐like increasing density images and scattered cable‐like shadows in both lung lobes, which indicate bilateral bronchiectasis with infection. Paranasal sinus HRCT showed mucosal thickening in the bilateral maxillary sinus, ethmoid sinus and sphenoid sinus, which indicates sinusitis (Figure <xref rid="jcmm17881-fig-0001" ref-type="fig">1A–F</xref>). Based on these results and the following <italic toggle="yes">DNAAF3</italic> gene mutation validation, PCD along with asthenozoospermia was diagnosed.</p><fig position="float" fig-type="FIGURE" id="jcmm17881-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Radiological examination of proband (II:1). (A–C) Chest HRCT images showing multiple cystic bronchiectasis and bronchial wall thickening, and infection sign, such as multiple spot‐like and sheet‐like increasing density images are seen in both lung lobes; scattered cable‐like shadows are seen in both lung lobes suggest previous infection. (D) Coronal view of paranasal sinus HRCT showing bilateral maxillary sinusitis and ethmoid sinusitis. (E and F) Transverse view of sinus HRCT showed bilateral maxillary sinusitis and sphenoid sinus.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JCMM-27-3107-g004.jpg"/></fig></sec><sec id="jcmm17881-sec-0015"><label>3.3</label><title>The ultrastructure defects of the sperm were identified in the <styled-content style="fixed-case" toggle="no">PCD</styled-content> patient with severe asthenozoospermia by transmission electron microscopy analysis</title><p>Previous studies showed that DNAAF3 was indispensable for assembly of axonemal inner and outer dynein arms. The inner and outer dynein arms assembly are deficient in motile cilia of the PCD patients carrying <italic toggle="yes">DNAAF3</italic> mutations. To investigate whether <italic toggle="yes">DNAAF3</italic> mutation affects the sperms of the PCD patient, TEM was performed to detect the ultrastructure of axoneme. The normal spermatozoon from the control showed the typical ‘9 + 2’ microtubule structure. The outer and inner dynein arms, and few other periaxonemal structures, such as the outer dense fibres (ODF) were well organized (Figure <xref rid="jcmm17881-fig-0002" ref-type="fig">2A</xref>). As indicated by the black arrow (Figure <xref rid="jcmm17881-fig-0002" ref-type="fig">2B</xref>), the spermatozoa from the PCD patient showed a complete absence of outer dynein arms and partial absence of inner dynein arms in the cross‐section of principal piece and end piece.</p><fig position="float" fig-type="FIGURE" id="jcmm17881-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Transmission electron microscope (TEM) analyses of spermatozoa from a control individual and the proband (II:1). (A) Cross‐section of principal piece and end piece of the control flagellum showing normal outer dense fibres (ODF), outer dynein arms (ODAs) and inner dynein arms (IDAs). Outer dynein arms (ODAs) are indicated by white triangles and inner dynein arms (IDAs) are indicated by white rhombus in the control. (B) Cross‐section of principal piece and end piece of the proband flagellum showing complete absence of ODAs and partial absence IDAs. The absent ODAs and IDAs are indicated by white triangles and white rhombus respectively.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="JCMM-27-3107-g002.jpg"/></fig></sec><sec id="jcmm17881-sec-0016"><label>3.4</label><title>A novel mutation of the <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">DNAAF3</italic>
+</styled-content> gene was identified in the <styled-content style="fixed-case" toggle="no">PCD</styled-content> patient with severe asthenozoospermia</title><p>Whole‐exome sequencing (WES) was performed to find the potential cause. In a previous study, homozygous mutations of <italic toggle="yes">DNAAF3</italic> gene were reported as the cause of PCD, including p.Leu108Pro, p.Arg136X and p.Ala325Thr (Figure <xref rid="jcmm17881-fig-0003" ref-type="fig">3C</xref>). In this patient, we detected a novel mutation of <italic toggle="yes">DNAAF3</italic>: (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001256714">NM_001256714</ext-link>) exon 5: c.551T&gt;A: p.V184E. The pathogenic grade of this variant was assessed as suspected pathogenicity according to the ACMG guidelines. The mutation was not included in the dbSNP, 1000 Genomes, EXAC databases or NHLBI‐ESP polymorphism databases and was not found in normal control population. The p.V184E mutation was predicted with 91.9% confidence to be ‘damaging’ using Polyphen2 and SIFT. In addition, the phenotype of the variant carrier is highly consistent with the disease and is highly conserved across ciliated species (Figure <xref rid="jcmm17881-fig-0003" ref-type="fig">3D</xref>). Pedigree analysis showed that PCD with severe asthenozoospermia caused by <italic toggle="yes">DNAAF3</italic> mutation is an autosomal‐recessive mode of inheritance (Figure <xref rid="jcmm17881-fig-0003" ref-type="fig">3A</xref>). Sanger sequencing was used to confirm the homozygous mutation in <italic toggle="yes">DNAAF3</italic> in the patient and his family. Sanger sequencing results showed that his father and mother carried a heterozygous mutation in <italic toggle="yes">DNAAF3</italic> (Figure <xref rid="jcmm17881-fig-0003" ref-type="fig">3B</xref>). In addition, his unaffected sister also carried a heterozygous mutation (Figure <xref rid="jcmm17881-fig-0003" ref-type="fig">3B</xref>). Based on these results, we hypothesized that the homozygous mutation in <italic toggle="yes">DNAAF3</italic> was associated with PCD combined with severe asthenozoospermia.</p><fig position="float" fig-type="FIGURE" id="jcmm17881-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Identification of <italic toggle="yes">DNAAF3</italic> mutations in the proband (II:1) from a consanguineous family. (A) Pedigree of the consanguineous family with Primary ciliary dyskinesia and infertility. The double line indicates consanguinity between parents. The primary ciliary dyskinesia patient with infertility is indicated with shading, Squares and circles denoted males and females, respectively. (B) Sanger sequencing data of the mutation <italic toggle="yes">DNAAF3</italic> identified in the family: c.551T&gt;A; p.V184E. The PCD‐affected proband with infertility carried a homozygous <italic toggle="yes">DNAAF3</italic> mutation (c.551T&gt;A). The patient's wife carried the wild‐type sequence. The proband's parents and sister carried a heterozygous <italic toggle="yes">DNAAF3</italic> mutation. The red rectangle indicates the mutation site. (C) A schematic representation of <italic toggle="yes">DNAAF3</italic> exon structure and all mutation positions identified in the LOVD public variation database are marked. The red arrow indicates the new mutation position identified in the family. (D) Conservative analysis of the amino acids encoded by the biallelic mutation sites in different species.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="JCMM-27-3107-g005.jpg"/></fig></sec><sec id="jcmm17881-sec-0017"><label>3.5</label><title>The sperm flagella axonemal dynein arms were absent in the <styled-content style="fixed-case" toggle="no">PCD</styled-content> patient with <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">DNAAF3</italic>
+</styled-content> mutation</title><p>Since DNAH5 and DNALI1 have been used to detect the ODA heavy chain protein and the IDA light intermediate chain protein of sperm in previous studies<xref rid="jcmm17881-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="jcmm17881-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> and the disruptions in DNAH5 are associated with male infertility,<xref rid="jcmm17881-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="jcmm17881-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> we chose DNAH5 and DNALI1 as detective objective of ODA heavy chain protein and the IDA light intermediate chain protein of sperm. In order to further confirm that the <italic toggle="yes">DNAAF3</italic> mutation leads to flagella axonemal dynein defects in PCD patient with severe asthenozoospermia, we analysed the presence and location of ODA heavy chain protein DNAH5 and IDA light intermediate chain protein DNALI1 in spermatozoa from a control and the PCD patient with <italic toggle="yes">DNAAF3</italic> mutation by performing immunofluorescence analyses. DNAH5 and DNALI1 co‐expressed with the α‐tubulin along the sperm flagellum from the control (Figure <xref rid="jcmm17881-fig-0004" ref-type="fig">4A,B</xref>). However, DNAH5 was not detected and DNALI1 was partly detected along the full length of the flagellum in the PCD patient with <italic toggle="yes">DNAAF3</italic> mutation (Figure <xref rid="jcmm17881-fig-0004" ref-type="fig">4A,B</xref>), which is consistent with the absence of ODAs and IDAs of TEM results. Taken together, outer dynein arms (ODAs) and inner dynein arms (IDAs) were all affected by <italic toggle="yes">DANAF3</italic> mutation due to the impaired assembly of dynein arm complexes.</p><fig position="float" fig-type="FIGURE" id="jcmm17881-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Immunofluorescence staining of spermatozoa from a control individual and the proband (II:1) with dynein arm protein antibody and α‐tubulin. Anti‐α‐tubulin was used to label the spermatozoa axoneme (green). Spermatozoa were counterstained with DAPI (blue) as a nuclei marker. (A) Outer dynein arm heavy chain protein DNAH5 (red) and α‐tubulin (green) localized along the entire sperm from the control, but complete absence of DNAH5 from the spermatozoa axoneme from the proband. (B) Inner dynein arm light intermediate chain protein DNALI1 (red) was detected along the entire sperm with α‐tubulin (green) from the control, but was partly detected in the spermatozoa axoneme from the proband. Scale bars: 2 μm.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="JCMM-27-3107-g003.jpg"/></fig></sec><sec id="jcmm17881-sec-0018"><label>3.6</label><title>Effects of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">DNAAF3</italic>
+</styled-content> mutation on its expression</title><p>To analyse the effects of <italic toggle="yes">DNAAF3</italic> mutation on protein expression, we performed a transient transfection assay with the wild‐type (WT) and mutant‐type (MUT) <italic toggle="yes">DNAAF3</italic> (c.551T&gt;A) expression vectors and transfected them into the HEK‐293 T cells. Twenty‐four hours after transfection, the EGFP fluorescence of mutant‐type <italic toggle="yes">DNAAF3</italic> group was weaker than that of wild‐type <italic toggle="yes">DNAAF3</italic> group (Figure <xref rid="jcmm17881-fig-0005" ref-type="fig">5A</xref>). Since DNAAF3 was fused with the EGFP tag as DNAAF3‐EGFP fusion protein, the expression of EGFP proteins reflects the expression levels of DNAAF3 protein. Seventy‐two hours after transfection, western blot was performed to detect EGFP protein levels in different groups of cells. The results showed that the expression of mutant DNAAF3 protein was significantly decreased compared with that of the wild type (Figure <xref rid="jcmm17881-fig-0005" ref-type="fig">5B,C</xref>).</p><fig position="float" fig-type="FIGURE" id="jcmm17881-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p> Effects of <italic toggle="yes">DNAAF3</italic> mutation on protein expression in vitro. (A) Wild‐type and mutant‐type <italic toggle="yes">DNAAF3</italic> plasmids were separately transfected into the 293T cells to observe the EGFP fluorescence of DNAAF3‐EGFP fusion protein. (B) The expression levels and size of EGFP protein in different groups were detected by western blot. The protein molecular weight represents the fusion protein expression of DNAAF3 and EGFP. (C) The EGFP protein expression difference between groups was counted and analysed based on the grey values of the detected bands in (B). ‘*’ indicated statistically significant difference (<italic toggle="yes">p</italic> &lt; 0.05). EGFP, enhanced green fluorescent protein; NC, cells transfected with lipofectamine; WT, cells transfected with wild‐type <italic toggle="yes">DNAAF3</italic> plasmid. MUT, cells transfected with mutated‐<italic toggle="yes">DNAAF3</italic> plasmid (c.551T&gt;A).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="JCMM-27-3107-g001.jpg"/></fig></sec><sec id="jcmm17881-sec-0019"><label>3.7</label><title>Intracytoplasmic sperm injection with the patient's sperm and pregnancy outcome</title><p>Due to the reduction or absence of motile sperms, ICSI is the major choice for PCD patients to obtain healthy offspring. Thirty‐eggs were retrieved after the long‐acting GnRHa protocol, and 24 mature eggs were chosen for ICSI procedure from the partner of the patient. Seventeen embryos developed into two‐cell stage by Day 1. All the two‐cell stage and eight‐cell stage embryos were further cultured. Two and four embryos developed into blastocyst stage by Day 5 and Day 6, respectively, and all the good‐quality blastocyst stage embryos were frozen because of personal factors. One frozen embryo was transferred into his wife's uterine under ultrasound guidance 2 months later. The partner of the patient became pregnant, and one healthy baby was born.</p></sec></sec><sec sec-type="discussion" id="jcmm17881-sec-0020"><label>4</label><title>DISCUSSION</title><p>DNAAF3 has been reported to be associated with PCD due to its essential role in dynein assembly of ciliary axoneme. A previous study detected three different mutations of <italic toggle="yes">DNAAF3</italic> in PCD individuals: c.323T&gt;C (p.Leu108Pro) in exon 3 creating missense mutation predicted to be ‘probably damaging’, c.406C&gt;T (p.Arg136X) in exon 4 creating nonsense mutation, and c.762_763insT in exon 6 (p.Val255CysfsX12), creating a predicted frameshift that generates 11 novel amino acids after a p.Val255Cys change followed by a premature stop codon.<xref rid="jcmm17881-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+</p><p>Although sperm flagella and motile cilia share a highly similar axonemal structure, it remains unknown whether <italic toggle="yes">DNAAF3</italic> mutation in PCD patients affect male fertility due to impaired sperm motility with loss of the flagella dynein arm. A previous study found a case of male infertility due to immobility sperm in PCD patient with <italic toggle="yes">DNAAF3</italic> mutations, but did not investigate the fertility status of other PCD patients. In addition, the sperm ultrastructure and outer and inner dynein arms (ODA/IDA) from the infertility patient were not detected.<xref rid="jcmm17881-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> In this study, we identified a novel biallelic mutation in the <italic toggle="yes">DNAAF3</italic> gene (c.551T&gt;A; p.V184E) in a PCD patient with infertility due to severe asthenozoospermia. TEM and immunostaining analysis showed axoneme defects with loss of both outer and inner dynein arms in the spermatozoa of the PCD patient. These findings revealed that the PCD‐associated gene <italic toggle="yes">DNAAF3</italic> was linked to male infertility because of impaired spermatozoa motility.</p><p>The proper axonemal dyneins assembly process is a multi‐step pathway that contains cytoplasmic assembly of axonemal dyneins that may involve in proper folding/stability of individual DHCs as well as their association into larger, multi‐subunit complexes and the dynein complexes assembling into flagella.<xref rid="jcmm17881-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> DNAAF3, also known as PCD, DAB1, PF22, CILD2 and C19orf51, is required for the assembly of axonemal inner and outer dynein arms and subsequent transport into cilia, where it works with a chaperone complex comprised of other characterized assembly factors, like PF12/DNAAF1 and ODA7/DNAAF2.<xref rid="jcmm17881-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="jcmm17881-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="jcmm17881-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> However, function of PF22/DNAAF3 appears different from that of other previously identified PCD proteins like PF13/DNAAF1 and ODA7/DNAAF2. Both PF13 and ODA7 may function in aid folding dynein heavy chains (DHCs). Different from the role in folding globular head domains, PF22 may function in joining other subunits of heavy chains and smaller subunits into a larger complex as a co‐chaperone and may be required for dissociation of the chaperone complex at the completion of assembly. Loss of function of PF22/DNAAF3 in Chlamydomonas impairs the normal assembly of ODA complex into flagella and formation of functional dynein arms, suggesting that the failure of ODA complex assembly involve in the IFT transport machinery or binding sites on the axoneme's peripheral doublet microtubules. In zebrafish, <italic toggle="yes">DNAAF3</italic> knockdown disrupts dynein assembly and abolishes motility of cilia, resulting in left–right axis patterning defect of embryo like PCD patients, suggesting that DNAAF3 may play an important role in cytoplasmic preassembly of axonemal dyneins for cilia motility.<xref rid="jcmm17881-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="jcmm17881-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="jcmm17881-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> Further research found that mutations in <italic toggle="yes">DNAAF3</italic> block assembly of DNALI1 and lead to the residual DNAH5 and DNALI1 in the apical cytoplasm in some PCD patients.<xref rid="jcmm17881-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> We identified a novel biallelic mutation in <italic toggle="yes">DNAAF3</italic> gene (c.551T&gt;A; p.V184E) in a PCD patient with infertility with severe asthenozoospermia. TEM found the ultrastructural axoneme defects with loss of both outer and inner dynein arms. Immunostaining analysis further found that the DNAH5 and DNALI1 proteins were absent in the spermatozoa of the PCD patient. In addition, in vitro functional experiment, western blot assay results showed that the mutation of <italic toggle="yes">DNAAF3</italic> caused a significant decrease in the DNAAF3 protein, which indicating that the mutation of <italic toggle="yes">DNAAF3</italic> might damage the DNAAF3 protein. These findings revealed that the novel <italic toggle="yes">DNAAF3</italic> mutation may also disrupt the assembly of dynein arms and affect the motility of spermatozoa due to the loss of both outer and inner dynein arms. However, due to the limitations of sample size, it is necessary to test <italic toggle="yes">DNAAF3</italic> variants in a larger cohort of patients to reveal the effects of DNAAF3 on the motility of spermatozoa in PCD patients and to further confirm the role of the <italic toggle="yes">DNAAF3</italic> mutation in severe asthenozoospermia in the future study. In addition, due to species differences among Chlamydomonas, zebrafish and mammals, the phenotype of <italic toggle="yes">DNAAF3</italic> mutations may be different. Thus, we will generate <italic toggle="yes">dnaaf3</italic> knockout mice using CRISPR/Cas9 technology to further validate the role for DNAAF3 in assembly of ODA/IDA protein, such as DNAH5 and DNALI1, in spermatogenesis.</p></sec><sec id="jcmm17881-sec-0025"><title>AUTHOR CONTRIBUTIONS</title><p>
+<bold>Feng Wan:</bold> Conceptualization (equal); supervision (equal); visualization (equal); writing – original draft (equal). <bold>Lan Yu:</bold> Investigation (equal); project administration (equal); resources (equal). <bold>Xiaowei Qu:</bold> Data curation (equal); methodology (equal); resources (equal). <bold>Yanqing Xia:</bold> Methodology (equal); resources (equal). <bold>Ke Feng:</bold> Methodology (equal); resources (equal). <bold>Lei Zhang:</bold> Formal analysis (equal); software (equal); validation (equal); visualization (equal). <bold>Na Zhang:</bold> Data curation (equal); investigation (equal); resources (equal). <bold>Guihua Zhao:</bold> Data curation (equal); resources (equal). <bold>Cuilian Zhang:</bold> Writing – review and editing (equal). <bold>Haibin Guo:</bold> Funding acquisition (equal); supervision (equal); validation (equal); writing – review and editing (equal).</p></sec><sec sec-type="COI-statement" id="jcmm17881-sec-0022"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare that they have no conflict of interest.</p></sec></body><back><ack id="jcmm17881-sec-0021"><title>ACKNOWLEDGEMENTS</title><p>We appreciated Ruiping Zhang for providing the radiologic images in the manuscript. We appreciated Chao Yang for his help in revising the language of the manuscript. Research funding was supported by the Science and Technology Project of Henan Province (Grant No. 222102310047 and 232102311105), Medical Science and Technology Project of Henan Province (Grant No. SBGJ202002003 and LHGJ20200040).</p></ack><sec sec-type="data-availability" id="jcmm17881-sec-0024"><title>DATA AVAILABILITY STATEMENT</title><p>The data that support the findings are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="jcmm17881-bibl-0001"><title>REFERENCES</title><ref id="jcmm17881-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0001">
+<string-name name-style="western">
+<surname>Hu</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Association analysis identifies new risk loci for non‐obstructive azoospermia in Chinese men</article-title>. <source>Nat Commun</source>. <year>2014</year>;<volume>5</volume>:<fpage>3857</fpage>. <pub-id pub-id-type="doi">10.1038/ncomms4857</pub-id>
+<pub-id pub-id-type="pmid">24852083</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0002">
+<string-name name-style="western">
+<surname>Sharlip</surname>
+<given-names>ID</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jarow</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Belker</surname>
+<given-names>AM</given-names>
+</string-name>, et al. <article-title>Best practice policies for male infertility</article-title>. <source>Fertil Steril</source>. <year>2002</year>;<volume>77</volume>(<issue>5</issue>):<fpage>873</fpage>‐<lpage>882</lpage>. doi:<pub-id pub-id-type="doi">10.1016/s0015-0282(02)03105-9</pub-id>
+<pub-id pub-id-type="pmid">12009338</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0003">
+<string-name name-style="western">
+<surname>Inhorn</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patrizio</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Infertility around the globe: new thinking on gender, reproductive technologies and global movements in the 21st century</article-title>. <source>Hum Reprod Update</source>. <year>2015</year>;<volume>21</volume>(<issue>4</issue>):<fpage>411</fpage>‐<lpage>426</lpage>. <pub-id pub-id-type="doi">10.1093/humupd/dmv016</pub-id>
+<pub-id pub-id-type="pmid">25801630</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0004">
+<string-name name-style="western">
+<surname>Krausz</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Male infertility: pathogenesis and clinical diagnosis</article-title>. <source>Best Pract Res Clin Endocrinol Metab</source>. <year>2011</year>;<volume>25</volume>(<issue>2</issue>):<fpage>271</fpage>‐<lpage>285</lpage>. <pub-id pub-id-type="doi">10.1016/j.beem.2010.08.006</pub-id>
+<pub-id pub-id-type="pmid">21397198</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0005">
+<string-name name-style="western">
+<surname>Dirami</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rode</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jollivet</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Missense mutations in SLC26A8, encoding a sperm‐specific activator of CFTR, are associated with human asthenozoospermia</article-title>. <source>Am J Hum Genet</source>. <year>2013</year>;<volume>92</volume>(<issue>5</issue>):<fpage>760</fpage>‐<lpage>766</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajhg.2013.03.016</pub-id>
+<pub-id pub-id-type="pmid">23582645</pub-id><pub-id pub-id-type="pmcid">PMC3644633</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0006">
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sha</surname>
+<given-names>YW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mei</surname>
+<given-names>LB</given-names>
+</string-name>, et al. <article-title>A familial study of twins with severe asthenozoospermia identified a homozygous SPAG17 mutation by whole‐exome sequencing</article-title>. <source>Clin Genet</source>. <year>2018</year>;<volume>93</volume>(<issue>2</issue>):<fpage>345</fpage>‐<lpage>349</lpage>. doi:<pub-id pub-id-type="doi">10.1111/cge.13059</pub-id>
+<pub-id pub-id-type="pmid">28548327</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0007">
+<string-name name-style="western">
+<surname>Al‐Malki</surname>
+<given-names>AH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alrabeeah</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mondou</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brochu‐Lafontaine</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Phillips</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zini</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Testicular sperm aspiration (TESA) for infertile couples with severe or complete asthenozoospermia</article-title>. <source>Andrology</source>. <year>2017</year>;<volume>5</volume>(<issue>2</issue>):<fpage>226</fpage>‐<lpage>231</lpage>. <pub-id pub-id-type="doi">10.1111/andr.12317</pub-id>
+<pub-id pub-id-type="pmid">28187532</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0008">
+<string-name name-style="western">
+<surname>Casper</surname>
+<given-names>RF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meriano</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jarvi</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cowan</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lucato</surname>
+<given-names>ML</given-names>
+</string-name>. <article-title>The hypo‐osmotic swelling test for selection of viable sperm for intracytoplasmic sperm injection in men with complete asthenozoospermia</article-title>. <source>Fertil Steril</source>. <year>1996</year>;<volume>65</volume>(<issue>5</issue>):<fpage>972</fpage>‐<lpage>976</lpage>. doi:<pub-id pub-id-type="doi">10.1016/s0015-0282(16)58271-5</pub-id>
+<pub-id pub-id-type="pmid">8612859</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0009">
+<string-name name-style="western">
+<surname>Ishikawa</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Axoneme structure from motile cilia</article-title>. <source>Cold Spring Harb Perspect Biol</source>. <year>2017</year>;<volume>9</volume>(<issue>1</issue>):<fpage>1</fpage>‐<lpage>16</lpage>. doi:<pub-id pub-id-type="doi">10.1101/cshperspect.a028076</pub-id>
+<pub-id pub-id-type="pmcid">PMC5204319</pub-id><pub-id pub-id-type="pmid">27601632</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0010">
+<string-name name-style="western">
+<surname>Pazour</surname>
+<given-names>GJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Agrin</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walker</surname>
+<given-names>BL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Witman</surname>
+<given-names>GB</given-names>
+</string-name>. <article-title>Identification of predicted human outer dynein arm genes: candidates for primary ciliary dyskinesia genes</article-title>. <source>J Med Genet</source>. <year>2006</year>;<volume>43</volume>(<issue>1</issue>):<fpage>62</fpage>‐<lpage>73</lpage>. doi:<pub-id pub-id-type="doi">10.1136/jmg.2005.033001</pub-id>
+<pub-id pub-id-type="pmid">15937072</pub-id><pub-id pub-id-type="pmcid">PMC2593024</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0011">
+<string-name name-style="western">
+<surname>King</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>Axonemal dynein arms</article-title>. <source>Cold Spring Harb Perspect Biol</source>. <year>2016</year>;<volume>8</volume>(<issue>11</issue>):<fpage>1</fpage>‐<lpage>11</lpage>. doi:<pub-id pub-id-type="doi">10.1101/cshperspect.a028100</pub-id>
+<pub-id pub-id-type="pmcid">PMC5088525</pub-id><pub-id pub-id-type="pmid">27527589</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0012">
+<string-name name-style="western">
+<surname>Viswanadha</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sale</surname>
+<given-names>WS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Porter</surname>
+<given-names>ME</given-names>
+</string-name>. <article-title>Ciliary motility: regulation of axonemal dynein motors</article-title>. <source>Cold Spring Harb Perspect Biol</source>. <year>2017</year>;<volume>9</volume>(<issue>8</issue>):<fpage>1</fpage>‐<lpage>22</lpage>. doi:<pub-id pub-id-type="doi">10.1101/cshperspect.a018325</pub-id>
+<pub-id pub-id-type="pmcid">PMC5538414</pub-id><pub-id pub-id-type="pmid">28765157</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0013">
+<string-name name-style="western">
+<surname>Bisgrove</surname>
+<given-names>BW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yost</surname>
+<given-names>HJ</given-names>
+</string-name>. <article-title>The roles of cilia in developmental disorders and disease</article-title>. <source>Development</source>. <year>2006</year>;<volume>133</volume>(<issue>21</issue>):<fpage>4131</fpage>‐<lpage>4143</lpage>. doi:<pub-id pub-id-type="doi">10.1242/dev.02595</pub-id>
+<pub-id pub-id-type="pmid">17021045</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0014">
+<string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Diagnosis, monitoring, and treatment of primary ciliary dyskinesia: PCD foundation consensus recommendations based on state of the art review</article-title>. <source>Pediatr Pulmonol</source>. <year>2016</year>;<volume>51</volume>(<issue>2</issue>):<fpage>115</fpage>‐<lpage>132</lpage>. doi:<pub-id pub-id-type="doi">10.1002/ppul.23304</pub-id>
+<pub-id pub-id-type="pmid">26418604</pub-id><pub-id pub-id-type="pmcid">PMC4912005</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0015">
+<string-name name-style="western">
+<surname>Mitchison</surname>
+<given-names>HM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valente</surname>
+<given-names>EM</given-names>
+</string-name>. <article-title>Motile and non‐motile cilia in human pathology: from function to phenotypes</article-title>. <source>J Pathol</source>. <year>2017</year>;<volume>241</volume>(<issue>2</issue>):<fpage>294</fpage>‐<lpage>309</lpage>. doi:<pub-id pub-id-type="doi">10.1002/path.4843</pub-id>
+<pub-id pub-id-type="pmid">27859258</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0016">
+<string-name name-style="western">
+<surname>El Zein</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bouvagnet</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Lateralization defects and ciliary dyskinesia: lessons from algae</article-title>. <source>Trends Genet</source>. <year>2003</year>;<volume>19</volume>(<issue>3</issue>):<fpage>162</fpage>‐<lpage>167</lpage>. doi:<pub-id pub-id-type="doi">10.1016/s0168-9525(03)00026-x</pub-id>
+<pub-id pub-id-type="pmid">12615011</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0017">
+<string-name name-style="western">
+<surname>Noone</surname>
+<given-names>PG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>
+<given-names>MW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sannuti</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Primary ciliary dyskinesia: diagnostic and phenotypic features</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2004</year>;<volume>169</volume>(<issue>4</issue>):<fpage>459</fpage>‐<lpage>467</lpage>. doi:<pub-id pub-id-type="doi">10.1164/rccm.200303-365OC</pub-id>
+<pub-id pub-id-type="pmid">14656747</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0018">
+<string-name name-style="western">
+<surname>Papon</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coste</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roudot‐Thoraval</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>A 20‐year experience of electron microscopy in the diagnosis of primary ciliary dyskinesia</article-title>. <source>Eur Respir J</source>. <year>2010</year>;<volume>35</volume>(<issue>5</issue>):<fpage>1057</fpage>‐<lpage>1063</lpage>. doi:<pub-id pub-id-type="doi">10.1183/09031936.00046209</pub-id>
+<pub-id pub-id-type="pmid">19840971</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0019">
+<string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barbato</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collins</surname>
+<given-names>SA</given-names>
+</string-name>. <article-title>European Respiratory Society guidelines for the diagnosis of primary ciliary dyskinesia</article-title>. <source>Eur Respir J</source>. <year>2017</year>;<volume>49</volume>(<issue>1</issue>):<fpage>1</fpage>‐<lpage>25</lpage>. doi:<pub-id pub-id-type="doi">10.1183/13993003.01090-2016</pub-id>
+<pub-id pub-id-type="pmcid">PMC6054534</pub-id><pub-id pub-id-type="pmid">27836958</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0020">
+<string-name name-style="western">
+<surname>Fliegauf</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olbrich</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Horvath</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Mislocalization of DNAH5 and DNAH9 in respiratory cells from patients with primary ciliary dyskinesia</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2005</year>;<volume>171</volume>(<issue>12</issue>):<fpage>1343</fpage>‐<lpage>1349</lpage>. doi:<pub-id pub-id-type="doi">10.1164/rccm.200411-1583OC</pub-id>
+<pub-id pub-id-type="pmid">15750039</pub-id><pub-id pub-id-type="pmcid">PMC2718478</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0021">
+<string-name name-style="western">
+<surname>Guichard</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harricane</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lafitte</surname>
+<given-names>JJ</given-names>
+</string-name>, et al. <article-title>Axonemal dynein intermediate‐chain gene (DNAI1) mutations result in situs inversus and primary ciliary dyskinesia (Kartagener syndrome)</article-title>. <source>Am J Hum Genet</source>. <year>2001</year>;<volume>68</volume>(<issue>4</issue>):<fpage>1030</fpage>‐<lpage>1035</lpage>. doi:<pub-id pub-id-type="doi">10.1086/319511</pub-id>
+<pub-id pub-id-type="pmid">11231901</pub-id><pub-id pub-id-type="pmcid">PMC1275621</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0022">
+<string-name name-style="western">
+<surname>Loges</surname>
+<given-names>NT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olbrich</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fenske</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>DNAI2 mutations cause primary ciliary dyskinesia with defects in the outer dynein arm</article-title>. <source>Am J Hum Genet</source>. <year>2008</year>;<volume>83</volume>(<issue>5</issue>):<fpage>547</fpage>‐<lpage>558</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.ajhg.2008.10.001</pub-id>
+<pub-id pub-id-type="pmid">18950741</pub-id><pub-id pub-id-type="pmcid">PMC2668028</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0023">
+<string-name name-style="western">
+<surname>Fassad</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Legendre</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Mutations in outer dynein arm heavy chain DNAH9 cause motile cilia defects and situs inversus</article-title>. <source>Am J Hum Genet</source>. <year>2018</year>;<volume>103</volume>(<issue>6</issue>):<fpage>984</fpage>‐<lpage>994</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.ajhg.2018.10.016</pub-id>
+<pub-id pub-id-type="pmid">30471717</pub-id><pub-id pub-id-type="pmcid">PMC6288320</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0024">
+<string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kobayashi</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olbrich</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Ktu/PF13 is required for cytoplasmic pre‐assembly of axonemal dyneins</article-title>. <source>Nature</source>. <year>2008</year>;<volume>456</volume>(<issue>7222</issue>):<fpage>611</fpage>‐<lpage>616</lpage>. doi:<pub-id pub-id-type="doi">10.1038/nature07471</pub-id>
+<pub-id pub-id-type="pmid">19052621</pub-id><pub-id pub-id-type="pmcid">PMC3279746</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0025">
+<string-name name-style="western">
+<surname>Duquesnoy</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Escudier</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vincensini</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Loss‐of‐function mutations in the human ortholog of <italic toggle="yes">Chlamydomonas reinhardtii</italic> ODA7 disrupt dynein arm assembly and cause primary ciliary dyskinesia</article-title>. <source>Am J Hum Genet</source>. <year>2009</year>;<volume>85</volume>(<issue>6</issue>):<fpage>890</fpage>‐<lpage>896</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.ajhg.2009.11.008</pub-id>
+<pub-id pub-id-type="pmid">19944405</pub-id><pub-id pub-id-type="pmcid">PMC2790569</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0026">
+<string-name name-style="western">
+<surname>Loges</surname>
+<given-names>NT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olbrich</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Becker‐Heck</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Deletions and point mutations of LRRC50 cause primary ciliary dyskinesia due to dynein arm defects</article-title>. <source>Am J Hum Genet</source>. <year>2009</year>;<volume>85</volume>(<issue>6</issue>):<fpage>883</fpage>‐<lpage>889</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.ajhg.2009.10.018</pub-id>
+<pub-id pub-id-type="pmid">19944400</pub-id><pub-id pub-id-type="pmcid">PMC2795801</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0027">
+<string-name name-style="western">
+<surname>Mitchison</surname>
+<given-names>HM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmidts</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loges</surname>
+<given-names>NT</given-names>
+</string-name>, et al. <article-title>Mutations in axonemal dynein assembly factor DNAAF3 cause primary ciliary dyskinesia</article-title>. <source>Nat Genet</source>. <year>2012</year>;<volume>44</volume>(<issue>4</issue>):<fpage>381</fpage>‐<lpage>389</lpage>, s1‐2. doi:<pub-id pub-id-type="doi">10.1038/ng.1106</pub-id>
+<pub-id pub-id-type="pmid">22387996</pub-id><pub-id pub-id-type="pmcid">PMC3315610</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0028">
+<string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Henikoff</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ng</surname>
+<given-names>PC</given-names>
+</string-name>. <article-title>Predicting the effects of coding non‐synonymous variants on protein function using the SIFT algorithm</article-title>. <source>Nat Protoc</source>. <year>2009</year>;<volume>4</volume>(<issue>7</issue>):<fpage>1073</fpage>‐<lpage>1081</lpage>. doi:<pub-id pub-id-type="doi">10.1038/nprot.2009.86</pub-id>
+<pub-id pub-id-type="pmid">19561590</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0029">
+<string-name name-style="western">
+<surname>Adzhubei</surname>
+<given-names>IA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmidt</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peshkin</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>A method and server for predicting damaging missense mutations</article-title>. <source>Nat Methods</source>. <year>2010</year>;<volume>7</volume>(<issue>4</issue>):<fpage>248</fpage>‐<lpage>249</lpage>. doi:<pub-id pub-id-type="doi">10.1038/nmeth0410-248</pub-id>
+<pub-id pub-id-type="pmid">20354512</pub-id><pub-id pub-id-type="pmcid">PMC2855889</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0030">
+<string-name name-style="western">
+<surname>Dong</surname>
+<given-names>FN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amiri‐Yekta</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martinez</surname>
+<given-names>G</given-names>
+</string-name>, et al. <article-title>Absence of CFAP69 causes male infertility due to multiple morphological abnormalities of the flagella in human and mouse</article-title>. <source>Am J Hum Genet</source>. <year>2018</year>;<volume>102</volume>(<issue>4</issue>):<fpage>636</fpage>‐<lpage>648</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.ajhg.2018.03.007</pub-id>
+<pub-id pub-id-type="pmid">29606301</pub-id><pub-id pub-id-type="pmcid">PMC5985338</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0031">
+<string-name name-style="western">
+<surname>Vanaken</surname>
+<given-names>GJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bassinet</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boon</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Infertility in an adult cohort with primary ciliary dyskinesia: phenotype‐gene association</article-title>. <source>Eur Respir J</source>. <year>2017</year>;<volume>50</volume>(<issue>5</issue>):<elocation-id>1700314</elocation-id>. doi:<pub-id pub-id-type="doi">10.1183/13993003.00314-2017</pub-id>
+<pub-id pub-id-type="pmid">29122913</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0032">
+<string-name name-style="western">
+<surname>Sullivan‐Brown</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schottenfeld</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Okabe</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>Zebrafish mutations affecting cilia motility share similar cystic phenotypes and suggest a mechanism of cyst formation that differs from pkd2 morphants</article-title>. <source>Dev Biol</source>. <year>2008</year>;<volume>314</volume>(<issue>2</issue>):<fpage>261</fpage>‐<lpage>275</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.ydbio.2007.11.025</pub-id>
+<pub-id pub-id-type="pmid">18178183</pub-id><pub-id pub-id-type="pmcid">PMC2453220</pub-id></mixed-citation></ref><ref id="jcmm17881-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="jcmm17881-cit-0033">
+<string-name name-style="western">
+<surname>van Rooijen</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giles</surname>
+<given-names>RH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Voest</surname>
+<given-names>EE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Rooijen</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schulte‐Merker</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Eeden</surname>
+<given-names>FJ</given-names>
+</string-name>. <article-title>LRRC50, a conserved ciliary protein implicated in polycystic kidney disease</article-title>. <source>J Am Soc Nephrol</source>. <year>2008</year>;<volume>19</volume>(<issue>6</issue>):<fpage>1128</fpage>‐<lpage>1138</lpage>. doi:<pub-id pub-id-type="doi">10.1681/asn.2007080917</pub-id>
+<pub-id pub-id-type="pmid">18385425</pub-id><pub-id pub-id-type="pmcid">PMC2396934</pub-id></mixed-citation></ref></ref-list></back></article>

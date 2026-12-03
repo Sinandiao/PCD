@@ -1,0 +1,148 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Mutations in DNAH17, Encoding a Sperm-Specific Axonemal Outer Dynein Arm Heavy Chain, Cause Isolated Male Infertility Due to Asthenozoospermia |\n| PMID                       | 31178125 |\n| DOI                        | 10.1016/j.ajhg.2019.04.015 |\n| Publication year           | 2019 |\n| Country                    | France (Study conducted in France; patients from France, Algeria, Morocco) |\n| Study design               | Case series / Genetic study |\n| Total study population     | 5 male individuals with isolated infertility |\n| PCD population             | 0 (Explicitly excluded PCD phenotype) |\n| Non-PCD/control population | Not specified as separate cohort, but controls used for comparison |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | B                     |\n| Classification confidence     | High                  |\n| Manual review required        | No                    |\n| Main classification rationale | The article provides detailed individual-level genetic and diagnostic data (TEM, semen analysis) for 5 patients. However, the core finding is that these patients have **isolated male infertility** due to DNAH17 mutations and explicitly **do not have Primary Ciliary Dyskinesia (PCD)**. They lack the respiratory phenotypes (chronic cough, sinusitis, etc.) required for a PCD clinical screening dataset. Therefore, they are classified as Category B (Individual diagnostic/genetic data without sufficient individual PCD clinical phenotypes). |\n| Main limitation               | Absence of PCD-specific respiratory clinical phenotypes. Patients are infertile males without ciliary dyskinesia symptoms. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 5                                       | Table 1, Text     |\n| Age                 | Yes          | Individual | 5                                       | Table 1           |\n| Sex                 | Yes          | Individual | 5                                       | Table 1           |\n| Birth history       | Partial      | Individual | 5 (Consanguinity reported)              | Table 1           |\n| Clinical phenotypes | No           | Group-level| 0 (No PCD respiratory symptoms)         | Table 2, Text     |\n| Neonatal history    | No           | Not reported| 0                                      | -                 |\n| Situs abnormalities | Yes          | Individual | 5 (All 'no')                            | Table 2           |\n| nNO                 | No           | Not reported| 0                                      | -                 |\n| TEM                 | Yes          | Individual | 5 (Sperm), 2 (Cilia)                    | Table 1, Table 2  |\n| HSVM                | Partial      | Individual | 1 (Normal ciliary beating noted)        | Table 2           |\n| IF                  | Yes          | Individual | 2 (DNAH17/DNAH8 staining)               | Figures 5, 6      |\n| Genetic variants    | Yes          | Individual | 5                                       | Text, Figure 3    |\n| Final diagnosis     | Yes          | Individual | 5 (Isolated male infertility)           | Text              |\n| Symptom onset       | No           | Not reported| 0                                      | -                 |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 5.\n2. Number of individually identifiable patients: 5.\n3. Number of patients with individual clinical phenotype information: 0 (for PCD respiratory phenotypes; all reported as having no airway disease).\n4. Number of patients with individual diagnostic information: 5 (Genetic, Sperm TEM, Semen analysis).\n5. Number of patients with both individual clinical and diagnostic information: 0 (Clinical info is negative for PCD).\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 0.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"We analyzed five male individuals... Individuals 18GM00285... 18GM01926...\" | Abstract, Intro | Five specific patients are identified by unique codes. |\n| Exclusion of PCD | \"none of the five individuals displayed respiratory symptoms, nor situs inversus... clearly excluded cystic fibrosis and PCD\" | Report | Patients do not meet the clinical criteria for PCD. |\n| Genetic Data | \"identified bi-allelic mutations in DNAH17... in three probands and one brother... heterozygous... in the fifth individual\" | Report, Fig 3 | Specific mutations are linked to specific patient IDs. |\n| Diagnostic Data | \"Ultrastructure analysis of the spermatozoa was performed... for all five individuals... absence of the ODAs was reported\" | Report, Table 1 | Sperm TEM results are available for each patient. |\n| Respiratory Status | \"Table 2. Respiratory phenotypic features... Airway disease: no... SI: no\" | Table 2 | Confirms absence of PCD respiratory phenotype for all patients. |\n\n### Section 6. Supplementary materials\n\n- Whether supplementary materials are mentioned: Yes (Table S1, S2, Figures S1-S7).\n- Whether their actual contents are included in the Markdown: No.\n- Whether additional patient-level information may be available: Possibly more detailed semen parameters or genetic segregation data, but unlikely to change the PCD status given the explicit exclusion in the main text.\n- Whether the current classification may need revision after supplementary material review: Unlikely to change from B, as the main text definitively excludes PCD.\n\n### Section 7. Final recommendation\n\nPriority 3: Suitable only for supplementary diagnostic or genetic evidence.\n\nReason: While the paper contains high-quality individual-level genetic and diagnostic data, the patients explicitly do not have PCD. They serve as important differential diagnoses or examples of axonemal defects restricted to sperm, but they cannot contribute to a PCD *clinical screening* dataset which requires respiratory phenotypes.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Mutations in DNAH17, Encoding a Sperm-Specific Axonemal Outer Dynein Arm Heavy Chain, Cause Isolated Male Infertility Due to Asthenozoospermia",
+    "doi": "10.1016/j.ajhg.2019.04.015",
+    "pmid": "31178125",
+    "publication_year": 2019,
+    "country": "France",
+    "study_design": "Case series / Genetic study",
+    "study_population": {
+      "total_population": 5,
+      "pcd_population": 0,
+      "non_pcd_population": 5,
+      "control_population": null
+    },
+    "classification": {
+      "category": "B",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article reports individual-level genetic and diagnostic data for 5 patients. However, these patients are explicitly stated to have isolated male infertility and NOT Primary Ciliary Dyskinesia (PCD). They lack the necessary respiratory clinical phenotypes for a PCD screening dataset.",
+      "main_limitation": "Absence of PCD respiratory phenotypes; patients are non-PCD controls for the purpose of PCD screening.",
+      "priority": 3
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 5,
+      "patients_with_individual_phenotypes": 0,
+      "patients_with_individual_diagnostic_data": 5,
+      "patients_with_linked_clinical_and_diagnostic_data": 0,
+      "patients_with_pre_diagnostic_information": 0
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "clinical_phenotypes": {
+        "availability": "No",
+        "data_level": "Group-level",
+        "patient_count": 0
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "HSVM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "temporal_information": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": false,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": false,
+      "linkage_ambiguities": [
+        "Clinical phenotypes are negative for PCD, so there is no positive clinical data to link to diagnostic findings for PCD screening purposes."
+      ]
+    },
+    "pre_diagnostic_information": {
+      "available": false,
+      "evidence": "Patients presented with infertility, not respiratory symptoms typical of PCD.",
+      "limitations": "No PCD-specific pre-diagnostic respiratory history available."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "We analyzed five male individuals... Individuals 18GM00285... 18GM01926...",
+        "section_or_table": "Abstract, Introduction",
+        "interpretation": "Five distinct patients are identified by unique alphanumeric codes."
+      },
+      {
+        "judgment": "Exclusion of PCD",
+        "original_text": "none of the five individuals displayed respiratory symptoms, nor situs inversus... clearly excluded cystic fibrosis and PCD",
+        "section_or_table": "Report",
+        "interpretation": "The study explicitly states these patients do not have PCD."
+      },
+      {
+        "judgment": "Respiratory Phenotype",
+        "original_text": "Table 2. Respiratory phenotypic features... Airway disease: no",
+        "section_or_table": "Table 2",
+        "interpretation": "Confirms absence of chronic respiratory symptoms for all 5 patients."
+      },
+      {
+        "judgment": "Genetic Linkage",
+        "original_text": "Individual 18GM00285... carried two heterozygous DNAH17 pathogenic mutations",
+        "section_or_table": "Report",
+        "interpretation": "Specific genetic variants are linked to specific patient IDs."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 3",
+      "reason": "Suitable only for supplementary diagnostic or genetic evidence regarding DNAH17 and isolated infertility, not for PCD clinical screening datasets due to lack of PCD phenotypes."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "31178125",
+    "model": "qwen3.8-flash",
+    "content_sha256": "fea1f485ca0a67e0465db90a1736dbf756aab0edf70b44a06bc023f3d12fe91d",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:38.872457+00:00"
+  }
+}

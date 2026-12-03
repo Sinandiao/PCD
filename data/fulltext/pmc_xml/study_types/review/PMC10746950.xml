@@ -1,0 +1,756 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="jcmm17990" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Cell Mol Med</journal-id><journal-id journal-id-type="iso-abbrev">J Cell Mol Med</journal-id><journal-id journal-id-type="pmc-domain-id">2233</journal-id><journal-id journal-id-type="pmc-domain">jcmmopen</journal-id><journal-id journal-id-type="nlm-id">101083777</journal-id><journal-id journal-id-type="publisher-id">JCMM</journal-id><journal-title-group><journal-title>Journal of Cellular and Molecular Medicine</journal-title></journal-title-group><issn pub-type="ppub">1582-1838</issn><issn pub-type="epub">1582-4934</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10746950</article-id><article-id pub-id-type="pmcid-ver">PMC10746950.1</article-id><article-id pub-id-type="pmcaid">10746950</article-id><article-id pub-id-type="pmcaiid">10746950</article-id><article-id pub-id-type="pmid">37830491</article-id><article-id pub-id-type="doi">10.1111/jcmm.17990</article-id><article-id pub-id-type="publisher-id">JCMM17990</article-id><article-id pub-id-type="other">JCMM-06-2023-076.R1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review</subject></subj-group><subj-group subj-group-type="heading"><subject>Reviews</subject></subj-group></article-categories><title-group><article-title>Cilia‐related diseases</article-title><alt-title alt-title-type="left-running-head">Ren et al.</alt-title></title-group><contrib-group><contrib id="jcmm17990-cr-0001" contrib-type="author"><name name-style="western"><surname>Ren</surname><given-names initials="Z">Zhanhong</given-names></name><xref rid="jcmm17990-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jcmm17990-cr-0002" contrib-type="author"><name name-style="western"><surname>Mao</surname><given-names initials="X">Xiaoxiao</given-names></name><xref rid="jcmm17990-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jcmm17990-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jcmm17990-cr-0003" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="S">Siqi</given-names></name><xref rid="jcmm17990-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jcmm17990-cr-0004" contrib-type="author" corresp="yes"><name name-style="western"><surname>Wang</surname><given-names initials="X">Xin</given-names></name><xref rid="jcmm17990-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>wangxin631224@163.com</email></address></contrib></contrib-group><aff id="jcmm17990-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Hubei Key Laboratory of Diabetes and Angiopathy</named-content>
+<institution>Medicine Research Institute, Xianning Medical College, Hubei University of Science and Technology</institution>
+<city>Xianning</city>
+<country country="CN">P. R. China</country>
+</aff><aff id="jcmm17990-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">School of Basic Medical Sciences</named-content>
+<institution>Xianning Medical College, Hubei University of Science and Technology</institution>
+<city>Xianning</city>
+<country country="CN">P. R. China</country>
+</aff><aff id="jcmm17990-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">School of Mathematics and Statistics</named-content>
+<institution>Hubei University of Science and Technology</institution>
+<city>Xianning</city>
+<country country="CN">P. R. China</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Xin Wang, School of Mathematics and Statistics, Hubei University of Science and Technology, Xianning, 437100, P. R. China.<break/>
+Email: <email>wangxin631224@163.com</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>13</day><month>10</month><year>2023</year></pub-date><pub-date pub-type="collection"><month>12</month><year>2023</year></pub-date><volume>27</volume><issue seq="40">24</issue><issue-id pub-id-type="pmc-issue-id">451642</issue-id><issue-id pub-id-type="doi">10.1111/jcmm.v27.24</issue-id><fpage>3974</fpage><lpage>3979</lpage><history><date date-type="rev-recd"><day>14</day><month>9</month><year>2023</year></date><date date-type="received"><day>12</day><month>6</month><year>2023</year></date><date date-type="accepted"><day>05</day><month>10</month><year>2023</year></date></history><pub-history><event event-type="pmc-release"><date><day>13</day><month>10</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>24</day><month>12</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-01-29 14:25:11.053"><day>29</day><month>01</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2023 The Authors. <italic toggle="yes">Journal of Cellular and Molecular Medicine</italic> published by Foundation for Cellular and Molecular Medicine and John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JCMM-27-3974.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JCMM-27-3974.pdf"/><abstract><title>Abstract</title><p>More and more attention is paid to diseases such as internal transfer and brain malformation which are caused by the abnormal morphogenesis of cilia. These cilia‐related diseases are divided into two categories: ciliopathy resulting from defects of primary cilia and primary ciliary dyskinesia (PCD) caused by functional dysregulation of motile cilia. Cilia are widely distributed, and their related diseases can cover many human organs and tissues. Recent studies prove that primary cilia play a key role in maintaining homeostasis in the cardiovascular system. However, molecular mechanisms of cilia‐related diseases remain elusive. Here, we reviewed recent research progresses on characteristics, molecular mechanisms and treatment methods of ciliopathy and PCD. Our review is beneficial to the further research on the pathogenesis and treatment strategies of cilia‐related diseases.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jcmm17990-kwd-0001">cilia</kwd><kwd id="jcmm17990-kwd-0002">ciliopathy</kwd><kwd id="jcmm17990-kwd-0003">motile cilia</kwd><kwd id="jcmm17990-kwd-0004">primary cilia</kwd><kwd id="jcmm17990-kwd-0005">primary ciliary dyskinesia</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Hubei University of Science and Technology School‐level Fund</funding-source><award-id>BK202121</award-id><award-id>BK202220</award-id></award-group><award-group id="funding-0002"><funding-source>Special Project on Diabetes and Angiopathy</funding-source><award-id>2022TNB04</award-id></award-group><award-group id="funding-0003"><funding-source>Horizontal scientific research project of Hubei University of Science and Technology</funding-source><award-id>2022HX102</award-id><award-id>2022HX118</award-id></award-group><award-group id="funding-0004"><funding-source><institution-wrap><institution>Natural Science Foundation of Hubei Province
+</institution><institution-id institution-id-type="doi">10.13039/501100003819</institution-id></institution-wrap></funding-source><award-id>2022CFB843</award-id></award-group><award-group id="funding-0005"><funding-source>Scientific Research and Innovation Team of Hubei University of Science and Technology</funding-source><award-id>2022T01</award-id></award-group><award-group id="funding-0006"><funding-source>the Xianning Science and Technology Plan Project</funding-source><award-id>2021ZRKX024</award-id></award-group></funding-group><counts><fig-count count="3"/><table-count count="1"/><page-count count="6"/><word-count count="3298"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2023</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.3.6 mode:remove_FC converted:23.12.2023</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="JCMM17990-cit-2001">
+<string-name name-style="western">
+<surname>Ren</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mao</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>X</given-names>
+</string-name>. <article-title>Cilia‐related diseases</article-title>. <source>J Cell Mol Med</source>. <year>2023</year>;<volume>27</volume>:<fpage>3974</fpage>‐<lpage>3979</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jcmm.17990</pub-id>
+<pub-id pub-id-type="pmcid">PMC10746950</pub-id><pub-id pub-id-type="pmid">37830491</pub-id></mixed-citation>
+</p><fn-group id="jcmm17990-ntgp-0001"><fn fn-type="equal" id="jcmm17990-note-0001"><p>Zhanhong Ren and Xiaoxiao Mao contributed equally to this work.</p></fn></fn-group></notes></front><body id="jcmm17990-body-0001"><sec id="jcmm17990-sec-0001"><label>1</label><title>INTRODUCTION</title><p>Cilia‐related diseases are caused by structural and functional disorders of cilia on cells, affecting multiple organ systems in the human body.<xref rid="jcmm17990-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Cilia are highly conserved organelles that project from the cell surface and are divided into primary cilia and motile cilia. The primary cilia are stationary and called ‘cell receptors’ which can sense and transduce extracellular signals. The function of motile cilia is mainly to assist the movement of cells or to affect the fluid environment around the cell. The major structural difference is that the motile cilia are ‘9 + 2’ groups of axial microtubules while the primary cilia are ‘9 + 0’ (Figure <xref rid="jcmm17990-fig-0001" ref-type="fig">1</xref>). Ciliary assembly and maintenance depend on the intraflagellar transport (IFT). The IFT complex contains more than 20 kinds of IFT proteins which can be divided into IFT‐A and IFT‐B (Figure <xref rid="jcmm17990-fig-0001" ref-type="fig">1</xref>).<xref rid="jcmm17990-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Currently, mutations in the IFT genes are known to cause mild or severe cilia‐related diseases.</p><fig position="float" fig-type="FIGURE" id="jcmm17990-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Schematic diagram of the IFT.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JCMM-27-3974-g002.jpg"/></fig><p>In addition, other cilia‐related genes such as the ciliary membrane receptor protein genes, sonic Hedgehog (SHH)‐related genes in the ciliary signalling pathway and cilia basal body related genes also play a critical role in ciliary assembly and maintenance.<xref rid="jcmm17990-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Mutations in cilia‐related genes can cause ciliary defects including the shorter or longer cilia. It will lead to a variety of cilia‐related diseases.</p><p>Cilia are involved in cellular signalling pathways such as TGF‐β, Wnt and Hedgehog signalling and participate in various cellular processes such as proliferation, differentiation and cell cycle. Cilia are present on almost all cell types in the human body. Because of their wide distribution, ciliary gene mutations or morphological changes can affect a variety of tissues and organ systems (Figure <xref rid="jcmm17990-fig-0002" ref-type="fig">2</xref>). It is called ‘ciliopathy’ that primary cilia dysfunction leads to organs abnormalities.<xref rid="jcmm17990-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Besides, ‘primary ciliary dyskinesia (PCD)’ is one major group of motile cilia‐related diseases. Here, we summarize recent research progresses on the pathogenesis of typical cilia‐related diseases.</p><fig position="float" fig-type="FIGURE" id="jcmm17990-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Clinical manifestation of cilia‐related diseases.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="JCMM-27-3974-g001.jpg"/></fig></sec><sec id="jcmm17990-sec-0002"><label>2</label><title>PRIMARY CILIA DISORDERS: CILIOPATHY</title><sec id="jcmm17990-sec-0003"><label>2.1</label><title>Polycystic kidney disease</title><p>The polycystic kidney disease (PKD) can be divided into autosomal dominant polycystic kidney disease (ADPKD) and autosomal recessive polycystic kidney disease (ARPKD). The most obvious clinical manifestation in patients with PKD is enlarged liver and kidney.</p><p>In the United States and Europe, ADPKD is the most common potentially lethal autosomal dominant disease.<xref rid="jcmm17990-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> It is mostly asymptomatic before onset, but when symptoms appear, it progresses very rapidly. Its common clinical manifestations include haematuria and significant lower waist pain. ADPKD‐related genes are <italic toggle="yes">PKD1</italic> and <italic toggle="yes">PKD2</italic> which encode polycystin‐1 (PC1) and polycystin‐2 (PC2), respectively. The PC1 and PC2 are localized on the primary cilia and form a multiple transmembrane protein complex.<xref rid="jcmm17990-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Among patients with ADPKD, the majority of patients have the <italic toggle="yes">PKD1</italic> mutations which accounts for about 80 percent, and it progresses faster in those with <italic toggle="yes">PKD1</italic> mutations.<xref rid="jcmm17990-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+</p><p>The gene that causes the ARPKD is <italic toggle="yes">polycystic kidney and hepatic disease 1</italic> (<italic toggle="yes">PKHD1</italic>). There is a synergistic effect between <italic toggle="yes">PKD1</italic> and <italic toggle="yes">PKHD1</italic>, and this effect is associated with a higher lesion rate in ARPKD patients.<xref rid="jcmm17990-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> The <italic toggle="yes">PKHD1</italic> encodes fibrocystin or polyductin (FPC) which is a single transmembrane protein. It not only localizes on cilia but also in other organelles. The role of FPC in cilia remains unclear. Compared with ADPKD, most of ARPKD patients are newborn babies or young children and 80 percent of children have severe high blood pressure.<xref rid="jcmm17990-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+</p><p>It is reported that sirolimus plays an important role in treating animal models with ADPKD.<xref rid="jcmm17990-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> The effect of ursodeoxycholic acid (UCAD) for treating ARPKD has been discovered.<xref rid="jcmm17990-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> UCDA inhibited the formation of liver cysts in ARPKD rats. However, the more common treatment for these diseases is kidney surgery.</p></sec><sec id="jcmm17990-sec-0004"><label>2.2</label><title>
+<styled-content style="fixed-case" toggle="no">Bardet–Biedl</styled-content> syndrome</title><p>The Bardet–Biedl syndrome (BBS) is one of the most serious ciliopathies. It is an autosomal recessive hereditary disease. Its clinical manifestations include severe retinitis pigmentosa, obesity, hypogonadism and a wide range of additional symptoms. Because obesity is so common among people with BBS, there are also many patients with type 2 diabetes, which may be related to the degree of obesity. Developmental delays and cognitive deficits are also common in BBS, which also lead to movement disorders and learning difficulties in some patients.</p><p>At present, there are 21 known pathogenic genes of BBS <italic toggle="yes">(BBS1‐BBS21)</italic>. Mutations in these genes account for 80 percent of clinical diagnoses, the most prominent of these are genes associated with the BBSome complex (Heterooctamer protein complex plays a key role in primary cilia homeostasis).<xref rid="jcmm17990-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="jcmm17990-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> This is the most effective way to detect BBS diseases so that early intervention can be started.</p><p>Because the molecular pathogenesis of BBS gene pleiotropy has not been completely studied, there are a few targeted therapies for BBS and symptomatic treatment is applied. At present, setmelanotide for obese patients with BBS is already on the market.<xref rid="jcmm17990-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+</p></sec><sec id="jcmm17990-sec-0005"><label>2.3</label><title>Joubert's syndrome</title><p>Joubert's syndrome (JS) is a ciliopathy characterized by midbrain–hindbrain malformation (also known as the molar tooth sign), developmental retardation, dystonia and respiratory disorders. With subsequent studies, due to the disease's involvement of multiple organs, especially the kidneys and liver, it is collectively referred to as Joubert's syndrome and related diseases (JSRD).<xref rid="jcmm17990-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+</p><p>To date, more than 40 disease‐causing genes have been identified. All of these genes are involved in encoding cilia or cilia‐related proteins. We have listed a few genotypes (Table <xref rid="jcmm17990-tbl-0001" ref-type="table">1</xref>). Agenesis of the corpus callosum was also found in patients with the <italic toggle="yes">CPLANE1</italic> gene mutation. Gene mutations in <italic toggle="yes">AHI1, TEME67</italic> and <italic toggle="yes">CEP290</italic> are also occasionally found in patients with epilepsy JS. At the same time, JS pathogenic genes also have genetic overlap with many other ciliopathies such as BBS, Meckel syndrome, isolated nephronophthisis and oral‐facial‐digital syndromes.<xref rid="jcmm17990-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="jcmm17990-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</p><table-wrap position="float" id="jcmm17990-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Cilia‐related diseases and their treatments.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Related Gene</th><th align="left" valign="bottom" rowspan="1" colspan="1">Proteins</th><th align="left" valign="bottom" rowspan="1" colspan="1">Treatment</th><th align="left" valign="bottom" rowspan="1" colspan="1">Disease</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">PKD1/PKD2</italic>
+</p>
+<p>
+<italic toggle="yes">PKHD1</italic>
+</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Polycystin‐1/polycystin‐2</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Sirolimus</p>
+<p>Ursodeoxycholic acid</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Polycystic kidney disease</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">BBS1‐21</italic>
+</p>
+<p>
+<italic toggle="yes">ARL16</italic>
+</p>
+<p>
+<italic toggle="yes">MKKS</italic>
+</p>
+<p>
+<italic toggle="yes">MKS1</italic>
+</p>
+<p>
+<italic toggle="yes">WDPCP</italic>
+</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">BBS proteins</td><td align="left" valign="top" rowspan="1" colspan="1">Setmelanotide (obesity)</td><td align="left" valign="top" rowspan="1" colspan="1">Bardet–Biedl syndrome</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">CEP290</italic>
+</p>
+<p>
+<italic toggle="yes">AHI1</italic>
+</p>
+<p>
+<italic toggle="yes">TMEM67</italic>
+</p>
+<p>
+<italic toggle="yes">CPLANE1</italic>
+</p>
+<p>
+<italic toggle="yes">TCTN1</italic>
+</p>
+<p>
+<italic toggle="yes">TCTN2</italic>
+</p>
+<p>
+<italic toggle="yes">NPHP3</italic>
+</p>
+<p>
+<italic toggle="yes">RPGRIP1L</italic>
+</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">/</td><td align="left" valign="top" rowspan="1" colspan="1">Intelligence diagnosis and health monitoring</td><td align="left" valign="top" rowspan="1" colspan="1">Joubert's syndrome</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">GAS2L2</italic>
+</p>
+<p>
+<italic toggle="yes">CCDC164</italic>
+</p>
+<p>
+<italic toggle="yes">DNAH</italic>
+</p>
+<p>
+<italic toggle="yes">NEK10</italic>
+</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">/</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Airway clearance techniques</p>
+<p>Systemic antibiotics</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Primary ciliary dyskinesia</td></tr></tbody></table><table-wrap-foot id="jcmm17990-ntgp-0002"><fn id="jcmm17990-note-0002"><p>
+<italic toggle="yes">Note</italic>: ‘/’ represents corresponding proteins are unknown.</p></fn></table-wrap-foot></table-wrap><p>Due to the complexity of the disease and its prevalence in children, there is currently few targeted treatment. It is suggested that people with JS should test their scale intelligence quotient (FSIQ), the generalized ability index (GAI) and general ability.<xref rid="jcmm17990-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</p></sec><sec id="jcmm17990-sec-0006"><label>2.4</label><title>Cilia‐related cardiovascular disease</title><p>Numerous studies have also shown that primary cilia play a critical role in congenital or acquired heart disease (Figure <xref rid="jcmm17990-fig-0003" ref-type="fig">3</xref>).<xref rid="jcmm17990-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="jcmm17990-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> Mitral valve prolapse (MVP) can cause arrhythmia, heart failure and sudden cardiac death. Loss of the primary cilia gene during development may lead to severe mitral valve disease.<xref rid="jcmm17990-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> The congenital aetiology of MVP is characterized by disintegration and fragmentation of collagen and elastin in ECM (extracellular matrix).<xref rid="jcmm17990-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="jcmm17990-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> It has been shown that cilia damage caused by gene mutation of <italic toggle="yes">DZIP1</italic> further develops into functional MVP. MVP is more common in adults, and ciliated mitral disease is more commonly myxomatous.</p><fig position="float" fig-type="FIGURE" id="jcmm17990-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Cilia associated cardiovascular disease.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="JCMM-27-3974-g003.jpg"/></fig><p>Another common form is fibrosis of the left ventricle, which can lead to arrhythmias, atrophy of heart muscle cells and heart failure.<xref rid="jcmm17990-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="jcmm17990-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> Cardiac fibroblasts contain primary cilia and their structural proteins, and PC1 are involved in key responses to myocardial fibrogenesis. Together, these organelles are involved in the fibre signalling of transforming growth factor β‐1 (TGF‐β1).<xref rid="jcmm17990-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="jcmm17990-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> In addition to regulating fibrosis, primary cilia also play a vital role in regulating atherosclerosis, ventricular hypertrophy and cardiovascular failure.<xref rid="jcmm17990-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="jcmm17990-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="jcmm17990-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+</p><p>The most common treatment for this disease is surgery, but as its mechanisms are discovered, more beneficial targeted therapies will gradually be found and applied.</p></sec></sec><sec id="jcmm17990-sec-0007"><label>3</label><title>MOTILE CILIA DISORDERS: PRIMARY CILIARY DYSKINESIA</title><p>Usually, motile cilia do not occur singly, but multiple ones on the same cell.<xref rid="jcmm17990-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> They are commonly found in the airway, sinuses,<xref rid="jcmm17990-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="jcmm17990-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> ventricles, ependymal membranes<xref rid="jcmm17990-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="jcmm17990-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> and fallopian tubes.<xref rid="jcmm17990-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> The set of symptoms caused by motor ciliary dysfunction due to a genetic mutation is called primary ciliary dyskinesia.</p><p>Human airway epithelial cells are characterized by motile cilia and cooperate with airway mucus to perform cleaning function.<xref rid="jcmm17990-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="jcmm17990-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> Once the cilia is dysfunctional, the epithelial cell's defence ability will be significantly weakened, which may lead to a series of airway disease. Repeated respiratory infections can develop into more serious and malignant lung diseases including chronic obstructive pulmonary disease (COPD) over time.<xref rid="jcmm17990-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref> The airway disease is extremely common in patients. It includes the nose, upper and lower respiratory tract and middle ear.<xref rid="jcmm17990-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> Patients with these diseases show symptoms from infancy. The clinical manifestations include chronic persistent nasal congestion, chronic sinusitis, chronic persistent wet cough, recurrent bronchitis or pneumonia, and it almost always develops bronchiectasis eventually.<xref rid="jcmm17990-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref> The characteristics of the disease may vary with age. Due to repeated and chronic airway infections, some patients also have severe lung disease and abnormal lung function as early as infancy.<xref rid="jcmm17990-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> The common treatment for it is antibiotics and airway clearance therapy. In rare cases, surgical excision or a lung transplant is used. However, it has been shown that cigarette smoke has adverse effects on mucocilia, so it is important to take necessary preventive measures for these diseases, such as avoiding smoke and quitting smoking.</p><p>Another common symptom of PCD is infertility. Female infertility is caused by the disturbance of the tubal cilia. At present, its mechanism is not clear. There are some advances in male infertility. Three clinical manifestations of male PCD patients are known and named azoospermia, teratospermia and oligospermia. They result from the dysfunction of motile cilia gene and the power arm disorder or loss.<xref rid="jcmm17990-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> Different gene mutations also cause different manifestations of the disease. Due to PCD male infertility patients are very few, most data are not yet known especially the specific pathogenic genes.</p><p>More than 40 genetic mutations have been identified. The symptoms of PCD usually begin in the neonatal period.<xref rid="jcmm17990-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> Half of patients with PCD are associated with internal transfer, part of the cause of these patients' disease is the embryonic nodal ciliary dyskinesia, these motile cilia are active only during foetal development, and their movement is rotational, so when they have motor defects, they may cause translocation.<xref rid="jcmm17990-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>
+</p><p>Because most of these patients have severe neutrophil inflammation,<xref rid="jcmm17990-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> macrolide antibiotics have been shown to have a certain therapeutic effect on these patients. There is few targeted treatment for PCD disease, comprehensive genetic testing, antibiotic treatment and prophylaxis are commonly used.</p></sec><sec sec-type="conclusions" id="jcmm17990-sec-0008"><label>4</label><title>CONCLUSION</title><p>Presently, more and more studies have been focused on cilia. Based on these research advances, the diagnosis and treatment of clinical patients have been greatly improved. But much more needs to be done to address these complex and diverse diseases, many aspects remain unknown. In particular, the in‐depth understanding of the pathogenic genes of cilia‐related diseases and the methods of targeted therapy are lacking. Many of the same ciliary genes are found in zebra fish, chlamydomonas and other organisms. The highly conserved nature of ciliary genes provided convenience for our study, and it will certainly be interesting to be studied. Our review will provide more references and help for the further research on cilia‐related diseases.</p></sec><sec id="jcmm17990-sec-0014"><title>AUTHOR CONTRIBUTIONS</title><p>
+<bold>Zhanhong Ren:</bold> Conceptualization (equal); writing – review and editing (equal). <bold>Xiaoxiao Mao:</bold> Writing – original draft (equal). <bold>Siqi Wang:</bold> Writing – review and editing (equal). <bold>Xin Wang:</bold> Conceptualization (equal); validation (equal); writing – review and editing (equal).</p></sec><sec id="jcmm17990-sec-0010"><title>FUNDING INFORMATION</title><p>This study was supported by the Natural Science Foundation of Hubei Province (Grant No. 2022CFB843), the Xianning Science and Technology Plan Project (Grant No. 2021ZRKX024), Hubei University of Science and Technology School‐level Fund (No. BK202121 and BK202220), Special Project on Diabetes and Angiopathy (No. 2022TNB04), the horizontal scientific research project of Hubei University of Science and Technology (No. 2022HX102 and 2022HX118) and the Scientific Research and Innovation Team of Hubei University of Science and Technology (No. 2022 T01).</p></sec><sec sec-type="COI-statement" id="jcmm17990-sec-0011"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors confirm that there are no conflicts of interest.</p></sec></body><back><ack id="jcmm17990-sec-0009"><title>ACKNOWLEDGEMENTS</title><p>We thank Zhanhong Ren for contributing ideas and manuscript editing, Xin Wang, Xiaoxiao Mao and Siqi Wang for manuscript editing.</p></ack><sec sec-type="data-availability" id="jcmm17990-sec-0013"><title>DATA AVAILABILITY STATEMENT</title><p>Data sharing not applicable ‐ no new data generated</p></sec><ref-list content-type="cited-references" id="jcmm17990-bibl-0001"><title>REFERENCES</title><ref id="jcmm17990-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0001">
+<string-name name-style="western">
+<surname>Waters</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beales</surname>
+<given-names>PL</given-names>
+</string-name>. <article-title>Ciliopathies: an expanding disease spectrum</article-title>. <source>Pediatr Nephrol</source>. <year>2011</year>;<volume>26</volume>(<issue>7</issue>):<fpage>1039</fpage>‐<lpage>1056</lpage>. doi:<pub-id pub-id-type="doi">10.1007/s00467-010-1731-7</pub-id>
+<pub-id pub-id-type="pmid">21210154</pub-id>
+<pub-id pub-id-type="pmcid">PMC3098370</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0002">
+<string-name name-style="western">
+<surname>Mul</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mitra</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peterman</surname>
+<given-names>EJG</given-names>
+</string-name>. <article-title>Mechanisms of regulation in Intraflagellar transport</article-title>. <source>Cell</source>. <year>2022</year>;<volume>11</volume>(<issue>17</issue>):<fpage>2737</fpage>. doi:<pub-id pub-id-type="doi">10.3390/cells11172737</pub-id>
+<pub-id pub-id-type="pmcid">PMC9454703</pub-id><pub-id pub-id-type="pmid">36078145</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0003">
+<string-name name-style="western">
+<surname>Hildebrandt</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benzing</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Katsanis</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Ciliopathies</article-title>. <source>N Engl J Med</source>. <year>2011</year>;<volume>364</volume>(<issue>16</issue>):<fpage>1533</fpage>‐<lpage>1543</lpage>. doi:<pub-id pub-id-type="doi">10.1056/NEJMra1010172</pub-id>
+<pub-id pub-id-type="pmid">21506742</pub-id>
+<pub-id pub-id-type="pmcid">PMC3640822</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0004">
+<string-name name-style="western">
+<surname>Badano</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mitsuma</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beales</surname>
+<given-names>PL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Katsanis</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>The ciliopathies: an emerging class of human genetic disorders</article-title>. <source>Annu Rev Genomics Hum Genet</source>. <year>2006</year>;<volume>7</volume>:<fpage>125</fpage>‐<lpage>148</lpage>. doi:<pub-id pub-id-type="doi">10.1146/annurev.genom.7.080505.115610</pub-id>
+<pub-id pub-id-type="pmid">16722803</pub-id>
+</mixed-citation></ref><ref id="jcmm17990-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0005">
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Cilia and polycystic kidney disease</article-title>. <source>Semin Cell Dev Biol</source>. <year>2021</year>;<volume>110</volume>:<fpage>139</fpage>‐<lpage>148</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.semcdb.2020.05.003</pub-id>
+<pub-id pub-id-type="pmid">32475690</pub-id>
+</mixed-citation></ref><ref id="jcmm17990-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0006">
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gallagher</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Somlo</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Ciliary mechanisms of cyst formation in polycystic kidney disease</article-title>. <source>Cold Spring Harb Perspect Biol</source>. <year>2017</year>;<volume>9</volume>(<issue>11</issue>):<elocation-id>a028209</elocation-id>. doi:<pub-id pub-id-type="doi">10.1101/cshperspect.a028209</pub-id>
+<pub-id pub-id-type="pmid">28320755</pub-id>
+<pub-id pub-id-type="pmcid">PMC5666631</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0007">
+<string-name name-style="western">
+<surname>Olson</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hopp</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wells</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Synergistic genetic interactions between <italic toggle="yes">Pkhd1</italic> and <italic toggle="yes">Pkd1</italic> result in an ARPKD‐like phenotype in murine models</article-title>. <source>J Am Soc Nephrol</source>. <year>2019</year>;<volume>30</volume>(<issue>11</issue>):<fpage>2113</fpage>‐<lpage>2127</lpage>. doi:<pub-id pub-id-type="doi">10.1681/ASN.2019020150</pub-id>
+<pub-id pub-id-type="pmid">31427367</pub-id>
+<pub-id pub-id-type="pmcid">PMC6830782</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0008">
+<string-name name-style="western">
+<surname>Sweeney</surname>
+<given-names>WE</given-names>
+<suffix>Jr</suffix>
+</string-name>, <string-name name-style="western">
+<surname>Avner</surname>
+<given-names>ED</given-names>
+</string-name>. <article-title>Molecular and cellular pathophysiology of autosomal recessive polycystic kidney disease (ARPKD)</article-title>. <source>Cell Tissue Res</source>. <year>2006</year>;<volume>326</volume>(<issue>3</issue>):<fpage>671</fpage>‐<lpage>685</lpage>. doi:<pub-id pub-id-type="doi">10.1007/s00441-006-0226-0</pub-id>
+<pub-id pub-id-type="pmid">16767405</pub-id>
+</mixed-citation></ref><ref id="jcmm17990-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0009">
+<string-name name-style="western">
+<surname>Renken</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fischer</surname>
+<given-names>DC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kundt</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gretz</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haffner</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Inhibition of mTOR with sirolimus does not attenuate progression of liver and kidney disease in PCK rats</article-title>. <source>Nephrol Dial Transplant</source>. <year>2011</year>;<volume>26</volume>(<issue>1</issue>):<fpage>92</fpage>‐<lpage>100</lpage>. doi:<pub-id pub-id-type="doi">10.1093/ndt/gfq384</pub-id>
+<pub-id pub-id-type="pmid">20615907</pub-id>
+</mixed-citation></ref><ref id="jcmm17990-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0010">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>ZY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>ZM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>Y</given-names>
+</string-name>. <article-title>Polycystic liver disease: classification, diagnosis, treatment process, and clinical management</article-title>. <source>World J Hepatol</source>. <year>2020</year>;<volume>12</volume>(<issue>3</issue>):<fpage>72</fpage>‐<lpage>83</lpage>. doi:<pub-id pub-id-type="doi">10.4254/wjh.v12.i3.72</pub-id>
+<pub-id pub-id-type="pmid">32231761</pub-id>
+<pub-id pub-id-type="pmcid">PMC7097502</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0011">
+<string-name name-style="western">
+<surname>Gupta</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>D'Acierno</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zona</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Capasso</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zacchia</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Bardet‐Biedl syndrome: the pleiotropic role of the chaperonin‐like BBS6, 10, and 12 proteins</article-title>. <source>Am J Med Genet C Semin Med Genet</source>. <year>2022</year>;<volume>190</volume>(<issue>1</issue>):<fpage>9</fpage>‐<lpage>19</lpage>. doi:<pub-id pub-id-type="doi">10.1002/ajmg.c.31970</pub-id>
+<pub-id pub-id-type="pmid">35373910</pub-id>
+<pub-id pub-id-type="pmcid">PMC9325507</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0012">
+<string-name name-style="western">
+<surname>Forsythe</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beales</surname>
+<given-names>PL</given-names>
+</string-name>. <article-title>Bardet‐Biedl syndrome</article-title>. <source>Eur J Hum Genet</source>. <year>2013</year>;<volume>21</volume>(<issue>1</issue>):<fpage>8</fpage>‐<lpage>13</lpage>. doi:<pub-id pub-id-type="doi">10.1038/ejhg.2012.115</pub-id>
+<pub-id pub-id-type="pmid">22713813</pub-id>
+<pub-id pub-id-type="pmcid">PMC3522196</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0013">
+<string-name name-style="western">
+<surname>Haws</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brady</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Effect of setmelanotide, a melanocortin‐4 receptor agonist, on obesity in Bardet‐Biedl syndrome</article-title>. <source>Diabetes Obes Metab</source>. <year>2020</year>;<volume>22</volume>(<issue>11</issue>):<fpage>2133</fpage>‐<lpage>2140</lpage>. doi:<pub-id pub-id-type="doi">10.1111/dom.14133</pub-id>
+<pub-id pub-id-type="pmid">32627316</pub-id>
+<pub-id pub-id-type="pmcid">PMC7689750</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0014">
+<string-name name-style="western">
+<surname>Valente</surname>
+<given-names>EM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dallapiccola</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bertini</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Joubert syndrome and related disorders</article-title>. <source>Handb Clin Neurol</source>. <year>2013</year>;<volume>113</volume>:<fpage>1879</fpage>‐<lpage>1888</lpage>. doi:<pub-id pub-id-type="doi">10.1016/B978-0-444-59565-2.00058-7</pub-id>
+<pub-id pub-id-type="pmid">23622411</pub-id>
+</mixed-citation></ref><ref id="jcmm17990-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0015">
+<string-name name-style="western">
+<surname>Radha Rama Devi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Naushad</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lingappa</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Clinical and molecular diagnosis of Joubert syndrome and related disorders</article-title>. <source>Pediatr Neurol</source>. <year>2020</year>;<volume>106</volume>:<fpage>43</fpage>‐<lpage>49</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.pediatrneurol.2020.01.012</pub-id>
+<pub-id pub-id-type="pmid">32139166</pub-id>
+</mixed-citation></ref><ref id="jcmm17990-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0016">
+<string-name name-style="western">
+<surname>Gana</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Serpieri</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valente</surname>
+<given-names>EM</given-names>
+</string-name>. <article-title>Genotype‐phenotype correlates in Joubert syndrome: a review</article-title>. <source>Am J Med Genet C Semin Med Genet</source>. <year>2022</year>;<volume>190</volume>(<issue>1</issue>):<fpage>72</fpage>‐<lpage>88</lpage>. doi:<pub-id pub-id-type="doi">10.1002/ajmg.c.31963</pub-id>
+<pub-id pub-id-type="pmid">35238134</pub-id>
+<pub-id pub-id-type="pmcid">PMC9314610</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0017">
+<string-name name-style="western">
+<surname>Bachmann‐Gagescu</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dempsey</surname>
+<given-names>JC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bulgheroni</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Healthcare recommendations for Joubert syndrome</article-title>. <source>Am J Med Genet A</source>. <year>2020</year>;<volume>182</volume>(<issue>1</issue>):<fpage>229</fpage>‐<lpage>249</lpage>. doi:<pub-id pub-id-type="doi">10.1002/ajmg.a.61399</pub-id>
+<pub-id pub-id-type="pmid">31710777</pub-id>
+<pub-id pub-id-type="pmcid">PMC7679947</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0018">
+<string-name name-style="western">
+<surname>Jin</surname>
+<given-names>SC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Homsy</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zaidi</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Contribution of rare inherited and de novo variants in 2,871 congenital heart disease probands</article-title>. <source>Nat Genet</source>. <year>2017</year>;<volume>49</volume>(<issue>11</issue>):<fpage>1593</fpage>‐<lpage>1601</lpage>. doi:<pub-id pub-id-type="doi">10.1038/ng.3970</pub-id>
+<pub-id pub-id-type="pmid">28991257</pub-id>
+<pub-id pub-id-type="pmcid">PMC5675000</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0019">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klena</surname>
+<given-names>NT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gabriel</surname>
+<given-names>GC</given-names>
+</string-name>, et al. <article-title>Global genetic analysis in mice unveils central role for cilia in congenital heart disease</article-title>. <source>Nature</source>. <year>2015</year>;<volume>521</volume>(<issue>7553</issue>):<fpage>520</fpage>‐<lpage>524</lpage>. doi:<pub-id pub-id-type="doi">10.1038/nature14269</pub-id>
+<pub-id pub-id-type="pmid">25807483</pub-id>
+<pub-id pub-id-type="pmcid">PMC4617540</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0020">
+<string-name name-style="western">
+<surname>Toomer</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fulmer</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Primary cilia defects causing mitral valve prolapse</article-title>. <source>Sci Transl Med</source>. <year>2019</year>;<volume>11</volume>(<issue>493</issue>):<elocation-id>eaax0290</elocation-id>. doi:<pub-id pub-id-type="doi">10.1126/scitranslmed.aax0290</pub-id>
+<pub-id pub-id-type="pmid">31118289</pub-id>
+<pub-id pub-id-type="pmcid">PMC7331025</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0021">
+<string-name name-style="western">
+<surname>de Vlaming</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sauls</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hajdu</surname>
+<given-names>Z</given-names>
+</string-name>, et al. <article-title>Atrioventricular valve development: new perspectives on an old theme</article-title>. <source>Differentiation</source>. <year>2012</year>;<volume>84</volume>(<issue>1</issue>):<fpage>103</fpage>‐<lpage>116</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.diff.2012.04.001</pub-id>
+<pub-id pub-id-type="pmid">22579502</pub-id>
+<pub-id pub-id-type="pmcid">PMC3389153</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0022">
+<string-name name-style="western">
+<surname>Durst</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sauls</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peal</surname>
+<given-names>DS</given-names>
+</string-name>, et al. <article-title>Mutations in DCHS1 cause mitral valve prolapse</article-title>. <source>Nature</source>. <year>2015</year>;<volume>525</volume>(<issue>7567</issue>):<fpage>109</fpage>‐<lpage>113</lpage>. doi:<pub-id pub-id-type="doi">10.1038/nature14670</pub-id>
+<pub-id pub-id-type="pmid">26258302</pub-id>
+<pub-id pub-id-type="pmcid">PMC4720389</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0023">
+<string-name name-style="western">
+<surname>Kong</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Christia</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frangogiannis</surname>
+<given-names>NG</given-names>
+</string-name>. <article-title>The pathogenesis of cardiac fibrosis</article-title>. <source>Cell Mol Life Sci</source>. <year>2014</year>;<volume>71</volume>(<issue>4</issue>):<fpage>549</fpage>‐<lpage>574</lpage>. doi:<pub-id pub-id-type="doi">10.1007/s00018-013-1349-6</pub-id>
+<pub-id pub-id-type="pmid">23649149</pub-id>
+<pub-id pub-id-type="pmcid">PMC3769482</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0024">
+<string-name name-style="western">
+<surname>Rockey</surname>
+<given-names>DC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bell</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hill</surname>
+<given-names>JA</given-names>
+</string-name>. <article-title>Fibrosis–a common pathway to organ injury and failure</article-title>. <source>N Engl J Med</source>. <year>2015</year>;<volume>373</volume>:<fpage>95</fpage>‐<lpage>96</lpage>. doi:<pub-id pub-id-type="doi">10.1056/NEJMra1300575</pub-id>
+<pub-id pub-id-type="pmid">26132959</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0025">
+<string-name name-style="western">
+<surname>Koefoed</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Veland</surname>
+<given-names>IR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pedersen</surname>
+<given-names>LB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Larsen</surname>
+<given-names>LA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Christensen</surname>
+<given-names>ST</given-names>
+</string-name>. <article-title>Cilia and coordination of signaling networks during heart development</article-title>. <source>Organogenesis</source>. <year>2014</year>;<volume>10</volume>(<issue>1</issue>):<fpage>108</fpage>‐<lpage>125</lpage>. doi:<pub-id pub-id-type="doi">10.4161/org.27483</pub-id>
+<pub-id pub-id-type="pmid">24345806</pub-id>
+<pub-id pub-id-type="pmcid">PMC4049888</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0026">
+<string-name name-style="western">
+<surname>Villalobos</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Criollo</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schiattarella</surname>
+<given-names>GG</given-names>
+</string-name>, et al. <article-title>Fibroblast primary cilia are required for cardiac fibrosis</article-title>. <source>Circulation</source>. <year>2019</year>;<volume>139</volume>(<issue>20</issue>):<fpage>2342</fpage>‐<lpage>2357</lpage>. doi:<pub-id pub-id-type="doi">10.1161/CIRCULATIONAHA.117.028752</pub-id>
+<pub-id pub-id-type="pmid">30818997</pub-id>
+<pub-id pub-id-type="pmcid">PMC6517085</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0027">
+<string-name name-style="western">
+<surname>Willaredt</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gorgas</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gardner</surname>
+<given-names>HA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tucker</surname>
+<given-names>KL</given-names>
+</string-name>. <article-title>Multiple essential roles for primary cilia in heart development</article-title>. <source>Cilia</source>. <year>2012</year>;<volume>1</volume>(<issue>1</issue>):<fpage>23</fpage>. doi:<pub-id pub-id-type="doi">10.1186/2046-2530-1-23</pub-id>
+<pub-id pub-id-type="pmid">23351706</pub-id>
+<pub-id pub-id-type="pmcid">PMC3563622</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0028">
+<string-name name-style="western">
+<surname>Van der Heiden</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hierck</surname>
+<given-names>BP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krams</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Endothelial primary cilia in areas of disturbed flow are at the base of atherosclerosis</article-title>. <source>Atherosclerosis</source>. <year>2008</year>;<volume>196</volume>(<issue>2</issue>):<fpage>542</fpage>‐<lpage>550</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.atherosclerosis.2007.05.030</pub-id>
+<pub-id pub-id-type="pmid">17631294</pub-id>
+</mixed-citation></ref><ref id="jcmm17990-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0029">
+<string-name name-style="western">
+<surname>Mohieldin</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pala</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sherpa</surname>
+<given-names>RT</given-names>
+</string-name>, et al. <article-title>Proteomic identification reveals the role of ciliary extracellular‐like vesicle in cardiovascular function</article-title>. <source>Adv Sci (Weinh)</source>. <year>2020</year>;<volume>7</volume>(<issue>16</issue>):<elocation-id>1903140</elocation-id>. doi:<pub-id pub-id-type="doi">10.1002/advs.201903140</pub-id>
+<pub-id pub-id-type="pmid">32832346</pub-id>
+<pub-id pub-id-type="pmcid">PMC7435257</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0030">
+<string-name name-style="western">
+<surname>Breeze</surname>
+<given-names>RG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wheeldon</surname>
+<given-names>EB</given-names>
+</string-name>. <article-title>The cells of the pulmonary airways</article-title>. <source>Am Rev Respir Dis</source>. <year>1977</year>;<volume>116</volume>(<issue>4</issue>):<fpage>705</fpage>‐<lpage>777</lpage>. doi:<pub-id pub-id-type="doi">10.1164/arrd.1977.116.4.705</pub-id>
+<pub-id pub-id-type="pmid">921054</pub-id>
+</mixed-citation></ref><ref id="jcmm17990-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0031">
+<string-name name-style="western">
+<surname>Jafek</surname>
+<given-names>BW</given-names>
+</string-name>. <article-title>Ultrastructure of human nasal mucosa</article-title>. <source>Laryngoscope</source>. <year>1983</year>;<volume>93</volume>(<issue>12</issue>):<fpage>1576</fpage>‐<lpage>1599</lpage>. doi:<pub-id pub-id-type="doi">10.1288/00005537-198312000-00011</pub-id>
+<pub-id pub-id-type="pmid">6645759</pub-id>
+</mixed-citation></ref><ref id="jcmm17990-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0032">
+<string-name name-style="western">
+<surname>Bustamante‐Marin</surname>
+<given-names>XM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ostrowski</surname>
+<given-names>LE</given-names>
+</string-name>. <article-title>Cilia and Mucociliary clearance</article-title>. <source>Cold Spring Harb Perspect Biol</source>. <year>2017</year>;<volume>9</volume>(<issue>4</issue>):<elocation-id>a028241</elocation-id>. doi:<pub-id pub-id-type="doi">10.1101/cshperspect.a028241</pub-id>
+<pub-id pub-id-type="pmid">27864314</pub-id>
+<pub-id pub-id-type="pmcid">PMC5378048</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0033">
+<string-name name-style="western">
+<surname>Mirzadeh</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kusne</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Duran‐Moreno</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Bi‐ and uniciliated ependymal cells define continuous floor‐plate‐derived tanycytic territories</article-title>. <source>Nat Commun</source>. <year>2017</year>;<volume>8</volume>:<fpage>13759</fpage>. doi:<pub-id pub-id-type="doi">10.1038/ncomms13759</pub-id>
+<pub-id pub-id-type="pmid">28067220</pub-id>
+<pub-id pub-id-type="pmcid">PMC5477523</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0034">
+<string-name name-style="western">
+<surname>Lorencova</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mitro</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jurikova</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Ependymal cells surface of human third brain ventricle by scanning electron microscopy</article-title>. <source>Bratisl Lek Listy</source>. <year>2020</year>;<volume>121</volume>(<issue>6</issue>):<fpage>437</fpage>‐<lpage>443</lpage>. doi:<pub-id pub-id-type="doi">10.4149/BLL_2020_071</pub-id>
+<pub-id pub-id-type="pmid">32484709</pub-id>
+</mixed-citation></ref><ref id="jcmm17990-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0035">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burton</surname>
+<given-names>JC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Behringer</surname>
+<given-names>RR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Larina</surname>
+<given-names>IV</given-names>
+</string-name>. <article-title>In vivo micro‐scale tomography of ciliary behavior in the mammalian oviduct</article-title>. <source>Sci Rep</source>. <year>2015</year>;<volume>5</volume>:<elocation-id>13216</elocation-id>. doi:<pub-id pub-id-type="doi">10.1038/srep13216</pub-id>
+<pub-id pub-id-type="pmid">26279472</pub-id>
+<pub-id pub-id-type="pmcid">PMC4538602</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0036">
+<string-name name-style="western">
+<surname>Tilley</surname>
+<given-names>AE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walters</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaykhiev</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crystal</surname>
+<given-names>RG</given-names>
+</string-name>. <article-title>Cilia dysfunction in lung disease</article-title>. <source>Annu Rev Physiol</source>. <year>2015</year>;<volume>77</volume>:<fpage>379</fpage>‐<lpage>406</lpage>. doi:<pub-id pub-id-type="doi">10.1146/annurev-physiol-021014-071931</pub-id>
+<pub-id pub-id-type="pmid">25386990</pub-id>
+<pub-id pub-id-type="pmcid">PMC4465242</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0037">
+<string-name name-style="western">
+<surname>Knowles</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boucher</surname>
+<given-names>RC</given-names>
+</string-name>. <article-title>Mucus clearance as a primary innate defense mechanism for mammalian airways</article-title>. <source>J Clin Invest</source>. <year>2002</year>;<volume>109</volume>(<issue>5</issue>):<fpage>571</fpage>‐<lpage>577</lpage>. doi:<pub-id pub-id-type="doi">10.1172/JCI15217</pub-id>
+<pub-id pub-id-type="pmid">11877463</pub-id>
+<pub-id pub-id-type="pmcid">PMC150901</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0038">
+<string-name name-style="western">
+<surname>Yaghi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zaman</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cox</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dolovich</surname>
+<given-names>MB</given-names>
+</string-name>. <article-title>Ciliary beating is depressed in nasal cilia from chronic obstructive pulmonary disease subjects</article-title>. <source>Respir Med</source>. <year>2012</year>;<volume>106</volume>(<issue>8</issue>):<fpage>1139</fpage>‐<lpage>1147</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.rmed.2012.04.001</pub-id>
+<pub-id pub-id-type="pmid">22608352</pub-id>
+</mixed-citation></ref><ref id="jcmm17990-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0039">
+<string-name name-style="western">
+<surname>Cowan</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gladwin</surname>
+<given-names>MT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shelhamer</surname>
+<given-names>JH</given-names>
+</string-name>. <article-title>Disorders of ciliary motility</article-title>. <source>Am J Med Sci</source>. <year>2001</year>;<volume>321</volume>(<issue>1</issue>):<fpage>3</fpage>‐<lpage>10</lpage>. doi:<pub-id pub-id-type="doi">10.1097/00000441-200101000-00002</pub-id>
+<pub-id pub-id-type="pmid">11202477</pub-id>
+</mixed-citation></ref><ref id="jcmm17990-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0040">
+<string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>KG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holgersen</surname>
+<given-names>MG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crowley</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marthin</surname>
+<given-names>JK</given-names>
+</string-name>. <article-title>Chronic airway disease in primary ciliary dyskinesia‐spiced with geno‐phenotype associations</article-title>. <source>Am J Med Genet C Semin Med Genet</source>. <year>2022</year>;<volume>190</volume>(<issue>1</issue>):<fpage>20</fpage>‐<lpage>35</lpage>. doi:<pub-id pub-id-type="doi">10.1002/ajmg.c.31967</pub-id>
+<pub-id pub-id-type="pmid">35352480</pub-id>
+<pub-id pub-id-type="pmcid">PMC9314966</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0041">
+<string-name name-style="western">
+<surname>Knowles</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Primary ciliary dyskinesia</article-title>. <source>Clin Chest Med</source>. <year>2016</year>;<volume>37</volume>(<issue>3</issue>):<fpage>449</fpage>‐<lpage>461</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.ccm.2016.04.008</pub-id>
+<pub-id pub-id-type="pmid">27514592</pub-id>
+<pub-id pub-id-type="pmcid">PMC4988337</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0042">
+<string-name name-style="western">
+<surname>Sironen</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patel</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loebinger</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mitchison</surname>
+<given-names>HM</given-names>
+</string-name>. <article-title>Sperm defects in primary ciliary dyskinesia and related causes of male infertility</article-title>. <source>Cell Mol Life Sci</source>. <year>2020</year>;<volume>77</volume>(<issue>11</issue>):<fpage>2029</fpage>‐<lpage>2048</lpage>. doi:<pub-id pub-id-type="doi">10.1007/s00018-019-03389-7</pub-id>
+<pub-id pub-id-type="pmid">31781811</pub-id>
+<pub-id pub-id-type="pmcid">PMC7256033</pub-id></mixed-citation></ref><ref id="jcmm17990-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="jcmm17990-cit-0043">
+<string-name name-style="western">
+<surname>Horani</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>
+<given-names>TW</given-names>
+</string-name>. <article-title>Understanding primary ciliary dyskinesia and other ciliopathies</article-title>. <source>J Pediatr</source>. <year>2021</year>;<volume>230</volume>:<fpage>15</fpage>‐<lpage>22.e1</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.jpeds.2020.11.040</pub-id>
+<pub-id pub-id-type="pmid">33242470</pub-id>
+<pub-id pub-id-type="pmcid">PMC8690631</pub-id></mixed-citation></ref></ref-list></back></article>

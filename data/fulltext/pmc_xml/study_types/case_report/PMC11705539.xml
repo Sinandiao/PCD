@@ -1,0 +1,469 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="mgg370036" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Mol Genet Genomic Med</journal-id><journal-id journal-id-type="iso-abbrev">Mol Genet Genomic Med</journal-id><journal-id journal-id-type="pmc-domain-id">2232</journal-id><journal-id journal-id-type="pmc-domain">mggmopen</journal-id><journal-id journal-id-type="nlm-id">101603758</journal-id><journal-id journal-id-type="publisher-id">MGG3</journal-id><journal-title-group><journal-title>Molecular Genetics &amp; Genomic Medicine</journal-title></journal-title-group><issn pub-type="epub">2324-9269</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11705539</article-id><article-id pub-id-type="pmcid-ver">PMC11705539.1</article-id><article-id pub-id-type="pmcaid">11705539</article-id><article-id pub-id-type="pmcaiid">11705539</article-id><article-id pub-id-type="pmid">39764684</article-id><article-id pub-id-type="doi">10.1002/mgg3.70036</article-id><article-id pub-id-type="publisher-id">MGG370036</article-id><article-id pub-id-type="other">MGG3-2024-02-0192.R1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Interpreting Variants of Uncertain Significance in <styled-content style="fixed-case" toggle="no">PCD</styled-content>: Abnormal Splicing Caused by a Missense Variant of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">DNAAF3</italic>
+</styled-content>
+</article-title></title-group><contrib-group><contrib id="mgg370036-cr-0001" contrib-type="author"><name name-style="western"><surname>Zheng</surname><given-names initials="H">Haixia</given-names></name><xref rid="mgg370036-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mgg370036-cr-0002" contrib-type="author"><name name-style="western"><surname>Cheng</surname><given-names initials="C">Chongsheng</given-names></name><xref rid="mgg370036-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mgg370036-cr-0003" contrib-type="author"><name name-style="western"><surname>He</surname><given-names initials="M">Miao</given-names></name><xref rid="mgg370036-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mgg370036-cr-0004" contrib-type="author"><name name-style="western"><surname>Zhou</surname><given-names initials="W">Wangji</given-names></name><xref rid="mgg370036-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mgg370036-cr-0005" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="Y">Yixuan</given-names></name><xref rid="mgg370036-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mgg370036-cr-0006" contrib-type="author"><name name-style="western"><surname>Dai</surname><given-names initials="J">Jinrong</given-names></name><xref rid="mgg370036-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mgg370036-cr-0007" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="T">Ting</given-names></name><xref rid="mgg370036-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mgg370036-cr-0008" contrib-type="author"><name name-style="western"><surname>Xu</surname><given-names initials="KF">Kai‐Feng</given-names></name><xref rid="mgg370036-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mgg370036-cr-0009" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="X">Xue</given-names></name><xref rid="mgg370036-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mgg370036-cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Tian</surname><given-names initials="X">Xinlun</given-names></name><xref rid="mgg370036-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>xinlun_t@sina.com</email></address></contrib><contrib id="mgg370036-cr-0011" contrib-type="author" corresp="yes"><name name-style="western"><surname>Liu</surname><given-names initials="Y">Yaping</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8274-7674</contrib-id><xref rid="mgg370036-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>ypliu_pumc@163.com</email></address></contrib></contrib-group><aff id="mgg370036-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">McKusick‐Zhang Center for Genetic Medicine, State Key Laboratory for Complex Severe and Rare Diseases, Institute of Basic Medical Sciences, Chinese Academy of Medical Sciences</named-content>
+<institution>School of Basic Medicine, Peking Union Medical College</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="mgg370036-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pulmonary and Critical Care Medicine, State Key Laboratory of Complex Severe and Rare Diseases, Peking Union Medical College Hospital</named-content>
+<institution>Chinese Academy of Medical Sciences &amp; Peking Union Medical College</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="mgg370036-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">The State Key Laboratory for Complex Severe and Rare Diseases, the State Key Sci‐Tech Infrastructure for Translational Medicine</named-content>
+<institution>Peking Union Medical College Hospital</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Xinlun Tian (<email>xinlun_t@sina.com</email>)<break/>
+Yaping Liu (<email>ypliu_pumc@163.com</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>07</day><month>1</month><year>2025</year></pub-date><pub-date pub-type="collection"><month>1</month><year>2025</year></pub-date><volume>13</volume><issue seq="50">1</issue><issue-id pub-id-type="pmc-issue-id">477796</issue-id><issue-id pub-id-type="doi">10.1002/mgg3.v13.1</issue-id><elocation-id>e70036</elocation-id><history><date date-type="rev-recd"><day>16</day><month>8</month><year>2024</year></date><date date-type="received"><day>21</day><month>2</month><year>2024</year></date><date date-type="accepted"><day>06</day><month>11</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>07</day><month>01</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>07</day><month>01</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-04-07 01:25:13.630"><day>07</day><month>04</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Molecular Genetics &amp; Genomic Medicine</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="MGG3-13-e70036.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:MGG3-13-e70036.pdf"/><abstract><title>ABSTRACT</title><sec id="mgg370036-sec-0001"><title>Background</title><p>Primary ciliary dyskinesia (PCD) is a rare autosomal recessive disorder characterized by dysfunction of motile cilia. While approximately 50 genes have been identified, around 25% of PCD patients remain genetically unexplained; elucidating the pathogenicity of specific variants remains a challenge.</p></sec><sec id="mgg370036-sec-0002"><title>Methods</title><p>Whole exome sequencing (WES) and Sanger sequencing were conducted to identify potential pathogenic variants of PCD. Minigene assays were performed to evaluate the pathogenicity of variants. Transmission electron microscopy (TEM) and high‐speed video analysis (HSVA) were conducted to analyze the function of cilia in respiratory epithelial cells.</p></sec><sec id="mgg370036-sec-0003"><title>Results</title><p>We identified two variants of <italic toggle="no">DNAAF3</italic>: c.557G&gt;A, p.G186E in exon 5, and c.1364G&gt;A, p.G455D at the terminal nucleotide of exon 10 in a 16‐year‐old male patient. Through a minigene assay, we demonstrated that the c.1364G&gt;A variant led to a four‐nucleotide skipping. The cilia in epithelial ciliary cells of the proband were almost immotile. The absence of outer dynein arms and inner dynein arms was also observed.</p></sec><sec id="mgg370036-sec-0004"><title>Conclusions</title><p>Our study identified two compound heterozygous variants of <italic toggle="no">DNAAF3</italic>, a pathogenic gene for PCD, and proved that a novel missense variant c.1364G&gt;A affects splicing. Our findings not only expanded the spectrum of mutations in the <italic toggle="no">DNAAF3</italic> gene but also highlighted the importance of investigating variants of uncertain significance (VUS) for comprehensive genetic diagnoses.</p></sec></abstract><abstract abstract-type="graphical"><p>Our study identified two compound heterozygous variants of <italic toggle="no">DNAAF3</italic>, a pathogenic gene for PCD, and proved that a novel missense variant c.1364G&gt;A affects splicing. Through a minigene assay, we demonstrated that the c.1364G&gt;A variant led to a four‐nucleotide skipping. Our findings not only expanded the spectrum of mutations in the <italic toggle="no">DNAAF3</italic> gene but also highlighted the importance of investigating variants of uncertain significance (VUS) for comprehensive genetic diagnoses.<boxed-text position="anchor" content-type="graphic" id="mgg370036-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="MGG3-13-e70036-g003.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="mgg370036-kwd-0001"><italic toggle="no">DNAAF3</italic></kwd><kwd id="mgg370036-kwd-0002">minigene assay</kwd><kwd id="mgg370036-kwd-0003">molecular diagnosis</kwd><kwd id="mgg370036-kwd-0004">primary ciliary dyskinesia (PCD)</kwd><kwd id="mgg370036-kwd-0005">variants of uncertain significance (VUS)</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>National High Level Hospital Clinical Research Funding</funding-source><award-id>2023‐PUMCH‐E‐012</award-id></award-group><award-group id="funding-0002"><funding-source><institution-wrap><institution>National Natural Science Foundation of China
+</institution><institution-id institution-id-type="doi">10.13039/501100001809</institution-id></institution-wrap></funding-source><award-id>82394420</award-id><award-id>82394423</award-id></award-group><award-group id="funding-0003"><funding-source>The National Natural Science Foundation of China 82370056 CAMS Innovation Fund for Medical Sciences (CIFMS)</funding-source><award-id>2023‐I2M‐C&amp;T‐A‐002</award-id></award-group><award-group id="funding-0004"><funding-source>CAMS Innovation Fund for Medical Sciences</funding-source><award-id>2021‐I2M‐1‐018</award-id></award-group><award-group id="funding-0005"><funding-source><institution-wrap><institution>National Key Research and Development Program of China
+</institution><institution-id institution-id-type="doi">10.13039/501100012166</institution-id></institution-wrap></funding-source><award-id>2022YFC2703900</award-id></award-group></funding-group><counts><fig-count count="4"/><table-count count="1"/><page-count count="9"/><word-count count="5600"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>January 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.2 mode:remove_FC converted:07.01.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><fn-group id="mgg370036-ntgp-0001"><fn fn-type="funding" id="mgg370036-note-0001"><p>
+<bold>Funding:</bold> This work was financially supported by the National High Level Hospital Clinical Research Funding (2023‐PUMCH‐E‐012), the National Natural Science Foundation of China 82370056 CAMS Innovation Fund for Medical Sciences (CIFMS)2023‐I2M‐C&amp;T‐A‐002, the National Key Research and Development Program of China (grant 2022YFC2703900), the CAMS Innovation Fund for Medical Sciences (grant 2021‐I2M‐1‐018) and the National Natural Science Foundation of China (grants 82394420 and 82394423).</p></fn><fn fn-type="equal" id="mgg370036-note-0002"><p>Haixia Zheng and Chongsheng Cheng contributed equally to this work.</p></fn></fn-group></notes></front><body id="mgg370036-body-0001"><sec id="mgg370036-sec-0005"><label>1</label><title>Introduction</title><p>Primary ciliary dyskinesia (PCD, MIM 244400) is an inherited disorder defined by aberrations in the structure and function of cilia, which typically follow a recessive inheritance pattern, occasionally linked to X‐linked or dominant variants. Clinically, PCD is characterized by a spectrum of symptoms, including neonatal respiratory distress, chronic wet cough, recurrent chest infections, rhinosinusitis, otitis media, bronchiectasis, and a common incidence of infertility. Notably, approximately half of the individuals with PCD exhibit situs inversus, underscoring the disorder's impact on bodily organ arrangement (Wallmeier et al. <xref rid="mgg370036-bib-0031" ref-type="bibr">2020</xref>). Affecting an estimated 1 in 10,000 to 20,000 individuals worldwide, PCD is notable for its clinical and genetic diversity (Horani and Ferkol <xref rid="mgg370036-bib-0009" ref-type="bibr">2021</xref>).</p><p>PCD's pathogenic mechanisms predominantly involve defects in motile cilia, essential for mucociliary clearance and cellular signaling. These impairments are typically a consequence of mutations in genes coding for ciliary structural proteins, components of the dynein arms, or other regulatory molecules, resulting in compromised ciliary motility. The motile cilium's scaffold, known as the axoneme, consists of nine peripheral microtubule doublets encircling a central pair of microtubules, adorned with intricate multiprotein complexes (9 + 2 structure). Integral to this structure are the nexin‐dynein regulatory complexes (N‐DRC), radial spokes (RS1–RS3), and axonemal dynein arms. This assembly is characterized by a repeating 96‐nm pattern, encompassing four Outer Dynein Arms (ODAs), seven Inner Dynein Arms (IDAs), three radial spokes, N‐DRC, and other minor complexes (Fabczak and Osinka <xref rid="mgg370036-bib-0004" ref-type="bibr">2019</xref>; Horani and Ferkol <xref rid="mgg370036-bib-0009" ref-type="bibr">2021</xref>; Legendre, Zaragosi, and Mitchison <xref rid="mgg370036-bib-0015" ref-type="bibr">2021</xref>). Axonemal Dynein Assembly Factors (DNAAFs), such as CCDC103, CFAP298, DAW1, DNAAF1, DNAAF2, DNAAF3, DNAAF4, DNAAF5, DNAAF6, ZMYND10, DNAAF8, DNAAF9, DNAAF10, DNAAF11, LRRC56, SPAG1, PIH1D1, PIH1D2, (Braschi et al. <xref rid="mgg370036-bib-0002" ref-type="bibr">2022</xref>), play a pivotal role in the cytoplasmic preassembly of these dynein arms, which are subsequently transported to the cilia via intraflagellar transport (IFT) (Fabczak and Osinka <xref rid="mgg370036-bib-0004" ref-type="bibr">2019</xref>). The discovery of over 50 genes associated with PCD (Legendre, Zaragosi, and Mitchison <xref rid="mgg370036-bib-0015" ref-type="bibr">2021</xref>), beginning with <italic toggle="yes">DNAI1</italic> in 1999 (Pennarun et al. <xref rid="mgg370036-bib-0025" ref-type="bibr">1999</xref>), highlights the genetic complexity of this disorder.</p><p>Diagnosing PCD presents significant challenges due to its genetic heterogeneity. No single diagnostic test can conclusively confirm or exclude PCD, necessitating a multifaceted approach encompassing nasal nitric oxide (nNO) measurements, high‐speed video microscopy analysis (HSVA), transmission electron microscopy (TEM), and immunofluorescence of ciliated cells (Lucas et al. <xref rid="mgg370036-bib-0022" ref-type="bibr">2017</xref>; Shapiro et al. <xref rid="mgg370036-bib-0028" ref-type="bibr">2018</xref>). The integration of genetic testing into diagnostic protocols, facilitated by advancements in next‐generation sequencing, has been a significant stride. However, approximately 25% of PCD patients remain genetically unexplained (Lucas et al. <xref rid="mgg370036-bib-0023" ref-type="bibr">2020</xref>).</p><p>A critical obstacle in PCD diagnosis and management is the identification and interpretation of Variants of Uncertain Significance (VUS) within PCD‐associated genes. Our study focused on a Chinese patient exhibiting characteristic PCD phenotypes, in whom we identified two compound heterozygous missense variants in the <italic toggle="yes">DNAAF3</italic> (MIM 614566). Employing a minigene assay in HEK293T cells, we demonstrated that one of these <italic toggle="yes">DNAAF3</italic> variants leads to altered splicing, resulting in a four‐base skipping event in exon 10. This investigation reinforces the significance of deciphering VUS in genes implicated in PCD and emphasizing the potential of such findings in refining diagnostic and therapeutic approaches for PCD.</p></sec><sec sec-type="materials-and-methods" id="mgg370036-sec-0006"><label>2</label><title>Materials and Methods</title><sec id="mgg370036-sec-0007"><label>2.1</label><title>Patients and Clinical Materials</title><p>The proband was a 16‐year‐old Chinese male diagnosed with PCD according to the diagnostic algorithm (Shapiro et al. <xref rid="mgg370036-bib-0028" ref-type="bibr">2018</xref>) at Peking Union Medical College Hospital (PUMCH), with both parents unaffected. This patient's main symptoms were year‐round, productive cough, nonseasonal rhinosinusitis, and discharge from the ear that began in early childhood. Imaging examination revealed situs inversus totalis, bronchiectasis predominantly in the left middle lobe, and sinusitis (Figure <xref rid="mgg370036-fig-0001" ref-type="fig">1a–c</xref>). The CT scan of the paranasal sinuses showed thickening of the outer wall of the right maxillary sinus with unevenly increased density, suggesting a possible combination of fibrous dysplasia of bone. (Figure <xref rid="mgg370036-fig-0001" ref-type="fig">1a</xref>) His nasal nitric oxide (nNO) was 7.2 nL/min, and during the 1‐year follow‐up when his respiratory symptoms were stable, the repeated nNO measurement was 19.3 nL/min, both significantly below the 77 nL/min threshold (Shapiro et al. <xref rid="mgg370036-bib-0029" ref-type="bibr">2020</xref>). The patient's baseline pulmonary function tests revealed a forced vital capacity (FVC) of 4.92 L (91% of predicted) and a forced expiratory volume in one second (FEV<sub>1</sub>) of 3.81 L (86% of predicted). The FEV<sub>1</sub>/FVC ratio was 0.77, indicating a normal PFT pattern (Ferraro et al. <xref rid="mgg370036-bib-0005" ref-type="bibr">2023</xref>). Blood samples from the proband were collected. All methods carried out in this study were approved by the Institutional Review Board committee at PUMCH (I‐23PJ390). The informed consent form had been signed by the patient and his parents.</p><fig position="float" fig-type="FIGURE" id="mgg370036-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Clinical investigation of the proband. (a) Reconstruction of the sinuses CT showed inflammation of maxillary sinus and ethmoid sinus on both sides. (b) HRCT of the chest showed inversion of the heart and the lung, and marked cystic bronchiectasis in the middle lobe of the left lung. (c) Abdominal CT revealed situs inversus totalis. (d) TEM showed the absence of ODAs and IDAs.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="MGG3-13-e70036-g004.jpg"/></fig></sec><sec id="mgg370036-sec-0008"><label>2.2</label><title>Transmission Electron Microscope</title><p>Transmission electron microscopy (TEM) was employed to observe the microtubule structures of ciliated cells in the bronchial mucosa, which were obtained from the PCD individual through mucosal biopsy by bronchoscopy. The sample was submerged in a fixative solution comprising 2.5% glutaraldehyde in phosphate‐buffered saline (PBS). After postfixation in osmium tetroxide for one hour and dehydration process using graded concentrations of ethanol, the sample was then embedded in Epon 812 and sliced into 600 nm sections. The target structure was localized under light microscopy. After being stained with uranyl acetate and lead citrate, the sample was photographed via TEM with an acceleration voltage of 80 kV. The images were captured using a VELETA CCD camera (OSIS).</p></sec><sec id="mgg370036-sec-0009"><label>2.3</label><title>High‐Speed Video Analysis of Beat Frequency of Nasal Respiratory Cilia</title><p>Nasal epithelial cells (NECs) were obtained from the inferior nasal turbinate using a cytobrush. Disaggregated tissue samples were stored in Dulbecco's Modified Eagle Medium (DMEM, Gibco, USA), enriched with 10% fetal bovine serum, 100 U/mL penicillin, 100 μg/mL streptomycin, and 2 mM glutamine. Ciliary motion was visualized using a CellManipulator (Eching, Germany) attached to a Nikon microscope at room temperature within 1 h after brushing. More than 20 ciliated cells were observed, and five representative cells among them were video‐recorded (Jackson and Bottier <xref rid="mgg370036-bib-0010" ref-type="bibr">2022</xref>).</p></sec><sec id="mgg370036-sec-0010"><label>2.4</label><title>Whole Exome Sequencing, Sanger Sequencing, and Bioinformatic Analysis</title><p>Venous blood samples, anticoagulated with EDTA, were collected from the patient. Genomic DNA (gDNA) was extracted using the QIAamp DNA Blood Mini Kit (QIAGEN, Hilden, Germany), following the provided protocol. The patient's gDNA underwent whole‐exome sequencing (WES) using the Agilent SureSelect Human All Exon V6 (Agilent, USA) and sequenced on Illumina platforms (PE150 strategy) at Novogene Bioinformatics Technology Co. Ltd. (Beijing, China). Post‐sequencing quality control involved aligning reads to the NCBI human reference genome (GRCh37/hg19) using Burrows‐Wheeler Aligner (BWA) software to generate BAM files (Li and Durbin <xref rid="mgg370036-bib-0016" ref-type="bibr">2010</xref>). Variant calling for germline SNPs and InDels was performed using SAMtools (Li et al. <xref rid="mgg370036-bib-0017" ref-type="bibr">2009</xref>), with the following filter parameters: QUAL ≥ 20; DV ≥ 4; MQ ≥ 30. Copy Number Variations (CNVs) were detected using CoNIFER (Krumm et al. <xref rid="mgg370036-bib-0013" ref-type="bibr">2012</xref>), and variant annotation was executed by ANNOVAR (Wang, Li, and Hakonarson <xref rid="mgg370036-bib-0032" ref-type="bibr">2010</xref>), encompassing details on protein‐coding changes, genomic regions, allele frequency, and deleterious predictions. Candidate variants were filtered against public databases (1000 Genomes, ExAC, gnomAD, and ESP) (Abecasis et al. <xref rid="mgg370036-bib-0001" ref-type="bibr">2012</xref>; Kobayashi et al. <xref rid="mgg370036-bib-0011" ref-type="bibr">2017</xref>; Pio et al. <xref rid="mgg370036-bib-0026" ref-type="bibr">2021</xref>), discarding those with minor allele frequency ≥ 0.01, synonymous variants, noncoding, and intronic variants in non‐canonical splicing sites. The confirmed variants were further verified by Sanger sequencing using primers designed by Primer3 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://primer3.ut.ee/" ext-link-type="uri">http://primer3.ut.ee/</ext-link>):</p><p>
+<italic toggle="yes">DNAAF3</italic>‐1267‐F: 5′‐ACTCACCGGGCTAATTCCAC ‐3′.</p><p>
+<italic toggle="yes">DNAAF3</italic>‐1267‐R: 5′‐ATCTCTCTGGTTTTCCGCCC ‐3′.</p><p>
+<italic toggle="yes">DNAAF3</italic>‐3628‐F: 5′‐GGGAACGATTCCCCCGTTT ‐3′.</p><p>
+<italic toggle="yes">DNAAF3</italic>‐3628‐R: 5′‐CCCCAAATATTCTCTGTCTGCG ‐3′.</p></sec><sec id="mgg370036-sec-0011"><label>2.5</label><title>
+<styled-content style="fixed-case" toggle="no">TA</styled-content> Cloning</title><p>To confirm the c.557G&gt;A and c.1364G&gt;A variants in trans, the target fragment spanning from intron 4 to intron 10 was cloned into a pMD18‐T vector (Takara, Japan). Transformation was conducted in Trans5α chemically competent cells (Transgene, Beijing), and colonies were isolated on LB plates containing appropriate antibiotics. Sanger sequencing confirmed that the two variants do not coexist on the same allele. Primer sequences used were:</p><p>
+<italic toggle="yes">DNAAF3</italic>‐T‐F: 5′‐GCTGAGATTCAGCTCCAAATCC‐3′.</p><p>
+<italic toggle="yes">DNAAF3</italic>‐T‐R: 5′‐ACTCTAATTCCCTCTTCTAGGTGG‐3′.</p></sec><sec id="mgg370036-sec-0012"><label>2.6</label><title>Minigene Plasmid Construction</title><p>A minigene assay was employed to assess the pathogenicity of the c.1364G&gt;A variant and determine the splicing capacity of the wild‐type (WT) and mutant sequence. The assay used pCAS2 vectors with a multicloning site between two encoding exons (exons A and B), allowing insertion of the target sequence (ranging from intron 8 to exon 12) with 15‐bp extensions complementary to the MluI site of the linearized vector. The construction was performed using the In‐Fusion HD Cloning Kit (Takara, Japan), generating wild‐type (c.1364G) and mutant (c.1364A) plasmids. Sanger sequencing confirmed the plasmid sequences. Primer sequences used were:</p><p>
+<italic toggle="yes">DNAAF3</italic>‐MluI‐F: GTTTGGAATCACGCGCGCTTGGTGGGAACGAC.</p><p>
+<italic toggle="yes">DNAAF3</italic>‐MluI‐R: TCAAAACAAGACGCGGTTGCTGGCTTCAAGAGGC.</p></sec><sec id="mgg370036-sec-0013"><label>2.7</label><title>Transfection of Minigene Plasmid and <styled-content style="fixed-case" toggle="no">cDNA</styled-content> Sequencing</title><p>HEK293T cells were cultured in 6‐well plates (1 × 106 cells/well) and transfected with recombinant vectors using Lipofectamine 3000 (Life Technologies, CA, USA). After 48 h, cells were harvested, and RNA was extracted using TRIzol (Gibco‐BRL, San Francisco, CA, USA). RNA quantification was performed using a NanoDrop 2000 spectrophotometer (Thermo, Lithuania), and reverse transcription was conducted using Prime Script RT Master Mix (Takara, Japan). RT‐PCR was utilized to analyze the splicing outcomes, employing primers located between exons A and 9 and between exons B and 12:</p><p>pCAS2‐RT‐F: CTGCTGCTGGCTGGGACG.</p><p>pCAS2‐RT‐R: CACGTCCACCAGGTACCGG.</p><p>The RT‐PCR products were analyzed via agarose gel electrophoresis, UV imaging, and Sanger sequencing.</p></sec><sec id="mgg370036-sec-0014"><label>2.8</label><title>Pathogenicity Analysis</title><p>All variants are classified based on the ACMG‐AMP guidelines. The criteria fall into two sets: pathogenic or likely pathogenic (P/LP) and benign or likely benign (B/LB), whereas “uncertain significance” is assigned to variants for which the criteria are contradictory or not met. Standardized evaluation incorporated diverse data types, including population frequency, in silico prediction, functional effects, segregation data, de novo data, allelic data and clinical relevance. There are a total of 28 criteria: the 16 criteria for the P/LP criterion are very strong (PVS1), strong (PS1–PS4), moderate (PM1–PM6), or supporting (PP1–PP5); whereas the 12 criteria for the B/LB criterion are stand‐alone (BA1), strong (BS1–BS4), or supporting (BP1–BP7) (Li and Wang <xref rid="mgg370036-bib-0019" ref-type="bibr">2017</xref>).</p></sec></sec><sec sec-type="results" id="mgg370036-sec-0015"><label>3</label><title>Results</title><sec id="mgg370036-sec-0016"><label>3.1</label><title>Transmission Electron Microscope</title><p>The cilia were analyzed by transmission electron microscopy (TEM). TEM revealed the absence of ODA and IDA of observable respiratory cilia (Figure <xref rid="mgg370036-fig-0001" ref-type="fig">1d</xref>).</p></sec><sec id="mgg370036-sec-0017"><label>3.2</label><title>High‐Speed Video Analysis</title><p>High‐speed video analysis (HSVA) was performed on nasal brushings from the affected individual, revealing that their cilia were almost immotile (see Video <xref rid="mgg370036-supitem-0001" ref-type="supplementary-material">S1</xref>). In contrast, cilia from a control individual exhibited a normal beat frequency (Video <xref rid="mgg370036-supitem-0002" ref-type="supplementary-material">S2</xref>).</p></sec><sec id="mgg370036-sec-0018"><label>3.3</label><title>Variant Analysis</title><p>WES was conducted to identify potential pathogenic variants in the proband. The analysis generated 12.72 Gb of raw data. Post‐filtering, 99.30% of the reads were effective, with 99.92% mapping to the human reference sequence. The average depth of sequencing in the target region was 144.00×, ensuring sufficient accuracy for variant calling, with 97.60% of the target regions covered &gt; 10×. A total of 116,549 single nucleotide polymorphisms (SNPs) and 12,353 Insertions and Deletions (Indels) were identified. Variants with a minor allele frequency ≥ 1% in 1000 genomes, ExAC, and gnomAD were excluded. Given the autosomal recessive inheritance pattern of PCD, compound heterozygous variants in the <italic toggle="yes">DNAAF3</italic> gene (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001256714.1">NM_001256714.1</ext-link>: c.557G&gt;A, p.G186E, and c.1364G&gt;A, p.G455D) were identified as potential disease‐associated variants for the proband (Table <xref rid="mgg370036-tbl-0001" ref-type="table">1</xref>). No other variants in known PCD‐associated genes were detected. The confirmed variants were further verified by Sanger sequencing (Figure <xref rid="mgg370036-fig-0002" ref-type="fig">2a</xref>). Due to the unavailability of parental samples, pedigree co‐segregation analysis could not be conducted. However, TA cloning assay results suggested that the c.557G&gt;A and c.1364G&gt;A variants are in trans (Figure <xref rid="mgg370036-fig-0002" ref-type="fig">2c,d</xref>).</p><table-wrap position="float" id="mgg370036-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Compound heterozygous <italic toggle="no">DNAAF3</italic> variants identified in a Chinese PCD‐affected individual.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF3</italic> variants</th><th align="center" valign="bottom" rowspan="1" colspan="1">M1</th><th align="center" valign="bottom" rowspan="1" colspan="1">M2</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">cDNA alteration</td><td align="center" valign="top" rowspan="1" colspan="1">c.557G&gt;A</td><td align="center" valign="top" rowspan="1" colspan="1">c.1364G&gt;A</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Protein alteration</td><td align="center" valign="top" rowspan="1" colspan="1">p.G186E</td><td align="center" valign="top" rowspan="1" colspan="1">p.G455D</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Zygosity</td><td align="center" valign="top" rowspan="1" colspan="1">compound heterozygous</td><td align="center" valign="top" rowspan="1" colspan="1">compound heterozygous</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Variant type</td><td align="center" valign="top" rowspan="1" colspan="1">Missense</td><td align="center" valign="top" rowspan="1" colspan="1">Missense</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1000 Genomes Project</td><td align="center" valign="top" rowspan="1" colspan="1">Absent</td><td align="center" valign="top" rowspan="1" colspan="1">Absent</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Exome Aggregation Consortium</td><td align="center" valign="top" rowspan="1" colspan="1">Absent</td><td align="center" valign="top" rowspan="1" colspan="1">Absent</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">East Asians in gnomAD</td><td align="center" valign="top" rowspan="1" colspan="1">Absent</td><td align="center" valign="top" rowspan="1" colspan="1">Absent</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">MutationTaster</td><td align="center" valign="top" rowspan="1" colspan="1">Disease_causing(1.00)</td><td align="center" valign="top" rowspan="1" colspan="1">Disease_causing(1.00)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">SIFT</td><td align="center" valign="top" rowspan="1" colspan="1">Damaging (0.0)</td><td align="center" valign="top" rowspan="1" colspan="1">Tolerable (0.615)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">SpliceAI</td><td align="center" valign="top" rowspan="1" colspan="1">Benign (0)</td><td align="center" valign="top" rowspan="1" colspan="1">Splice‐Altering/strong (0.6)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">phyloP</td><td align="center" valign="top" rowspan="1" colspan="1">Conserved (4.244)</td><td align="center" valign="top" rowspan="1" colspan="1">Conserved (4.025)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Initial ACMG criteria</td><td align="center" valign="top" rowspan="1" colspan="1">PM1 PM2 PP3</td><td align="center" valign="top" rowspan="1" colspan="1">PM2 PP3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Initial pathogenicity</td><td align="center" valign="top" rowspan="1" colspan="1">Uncertain Significance</td><td align="center" valign="top" rowspan="1" colspan="1">Uncertain Significance</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Added ACMG criteria</td><td align="center" valign="top" rowspan="1" colspan="1">PM3 PP4</td><td align="center" valign="top" rowspan="1" colspan="1">PS3 PP4</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pathogenicity</td><td align="center" valign="top" rowspan="1" colspan="1">Likely pathogenic</td><td align="center" valign="top" rowspan="1" colspan="1">Likely pathogenic</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Reference</td><td align="center" valign="top" rowspan="1" colspan="1">Guo et al. (<xref rid="mgg370036-bib-0008" ref-type="bibr">2020</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">Present study</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">HGMD accession number</td><td align="center" valign="top" rowspan="1" colspan="1">CM2011061</td><td align="center" valign="top" rowspan="1" colspan="1">Present study</td></tr></tbody></table><table-wrap-foot id="mgg370036-ntgp-0002"><fn id="mgg370036-note-0003"><p>
+<italic toggle="yes">Note:</italic> Genomic databases coordinate in GRCh37/hg19. RefSeq reference transcript: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001256714.1">NM_001256714.1</ext-link> (<italic toggle="yes">DNAAF3</italic>).</p></fn></table-wrap-foot></table-wrap><fig position="float" fig-type="FIGURE" id="mgg370036-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Pedigree and sequence analysis by TA Cloning. (a) Sanger sequencing revealed two Missense Variants. (b) Pedigree and genotype. Squares represent male members, while circles represent female members. Unfilled symbols indicate unaffected individuals and the filled symbol denotes the affected individual (proband), highlighted with an arrow. (c) Vector Insertion of <italic toggle="yes">DNAAF3</italic> Gene: This panel shows the <italic toggle="yes">DNAAF3</italic> gene segment, including c.557 and c.1364 variants, extracted from the proband's genomic DNA (gDNA) and subsequently cloned into the pMD18‐T vector. (d) Verification of Variants through Sanger Sequencing: Sanger sequencing results of the recombinant vectors are presented, confirming the presence of two distinct transcripts—one including the c.557 variant and the other containing the c.1364 variant.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="MGG3-13-e70036-g001.jpg"/></fig></sec><sec id="mgg370036-sec-0019"><label>3.4</label><title>Functional Testing by Using Minigene Assay</title><p>The c.1364G&gt;A variant was predicted to impact splicing. To investigate this, a minigene assay was performed. Agarose gel electrophoresis of the RT‐PCR products revealed distinct band patterns for the wild‐type and mutant plasmids. The transcript from the c.1364G (wild type) plasmid exhibited a band corresponding to approximately 354 bp. This band represents the wild‐type transcript, including 15 nucleotides (nt) at the 5′ end of exon A from the pCAS2 plasmid, the sequence from exon 9 to exon 11, and 16 nt at the 5′ end of exon 12 from the inserted <italic toggle="yes">DNAAF3</italic> segment. In contrast, the transcript from the c.1364A (mutant type) plasmid showed a shorter band of approximately 350 bp, with Sanger sequencing indicating the skipping of four nucleotides at the end of exon 10 (Figure <xref rid="mgg370036-fig-0003" ref-type="fig">3</xref>).</p><fig position="float" fig-type="FIGURE" id="mgg370036-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Identification of a Splicing Variant in <italic toggle="yes">DNAAF3</italic> (a) Gene Structure and Variant Location: <italic toggle="yes">DNAAF3</italic> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001256714.1">NM_001256714.1</ext-link>) consists of 12 exons. The novel <italic toggle="yes">DNAAF3</italic> variant, highlighted in red, is situated at the last nucleotide of exon 10 (c.1364G&gt;A), and is predicted to affect splicing. Previously reported variants in <italic toggle="yes">DNAAF3</italic> are indicated in black. (b) Minigene plasmid construction. A fragment of genomic DNA including 1760bp was amplified. Two types of target sequences encompassing two variants in exon10 were designated as c.1364G (wild type) and c.1364A (mutant type). The amplicons were cloned into the pCAS2 vector, which has a PCMV promoter (orange) and two exons (exons A and B, yellow). Two blue boxes on the pCAS2 vector and target sequences represent two 15 bp fragments complementary to MluI ends, which help clone the target sequence into the pCAS2 vector. (c, d) Analysis of Splicing Patterns through Electrophoresis and Sanger Sequencing: (c) Electrophoretic Comparison of Wild Type and Mutant Transcripts: The gel electrophoresis image compares the transcripts from the c.1364G (wild type) and c.1364A (mutant type) plasmids. The band corresponding to the wild‐type transcript appears larger than that of the mutant type. (d) Mutant Transcript Analysis: Sanger sequencing reveals that the mutant transcript exhibits a splicing aberration, characterized by the skipping of four nucleotides at the end of exon 10.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="MGG3-13-e70036-g002.jpg"/></fig></sec><sec id="mgg370036-sec-0020"><label>3.5</label><title>Pathogenicity Analysis</title><p>After assessment of the ACMG/AMP guidelines (Table <xref rid="mgg370036-tbl-0001" ref-type="table">1</xref>), the c.557G&gt;A and c.1364G&gt;A variants were found to be likely pathogenic.</p></sec></sec><sec sec-type="discussion" id="mgg370036-sec-0021"><label>4</label><title>Discussion</title><p>Primary ciliary dyskinesia (PCD) is a highly heterogeneous recessive inherited disorder (Wallmeier et al. <xref rid="mgg370036-bib-0031" ref-type="bibr">2020</xref>). While the advent of next‐generation sequencing (NGS), particularly Whole‐Exome Sequencing (WES), has significantly advanced our ability to identify genetic causes of PCD, approximately 25% of PCD patients still lack a precise genetic diagnosis (Gileles‐Hillel et al. <xref rid="mgg370036-bib-0006" ref-type="bibr">2020</xref>; Guan et al. <xref rid="mgg370036-bib-0007" ref-type="bibr">2021</xref>). Multiple factors contribute to the low rate of PCD diagnosis, of which the following two are the most noteworthy. First, the technical limitations of WES may make it difficult to identify a pathogenic variant. Second, there may be insufficient information to interpret the pathogenicity of a variant (VUS) (Wojcik et al. <xref rid="mgg370036-bib-0033" ref-type="bibr">2023</xref>). WES only sequences exons, which constitute about 1%–2% of the human genome. Consequently, it may miss important genetic variations in non‐coding regions, such as introns and regulatory areas. Additionally, WES has a limited detection scope and may fail to identify certain types of genetic variations, including large‐scale chromosomal structural variations, copy number variations, and some deeply nested intronic variations. At the same time, insufficient interpretation of variants may also lead to missed pathogenic variants.</p><p>In our study, we performed genetic analysis of a PCD patient presenting with situs inversus sinusitis, bronchiectasis, childhood recurrent pneumonia, and with the nNO reduction. WES revealed a compound heterozygous c.557G&gt;A, p.G186E in exon 5, and c.1364G&gt;A, p.G455D at the terminal nucleotide of exon 10 of the <italic toggle="yes">DNAAF3</italic> gene. Both missense variants were initially assessed as VUS. However, the variation in the last base of the exon is likely to affect splicing; the c.1364G&gt;A variants would be further validated by functional experiments. In addition, the pathogenicity of the c.1364G&gt;A variants also provided evidence of PM3 for the c.557G&gt;A.</p><p>Comparing these findings with previously reported results, patient NO.10 reported by Guan et al. (<xref rid="mgg370036-bib-0007" ref-type="bibr">2021</xref>) carried both a missense variant and a frameshift variant in the <italic toggle="yes">DNAAF3</italic> gene, exhibiting a similar phenotype to our patient, characterized by the absence of inner and outer dynein arms. Furthermore, patients P3 and P16 reported by Guo et al. (<xref rid="mgg370036-bib-0008" ref-type="bibr">2020</xref>) also carried compound heterozygous variants in <italic toggle="yes">DNAAF3</italic>, including a missense variant and a frameshift variant. Their clinical phenotypes were consistent with those observed in our patient, showing reduced nasal nitric oxide, nearly immotile cilia, and the absence of inner and outer dynein arms. These findings highlight the recurrent nature of these genetic variants and their associated clinical manifestations.</p><p>Previous studies have shed light on the significant role of splicing mutations, accounting for approximately 62% of all pathogenic single nucleotide variants (SNVs) (López‐Bigas et al. <xref rid="mgg370036-bib-0021" ref-type="bibr">2005</xref>). The majority of mutation analyses, both in research and clinical settings, are conducted primarily or exclusively at the genomic DNA level. Current bioinformatics filtering strategies and clinical interpretation guidelines often focus predominantly on the pathogenicity at the amino acid level. This approach can lead to the early‐stage filtering out of synonymous variants and deep intronic mutations, even though these variants may have significant effects on splicing. Meanwhile, the pathogenic potential of some missense variants that may impact splicing is often underestimated. Validation of these variants is based on RNA‐seq and function tests in vitro and in vivo. In this study, minigene was used for functional validation in vitro. A comprehensive approach that combines genomic DNA analysis with RNA sequencing can provide a more complete understanding of the impact of genetic variants, including those affecting splicing (Licatalosi and Darnell <xref rid="mgg370036-bib-0020" ref-type="bibr">2010</xref>; Maddirevula et al. <xref rid="mgg370036-bib-0024" ref-type="bibr">2020</xref>). This approach is essential not only for accurate diagnosis but also for the identification of potential therapeutic targets.</p><p>Patient‐derived RNA analysis is paramount for identifying splicing aberrations in PCD. The findings of Wai suggest that RNA analysis of blood samples can identify diagnostically important splicing abnormalities and clarify the functional effects of a significant proportion of VUSs (Wai et al. <xref rid="mgg370036-bib-0030" ref-type="bibr">2020</xref>). In Vicente A. Yepez's study, using the utilization of skin biopsies, an average of 12,500 genes were detected per sample, encompassing approximately 60% of all disease‐related genes, a significantly higher coverage compared to whole blood analysis. Cumulative evidence from WES and RNA‐seq contributed to the genetic diagnosis in 16% of patients where WES alone was inconclusive. (Yépez et al. <xref rid="mgg370036-bib-0034" ref-type="bibr">2022</xref>) However, this is challenging due to the limited expression of PCD genes in blood and the difficulty in obtaining adequate patient tissue samples.</p><p>Minigene assays are a valuable alternative for mutation screening, especially when patient samples are unavailable. The minigene assay is based on transient transfection of cells with a vector containing a genomic region of interest cloned between two constitutive exons. Cloning can be accomplished by the use of restriction enzymes or by site‐specific recombination using Gateway cloning. They offer insights into how specific variants may affect splicing (Bueno‐Martínez et al. <xref rid="mgg370036-bib-0003" ref-type="bibr">2022</xref>; Putscher et al. <xref rid="mgg370036-bib-0027" ref-type="bibr">2021</xref>). The experimental outcomes from our study using minigene assay provided compelling evidence that variants once deemed as having uncertain clinical significance can, in fact, have profound effects on gene function. The c.1364G&gt;A variant, leading to the skipping of four nucleotides at the end of exon 10, highlighted the nuanced ways in which exonic variants can disrupt normal splicing processes. This alteration in splicing not only contributed to the PCD phenotype but also stressed the importance of considering non‐canonical effects of exonic variants.</p><p>However, these assays may not fully replicate the complex in vivo splicing environment, leading to potential misinterpretations (Putscher et al. <xref rid="mgg370036-bib-0027" ref-type="bibr">2021</xref>). Base editing technology presents a promising avenue for mutation screening and validation in PCD research. Base editors enable precise, targeted modifications of DNA bases without introducing double‐stranded breaks, offering a more accurate approach for studying the functional impact of specific mutations. This technology could be pivotal in overcoming some of the limitations with minigene assays by allowing for direct, targeted modification of genes within their natural genomic context (Komor et al. <xref rid="mgg370036-bib-0012" ref-type="bibr">2016</xref>). Kweon et al.'s study uses CRISPR‐based base editing to evaluate the functional impacts of various BRCA1 gene variants, aiding in understanding their role in cancer (Kweon et al. <xref rid="mgg370036-bib-0014" ref-type="bibr">2020</xref>). Li et al.'s paper employs a large‐scale CRISPR‐based approach to investigate and characterize the pathogenicity of variants in the LDLR gene, which is crucial for understanding cholesterol metabolism disorders (Li et al. <xref rid="mgg370036-bib-0018" ref-type="bibr">2023</xref>). In light of these advancements, our future experiments plan to employ single‐base editing techniques to further explore and validate the functional consequences of the c.1364G&gt;A and the c.557G&gt;A variant or even other PCD‐related variants. By precisely targeting and modifying specific DNA bases, we aim to gain deeper insights into the pathogenic mechanisms of the variants, particularly those affecting splicing, within their authentic genomic environment. This approach promises to enhance the accuracy of our mutation analysis, bridging the gap between in vitro assays and in vivo biological relevance.</p></sec><sec sec-type="conclusions" id="mgg370036-sec-0022"><label>5</label><title>Conclusion</title><p>In conclusion, we performed a study on the splicing effects of identified exonic variants in the <italic toggle="yes">DNAAF3</italic> gene. Accordingly, we determined the pathogenicity of the c.1364G&gt;A and the c.557G&gt;A variant. Furthermore, our study not only contributes to the expanding genetic landscape of PCD but also highlights the importance of assessing the splicing effects of DNA variants and emphasizes the critical role of functional genomics in interpreting VUS. These efforts are vital for enhancing our understanding of the disease, improving diagnostic accuracy, and paving the way for novel therapeutic strategies while acknowledging and addressing the limitations of current sequencing technologies. Looking forward, base editing technology presents an exciting opportunity for future mutation screening and validation in PCD research.</p></sec><sec id="mgg370036-sec-0023"><title>Author Contributions</title><p>Yaping Liu, Xinlun Tian, Kai‐Feng Xu and Xue Zhang designed the study and reviewed the original version of the manuscript. Haixia Zheng and Chongsheng Cheng performed the experiments and wrote the first draft of the manuscript. Miao He and Yixuan Li helped in data collection and conception. Wangji Zhou, Jinrong Dai, and Ting Zhang recorded the clinic information. All authors read and approved the final manuscript.</p></sec><sec id="mgg370036-sec-0029"><title>Ethics Statement</title><p>All methods carried out in this study were approved by the Institutional Review Board committee at PUMCH. All procedures followed were in accordance with the ethical standards of the Helsinki Declaration of 1975 (as revised in 2000).</p></sec><sec sec-type="conclusions" id="mgg370036-sec-0025"><title>Consent</title><p>Informed consent was obtained from all patients for which identifying information is included in this article.</p></sec><sec sec-type="COI-statement" id="mgg370036-sec-0026"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="mgg370036-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Video S1.</bold> Immotile cilia movement.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="MGG3-13-e70036-s002.avi" mimetype="video" mime-subtype="x-msvideo" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="mgg370036-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Video S2.</bold> Normal cilia movement.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="MGG3-13-e70036-s001.avi" mimetype="video" mime-subtype="x-msvideo" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="mgg370036-sec-0024"><title>Acknowledgements</title><p>We extend our thanks to the family and appreciate their participation in the present study.</p></ack><sec sec-type="data-availability" id="mgg370036-sec-0028"><title>Data Availability Statement</title><p>The datasets used and/or analyzed during the current study are available from the corresponding author on reasonable request.</p></sec><ref-list content-type="cited-references" id="mgg370036-bibl-0001"><title>References</title><ref id="mgg370036-bib-0001"><mixed-citation publication-type="journal" id="mgg370036-cit-0001">
+<string-name name-style="western">
+<surname>Abecasis</surname>, <given-names>G. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Auton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Brooks</surname>
+</string-name>, et al. <year>2012</year>. “<article-title>An Integrated Map of Genetic Variation From 1,092 Human Genomes</article-title>.” <source>Nature</source>
+<volume>491</volume>, no. <issue>7422</issue>: <fpage>56</fpage>–<lpage>65</lpage>. <pub-id pub-id-type="doi">10.1038/nature11632</pub-id>.<pub-id pub-id-type="pmid">23128226</pub-id>
+<pub-id pub-id-type="pmcid">PMC3498066</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0002"><mixed-citation publication-type="journal" id="mgg370036-cit-0002">
+<string-name name-style="western">
+<surname>Braschi</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Omran</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. B.</given-names>
+<surname>Witman</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Consensus Nomenclature for Dyneins and Associated Assembly Factors</article-title>.” <source>Journal of Cell Biology</source>
+<volume>221</volume>, no. <issue>2</issue>: <elocation-id>e202109014</elocation-id>. <pub-id pub-id-type="doi">10.1083/jcb.202109014</pub-id>.<pub-id pub-id-type="pmid">35006274</pub-id>
+<pub-id pub-id-type="pmcid">PMC8754002</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0003"><mixed-citation publication-type="journal" id="mgg370036-cit-0003">
+<string-name name-style="western">
+<surname>Bueno‐Martínez</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Sanoguera‐Miralles</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Valenzuela‐Palomo</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Minigene‐Based Splicing Analysis and ACMG/AMP‐Based Tentative Classification of 56 ATM Variants</article-title>.” <source>Journal of Pathology</source>
+<volume>258</volume>, no. <issue>1</issue>: <fpage>83</fpage>–<lpage>101</lpage>. <pub-id pub-id-type="doi">10.1002/path.5979</pub-id>.<pub-id pub-id-type="pmid">35716007</pub-id>
+<pub-id pub-id-type="pmcid">PMC9541484</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0004"><mixed-citation publication-type="journal" id="mgg370036-cit-0004">
+<string-name name-style="western">
+<surname>Fabczak</surname>, <given-names>H.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Osinka</surname>
+</string-name>. <year>2019</year>. “<article-title>Role of the Novel Hsp90 Co‐Chaperones in Dynein Arms' Preassembly</article-title>.” <source>International Journal of Molecular Sciences</source>
+<volume>20</volume>, no. <issue>24</issue>: <fpage>6174</fpage>. <pub-id pub-id-type="doi">10.3390/ijms20246174</pub-id>.<pub-id pub-id-type="pmid">31817850</pub-id>
+<pub-id pub-id-type="pmcid">PMC6940843</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0005"><mixed-citation publication-type="journal" id="mgg370036-cit-0005">
+<string-name name-style="western">
+<surname>Ferraro</surname>, <given-names>V. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Castaldo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Tonazzo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zanconato</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Carraro</surname>
+</string-name>. <year>2023</year>. “<article-title>Lung Function in Children With Primary Ciliary Dyskinesia</article-title>.” <source>Children (Basel)</source>
+<volume>10</volume>, no. <issue>2</issue>: <fpage>290</fpage>. <pub-id pub-id-type="doi">10.3390/children10020290</pub-id>.<pub-id pub-id-type="pmid">36832419</pub-id>
+<pub-id pub-id-type="pmcid">PMC9955480</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0006"><mixed-citation publication-type="journal" id="mgg370036-cit-0006">
+<string-name name-style="western">
+<surname>Gileles‐Hillel</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Mor‐Shaked</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Shoseyov</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Whole‐Exome Sequencing Accuracy in the Diagnosis of Primary Ciliary Dyskinesia</article-title>.” <source>ERJ Open Research</source>
+<volume>6</volume>, no. <issue>4</issue>: <elocation-id>2020</elocation-id>. <pub-id pub-id-type="doi">10.1183/23120541.00213-2020</pub-id>.<pub-id pub-id-type="pmcid">PMC7792814</pub-id><pub-id pub-id-type="pmid">33447612</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0007"><mixed-citation publication-type="journal" id="mgg370036-cit-0007">
+<string-name name-style="western">
+<surname>Guan</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Yao</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Clinical and Genetic Spectrum of Children With Primary Ciliary Dyskinesia in China</article-title>.” <source>Chest</source>
+<volume>159</volume>, no. <issue>5</issue>: <fpage>1768</fpage>–<lpage>1781</lpage>. <pub-id pub-id-type="doi">10.1016/j.chest.2021.02.006</pub-id>.<pub-id pub-id-type="pmid">33577779</pub-id>
+<pub-id pub-id-type="pmcid">PMC8129725</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0008"><mixed-citation publication-type="journal" id="mgg370036-cit-0008">
+<string-name name-style="western">
+<surname>Guo</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Qian</surname>
+</string-name>. <year>2020</year>. “<article-title>Clinical and Genetic Spectrum of Children With Primary Ciliary Dyskinesia in China</article-title>.” <source>Journal of Pediatrics</source>
+<volume>225</volume>: <fpage>157</fpage>–<lpage>165.e155</lpage>. <pub-id pub-id-type="doi">10.1016/j.jpeds.2020.05.052</pub-id>.<pub-id pub-id-type="pmid">32502479</pub-id>
+</mixed-citation></ref><ref id="mgg370036-bib-0009"><mixed-citation publication-type="journal" id="mgg370036-cit-0009">
+<string-name name-style="western">
+<surname>Horani</surname>, <given-names>A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>T. W.</given-names>
+<surname>Ferkol</surname>
+</string-name>. <year>2021</year>. “<article-title>Understanding Primary Ciliary Dyskinesia and Other Ciliopathies</article-title>.” <source>Journal of Pediatrics</source>
+<volume>230</volume>: <fpage>15</fpage>–<lpage>22.e11</lpage>. <pub-id pub-id-type="doi">10.1016/j.jpeds.2020.11.040</pub-id>.<pub-id pub-id-type="pmid">33242470</pub-id>
+<pub-id pub-id-type="pmcid">PMC8690631</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0010"><mixed-citation publication-type="journal" id="mgg370036-cit-0010">
+<string-name name-style="western">
+<surname>Jackson</surname>, <given-names>C. L.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bottier</surname>
+</string-name>. <year>2022</year>. “<article-title>Methods for the Assessment of Human Airway Ciliary Function</article-title>.” <source>European Respiratory Journal</source>
+<volume>60</volume>, no. <issue>1</issue>: <fpage>2102300</fpage>. <pub-id pub-id-type="doi">10.1183/13993003.02300-2021</pub-id>.<pub-id pub-id-type="pmid">35595315</pub-id>
+</mixed-citation></ref><ref id="mgg370036-bib-0011"><mixed-citation publication-type="journal" id="mgg370036-cit-0011">
+<string-name name-style="western">
+<surname>Kobayashi</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Nykamp</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Garcia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Lincoln</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Topper</surname>
+</string-name>. <year>2017</year>. “<article-title>Pathogenic Variant Burden in the ExAC Database: An Empirical Approach to Evaluating Population Data for Clinical Variant Interpretation</article-title>.” <source>Genome Medicine</source>
+<volume>9</volume>, no. <issue>1</issue>: <fpage>13</fpage>. <pub-id pub-id-type="doi">10.1186/s13073-017-0403-7</pub-id>.<pub-id pub-id-type="pmid">28166811</pub-id>
+<pub-id pub-id-type="pmcid">PMC5295186</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0012"><mixed-citation publication-type="journal" id="mgg370036-cit-0012">
+<string-name name-style="western">
+<surname>Komor</surname>, <given-names>A. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y. B.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Packer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Zuris</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Liu</surname>
+</string-name>. <year>2016</year>. “<article-title>Programmable Editing of a Target Base in Genomic DNA Without Double‐Stranded DNA Cleavage</article-title>.” <source>Nature</source>
+<volume>533</volume>, no. <issue>7603</issue>: <fpage>420</fpage>–<lpage>424</lpage>. <pub-id pub-id-type="doi">10.1038/nature17946</pub-id>.<pub-id pub-id-type="pmid">27096365</pub-id>
+<pub-id pub-id-type="pmcid">PMC4873371</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0013"><mixed-citation publication-type="journal" id="mgg370036-cit-0013">
+<string-name name-style="western">
+<surname>Krumm</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P. H.</given-names>
+<surname>Sudmant</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ko</surname>
+</string-name>, et al. <year>2012</year>. “<article-title>Copy Number Variation Detection and Genotyping From Exome Sequence Data</article-title>.” <source>Genome Research</source>
+<volume>22</volume>, no. <issue>8</issue>: <fpage>1525</fpage>–<lpage>1532</lpage>. <pub-id pub-id-type="doi">10.1101/gr.138115.112</pub-id>.<pub-id pub-id-type="pmid">22585873</pub-id>
+<pub-id pub-id-type="pmcid">PMC3409265</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0014"><mixed-citation publication-type="journal" id="mgg370036-cit-0014">
+<string-name name-style="western">
+<surname>Kweon</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. H.</given-names>
+<surname>Jang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. R.</given-names>
+<surname>Shin</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>A CRISPR‐Based Base‐Editing Screen for the Functional Assessment of BRCA1 Variants</article-title>.” <source>Oncogene</source>
+<volume>39</volume>, no. <issue>1</issue>: <fpage>30</fpage>–<lpage>35</lpage>. <pub-id pub-id-type="doi">10.1038/s41388-019-0968-2</pub-id>.<pub-id pub-id-type="pmid">31467430</pub-id>
+<pub-id pub-id-type="pmcid">PMC6937211</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0015"><mixed-citation publication-type="journal" id="mgg370036-cit-0015">
+<string-name name-style="western">
+<surname>Legendre</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Zaragosi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. M.</given-names>
+<surname>Mitchison</surname>
+</string-name>. <year>2021</year>. “<article-title>Motile Cilia and Airway Disease</article-title>.” <source>Seminars in Cell &amp; Developmental Biology</source>
+<volume>110</volume>: <fpage>19</fpage>–<lpage>33</lpage>. <pub-id pub-id-type="doi">10.1016/j.semcdb.2020.11.007</pub-id>.<pub-id pub-id-type="pmid">33279404</pub-id>
+</mixed-citation></ref><ref id="mgg370036-bib-0016"><mixed-citation publication-type="journal" id="mgg370036-cit-0016">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>H.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Durbin</surname>
+</string-name>. <year>2010</year>. “<article-title>Fast and Accurate Long‐Read Alignment With Burrows‐Wheeler Transform</article-title>.” <source>Bioinformatics</source>
+<volume>26</volume>, no. <issue>5</issue>: <fpage>589</fpage>–<lpage>595</lpage>. <pub-id pub-id-type="doi">10.1093/bioinformatics/btp698</pub-id>.<pub-id pub-id-type="pmid">20080505</pub-id>
+<pub-id pub-id-type="pmcid">PMC2828108</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0017"><mixed-citation publication-type="journal" id="mgg370036-cit-0017">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Handsaker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Wysoker</surname>
+</string-name>, et al. <year>2009</year>. “<article-title>The Sequence Alignment/Map Format and SAMtools</article-title>.” <source>Bioinformatics</source>
+<volume>25</volume>, no. <issue>16</issue>: <fpage>2078</fpage>–<lpage>2079</lpage>. <pub-id pub-id-type="doi">10.1093/bioinformatics/btp352</pub-id>.<pub-id pub-id-type="pmid">19505943</pub-id>
+<pub-id pub-id-type="pmcid">PMC2723002</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0018"><mixed-citation publication-type="journal" id="mgg370036-cit-0018">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Chen</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Large‐Scale CRISPR Screen of LDLR Pathogenic Variants</article-title>.” <source>Research (Washington, DC)</source>
+<volume>6</volume>: <elocation-id>0203</elocation-id>. <pub-id pub-id-type="doi">10.34133/research.0203</pub-id>.<pub-id pub-id-type="pmcid">PMC10368174</pub-id><pub-id pub-id-type="pmid">37496633</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0019"><mixed-citation publication-type="journal" id="mgg370036-cit-0019">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>Q.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Wang</surname>
+</string-name>. <year>2017</year>. “<article-title>InterVar: Clinical Interpretation of Genetic Variants by the 2015 ACMG‐AMP Guidelines</article-title>.” <source>American Journal of Human Genetics</source>
+<volume>100</volume>, no. <issue>2</issue>: <fpage>267</fpage>–<lpage>280</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajhg.2017.01.004</pub-id>.<pub-id pub-id-type="pmid">28132688</pub-id>
+<pub-id pub-id-type="pmcid">PMC5294755</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0020"><mixed-citation publication-type="journal" id="mgg370036-cit-0020">
+<string-name name-style="western">
+<surname>Licatalosi</surname>, <given-names>D. D.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>R. B.</given-names>
+<surname>Darnell</surname>
+</string-name>. <year>2010</year>. “<article-title>RNA Processing and Its Regulation: Global Insights Into Biological Networks</article-title>.” <source>Nature Reviews. Genetics</source>
+<volume>11</volume>, no. <issue>1</issue>: <fpage>75</fpage>–<lpage>87</lpage>. <pub-id pub-id-type="doi">10.1038/nrg2673</pub-id>.<pub-id pub-id-type="pmcid">PMC3229837</pub-id><pub-id pub-id-type="pmid">20019688</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0021"><mixed-citation publication-type="journal" id="mgg370036-cit-0021">
+<string-name name-style="western">
+<surname>López‐Bigas</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Audit</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Ouzounis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Parra</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Guigó</surname>
+</string-name>. <year>2005</year>. “<article-title>Are Splicing Mutations the Most Frequent Cause of Hereditary Disease?</article-title>” <source>FEBS Letters</source>
+<volume>579</volume>, no. <issue>9</issue>: <fpage>1900</fpage>–<lpage>1903</lpage>. <pub-id pub-id-type="doi">10.1016/j.febslet.2005.02.047</pub-id>.<pub-id pub-id-type="pmid">15792793</pub-id>
+</mixed-citation></ref><ref id="mgg370036-bib-0022"><mixed-citation publication-type="journal" id="mgg370036-cit-0022">
+<string-name name-style="western">
+<surname>Lucas</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Barbato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Collins</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>European Respiratory Society Guidelines for the Diagnosis of Primary Ciliary Dyskinesia</article-title>.” <source>European Respiratory Journal</source>
+<volume>49</volume>, no. <issue>1</issue>: <fpage>1601090</fpage>. <pub-id pub-id-type="doi">10.1183/13993003.01090-2016</pub-id>.<pub-id pub-id-type="pmid">27836958</pub-id>
+<pub-id pub-id-type="pmcid">PMC6054534</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0023"><mixed-citation publication-type="journal" id="mgg370036-cit-0023">
+<string-name name-style="western">
+<surname>Lucas</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Omran</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>. <year>2020</year>. “<article-title>Primary Ciliary Dyskinesia in the Genomics Age</article-title>.” <source>Lancet Respiratory Medicine</source>
+<volume>8</volume>, no. <issue>2</issue>: <fpage>202</fpage>–<lpage>216</lpage>. <pub-id pub-id-type="doi">10.1016/s2213-2600(19)30374-1</pub-id>.<pub-id pub-id-type="pmid">31624012</pub-id>
+</mixed-citation></ref><ref id="mgg370036-bib-0024"><mixed-citation publication-type="journal" id="mgg370036-cit-0024">
+<string-name name-style="western">
+<surname>Maddirevula</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kuwahara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Ewida</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Analysis of Transcript‐Deleterious Variants in Mendelian Disorders: Implications for RNA‐Based Diagnostics</article-title>.” <source>Genome Biology</source>
+<volume>21</volume>, no. <issue>1</issue>: <fpage>145</fpage>. <pub-id pub-id-type="doi">10.1186/s13059-020-02053-9</pub-id>.<pub-id pub-id-type="pmid">32552793</pub-id>
+<pub-id pub-id-type="pmcid">PMC7298854</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0025"><mixed-citation publication-type="journal" id="mgg370036-cit-0025">
+<string-name name-style="western">
+<surname>Pennarun</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Escudier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Chapelin</surname>
+</string-name>, et al. <year>1999</year>. “<article-title>Loss‐of‐Function Mutations in a Human Gene Related to <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Chlamydomonas reinhardtii</italic>
+</styled-content> Dynein IC78 Result in Primary Ciliary Dyskinesia</article-title>.” <source>American Journal of Human Genetics</source>
+<volume>65</volume>, no. <issue>6</issue>: <fpage>1508</fpage>–<lpage>1519</lpage>. <pub-id pub-id-type="doi">10.1086/302683</pub-id>.<pub-id pub-id-type="pmid">10577904</pub-id>
+<pub-id pub-id-type="pmcid">PMC1288361</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0026"><mixed-citation publication-type="journal" id="mgg370036-cit-0026">
+<string-name name-style="western">
+<surname>Pio</surname>, <given-names>M. G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Siffo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Scheps</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Curating the gnomAD Database: Report of Novel Variants in the Thyrogobulin Gene Using In Silico Bioinformatics Algorithms</article-title>.” <source>Molecular and Cellular Endocrinology</source>
+<volume>534</volume>: <elocation-id>111359</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.mce.2021.111359</pub-id>.<pub-id pub-id-type="pmid">34119605</pub-id>
+</mixed-citation></ref><ref id="mgg370036-bib-0027"><mixed-citation publication-type="journal" id="mgg370036-cit-0027">
+<string-name name-style="western">
+<surname>Putscher</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hecker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Fitzner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Lorenz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>U. K.</given-names>
+<surname>Zettl</surname>
+</string-name>. <year>2021</year>. “<article-title>Principles and Practical Considerations for the Analysis of Disease‐Associated Alternative Splicing Events Using the Gateway Cloning‐Based Minigene Vectors pDESTsplice and pSpliceExpress</article-title>.” <source>International Journal of Molecular Sciences</source>
+<volume>22</volume>, no. <issue>10</issue>: <fpage>5154</fpage>. <pub-id pub-id-type="doi">10.3390/ijms22105154</pub-id>.<pub-id pub-id-type="pmid">34068052</pub-id>
+<pub-id pub-id-type="pmcid">PMC8152502</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0028"><mixed-citation publication-type="journal" id="mgg370036-cit-0028">
+<string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Polineni</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Diagnosis of Primary Ciliary Dyskinesia. An Official American Thoracic Society Clinical Practice Guideline</article-title>.” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>197</volume>, no. <issue>12</issue>: <fpage>e24</fpage>–<lpage>e39</lpage>. <pub-id pub-id-type="doi">10.1164/rccm.201805-0819ST</pub-id>.<pub-id pub-id-type="pmid">29905515</pub-id>
+<pub-id pub-id-type="pmcid">PMC6006411</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0029"><mixed-citation publication-type="journal" id="mgg370036-cit-0029">
+<string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Dell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Gaston</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Nasal Nitric Oxide Measurement in Primary Ciliary Dyskinesia. A Technical Paper on Standardized Testing Protocols</article-title>.” <source>Annals of the American Thoracic Society</source>
+<volume>17</volume>, no. <issue>2</issue>: <fpage>e1</fpage>–<lpage>e12</lpage>. <pub-id pub-id-type="doi">10.1513/AnnalsATS.201904-347OT</pub-id>.<pub-id pub-id-type="pmid">31770003</pub-id>
+<pub-id pub-id-type="pmcid">PMC6993796</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0030"><mixed-citation publication-type="journal" id="mgg370036-cit-0030">
+<string-name name-style="western">
+<surname>Wai</surname>, <given-names>H. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lord</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lyon</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Blood RNA Analysis Can Increase Clinical Diagnostic Rate and Resolve Variants of Uncertain Significance</article-title>.” <source>Genetics in Medicine</source>
+<volume>22</volume>, no. <issue>6</issue>: <fpage>1005</fpage>–<lpage>1014</lpage>. <pub-id pub-id-type="doi">10.1038/s41436-020-0766-9</pub-id>.<pub-id pub-id-type="pmid">32123317</pub-id>
+<pub-id pub-id-type="pmcid">PMC7272326</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0031"><mixed-citation publication-type="journal" id="mgg370036-cit-0031">
+<string-name name-style="western">
+<surname>Wallmeier</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Nielsen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. E.</given-names>
+<surname>Kuehni</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Motile Ciliopathies</article-title>.” <source>Nature Reviews. Disease Primers</source>
+<volume>6</volume>, no. <issue>1</issue>: <fpage>77</fpage>. <pub-id pub-id-type="doi">10.1038/s41572-020-0209-6</pub-id>.<pub-id pub-id-type="pmid">32943623</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0032"><mixed-citation publication-type="journal" id="mgg370036-cit-0032">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Li</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hakonarson</surname>
+</string-name>. <year>2010</year>. “<article-title>ANNOVAR: Functional Annotation of Genetic Variants From High‐Throughput Sequencing Data</article-title>.” <source>Nucleic Acids Research</source>
+<volume>38</volume>, no. <issue>16</issue>: <elocation-id>e164</elocation-id>. <pub-id pub-id-type="doi">10.1093/nar/gkq603</pub-id>.<pub-id pub-id-type="pmid">20601685</pub-id>
+<pub-id pub-id-type="pmcid">PMC2938201</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0033"><mixed-citation publication-type="journal" id="mgg370036-cit-0033">
+<string-name name-style="western">
+<surname>Wojcik</surname>, <given-names>M. H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Reuter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Marwaha</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Beyond the Exome: What's Next in Diagnostic Testing for Mendelian Conditions</article-title>.” <source>American Journal of Human Genetics</source>
+<volume>110</volume>, no. <issue>8</issue>: <fpage>1229</fpage>–<lpage>1248</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajhg.2023.06.009</pub-id>.<pub-id pub-id-type="pmid">37541186</pub-id>
+<pub-id pub-id-type="pmcid">PMC10432150</pub-id></mixed-citation></ref><ref id="mgg370036-bib-0034"><mixed-citation publication-type="journal" id="mgg370036-cit-0034">
+<string-name name-style="western">
+<surname>Yépez</surname>, <given-names>V. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gusic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Kopajtich</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Clinical Implementation of RNA Sequencing for Mendelian Disease Diagnostics</article-title>.” <source>Genome Medicine</source>
+<volume>14</volume>, no. <issue>1</issue>: <fpage>38</fpage>. <pub-id pub-id-type="doi">10.1186/s13073-022-01019-9</pub-id>.<pub-id pub-id-type="pmid">35379322</pub-id>
+<pub-id pub-id-type="pmcid">PMC8981716</pub-id></mixed-citation></ref></ref-list></back></article>

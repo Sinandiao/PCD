@@ -1,0 +1,537 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul71866" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13634309</article-id><article-id pub-id-type="pmcid-ver">PMC13634309.1</article-id><article-id pub-id-type="pmcaid">13634309</article-id><article-id pub-id-type="pmcaiid">13634309</article-id><article-id pub-id-type="pmid">42829883</article-id><article-id pub-id-type="doi">10.1002/ppul.71866</article-id><article-id pub-id-type="publisher-id">PPUL71866</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Variants in <italic toggle="yes">CEP135</italic> Cause Congenital Microcephaly and Primary Ciliary Dyskinesia</article-title></title-group><contrib-group><contrib id="ppul71866-cr-0001" contrib-type="author"><name name-style="western"><surname>Bergman‐Sieger</surname><given-names initials="A">Abigail</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0008-1086-9478</contrib-id><xref rid="ppul71866-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71866-cr-0002" contrib-type="author"><name name-style="western"><surname>Turcot</surname><given-names initials="MA">Marc‐André</given-names></name><xref rid="ppul71866-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul71866-cr-0003" contrib-type="author"><name name-style="western"><surname>Ostrowski</surname><given-names initials="LE">Lawrence E.</given-names></name><xref rid="ppul71866-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="ppul71866-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="ppul71866-cr-0004" contrib-type="author"><name name-style="western"><surname>Sears</surname><given-names initials="PR">Patrick R.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8656-957X</contrib-id><xref rid="ppul71866-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="ppul71866-cr-0005" contrib-type="author"><name name-style="western"><surname>Zariwala</surname><given-names initials="MA">Maimoona A.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1619-1393</contrib-id><xref rid="ppul71866-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="ppul71866-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="ppul71866-cr-0006" contrib-type="author"><name name-style="western"><surname>Bechkir</surname><given-names initials="F">Fateh</given-names></name><xref rid="ppul71866-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="ppul71866-cr-0007" contrib-type="author"><name name-style="western"><surname>Young</surname><given-names initials="LR">Lisa R.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3297-8532</contrib-id><xref rid="ppul71866-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul71866-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="ppul71866-cr-0008" contrib-type="author" corresp="yes"><name name-style="western"><surname>Shapiro</surname><given-names initials="AJ">Adam J.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6066-6750</contrib-id><xref rid="ppul71866-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><address><email>Adam.shapiro@muhc.mcgill.ca</email></address></contrib><contrib id="ppul71866-cr-0009" contrib-type="author"><name name-style="western"><surname>Parenti</surname><given-names initials="MB">Maureen B.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3140-6057</contrib-id><xref rid="ppul71866-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul71866-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib></contrib-group><aff id="ppul71866-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Division of Pulmonary and Sleep Medicine</named-content>
+<institution>Children's Hospital of Philadelphia</institution>
+<city>Philadelphia</city>
+<named-content content-type="country-part">Pennsylvania</named-content>
+<country country="US">USA</country>
+</aff><aff id="ppul71866-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Sainte Justine Hospital</institution>
+<city>Montreal</city>
+<named-content content-type="country-part">Quebec</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="ppul71866-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>University of North Carolina at Chapel Hill</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><aff id="ppul71866-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Marsico Lung Institute/Cystic Fibrosis Research and Treatment Center</named-content>
+<institution>University of North Carolina at Chapel Hill</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><aff id="ppul71866-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<institution>Research Institute of the McGill University Health Centre</institution>
+<city>Montreal</city>
+<named-content content-type="country-part">Quebec</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="ppul71866-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<institution>Perelman School of Medicine at the University of Pennsylvania</institution>
+<city>Philadelphia</city>
+<named-content content-type="country-part">Pennsylvania</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Adam J. Shapiro (<email>Adam.shapiro@muhc.mcgill.ca</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>04</day><month>10</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>10</month><year>2026</year></pub-date><volume>61</volume><issue seq="20">10</issue><issue-id pub-id-type="pmc-issue-id">522752</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v61.10</issue-id><elocation-id>e71866</elocation-id><history><date date-type="rev-recd"><day>24</day><month>9</month><year>2026</year></date><date date-type="received"><day>28</day><month>4</month><year>2026</year></date><date date-type="accepted"><day>29</day><month>9</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>04</day><month>10</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>05</day><month>10</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-19 14:18:45.927"><day>19</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-61-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-61-0.pdf"/><abstract><title>ABSTRACT</title><sec id="ppul71866-sec-0010"><title>Introduction</title><p>Primary ciliary dyskinesia (PCD), a disorder of motile ciliary dysfunction causing chronic respiratory infections, may also rarely present with aspects of non‐motile ciliary dysfunction, including retinitis, central nervous system malformations, skeletal dysplasia, and sensorineural hearing loss. However, congenital microcephaly has not been previously associated with PCD.</p></sec><sec id="ppul71866-sec-0020"><title>Methods</title><p>We identified three children with congenital microcephaly and chronic respiratory disease consistent with PCD. Comprehensive PCD diagnostic testing and whole exome sequencing were performed. Characterization of nasal epithelial cells after expansion and regrowth included reverse transcription polymerase chain reaction, high speed videomicroscopy, and transcript analysis of novel genetic variants.</p></sec><sec id="ppul71866-sec-0030"><title>Results</title><p>Three pediatric cases from two families had primary microcephaly from autosomal recessive variants in <italic toggle="yes">CEP135</italic>. All cases displayed chronic suppurative respiratory symptoms, recurrent otitis media, and bronchiectasis with low nasal nitric oxide. One case had pathogenic, compound heterozygous, loss of function variants, while the other two cases had homozygous variants of uncertain significance. Transcript analyses of <italic toggle="yes">CEP135</italic> variants of uncertain significance supported a splicing defect as disease‐causing. Regrown nasal epithelial cells demonstrated overall normal ciliary ultrastructure with decreased numbers of full‐length axonemes. Ciliary beat pattern was grossly abnormal, and distal axoneme swelling with bulbous‐tip structures were identified pre‐ and post‐cellular regrowth.</p></sec><sec id="ppul71866-sec-0040"><title>Conclusion</title><p>These cases establish variants in <italic toggle="yes">CEP135</italic> as a novel cause of PCD with microcephaly. The TEM findings of bulbous ciliary tips may be a reliable marker of overlapping ciliopathies in patients with aspects of motile and non‐motile ciliary dysfunction.</p></sec></abstract><kwd-group><kwd id="ppul71866-kwd-0001">bronchiectasis</kwd><kwd id="ppul71866-kwd-0002">ciliopathy</kwd><kwd id="ppul71866-kwd-0003">microcephaly</kwd><kwd id="ppul71866-kwd-0004">primary ciliary dyskinesia</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>National Institutes of Health</institution><institution-id institution-id-type="doi">10.13039/100000002</institution-id></institution-wrap>
+</funding-source><award-id>U54HL096458</award-id><award-id>R01HL117836</award-id><award-id>U2CTR002818</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Cystic Fibrosis Foundation</institution><institution-id institution-id-type="doi">10.13039/100000897</institution-id></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="4"/><table-count count="0"/><page-count count="9"/><word-count count="5462"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>October 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.8 mode:remove_FC converted:04.10.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ppul71866-cit-0036">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bergman‐Sieger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.‐A.</given-names>
+<surname>Turcot</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Ostrowski</surname>
+</string-name>, et al., “<article-title>Variants in <italic toggle="yes">CEP135</italic> Cause Congenital Microcephaly and Primary Ciliary Dyskinesia</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>68</volume> (<year>2026</year>): <elocation-id>e71866</elocation-id>. <pub-id pub-id-type="doi">10.1002/ppul.71866</pub-id>.<pub-id pub-id-type="pmcid">PMC13634309</pub-id><pub-id pub-id-type="pmid">42829883</pub-id></mixed-citation>
+</p><fn-group><fn id="ppul71866-note-0001"><p>Adam J. Shapiro and Maureen B. Parenti are co‐senior authors.</p></fn></fn-group></notes></front><body><def-list list-content="abbreviations"><title>Abbreviations</title><def-item><term>CT</term><def><p>computed tomography</p></def></def-item><def-item><term>nNO</term><def><p>nasal nitric oxide</p></def></def-item><def-item><term>PCD</term><def><p>Primary Ciliary Dyskinesia</p></def></def-item><def-item><term>RT‐PCR</term><def><p>(reverse transcription polymerase chain reaction)</p></def></def-item><def-item><term>TEM</term><def><p>transmission electron microscopy</p></def></def-item></def-list><sec id="ppul71866-sec-0050"><label>1</label><title>Introduction</title><p>Cilia are microtubule‐based organelles extending from the surface of most eukaryotic cells. Motile cilia typically exhibit a 9 + 2 microtubule arrangement and generate directional fluid flow, whereas non‐motile, primary cilia usually have a 9 + 0 microtubule configuration and serve sensory and signaling roles. Motile cilia are present in the respiratory epithelium, the central nervous system, the developing embryo, and the reproductive tract, where they enable mucociliary clearance, cerebrospinal fluid circulation, normal embryonic laterality, and propulsion of gametes [<xref rid="ppul71866-bib-0001" ref-type="bibr">1</xref>]. Non‐motile cilia play critical roles in developmental signaling pathways and may cause malformations in the brain, retina, kidney, liver, and skeleton [<xref rid="ppul71866-bib-0002" ref-type="bibr">2</xref>].</p><p>Primary ciliary dyskinesia (PCD, OMIM #244000) is a rare, genetically heterogeneous disorder of motile cilia leading to impaired mucociliary clearance and chronic oto‐sino‐pulmonary disease with progressive bronchiectasis. Diagnostic confirmation requires either a disease‐causing ciliary ultrastructural defect identified on transmission electron microscopy (TEM) or pathogenic variants in 1 of 60 PCD‐associated genes [<xref rid="ppul71866-bib-0003" ref-type="bibr">3</xref>, <xref rid="ppul71866-bib-0004" ref-type="bibr">4</xref>]. Ancillary PCD screening and diagnostic tests include nasal nitric oxide (nNO) measurement, high‐speed videomicroscopy analysis of ciliary beat pattern, and ciliary protein immunofluorescence.</p><p>
+<italic toggle="yes">CEP135</italic> is a gene encoding a scaffold protein essential for centriole duplication and basal body anchoring in both motile and non‐motile cilia [<xref rid="ppul71866-bib-0005" ref-type="bibr">5</xref>]. Pathogenic variants in <italic toggle="yes">CEP135</italic> are a well‐established cause of autosomal recessive primary microcephaly but are not associated with a motile ciliopathy [<xref rid="ppul71866-bib-0006" ref-type="bibr">6</xref>]. We report novel cases with <italic toggle="yes">CEP135</italic> variants that exhibit aspects of an overlapping motile and non‐motile ciliopathy with PCD and microcephaly. We further characterize the epithelial cellular properties and changes in these cases and expand upon an emerging TEM phenotype, which may be representative of overlapping, non‐motile ciliopathies with PCD.</p></sec><sec sec-type="methods" id="ppul71866-sec-0060"><label>2</label><title>Methods</title><p>All participants consented to approved protocols at Children's Hospital of Philadelphia (CHOP, IRB #014568) or the McGill University Health Centre (MUHC, IRB #2023‐9523). For Case 1 at CHOP (CH‐1), trio exome sequencing (ES) was performed at GeneDx, and TEM was analyzed at Mayo Clinic Laboratories. For MUHC cases (MC‐1, MC‐2), ES was performed by Blueprint Genetics, which consists of analysis of all protein coding genes coupled with their development disorder panel, while TEM analysis was done in‐house. Nasal nitric oxide (nNO) was measured by chemiluminescence technology using CLD88 devices from Eco Physics (Duernten, Switzerland) and per PCD Foundation protocol [<xref rid="ppul71866-bib-0007" ref-type="bibr">7</xref>].</p><p>For Cases MC‐1 and MC‐2, nasal epithelial cells were expanded as conditionally reprogrammed cells (CRC) by the Marsico Lung Institute Tissue Procurement and Cell Culture Core at the University of North Carolina (UNC). Expanded cells were cultured at the air/liquid interface on collagen coated MilliCell inserts in Pneumacult media until differentiated, as previously described [<xref rid="ppul71866-bib-0008" ref-type="bibr">8</xref>]. Differentiated nasal epithelial cells were analyzed for ciliary beat frequency (CBF) and waveform by high speed videomicroscopy. For all video recordings, a Nikon Eclipse inverted microscope was used with an OkoLab microscope incubator set to 37°C, 5% CO<sub>2</sub>, and humidified air. Videos were captured using SAVA software (Ammons Engineering, Clio, MI). For CBF, two MC‐1 and two MC‐2 cultures were measured. Each culture was first given a 5‐min Phosphate‐Buffered Saline (PBS) wash. Then 15 µL of PBS was added to the surface and the cultures were transferred to the microscope stage incubator. The cultures were allowed to equilibrate for 5 min. Then videos were taken at places where cilia could be seen beating with a measurable frequency. A 20× phase objective was used, and for each video, 512 frames were captured at 120 frame/second. Post‐capture, videos were manually searched for areas that showed a high‐quality frequency.</p><p>For waveform analysis, one MC‐1 and one MC‐2 culture were used. For each culture, the membrane was first detached from the insert. Cells were then scraped off using a glass coverslip and transferred to a flow chamber. The chamber was placed on the microscope stage and allowed to equilibrate for 5 min. Cells were observed using a 60× oil objective (DIC, NA 1.4) with 2× post‐objective optical magnification. For each video, 512 frames were captured at 300 frames/second. Videos were captured of cilia in profile and in top‐down views.</p><p>To evaluate the effect of intron 8 splice region VUS (c.1044+3A&gt;G), cultured human nasal epithelial cells (HNECs) were generated from the probands MC‐1 and MC‐2 using a previously described protocol [<xref rid="ppul71866-bib-0008" ref-type="bibr">8</xref>]. Reverse transcription polymerase chain reaction (RT‐PCR) for <italic toggle="yes">CEP135</italic> exons 6–9 was performed on RNA from HNECs isolated using a RNeasy Kit (Qiagen, Germantown, MD, USA) as per manufacturer's instructions. First strand cDNA was synthesized using SuperScript II Reverse Transcriptase kit (Thermo Fisher Scientific). Gene‐specific primers 5′‐GGCTGATAACAGGATTCAAGAAC‐3′ (sense) and 5′‐GGCATAAGTTCAATTCCAGCTGAAG‐3′ (antisense) were used for amplification to generate 542‐bp product for wild type (reference sequence) and Sanger sequencing. PCR was carried out using 2 µL cDNA, 400 pmol each primer, 1X PCR buffer I, containing 1.5 mM MgCl<sub>2</sub> (Applied Biosystem), 0.2 mM total dNTP (Promega), and 0.05 units of AmpliTaq polymerase (Sigma‐Aldrich) in 20 µL total volume. Reactions were cycle sequenced (ABI 2720 Thermal Cycler, Applied Biosystem) for initial denaturation at 94°C for 5 min, followed by 35 cycles of denaturation at 94°C for 30 s, annealing at 60°C for 45 s, and extension at 72°C for 45 s, followed by a final extension at 72°C for 10 min. Amplified fragments were visualized by 2% agarose gel electrophoresis, and treated with ExoSAP‐IT (Applied Biosystem) prior to carrying out Sanger sequencing. To confirm the findings, RT‐PCR was repeated using an additional primer set (sequences not shown).</p></sec><sec sec-type="results" id="ppul71866-sec-0070"><label>3</label><title>Results</title><sec id="ppul71866-sec-0080"><label>3.1</label><title>Case One (CH‐1)</title><p>A 33‐month‐old white male with congenital microcephaly and growth delay presented for recurrent respiratory tract infections and chronic cough. He was born full‐term without neonatal respiratory distress. At 7 weeks of age, he developed chronic rhinorrhea and wet cough, requiring hospitalization for pneumonia. By 15 months, he had multiple hospitalizations for respiratory infections. Chest imaging revealed normal organ placement but repeatedly demonstrated persistent areas of opacification. He also experienced recurrent otitis media requiring tympanostomy tube placement by 6 months of age.</p><p>Growth history revealed both congenital and postnatal microcephaly with growth restriction. At birth, head circumference was 29.7 cm (0.01 percentile), while weight and length were at the 25th percentile. At 36 months of age, head circumference was 43 cm (0.01 percentile; equivalent to the 50th percentile for a 6‐month‐old) and weight and length decreased to the 3rd and 1st percentiles, respectively. Chest computed tomography (CT) demonstrated right middle lobe and lingula collapse, mucus plugging, and cylindrical bronchiectasis (Figure <xref rid="ppul71866-fig-0001" ref-type="fig">1</xref>). Flexible bronchoscopy showed purulent secretions, and cultures grew <italic toggle="yes">Pseudomonas aeruginosa</italic>, <italic toggle="yes">Streptococcus pneumoniae</italic>, <italic toggle="yes">Moraxella catarrhalis</italic>, and <italic toggle="yes">Haemophilus influenzae</italic>. Additional studies, including a videofluoroscopic swallow study, echocardiogram, sweat chloride testing, and a thorough immunologic evaluation, were all normal. At 5 and 6 years of age, nNO values, measured by exhalation against resistance, were low at 13 and 69 nL/min. TEM of airway epithelial cells showed intermittent central microtubule defects and some basal body misplacement with basal foot misalignment, but was overall non‐diagnostic (Figure <xref rid="ppul71866-fig-0002" ref-type="fig">2</xref>).</p><fig position="float" fig-type="Figure" id="ppul71866-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Radiology imaging in CEP135‐affected cases. (A, B) Coronal and axial computed tomography (CT) in case CH‐1 showing right middle lobe and lingula collapse with cylindrical bronchiectasis at 4 years of age (white arrowheads). (C, D) Coronal and axial CT images in case MC‐1 showing lobar atelectasis with bronchiectasis in right middle lobe at 13 years of age. (E, F) Coronal and axial CT images in case MC‐2 showing severe, saccular bronchiectasis affecting all lobes at 12 years of age. (G, H) Axial and sagittal magnetic resonance imaging of the brain in case MC‐2 showing foci of gray matter heterotopia in the lateral ventricles (white arrow) and microcephaly with underdeveloped frontal lobes and a simplified gyral pattern.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PPUL-61-0-g002.webp"/></fig><fig position="float" fig-type="Figure" id="ppul71866-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Transmission ciliary electron microscopy (TEM) images from CEP‐135 affected cases. (A–D) TEM images from CH‐1, showing basal body misalignment and misplacement within the cell cytoplasm (A); Non‐diagnostic ultrastructural changes with 8 outer microtubule doublets plus a central single microtubule (8 + 1) (B), 9 outer microtubule doublets with 2 central pair (9 + 4) (C), and 8 outer microtubule doublets and a single central pair (8 + 2) (D). Dynein arms appear normal. (E, F) TEM images from MC‐1 showing decreased ciliary numbers but normally aligned basal bodies at the apical cell surface (E), and normal, 9 + 2 ciliary ultrastructure on axonemal cross‐sections (F). (G) TEM image from MC‐2 showing normal, 9 + 2 ciliary ultrastructure on axonemal cross‐sections.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PPUL-61-0-g004.webp"/></fig><p>Trio exome sequencing with both parents did not detect variants in established PCD‐causing genes but did reveal biallelic, pathogenic, loss of function variants in <italic toggle="yes">CEP135</italic>, previously reported in ClinVar (variation ID #982087, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_025009.5">NM_025009.5</ext-link>, c.2722C&gt;T, (p.Arg908*) and #977828, c.3211A&gt;T, (p.Lys1071*)). These are consistent with primary autosomal recessive microcephaly Type 8 (OMIM #611423) associated with severe microcephaly, short stature, and intellectual disability (though this patient did not exhibit developmental or cognitive delays).</p></sec><sec id="ppul71866-sec-0090"><label>3.2</label><title>Cases 2 (MC‐1) and 3 (MC‐2)</title><p>Two brothers, ages 13 (MC‐1) and 11 (MC‐2) years, presented for chronic cough. They were refugees from Afghanistan, and family history revealed parental consanguinity (second cousins). Respiratory symptoms in both included daily wet cough since birth, recurrent pneumonias, year‐round nasal congestion since birth, and chronic otitis media. Neither had neonatal respiratory distress nor organ laterality defects. Both had microcephaly, short stature (<italic toggle="yes">Z</italic>‐score for height MC‐1, −1.72; MC‐2, −1.51), and severe cognitive dysfunction. Magnetic resonance imaging of their brains showed foci of gray matter heterotopia in the lateral ventricles, microcephaly with underdeveloped frontal lobes and a simplified gyral pattern, and dysmorphic/shortened corpus callosum (Figure <xref rid="ppul71866-fig-0001" ref-type="fig">1</xref>).</p><p>Computed tomography chest scans revealed atelectasis with bronchiectasis in the right middle lobe and lingula in MC‐1, and saccular bronchiectasis affecting all lobes in MC‐2 (Figure <xref rid="ppul71866-fig-0001" ref-type="fig">1</xref>). Videofluoroscopic swallowing studies were negative for aspiration. Both had normal immune function and negative cystic fibrosis transmembrane conductance regulator (CFTR) sequencing. Expectorated sputum cultures grew <italic toggle="yes">Haemophilus influenzae</italic> in both, with mucoid <italic toggle="yes">Pseudomonas aeruginosa</italic> in MC‐2. They were unable to complete pulmonary function testing due to developmental delay. Nasal nitric oxide, measured by tidal breathing [<xref rid="ppul71866-bib-0009" ref-type="bibr">9</xref>], was repeatedly low in both siblings (MC‐1, 41, 27, 28 nL/min; MC‐2, 26, 41 nL/min).</p><p>Analysis of nasal cells by TEM showed normal 9 + 2 ciliary ultrastructure. However, the overall number of full‐length ciliary axonemes appeared decreased per epithelial cell, with normal basal body alignment (Figure <xref rid="ppul71866-fig-0002" ref-type="fig">2</xref>). Bulbous ciliary tips with eccentric microtubules were seen in limited images from MC‐2 (Figure <xref rid="ppul71866-fig-0003" ref-type="fig">3</xref>). Nasal epithelial cells from MC‐1 and MC‐2 were successfully expanded and differentiated in air/liquid interface culture. Histological sections revealed a multi‐layered epithelium with a non‐uniform ciliary surface (Figure <xref rid="ppul71866-fig-0003" ref-type="fig">3</xref>). While some cells appeared to have patches of cilia of uniform length, other cells appeared to have few cilia, and many cilia had swollen bulb‐like structures at their tips. Examination of intact nasal epithelial cell cultures by high‐speed videomicroscopy did not reveal consistent ciliary beating, with standard procedures unable to report any consistent CBF. High‐speed videomicroscopy of isolated cell clumps from MC‐1 and MC‐2 nasal epithelial cells culture showed an uncoordinated and irregular beat pattern. Most waveforms appeared quite abnormal and desynchronized from adjacent cilia (Figure <xref rid="ppul71866-suppl-0001" ref-type="supplementary-material">S1</xref>). In addition, bulbous ciliary tips could be seen on many cilia (Videos <xref rid="ppul71866-suppl-0002" ref-type="supplementary-material">[Link]</xref>, <xref rid="ppul71866-suppl-0003" ref-type="supplementary-material">[Link]</xref>, <xref rid="ppul71866-suppl-0004" ref-type="supplementary-material">[Link]</xref>, <xref rid="ppul71866-suppl-0005" ref-type="supplementary-material">[Link]</xref>, <xref rid="ppul71866-suppl-0006" ref-type="supplementary-material">[Link]</xref>).</p><fig position="float" fig-type="Figure" id="ppul71866-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Transmission ciliary electron microscopy (TEM) and light microscopy images from case MC‐2. (A, B) TEM images showing swollen, bulbous ciliary tips with eccentric microtubule structure. (C) Light microscopy (60X magnification) of hematoxylin and eosin‐stained epithelial cells after air/liquid interface culture of nasal epithelial cells from MC‐2, showing numerous cilia with swollen tips (arrows) while some cells appear to have reduced cilia numbers.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="PPUL-61-0-g003.webp"/></fig><p>Exome sequencing of both brothers revealed an apparent homozygous variant of uncertain significance (VUS) in <italic toggle="yes">CEP135</italic> (NM_005029.5; c.1044+3 A&gt;G, p.(splice)), but parental specimens were not available (Figure <xref rid="ppul71866-fig-0004" ref-type="fig">4</xref>). No other disease associated pathogenic variants in either PCD‐related, or other phenotype‐relevant genes, were found. The brothers also carried a hemizygous variant in <italic toggle="yes">DLG3</italic> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_021120.4">NM_021120.4</ext-link>; c.1748G&gt;A, p.(Arg583Lys), which is implicated in an X‐linked form of intellectual disability (OMIM# 300189). This variant is intriguing as it is rare in large population database (gnomAD) and has a CADD score of 25.5, but without functional studies, it is currently considered a VUS (Clinvar variation ID #4083349).</p><fig position="float" fig-type="Figure" id="ppul71866-fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Transcript analysis for <italic toggle="yes">CEP135</italic> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_005025.5">NM_005025.5</ext-link>) variant c.1044+3A&gt;G in Intron 8: (A) Exome sequencing by Blueprint Genetics (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://blueprintgentics.com" ext-link-type="uri">https://blueprintgentics.com</ext-link>/) identified an apparent homozygous variant c.1044+3A&gt;G in affected sibs. (B) Transcript analysis of <italic toggle="yes">CEP135 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_005025.5">NM_005025.5</ext-link>)</italic> showing effect of c.1044+3A&gt;G variant by qualitative RT‐PCR followed by agarose gel electrophoresis. Control samples revealed a single 524‐bp fragment corresponding to the wild type (reference) transcript. In the affected siblings, a major longer fragment of 579‐bp and two minor products of 179‐bp and 524‐bp were observed. Following primers were used for CEP135 RT‐PCR and sequencing: 5′‐GGCTGATAACAGGATTCAAGAAC3′ (Exon 5/6 Sense) and 5′‐GGCATAAGTTCAATTCCAGCTGAAG3′ (Exon 9/10 Antisense). (C, D) Representative electropherograms showing the transcripts corresponding to exons 7 and 8, and exons 8 and 9 junctions in control. (E) Representative electropherograms showing the two minor products, one corresponding to an aberrant transcript of 179‐bp due to an in‐frame deletion of exons 7 and 8 (r.700_1044del), p.(Ile234_Lys348del) and other a wildtype transcript due to leaky splicing in affected siblings (MC‐1 and MC‐2). (D–F) Representative electropherograms showing the location of the pathogenic variant (r.1044+3A&gt;G) in a major longer transcript, with the inclusion of 55‐bp pseudo‐exon (r.1044+1_1044+55ins). This is predicted to lead to the frameshift [p.(Lys349Valfs*9)], likely affecting protein function. Base sequences, amino acid sequences and codon numbers are indicated. Location of the pathogenic variant in the major longer transcript is shown by a red diamond and variant and the pseudo‐exon are shown with gray highlights. Exon/exon junctions are indicated by red vertical broken line. [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="PPUL-61-0-g001.webp"/></fig><p>The VUS c.1044+3A&gt;G in <italic toggle="yes">CEP135</italic> is not listed in Clinvar, but present in the dbSNP database (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/snp" ext-link-type="uri">https://www.ncbi.nlm.nih.gov/snp</ext-link>/) as rs752733205 [<xref rid="ppul71866-bib-0010" ref-type="bibr">10</xref>], and present at a very low allele frequency (0.000495%) in a population cohort (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://gnomad.broadinstitute.org/" ext-link-type="uri">https://gnomad.broadinstitute.org/</ext-link>) [<xref rid="ppul71866-bib-0011" ref-type="bibr">11</xref>]. To evaluate the functional consequences of this VUS, qualitative transcript analysis was performed (Figure <xref rid="ppul71866-fig-0004" ref-type="fig">4</xref>). Cultured nasal cells from both patients underwent reverse transcription polymerase chain reaction (RT‐PCR) analysis and were compared to cells from a healthy control. Primers encompassing exons 6–9 revealed a single major fragment of expected size (524‐bp) in RNA prepared from normal airway epithelia (control). In contrast, RNA from the affected siblings homozygous for c.1044+3A&gt;G produced a longer major transcript and two minor transcripts. The longer transcript (579‐bp) revealed a frameshift insertion of 55‐bp pseudo‐exon (r.1044+1_1044+55ins) which is predicted to lead to premature translation termination signal [p.(Lys349Valfs*9)] presumably affecting protein function. Additionally, the r.1044+3A&gt;G variant was visible in the longer transcript. One of the minor products represented aberrant transcript of 179‐bp due to an in‐frame deletion of exons 7 and 8 [(r.700_1044del), p. (Ile234_Lys348del)], while the other minor product was of expected size representing leaky splicing. The transcript analysis was validated with an independent primer set (data not shown). This provides evidence that c.1044+3A&gt;G is disease‐causing due to splicing disruption.</p></sec></sec><sec sec-type="discussion" id="ppul71866-sec-0100"><label>4</label><title>Discussion</title><p>We present the first cases of variants in <italic toggle="yes">CEP135</italic> resulting in an overlapping syndrome with aspects of a non‐motile ciliopathy and PCD. <italic toggle="yes">CEP135</italic> encodes a centrosome scaffold protein essential for centriole duplication and basal body anchoring in both motile and non‐motile cilia [<xref rid="ppul71866-bib-0005" ref-type="bibr">5</xref>]. Variants in <italic toggle="yes">CEP135</italic> cases are linked to autosomal recessive primary microcephaly with growth restriction and developmental delay [<xref rid="ppul71866-bib-0006" ref-type="bibr">6</xref>]. While <italic toggle="yes">CEP135</italic> has not been previously associated with respiratory ciliary dysfunction, disruption of centriole architecture impairs basal body docking and ciliary assembly, providing a mechanistic basis for the motile ciliopathy phenotype observed here. Male infertility via effects on sperm flagellar structure and dysmotility have also been reported with <italic toggle="yes">CEP135</italic> variants in mice and humans, supporting the likely involvement of <italic toggle="yes">CEP135</italic> in motile ciliary function [<xref rid="ppul71866-bib-0012" ref-type="bibr">12</xref>, <xref rid="ppul71866-bib-0013" ref-type="bibr">13</xref>].</p><p>The phenotypes we present are consistent with PCD and include the key clinical features of year‐round wet cough and rhinosinusitis from early infancy, plus common features of recurrent pneumonia, chronic otitis media, and bronchiectasis [<xref rid="ppul71866-bib-0014" ref-type="bibr">14</xref>]. In addition, cultures of nasal epithelial cells display abnormal cilia and a clearly defective waveform. However, our patients lack other key PCD symptoms of neonatal respiratory distress and organ laterality defects. While the pathophysiology underlying neonatal respiratory distress in PCD is unknown, it is well recognized that other PCD genotypes affecting the ciliary basal body (<italic toggle="yes">GAS2L2, CCNO</italic>) similarly lack organ laterality defects as these structures are not required for normal function of embryonic nodal cilia, which direct prenatal organ placement [<xref rid="ppul71866-bib-0015" ref-type="bibr">15</xref>, <xref rid="ppul71866-bib-0016" ref-type="bibr">16</xref>]. The motile ciliary phenotype that we report here may not have been previously recognized in patients with <italic toggle="yes">CEP135</italic> variants, as caregivers may mistakenly attribute chronic respiratory symptoms to more common mechanisms, including pulmonary aspiration or poor cough clearance, which are often seen in neurologically delayed patients.</p><p>PCD is difficult to diagnose, as no single test detects all forms of this disease. Diagnostic confirmation requires either a class 1 ultrastructural defect on TEM analysis [<xref rid="ppul71866-bib-0017" ref-type="bibr">17</xref>] or biallelic, disease‐causing variants in a gene associated with autosomal recessive PCD (or a single variant in the few X‐linked or autosomal dominant forms of PCD). Ancillary PCD tests with nNO measurement, high speed videomicroscopy analysis, or ciliary protein immunofluorescence, are difficult to access outside of expert centers. Repeatedly low nNO levels strongly suggest PCD, yet 10% of known PCD cases have normal nNO values [<xref rid="ppul71866-bib-0018" ref-type="bibr">18</xref>]. As in some of our cases, TEM analysis often shows non‐specific changes which can be misleading. However, several rare PCD genotypes show TEM findings of bulbous ciliary tips with eccentric microtubules and decreased full‐length axoneme number per epithelial cell. Each of these past, bulbous ciliary defect cases report an overlapping phenotype of PCD with aspects of a non‐motile ciliopathy, including variants in <italic toggle="yes">TUBB4B</italic> causing PCD with sensorineural hearing loss, Leber congenital amaurosis, skeletal and renal malformations [<xref rid="ppul71866-bib-0019" ref-type="bibr">19</xref>], and variants in <italic toggle="yes">KIAA0586</italic>/<italic toggle="yes">TALPID</italic> causing Joubert Syndrome [<xref rid="ppul71866-bib-0020" ref-type="bibr">20</xref>]. Thus, in suspected cases of PCD accompanied by aspects of a non‐motile ciliopathy phenotype, these characteristic bulbous tips on TEM may strongly support a PCD diagnosis. Notably, detection of these bulbous ciliary changes may not be achieved on the customary mid‐axonemal cuts required to assess the 9 + 2 ciliary ultrastructure on TEM. Instead, detection of these bulbous changes may require imaging of strips of ciliated epithelium at lower power magnification, assessing the distal axoneme tips. Moreover, our TEM images showed scattered and limited bulbous changes, which were much less apparent compared to their presence on regrown cells. This difference may stem from sample processing and/or selection bias which occurs with TEM fixation and analysis without regrowth.</p><p>An increasing number of ciliopathies have syndromic manifestations accompanied by the chronic respiratory symptoms of PCD. These include retinitis pigmentosa associated with <italic toggle="yes">RPGR</italic> variants [<xref rid="ppul71866-bib-0021" ref-type="bibr">21</xref>]; neurodevelopmental impairment and macrocephaly reported with <italic toggle="yes">OFD1</italic> variants [<xref rid="ppul71866-bib-0022" ref-type="bibr">22</xref>]; Joubert‐spectrum phenotypes associated with variants in <italic toggle="yes">KIAA0586 (TALPID3)</italic> or <italic toggle="yes">CBY1</italic> [<xref rid="ppul71866-bib-0020" ref-type="bibr">20</xref>, <xref rid="ppul71866-bib-0023" ref-type="bibr">23</xref>]; and skeletal ciliopathies such as Jeune/short‐rib thoracic dysplasia associated with <italic toggle="yes">IFT74</italic> or <italic toggle="yes">DYNC2H1</italic> variants [<xref rid="ppul71866-bib-0024" ref-type="bibr">24</xref>, <xref rid="ppul71866-bib-0025" ref-type="bibr">25</xref>]. Hydrocephalus and other neurological manifestations have also been described in PCD with variants in <italic toggle="yes">FOXJ1</italic>, <italic toggle="yes">TUBB4B</italic>, <italic toggle="yes">MCIDAS</italic>, or <italic toggle="yes">TP73</italic>, the latter also being associated with brain malformations including lissencephaly [<xref rid="ppul71866-bib-0019" ref-type="bibr">19</xref>, <xref rid="ppul71866-bib-0026" ref-type="bibr">26</xref>, <xref rid="ppul71866-bib-0027" ref-type="bibr">27</xref>, <xref rid="ppul71866-bib-0028" ref-type="bibr">28</xref>]. Recognition of PCD in individuals with microcephaly and cognitive dysfunction, as observed in our patients with <italic toggle="yes">CEP135</italic> variants, therefore expands the clinical spectrum of syndromic ciliopathies and supports multidisciplinary evaluation by respiratory, neurologic, developmental, ophthalmologic, and genetic specialists.</p><p>These cases also highlight the importance of broadening the genetic framework for investigating rare lung diseases. Next‐generation sequencing genetic panels analyzing variants in 40–50 known PCD genes are often first‐line investigations in suspected PCD, yet these do not detect cases involving genes that are not yet definitively linked to PCD. In our three cases, exome sequencing, prompted by syndromic features of microcephaly and growth impairment, enabled identification of <italic toggle="yes">CEP135</italic> variants, which are not analyzed on standard PCD genetic panels. In approximately 6% of PCD cases, non‐coding genetic variants can also be disease‐causing, and whole genome sequencing analysis increases diagnostic success in PCD [<xref rid="ppul71866-bib-0029" ref-type="bibr">29</xref>, <xref rid="ppul71866-bib-0030" ref-type="bibr">30</xref>]. The benefits of whole genome sequencing have also been repeatedly demonstrated in diagnosing non‐motile ciliopathies [<xref rid="ppul71866-bib-0031" ref-type="bibr">31</xref>, <xref rid="ppul71866-bib-0032" ref-type="bibr">32</xref>, <xref rid="ppul71866-bib-0033" ref-type="bibr">33</xref>]. These results underscore the need to pursue exome and genome analysis when suppurative respiratory disease or bronchiectasis coexist with extra‐pulmonary anomalies seen in non‐motile ciliopathies. As knowledge of the intricate protein interactions that drive motile cilia formation advances, additional genes essential to airway structure and function are also likely to be discovered through genomic analysis.</p></sec><sec sec-type="conclusions" id="ppul71866-sec-0110"><label>5</label><title>Conclusion</title><p>This case series expands the phenotypic spectrum of <italic toggle="yes">CEP135</italic> variants and establishes a previously unrecognized genetic cause of PCD. It underscores the importance of comprehensive genetic testing in children with unexplained bronchiectasis accompanied by syndromic features, including microcephaly or other findings common to non‐motile ciliopathies. A confirmed PCD diagnosis in individuals with <italic toggle="yes">CEP135</italic> variants supports timely specialist care, including regular airway clearance, prompt treatment of respiratory exacerbations, and consideration of prophylactic azithromycin [<xref rid="ppul71866-bib-0034" ref-type="bibr">34</xref>]. It may also guide surveillance for bronchiectasis which may facilitate access to emerging disease‐modifying treatments such as brensocatib [<xref rid="ppul71866-bib-0035" ref-type="bibr">35</xref>]. Distal cilia with bulbous malformations may be a reliable indicator of an overlapping ciliopathy with both motile and non‐motile ciliary dysfunction, but further research on this finding is required for validation.</p></sec><sec id="ppul71866-sec-0120"><title>Author Contributions</title><p>
+<bold>Abigail Bergman‐Sieger:</bold> conceptualization, methodology, investigation, writing – review and editing, writing – original draft, formal analysis, data curation. <bold>Marc‐André Turcot:</bold> investigation, writing – original draft, writing – review and editing, data curation. <bold>Lawrence E. Ostrowski:</bold> conceptualization, investigation, methodology, validation, formal analysis, data curation, resources, writing – review and editing. <bold>Patrick R. Sears:</bold> methodology, software, data curation, formal analysis, investigation, writing – review and editing, resources. <bold>Maimoona A. Zariwala:</bold> methodology, software, data curation, validation, investigation, formal analysis, visualization, writing – review and editing, resources. <bold>Fateh Bechkir:</bold> software, data curation, formal analysis, writing – review and editing, visualization, resources. <bold>Lisa R. Young:</bold> conceptualization, methodology, investigation, writing – original draft, writing – review and editing, supervision, data curation, project administration. <bold>Adam J. Shapiro:</bold> conceptualization, investigation, methodology, validation, data curation, supervision, writing – original draft, writing – review and editing. <bold>Maureen B. Parenti:</bold> conceptualization, investigation, writing – original draft, writing – review and editing, methodology, validation, data curation, supervision, resources, project administration.</p></sec><sec sec-type="COI-statement" id="ppul71866-sec-0140"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="ppul71866-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Supporting File 1
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-61-0-s006.png" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="ppul71866-suppl-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Supporting File 2
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-61-0-s001.mp4" mimetype="video" mime-subtype="mp4" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="ppul71866-suppl-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Supporting File 3
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-61-0-s002.mp4" mimetype="video" mime-subtype="mp4" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="ppul71866-suppl-0004" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Supporting File 4
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-61-0-s004.mp4" mimetype="video" mime-subtype="mp4" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="ppul71866-suppl-0005" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Supporting File 5
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-61-0-s005.mp4" mimetype="video" mime-subtype="mp4" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="ppul71866-suppl-0006" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Supporting File 6
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-61-0-s003.mp4" mimetype="video" mime-subtype="mp4" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="ppul71866-sec-0130"><title>Acknowledgments</title><p>We thank the research participants, Research coordinators, as well as investigators and coordinators of the Genetic Disorders of Mucociliary Clearance Consortium, part of the Rare Disease Clinical Research Network. Funding support for AJS, MAZ was provided by US NIH/ORDR/NACTS/NHLBI grant U54HL096458, R01HL117836. The Genetic Disorders of Mucociliary Clearance Consortium (U54HL096458) is part of the National Center for Advancing Translational Sciences (NCATS) Rare Diseases Clinical Research Network (RDCRN) and is supported by the RDCRN Data Management and Coordinating Center (DMCC) (U2CTR002818). RDCRN is an initiative of the Office of Rare Diseases Research (ORDR) funded through a collaboration between NCATS and NHLBI. Funding support for LEO, PRS provided by US NIH R01HL1178336. Funding support for ABS is supported by the Cystic Fibrosis Foundation through a Clinical Fellowship–Education and Training Grant. The funding organizations had no involvement in the conduct of the research or the decision to submit the manuscript.</p></ack><sec sec-type="data-availability" id="ppul71866-sec-0160"><title>Data Availability Statement</title><p>The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.</p><p>Males and females are designated by the squares and circles, respectively. Filled symbols show affected individuals. Proband designated with an arrow next to the filled symbol, homozygous (Hom), heterozygous (Het) and wild type (WT) are labeled.</p></sec><ref-list content-type="cited-references" id="ppul71866-bibl-0001"><title>References</title><ref id="ppul71866-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul71866-cit-0001">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Fliegauf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Benzing</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Omran</surname>
+</string-name>, “<article-title>When Cilia Go Bad: Cilia Defects and Ciliopathies</article-title>,” <source>Nature Reviews Molecular Cell Biology</source>
+<volume>8</volume>, no. <issue>11</issue> (<year>2007</year>): <fpage>880</fpage>–<lpage>893</lpage>, <pub-id pub-id-type="doi">10.1038/nrm2278</pub-id>.<pub-id pub-id-type="pmid">17955020</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul71866-cit-0002">
+<string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Reiter</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Leroux</surname>
+</string-name>, “<article-title>Genes and Molecular Pathways Underpinning Ciliopathies</article-title>,” <source>Nature Reviews Molecular Cell Biology</source>
+<volume>18</volume>, no. <issue>9</issue> (<year>2017</year>): <fpage>533</fpage>–<lpage>547</lpage>, <pub-id pub-id-type="doi">10.1038/nrm.2017.60</pub-id>.<pub-id pub-id-type="pmcid">PMC5851292</pub-id><pub-id pub-id-type="pmid">28698599</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul71866-cit-0003">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kinghorn</surname>
+</string-name>, et al., “<article-title>European Respiratory Society and American Thoracic Society Guidelines for the Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>66</volume>, no. <issue>6</issue> (<year>2025</year>): <elocation-id>2500745</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.00745-2025</pub-id>.<pub-id pub-id-type="pmcid">PMC13101888</pub-id><pub-id pub-id-type="pmid">41005984</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0004"><label>4</label><mixed-citation publication-type="book" id="ppul71866-cit-0004">
+<string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Zariwala</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Despotes</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, “<part-title>Primary Ciliary Dyskinesia</part-title>,” in <source>GeneReviews(®)</source>, eds. <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>M. P.</given-names>
+<surname>Adam</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bick</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>G. M.</given-names>
+<surname>Mirzaa</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Pagon</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Wallace</surname>
+</string-name>
+</person-group>, and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Amemiya</surname>
+</string-name>
+</person-group>. <publisher-name>University of Washington</publisher-name>, <year>1993</year>.<pub-id pub-id-type="pmid">20301301</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul71866-cit-0005">
+<string-name name-style="western">
+<given-names>Y. C.</given-names>
+<surname>Lin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. W.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. B.</given-names>
+<surname>Hsu</surname>
+</string-name>, et al., “<article-title>Human Microcephaly Protein CEP135 Binds to hSAS‐6 and CPAP, and Is Required for Centriole Assembly</article-title>,” <source>EMBO Journal</source>
+<volume>32</volume>, no. <issue>8</issue> (<year>2013</year>): <fpage>1141</fpage>–<lpage>1154</lpage>, <pub-id pub-id-type="doi">10.1038/emboj.2013.56</pub-id>.<pub-id pub-id-type="pmcid">PMC3630357</pub-id><pub-id pub-id-type="pmid">23511974</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul71866-cit-0006">
+<string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Hussain</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Baig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Neumann</surname>
+</string-name>, et al., “<article-title>A Truncating Mutation of CEP135 Causes Primary Microcephaly and Disturbed Centrosomal Function</article-title>,” <source>American Journal of Human Genetics</source>
+<volume>90</volume>, no. <issue>5</issue> (<year>2012</year>): <fpage>871</fpage>–<lpage>878</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajhg.2012.03.016</pub-id>.<pub-id pub-id-type="pmcid">PMC3376485</pub-id><pub-id pub-id-type="pmid">22521416</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul71866-cit-0007">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Dell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Gaston</surname>
+</string-name>, et al., “<article-title>Nasal Nitric Oxide Measurement in Primary Ciliary Dyskinesia. A Technical Paper on Standardized Testing Protocols</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>17</volume>, no. <issue>2</issue> (<year>2020</year>): <fpage>e1</fpage>–<lpage>e12</lpage>, <pub-id pub-id-type="doi">10.1513/AnnalsATS.201904-347OT</pub-id>.<pub-id pub-id-type="pmcid">PMC6993796</pub-id><pub-id pub-id-type="pmid">31770003</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul71866-cit-0008">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Smith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. M.</given-names>
+<surname>Bustamante‐Marin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Yin</surname>
+</string-name>, et al., “<article-title>The Role of SPAG1 in the Assembly of Axonemal Dyneins in Human Airway Epithelia</article-title>,” <source>Journal of Cell Science</source>
+<volume>135</volume>, no. <issue>6</issue> (<year>2022</year>): <elocation-id>jcs259512</elocation-id>, <pub-id pub-id-type="doi">10.1242/jcs.259512</pub-id>.<pub-id pub-id-type="pmcid">PMC8995097</pub-id><pub-id pub-id-type="pmid">35178554</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul71866-cit-0009">
+<string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. K.</given-names>
+<surname>Chawla</surname>
+</string-name>, et al., “<article-title>Tidal Breathing Nasal Nitric Oxide Measurement as a Test for Primary Ciliary Dyskinesia in Young Children</article-title>,” <source>European Respiratory Journal</source>
+<volume>67</volume> (<year>2026</year>): <elocation-id>2501540</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.01540-2025.</pub-id>.<pub-id pub-id-type="pmid">41611251</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul71866-cit-0010">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Phan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Wang</surname>
+</string-name>, et al., “<article-title>The Evolution of Dbsnp: 25 Years of Impact in Genomic Research</article-title>,” <source>Nucleic Acids Research</source>
+<volume>53</volume>, no. <issue>D1</issue> (<year>2025</year>): <fpage>D925</fpage>–<lpage>D931</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkae977</pub-id>.<pub-id pub-id-type="pmcid">PMC11701571</pub-id><pub-id pub-id-type="pmid">39530225</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul71866-cit-0011">
+<string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Karczewski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. C.</given-names>
+<surname>Francioli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tiao</surname>
+</string-name>, et al., “<article-title>The Mutational Constraint Spectrum Quantified from Variation in 141,456 Humans</article-title>,” <source>Nature</source>
+<volume>581</volume>, no. <issue>7809</issue> (<year>2020</year>): <fpage>434</fpage>–<lpage>443</lpage>, <pub-id pub-id-type="doi">10.1038/s41586-020-2308-7</pub-id>.<pub-id pub-id-type="pmcid">PMC7334197</pub-id><pub-id pub-id-type="pmid">32461654</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul71866-cit-0012">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Qin</surname>
+</string-name>, et al., “<article-title>Loss of Cep135 Causes Oligoasthenoteratozoospermia and Male Infertility in Mice</article-title>,” <source>Cellular and Molecular Life Sciences</source>
+<volume>82</volume>, no. <issue>1</issue> (<year>2025</year>): <fpage>117</fpage>, <pub-id pub-id-type="doi">10.1007/s00018-025-05616-w</pub-id>.<pub-id pub-id-type="pmcid">PMC11914644</pub-id><pub-id pub-id-type="pmid">40095067</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul71866-cit-0013">
+<string-name name-style="western">
+<given-names>Y. W.</given-names>
+<surname>Sha</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. B.</given-names>
+<surname>Mei</surname>
+</string-name>, et al., “<article-title>A Homozygous CEP135 Mutation Is Associated With Multiple Morphological Abnormalities of the Sperm Flagella (MMAF)</article-title>,” <source>Gene</source>
+<volume>633</volume> (<year>2017</year>): <fpage>48</fpage>–<lpage>53</lpage>, <pub-id pub-id-type="doi">10.1016/j.gene.2017.08.033</pub-id>.<pub-id pub-id-type="pmid">28866084</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul71866-cit-0014">
+<string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. W.</given-names>
+<surname>Ferkol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, et al., “<article-title>Clinical Features and Associated Likelihood of Primary Ciliary Dyskinesia in Children and Adolescents</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>13</volume>, no. <issue>8</issue> (<year>2016</year>): <fpage>1305</fpage>–<lpage>1313</lpage>, <pub-id pub-id-type="doi">10.1513/AnnalsATS.201511-748OC</pub-id>.<pub-id pub-id-type="pmcid">PMC5021075</pub-id><pub-id pub-id-type="pmid">27070726</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0015"><label>15</label><mixed-citation publication-type="book" id="ppul71866-cit-0015">
+<string-name name-style="western">
+<given-names>X. Z. M.</given-names>
+<surname>Bustamante‐Marin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Yin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. R.</given-names>
+<surname>Sears</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Knowles</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Ostrowski</surname>
+</string-name>, <source>Lack of GAS2L2 Induces Uncoordinated and Hyperactive Ciliary Beat in Human and Mouse Ciliated Cells</source>. <publisher-name>PCD Foundation Annual Meeting</publisher-name>, <year>2017</year>.</mixed-citation></ref><ref id="ppul71866-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul71866-cit-0016">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wallmeier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Al‐Mutairi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. T.</given-names>
+<surname>Chen</surname>
+</string-name>, et al., “<article-title>Mutations in CCNO Result in Congenital Mucociliary Clearance Disorder With Reduced Generation of Multiple Motile Cilia</article-title>,” <source>Nature Genetics</source>
+<volume>46</volume>, no. <issue>6</issue> (<year>2014</year>): <fpage>646</fpage>–<lpage>651</lpage>, <pub-id pub-id-type="doi">10.1038/ng.2961</pub-id>.<pub-id pub-id-type="pmid">24747639</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul71866-cit-0017">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Brochhausen</surname>
+</string-name>, et al., “<article-title>International Consensus Guideline for Reporting Transmission Electron Microscopy Results in the Diagnosis of Primary Ciliary Dyskinesia (BEAT PCD TEM Criteria)</article-title>,” <source>European Respiratory Journal</source>
+<volume>55</volume>, no. <issue>4</issue> (<year>2020</year>): <elocation-id>1900725</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.00725-2019</pub-id>.<pub-id pub-id-type="pmid">32060067</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul71866-cit-0018">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Raidt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Krenz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Tebbe</surname>
+</string-name>, et al., “<article-title>Limitations of Nasal Nitric Oxide Measurement for Diagnosis of Primary Ciliary Dyskinesia With Normal Ultrastructure</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>19</volume>, no. <issue>8</issue> (<year>2022</year>): <fpage>1275</fpage>–<lpage>1284</lpage>, <pub-id pub-id-type="doi">10.1513/AnnalsATS.202106-728OC</pub-id>.<pub-id pub-id-type="pmid">35202559</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul71866-cit-0019">
+<string-name name-style="western">
+<given-names>D. O.</given-names>
+<surname>Dodd</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mechaussier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. L.</given-names>
+<surname>Yeyati</surname>
+</string-name>, et al., “<article-title>Ciliopathy Patient Variants Reveal Organelle‐Specific Functions for TUBB4B in Axonemal Microtubules</article-title>,” <source>Science</source>
+<volume>384</volume>, no. <issue>6694</issue> (<year>2024</year>): <elocation-id>eadf5489</elocation-id>, <pub-id pub-id-type="doi">10.1126/science.adf5489</pub-id>.<pub-id pub-id-type="pmcid">PMC7616230</pub-id><pub-id pub-id-type="pmid">38662826</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul71866-cit-0020">
+<string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Taudien</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bracht</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Olbrich</surname>
+</string-name>, et al., “<article-title>Pathogenic KIAA0586/TALPID3 Variants Are Associated with Defects in Primary and Motile Cilia</article-title>,” <source>iScience</source>
+<volume>28</volume>, no. <issue>2</issue> (<year>2025</year>): <elocation-id>111670</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.isci.2024.111670</pub-id>.<pub-id pub-id-type="pmcid">PMC11783387</pub-id><pub-id pub-id-type="pmid">39898050</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul71866-cit-0021">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Moore</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Escudier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Roger</surname>
+</string-name>, et al., “<article-title>RPGR Is Mutated in Patients With a Complex X Linked Phenotype Combining Primary Ciliary Dyskinesia and Retinitis Pigmentosa</article-title>,” <source>Journal of Medical Genetics</source>
+<volume>43</volume>, no. <issue>4</issue> (<year>2006</year>): <fpage>326</fpage>–<lpage>333</lpage>, <pub-id pub-id-type="doi">10.1136/jmg.2005.034868</pub-id>.<pub-id pub-id-type="pmcid">PMC2563225</pub-id><pub-id pub-id-type="pmid">16055928</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul71866-cit-0022">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Budny</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Omran</surname>
+</string-name>, et al., “<article-title>A Novel X‐Linked Recessive Mental Retardation Syndrome Comprising Macrocephaly and Ciliary Dysfunction Is Allelic to Oral‐Facial‐Digital Type I Syndrome</article-title>,” <source>Human Genetics</source>
+<volume>120</volume>, no. <issue>2</issue> (<year>2006</year>): <fpage>171</fpage>–<lpage>178</lpage>, <pub-id pub-id-type="doi">10.1007/s00439-006-0210-5</pub-id>.<pub-id pub-id-type="pmid">16783569</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul71866-cit-0023">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Epting</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D. S.</given-names>
+<surname>Senaratne</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Ott</surname>
+</string-name>, et al., “<article-title>Loss of CBY1 Results in a Ciliopathy Characterized by Features of Joubert Syndrome</article-title>,” <source>Human Mutation</source>
+<volume>41</volume>, no. <issue>12</issue> (<year>2020</year>): <fpage>2179</fpage>–<lpage>2194</lpage>, <pub-id pub-id-type="doi">10.1002/humu.24127</pub-id>.<pub-id pub-id-type="pmcid">PMC7756669</pub-id><pub-id pub-id-type="pmid">33131181</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul71866-cit-0024">
+<string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Fassad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Rumman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Junger</surname>
+</string-name>, et al., “<article-title>Defective Airway Intraflagellar Transport Underlies a Combined Motile and Primary Ciliopathy Syndrome Caused by IFT74 Mutations</article-title>,” <source>Human Molecular Genetics</source>
+<volume>32</volume>, no. <issue>21</issue> (<year>2023</year>): <fpage>3090</fpage>–<lpage>3104</lpage>, <pub-id pub-id-type="doi">10.1093/hmg/ddad132</pub-id>.<pub-id pub-id-type="pmcid">PMC10586200</pub-id><pub-id pub-id-type="pmid">37555648</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul71866-cit-0025">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Emiralioglu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wallmeier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Olbrich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Omran</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Ozcelik</surname>
+</string-name>, “<article-title>DYNC2H1 Mutation Causes Jeune Syndrome and Recurrent Lung Infections Associated With Ciliopathy</article-title>,” <source>Clinical Respiratory Journal</source>
+<volume>12</volume>, no. <issue>3</issue> (<year>2018</year>): <fpage>1017</fpage>–<lpage>1020</lpage>, <pub-id pub-id-type="doi">10.1111/crj.12620</pub-id>.<pub-id pub-id-type="pmid">28257607</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="ppul71866-cit-0026">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wallmeier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Frank</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, et al., “<article-title>De Novo Mutations in FOXJ1 Result in a Motile Ciliopathy With Hydrocephalus and Randomization of Left/Right Body Asymmetry</article-title>,” <source>American Journal of Human Genetics</source>
+<volume>105</volume>, no. <issue>5</issue> (<year>2019</year>): <fpage>1030</fpage>–<lpage>1039</lpage>, <pub-id pub-id-type="doi">10.1016/j.ajhg.2019.09.022</pub-id>.<pub-id pub-id-type="pmcid">PMC6849114</pub-id><pub-id pub-id-type="pmid">31630787</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="ppul71866-cit-0027">
+<string-name name-style="western">
+<given-names>E. A.</given-names>
+<surname>Robson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Dixon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Causon</surname>
+</string-name>, et al., “<article-title>Hydrocephalus and Diffuse Choroid Plexus Hyperplasia in Primary Ciliary Dyskinesia‐Related MCIDAS Mutation</article-title>,” <source>Neurology: Genetics</source>
+<volume>6</volume>, no. <issue>4</issue> (<year>2020</year>): <elocation-id>e482</elocation-id>, <pub-id pub-id-type="doi">10.1212/nxg.0000000000000482</pub-id>.<pub-id pub-id-type="pmcid">PMC7371369</pub-id><pub-id pub-id-type="pmid">32802948</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="ppul71866-cit-0028">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wallmeier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bracht</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Alsaif</surname>
+</string-name>, et al., “<article-title>Mutations in TP73 Cause Impaired Mucociliary Clearance and Lissencephaly</article-title>,” <source>American Journal of Human Genetics</source>
+<volume>108</volume>, no. <issue>7</issue> (<year>2021</year>): <fpage>1318</fpage>–<lpage>1329</lpage>, <pub-id pub-id-type="doi">10.1016/j.ajhg.2021.05.002</pub-id>.<pub-id pub-id-type="pmcid">PMC8322810</pub-id><pub-id pub-id-type="pmid">34077761</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="ppul71866-cit-0029">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Briggs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Brandão</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Fleming</surname>
+</string-name>, et al., “<article-title>Noncoding DNA Variants Increase the Genetic Diagnostic Yield in Primary Ciliary Dyskinesia</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>211</volume>, no. <issue>11</issue> (<year>2025</year>): <fpage>2043</fpage>–<lpage>2052</lpage>, <pub-id pub-id-type="doi">10.1164/rccm.202501-0186OC</pub-id>.<pub-id pub-id-type="pmid">40758541</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="ppul71866-cit-0030">
+<string-name name-style="western">
+<given-names>H. A.</given-names>
+<surname>Black</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>de Proce</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Campos</surname>
+</string-name>, et al., “<article-title>Whole Genome Sequencing Enhances Molecular Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>59</volume>, no. <issue>12</issue> (<year>2024</year>): <fpage>3322</fpage>–<lpage>3332</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.27200</pub-id>.<pub-id pub-id-type="pmcid">PMC11600997</pub-id><pub-id pub-id-type="pmid">39115449</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="ppul71866-cit-0031">
+<string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Mallawaarachchi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Lundie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Hort</surname>
+</string-name>, et al., “<article-title>Genomic Diagnostics in Polycystic Kidney Disease: An Assessment of Real‐World Use of Whole‐Genome Sequencing</article-title>,” <source>European Journal of Human Genetics</source>
+<volume>29</volume>, no. <issue>5</issue> (<year>2021</year>): <fpage>760</fpage>–<lpage>770</lpage>, <pub-id pub-id-type="doi">10.1038/s41431-020-00796-4</pub-id>.<pub-id pub-id-type="pmcid">PMC8110527</pub-id><pub-id pub-id-type="pmid">33437033</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="ppul71866-cit-0032">
+<string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Geoffroy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Stoetzel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Scheidecker</surname>
+</string-name>, et al., “<article-title>Whole Genome Sequencing in Patients with Ciliopathies Uncovers a Novel Recurrent Tandem Duplication in IFT140</article-title>,” <source>Human Mutation</source>
+<volume>39</volume>, no. <issue>7</issue> (<year>2018</year>): <fpage>983</fpage>–<lpage>992</lpage>, <pub-id pub-id-type="doi">10.1002/humu.23539</pub-id>.<pub-id pub-id-type="pmid">29688594</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="ppul71866-cit-0033">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Stellacci</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Niceta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bruselles</surname>
+</string-name>, et al., “<article-title>Whole Genome Sequencing Solves an Atypical Form of Bardet‐Biedl Syndrome: Identification of Novel Pathogenic Variants of BBS9</article-title>,” <source>International Journal of Molecular Sciences</source>
+<volume>25</volume>, no. <issue>15</issue> (<year>2024</year>): <elocation-id>8313</elocation-id>. <pub-id pub-id-type="doi">10.3390/ijms25158313</pub-id>.<pub-id pub-id-type="pmcid">PMC11312707</pub-id><pub-id pub-id-type="pmid">39125883</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="ppul71866-cit-0034">
+<string-name name-style="western">
+<given-names>H. E.</given-names>
+<surname>Kobbernagel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. F.</given-names>
+<surname>Buchvald</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. G.</given-names>
+<surname>Haarman</surname>
+</string-name>, et al., “<article-title>Efficacy and Safety of Azithromycin Maintenance Therapy in Primary Ciliary Dyskinesia (BESTCILIA): A Multicentre, Double‐Blind, Randomised, Placebo‐Controlled Phase 3 Trial</article-title>,” <source>Lancet Respiratory Medicine</source>
+<volume>8</volume>, no. <issue>5</issue> (<year>2020</year>): <fpage>493</fpage>–<lpage>505</lpage>, <pub-id pub-id-type="doi">10.1016/s2213-2600(20)30058-8</pub-id>.<pub-id pub-id-type="pmid">32380069</pub-id></mixed-citation></ref><ref id="ppul71866-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="ppul71866-cit-0035">
+<string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Chalmers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. R.</given-names>
+<surname>Burgel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Daley</surname>
+</string-name>, et al., “<article-title>Phase 3 Trial of the DPP‐1 Inhibitor Brensocatib in Bronchiectasis</article-title>,” <source>New England Journal of Medicine</source>
+<volume>392</volume>, no. <issue>16</issue> (<year>2025</year>): <fpage>1569</fpage>–<lpage>1581</lpage>, <pub-id pub-id-type="doi">10.1056/NEJMoa2411664</pub-id>.<pub-id pub-id-type="pmid">40267423</pub-id></mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,158 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Primary ciliary dyskinesia as a rare cause of male infertility: case report and literature overview |\n| PMID                       | 39695933 |\n| DOI                        | 10.1186/s12610-024-00244-z |\n| Publication year           | 2024 |\n| Country                    | Czech Republic (inferred from affiliations/ethics committee) |\n| Study design               | Case Report |\n| Total study population     | 2 |\n| PCD population             | 2 |\n| Non-PCD/control population | 0 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article presents two distinct individual cases with detailed clinical phenotypes, diagnostic results (sperm analysis, genetic testing), and clear linkage between patient identity and data. |\n| Main limitation               | Limited number of patients (N=2). Focus is on male infertility rather than comprehensive respiratory screening metrics like nNO or TEM in all cases. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Case 1, Case 2 headings |\n| Age                 | Yes          | Individual | 2                                       | Case presentation text |\n| Sex                 | Yes          | Individual | 2                                       | Case presentation text |\n| Birth history       | Partial      | Individual | 2                                       | Neonatal symptoms mentioned generally; specific birth weight/gestational age not reported |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Case presentation text |\n| Neonatal history    | Partial      | Individual | 2                                       | \"Since his childhood...\" implies early onset, but specific neonatal distress details are sparse |\n| Situs abnormalities | Partial      | Individual | 1                                       | Case 2 family history mentions situs inversus in relatives; Case 1 status unclear/not explicitly stated as absent |\n| nNO                 | No           | Not reported | 0                                       | Not mentioned |\n| TEM                 | No           | Not reported | 0                                       | Not mentioned |\n| HSVM                | No           | Not reported | 0                                       | Not mentioned |\n| IF                  | No           | Not reported | 0                                       | Not mentioned |\n| Genetic variants    | Yes          | Individual | 2                                       | Case presentation text |\n| Final diagnosis     | Yes          | Individual | 2                                       | Case presentation text |\n| Symptom onset       | Yes          | Individual | 2                                       | \"Since his childhood\" / Infertility duration |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 2\n2. Number of individually identifiable patients: 2\n3. Number of patients with individual clinical phenotype information: 2\n4. Number of patients with individual diagnostic information: 2\n5. Number of patients with both individual clinical and diagnostic information: 2\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 2\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Case 1 ... A 38-year-old male patient\" | Case presentation | Explicit identification of first patient. |\n| Patient Identification | \"Case 2 ... A 35-year-old male\" | Case presentation | Explicit identification of second patient. |\n| Clinical Phenotype (Case 1) | \"followed up by a pneumologist and an immunologist for bronchiectasis, bronchial asthma, chronic cough, and rhinitis.\" | Case 1 | Detailed respiratory history linked to Patient 1. |\n| Diagnostic Finding (Case 1) | \"100% of the sperm have been immotile\" | Table 1 | Specific diagnostic result for Patient 1. |\n| Genetic Finding (Case 1) | \"pathogenic homozygous sequence c.2014C > T in SPAG1 gene\" | Case 1 | Specific genetic variant linked to Patient 1. |\n| Clinical Phenotype (Case 2) | \"suffered from many episodes of otitis media (approx. 40). Moreover, he has got chronic rhinitis\" | Case 2 | Detailed ENT history linked to Patient 2. |\n| Genetic Finding (Case 2) | \"hemizygous exon 3 deletion of DNAAF6 ... gene\" | Case 2 | Specific genetic variant linked to Patient 2. |\n| Family History (Case 2) | \"patient’s maternal uncle and male cousin were diagnosed with situs inversus.\" | Case 2 | Relevant familial phenotype linked to Patient 2's context. |\n\n### Section 6. Supplementary materials\n\n- Whether supplementary materials are mentioned: No.\n- Whether their actual contents are included in the Markdown: N/A.\n- Whether additional patient-level information may be available: Unlikely, as this is a short case report.\n- Whether the current classification may need revision after supplementary material review: No.\n\n### Section 7. Final recommendation\n\nPriority 1: Suitable for detailed patient-level clinical data extraction.\nReason: The article provides high-quality, linked individual data for two patients, including demographics, specific clinical histories, semen analysis parameters, and definitive genetic diagnoses. This fits the criteria for A1.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Primary ciliary dyskinesia as a rare cause of male infertility: case report and literature overview",
+    "doi": "10.1186/s12610-024-00244-z",
+    "pmid": "39695933",
+    "publication_year": 2024,
+    "country": "Czech Republic",
+    "study_design": "Case Report",
+    "study_population": {
+      "total_population": 2,
+      "pcd_population": 2,
+      "non_pcd_population": 0,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article contains two distinct case reports where individual patients can be clearly identified, and their clinical phenotypes, diagnostic results (semen analysis, genetics), and demographic data are explicitly linked to each patient.",
+      "main_limitation": "Small sample size (N=2); lack of standard PCD diagnostic tests like nNO, TEM, or HSVM in the reported data.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Both cases describe lifelong respiratory issues (bronchiectasis, otitis media, rhinitis) present since childhood prior to the infertility workup which led to the PCD diagnosis.",
+      "limitations": "Specific dates of symptom onset are not provided, only general timeframes ('since childhood')."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient 1 Identification",
+        "original_text": "A 38-year-old male patient from an infertile couple has been referred to an andrologist.",
+        "section_or_table": "Case presentation - Case 1",
+        "interpretation": "Explicitly identifies the first patient."
+      },
+      {
+        "judgment": "Patient 1 Clinical Phenotype",
+        "original_text": "Since his childhood, he has been followed up by a pneumologist and an immunologist for bronchiectasis, bronchial asthma, chronic cough, and rhinitis.",
+        "section_or_table": "Case presentation - Case 1",
+        "interpretation": "Links specific respiratory phenotypes to Patient 1."
+      },
+      {
+        "judgment": "Patient 1 Genetic Diagnosis",
+        "original_text": "has shown a pathogenic homozygous sequence c.2014C > T in SPAG1 gene with autosomal recessive inheritance and thus causing PCD that results in male infertility",
+        "section_or_table": "Case presentation - Case 1",
+        "interpretation": "Links specific genetic variant to Patient 1."
+      },
+      {
+        "judgment": "Patient 2 Identification",
+        "original_text": "A 35-year-old male from an infertile couple has been referred to an andrologist.",
+        "section_or_table": "Case presentation - Case 2",
+        "interpretation": "Explicitly identifies the second patient."
+      },
+      {
+        "judgment": "Patient 2 Clinical Phenotype",
+        "original_text": "Since his childhood, he has suffered from many episodes of otitis media (approx. 40). Moreover, he has got chronic rhinitis",
+        "section_or_table": "Case presentation - Case 2",
+        "interpretation": "Links specific ENT phenotypes to Patient 2."
+      },
+      {
+        "judgment": "Patient 2 Genetic Diagnosis",
+        "original_text": "has shown a hemizygous exon 3 deletion of DNAAF6 (dynein axonemal assembly factor 6, previously named PIH1D3) gene, with X-linked recessive inheritance",
+        "section_or_table": "Case presentation - Case 2",
+        "interpretation": "Links specific genetic variant to Patient 2."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "Suitable for detailed patient-level clinical data extraction due to clear linkage of individual demographics, clinical history, and genetic diagnostics for two patients."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "39695933",
+    "model": "qwen3.8-flash",
+    "content_sha256": "fecd464b38ffb8d31ba3a2c482606917f3f7321538c3cfd6ba42cdd2f180c9ea",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:09.002807+00:00"
+  }
+}

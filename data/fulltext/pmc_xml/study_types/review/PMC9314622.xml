@@ -1,0 +1,1760 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="andr13167" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Andrology</journal-id><journal-id journal-id-type="iso-abbrev">Andrology</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">101585129</journal-id><journal-id journal-id-type="publisher-id">ANDR</journal-id><journal-title-group><journal-title>Andrology</journal-title></journal-title-group><issn pub-type="ppub">2047-2919</issn><issn pub-type="epub">2047-2927</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9314622</article-id><article-id pub-id-type="pmcid-ver">PMC9314622.1</article-id><article-id pub-id-type="pmcaid">9314622</article-id><article-id pub-id-type="pmcaiid">9314622</article-id><article-id pub-id-type="pmid">35218153</article-id><article-id pub-id-type="doi">10.1111/andr.13167</article-id><article-id pub-id-type="publisher-id">ANDR13167</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Articles</subject></subj-group></article-categories><title-group><article-title>Syndromic male subfertility: A network view of genome–phenome associations</article-title><alt-title alt-title-type="left-running-head">MIKEC et al.</alt-title></title-group><contrib-group><contrib id="andr13167-cr-0001" contrib-type="author"><name name-style="western"><surname>Mikec</surname><given-names initials="Š">Špela</given-names></name><xref rid="andr13167-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="andr13167-cr-0002" contrib-type="author"><name name-style="western"><surname>Kolenc</surname><given-names initials="Ž">Živa</given-names></name><xref rid="andr13167-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="andr13167-cr-0003" contrib-type="author" corresp="yes"><name name-style="western"><surname>Peterlin</surname><given-names initials="B">Borut</given-names></name><xref rid="andr13167-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>borut.peterlin@kclj.si</email></address></contrib><contrib id="andr13167-cr-0004" contrib-type="author"><name name-style="western"><surname>Horvat</surname><given-names initials="S">Simon</given-names></name><xref rid="andr13167-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="andr13167-cr-0005" contrib-type="author"><name name-style="western"><surname>Pogorevc</surname><given-names initials="N">Neža</given-names></name><xref rid="andr13167-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="andr13167-cr-0006" contrib-type="author" corresp="yes"><name name-style="western"><surname>Kunej</surname><given-names initials="T">Tanja</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0465-1762</contrib-id><xref rid="andr13167-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>tanja.kunej@bf.uni-lj.si</email></address></contrib></contrib-group><aff id="andr13167-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Animal Science, Biotechnical Faculty</named-content>
+<institution>University of Ljubljana</institution>
+<city>Domžale</city>
+<country country="SI">Slovenia</country>
+<postal-code>1230</postal-code>
+</aff><aff id="andr13167-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Clinical Institute for Genomic Medicine</institution>
+<named-content content-type="organisation-division">University Medical Center Ljubljana</named-content>
+<named-content content-type="street">Šlajmerjeva 4</named-content>
+<city>Ljubljana</city>
+<country country="SI">Slovenia</country>
+<postal-code>1000</postal-code>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>Tanja Kunej, Department of Animal Science, Biotechnical Faculty, University of Ljubljana, Groblje 3, 1230 Domzale, Slovenia.<break/>Email: <email>tanja.kunej@bf.uni-lj.si</email>
+<break/>Borut Peterlin, Clinical Institute for Genomic Medicine, University Medical Center Ljubljana Šlajmerjeva 4, 1000 Ljubljana, Slovenia. <break/>Email: <email>borut.peterlin@kclj.si</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>15</day><month>3</month><year>2022</year></pub-date><pub-date pub-type="ppub"><month>5</month><year>2022</year></pub-date><volume>10</volume><issue seq="120">4</issue><issue-id pub-id-type="pmc-issue-id">413097</issue-id><issue-id pub-id-type="doi">10.1111/andr.v10.4</issue-id><fpage>720</fpage><lpage>732</lpage><history><date date-type="rev-recd"><day>18</day><month>1</month><year>2022</year></date><date date-type="received"><day>14</day><month>8</month><year>2020</year></date><date date-type="accepted"><day>11</day><month>2</month><year>2022</year></date></history><pub-history><event event-type="pmc-release"><date><day>26</day><month>07</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>30</day><month>07</month><year>2022</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2022-07-31 00:18:40.477"><day>31</day><month>07</month><year>2022</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2022 American Society of Andrology and European Academy of Andrology</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ANDR-10-720.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:ANDR-10-720.pdf"/><abstract><title>Abstract</title><sec id="andr13167-sec-0010"><title>Background</title><p>Male infertility is a disorder of the reproductive system with a highly complex genetic landscape. In most cases, the reason for male infertility remains unknown; however, the importance of genetic abnormalities in the diagnosis of subfertility/infertility is becoming increasingly recognized. Several syndromes include impaired male fertility in the clinical picture, although a comprehensive analysis of genetic causes of the syndromology perspective of male reproduction is not yet available.</p></sec><sec id="andr13167-sec-0020"><title>Objectives</title><p>(1) To develop a catalog of syndromes and corresponding genes associated with impaired male fertility and (2) to visualize an up‐to‐date genome–phenome network of syndromic male subfertility.</p></sec><sec id="andr13167-sec-0030"><title>Materials and methods</title><p>Published literature was retrieved from the Online Mendelian Inheritance in Man, Orphanet, Human Phenotype Ontology and PubMed databases using keywords “male infertility,” “syndrome,” “gene,” and “case report”; time period from 1980 to September, 2021. Retrieved data were organized as a catalog and complemented with identification numbers of syndromes (MIM ID) and genes (Gene ID). The genome–phenome network and the phenome network were visualized using Cytoscape and Gephi software platforms. Protein–protein interaction analysis was performed using STRING tool.</p></sec><sec id="andr13167-sec-0040"><title>Results</title><p>Retrieved syndromes were presented as (1) a catalog containing 63 syndromes and 93 associated genes, (2) a genome–phenome network including <italic toggle="yes">CHD7</italic> and <italic toggle="yes">WT1</italic> genes and Noonan and Kartagener syndromes, and (3) a phenome network including 63 syndromes, and 25 categories of clinical features.</p></sec><sec id="andr13167-sec-0050"><title>Discussion</title><p>The developed catalog will contribute to the advances and translational impact toward understanding the factors of syndromic male infertility. Visualized networks provide simple, flexible tools for clinicians and researchers to quickly generate hypotheses and gain a deeper understanding of underlying mechanisms affecting male reproduction.</p></sec><sec id="andr13167-sec-0060"><title>Conclusion</title><p>Recognition of the significance of genome–phenome visualization as part of network medicine can help expedite efforts toward unravelling molecular mechanisms and enable advances personal/precision medicine of male reproduction and other complex traits.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="andr13167-kwd-0001">genome</kwd><kwd id="andr13167-kwd-0002">male infertility</kwd><kwd id="andr13167-kwd-0003">network medicine</kwd><kwd id="andr13167-kwd-0004">phenome</kwd><kwd id="andr13167-kwd-0005">syndrome</kwd><kwd id="andr13167-kwd-0006">systems biology</kwd></kwd-group><counts><fig-count count="4"/><table-count count="1"/><page-count count="13"/><word-count count="6728"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2022</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.1.7 mode:remove_FC converted:26.07.2022</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="andr13167-cit-0093">
+<string-name name-style="western">
+<surname>Mikec</surname>
+<given-names>Š</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kolenc</surname>
+<given-names>Ž</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peterlin</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>Syndromic male subfertility: A network view of genome–phenome associations</article-title>. <source>Andrology</source>. <year>2022</year>;<volume>10</volume>:<fpage>720</fpage>–<lpage>732</lpage>. <pub-id pub-id-type="doi">10.1111/andr.13167</pub-id>
+<pub-id pub-id-type="pmid">35218153</pub-id><pub-id pub-id-type="pmcid">PMC9314622</pub-id></mixed-citation>
+</p><fn-group><fn id="andr13167-note-0001"><p>Authors Špela Mikec and Živa Kolenc contributed equally to this work.</p></fn></fn-group></notes></front><body><sec id="andr13167-sec-0070"><label>1</label><title>INTRODUCTION</title><p>Male infertility is a multifactorial condition that affects approximately 7% of the male population.<xref rid="andr13167-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Male fertility depends on the process of testes development and associated spermatogenesis. Organized sequential changes in gene expression are required in order to create fully functional testes capable of producing mature spermatozoa.<xref rid="andr13167-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Additionally, spermatogenesis also requires intact hormonal stimulation from the hypothalamus and pituitary gland.<xref rid="andr13167-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> The Manual for the Standardized Examination, Diagnosis, and Treatment of the Infertile Male, published by the World Health Organization (WHO), states that male fertility can be compromised by congenital or acquired urogenital abnormalities, malignancies, genitourinary tract infections, elevated scrotal temperature (e.g., as a result of varicocele), endocrine disorders, genetic abnormalities and immunological factors.<xref rid="andr13167-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Most cases of male infertility are presented with low sperm counts and/or poor sperm quality.<xref rid="andr13167-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Genetic causes are highly heterologous and include chromosomal abnormalities, point mutations in single genes, copy number variations, sequence variants and dysregulation of protein‐coding, miRNA, and mitochondrial DNA genes, polygenic or multifactorial genetic defects, and endocrine disorders of genetic origin.<xref rid="andr13167-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="andr13167-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> About 4% of infertile men are diagnosed with a genetic cause, and the highest percentage of known genetic factors that accounts for up to 25% of male infertility is azoospermia.<xref rid="andr13167-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="andr13167-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> However, in about 40% of infertile men, the etiology remains unknown that is also referred to as idiopathic. Some anomalies can be treated surgically to restore male fertility to some degree. For example, undescended testicles are surgically moved into the scrotum. With the development of assisted reproductive techniques (ART), men can reproduce if spermatozoa or earlier stage germ cells can be collected from their testes; however, there is a risk of passing on genetic abnormalities,<xref rid="andr13167-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> especially if they are not molecularly determined beforehand. Therefore, the diagnosis of known and idiopathic male infertility is of clinical importance, moreover, the discovery of novel genetic factors is needed.<xref rid="andr13167-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>
+</p><p>A syndrome is characterized as a disorder that has more than one identifying feature or symptom. For some syndromic forms of male subfertility/infertility, the molecular basis is already known; however, for some it remains unidentified. A major reason for this may be that fertility status is not as strongly considered in the recognition and reporting of rare syndromes.<xref rid="andr13167-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Some of the syndromic forms have reduced fertility as one of the most obvious clinical features, while in the majority, subfertility/infertility is coupled with mental retardation and severe physical deformities. As these individuals are often not concerned with the reproductive health and family planning, they are unaware of their fertility status.<xref rid="andr13167-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Several genetic syndromes have been reported to be associated with reduced male fertility,<xref rid="andr13167-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="andr13167-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> yet most of the published studies regarding the syndromology of male subfertility/infertility focused on a handful of syndromes and did not systematically focus on the syndrome aspect. A similar study focusing on syndromes including cryptorchidism in the clinical picture was previously published by Urh et al.<xref rid="andr13167-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> Following this example, a catalog including a wider range of symptoms affecting male fertility needed to be assembled. Even though comprehensive reviews or overviews of validated genetic causes of male infertility have been published,<xref rid="andr13167-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="andr13167-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> to our knowledge, no such review strictly focused on syndromic infertility to develop a catalog of syndromes and their corresponding genes. Incidence data on 35 of 63 syndromes included in the present study were obtained from the Orphanet reports series.<xref rid="andr13167-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> Twenty‐five syndromes have an estimated incidence of 0.2 to 98/100,000, and in 10 syndromes up to 950 cases were reported. Therefore, the aim of this study was to (1) obtain data on syndromes associated with male subfertility/infertility and, if known, the corresponding genes and present it as a catalog, and (2) visualize a genome–phenome network of syndromic male subfertility/infertility.</p></sec><sec id="andr13167-sec-0080"><label>2</label><title>MATERIALS AND METHODS</title><p>The initial literature search was performed using the keywords “male infertility,” “syndrome,” and “gene.” In addition, systematic reviews on male infertility were screened to compile a list of syndromes associated with male infertility. The literature was screened in the Online Mendelian Inheritance in Man (OMIM) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://omim.org" ext-link-type="uri">https://omim.org</ext-link>),<xref rid="andr13167-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Orphanet (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.orpha.net" ext-link-type="uri">http://www.orpha.net</ext-link>) (access date: January 2019–September 2021), Human Phenotype Ontology (HPO) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hpo.jax.org" ext-link-type="uri">https://hpo.jax.org</ext-link>),<xref rid="andr13167-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> and the National Center for Biotechnology Information (NCBI) PubMed (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/pubmed" ext-link-type="uri">https://www.ncbi.nlm.nih.gov/pubmed</ext-link>) databases. For the extracted syndromes, a second round of literature screening was performed to obtain additional publications reporting or presenting patients with syndromes affecting male fertility. References found described patients who had been diagnosed with the syndrome and the patient's infertility had been confirmed. Genetic variations associated with the syndrome were extracted from the references that included molecular analysis. In both rounds of the literature search articles dating from January 1980 to September 2021 were reviewed. In addition to OMIM and HPO, Genetics Home Reference (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://ghr.nlm.nih.gov" ext-link-type="uri">https://ghr.nlm.nih.gov</ext-link>), National Organization for Rare Disorders (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://rarediseases.org" ext-link-type="uri">https://rarediseases.org</ext-link>), and Genetic and Rare Diseases Information Centre (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://rarediseases.info.nih.gov" ext-link-type="uri">https://rarediseases.info.nih.gov</ext-link>) databases were used to extract descriptions and basic genetic or chromosomal variations of syndromes, when applicable. Gene names were edited to comply with human genome organisation (HUGO) Gene Nomenclature Committee (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.genenames.org" ext-link-type="uri">http://www.genenames.org</ext-link>).<xref rid="andr13167-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> Terminology was edited in accordance with the proposed initiative of reporting standardization of male infertility.<xref rid="andr13167-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> The network view of syndromes, genes, and symptoms associated with male infertility was created using Cytoscape, a software environment for integrated models of biomolecular interaction networks.<xref rid="andr13167-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> The chromosomal locations of genes were extracted using the Ensembl BioMart data mining tool.<xref rid="andr13167-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="andr13167-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> The idiogram with marked chromosomal locations of genes was generated using R, version 4.01 with the karyoploteR package.<xref rid="andr13167-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> Protein–protein interaction analysis was performed using Search Tool for the Retrieval of Interacting Genes/Proteins (STRING).<xref rid="andr13167-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> A complete phenome network of syndromes and clinical features, obtained from the HPO and references for male subfertility/infertility was visualized using Gephi.<xref rid="andr13167-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+</p></sec><sec id="andr13167-sec-0090"><label>3</label><title>RESULTS</title><p>In the present study, we performed a systematic integration of published data on syndromes with impaired male fertility. The workflow of the study can be divided into the following main phases: catalog development, genome–phenome network visualization, functional enrichment analysis, and phenome network visualization (Figure <xref rid="andr13167-fig-0001" ref-type="fig">1</xref>). The retrieved data were organized into a comprehensive catalog, a genome–phenome network, and a phenome network. The catalog contains 63 syndromes and 93 associated genes. Data were extracted from seven databases and 64 published studies. The genome–phenome network contains names of syndromes, associated genes, and eight symptoms leading to male subfertility/infertility.</p><fig position="float" fig-type="FIGURE" id="andr13167-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Workflow of the study with main results. OMIM, Online Mendelian Inheritance in Man; HPO, Human Phenotype Ontology; GHR, Genetics Home Reference; NORD, National Organization for Rare Disorders; GARD, Genetic and Rare Diseases Information Center; NCBI PubMed, National Center for Biotechnology Information PubMed, Gene ID: National Center for Biotechnology Information (NCBI) Gene ID, MIM ID, six‐digit identifier in the Online Mendelian Inheritance in Man (OMIM) database; PMID, PubMed identifier number; PPIN, protein–protein interactions network</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="ANDR-10-720-g003.jpg"/></fig><sec id="andr13167-sec-0100"><label>3.1</label><title>Development of the catalog</title><p>The cataloged genetic variations were divided into two groups: (1) sequence variations in genes and (2) numerical and structural variations in chromosomes. The catalog (Table <xref rid="andr13167-tbl-0001" ref-type="table">1</xref>) contains: (1) the names of 63 syndromes alongside 58 identification numbers from the OMIM database (MIM ID) and two from Orphanet (ORPHAcode), (2) the names of 93 associated genes and 93 corresponding gene identification numbers from the NCBI gene database (Gene ID), and (3) 64 NCBI PubMed identification numbers (PMID) of references<xref rid="andr13167-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="andr13167-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="andr13167-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="andr13167-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="andr13167-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>, <xref rid="andr13167-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="andr13167-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="andr13167-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="andr13167-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="andr13167-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="andr13167-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="andr13167-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="andr13167-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="andr13167-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>, <xref rid="andr13167-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>, <xref rid="andr13167-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>, <xref rid="andr13167-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>, <xref rid="andr13167-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="andr13167-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, <xref rid="andr13167-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>, <xref rid="andr13167-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>, <xref rid="andr13167-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>, <xref rid="andr13167-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref>, <xref rid="andr13167-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>, <xref rid="andr13167-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>, <xref rid="andr13167-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>, <xref rid="andr13167-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref>, <xref rid="andr13167-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref>, <xref rid="andr13167-bib-0054" ref-type="bibr">
+<sup>54</sup>
+</xref>, <xref rid="andr13167-bib-0055" ref-type="bibr">
+<sup>55</sup>
+</xref>, <xref rid="andr13167-bib-0056" ref-type="bibr">
+<sup>56</sup>
+</xref>, <xref rid="andr13167-bib-0057" ref-type="bibr">
+<sup>57</sup>
+</xref>, <xref rid="andr13167-bib-0058" ref-type="bibr">
+<sup>58</sup>
+</xref>, <xref rid="andr13167-bib-0059" ref-type="bibr">
+<sup>59</sup>
+</xref>, <xref rid="andr13167-bib-0060" ref-type="bibr">
+<sup>60</sup>
+</xref>, <xref rid="andr13167-bib-0061" ref-type="bibr">
+<sup>61</sup>
+</xref>, <xref rid="andr13167-bib-0062" ref-type="bibr">
+<sup>62</sup>
+</xref>, <xref rid="andr13167-bib-0063" ref-type="bibr">
+<sup>63</sup>
+</xref>, <xref rid="andr13167-bib-0064" ref-type="bibr">
+<sup>64</sup>
+</xref>, <xref rid="andr13167-bib-0065" ref-type="bibr">
+<sup>65</sup>
+</xref>, <xref rid="andr13167-bib-0066" ref-type="bibr">
+<sup>66</sup>
+</xref>, <xref rid="andr13167-bib-0067" ref-type="bibr">
+<sup>67</sup>
+</xref>, <xref rid="andr13167-bib-0068" ref-type="bibr">
+<sup>68</sup>
+</xref>, <xref rid="andr13167-bib-0069" ref-type="bibr">
+<sup>69</sup>
+</xref>, <xref rid="andr13167-bib-0070" ref-type="bibr">
+<sup>70</sup>
+</xref>, <xref rid="andr13167-bib-0071" ref-type="bibr">
+<sup>71</sup>
+</xref>, <xref rid="andr13167-bib-0072" ref-type="bibr">
+<sup>72</sup>
+</xref>, <xref rid="andr13167-bib-0073" ref-type="bibr">
+<sup>73</sup>
+</xref>, <xref rid="andr13167-bib-0074" ref-type="bibr">
+<sup>74</sup>
+</xref>, <xref rid="andr13167-bib-0075" ref-type="bibr">
+<sup>75</sup>
+</xref>, <xref rid="andr13167-bib-0076" ref-type="bibr">
+<sup>76</sup>
+</xref>, <xref rid="andr13167-bib-0077" ref-type="bibr">
+<sup>77</sup>
+</xref>, <xref rid="andr13167-bib-0078" ref-type="bibr">
+<sup>78</sup>
+</xref>, <xref rid="andr13167-bib-0079" ref-type="bibr">
+<sup>79</sup>
+</xref>, <xref rid="andr13167-bib-0080" ref-type="bibr">
+<sup>80</sup>
+</xref>, <xref rid="andr13167-bib-0081" ref-type="bibr">
+<sup>81</sup>
+</xref>, <xref rid="andr13167-bib-0082" ref-type="bibr">
+<sup>82</sup>
+</xref>, <xref rid="andr13167-bib-0083" ref-type="bibr">
+<sup>83</sup>
+</xref>, <xref rid="andr13167-bib-0084" ref-type="bibr">
+<sup>84</sup>
+</xref>, <xref rid="andr13167-bib-0085" ref-type="bibr">
+<sup>85</sup>
+</xref>, <xref rid="andr13167-bib-0086" ref-type="bibr">
+<sup>86</sup>
+</xref>, <xref rid="andr13167-bib-0087" ref-type="bibr">
+<sup>87</sup>
+</xref>, <xref rid="andr13167-bib-0088" ref-type="bibr">
+<sup>88</sup>
+</xref>, <xref rid="andr13167-bib-0089" ref-type="bibr">
+<sup>89</sup>
+</xref> reporting syndromes with male infertility. Retrieved references described patients diagnosed with the syndrome and confirmed subfertility/infertility. If the molecular analysis was reported in the reference, the confirmed associations of genetic variations associated with the syndrome were extracted.</p><table-wrap position="float" id="andr13167-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Syndromes associated with male subfertility</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Syndrome name</th><th align="left" rowspan="1" colspan="1">MIM ID<xref rid="andr13167-tbl1-note-0002" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th><th align="left" rowspan="1" colspan="1">Gene symbol<xref rid="andr13167-tbl1-note-0003" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</th><th align="left" rowspan="1" colspan="1">Gene ID<xref rid="andr13167-tbl1-note-0004" ref-type="table-fn">
+<sup>c</sup>
+</xref>
+</th><th align="left" rowspan="1" colspan="1">Source of information (database name or reference PMID<xref rid="andr13167-tbl1-note-0005" ref-type="table-fn">
+<sup>d</sup>
+</xref>
+</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Aarskog–Scott syndrome</td><td align="left" rowspan="1" colspan="1">305400</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FGD1</italic>
+</td><td align="left" rowspan="1" colspan="1">2245</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">8985497<xref rid="andr13167-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>*</td></tr><tr><td align="left" rowspan="1" colspan="1">Abnormal thyroid hormone metabolism</td><td align="left" rowspan="1" colspan="1">609698</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">SECISBP2</italic>
+</td><td align="left" rowspan="1" colspan="1">79048</td><td align="left" rowspan="1" colspan="1">21084748<xref rid="andr13167-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Abdominal obesity‐metabolic syndrome 1</td><td align="left" rowspan="1" colspan="1">605552</td><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">18222914<xref rid="andr13167-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>*, 23242914<xref rid="andr13167-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>*, 23792341<xref rid="andr13167-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>*, 25487258<xref rid="andr13167-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>*, 26847036<xref rid="andr13167-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>*, 27460460<xref rid="andr13167-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>*, 30350486<xref rid="andr13167-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>*</td></tr><tr><td align="left" rowspan="1" colspan="1">Abdominal obesity‐metabolic syndrome 2</td><td align="left" rowspan="1" colspan="1">605572</td><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Abdominal obesity‐metabolic syndrome 3</td><td align="left" rowspan="1" colspan="1">615812</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DYRK1B</italic>
+</td><td align="left" rowspan="1" colspan="1">9149</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">18222914<xref rid="andr13167-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>*, 23242914<xref rid="andr13167-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>*, 23792341<xref rid="andr13167-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>*, 25487258<xref rid="andr13167-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>*, 26847036<xref rid="andr13167-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>*, 27460460<xref rid="andr13167-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>*, 30350486<xref rid="andr13167-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>*</td></tr><tr><td align="left" rowspan="1" colspan="1">Abdominal obesity‐metabolic syndrome 4</td><td align="left" rowspan="1" colspan="1">618620</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CELA2A</italic>
+</td><td align="left" rowspan="1" colspan="1">63036</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">18222914<xref rid="andr13167-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>*, 23242914<xref rid="andr13167-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>*, 23792341<xref rid="andr13167-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>*, 25487258<xref rid="andr13167-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>*, 26847036<xref rid="andr13167-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>*, 27460460<xref rid="andr13167-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>*, 30350486<xref rid="andr13167-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>*</td></tr><tr><td align="left" rowspan="1" colspan="1">Adrenal hyperplasia due to 3β‐hydroxysteroid dehydrogenase deficiency</td><td align="left" rowspan="1" colspan="1">201810</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">HSD3B2</italic>
+</td><td align="left" rowspan="1" colspan="1">3284</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1">Alström syndrome</td><td align="left" rowspan="1" colspan="1">203800</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ALMS1</italic>
+</td><td align="left" rowspan="1" colspan="1">7840</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1">Androgen insensitivity syndrome</td><td align="left" rowspan="1" colspan="1">300068</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">AR</italic>
+</td><td align="left" rowspan="1" colspan="1">367</td><td align="left" rowspan="1" colspan="1">17970778<xref rid="andr13167-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Bardet‐Biedl syndrome</td><td align="left" rowspan="1" colspan="1">209900</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">BBS1</italic>
+</td><td align="left" rowspan="1" colspan="1">582</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">BBS2</italic>
+</td><td align="left" rowspan="1" colspan="1">583</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">BBS10</italic>
+</td><td align="left" rowspan="1" colspan="1">79738</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Beckwith–Wiedemann syndrome</td><td align="left" rowspan="1" colspan="1">130650</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CDKN1C</italic>
+</td><td align="left" rowspan="1" colspan="1">1028</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">H19‐ICR</italic>
+</td><td align="left" rowspan="1" colspan="1">105259599</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">KCNQ1OT1</italic>
+</td><td align="left" rowspan="1" colspan="1">10984</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Bloom syndrome</td><td align="left" rowspan="1" colspan="1">210900</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">BLM</italic>
+</td><td align="left" rowspan="1" colspan="1">641</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1">Cataract (with non‐obstructive azoospermia)</td><td align="left" rowspan="1" colspan="1">613887</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TDRD7</italic>
+</td><td align="left" rowspan="1" colspan="1">23424</td><td align="left" rowspan="1" colspan="1">31048812<xref rid="andr13167-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">CHARGE syndrome</td><td align="left" rowspan="1" colspan="1">214800</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CHD7</italic>
+</td><td align="left" rowspan="1" colspan="1">55636</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">SEMA3E</italic>
+</td><td align="left" rowspan="1" colspan="1">9723</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Complex digit malformation in combination</td><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">PDHA2</italic>
+</td><td align="left" rowspan="1" colspan="1">5161</td><td align="left" rowspan="1" colspan="1">29581481<xref rid="andr13167-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Cone‐rod degeneration with spermatogenic failure</td><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TTLL5</italic>
+</td><td align="left" rowspan="1" colspan="1">23093</td><td align="left" rowspan="1" colspan="1">28173158<xref rid="andr13167-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Congenital chloride diarrhea</td><td align="left" rowspan="1" colspan="1">214700</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">SLC26A3</italic>
+</td><td align="left" rowspan="1" colspan="1">1811</td><td align="left" rowspan="1" colspan="1">16412765<xref rid="andr13167-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Congenital adrenal hyperplasia</td><td align="left" rowspan="1" colspan="1">201910</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CYP21A2</italic>
+</td><td align="left" rowspan="1" colspan="1">2600</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">22215337<xref rid="andr13167-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, 26666213<xref rid="andr13167-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Cushing syndrome</td><td align="left" rowspan="1" colspan="1">615830</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">PRKACA</italic>
+</td><td align="left" rowspan="1" colspan="1">5566</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">195973<xref rid="andr13167-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>*, 7650310<xref rid="andr13167-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>*, 4835085<xref rid="andr13167-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>*</td></tr><tr><td align="left" rowspan="1" colspan="1">Cystic fibrosis</td><td align="left" rowspan="1" colspan="1">219700</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FCGR2A</italic>
+</td><td align="left" rowspan="1" colspan="1">3616</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CFTR</italic>
+</td><td align="left" rowspan="1" colspan="1">1884</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TGFB1</italic>
+</td><td align="left" rowspan="1" colspan="1">11766</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Deafness‐Infertility Syndrome</td><td align="left" rowspan="1" colspan="1">611102</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CATSPER2</italic>
+</td><td align="left" rowspan="1" colspan="1">117155</td><td align="left" rowspan="1" colspan="1">
+<p>17098888<xref rid="andr13167-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</p>
+<p>30629171<xref rid="andr13167-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">STRC</italic>
+</td><td align="left" rowspan="1" colspan="1">161497</td><td align="left" rowspan="1" colspan="1">17098888<xref rid="andr13167-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Deafness with immotile sperm</td><td align="left" rowspan="1" colspan="1">PS258150, 608653</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CDC14A</italic>
+</td><td align="left" rowspan="1" colspan="1">8556</td><td align="left" rowspan="1" colspan="1">OMIM, 29293958<xref rid="andr13167-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Denys‐Drash syndrome</td><td align="left" rowspan="1" colspan="1">194080</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">WT1</italic>
+</td><td align="left" rowspan="1" colspan="1">7490</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1">Frasier syndrome</td><td align="left" rowspan="1" colspan="1">136680</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">WT1</italic>
+</td><td align="left" rowspan="1" colspan="1">7490</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1">Growth hormone deficiency (type II)</td><td align="left" rowspan="1" colspan="1">173100</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">GH1</italic>
+</td><td align="left" rowspan="1" colspan="1">2688</td><td align="left" rowspan="1" colspan="1">17132747<xref rid="andr13167-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Kallmann syndrome</td><td align="left" rowspan="1" colspan="1">308700</td><td align="left" rowspan="1" colspan="1">ANOS1</td><td align="left" rowspan="1" colspan="1">3730</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CHD7</italic>
+</td><td align="left" rowspan="1" colspan="1">55636</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DUSP6</italic>
+</td><td align="left" rowspan="1" colspan="1">3072</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FEZF1</italic>
+</td><td align="left" rowspan="1" colspan="1">22788</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FGF17</italic>
+</td><td align="left" rowspan="1" colspan="1">3673</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FGF8</italic>
+</td><td align="left" rowspan="1" colspan="1">2253</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FGFR1</italic>
+</td><td align="left" rowspan="1" colspan="1">2260</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FLRT3</italic>
+</td><td align="left" rowspan="1" colspan="1">3762</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FSHB</italic>
+</td><td align="left" rowspan="1" colspan="1">3964</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">GNRH1</italic>
+</td><td align="left" rowspan="1" colspan="1">4419</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">GNRHR</italic>
+</td><td align="left" rowspan="1" colspan="1">4412</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">HS6ST1</italic>
+</td><td align="left" rowspan="1" colspan="1">5201</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">IL17RD</italic>
+</td><td align="left" rowspan="1" colspan="1">17616</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">KISS1</italic>
+</td><td align="left" rowspan="1" colspan="1">6341</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">KISS1R</italic>
+</td><td align="left" rowspan="1" colspan="1">4510</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">LHB</italic>
+</td><td align="left" rowspan="1" colspan="1">6584</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">NDNF</italic>
+</td><td align="left" rowspan="1" colspan="1">26256</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">NSMF</italic>
+</td><td align="left" rowspan="1" colspan="1">29843</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">PROK2</italic>
+</td><td align="left" rowspan="1" colspan="1">60675</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">PROKR2</italic>
+</td><td align="left" rowspan="1" colspan="1">128674</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">SEMA3A</italic>
+</td><td align="left" rowspan="1" colspan="1">10723</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">SPRY4</italic>
+</td><td align="left" rowspan="1" colspan="1">15533</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TAC3</italic>
+</td><td align="left" rowspan="1" colspan="1">11521</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TACR3</italic>
+</td><td align="left" rowspan="1" colspan="1">11528</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">WDR11</italic>
+</td><td align="left" rowspan="1" colspan="1">13831</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Kartagener syndrome</td><td align="left" rowspan="1" colspan="1">244400</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNAI1</italic>
+</td><td align="left" rowspan="1" colspan="1">27019</td><td align="left" rowspan="1" colspan="1">OMIM, 11231901<xref rid="andr13167-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, 11713099<xref rid="andr13167-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Leber congenital amaurosis</td><td align="left" rowspan="1" colspan="1">611755</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CEP290</italic>
+</td><td align="left" rowspan="1" colspan="1">80184</td><td align="left" rowspan="1" colspan="1">22355252<xref rid="andr13167-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Congenital generalized lipodystrophy</td><td align="left" rowspan="1" colspan="1">269700</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">BSCL2</italic>
+</td><td align="left" rowspan="1" colspan="1">26580</td><td align="left" rowspan="1" colspan="1">24778225<xref rid="andr13167-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Muckle‐Wells syndrome</td><td align="left" rowspan="1" colspan="1">191900</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">NLRP3</italic>
+</td><td align="left" rowspan="1" colspan="1">114548</td><td align="left" rowspan="1" colspan="1">22512814<xref rid="andr13167-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Mulibrey nanism</td><td align="left" rowspan="1" colspan="1">253250</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TRIM37</italic>
+</td><td align="left" rowspan="1" colspan="1">4591</td><td align="left" rowspan="1" colspan="1">21865362<xref rid="andr13167-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Noonan syndrome</td><td align="left" rowspan="1" colspan="1">163950</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">BRAF</italic>
+</td><td align="left" rowspan="1" colspan="1">673</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">KRAS</italic>
+</td><td align="left" rowspan="1" colspan="1">3845</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">LZTR1</italic>
+</td><td align="left" rowspan="1" colspan="1">8216</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">MRAS</italic>
+</td><td align="left" rowspan="1" colspan="1">7227</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">NRAS</italic>
+</td><td align="left" rowspan="1" colspan="1">4893</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">PTPN11</italic>
+</td><td align="left" rowspan="1" colspan="1">5781</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">RAF1</italic>
+</td><td align="left" rowspan="1" colspan="1">5894</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">RIT1</italic>
+</td><td align="left" rowspan="1" colspan="1">6016</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">RRAS2</italic>
+</td><td align="left" rowspan="1" colspan="1">17271</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">SOS1</italic>
+</td><td align="left" rowspan="1" colspan="1">6654</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">SOS2</italic>
+</td><td align="left" rowspan="1" colspan="1">6655</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Periventricular nodular heterotopia</td><td align="left" rowspan="1" colspan="1">300049</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FLNA</italic>
+</td><td align="left" rowspan="1" colspan="1">2316</td><td align="left" rowspan="1" colspan="1">28432720<xref rid="andr13167-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Persistent Müllerian duct syndrome</td><td align="left" rowspan="1" colspan="1">261550</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">AMH</italic>
+</td><td align="left" rowspan="1" colspan="1">268</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">AMHR2</italic>
+</td><td align="left" rowspan="1" colspan="1">269</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Polycystic kidney disease</td><td align="left" rowspan="1" colspan="1">173900</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">PKD1</italic>
+</td><td align="left" rowspan="1" colspan="1">9008</td><td align="left" rowspan="1" colspan="1">30333007<xref rid="andr13167-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Polyglandular autoimmune syndrome type I</td><td align="left" rowspan="1" colspan="1">240300</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">AIRE</italic>
+</td><td align="left" rowspan="1" colspan="1">326</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1">Polyglandular autoimmune syndrome type II</td><td align="left" rowspan="1" colspan="1">269200</td><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1">Primary ciliary dyskinesia 9</td><td align="left" rowspan="1" colspan="1">612444</td><td align="left" rowspan="1" colspan="1">DNAI2</td><td align="left" rowspan="1" colspan="1">64446</td><td align="left" rowspan="1" colspan="1">18950741<xref rid="andr13167-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Primary ciliary dyskinesia 10</td><td align="left" rowspan="1" colspan="1">612518</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF2</italic>
+</td><td align="left" rowspan="1" colspan="1">55172</td><td align="left" rowspan="1" colspan="1">19052621<xref rid="andr13167-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Primary ciliary dyskinesia 12</td><td align="left" rowspan="1" colspan="1">612650</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">RSPH9</italic>
+</td><td align="left" rowspan="1" colspan="1">221421</td><td align="left" rowspan="1" colspan="1">19200523<xref rid="andr13167-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Primary ciliary dyskinesia 14</td><td align="left" rowspan="1" colspan="1">613807</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CCDC39</italic>
+</td><td align="left" rowspan="1" colspan="1">339829</td><td align="left" rowspan="1" colspan="1">21131972<xref rid="andr13167-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, 22693285<xref rid="andr13167-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Primary ciliary dyskinesia 15</td><td align="left" rowspan="1" colspan="1">613808</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CCDC40</italic>
+</td><td align="left" rowspan="1" colspan="1">55036</td><td align="left" rowspan="1" colspan="1">22693285<xref rid="andr13167-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, 25619595<xref rid="andr13167-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, 29456554<xref rid="andr13167-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Primary ciliary dyskinesia 17</td><td align="left" rowspan="1" colspan="1">614679</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CCDC103</italic>
+</td><td align="left" rowspan="1" colspan="1">388389</td><td align="left" rowspan="1" colspan="1">25877373<xref rid="andr13167-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Primary ciliary dyskinesia 18</td><td align="left" rowspan="1" colspan="1">614874</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF5</italic>
+</td><td align="left" rowspan="1" colspan="1">54919</td><td align="left" rowspan="1" colspan="1">23040496<xref rid="andr13167-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Primary ciliary dyskinesia 19</td><td align="left" rowspan="1" colspan="1">614935</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">LRRC6</italic>
+</td><td align="left" rowspan="1" colspan="1">54562</td><td align="left" rowspan="1" colspan="1">23122589<xref rid="andr13167-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>, 29511670<xref rid="andr13167-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Primary ciliary dyskinesia 24</td><td align="left" rowspan="1" colspan="1">615481</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">RSPH1</italic>
+</td><td align="left" rowspan="1" colspan="1">89765</td><td align="left" rowspan="1" colspan="1">23993197<xref rid="andr13167-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Primary ciliary dyskinesia 25</td><td align="left" rowspan="1" colspan="1">615482</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF4</italic>
+</td><td align="left" rowspan="1" colspan="1">161582</td><td align="left" rowspan="1" colspan="1">23872636<xref rid="andr13167-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, 28801648<xref rid="andr13167-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Primary ciliary dyskinesia 32</td><td align="left" rowspan="1" colspan="1">616481</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">RSPH3</italic>
+</td><td align="left" rowspan="1" colspan="1">83861</td><td align="left" rowspan="1" colspan="1">26073779<xref rid="andr13167-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Primary ciliary dyskinesia 33</td><td align="left" rowspan="1" colspan="1">616726</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">GAS8</italic>
+</td><td align="left" rowspan="1" colspan="1">2622</td><td align="left" rowspan="1" colspan="1">27120127<xref rid="andr13167-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Primary ciliary dyskinesia 34</td><td align="left" rowspan="1" colspan="1">617091</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNAJB13</italic>
+</td><td align="left" rowspan="1" colspan="1">374407</td><td align="left" rowspan="1" colspan="1">27486783<xref rid="andr13167-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Primary ciliary dyskinesia 36</td><td align="left" rowspan="1" colspan="1">300991</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF6</italic>
+</td><td align="left" rowspan="1" colspan="1">139212</td><td align="left" rowspan="1" colspan="1">28041644<xref rid="andr13167-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>, 28176794<xref rid="andr13167-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Tangier disease</td><td align="left" rowspan="1" colspan="1">205400</td><td align="left" rowspan="1" colspan="1">ABCA1</td><td align="left" rowspan="1" colspan="1">19</td><td align="left" rowspan="1" colspan="1">29198592<xref rid="andr13167-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Testicular amyloidosis</td><td align="left" rowspan="1" colspan="1">105200</td><td align="left" rowspan="1" colspan="1">APOA1</td><td align="left" rowspan="1" colspan="1">335</td><td align="left" rowspan="1" colspan="1">15131802<xref rid="andr13167-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref>, 17507040<xref rid="andr13167-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref>, 18285420<xref rid="andr13167-bib-0054" ref-type="bibr">
+<sup>54</sup>
+</xref>, 24925720<xref rid="andr13167-bib-0055" ref-type="bibr">
+<sup>55</sup>
+</xref>, 25565309<xref rid="andr13167-bib-0056" ref-type="bibr">
+<sup>56</sup>
+</xref>, 29446975<xref rid="andr13167-bib-0057" ref-type="bibr">
+<sup>57</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Woodhouse‐Sakati Syndrome</td><td align="left" rowspan="1" colspan="1">241080</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DCAF17</italic>
+</td><td align="left" rowspan="1" colspan="1">80067</td><td align="left" rowspan="1" colspan="1">21304230<xref rid="andr13167-bib-0058" ref-type="bibr">
+<sup>58</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">XX male syndrome</td><td align="left" rowspan="1" colspan="1">400045</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">SRY</italic>
+</td><td align="left" rowspan="1" colspan="1">6736</td><td align="left" rowspan="1" colspan="1">24379036<xref rid="andr13167-bib-0059" ref-type="bibr">
+<sup>59</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Young syndrome</td><td align="left" rowspan="1" colspan="1">279000</td><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">10770909<xref rid="andr13167-bib-0060" ref-type="bibr">
+<sup>60</sup>
+</xref>*</td></tr><tr><td colspan="5" align="left" rowspan="1">
+<bold>Numerical and structural variations in chromosomes</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Down syndrome</td><td align="left" rowspan="1" colspan="1">190685</td><td colspan="2" align="left" rowspan="1">Trisomy 21</td><td align="left" rowspan="1" colspan="1">13833938<xref rid="andr13167-bib-0061" ref-type="bibr">
+<sup>61</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Jacobs syndrome</td><td align="left" rowspan="1" colspan="1">ORPHA:8</td><td colspan="2" align="left" rowspan="1">47, XYY</td><td align="left" rowspan="1" colspan="1">21671976<xref rid="andr13167-bib-0062" ref-type="bibr">
+<sup>62</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Kearns‐Sayre syndrome</td><td align="left" rowspan="1" colspan="1">530000</td><td colspan="2" align="left" rowspan="1">various mitochondrial deletions</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1">Klinefelter syndrome</td><td align="left" rowspan="1" colspan="1">/</td><td colspan="2" align="left" rowspan="1">47, XXY</td><td align="left" rowspan="1" colspan="1">17415352<xref rid="andr13167-bib-0063" ref-type="bibr">
+<sup>63</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Prader‐Willi syndrome</td><td align="left" rowspan="1" colspan="1">176270</td><td colspan="2" align="left" rowspan="1">del15q11‐q13</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr><tr><td align="left" rowspan="1" colspan="1">Ring chromosome Y syndrome</td><td align="left" rowspan="1" colspan="1">ORPHA:261529</td><td colspan="2" align="left" rowspan="1">r(Y)</td><td align="left" rowspan="1" colspan="1">15214019<xref rid="andr13167-bib-0064" ref-type="bibr">
+<sup>64</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">WAGR syndrome</td><td align="left" rowspan="1" colspan="1">194072</td><td colspan="2" align="left" rowspan="1">Deletions of 11p3</td><td align="left" rowspan="1" colspan="1">OMIM</td></tr></tbody></table><table-wrap-foot><fn id="andr13167-tbl1-note-0001"><p>Note: /: unknown/not available; *: the reference associated male infertility to the syndrome, but did not conduct a molecular analysis for the cause of infertility in the patient.</p></fn><fn id="andr13167-tbl1-note-0002"><label>
+<sup>a</sup>
+</label><p>Six‐digit identifier in the Online Mendelian Inheritance in Man (OMIM) database.</p></fn><fn id="andr13167-tbl1-note-0003"><label>
+<sup>b</sup>
+</label><p>Gene symbol; HUGO Gene Nomenclature Committee (HGNC) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.genenames.org" ext-link-type="uri">http://www.genenames.org</ext-link>).</p></fn><fn id="andr13167-tbl1-note-0004"><label>
+<sup>c</sup>
+</label><p>NCBI gene ID.</p></fn><fn id="andr13167-tbl1-note-0005"><label>
+<sup>d</sup>
+</label><p>PMID: PubMed identifier number.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Fifty‐six of the 63 syndromes are associated with sequence variations in genes, including nine that are associated with multiple genes: Bardet–Biedl syndrome (BBS), Beckwith–Wiedemann syndrome (BWS), CHARGE syndrome, Deafness‐Infertility syndrome (DIS), Kallmann syndrome, Kartagener syndrome, Noonan syndrome, and Persistent Müllerian duct syndrome. Syndromes with the highest number of associated genes are Kallmann (<italic toggle="yes">ANOS1</italic>, <italic toggle="yes">CHD7</italic>, <italic toggle="yes">DUSP6</italic>, <italic toggle="yes">FEZF1</italic>, <italic toggle="yes">FGF17</italic>, <italic toggle="yes">FGF8</italic>, <italic toggle="yes">FGFR1</italic>, <italic toggle="yes">FLRT3</italic>, <italic toggle="yes">FSHB</italic>, <italic toggle="yes">GNRH1</italic>, <italic toggle="yes">GNRHR</italic>, <italic toggle="yes">HS6ST1</italic>, <italic toggle="yes">IL17RD</italic>, <italic toggle="yes">KISS1</italic>, <italic toggle="yes">KISS1R</italic>, <italic toggle="yes">LHB</italic>, <italic toggle="yes">NDNF</italic>, <italic toggle="yes">NSMF</italic>, <italic toggle="yes">PROK2</italic>, <italic toggle="yes">PROKR2</italic>, <italic toggle="yes">SEMA3A</italic>, <italic toggle="yes">SPRY4</italic>, <italic toggle="yes">TAC3</italic>, <italic toggle="yes">TACR3</italic>, <italic toggle="yes">WDR11</italic>) and Noonan syndrome (<italic toggle="yes">PTPN11</italic>, <italic toggle="yes">KRAS</italic>, <italic toggle="yes">SOS1</italic>, <italic toggle="yes">RAF1</italic>, <italic toggle="yes">NRAS</italic>, <italic toggle="yes">BRAF</italic>, <italic toggle="yes">LZTR1</italic>, <italic toggle="yes">SOS2</italic>, and <italic toggle="yes">RIT1</italic>). Seven of the 63 syndromes have numerical/structural variations of chromosomes, of which three have numerical variations (Down syndrome, Jacobs syndrome, and Klinefelter syndrome) and four have structural variations (Kearns–Sayre syndrome, Prader–Willi syndrome, ring chromosome Y syndrome, and WAGR syndrome). For abdominal obesity‐metabolic syndrome 1 (AOMS) and AOMS2, polyglandular autoimmune syndrome type II (PGA II), and Young syndrome, the molecular basis is still unknown.</p><p>The genomic locations of 93 genes were visualized in an idiogram (Figure <xref rid="andr13167-fig-0002" ref-type="fig">2</xref>). Genetic factors were found to be dispersed throughout the genome with no clusters or hotspots observed. However, chromosome 11 was found to contain the largest number of genes (ten) associated with syndromic male subfertility: <italic toggle="yes">H19‐ICR</italic>, <italic toggle="yes">KCNQ1OT1</italic>, and <italic toggle="yes">CDKN1C</italic> are associated with BWS, <italic toggle="yes">FSHB</italic> with Kallmann syndrome, <italic toggle="yes">RRAS2</italic> with Noonan syndrome, <italic toggle="yes">BSCL2</italic> with Congenital generalized lipodystrophy, <italic toggle="yes">DNAJB13</italic> with primary ciliary dystrophy, <italic toggle="yes">APOA1</italic> with testicular amyloidosis, <italic toggle="yes">BBS1</italic> with BBS, and <italic toggle="yes">WT1</italic> with Denys–Drash syndrome and Frasier syndrome. With the exception of chromosomes 13 and 18, there is at least one gene associated with male subfertility located on every other chromosome. The exact cytogenetic locations of all the genes depicted in the idiogram are presented in Table <xref rid="andr13167-supitem-0003" ref-type="supplementary-material">S1</xref>.</p><fig position="float" fig-type="FIGURE" id="andr13167-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Idiogram depicting genes associated with the cataloged syndromes associated with male subfertility. Legend: Blue, genes are associated with syndromes with reduced male fertility due to spermatogenic defects only. Green, genes are associated with syndromes with reduced male fertility due to both spermatogenic defects and other causes that could lead to male infertility. Red, genes are associated with syndromes in which male subfertility/infertility occurs solely due to obstructive azoospermia, hypogonadism, cryptorchidism, and/or hypospadias</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="ANDR-10-720-g001.jpg"/></fig></sec><sec id="andr13167-sec-0110"><label>3.2</label><title>Visualization of the genome–phenome network</title><p>The obtained syndromic forms of male subfertility/infertility, together with the corresponding genes and symptoms affecting male fertility, were visualized in the form of a genome–phenome network (Figure <xref rid="andr13167-fig-0003" ref-type="fig">3</xref>). The causes of decreased male fertility were presented as nine clinical features, including five spermatogenic defects: nonobstructive azoospermia (the absence of sperm in seminal fluid), oligospermia (&lt;15 million sperm/ml of seminal fluid), severe oligospermia (&lt;5 million sperm/ml of seminal fluid), asthenozoospermia (reduced sperm motility), and teratozoospermia (abnormal sperm morphology), and four other causes for decreased male fertility: obstructive azoospermia, hypogonadism (defects in the production of sex hormones), hypospadias (abnormal positioning of the urethral opening), and cryptorchidism (undescended testes; the failure of at least one testis and associated structures to descend to their usual position in the scrotum during fetal development).<xref rid="andr13167-bib-0090" ref-type="bibr">
+<sup>90</sup>
+</xref> Two categories of connections were used in the visualization step: (1) between syndromes and symptoms, and (2) between syndromes and genes.</p><fig position="float" fig-type="FIGURE" id="andr13167-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Network of syndromes, symptoms and genes associated with syndromic male subfertility. Legend: Green, syndromes associated with reduced male fertility. Yellow, symptoms depicting causes for reduced male fertility. Green thinly lined rectangles, genes associated with the syndromes. Light gray lines, connect symptoms and syndromes. Dark gray lines, connect syndromes and genes. ASS, Aarskog–Scott syndrome; AOMS, abdominal obesity‐metabolic syndrome; AIS, androgen insensitivity syndrome; BBS, Bardet–Biedl syndrome; BWS, Beckwith–Wiedemann syndrome; CLD, congenital chloride diarrhea; CAH, congenital adrenal hyperplasia; CF, cystic fibrosis; DIS, deafness–infertility syndrome; DDS, Denys–Drash syndrome; FS, Frasier syndrome; IGHD, isolated growth hormone deficiency; LCA, Leber congenital amaurosis; MWS, Muckle–Wells syndrome; MUL, Mulibrey nanism; NS, Noonan syndrome; PVNH, periventricular nodular heterotopia; PMDS, persistent Mullerian duct syndrome; PKD, polycystic kidneys; PGA, polyglandular autoimmune syndrome; PCD, primary ciliary dyskinesia; TGD, Tangier disease; WDSKS, Woodhouse‐Sekati syndrome; KSS, Kearns–Sayre syndrome; PWS, Prader–Willi syndrome</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="ANDR-10-720-g002.jpg"/></fig><p>The network consists of 165 nodes, 63 syndromes, nine symptoms, and 93 genes, connected by 216 edges. Among the syndromes, Kallmann and Noonan syndromes have the most connections to other nodes, 27 and 12, respectively. Kallmann syndrome is connected to two nodes with symptoms (cryptorchidism and hypogonadism), and 25 nodes with genes. Noonan syndrome is connected to three nodes with symptoms (nonobstructive azoospermia, oligospermia, and cryptorchidism), and nine nodes with genes. The symptom nodes with the most connections are asthenozoospermia and oligospermia with 23 edges, followed by non‐obstructive azoospermia and cryptorchidism, with 14 and 16 edges, respectively. This indicates that they may be the leading causes for reduced male fertility among our cataloged syndromes. Two nodes representing associated genes were connected to more than one node representing syndromes: the <italic toggle="yes">CHD7</italic> gene, associated with both CHARGE and Kallman syndrome, and the <italic toggle="yes">WT1</italic> gene, associated with Denys–Drash and Frasier syndrome. In the former case, the causes for impaired male fertility are cryptorchidism and hypogonadism, and in the latter case, both include gonadal dysgenesis such as cryptorchidism and hypospadias. Thirty‐six genes are exclusively associated with syndromes in which spermatogenic defects are the only reason for reduced male fertility, mostly asthenozoospermia and azoospermia. Eighteen genes are associated with syndromes that have both spermatogenic defects and other causes for decreased male fertility, mostly cryptorchidism. Thirty‐nine genes have been associated with syndromes in which male fertility is impaired solely due to causes such as cryptorchidism, hypogonadism, and/or hypospadias (Table <xref rid="andr13167-supitem-0003" ref-type="supplementary-material">S1</xref>).</p><p>The results of the protein–protein interaction analysis for 93 genes associated with syndromic male infertility performed using the STRING tool<xref rid="andr13167-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> is presented in Figure <xref rid="andr13167-supitem-0001" ref-type="supplementary-material">S1</xref>. The protein–protein interaction network (PPIN) with connections between 91 nodes and 412 edges shows significantly more interactions than expected (PPI enrichment <italic toggle="yes">p</italic>‐value &lt; 1.0 × 10<sup>−16</sup>), indicating that these proteins are biologically connected as a group. The obtained PPIN now enables the prediction of novel candidate genes for male subfertility based on interacting neighbors. Functional enrichment analysis based on the PPIN revealed KEGG associated pathways: renal cell carcinoma, GnRH signaling pathway, GnRH secretion, chronic myeloid leukemia, and acute myeloid leukemia.</p></sec><sec id="andr13167-sec-0120"><label>3.3</label><title>Visualization of the phenome network</title><p>The syndromes investigated in the present study are associated with a range of various clinical features, including male subfertility/infertility, which are further organized into categories. All symptoms and corresponding categories associated with the studied syndromes were obtained from the HPO and presented in Table <xref rid="andr13167-supitem-0004" ref-type="supplementary-material">S2</xref> along with male subfertility/infertility information obtained from the literature inspected in the present study. The 662 clinical features of investigated syndromes are arranged into 25 categories listed along with the number of syndromes associated with the relevant category: genitourinary system (47), cardiovascular (33), growth (30), head and neck (28), endocrine (25), respiratory system (24), nervous system (21), ear (19), eye (19), metabolism/laboratory abnormality (19), skin, hair, and nails (19), digestive system (17), limbs (15), skeletal system (15), immunology (14), musculature (12), neoplasm (10), blood and blood‐forming tissues (8), connective tissue (8), breast (6), prenatal and birth (4), voice (4), cellular phenotype (1), and constitutional symptom (1). A network graph of all syndromes, categories of clinical features, and infertility traits was visualized in Figure <xref rid="andr13167-fig-0004" ref-type="fig">4</xref>. The network consists of 102 nodes: 25 categories of clinical features, 14 infertility traits, and 63 syndromes, which are connected by 557 edges.</p><fig position="float" fig-type="FIGURE" id="andr13167-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Phenome network of syndromes and associated categories of clinical features. The categories were obtained from the HPO, and information on reduced fertility was obtained from the HPO and case reports from this study. Each category includes many clinical features, for example, BWS is associated with many clinical features that are arranged in the HPO into 15 categories, such as the cardiovascular category including cardiomegaly and cardiomyopathy, and head and neck category, including Dandy–Walker malformation, midface retrusion, coarse facial features, prominent occiput, large fontanelles and prominent metopic ridge. Size of the nodes denotes the number of connections to other nodes. Legend, Green, syndromes, associated with reduced male fertility. Orange, categories of clinical features, associated with investigated syndromes. Yellow, symptoms, depicting causes for reduced male fertility. ASS, Aarskog‐Scott syndrome; AOMS, abdominal obesity‐metabolic syndrome; AIS, androgen insensitivity syndrome; BBS, Bardet–Biedl syndrome; BWS, Beckwith–Wiedemann syndrome; CLD, congenital chloride diarrhea; CAH, congenital adrenal hyperplasia; CF, cystic fibrosis; DIS, deafness–infertility syndrome; DDS, Denys–Drash syndrome; FS, Frasier syndrome; IGHD, isolated growth hormone deficiency; LCA, Leber congenital amaurosis; MWS, Muckle–Wells syndrome; MUL, Mulibrey nanism; NS, Noonan syndrome; PVNH, periventricular nodular heterotopia; PMDS, persistent Mullerian duct syndrome; PKD, polycystic kidneys; PGA, polyglandular autoimmune syndrome; PCD, primary ciliary dyskinesia; TGD, Tangier disease; WDSKS, Woodhouse–Sekati syndrome; KSS, Kearns–Sayre syndrome; PWS, Prader–Willi syndrome</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="ANDR-10-720-g004.jpg"/></fig><p>In addition, a visual presentation (Figure <xref rid="andr13167-supitem-0002" ref-type="supplementary-material">S2</xref>) of all syndromes and associated clinical features was created. The network is comprised of 725 nodes and 1234 edges. The nodes represent 63 syndromes and 662 clinical features, including causes for decreased male fertility.</p></sec></sec><sec id="andr13167-sec-0130"><label>4</label><title>DISCUSSION AND CONCLUSION</title><p>Medical professionals working in andrology need to understand a myriad of genetic abnormalities that alter male fertility so that they can properly counsel couples seeking fertility treatment.<xref rid="andr13167-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="andr13167-bib-0091" ref-type="bibr">
+<sup>91</sup>
+</xref>, <xref rid="andr13167-bib-0092" ref-type="bibr">
+<sup>92</sup>
+</xref> With the development of ART, males can father children if viable spermatozoa can be found; however, the spermatozoa of infertile males show an increased rate of DNA damage, aneuploidy, and structural chromosomal abnormalities, which poses a risk for passing genetic disorders to their offspring.<xref rid="andr13167-bib-0092" ref-type="bibr">
+<sup>92</sup>
+</xref> Therefore, preimplantation diagnostic procedures should be recommended. For this reason, the pathophysiology of syndromes with impaired male fertility should be further investigated to exclude the possibility of iatrogenically transmitted pathogenic variants. There may be other syndromes with impaired male fertility in the clinical picture; however, we were not able to retrieve them using our search criteria. A major reason for this could be the lack of emphasis on the status of fertility in the detection and reporting of rare syndromes.<xref rid="andr13167-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Many syndromes, such as Tangier disease and Mulibrey nanism, do not include the word “syndrome” in their names, which adds to the complexity of molecular syndromology field. On the contrary, Sertoli Cell Only (SCO) syndrome is characterized only by a complete or nearly complete absence of germ cells and because it is technically not a syndrome, SCO was not included in the present study. Consequently, there is a great need for more standardized nomenclature guidelines regarding the terminology used in publications for syndromes and clinical symptoms and their relation to ontology terms, such as OMIM, HPO, or DO (Disease Ontology). Furthermore, an estimate of how rare or common the occurrence of syndromic male infertility is within all the causes of male infertility in individual syndromes has yet to be determined.</p><p>Despite several advancements of the present study, our analysis has some limitations. (1) Case reports of patients diagnosed with a particular syndrome often present newborns or children, since early diagnosis is imperative for establishing prompt and efficient treatment ensuring a higher level of life quality compared to a later diagnosis. (2) Furthermore, case reports of syndromes, in which the reproductive system is not one of the main affected body parts, do not always specify the fertility status, since other symptoms may have a greater impact on the patient's quality of life. (3) Finally, some case reports do not include a molecular analysis of genetic variations associated with the syndrome analyzed and therefore, the molecular causes of subfertility/infertility in some syndromes still remain to be discovered.</p><p>In conclusion, to our knowledge, this study is the first review to focus solely on syndromic male infertility. Although several syndromes were considered, this review needs to be updated with upcoming and potentially overlooked studies. A similar approach could be applied in the future also to other syndromic studies, such as syndromic obesity and other syndromic diseases.</p></sec><sec sec-type="COI-statement" id="andr13167-sec-0150"><title>CONFLICT OF INTEREST</title><p>The authors have declared no conflict of interest.</p></sec><sec id="andr13167-sec-0160"><title>AUTHOR CONTRIBUTIONS</title><p>ŠM and ŽK performed literature screening, curated and interpreted the data, visualized the network using Cytoscape, and drafted the manuscript. ŽK visualized the network using Gephi. NP visualized the idiogram using program R, package karyoplotR. TK and BP conceptualized and coordinated the study and revised the manuscript, furthermore, BP provided scientific advice from the clinical perspective. SH revised the manuscript and interpreted the data. All authors approved the final manuscript.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="andr13167-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supplementary figure 1. Results of the gene set enrichment analysis and visualization of protein interactions of 93 genes associated with syndromic male infertility using STRING bioinformatics tool.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ANDR-10-720-s003.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="andr13167-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>Supplementary figure S2</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ANDR-10-720-s002.pdf" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="andr13167-supitem-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>Supplementary table 1. Chromosomal locations of 93 genes associated with syndromic male subfertility.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ANDR-10-720-s001.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="andr13167-supitem-0004" position="float" content-type="local-data" orientation="portrait"><caption><p>Supplementary table S2</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ANDR-10-720-s004.xlsx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="andr13167-sec-0140"><title>ACKNOWLEDGMENTS</title><p>This work was supported by the Slovenian Research Agency (ARRS) through the research program Comparative genomics and genome biodiversity (P4‐0220) and Junior researcher grant (ŠM).</p></ack><ref-list id="andr13167-bibl-0001"><title>REFERENCES</title><ref id="andr13167-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="andr13167-cit-0001">
+<string-name name-style="western">
+<surname>Krausz</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cioppi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Riera‐Escamilla</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Testing for genetic contributions to infertility: potential clinical impact</article-title>. <source>Expert Rev Mol Diagn</source>. <year>2018</year>;<volume>18</volume>(<issue>4</issue>):<fpage>331</fpage>–<lpage>346</lpage>. <pub-id pub-id-type="doi">10.1080/14737159.2018.1453358</pub-id>
+<pub-id pub-id-type="pmid">29540081</pub-id></mixed-citation></ref><ref id="andr13167-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="andr13167-cit-0002">
+<string-name name-style="western">
+<surname>Shima</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McLean</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCarrey</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Griswold</surname>
+<given-names>MD</given-names>
+</string-name>. <article-title>The murine testicular transcriptome: characterizing gene expression in the testis during the progression of spermatogenesis</article-title>. <source>Biol Reprod</source>. <year>2004</year>;<volume>71</volume>(<issue>1</issue>):<fpage>319</fpage>–<lpage>330</lpage>. <pub-id pub-id-type="doi">10.1095/biolreprod.103.026880</pub-id>
+<pub-id pub-id-type="pmid">15028632</pub-id></mixed-citation></ref><ref id="andr13167-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="andr13167-cit-0003">
+<string-name name-style="western">
+<surname>Gabrielsen</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tanrikut</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Chronic exposures and male fertility: the impacts of environment, diet, and drug use on spermatogenesis</article-title>. <source>Andrology</source>. <year>2016</year>;<volume>4</volume>(<issue>4</issue>):<fpage>648</fpage>–<lpage>661</lpage>. <pub-id pub-id-type="doi">10.1111/andr.12198</pub-id>
+<pub-id pub-id-type="pmid">27230702</pub-id></mixed-citation></ref><ref id="andr13167-bib-0004"><label>4</label><mixed-citation publication-type="miscellaneous" id="andr13167-cit-0004">
+<string-name name-style="western">
+<surname>Rowe</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Comhaire</surname>
+<given-names>FH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hargreave</surname>
+<given-names>TB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mahmoud</surname>
+<given-names>AMA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Organization</surname>
+<given-names>WH</given-names>
+</string-name>. <article-title>WHO manual for the standardized investigation, diagnosis and management of the infertile male</article-title>. Cambridge University Press.</mixed-citation></ref><ref id="andr13167-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="andr13167-cit-0005">
+<string-name name-style="western">
+<surname>Jungwirth</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Diemer</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dohle</surname>
+<given-names>GR</given-names>
+</string-name>, et al. <source>EAU Guidelines on Male Infertility</source>. <year>2015</year>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://uroweb.org/eau-guidelines/discontinued-topics/male-infertility" ext-link-type="uri">https://uroweb.org/eau‐guidelines/discontinued‐topics/male‐infertility</ext-link>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.eururo.2005.06.002</pub-id><pub-id pub-id-type="pmid">16005562</pub-id></mixed-citation></ref><ref id="andr13167-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="andr13167-cit-0006">
+<string-name name-style="western">
+<surname>Traven</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ogrinc</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kunej</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Initiative for standardization of reporting genetics of male infertility</article-title>. <source>Syst Biol Reprod Med</source>. <year>2017</year>;<volume>63</volume>(<issue>1</issue>):<fpage>58</fpage>–<lpage>66</lpage>. <pub-id pub-id-type="doi">10.1080/19396368.2016.1250181</pub-id>
+<pub-id pub-id-type="pmid">27870555</pub-id></mixed-citation></ref><ref id="andr13167-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="andr13167-cit-0007">
+<string-name name-style="western">
+<surname>Meschede</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Horst</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>The molecular genetics of male infertility</article-title>. <source>Mol Hum Reprod</source>. <year>1997</year>;<volume>3</volume>(<issue>5</issue>):<fpage>419</fpage>–<lpage>430</lpage>. <pub-id pub-id-type="doi">10.1093/molehr/3.5.419</pub-id>
+<pub-id pub-id-type="pmid">9239727</pub-id></mixed-citation></ref><ref id="andr13167-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="andr13167-cit-0008">
+<string-name name-style="western">
+<surname>Krausz</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Riera‐Escamilla</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Genetics of male infertility</article-title>. <source>Nat Rev Urol</source>. <year>2018</year>;<volume>15</volume>(<issue>6</issue>):<fpage>369</fpage>–<lpage>384</lpage>. <pub-id pub-id-type="doi">10.1038/s41585-018-0003-3</pub-id>
+<pub-id pub-id-type="pmid">29622783</pub-id></mixed-citation></ref><ref id="andr13167-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="andr13167-cit-0009">
+<string-name name-style="western">
+<surname>Oud</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volozonoka</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smits</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vissers</surname>
+<given-names>LELM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramos</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Veltman</surname>
+<given-names>JA</given-names>
+</string-name>. <article-title>A systematic review and standardized clinical validity assessment of male infertility genes</article-title>. <source>Hum Reprod Oxford Engl</source>. <year>2019</year>;<volume>34</volume>(<issue>5</issue>):<fpage>932</fpage>–<lpage>941</lpage>. <pub-id pub-id-type="doi">10.1093/humrep/dez022</pub-id>
+<pub-id pub-id-type="pmcid">PMC6505449</pub-id><pub-id pub-id-type="pmid">30865283</pub-id></mixed-citation></ref><ref id="andr13167-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="andr13167-cit-0010">
+<string-name name-style="western">
+<surname>Bofinger</surname>
+<given-names>MK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Needham</surname>
+<given-names>DF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saldana</surname>
+<given-names>LR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sosnowski</surname>
+<given-names>JP</given-names>
+</string-name>, <article-title>Blough RI. 45,X/46,X,r(Y) karyotype transmitted by father to son after intracytoplasmic sperm injection for oligospermia. A case report</article-title>. <source>J Reprod Med</source>. <year>1999</year>;<volume>44</volume>(<issue>7</issue>):<fpage>645</fpage>–<lpage>648</lpage>.<pub-id pub-id-type="pmid">10442333</pub-id></mixed-citation></ref><ref id="andr13167-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="andr13167-cit-0011">
+<string-name name-style="western">
+<surname>Hempel</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buchholz</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Rare syndromes associated with infertility</article-title>. <source>J fur Reproduktionsmedizin Endokrinol</source>. <year>2009</year>;<volume>6</volume>(<issue>1</issue>):<fpage>24</fpage>–<lpage>26</lpage>.</mixed-citation></ref><ref id="andr13167-bib-0012"><label>12</label><mixed-citation publication-type="book" id="andr13167-cit-0012">
+<string-name name-style="western">
+<surname>Singh</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singh</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singh</surname>
+<given-names>K</given-names>
+</string-name>. <source>Syndromic Forms of Male Infertility</source>. In : <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Singh</surname>
+<given-names>R</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Singh</surname>
+<given-names>K</given-names>
+</string-name>
+</person-group>, eds. <publisher-name>Springer Nature</publisher-name>; <year>2017</year>. <pub-id pub-id-type="doi">10.1007/978-981-10-4017-7_8</pub-id>
+</mixed-citation></ref><ref id="andr13167-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="andr13167-cit-0013">
+<string-name name-style="western">
+<surname>Ogorevc</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dovc</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kunej</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Comparative genomics approach to identify candidate genetic loci for male fertility</article-title>. <source>Reprod Domest Anim</source>. <year>2011</year>;<volume>46</volume>(<issue>2</issue>):<fpage>229</fpage>–<lpage>239</lpage>. <pub-id pub-id-type="doi">10.1111/j.1439-0531.2010.01648.x</pub-id>
+<pub-id pub-id-type="pmid">20546184</pub-id></mixed-citation></ref><ref id="andr13167-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="andr13167-cit-0014">
+<string-name name-style="western">
+<surname>Urh</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kolenc</surname>
+<given-names>Ž</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hrovat</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Svet</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dovč</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kunej</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Molecular mechanisms of syndromic cryptorchidism: data synthesis of 50 studies and visualization of gene‐disease network</article-title>. <source>Front Endocrinol</source>. <year>2018</year>;<volume>9</volume>(<issue>JUL</issue>). <pub-id pub-id-type="doi">10.3389/fendo.2018.00425</pub-id>
+<pub-id pub-id-type="pmcid">PMC6070605</pub-id><pub-id pub-id-type="pmid">30093884</pub-id></mixed-citation></ref><ref id="andr13167-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="andr13167-cit-0015">
+<string-name name-style="western">
+<surname>Houston</surname>
+<given-names>BJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Riera‐Escamilla</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wyrwoll</surname>
+<given-names>MJ</given-names>
+</string-name>, et al. <article-title>A systematic review of the validated monogenic causes of human male infertility: 2020 update and a discussion of emerging gene–disease relationships</article-title>. <source>Hum Reprod Update</source>. <year>2021</year>;<volume>28</volume>(<issue>1</issue>):<fpage>15</fpage>–<lpage>19</lpage>. <pub-id pub-id-type="doi">10.1093/humupd/dmab030</pub-id>
+<pub-id pub-id-type="pmid">34498060</pub-id><pub-id pub-id-type="pmcid">PMC8730311</pub-id></mixed-citation></ref><ref id="andr13167-bib-0016"><label>16</label><mixed-citation publication-type="miscellaneous" id="andr13167-cit-0016">
+<article-title>“Prevalence of Rare Diseases: Bibliographic Data”, Orphanet Report Series, Rare Diseases Collection, January 2021</article-title>, Number 1: Diseases Listed in Alphabetical Order. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.orpha.net/orphacom/cahiers/docs/GB/Prevalence_of_rare_diseases_by_alphabetical_list.pdf" ext-link-type="uri">https://www.orpha.net/orphacom/cahiers/docs/GB/Prevalence_of_rare_diseases_by_alphabetical_list.pdf</ext-link>.</mixed-citation></ref><ref id="andr13167-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="andr13167-cit-0017">
+<string-name name-style="western">
+<surname>Amberger</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bocchini</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schiettecatte</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scott</surname>
+<given-names>AF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hamosh</surname>
+<given-names>A.</given-names>
+</string-name>
+<article-title>OMIM.org: Online Mendelian Inheritance in Man (OMIM®), an online catalog of human genes and genetic disorders</article-title>. <source>Nucleic Acids Res</source>. <year>2015</year>;<volume>43</volume>(<issue>D1</issue>):<fpage>D789</fpage>–<lpage>D798</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gku1205</pub-id>
+<pub-id pub-id-type="pmid">25428349</pub-id><pub-id pub-id-type="pmcid">PMC4383985</pub-id></mixed-citation></ref><ref id="andr13167-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="andr13167-cit-0018">
+<string-name name-style="western">
+<surname>Köhler</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carmody</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vasilevsky</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>Expansion of the Human Phenotype Ontology (HPO) knowledge base and resources</article-title>. <source>Nucleic Acids Res</source>. <year>2019</year>;<volume>47</volume>(<issue>D1</issue>):<fpage>D1018</fpage>–<lpage>D1027</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gky1105</pub-id>
+<pub-id pub-id-type="pmid">30476213</pub-id><pub-id pub-id-type="pmcid">PMC6324074</pub-id></mixed-citation></ref><ref id="andr13167-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="andr13167-cit-0019">
+<string-name name-style="western">
+<surname>Gray</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yates</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seal</surname>
+<given-names>RL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wright</surname>
+<given-names>MW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bruford</surname>
+<given-names>EA</given-names>
+</string-name>. <article-title>Genenames.org: The HGNC resources in 2015</article-title>. <source>Nucleic Acids Res</source>. <year>2015</year>;<volume>43</volume>(<issue>D1</issue>):<fpage>D1079</fpage>–<lpage>D1085</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gku1071</pub-id>
+<pub-id pub-id-type="pmid">25361968</pub-id><pub-id pub-id-type="pmcid">PMC4383909</pub-id></mixed-citation></ref><ref id="andr13167-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="andr13167-cit-0020">
+<string-name name-style="western">
+<surname>Shannon</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Markiel</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ozier</surname>
+<given-names>O</given-names>
+</string-name>, et al. <article-title>Cytoscape: A software environment for integrated models of biomolecular interaction networks</article-title>. <source>Genome Res</source>. <year>2003</year>;<volume>13</volume>(<issue>11</issue>):<fpage>2498</fpage>–<lpage>2504</lpage>. <pub-id pub-id-type="doi">10.1101/gr.1239303</pub-id>
+<pub-id pub-id-type="pmid">14597658</pub-id><pub-id pub-id-type="pmcid">PMC403769</pub-id></mixed-citation></ref><ref id="andr13167-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="andr13167-cit-0021">
+<string-name name-style="western">
+<surname>Kinsella</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kähäri</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haider</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Ensembl BioMarts: a hub for data retrieval across taxonomic space</article-title>. <source>Database</source>. <year>2011</year>;<fpage>2011</fpage>. <pub-id pub-id-type="doi">10.1093/database/bar030</pub-id>
+<pub-id pub-id-type="pmcid">PMC3170168</pub-id><pub-id pub-id-type="pmid">21785142</pub-id></mixed-citation></ref><ref id="andr13167-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="andr13167-cit-0022">
+<string-name name-style="western">
+<surname>Yates</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Achuthan</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Akanni</surname>
+<given-names>W</given-names>
+</string-name>, et al. <article-title>Ensembl 2020</article-title>. <source>Nucleic Acids Res</source>. <year>2020</year>;<volume>48</volume>(<issue>D1</issue>):<fpage>D682</fpage>–<lpage>D688</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkz966</pub-id>
+<pub-id pub-id-type="pmid">31691826</pub-id><pub-id pub-id-type="pmcid">PMC7145704</pub-id></mixed-citation></ref><ref id="andr13167-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="andr13167-cit-0023">
+<string-name name-style="western">
+<surname>Gel</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Serra</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>KaryoploteR: An R/Bioconductor package to plot customizable genomes displaying arbitrary data</article-title>. <source>Bioinformatics</source>. <year>2017</year>;<volume>33</volume>(<issue>19</issue>):<fpage>3088</fpage>–<lpage>3090</lpage>. <pub-id pub-id-type="doi">10.1093/bioinformatics/btx346</pub-id>
+<pub-id pub-id-type="pmid">28575171</pub-id><pub-id pub-id-type="pmcid">PMC5870550</pub-id></mixed-citation></ref><ref id="andr13167-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="andr13167-cit-0024">
+<string-name name-style="western">
+<surname>Szklarczyk</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gable</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lyon</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>STRING v11: protein‐protein association networks with increased coverage, supporting functional discovery in genome‐wide experimental datasets</article-title>. <source>Nucleic Acids Res</source>. <year>2019</year>;<volume>47</volume>(<issue>D1</issue>):<fpage>D607</fpage>–<lpage>D613</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gky1131</pub-id>
+<pub-id pub-id-type="pmid">30476243</pub-id><pub-id pub-id-type="pmcid">PMC6323986</pub-id></mixed-citation></ref><ref id="andr13167-bib-0025"><label>25</label><mixed-citation publication-type="book" id="andr13167-cit-0025">
+<string-name name-style="western">
+<surname>Bastian</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heymann</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jacomy</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Gephi: an open source software for exploring and manipulating networks</article-title>. In: <article-title>International AAAI Conference on Weblogs and Social Medi</article-title>, <publisher-loc>San Jose</publisher-loc>, C<publisher-loc>A</publisher-loc>, 17‐20 May <year>2009</year>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.aaai.org/ocs/index.php/ICWSM/09/paper/view/154" ext-link-type="uri">http://www.aaai.org/ocs/index.php/ICWSM/09/paper/view/154</ext-link>.</mixed-citation></ref><ref id="andr13167-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="andr13167-cit-0026">
+<string-name name-style="western">
+<surname>Meschede</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rolf</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neugebauer</surname>
+<given-names>DC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Horst</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nieschlag</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Sperm acrosome defects in a patient with Aarskog‐Scott syndrome</article-title>. <source>Am J Med Genet</source>. <year>1996</year>;<volume>66</volume>(<issue>3</issue>):<fpage>340</fpage>–<lpage>342</lpage>. <pub-id pub-id-type="doi">10.1002/(SICI)1096-8628(19961218)66</pub-id>:3&lt;340::AID‐AJMG18&gt;3.0.CO;2‐M<pub-id pub-id-type="pmid">8985497</pub-id></mixed-citation></ref><ref id="andr13167-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="andr13167-cit-0027">
+<string-name name-style="western">
+<surname>Schoenmakers</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Agostini</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mitchell</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Mutations in the selenocysteine insertion sequence‐binding protein 2 gene lead to a multisystem selenoprotein deficiency disorder in humans</article-title>. <source>J Clin Invest</source>. <year>2010</year>;<volume>120</volume>(<issue>12</issue>):<fpage>4220</fpage>–<lpage>4235</lpage>. <pub-id pub-id-type="doi">10.1172/JCI43653</pub-id>
+<pub-id pub-id-type="pmid">21084748</pub-id><pub-id pub-id-type="pmcid">PMC2993594</pub-id></mixed-citation></ref><ref id="andr13167-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="andr13167-cit-0028">
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>YQ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tu</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meng</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Loss‐of‐function mutations in TDRD7 lead to a rare novel syndrome combining congenital cataract and nonobstructive azoospermia in humans</article-title>. <source>Genet Med</source>. <year>2019</year>;<volume>21</volume>(<issue>5</issue>):<fpage>1209</fpage>–<lpage>1217</lpage>. <pub-id pub-id-type="doi">10.1038/gim.2017.130</pub-id>
+<pub-id pub-id-type="pmid">31048812</pub-id></mixed-citation></ref><ref id="andr13167-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="andr13167-cit-0029">
+<string-name name-style="western">
+<surname>Ylldlrlm</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ouriachi</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Woehlbier</surname>
+<given-names>U</given-names>
+</string-name>, et al. <article-title>Linked homozygous BMPR1B and PDHA2 variants in a consanguineous family with complex digit malformation and male infertility</article-title>. <source>Euro J Hum Genet</source>. <year>2018</year>;<volume>26</volume>(<issue>6</issue>):<fpage>876</fpage>–<lpage>885</lpage>. <pub-id pub-id-type="doi">10.1038/s41431-018-0121-7</pub-id>
+<pub-id pub-id-type="pmcid">PMC5973948</pub-id><pub-id pub-id-type="pmid">29581481</pub-id></mixed-citation></ref><ref id="andr13167-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="andr13167-cit-0030">
+<string-name name-style="western">
+<surname>Bedoni</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haer‐Wigman</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vaclavik</surname>
+<given-names>V</given-names>
+</string-name>, et al. <article-title>Mutations in the polyglutamylase gene TTLL5, expressed in photoreceptor cells and spermatozoa, are associated with cone‐rod degeneration and reduced male fertility</article-title>. <source>Hum Mol Genet</source>. <year>2016</year>;<volume>25</volume>(<issue>20</issue>):<fpage>4546</fpage>–<lpage>4555</lpage>. <pub-id pub-id-type="doi">10.1093/hmg/ddw282</pub-id>
+<pub-id pub-id-type="pmid">28173158</pub-id></mixed-citation></ref><ref id="andr13167-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="andr13167-cit-0031">
+<string-name name-style="western">
+<surname>Höglund</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hihnala</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kujala</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tiitinen</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dunkel</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holmberg</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Disruption of the SLC26A3‐mediated anion transport is associated with male subfertility</article-title>. <source>Fertil Sterility</source>. <year>2006</year>;<volume>85</volume>(<issue>1</issue>):<fpage>232</fpage>–<lpage>235</lpage>. <pub-id pub-id-type="doi">10.1016/j.fertnstert.2005.06.043</pub-id>
+<pub-id pub-id-type="pmid">16412765</pub-id></mixed-citation></ref><ref id="andr13167-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="andr13167-cit-0032">
+<string-name name-style="western">
+<surname>Enzo Devoto</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marcia Madariaga</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fernández</surname>
+<given-names>W</given-names>
+</string-name>. <article-title>Alteración de la fertilidad masculine por hiperplasia suprarrenal congénita. Azoospermia reversible con terapia de glucocorticoide</article-title>. <source>Rev Med Chile</source>. <year>2011</year>;<volume>139</volume>(<issue>8</issue>):<fpage>1060</fpage>–<lpage>1065</lpage>. <pub-id pub-id-type="doi">10.4067/S0034-98872011000800012</pub-id>
+<pub-id pub-id-type="pmid">22215337</pub-id></mixed-citation></ref><ref id="andr13167-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="andr13167-cit-0033">
+<string-name name-style="western">
+<surname>King</surname>
+<given-names>TFJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williamson</surname>
+<given-names>EEJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Conway</surname>
+<given-names>GS</given-names>
+</string-name>. <article-title>Experience in optimizing fertility outcomes in men with congenital adrenal hyperplasia due to 21 hydroxylase deficiency</article-title>. <source>Clin Endocrinol</source>. <year>2016</year>;<volume>84</volume>(<issue>6</issue>):<fpage>830</fpage>–<lpage>836</lpage>. <pub-id pub-id-type="doi">10.1111/cen.13001</pub-id>
+<pub-id pub-id-type="pmid">26666213</pub-id></mixed-citation></ref><ref id="andr13167-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="andr13167-cit-0034">
+<string-name name-style="western">
+<surname>Smals</surname>
+<given-names>AGH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kloppenborg</surname>
+<given-names>PWC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benraad</surname>
+<given-names>TJ</given-names>
+</string-name>. <article-title>Plasma testosterone profiles in Cushing's syndrome</article-title>. <source>J Clin Endocrinol Metab</source>. <year>1977</year>;<volume>45</volume>(<issue>2</issue>):<fpage>240</fpage>–<lpage>245</lpage>. <pub-id pub-id-type="doi">10.1210/jcem-45-2-240</pub-id>
+<pub-id pub-id-type="pmid">195973</pub-id></mixed-citation></ref><ref id="andr13167-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="andr13167-cit-0035">
+<string-name name-style="western">
+<surname>Martin‐Du Pan</surname>
+<given-names>RC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aubert</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Biondo</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Campana</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Effect of gonadotrophins, testosterone and growth hormone on spermatogenesis in two hypophysectomy patients</article-title>. <source>J Gynecol Obstet Biol Reprod</source>. <year>1995</year>;<volume>24</volume>(<issue>4</issue>):<fpage>357</fpage>–<lpage>361</lpage>.<pub-id pub-id-type="pmid">7650310</pub-id></mixed-citation></ref><ref id="andr13167-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="andr13167-cit-0036">
+<string-name name-style="western">
+<surname>Gabrilove</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nicolis</surname>
+<given-names>GL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sohval</surname>
+<given-names>AR</given-names>
+</string-name>. <article-title>The testis in Cushing's syndrome</article-title>. <source>J Urol</source>. <year>1974</year>;<volume>112</volume>(<issue>1</issue>):<fpage>95</fpage>–<lpage>99</lpage>. <pub-id pub-id-type="doi">10.1016/S0022-5347(17)59651-2</pub-id>
+<pub-id pub-id-type="pmid">4835085</pub-id></mixed-citation></ref><ref id="andr13167-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="andr13167-cit-0037">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Malekpour</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Al‐Madani</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>Sensorineural deafness and male infertility: a contiguous gene deletion syndrome</article-title>. <source>J Med Genet</source>. <year>2017</year>;<volume>44</volume>:<fpage>233</fpage>–<lpage>240</lpage>. <pub-id pub-id-type="doi">10.1136/jmg.2006.045765</pub-id>
+<pub-id pub-id-type="pmcid">PMC2598039</pub-id><pub-id pub-id-type="pmid">17098888</pub-id></mixed-citation></ref><ref id="andr13167-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="andr13167-cit-0038">
+<string-name name-style="western">
+<surname>Kasturi</surname>
+<given-names>SS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tannir</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brannigan</surname>
+<given-names>RE</given-names>
+</string-name>. <article-title>The metabolic syndrome and male infertility</article-title>. <source>J Androl</source>. <year>2008</year>;<volume>29</volume>(<issue>3</issue>):<fpage>251</fpage>–<lpage>259</lpage>. <pub-id pub-id-type="doi">10.2164/jandrol.107.003731</pub-id>
+<pub-id pub-id-type="pmid">18222914</pub-id></mixed-citation></ref><ref id="andr13167-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="andr13167-cit-0039">
+<string-name name-style="western">
+<surname>Luo</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>HY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zou</surname>
+<given-names>QX</given-names>
+</string-name>, et al. <article-title>A novel copy number variation in CATSPER2 causes idiopathic male infertility with normal semen parameters</article-title>. <source>Hum Reprod</source>. <year>2019</year>;<volume>34</volume>(<issue>3</issue>):<fpage>414</fpage>–<lpage>423</lpage>. <pub-id pub-id-type="doi">10.1093/humrep/dey377</pub-id>
+<pub-id pub-id-type="pmid">30629171</pub-id></mixed-citation></ref><ref id="andr13167-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="andr13167-cit-0040">
+<string-name name-style="western">
+<surname>Imtiaz</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Belyantseva</surname>
+<given-names>IA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beirl</surname>
+<given-names>AJ</given-names>
+</string-name>, et al. <article-title>CDC14A phosphatase is essential for hearing and male fertility in mouse and human</article-title>. <source>Hum Mol Genet</source>. <year>2018</year>;<volume>27</volume>(<issue>5</issue>):<fpage>780</fpage>–<lpage>798</lpage>. <pub-id pub-id-type="doi">10.1093/hmg/ddx440</pub-id>
+<pub-id pub-id-type="pmid">29293958</pub-id><pub-id pub-id-type="pmcid">PMC6059191</pub-id></mixed-citation></ref><ref id="andr13167-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="andr13167-cit-0041">
+<string-name name-style="western">
+<surname>Turton</surname>
+<given-names>JPG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buchanan</surname>
+<given-names>CR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robinson</surname>
+<given-names>ICAF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aylwin</surname>
+<given-names>SJB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dattani</surname>
+<given-names>MT</given-names>
+</string-name>. <article-title>Evolution of gonadotropin deficiency in a patient with type II autosomal dominant GH deficiency</article-title>. <source>Euro J Endocrinol</source>. <year>2006</year>;<volume>155</volume>(<issue>6</issue>):<fpage>793</fpage>–<lpage>799</lpage>. <pub-id pub-id-type="doi">10.1530/eje.1.02293</pub-id>
+<pub-id pub-id-type="pmid">17132747</pub-id></mixed-citation></ref><ref id="andr13167-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="andr13167-cit-0042">
+<string-name name-style="western">
+<surname>Guichard</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harricane</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lafitte</surname>
+<given-names>JJ</given-names>
+</string-name>, et al. <article-title>Axonemal dynein intermediate‐chain gene (DNAI1) mutations result in situs inversus and primary ciliary dyskinesia (Kartagener syndrome)</article-title>. <source>Am J Hum Genet</source>. <year>2001</year>;<volume>68</volume>(<issue>4</issue>):<fpage>1030</fpage>–<lpage>1035</lpage>. <pub-id pub-id-type="doi">10.1086/319511</pub-id>
+<pub-id pub-id-type="pmid">11231901</pub-id><pub-id pub-id-type="pmcid">PMC1275621</pub-id></mixed-citation></ref><ref id="andr13167-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="andr13167-cit-0043">
+<string-name name-style="western">
+<surname>Zariwala</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noone</surname>
+<given-names>PG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sannuti</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Germline mutations in an intermediate chain dynein cause primary ciliary dyskinesia</article-title>. <source>Am J Respir Cell Mol Biol</source>. <year>2001</year>;<volume>25</volume>(<issue>5</issue>):<fpage>577</fpage>–<lpage>583</lpage>. <pub-id pub-id-type="doi">10.1165/ajrcmb.25.5.4619</pub-id>
+<pub-id pub-id-type="pmid">11713099</pub-id></mixed-citation></ref><ref id="andr13167-bib-0044"><label>44</label><mixed-citation publication-type="miscellaneous" id="andr13167-cit-0044">
+<string-name name-style="western">
+<surname>Yzer</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>I den Hollander</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lopez</surname>
+<given-names>I</given-names>
+</string-name>, et al. <article-title>Ocular and extra‐ocular features of patients with Leber congenital amaurosis and mutations in CEP290</article-title>. 2018. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubmed.ncbi.nlm.nih.gov/22355252/" ext-link-type="uri">https://pubmed.ncbi.nlm.nih.gov/22355252/</ext-link>. Accessed September 24, 2021.<pub-id pub-id-type="pmcid">PMC3283211</pub-id><pub-id pub-id-type="pmid">22355252</pub-id></mixed-citation></ref><ref id="andr13167-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="andr13167-cit-0045">
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gao</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Lack of testicular seipin causes teratozoospermia syndrome in men</article-title>. <source>Proc Natl Acad Sci USA</source>. <year>2014</year>;<volume>111</volume>(<issue>19</issue>):<fpage>7054</fpage>–<lpage>7059</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.1324025111</pub-id>
+<pub-id pub-id-type="pmid">24778225</pub-id><pub-id pub-id-type="pmcid">PMC4024893</pub-id></mixed-citation></ref><ref id="andr13167-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="andr13167-cit-0046">
+<string-name name-style="western">
+<surname>Tran</surname>
+<given-names>TA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koné‐Paut</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marie</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ninet</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cuisset</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meinzer</surname>
+<given-names>U</given-names>
+</string-name>. <article-title>Muckle‐wells syndrome and male hypofertility: a case series</article-title>. <source>Semin Arthritis Rheum</source>. <year>2012</year>;<volume>42</volume>(<issue>3</issue>):<fpage>327</fpage>–<lpage>331</lpage>. <pub-id pub-id-type="doi">10.1016/j.semarthrit.2012.03.005</pub-id>
+<pub-id pub-id-type="pmid">22512814</pub-id></mixed-citation></ref><ref id="andr13167-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="andr13167-cit-0047">
+<string-name name-style="western">
+<surname>Karlberg</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Toppari</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karlberg</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>Testicular failure and male infertility in the monogenic mulibrey nanism disorder</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2011</year>;<volume>96</volume>(<issue>11</issue>):<fpage>3399</fpage>–<lpage>3407</lpage>. <pub-id pub-id-type="doi">10.1210/jc.2011-1493</pub-id>
+<pub-id pub-id-type="pmid">21865362</pub-id></mixed-citation></ref><ref id="andr13167-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="andr13167-cit-0048">
+<string-name name-style="western">
+<surname>Carrera‐García</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rivas‐Crespo</surname>
+<given-names>MF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fernández García</surname>
+<given-names>MS</given-names>
+</string-name>. <article-title>Androgen receptor dysfunction as a prevalent manifestation in young male carriers of a FLNA gene mutation</article-title>. <source>Am J Med Genet Part A.</source>
+<year>2017</year>;<volume>173</volume>(<issue>6</issue>):<fpage>1710</fpage>–<lpage>1713</lpage>. <pub-id pub-id-type="doi">10.1002/ajmg.a.38230</pub-id>
+<pub-id pub-id-type="pmid">28432720</pub-id></mixed-citation></ref><ref id="andr13167-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="andr13167-cit-0049">
+<string-name name-style="western">
+<surname>Sermondade</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Faure</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fezeu</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>BMI in relation to sperm count: an updated systematic review and collaborative meta‐analysis</article-title>. <source>Hum Reprod Update</source>. <year>2013</year>;<volume>19</volume>(<issue>3</issue>):<fpage>221</fpage>–<lpage>231</lpage>. <pub-id pub-id-type="doi">10.1093/humupd/dms050</pub-id>
+<pub-id pub-id-type="pmid">23242914</pub-id><pub-id pub-id-type="pmcid">PMC3621293</pub-id></mixed-citation></ref><ref id="andr13167-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="andr13167-cit-0050">
+<string-name name-style="western">
+<surname>Bin</surname>
+<given-names>HW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xiao</surname>
+<given-names>WJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tan</surname>
+<given-names>YQ</given-names>
+</string-name>, et al. <article-title>Novel mutations of PKD genes in Chinese patients suffering from autosomal dominant polycystic kidney disease and seeking assisted reproduction 11 Medical and Health Sciences 1103 Clinical Sciences 06 Biological Sciences 0604 Genetics</article-title>. <source>BMC Med Genet</source>. <year>2018</year>;<volume>19</volume>(<issue>1</issue>). <pub-id pub-id-type="doi">10.1186/s12881-018-0693-7</pub-id>
+<pub-id pub-id-type="pmcid">PMC6192368</pub-id><pub-id pub-id-type="pmid">30333007</pub-id></mixed-citation></ref><ref id="andr13167-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="andr13167-cit-0051">
+<string-name name-style="western">
+<surname>Loges</surname>
+<given-names>NT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olbrich</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fenske</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>DNAI2 mutations cause primary ciliary dyskinesia with defects in the outer dynein Arm</article-title>. <source>Am J Hum Genet</source>. <year>2008</year>;<volume>83</volume>(<issue>5</issue>):<fpage>547</fpage>–<lpage>558</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajhg.2008.10.001</pub-id>
+<pub-id pub-id-type="pmid">18950741</pub-id><pub-id pub-id-type="pmcid">PMC2668028</pub-id></mixed-citation></ref><ref id="andr13167-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="andr13167-cit-0052">
+<string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kobayashi</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olbrich</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Ktu/PF13 is required for cytoplasmic pre‐assembly of axonemal dyneins</article-title>. <source>Nature</source>. <year>2008</year>;<volume>456</volume>(<issue>7222</issue>):<fpage>611</fpage>–<lpage>616</lpage>. <pub-id pub-id-type="doi">10.1038/nature07471</pub-id>
+<pub-id pub-id-type="pmid">19052621</pub-id><pub-id pub-id-type="pmcid">PMC3279746</pub-id></mixed-citation></ref><ref id="andr13167-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="andr13167-cit-0053">
+<string-name name-style="western">
+<surname>Castleman</surname>
+<given-names>VH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Romio</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chodhari</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Mutations in radial spoke head protein genes RSPH9 and RSPH4A cause primary ciliary dyskinesia with central‐microtubular‐pair abnormalities</article-title>. <source>Am J Hum Genet</source>. <year>2008</year>;<volume>84</volume>(<issue>2</issue>):<fpage>197</fpage>–<lpage>209</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajhg.2009.01.011</pub-id>
+<pub-id pub-id-type="pmcid">PMC2668031</pub-id><pub-id pub-id-type="pmid">19200523</pub-id></mixed-citation></ref><ref id="andr13167-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="andr13167-cit-0054">
+<string-name name-style="western">
+<surname>Merveille</surname>
+<given-names>AC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>EE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Becker‐Heck</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>CCDC39 is required for assembly of inner dynein arms and the dynein regulatory complex and for normal ciliary motility in humans and dogs</article-title>. <source>Nat Genet</source>. <year>2011</year>;<volume>43</volume>(<issue>1</issue>):<fpage>72</fpage>–<lpage>78</lpage>. <pub-id pub-id-type="doi">10.1038/ng.726</pub-id>
+<pub-id pub-id-type="pmid">21131972</pub-id><pub-id pub-id-type="pmcid">PMC3509786</pub-id></mixed-citation></ref><ref id="andr13167-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="andr13167-cit-0055">
+<string-name name-style="western">
+<surname>Blanchon</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Legendre</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Copin</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>Delineation of CCDC39/CCDC40 mutation spectrum and associated phenotypes in primary: ciliary dyskinesia</article-title>. <source>J Med Genet</source>. <year>2012</year>;<volume>49</volume>(<issue>6</issue>):<fpage>410</fpage>–<lpage>416</lpage>. <pub-id pub-id-type="doi">10.1136/jmedgenet-2012-100867</pub-id>
+<pub-id pub-id-type="pmid">22693285</pub-id></mixed-citation></ref><ref id="andr13167-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="andr13167-cit-0056">
+<string-name name-style="western">
+<surname>Sui</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hou</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Che</surname>
+<given-names>W</given-names>
+</string-name>, et al. <article-title>CCDC40 mutation as a cause of primary ciliary dyskinesia: a case report and review of literature</article-title>. <source>Clin Respir J</source>. <year>2016</year>;<volume>10</volume>(<issue>5</issue>):<fpage>614</fpage>–<lpage>621</lpage>. <pub-id pub-id-type="doi">10.1111/crj.12268</pub-id>
+<pub-id pub-id-type="pmid">25619595</pub-id></mixed-citation></ref><ref id="andr13167-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="andr13167-cit-0057">
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Banerjee</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cao</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Compound heterozygous variants in the coiled‐coil domain containing 40 gene in a chinese family with primary ciliary dyskinesia cause extreme phenotypic diversity in cilia ultrastructure</article-title>. <source>Front Genet</source>. <year>2018</year>;<volume>9</volume>(<issue>FEB</issue>). <pub-id pub-id-type="doi">10.3389/fgene.2018.00023</pub-id>
+<pub-id pub-id-type="pmcid">PMC5801289</pub-id><pub-id pub-id-type="pmid">29456554</pub-id></mixed-citation></ref><ref id="andr13167-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="andr13167-cit-0058">
+<string-name name-style="western">
+<surname>Pereira</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oliveira</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferraz</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barros</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Santos</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sousa</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Mutation analysis in patients with total sperm immotility</article-title>. <source>J Assisted Reprod Genet</source>. <year>2015</year>;<volume>32</volume>(<issue>6</issue>):<fpage>893</fpage>–<lpage>902</lpage>. <pub-id pub-id-type="doi">10.1007/s10815-015-0474-6</pub-id>
+<pub-id pub-id-type="pmcid">PMC4491072</pub-id><pub-id pub-id-type="pmid">25877373</pub-id></mixed-citation></ref><ref id="andr13167-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="andr13167-cit-0059">
+<string-name name-style="western">
+<surname>Horani</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Druley</surname>
+<given-names>TE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>
+<given-names>MA</given-names>
+</string-name>, et al. <article-title>Whole‐exome capture and sequencing identifies HEATR2 mutation as a cause of primary ciliary dyskinesia</article-title>. <source>Am J Hum Genet</source>. <year>2012</year>;<volume>91</volume>(<issue>4</issue>):<fpage>685</fpage>–<lpage>693</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajhg.2012.08.022</pub-id>
+<pub-id pub-id-type="pmid">23040496</pub-id><pub-id pub-id-type="pmcid">PMC3484505</pub-id></mixed-citation></ref><ref id="andr13167-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="andr13167-cit-0060">
+<string-name name-style="western">
+<surname>Dupont</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Faure</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sermondade</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>Obesity leads to higher risk of sperm DNA damage in infertile patients</article-title>. <source>Asian J Androl</source>. <year>2013</year>;<volume>15</volume>(<issue>5</issue>):<fpage>622</fpage>–<lpage>625</lpage>. <pub-id pub-id-type="doi">10.1038/aja.2013.65</pub-id>
+<pub-id pub-id-type="pmid">23792341</pub-id><pub-id pub-id-type="pmcid">PMC3881654</pub-id></mixed-citation></ref><ref id="andr13167-bib-0061"><label>61</label><mixed-citation publication-type="journal" id="andr13167-cit-0061">
+<string-name name-style="western">
+<surname>Kott</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Duquesnoy</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Copin</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>Loss‐of‐function mutations in LRRC6, a gene essential for proper axonemal assembly of inner and outer dynein arms, cause primary ciliary dyskinesia</article-title>. <source>Am J Hum Genet</source>. <year>2012</year>;<volume>91</volume>(<issue>5</issue>):<fpage>958</fpage>–<lpage>964</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajhg.2012.10.003</pub-id>
+<pub-id pub-id-type="pmid">23122589</pub-id><pub-id pub-id-type="pmcid">PMC3487148</pub-id></mixed-citation></ref><ref id="andr13167-bib-0062"><label>62</label><mixed-citation publication-type="journal" id="andr13167-cit-0062">
+<string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gao</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>A systematic analysis on DNA methylation and the expression of both mRNA and microRNA in bladder cancer</article-title>. <source>PLoS ONE</source>. <year>2011</year>;<volume>6</volume>(<issue>11</issue>). <pub-id pub-id-type="doi">10.1371/journal.pone.0028223</pub-id>
+<pub-id pub-id-type="pmcid">PMC3227661</pub-id><pub-id pub-id-type="pmid">22140553</pub-id></mixed-citation></ref><ref id="andr13167-bib-0063"><label>63</label><mixed-citation publication-type="journal" id="andr13167-cit-0063">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luo</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Whole‐exome sequencing identified a novel compound heterozygous mutation of LRRC6 in a Chinese primary ciliary dyskinesia patient</article-title>. <source>BioMed Res Int</source>. <year>2018</year>;<volume>2018</volume>. <pub-id pub-id-type="doi">10.1155/2018/1854269</pub-id>
+<pub-id pub-id-type="pmcid">PMC5817365</pub-id><pub-id pub-id-type="pmid">29511670</pub-id></mixed-citation></ref><ref id="andr13167-bib-0064"><label>64</label><mixed-citation publication-type="journal" id="andr13167-cit-0064">
+<string-name name-style="western">
+<surname>Tarkar</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loges</surname>
+<given-names>NT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Slagle</surname>
+<given-names>CE</given-names>
+</string-name>, et al. <article-title>DYX1C1 is required for axonemal dynein assembly and ciliary motility</article-title>. <source>Nat Genet</source>. <year>2013</year>;<volume>45</volume>(<issue>9</issue>):<fpage>995</fpage>–<lpage>1003</lpage>. <pub-id pub-id-type="doi">10.1038/ng.2707</pub-id>
+<pub-id pub-id-type="pmid">23872636</pub-id><pub-id pub-id-type="pmcid">PMC4000444</pub-id></mixed-citation></ref><ref id="andr13167-bib-0065"><label>65</label><mixed-citation publication-type="journal" id="andr13167-cit-0065">
+<string-name name-style="western">
+<surname>Guo</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tan</surname>
+<given-names>ZP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>HM</given-names>
+</string-name>, et al. <article-title>An effective combination of whole‐exome sequencing and runs of homozygosity for the diagnosis of primary ciliary dyskinesia in consanguineous families</article-title>. <source>Sci Rep</source>. <year>2017</year>;<volume>7</volume>(<issue>1</issue>). <pub-id pub-id-type="doi">10.1038/s41598-017-08510-z</pub-id>
+<pub-id pub-id-type="pmcid">PMC5554225</pub-id><pub-id pub-id-type="pmid">28801648</pub-id></mixed-citation></ref><ref id="andr13167-bib-0066"><label>66</label><mixed-citation publication-type="journal" id="andr13167-cit-0066">
+<string-name name-style="western">
+<surname>Jeanson</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Copin</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Papon</surname>
+<given-names>JF</given-names>
+</string-name>, et al. <article-title>RSPH3 mutations cause primary ciliary dyskinesia with central‐complex defects and a near absence of radial spokes</article-title>. <source>Am J Hum Genet</source>. <year>2015</year>;<volume>97</volume>(<issue>1</issue>):<fpage>153</fpage>–<lpage>162</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajhg.2015.05.004</pub-id>
+<pub-id pub-id-type="pmid">26073779</pub-id><pub-id pub-id-type="pmcid">PMC4571005</pub-id></mixed-citation></ref><ref id="andr13167-bib-0067"><label>67</label><mixed-citation publication-type="journal" id="andr13167-cit-0067">
+<string-name name-style="western">
+<surname>Jeanson</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Copin</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>Mutations in GAS8, a gene encoding a nexin‐dynein regulatory complex subunit, cause primary ciliary dyskinesia with axonemal disorganization</article-title>. <source>Hum Mutat</source>. <year>2016</year>;<volume>37</volume>(<issue>8</issue>):<fpage>776</fpage>–<lpage>785</lpage>. <pub-id pub-id-type="doi">10.1002/humu.23005</pub-id>
+<pub-id pub-id-type="pmid">27120127</pub-id></mixed-citation></ref><ref id="andr13167-bib-0068"><label>68</label><mixed-citation publication-type="journal" id="andr13167-cit-0068">
+<string-name name-style="western">
+<surname>El Khouri</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jeanson</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Mutations in DNAJB13, encoding an HSP40 family member, cause primary ciliary dyskinesia and male infertility</article-title>. <source>Am J Hum Genet</source>. <year>2016</year>;<volume>99</volume>(<issue>2</issue>):<fpage>489</fpage>–<lpage>500</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajhg.2016.06.022</pub-id>
+<pub-id pub-id-type="pmid">27486783</pub-id><pub-id pub-id-type="pmcid">PMC4974111</pub-id></mixed-citation></ref><ref id="andr13167-bib-0069"><label>69</label><mixed-citation publication-type="journal" id="andr13167-cit-0069">
+<string-name name-style="western">
+<surname>Paff</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loges</surname>
+<given-names>NT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aprea</surname>
+<given-names>I</given-names>
+</string-name>, et al. <article-title>Mutations in PIH1D3 cause X‐linked primary ciliary dyskinesia with outer and inner dynein arm defects</article-title>. <source>Am J Hum Genet</source>. <year>2017</year>;<volume>100</volume>(<issue>1</issue>):<fpage>160</fpage>–<lpage>168</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajhg.2016.11.019</pub-id>
+<pub-id pub-id-type="pmid">28041644</pub-id><pub-id pub-id-type="pmcid">PMC5223094</pub-id></mixed-citation></ref><ref id="andr13167-bib-0070"><label>70</label><mixed-citation publication-type="journal" id="andr13167-cit-0070">
+<string-name name-style="western">
+<surname>Olcese</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patel</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>X‐linked primary ciliary dyskinesia due to mutations in the cytoplasmic axonemal dynein assembly factor PIH1D3</article-title>. <source>Nat Commun</source>. <year>2017</year>;<volume>8</volume>. <pub-id pub-id-type="doi">10.1038/ncomms14279</pub-id>
+<pub-id pub-id-type="pmcid">PMC5309803</pub-id><pub-id pub-id-type="pmid">28176794</pub-id></mixed-citation></ref><ref id="andr13167-bib-0071"><label>71</label><mixed-citation publication-type="journal" id="andr13167-cit-0071">
+<string-name name-style="western">
+<surname>Morrison</surname>
+<given-names>CD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brannigan</surname>
+<given-names>RE</given-names>
+</string-name>. <article-title>Metabolic syndrome and infertility in men</article-title>. <source>Best Pract Res Clin Obstet Gynaecol</source>. <year>2015</year>;<volume>29</volume>(<issue>4</issue>):<fpage>507</fpage>–<lpage>515</lpage>. <pub-id pub-id-type="doi">10.1016/j.bpobgyn.2014.10.006</pub-id>
+<pub-id pub-id-type="pmid">25487258</pub-id></mixed-citation></ref><ref id="andr13167-bib-0072"><label>72</label><mixed-citation publication-type="journal" id="andr13167-cit-0072">
+<string-name name-style="western">
+<surname>Stocchi</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giardina</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Varriale</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Can Tangier disease cause male infertility? A case report and an overview on genetic causes of male infertility and hormonal axis involved</article-title>. <source>Mol Genet Metab</source>. <year>2018</year>;<volume>123</volume>(<issue>1</issue>):<fpage>43</fpage>–<lpage>49</lpage>. <pub-id pub-id-type="doi">10.1016/j.ymgme.2017.11.009</pub-id>
+<pub-id pub-id-type="pmid">29198592</pub-id></mixed-citation></ref><ref id="andr13167-bib-0073"><label>73</label><mixed-citation publication-type="journal" id="andr13167-cit-0073">
+<string-name name-style="western">
+<surname>Obici</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palladini</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giorgetti</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Liver biopsy discloses a new apolipoprotein A‐I hereditary amyloidosis in several unrelated Italian families</article-title>. <source>Gastroenterology</source>. <year>2004</year>;<volume>126</volume>(<issue>5</issue>):<fpage>1416</fpage>–<lpage>1422</lpage>. <pub-id pub-id-type="doi">10.1053/j.gastro.2004.03.003</pub-id>
+<pub-id pub-id-type="pmid">15131802</pub-id></mixed-citation></ref><ref id="andr13167-bib-0074"><label>74</label><mixed-citation publication-type="journal" id="andr13167-cit-0074">
+<string-name name-style="western">
+<surname>Scalvini</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martini</surname>
+<given-names>PR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Obici</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Infertility and hypergonadotropic hypogonadism as first evidence of hereditary apolipoprotein A‐I amyloidosis</article-title>. <source>J Urol</source>. <year>2007</year>;<volume>178</volume>(<issue>1</issue>):<fpage>344</fpage>–<lpage>348</lpage>. <pub-id pub-id-type="doi">10.1016/j.juro.2007.03.005</pub-id>
+<pub-id pub-id-type="pmid">17507040</pub-id></mixed-citation></ref><ref id="andr13167-bib-0075"><label>75</label><mixed-citation publication-type="journal" id="andr13167-cit-0075">
+<string-name name-style="western">
+<surname>Scalvini</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martini</surname>
+<given-names>PR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gambera</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Spermatogenic and steroidogenic impairment of the testicle characterizes the hereditary leucine‐75‐proline apolipoprotein A‐I amyloidosis</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2008</year>;<volume>93</volume>(<issue>5</issue>):<fpage>1850</fpage>–<lpage>1853</lpage>. <pub-id pub-id-type="doi">10.1210/jc.2007-1656</pub-id>
+<pub-id pub-id-type="pmid">18285420</pub-id></mixed-citation></ref><ref id="andr13167-bib-0076"><label>76</label><mixed-citation publication-type="journal" id="andr13167-cit-0076">
+<string-name name-style="western">
+<surname>Andeen</surname>
+<given-names>NK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lam</surname>
+<given-names>DY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Boer</surname>
+<given-names>IH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nicosia</surname>
+<given-names>RF</given-names>
+</string-name>. <article-title>Renal ApoA‐1 amyloidosis with Glu34Lys mutation and intra‐amyloid lipid accumulation</article-title>. <source>J Am Soc Nephrol</source>. <year>2014</year>;<volume>25</volume>(<issue>12</issue>):<fpage>2703</fpage>–<lpage>2705</lpage>. <pub-id pub-id-type="doi">10.1681/ASN.2013060651</pub-id>
+<pub-id pub-id-type="pmid">24925720</pub-id><pub-id pub-id-type="pmcid">PMC4243342</pub-id></mixed-citation></ref><ref id="andr13167-bib-0077"><label>77</label><mixed-citation publication-type="journal" id="andr13167-cit-0077">
+<string-name name-style="western">
+<surname>Gregorini</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Izzi</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ravani</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>Tubulointerstitial nephritis is a dominant feature of hereditary apolipoprotein A‐I amyloidosis</article-title>. <source>Kidney Intl</source>. <year>2015</year>;<volume>87</volume>(<issue>6</issue>):<fpage>1223</fpage>–<lpage>1229</lpage>. <pub-id pub-id-type="doi">10.1038/ki.2014.389</pub-id>
+<pub-id pub-id-type="pmid">25565309</pub-id></mixed-citation></ref><ref id="andr13167-bib-0078"><label>78</label><mixed-citation publication-type="journal" id="andr13167-cit-0078">
+<string-name name-style="western">
+<surname>Pané</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ruiz</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Orois</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Primary adrenal insufficiency due to hereditary apolipoprotein AI amyloidosis: endocrine involvement beyond hypogonadism</article-title>. <source>Amyloid</source>. <year>2018</year>;<volume>25</volume>(<issue>2</issue>):<fpage>75</fpage>–<lpage>78</lpage>. <pub-id pub-id-type="doi">10.1080/13506129.2018.1438390</pub-id>
+<pub-id pub-id-type="pmid">29446975</pub-id></mixed-citation></ref><ref id="andr13167-bib-0079"><label>79</label><mixed-citation publication-type="journal" id="andr13167-cit-0079">
+<string-name name-style="western">
+<surname>Rachmiel</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bistritzer</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hershkoviz</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khahil</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Epstein</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Parvari</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Woodhouse‐Sakati Syndrome in an Israeli‐Arab Family Presenting with Youth‐Onset Diabetes Mellitus and Delayed Puberty</article-title>. <source>Horm Res Paediatr</source>. <year>2011</year>;<volume>75</volume>(<issue>5</issue>):<fpage>362</fpage>–<lpage>366</lpage>. <pub-id pub-id-type="doi">10.1159/000323441</pub-id>
+<pub-id pub-id-type="pmid">21304230</pub-id></mixed-citation></ref><ref id="andr13167-bib-0080"><label>80</label><mixed-citation publication-type="journal" id="andr13167-cit-0080">
+<string-name name-style="western">
+<surname>Anık</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Çatlı</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abacı</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Böber</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>46,XX male disorder of sexual development: a case report</article-title>. <source>J Clin Res Pediatr Endocrinol</source>. <year>2013</year>;<volume>5</volume>:<fpage>258</fpage>–<lpage>260</lpage>. <pub-id pub-id-type="doi">10.4274/Jcrpe.1098</pub-id>
+<pub-id pub-id-type="pmid">24379036</pub-id><pub-id pub-id-type="pmcid">PMC3890225</pub-id></mixed-citation></ref><ref id="andr13167-bib-0081"><label>81</label><mixed-citation publication-type="journal" id="andr13167-cit-0081">
+<string-name name-style="western">
+<surname>Balbani</surname>
+<given-names>AP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marone</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Butugan</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saldiva</surname>
+<given-names>PH</given-names>
+</string-name>. <article-title>Young's syndrome: recurrent respiratory tract infections and azoospermia</article-title>. <source>Rev Assoc Méd Bras (1992)</source>. <year>2000</year>;<volume>46</volume>(<issue>1</issue>):<fpage>88</fpage>–<lpage>89</lpage>. <pub-id pub-id-type="doi">10.1590/s0104-42302000000100014</pub-id>
+<pub-id pub-id-type="pmid">10770909</pub-id></mixed-citation></ref><ref id="andr13167-bib-0082"><label>82</label><mixed-citation publication-type="journal" id="andr13167-cit-0082">
+<string-name name-style="western">
+<surname>Alshahrani</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ahmed</surname>
+<given-names>AF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gabr</surname>
+<given-names>AH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abalhassan</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ahmad</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>The impact of body mass index on semen parameters in infertile men</article-title>. <source>Andrologia</source>. <year>2016</year>;<volume>48</volume>(<issue>10</issue>):<fpage>1125</fpage>–<lpage>1129</lpage>. <pub-id pub-id-type="doi">10.1111/and.12549</pub-id>
+<pub-id pub-id-type="pmid">26847036</pub-id></mixed-citation></ref><ref id="andr13167-bib-0083"><label>83</label><mixed-citation publication-type="journal" id="andr13167-cit-0083">
+<string-name name-style="western">
+<surname>Stearns</surname>
+<given-names>PE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Droulard</surname>
+<given-names>KE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sahhar</surname>
+<given-names>FH</given-names>
+</string-name>. <article-title>Studies bearing on fertility of male and female mongoloids</article-title>. <source>Am J Ment Defic</source>. <year>1960</year>;<volume>65</volume>:<fpage>37</fpage>–<lpage>41</lpage>.<pub-id pub-id-type="pmid">13833938</pub-id></mixed-citation></ref><ref id="andr13167-bib-0084"><label>84</label><mixed-citation publication-type="journal" id="andr13167-cit-0084">
+<string-name name-style="western">
+<surname>Abdel‐Razic</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abdel‐Hamid</surname>
+<given-names>IA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elsobky</surname>
+<given-names>ES</given-names>
+</string-name>. <article-title>Nonmosaic 47,XYY syndrome presenting with male infertility: case series</article-title>. <source>Andrologia</source>. <year>2012</year>;<volume>44</volume>(<issue>3</issue>):<fpage>200</fpage>–<lpage>204</lpage>. <pub-id pub-id-type="doi">10.1111/j.1439-0272.2010.01129.x</pub-id>
+<pub-id pub-id-type="pmid">21671976</pub-id></mixed-citation></ref><ref id="andr13167-bib-0085"><label>85</label><mixed-citation publication-type="journal" id="andr13167-cit-0085">
+<string-name name-style="western">
+<surname>Bojesen</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gravholt</surname>
+<given-names>CH</given-names>
+</string-name>. <article-title>Klinefelter syndrome in clinical practice</article-title>. <source>Nat Clin Pract Urol</source>. <year>2007</year>;<volume>4</volume>(<issue>4</issue>):<fpage>192</fpage>–<lpage>204</lpage>. <pub-id pub-id-type="doi">10.1038/ncpuro0775</pub-id>
+<pub-id pub-id-type="pmid">17415352</pub-id></mixed-citation></ref><ref id="andr13167-bib-0086"><label>86</label><mixed-citation publication-type="journal" id="andr13167-cit-0086">
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>YH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lin</surname>
+<given-names>YM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lin</surname>
+<given-names>YH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chuang</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>SY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuo</surname>
+<given-names>PL</given-names>
+</string-name>. <article-title>Ring (Y) in two azoospermic men</article-title>. <source>Am J Med Genet</source>. <year>2004</year>;<volume>128 A</volume>(<issue>2</issue>):<fpage>209</fpage>–<lpage>213</lpage>. <pub-id pub-id-type="doi">10.1002/ajmg.a.30097</pub-id>
+<pub-id pub-id-type="pmid">15214019</pub-id></mixed-citation></ref><ref id="andr13167-bib-0087"><label>87</label><mixed-citation publication-type="journal" id="andr13167-cit-0087">
+<string-name name-style="western">
+<surname>Bieniek</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kashanian</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deibert</surname>
+<given-names>CM</given-names>
+</string-name>, et al. <article-title>Influence of increasing body mass index on semen and reproductive hormonal parameters in a multi‐institutional cohort of subfertile men</article-title>. <source>Fertil Steril</source>. <year>2016</year>;<volume>106</volume>(<issue>5</issue>):<fpage>1070</fpage>–<lpage>1075</lpage>. <pub-id pub-id-type="doi">10.1016/j.fertnstert.2016.06.041</pub-id>
+<pub-id pub-id-type="pmid">27460460</pub-id></mixed-citation></ref><ref id="andr13167-bib-0088"><label>88</label><mixed-citation publication-type="journal" id="andr13167-cit-0088">
+<string-name name-style="western">
+<surname>Martins</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Majzoub</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Agawal</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Metabolic syndrome and male fertility</article-title>. <source>World J Mens Health</source>. <year>2019</year>;<volume>37</volume>(<issue>2</issue>):<fpage>113</fpage>–<lpage>127</lpage>. <pub-id pub-id-type="doi">10.5534/wjmh.180055</pub-id>
+<pub-id pub-id-type="pmid">30350486</pub-id><pub-id pub-id-type="pmcid">PMC6479081</pub-id></mixed-citation></ref><ref id="andr13167-bib-0089"><label>89</label><mixed-citation publication-type="journal" id="andr13167-cit-0089">
+<string-name name-style="western">
+<surname>Zuccarello</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferlin</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vinanzi</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Detailed functional studies on androgen receptor mild mutations demonstrate their association with male infertility</article-title>. <source>Clin Endocrinol</source>. <year>2008</year>;<volume>68</volume>(<issue>4</issue>):<fpage>580</fpage>–<lpage>588</lpage>. <pub-id pub-id-type="doi">10.1111/j.1365-2265.2007.03069.x</pub-id>
+<pub-id pub-id-type="pmid">17970778</pub-id></mixed-citation></ref><ref id="andr13167-bib-0090"><label>90</label><mixed-citation publication-type="journal" id="andr13167-cit-0090">
+<string-name name-style="western">
+<surname>Kolon</surname>
+<given-names>TF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Herndon</surname>
+<given-names>CDA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baker</surname>
+<given-names>LA</given-names>
+</string-name>, et al. <article-title>Evaluation and treatment of cryptorchidism: AUA guideline</article-title>. <source>J Urol</source>. <year>2014</year>;<volume>192</volume>(<issue>2</issue>):<fpage>337</fpage>–<lpage>345</lpage>. <pub-id pub-id-type="doi">10.1016/j.juro.2014.05.005</pub-id>
+<pub-id pub-id-type="pmid">24857650</pub-id></mixed-citation></ref><ref id="andr13167-bib-0091"><label>91</label><mixed-citation publication-type="journal" id="andr13167-cit-0091">
+<string-name name-style="western">
+<surname>Jungwirth</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giwercman</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tournaye</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>European association of urology guidelines on male infertility: the 2012 update</article-title>. <source>Eur Urol</source>. <year>2012</year>;<volume>62</volume>(<issue>2</issue>):<fpage>324</fpage>–<lpage>332</lpage>. <pub-id pub-id-type="doi">10.1016/j.eururo.2012.04.048</pub-id>
+<pub-id pub-id-type="pmid">22591628</pub-id></mixed-citation></ref><ref id="andr13167-bib-0092"><label>92</label><mixed-citation publication-type="journal" id="andr13167-cit-0092">
+<string-name name-style="western">
+<surname>Carrell</surname>
+<given-names>DT</given-names>
+</string-name>. <article-title>The clinical implementation of sperm chromosome aneuploidy testing: pitfalls and promises</article-title>. <source>J Androl</source>. <year>2008</year>;<volume>29</volume>(<issue>2</issue>):<fpage>124</fpage>–<lpage>133</lpage>. <pub-id pub-id-type="doi">10.2164/jandrol.107.003699</pub-id>
+<pub-id pub-id-type="pmid">17881765</pub-id></mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,176 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Identification of a novel founder variant in DNAI2 cause primary ciliary dyskinesia in five consanguineous families derived from a single tribe descendant of Arabian Peninsula |\n| PMID                       | 36303540 |\n| DOI                        | 10.3389/fgene.2022.1017280 |\n| Publication year           | 2022 |\n| Country                    | Kuwait |\n| Study design               | Genetic cohort study / Case series |\n| Total study population     | 7 PCD patients (from 5 families) + parents/controls |\n| PCD population             | 7 |\n| Non-PCD/control population | Parents (carriers), 100 Arab controls |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article explicitly identifies 7 individual patients by family and generation codes (e.g., KU-1.IV2, KU-8.IV2). It provides specific clinical phenotypes (situs inversus, bronchiectasis, symptoms) linked to these individuals via Figure 1 captions and text descriptions. Diagnostic results (TEM, IF, Genetics) are also attributed to the group or specific subsets with clear linkage. |\n| Main limitation               | Individual age at diagnosis is reported as a median/range for the cohort rather than per patient. Specific nNO values are not reported. Detailed spirometry values are summarized by pattern rather than raw data per patient. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 7                                       | Figure 1A, Results text |\n| Age                 | Partial      | Group-level| 0 (Range provided for cohort)           | Results: \"median age... range 1–12 years\" |\n| Sex                 | Partial      | Mixed      | 1 (Male specified for KU-36.IV1)        | Results: \"adult PCD male KU-36. IV-1\" |\n| Birth history       | Partial      | Group-level| 7 (All had neonatal distress)           | Results: \"All patients... started showing symptoms during early infancy\" |\n| Clinical phenotypes | Yes          | Individual | 7                                       | Results text, Figure 1B caption |\n| Neonatal history    | Yes          | Group-level| 7                                       | Results: \"hospitalized during infancy for mild respiratory distress\" |\n| Situs abnormalities | Yes          | Individual | 7                                       | Results: \"found in all patients\", Figure 1B |\n| nNO                 | No           | Not reported| 0                                       | Not mentioned |\n| TEM                 | Yes          | Group-level| 5 (Analyzed samples)                    | Methods/Results: \"TEM analysis demonstrated lack of ODA in all analysed samples\" |\n| HSVM                | No           | Not reported| 0                                       | Not mentioned |\n| IF                  | Yes          | Group-level| 6 (Analyzed samples)                    | Methods/Results: \"IF analysis confirmed absence... in all PCD individuals\" |\n| Genetic variants    | Yes          | Individual | 7                                       | Results: \"seven patients carry the same homozygous missense variant\" |\n| Final diagnosis     | Yes          | Individual | 7                                       | Results: \"All seven patients were diagnosed with PCD\" |\n| Symptom onset       | Partial      | Group-level| 7 (Early infancy)                       | Results: \"started showing symptoms during early infancy\" |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 7.\n2. **Number of individually identifiable patients:** 7 (Identified by Family ID and Generation, e.g., KU-1.IV2).\n3. **Number of patients with individual clinical phenotype information:** 7 (General symptoms apply to all; specific radiological findings like dextrocardia/bronchiectasis are linked to specific IDs in Fig 1B).\n4. **Number of patients with individual diagnostic information:** 7 (Genetics confirmed for all; TEM/IF performed on subsets but results generalized to the cohort's genotype-phenotype correlation).\n5. **Number of patients with both individual clinical and diagnostic information:** 7.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 7 (Symptoms described as present from early infancy prior to genetic confirmation).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"This report summarizes the overall genetic analyses for these five families KU-1, KU-7, KU-8, KU-14, and KU-36 with a total number of seven PCD individuals\" | Results | Establishes N=7 and family structure. |\n| Specific Patient ID | \"Patient KU-1.IV2 has a small patch of consolidation seen in the paracardiac region of the left lung\" | Figure 1 Caption | Links specific radiological finding to a unique patient identifier. |\n| Specific Patient ID | \"Patient KU-8.IV2 has diffuse bronchiectasis as seen in the medial left lower zone\" | Figure 1 Caption | Links specific radiological finding to a unique patient identifier. |\n| Specific Patient ID | \"Patient KU-36.IV1 shows dextrocardia (arrow) consistent with situs inversus.\" | Figure 1 Caption | Links specific anatomical defect to a unique patient identifier. |\n| Clinical Phenotype | \"Infertility was reported in the adult PCD male KU-36. IV-1\" | Results | Identifies sex and specific clinical feature for one patient. |\n| Diagnosis Linkage | \"All seven patients were diagnosed with PCD via both genetic studies and structural analysis of the respiratory cilia.\" | Results | Confirms diagnostic status for all identified patients. |\n| Genetic Variant | \"seven patients carry the same homozygous missense variant (DNAI2:c.740G>A; p.Arg247Gln...)\" | Abstract/Results | Links specific genetic variant to the patient cohort. |\n| TEM Findings | \"TEM analysis demonstrated lack of outer dynein arms (ODA) in all analysed samples.\" | Abstract/Results | Links ultrastructural defect to the patients (subset analyzed). |\n| IF Findings | \"IF analysis confirmed absence of DNAI1, DNAI2, and DNAH5 from the ciliary axoneme.\" | Abstract/Results | Links protein absence to the patients. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes.\n- **Content included in Markdown:** Descriptions of figures (Supplementary Figures S1-S3) are provided in the text/captions, but the actual images/data files are not embedded in the markdown.\n- **Additional patient-level information may be available:** Likely yes, specifically regarding individual IF/TEM images which might allow verification of sample-to-patient mapping if the main text was ambiguous (though it is not here).\n- **Classification revision needed:** No, the main text provides sufficient patient-level linkage for A1 classification.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The study clearly distinguishes 7 individual patients using unique identifiers (Family.Generation). It links specific clinical features (radiology, symptoms) and definitive diagnostic results (genetics, TEM, IF) to these individuals. Although some data (like exact age per patient) is aggregated, the core requirement for a screening dataset—linking phenotype to diagnosis at the individual level—is met.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Identification of a novel founder variant in DNAI2 cause primary ciliary dyskinesia in five consanguineous families derived from a single tribe descendant of Arabian Peninsula",
+    "doi": "10.3389/fgene.2022.1017280",
+    "pmid": "36303540",
+    "publication_year": 2022,
+    "country": "Kuwait",
+    "study_design": "Genetic cohort study / Case series",
+    "study_population": {
+      "total_population": 7,
+      "pcd_population": 7,
+      "non_pcd_population": null,
+      "control_population": 100
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article explicitly identifies 7 individual patients by family and generation codes (e.g., KU-1.IV2, KU-8.IV2). It provides specific clinical phenotypes (situs inversus, bronchiectasis, symptoms) linked to these individuals via Figure 1 captions and text descriptions. Diagnostic results (TEM, IF, Genetics) are also attributed to the group or specific subsets with clear linkage.",
+      "main_limitation": "Individual age at diagnosis is reported as a median/range for the cohort rather than per patient. Specific nNO values are not reported. Detailed spirometry values are summarized by pattern rather than raw data per patient.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 7,
+      "patients_with_individual_phenotypes": 7,
+      "patients_with_individual_diagnostic_data": 7,
+      "patients_with_linked_clinical_and_diagnostic_data": 7,
+      "patients_with_pre_diagnostic_information": 7
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": 7
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Group-level",
+        "patient_count": 7
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Group-level",
+        "patient_count": 5
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Group-level",
+        "patient_count": 6
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 7
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Results section states 'All patients included in this study started showing symptoms during early infancy' and lists specific symptoms (wheeze, dyspnea, etc.) preceding diagnosis.",
+      "limitations": "Exact age of symptom onset per patient is not listed, only that it was 'early infancy'."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "This report summarizes the overall genetic analyses for these five families KU-1, KU-7, KU-8, KU-14, and KU-36 with a total number of seven PCD individuals",
+        "section_or_table": "Results",
+        "interpretation": "Establishes N=7 and family structure."
+      },
+      {
+        "judgment": "Specific Patient ID",
+        "original_text": "Patient KU-1.IV2 has a small patch of consolidation seen in the paracardiac region of the left lung",
+        "section_or_table": "Figure 1 Caption",
+        "interpretation": "Links specific radiological finding to a unique patient identifier."
+      },
+      {
+        "judgment": "Specific Patient ID",
+        "original_text": "Patient KU-8.IV2 has diffuse bronchiectasis as seen in the medial left lower zone",
+        "section_or_table": "Figure 1 Caption",
+        "interpretation": "Links specific radiological finding to a unique patient identifier."
+      },
+      {
+        "judgment": "Specific Patient ID",
+        "original_text": "Patient KU-36.IV1 shows dextrocardia (arrow) consistent with situs inversus.",
+        "section_or_table": "Figure 1 Caption",
+        "interpretation": "Links specific anatomical defect to a unique patient identifier."
+      },
+      {
+        "judgment": "Clinical Phenotype",
+        "original_text": "Infertility was reported in the adult PCD male KU-36. IV-1",
+        "section_or_table": "Results",
+        "interpretation": "Identifies sex and specific clinical feature for one patient."
+      },
+      {
+        "judgment": "Diagnosis Linkage",
+        "original_text": "All seven patients were diagnosed with PCD via both genetic studies and structural analysis of the respiratory cilia.",
+        "section_or_table": "Results",
+        "interpretation": "Confirms diagnostic status for all identified patients."
+      },
+      {
+        "judgment": "Genetic Variant",
+        "original_text": "seven patients carry the same homozygous missense variant (DNAI2:c.740G>A; p.Arg247Gln...)",
+        "section_or_table": "Abstract/Results",
+        "interpretation": "Links specific genetic variant to the patient cohort."
+      },
+      {
+        "judgment": "TEM Findings",
+        "original_text": "TEM analysis demonstrated lack of outer dynein arms (ODA) in all analysed samples.",
+        "section_or_table": "Abstract/Results",
+        "interpretation": "Links ultrastructural defect to the patients (subset analyzed)."
+      },
+      {
+        "judgment": "IF Findings",
+        "original_text": "IF analysis confirmed absence of DNAI1, DNAI2, and DNAH5 from the ciliary axoneme.",
+        "section_or_table": "Abstract/Results",
+        "interpretation": "Links protein absence to the patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The study clearly distinguishes 7 individual patients using unique identifiers (Family.Generation). It links specific clinical features (radiology, symptoms) and definitive diagnostic results (genetics, TEM, IF) to these individuals. Although some data (like exact age per patient) is aggregated, the core requirement for a screening dataset—linking phenotype to diagnosis at the individual level—is met."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "36303540",
+    "model": "qwen3.8-flash",
+    "content_sha256": "e2ea2adcc6085ebed932bfc6f7292ca42316951647662167b13c3db6f14346fe",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:54:09.117370+00:00"
+  }
+}

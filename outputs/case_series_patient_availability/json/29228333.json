@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | DNAAF1 links heart laterality with the AAA+ ATPase RUVBL1 and ciliary intraflagellar transport |\n| PMID                       | 29228333 |\n| DOI                        | 10.1093/hmg/ddx422 |\n| Publication year           | 2018 |\n| Country                    | UK (Families from Pakistani ethnic backgrounds living in the UK; Centers: Leeds, London) |\n| Study design               | Case series / Genetic association study |\n| Total study population     | Not explicitly stated as a single number, but includes 4 families with affected individuals + 19 heterotaxy controls screened for DNAAF1 |\n| PCD population             | 6 confirmed PCD patients (Family B: II:1, II:4, II:6; Family C: II:1; Family D: II:1, II:2). Note: Family A had no clinical PCD diagnosis. |\n| Non-PCD/control population | 2 CHD-only patients (Family A), 19 heterotaxy patients screened for DNAAF1 mutations |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed individual case descriptions for multiple patients across four families. It explicitly links specific clinical phenotypes (respiratory symptoms, cardiac defects, situs abnormalities) to specific diagnostic results (TEM, HSVM, nNO) and genetic variants (DNAAF1 mutations) for identifiable individuals (e.g., Family B II:1, II:4, II:6; Family D II:1, II:2; Family A II:1). |\n| Main limitation               | Some demographic details (exact age at presentation for all patients) are not uniformly reported. Family A patient II:2 lacks full diagnostic workup due to parental consent issues. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 8                                       | Results section \"Clinical features...\" |\n| Age                 | Partial      | Individual | 1 (II:5 died aged 2 months)             | Results section Family B description |\n| Sex                 | Yes          | Individual | 8                                       | Results section (Male/Female specified or implied by pedigree/defects) |\n| Birth history       | Partial      | Individual | 2 (Neonatal distress mentioned for Fam D II:1, Fam B II:5 death) | Results section |\n| Clinical phenotypes | Yes          | Individual | 8                                       | Results section \"Clinical features...\" |\n| Neonatal history    | Partial      | Individual | 2                                       | Results section (Fam D II:1, Fam B II:5) |\n| Situs abnormalities | Yes          | Individual | 7                                       | Results section (Situs inversus, Heterotaxy, etc.) |\n| nNO                 | Partial      | Individual | 2                                       | Results section (Fam B II:1, Fam A II:1) |\n| TEM                 | Yes          | Individual | 5                                       | Results section (Fam B II:1, II:4, II:6; Fam D II:1, II:2; Fam A II:1 normal) |\n| HSVM                | Yes          | Individual | 5                                       | Results section (Fam B II:1 static; Fam D II:1 static; Fam A II:1 mixed/slow) |\n| IF                  | No           | Not reported | 0                                     | N/A |\n| Genetic variants    | Yes          | Individual | 8                                       | Results section & Figure 1 |\n| Final diagnosis     | Yes          | Individual | 8                                       | Results section |\n| Symptom onset       | Partial      | Individual | 2                                       | Results section (Fam D II:1 from birth; Fam B II:5 early death) |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 8 affected individuals described in detail (2 in Family A, 4 in Family B [including deceased], 1 in Family C, 2 in Family D).\n2. **Number of individually identifiable patients:** 8.\n3. **Number of patients with individual clinical phenotype information:** 8.\n4. **Number of patients with individual diagnostic information:** 7 (Family A II:2 lacked TEM/HSVM/nNO due to consent; others had at least one diagnostic test linked).\n5. **Number of patients with both individual clinical and diagnostic information:** 7.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 6 (The 5 PCD patients in Families B, C, D plus Family A II:1 who was investigated for PCD despite CHD diagnosis). Family A II:2 is excluded from screening utility as they were not tested for PCD clinically.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Family A has two children affected... II: 1... II: 2...\" | Results - Clinical features | Explicit pedigree identifiers allow tracking of individuals. |\n| Phenotype-Diagnosis Linkage (PCD) | \"Individual II: 1 had an NO level of 40 ppb... Diagnostic transmission electron microscopy (TEM) analysis... showing the absence of ciliary outer dynein arms in 84%...\" | Results - Family B | Links specific nNO and TEM results to specific patient II:1 in Family B. |\n| Phenotype-Diagnosis Linkage (CHD only) | \"Investigations were performed to identify or refute a PCD phenotype in Family A... NO measurements in individual II: 1 showed a level of 254 ppb... Ciliary beat frequency for individual II: I was 8.7Hz... Overall, there was no evidence to support a diagnosis of PCD in individual II: 1\" | Results - Investigation of PCD in Family A | Demonstrates negative PCD diagnostics for a patient with isolated CHD, establishing the phenotypic continuum. |\n| Genetic Linkage | \"In Family B, heterozygous frameshift mutations in DNAAF1 were identified... These mutations segregated with disease in all the available family members...\" | Results - WES | Links genotype to the family unit and implicitly to affected individuals based on segregation. |\n| Specific Variant-Patient Link | \"The c.571C > T mutation was confirmed by Sanger sequencing and was homozygous in both patients [of Family A]...\" | Results - WES | Explicitly assigns the homozygous missense variant to the two affected siblings in Family A. |\n\n### Section 6. Supplementary materials\n\n- **Whether supplementary materials are mentioned:** Yes.\n- **Whether their actual contents are included in the Markdown:** No (only links/captions provided).\n- **Whether additional patient-level information may be available:** Possibly Table S1 (variants in Family A) and S2 (mass spec data), but main text contains sufficient patient-level clinical/genetic data for A1 classification.\n- **Whether the current classification may need revision after supplementary material review:** Unlikely to change from A1, as core patient data is in the main text.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides high-quality, granular data linking specific clinical presentations (respiratory vs. cardiac), diagnostic test results (TEM percentages, nNO values, CBF Hz), and genetic variants to individual patients within pedigrees. It serves as an excellent source for understanding the phenotypic spectrum of DNAAF1 mutations, including cases of isolated CHD without PCD.",
+  "assessment": {
+    "publication_id": null,
+    "title": "DNAAF1 links heart laterality with the AAA+ ATPase RUVBL1 and ciliary intraflagellar transport",
+    "doi": "10.1093/hmg/ddx422",
+    "pmid": "29228333",
+    "publication_year": 2018,
+    "country": "UK",
+    "study_design": "Case series / Genetic association study",
+    "study_population": {
+      "total_population": null,
+      "pcd_population": 6,
+      "non_pcd_population": 2,
+      "control_population": 19
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Detailed individual case reports link specific clinical phenotypes, diagnostic test results (TEM, HSVM, nNO), and genetic variants to identifiable patients across four families.",
+      "main_limitation": "Incomplete demographic data (ages) for some patients; one patient (Family A II:2) lacked diagnostic testing due to consent.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 8,
+      "patients_with_individual_phenotypes": 8,
+      "patients_with_individual_diagnostic_data": 7,
+      "patients_with_linked_clinical_and_diagnostic_data": 7,
+      "patients_with_pre_diagnostic_information": 6
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Symptoms such as chronic cough, otitis media, and neonatal distress are described prior to or leading up to the diagnostic tests (TEM, nNO) for the PCD patients.",
+      "limitations": "Exact dates of symptom onset relative to testing are not always provided, though sequence of events is clear."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification and clinical phenotype",
+        "original_text": "Family A has two children affected with complex CHD... The affected male child II: 1 has complete atrioventricular septal defect... His affected sibling II: 2 has heterotaxy...",
+        "section_or_table": "Results - Clinical features and genotype-phenotype correlations",
+        "interpretation": "Explicitly identifies patients II:1 and II:2 in Family A and describes their specific cardiac phenotypes."
+      },
+      {
+        "judgment": "Diagnostic linkage for PCD",
+        "original_text": "Individual II: 1 had an NO level of 40 ppb... Diagnostic transmission electron microscopy (TEM) analysis of the cilia was abnormal in the three siblings II: 1, II: 4 and II: 6, showing the absence of ciliary outer dynein arms in 84%, 92% and 100% of cilia cross-sections respectively",
+        "section_or_table": "Results - Clinical features and genotype-phenotype correlations",
+        "interpretation": "Links specific quantitative diagnostic results (nNO, TEM % defects) to specific patient identifiers in Family B."
+      },
+      {
+        "judgment": "Negative PCD diagnostics in CHD patient",
+        "original_text": "NO measurements in individual II: 1 showed a level of 254 ppb... Ciliary beat frequency for individual II: I was 8.7Hz... Overall, there was no evidence to support a diagnosis of PCD in individual II: 1 from Family A",
+        "section_or_table": "Results - Investigation of PCD in Family A",
+        "interpretation": "Provides individual-level diagnostic data refuting PCD in a patient with isolated CHD, crucial for defining the phenotypic boundary."
+      },
+      {
+        "judgment": "Genetic linkage",
+        "original_text": "The c.571C > T mutation was confirmed by Sanger sequencing and was homozygous in both patients and heterozygous in their mother",
+        "section_or_table": "Results - Whole exome sequencing identifies DNAAF1 mutation...",
+        "interpretation": "Assigns the specific homozygous variant to the two affected siblings in Family A."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality patient-level data with clear linkage between clinical phenotypes, diagnostic test results, and genetic variants for multiple individuals."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "29228333",
+    "model": "qwen3.8-flash",
+    "content_sha256": "677308c84e6a7c969a48759b63261ea1ead31988d97f29f348c1b64f1aee75e3",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:53:05.820874+00:00"
+  }
+}

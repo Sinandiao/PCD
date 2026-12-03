@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Hydrocephalus and diffuse choroid plexus hyperplasia in primary ciliary dyskinesia-related MCIDAS mutation |\n| PMID                       | 32802948 |\n| DOI                        | 10.1212/NXG.0000000000000482 |\n| Publication year           | 2020 |\n| Country                    | UK (Leicester) |\n| Study design               | Retrospective cohort study / Case series |\n| Total study population     | 7 patients |\n| PCD population             | 7 patients (all diagnosed with MCIDAS-associated RGMC/PCD) |\n| Non-PCD/control population | Not reported |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides a detailed table (Table Summary of disease characteristics) listing individual data for 7 distinct patients (A-G). It includes specific clinical phenotypes (neonatal symptoms, respiratory disease), diagnostic results (nNO values, HSVM findings, MRI findings), and genetic variants linked to these specific individuals. The linkage between patient identity and their respective data is explicit and reliable. |\n| Main limitation               | Detailed demographic data such as exact birth weight or gestational age are not explicitly listed per patient in the table, though 'term' birth is mentioned for some groups in the text. Specific symptom onset ages beyond diagnosis age are limited. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 7                                       | Table: Columns A-G |\n| Age                 | Yes          | Individual | 7                                       | Table: Row 'Age at diagnosis (y)' |\n| Sex                 | Unclear      | Group-level| 0                                       | Text mentions 'Twins', 'Siblings', but no explicit sex assignment per ID in table/text |\n| Birth history       | Partial      | Mixed      | 4                                       | Text: Twins A/B term; Siblings F/G term. C/D/E Asian first cousin parents (consanguinity implied). |\n| Clinical phenotypes | Yes          | Individual | 7                                       | Table: Rows 'Neonatal symptoms present', 'Accelerated respiratory disease' |\n| Neonatal history    | Yes          | Individual | 7                                       | Table: Row 'Neonatal symptoms present'; Text details for Twin B seizures |\n| Situs abnormalities | Yes          | Individual | 7                                       | Table: Row 'Situs status' (All Solitus) |\n| nNO                 | Yes          | Individual | 6                                       | Table: Row 'nNO (ppb)' (Patient A has '—') |\n| TEM                 | No           | Not reported| 0                                       | Not reported in Markdown |\n| HSVM                | Yes          | Individual | 7                                       | Table: Row 'No cilia seen on high-speed video microscopy' |\n| IF                  | No           | Not reported| 0                                       | Not reported in Markdown |\n| Genetic variants    | Yes          | Individual | 7                                       | Text: Patients A/B have c.441C>A; C-G have c.1093C>T |\n| Final diagnosis     | Yes          | Individual | 7                                       | Text/Table context: MCIDAS mutation/RGMC |\n| Symptom onset       | Partial      | Individual | 2                                       | Text: Twin B day 7 seizures; G increasing head circumference in infancy. Others only 'Neonatal symptoms present'. |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 7.\n2. Number of individually identifiable patients: 7 (labeled A through G).\n3. Number of patients with individual clinical phenotype information: 7 (via Table rows for neonatal symptoms and respiratory disease).\n4. Number of patients with individual diagnostic information: 7 (HSVM, MRI findings, Genetics).\n5. Number of patients with both individual clinical and diagnostic information: 7.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 7 (Neonatal symptoms and respiratory disease are documented as present prior to/at diagnosis).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Patients A and B are term monozygotic twins... Patients C, D, and E are siblings... Siblings F and G were born at term...\" | Cases | Explicit labeling of 7 distinct patients allows individual tracking. |\n| Diagnostic Linkage | Table columns A-G contain specific values for nNO, HSVM results, and MRI findings. | Table Summary of disease characteristics | Direct mapping of diagnostic test results to specific patient IDs. |\n| Genetic Linkage | \"Genetic testing revealed a biallelic homozygous nonsense mutation in MCIDAS (c.441C > A; p.Cys147*)... Both siblings [A and B] carried the same homozygous mutation... Patients C, D, and E... novel biallelic homozygous nonsense mutation in MCIDAS, c.1093C > T... Siblings F and G... identical to their first cousins\" | Cases | Specific mutations are attributed to specific patient groups/IDs. |\n| Clinical Phenotype | \"On day 7 of life, Twin B developed seizures... Neither sibling had neurologic symptoms or developmental delay.\" | Cases | Specific clinical events and negative findings are attributed to Patient B (and by extension A). |\n| Respiratory Status | \"Twin A required bilateral lung transplantation aged 16 years.\" | Cases | Severe respiratory outcome linked specifically to Patient A. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes, \"Anonymized data and detailed methodology not published within this article may be shared by request to the senior author.\" Also references Figure 1 and Figure 2 images which are described but not fully parsed as data tables.\n- **Content included in Markdown:** The main table and case descriptions are included. Image files (`NG2020013201f1.jpg`, etc.) are referenced but not provided as extractable text/data.\n- **Potential additional patient data:** Possibly more detailed imaging reports or raw sequencing data if requested from authors, but not available in current input.\n- **Requires further review:** No, the current Markdown contains sufficient structured data for A1 classification.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides a clear, tabular representation of 7 individual patients with linked demographic, clinical, diagnostic (nNO, HSVM, MRI), and genetic data. The identifiers (A-G) allow for unambiguous extraction of patient-level records suitable for building a PCD clinical screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Hydrocephalus and diffuse choroid plexus hyperplasia in primary ciliary dyskinesia-related MCIDAS mutation",
+    "doi": "10.1212/NXG.0000000000000482",
+    "pmid": "32802948",
+    "publication_year": 2020,
+    "country": "UK",
+    "study_design": "Retrospective cohort study",
+    "study_population": {
+      "total_population": 7,
+      "pcd_population": 7,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article contains a table with individual data for 7 patients (A-G), linking specific clinical phenotypes, diagnostic test results (nNO, HSVM, MRI), and genetic variants to each patient identifier.",
+      "main_limitation": "Sex is not explicitly assigned to each patient ID in the table, though inferred from text (twins/siblings). Exact birth weights and detailed temporal symptom onset dates are limited.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 7,
+      "patients_with_individual_phenotypes": 7,
+      "patients_with_individual_diagnostic_data": 7,
+      "patients_with_linked_clinical_and_diagnostic_data": 7,
+      "patients_with_pre_diagnostic_information": 7
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": 7
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 6
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 7
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table lists 'Neonatal symptoms present' as Yes for all patients. Text describes specific early events like seizures in Twin B on day 7.",
+      "limitations": "Specific age of onset for chronic cough or other symptoms is not detailed per patient, only presence of neonatal symptoms."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Patients A and B are term monozygotic twins... Patients C, D, and E are siblings... Siblings F and G...",
+        "section_or_table": "Cases",
+        "interpretation": "Seven distinct patients are identified by letters A-G."
+      },
+      {
+        "judgment": "Diagnostic linkage",
+        "original_text": "| Characteristic | A | B | C | D | E | F | G | ... | nNO (ppb) | — | 36 | 5, 7 | 30 | 10 | 12 | 9 |",
+        "section_or_table": "Table Summary of disease characteristics",
+        "interpretation": "Individual nNO values are mapped to specific patient IDs."
+      },
+      {
+        "judgment": "Genetic linkage",
+        "original_text": "Genetic testing revealed a biallelic homozygous nonsense mutation in MCIDAS (c.441C > A; p.Cys147*)... Both siblings [A and B] carried the same homozygous mutation",
+        "section_or_table": "Cases",
+        "interpretation": "Specific genetic variants are attributed to specific patients."
+      },
+      {
+        "judgment": "Clinical phenotype linkage",
+        "original_text": "Twin A required bilateral lung transplantation aged 16 years.",
+        "section_or_table": "Cases",
+        "interpretation": "Severe clinical outcome is linked to Patient A."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality patient-level data with clear linkage between identifiers, clinical phenotypes, diagnostic tests, and genetics for 7 patients."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "32802948",
+    "model": "qwen3.8-flash",
+    "content_sha256": "1e5523a371ac6424fd6ade6407e57833b7b1ac4fe642b468686a9fe578e443b3",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:53:04.558812+00:00"
+  }
+}

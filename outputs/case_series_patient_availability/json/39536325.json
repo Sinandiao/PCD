@@ -1,0 +1,148 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Uplift of genetic diagnosis of rare respiratory disease using airway epithelium transcriptome analysis |\n| PMID                       | 39536325 |\n| DOI                        | 10.1093/hmg/ddae164 |\n| Publication year           | 2025 |\n| Country                    | United Kingdom (implied by NHS, Southampton, UK funding) |\n| Study design               | Diagnostic validation / Case series |\n| Total study population     | 36 (3 healthy volunteers + 9 non-PCD + 6 PCD proof-of-concept + 18 PCD inconclusive genetics) |\n| PCD population             | 24 (6 confirmed genetic + 18 likely PCD with inconclusive genetics) |\n| Non-PCD/control population | 12 (3 healthy volunteers + 9 non-PCD patients) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides explicit patient-level data for 24 PCD patients in Tables 1 and 2. Individual clinical phenotypes (symptoms implied by 'suppurative rhino-pulmonary disease' context), diagnostic test results (nNO, HSVA, TEM, IF), and genetic variants are clearly linked to specific patient identifiers (A-F, 1-18). This allows for the extraction of a reliable patient-level dataset linking phenotype/diagnostic findings to genetic status. |\n| Main limitation               | Detailed demographic history (age, sex, birth weight) and specific symptom onset ages are not reported in the tables or text, limiting the temporal depth of the clinical screening dataset. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 24                                      | Table 1, Table 2 |\n| Age                 | No           | Not reported | 0                                       | - |\n| Sex                 | No           | Not reported | 0                                       | - |\n| Birth history       | No           | Not reported | 0                                       | - |\n| Clinical phenotypes | Partial      | Mixed      | 24 (Group description only)             | Abstract, Intro, Methods |\n| Neonatal history    | No           | Not reported | 0                                       | - |\n| Situs abnormalities | Unclear      | Not reported | 0                                       | - |\n| nNO                 | Yes          | Individual | 17 (Table 1: 5/6; Table 2: 12/18)       | Table 1, Table 2 |\n| TEM                 | Yes          | Individual | 22 (Table 1: 6/6; Table 2: 16/18)       | Table 1, Table 2 |\n| HSVM                | Yes          | Individual | 22 (Table 1: 6/6; Table 2: 16/18)       | Table 1, Table 2 |\n| IF                  | Yes          | Individual | 20 (Table 1: 4/6; Table 2: 16/18)       | Table 1, Table 2 |\n| Genetic variants    | Yes          | Individual | 24                                      | Table 1, Table 2 |\n| Final diagnosis     | Yes          | Individual | 24                                      | Table 1, Table 2 |\n| Symptom onset       | No           | Not reported | 0                                       | - |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 36 (including controls/HVs).\n2. **Number of individually identifiable patients:** 24 PCD patients (6 in Table 1, 18 in Table 2).\n3. **Number of patients with individual clinical phenotype information:** 0 (Specific symptoms like cough/sinusitis are described at cohort level 'suppurative rhino-pulmonary disease', but not attributed to individual rows in tables).\n4. **Number of patients with individual diagnostic information:** 24 (All have genetic data; most have functional test data).\n5. **Number of patients with both individual clinical and diagnostic information:** 0 (Strictly speaking, no individual *clinical* phenotype is listed per patient ID, though they are all diagnosed with PCD/rhino-pulmonary disease).\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 0 (Due to lack of individual symptom/onset data).\n\n*Note: While individual clinical symptoms are not tabulated, the diagnostic tests (TEM, HSVA, nNO) serve as strong proxies for the physiological phenotype and are fully linked to patient IDs.*\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Six previously diagnosed PCD patients (Table 1)... Eighteen PCD patients... (Table 2)\" | Results | Explicit patient IDs (A-F, 1-18) are used. |\n| Diagnostic Linkage | Table 1 lists \"Patient\", \"Gene\", \"Genotype\", \"nNO\", \"HSVA\", \"TEM\", \"IF\" in same row. | Table 1 | Direct linkage between genetic cause and functional diagnostic results for each patient. |\n| Diagnostic Linkage | Table 2 lists \"Patient\", \"Gene\", \"Genotype\", \"nNO\", \"HSVA\", \"TEM\", \"IF\" in same row. | Table 2 | Direct linkage between suspected genetic cause and functional diagnostic results for each patient. |\n| Clinical Phenotype | \"individuals with suppurative rhino-pulmonary disease who had been investigated for PCD... (non-PCD)\" | Introduction | Clinical phenotype is described for the group, not individual patients. |\n| Genetic Data | \"Comp. Het.c.10815delTc.6070_6071del\" (Patient B) | Table 1 | Specific HGVS variants provided for individuals. |\n| Missing Demographics | No columns for Age or Sex in Table 1 or Table 2. | Tables | Demographic data is absent from the structured patient-level output. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Tables 1-3, Figures 1-9, Differential gene expression data).\n- **Content included in Markdown:** No.\n- **Potential additional patient data:** Supplementary tables might contain more detailed variant annotations or potentially demographic info if referenced, but based on standard practice for this journal, main tables usually hold key demographics. However, raw RNA-seq data availability is mentioned (SRA/EGA), which could theoretically allow re-analysis but does not provide clinical metadata directly.\n- **Requires further review:** No, the main text provides sufficient patient-level diagnostic/genetic linkage for A1 classification regarding the *diagnostic* aspect, even if clinical narrative is missing.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** Although detailed demographic and historical clinical narratives (e.g., age of onset) are missing, the article provides a high-quality, explicitly linked dataset of 24 PCD patients with their genetic variants and multiple orthogonal diagnostic test results (TEM, HSVA, nNO, IF). This is highly valuable for validating diagnostic algorithms and understanding genotype-phenotype correlations at the functional level.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Uplift of genetic diagnosis of rare respiratory disease using airway epithelium transcriptome analysis",
+    "doi": "10.1093/hmg/ddae164",
+    "pmid": "39536325",
+    "publication_year": 2025,
+    "country": "United Kingdom",
+    "study_design": "Diagnostic validation / Case series",
+    "study_population": {
+      "total_population": 36,
+      "pcd_population": 24,
+      "non_pcd_population": 12,
+      "control_population": 12
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article contains explicit patient-level data for 24 PCD patients across two tables. Individual diagnostic findings (nNO, TEM, HSVA, IF) and genetic variants are reliably linked to unique patient identifiers. While detailed clinical history (demographics, symptom onset) is not reported per patient, the diagnostic and genetic linkage is robust and extractable.",
+      "main_limitation": "Lack of individual demographic data (age, sex) and specific clinical symptom history (onset, severity) prevents full reconstruction of the clinical screening timeline for each patient.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 24,
+      "patients_with_individual_phenotypes": 0,
+      "patients_with_individual_diagnostic_data": 24,
+      "patients_with_linked_clinical_and_diagnostic_data": 0,
+      "patients_with_pre_diagnostic_information": 0
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "clinical_phenotypes": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 0
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Unclear",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 17
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 22
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 22
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 20
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 24
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 24
+      },
+      "temporal_information": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": false,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": false,
+      "linkage_ambiguities": [
+        "Clinical phenotypes (symptoms) are described at the cohort level ('suppurative rhino-pulmonary disease') rather than per patient ID."
+      ]
+    },
+    "pre_diagnostic_information": {
+      "available": false,
+      "evidence": "No individual patient histories regarding symptom onset or duration are provided in the text or tables.",
+      "limitations": "Cannot determine the diagnostic delay or pre-test probability factors for individual patients."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Six previously diagnosed PCD patients (Table 1)... Eighteen PCD patients... (Table 2)",
+        "section_or_table": "Results",
+        "interpretation": "Explicit patient IDs (A-F, 1-18) are assigned to individual cases."
+      },
+      {
+        "judgment": "Diagnostic linkage",
+        "original_text": "Table 1 ... | Patient | Group | Gene | Genotype (proband) | ... | nNO (ppb) | HSVA (ciliary beat pattern) | TEM | IF (protein) |",
+        "section_or_table": "Table 1",
+        "interpretation": "Multiple diagnostic modalities are reported in the same row as the patient identifier, ensuring reliable linkage."
+      },
+      {
+        "judgment": "Genetic linkage",
+        "original_text": "Table 2 ... | Patient | Group | Gene | Genotype (proband) | Variant type | Existing variant | Clinical significance |",
+        "section_or_table": "Table 2",
+        "interpretation": "Genetic variants and their classifications are linked to specific patient IDs."
+      },
+      {
+        "judgment": "Missing demographics",
+        "original_text": "Table 1 ... | Patient | Group | Gene | ...",
+        "section_or_table": "Table 1",
+        "interpretation": "Columns for Age and Sex are absent from the patient-level tables."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The study provides a clean, linked dataset of genetic and functional diagnostic results for 24 PCD patients, which is critical for building diagnostic reference sets, despite the absence of detailed clinical narratives."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "39536325",
+    "model": "qwen3.8-flash",
+    "content_sha256": "c09685e99ebb7d8113282a7a10b3a33a23ca420c0ae7dbff66c33c44738c72fd",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:37.822180+00:00"
+  }
+}

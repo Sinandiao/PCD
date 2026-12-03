@@ -1,0 +1,140 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Expanding the Genotypic and Phenotypic Spectrum of OFD1-Related Conditions: Three More Cases |\n| PMID                       | 39766900 |\n| DOI                        | 10.3390/genes15121633 |\n| Publication year           | 2024 |\n| Country                    | Russia (Inferred from affiliations: Moscow State University, Federal State Budgetary Scientific Institution “Research Centre for Medical Genetics”) |\n| Study design               | Case series / Clinical report |\n| Total study population     | 3 patients |\n| PCD population             | 2 patients (Patient #2 with SGBS2/PCD features, Patient #3 with isolated PCD) |\n| Non-PCD/control population | 1 patient (Patient #1 with OFD type 1, no explicit PCD diagnosis mentioned in text, though ciliary dysfunction is part of spectrum; classified as non-PCD for strict screening dataset purposes unless TEM/HSVM confirms motility defect which was not reported for Pt1) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed individual case reports for three patients. For Patients #2 and #3, there is clear linkage between specific clinical phenotypes (respiratory symptoms, neonatal history), diagnostic results (TEM, HSVM/ciliary beat frequency, genetic variants), and final diagnoses. Patient #1 also has linked clinical and genetic data, though PCD-specific diagnostics are less emphasized compared to the other two. The data is extractable at the patient level. |\n| Main limitation               | nNO levels are not reported for any patient. Patient #1's respiratory status regarding PCD criteria is less explicitly detailed than #2 and #3. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 3                                       | Sections 3.1, 3.2, 3.3 |\n| Age                 | Yes          | Individual | 3                                       | Sections 3.1, 3.2, 3.3 |\n| Sex                 | Yes          | Individual | 3                                       | Sections 3.1, 3.2, 3.3 |\n| Birth history       | Yes          | Individual | 3                                       | Sections 3.1, 3.2, 3.3 |\n| Clinical phenotypes | Yes          | Individual | 3                                       | Sections 3.1, 3.2, 3.3 |\n| Neonatal history    | Yes          | Individual | 3                                       | Sections 3.1, 3.2, 3.3 |\n| Situs abnormalities | Partial      | Individual | 0 (Explicitly absent or not reported)   | Text implies situs solitus by lack of mention of inversus/heterotaxy in PCD cases, but not explicitly stated as 'situs solitus' |\n| nNO                 | No           | Not reported | 0                                       | N/A |\n| TEM                 | Yes          | Individual | 2 (Patients #2 and #3 implied via methods/results context, explicitly detailed for #2; #3 had nasal brushing/microscopy described) | Section 3.2 (explicit for #2), Section 3.3 (nasal scraping microscopy for #3) |\n| HSVM                | Yes          | Individual | 2 (Patients #2 and #3)                  | Section 3.2 (ciliary beat frequency for #2), Section 3.3 (motile ciliated cells assessment for #3) |\n| IF                  | No           | Not reported | 0                                       | N/A |\n| Genetic variants    | Yes          | Individual | 3                                       | Sections 3.1, 3.2, 3.3 |\n| Final diagnosis     | Yes          | Individual | 3                                       | Abstract, Sections 3.1, 3.2, 3.3 |\n| Symptom onset       | Yes          | Individual | 3                                       | Sections 3.1, 3.2, 3.3 |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 3.\n2. Number of individually identifiable patients: 3.\n3. Number of patients with individual clinical phenotype information: 3.\n4. Number of patients with individual diagnostic information: 3 (Genetics for all; TEM/HSVM for #2 and #3).\n5. Number of patients with both individual clinical and diagnostic information: 3.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 3 (Detailed histories provided for all).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"The first patient... The second patient... The third patient...\" | Abstract, Results | Three distinct individuals are described. |\n| Demographics (Pt 1) | \"A 6-year-old female... born following an uncomplicated second pregnancy... birth weight was 3240 g\" | Section 3.1 | Individual demographic and birth data available. |\n| Demographics (Pt 2) | \"A 16-year-old boy... At birth, his weight was 4200 g... Apgar score of 1.\" | Section 3.2 | Individual demographic and severe neonatal data available. |\n| Demographics (Pt 3) | \"The patient is a 14-year-old male... delivery at 39 weeks gestation. His neonatal period was uneventful.\" | Section 3.3 | Individual demographic and birth data available. |\n| Clinical Phenotype (Pt 2) | \"daily productive cough and persistent rhinitis since birth... repeated hospitalizations due to pneumonia... chest CT scan... revealed atelectasis... traction bronchiectasis.\" | Section 3.2 | Detailed respiratory phenotype linked to Patient #2. |\n| Clinical Phenotype (Pt 3) | \"persistent wet cough... recurrent episodes of bronchitis... increased sputum production... CT scans... showed signs of low-intensity foci... Bronchiectasis... noted.\" | Section 3.3 | Detailed respiratory phenotype linked to Patient #3. |\n| Diagnostic Linkage (Pt 2) | \"Transmission electron microscopy revealed the absence of inner dynein arms... ciliary beat frequency was significantly reduced... identified a previously unreported hemizygous nonsense variant... p.(Gln892Ter).\" | Section 3.2 | TEM, HSVM, and Genetic results are explicitly linked to Patient #2. |\n| Diagnostic Linkage (Pt 3) | \"scraping of the mucous membrane... revealing a marked decrease in motile ciliated cells... Whole exome sequencing revealed... p.(Glu879Ter).\" | Section 3.3 | Ciliary function assessment and Genetic results are explicitly linked to Patient #3. |\n| Diagnostic Linkage (Pt 1) | \"heterozygous frameshift variant... p.(Gln398LeufsTer2)... diagnosed with oro-facial-digital syndrome type 1.\" | Section 3.1 | Genetic result linked to Patient #1. Respiratory/PCD specifics less detailed than others. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** No explicit supplementary files are listed in the provided markdown text, though figures are referenced.\n- **Content included in Markdown:** No.\n- **Potential additional patient data:** None indicated.\n- **Requires further review:** No.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides comprehensive, individually attributed clinical histories, diagnostic test results (including TEM and ciliary beat frequency for PCD cases), and genetic variants for three patients. The linkage between phenotype and genotype/diagnosis is explicit and reliable.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Expanding the Genotypic and Phenotypic Spectrum of OFD1-Related Conditions: Three More Cases",
+    "doi": "10.3390/genes15121633",
+    "pmid": "39766900",
+    "publication_year": 2024,
+    "country": "Russia",
+    "study_design": "Case series",
+    "study_population": {
+      "total_population": 3,
+      "pcd_population": 2,
+      "non_pcd_population": 1,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Individual patients are clearly distinguished with detailed clinical phenotypes, diagnostic findings (TEM, HSVM, Genetics), and final diagnoses that can be reliably linked to each specific patient.",
+      "main_limitation": "nNO values are not reported. Situs status is not explicitly stated as 'solitus' but inferred from absence of inversus mentions in PCD contexts.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 3,
+      "patients_with_individual_phenotypes": 3,
+      "patients_with_individual_diagnostic_data": 3,
+      "patients_with_linked_clinical_and_diagnostic_data": 3,
+      "patients_with_pre_diagnostic_information": 3
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "situs_abnormalities": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 0
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Detailed symptom onset ages and progression histories are provided for all three patients (e.g., Pt2: 'since birth', Pt3: 'At 3.5 years of age').",
+      "limitations": "None significant for screening dataset construction."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient 2 PCD Diagnosis",
+        "original_text": "Transmission electron microscopy revealed the absence of inner dynein arms, a hallmark of PCD... ciliary beat frequency was significantly reduced... identified a previously unreported hemizygous nonsense variant in exon 20 of the OFD1 gene... p.(Gln892Ter)",
+        "section_or_table": "Section 3.2",
+        "interpretation": "Links TEM, HSVM, and Genetic data to Patient 2."
+      },
+      {
+        "judgment": "Patient 3 PCD Diagnosis",
+        "original_text": "scraping of the mucous membrane... revealing a marked decrease in motile ciliated cells... Whole exome sequencing revealed a previously unreported hemizygous nonsense variant... p.(Glu879Ter)",
+        "section_or_table": "Section 3.3",
+        "interpretation": "Links ciliary function assessment and Genetic data to Patient 3."
+      },
+      {
+        "judgment": "Patient 1 OFD1 Diagnosis",
+        "original_text": "A previously reported heterozygous frameshift variant was identified in exon 12 of the OFD1 gene... p.(Gln398LeufsTer2)... aligns with a diagnosis of OFD type 1",
+        "section_or_table": "Section 3.1",
+        "interpretation": "Links Genetic data to Patient 1. Clinical phenotype includes oral anomalies and developmental delay."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality, individually attributable clinical and diagnostic data suitable for building a patient-level PCD screening dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "39766900",
+    "model": "qwen3.8-flash",
+    "content_sha256": "17375b88c167ebea87805507f00c84ec83eb11bda26d86cc9baf45dd160b8832",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:14.517084+00:00"
+  }
+}

@@ -1,0 +1,2817 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="humu7635300" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Hum Mutat</journal-id><journal-id journal-id-type="iso-abbrev">Hum Mutat</journal-id><journal-id journal-id-type="pmc-domain-id">4659</journal-id><journal-id journal-id-type="pmc-domain">humu</journal-id><journal-id journal-id-type="nlm-id">9215429</journal-id><journal-id journal-id-type="publisher-id">HUMU</journal-id><journal-title-group><journal-title>Human Mutation</journal-title></journal-title-group><issn pub-type="ppub">1059-7794</issn><issn pub-type="epub">1098-1004</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13504459</article-id><article-id pub-id-type="pmcid-ver">PMC13504459.1</article-id><article-id pub-id-type="pmcaid">13504459</article-id><article-id pub-id-type="pmcaiid">13504459</article-id><article-id pub-id-type="pmid">42643619</article-id><article-id pub-id-type="doi">10.1155/humu/7635300</article-id><article-id pub-id-type="publisher-id">HUMU7635300</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>A Novel Homozygous Mutation in <italic toggle="yes">ARL2BP</italic> Causes Multiple Morphological Abnormalities of the Flagella and Primary Ciliary Dyskinesia</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="M">Ming</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0004-4959-971X</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Tao</surname><given-names initials="W">Wen</given-names></name><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Ji</surname><given-names initials="Q">Qingshan</given-names></name><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Yan</surname><given-names initials="D">Di</given-names></name><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="C">Chen</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0724-5169</contrib-id><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="cr-0006" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="Q">Qinyi</given-names></name><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0007" contrib-type="author"><name name-style="western"><surname>Jiang</surname><given-names initials="P">Ping</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0008" contrib-type="author"><name name-style="western"><surname>Qiu</surname><given-names initials="J">Jun</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3942-9651</contrib-id><xref rid="aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="cr-0009" contrib-type="author"><name name-style="western"><surname>Wen</surname><given-names initials="J">Jie</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8957-8444</contrib-id><xref rid="aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="cr-0010" contrib-type="author"><name name-style="western"><surname>Xu</surname><given-names initials="B">Bo</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8606-6603</contrib-id><xref rid="aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="cr-0011" contrib-type="author" corresp="yes"><name name-style="western"><surname>Bai</surname><given-names initials="S">Shun</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5211-3264</contrib-id><xref rid="aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref><address><email>shunbai@ustc.edu.cn</email></address></contrib><contrib id="cr-0012" contrib-type="author" corresp="yes"><name name-style="western"><surname>Jiang</surname><given-names initials="X">Xiaohua</given-names></name><xref rid="aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref><address><email>jxh@ustc.edu.cn</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0013" contrib-type="editor"><name name-style="western"><surname>Chen</surname><given-names initials="JM">Jian-Min</given-names></name><address><email>jian-min.chen@univ-brest.fr</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Reproductive Medicine Center</named-content>, <institution>The First Affiliated Hospital of Anhui University of Chinese Medicine</institution>, <city>Hefei</city>, <named-content content-type="country-part">Anhui</named-content>, <country>China</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://ahtcm.edu.cn" ext-link-type="uri">ahtcm.edu.cn</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">School of Medicine</named-content>, <institution>Anhui University of Science and Technology</institution>, <city>Huainan</city>, <country>China</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://aust.edu.cn" ext-link-type="uri">aust.edu.cn</ext-link>
+</aff><aff id="aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Ophthalmology</named-content>, <named-content content-type="organisation-division">The First Affiliated Hospital of USTC</named-content>, <named-content content-type="organisation-division">Division of Life Sciences and Medicine</named-content>, <institution>University of Science and Technology of China</institution>, <city>Hefei</city>, <country>China</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://ustc.edu.cn" ext-link-type="uri">ustc.edu.cn</ext-link>
+</aff><aff id="aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">School of Life Science</named-content>, <institution>Anhui Agricultural University</institution>, <city>Hefei</city>, <country>China</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://ahau.edu.cn" ext-link-type="uri">ahau.edu.cn</ext-link>
+</aff><aff id="aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Radiology</named-content>, <named-content content-type="organisation-division">The First Affiliated Hospital of USTC</named-content>, <named-content content-type="organisation-division">Division of Life Sciences and Medicine</named-content>, <institution>University of Science and Technology of China</institution>, <city>Hefei</city>, <country>China</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://ustc.edu.cn" ext-link-type="uri">ustc.edu.cn</ext-link>
+</aff><aff id="aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Center for Reproduction and Genetics</named-content>, <named-content content-type="organisation-division">Department of Obstetrics and Gynecology</named-content>, <named-content content-type="organisation-division">The First Affiliated Hospital of USTC</named-content>, <named-content content-type="organisation-division">Division of Life Sciences and Medicine</named-content>, <institution>University of Science and Technology of China</institution>, <city>Hefei</city>, <country>China</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://ustc.edu.cn" ext-link-type="uri">ustc.edu.cn</ext-link>
+</aff><pub-date pub-type="epub"><day>25</day><month>8</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">503686</issue-id><elocation-id>7635300</elocation-id><history><date date-type="rev-recd"><day>20</day><month>7</month><year>2026</year></date><date date-type="received"><day>02</day><month>6</month><year>2026</year></date><date date-type="accepted"><day>29</day><month>7</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>25</day><month>08</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>26</day><month>08</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-25 22:20:19.917"><day>25</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Ming Li et al. Human Mutation published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="HUMU-2026-7635300.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:HUMU-2026-7635300.pdf"/><abstract><p>Primary ciliary dyskinesia (PCD) and multiple morphological abnormalities of the sperm flagella (MMAF) frequently co‐occur in male infertility. However, the genetic basis of this syndromic presentation remains unclear. Using whole‐exome sequencing, we identified a novel homozygous <italic toggle="yes">ARL2BP</italic> splice‐site mutation (c.294‐2A&gt;G) in a 23‐year‐old infertile male from a consanguineous family who presented with syndromic PCD and MMAF. This variant causes aberrant pre‐mRNA splicing and triggers nonsense‐mediated mRNA decay, resulting in the complete absence of ARL2BP protein expression. Transmission electron microscopy revealed extensive disorganization of flagellar axonemes with consistent central pair (CP) microtubule depletion and disorganization of peripheral doublets. Immunofluorescence confirmed a severe deficiency of the CP protein SPAG6 in the sperm flagella. Notably, the patient presented without retinal symptoms. Given that <italic toggle="yes">ARL2BP</italic>‐related retinitis pigmentosa generally emerges during the third decade, long‐term ophthalmological follow‐up is essential to detect delayed‐onset retinal degeneration. In conclusion, these findings confirm <italic toggle="yes">ARL2BP</italic> as a causative gene for both PCD and MMAF, expanding the genotypic and phenotypic spectrum of ciliopathies.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001"><italic toggle="yes">ARL2BP</italic></kwd><kwd id="kwd-0002">male infertility</kwd><kwd id="kwd-0003">multiple morphological abnormalities of the flagella</kwd><kwd id="kwd-0004">primary ciliary dyskinesia</kwd><kwd id="kwd-0005">retinitis pigmentosa</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Fundamental Research Funds for the Central Universities</institution><institution-id institution-id-type="doi">10.13039/501100012226</institution-id></institution-wrap>
+</funding-source><award-id>WK9100000084</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Health Research Program of Anhui</institution></institution-wrap>
+</funding-source><award-id>AHWJ2024Aa20579</award-id></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>National Natural Science Foundation of China</institution><institution-id institution-id-type="doi">10.13039/501100001809</institution-id></institution-wrap>
+</funding-source><award-id>82471644</award-id><award-id>82471657</award-id></award-group><award-group id="funding-0004"><funding-source>
+<institution-wrap><institution>China Postdoctoral Science Foundation</institution><institution-id institution-id-type="doi">10.13039/501100002858</institution-id></institution-wrap>
+</funding-source><award-id>2024M763169</award-id></award-group><award-group id="funding-0005"><funding-source>
+<institution-wrap><institution>Anhui University of Chinese Medicine</institution><institution-id institution-id-type="doi">10.13039/501100009004</institution-id></institution-wrap>
+</funding-source><award-id>2024YFYLCZX31</award-id></award-group></funding-group><counts><fig-count count="6"/><table-count count="1"/><ref-count count="51"/><page-count count="11"/><word-count count="4986"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.6 mode:remove_FC converted:25.08.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="humu7635300-cit-2001">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>Ming</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tao</surname>, <given-names>Wen</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ji</surname>, <given-names>Qingshan</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yan</surname>, <given-names>Di</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Chen</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Qinyi</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jiang</surname>, <given-names>Ping</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Qiu</surname>, <given-names>Jun</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wen</surname>, <given-names>Jie</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>, <given-names>Bo</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bai</surname>, <given-names>Shun</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jiang</surname>, <given-names>Xiaohua</given-names>
+</string-name>, 
+<article-title>A Novel Homozygous Mutation in <italic toggle="yes">ARL2BP</italic> Causes Multiple Morphological Abnormalities of the Flagella and Primary Ciliary Dyskinesia</article-title>, 
+<source>Human Mutation</source>, <volume>2026</volume>, <elocation-id>7635300</elocation-id>, 11 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/humu/7635300</pub-id>
+<pub-id pub-id-type="pmcid">PMC13504459</pub-id><pub-id pub-id-type="pmid">42643619</pub-id></mixed-citation>
+</p><fn-group><fn id="note-0001"><p>
+<bold>Guest Editor:</bold> Jian‐Min Chen</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>Infertility represents a significant global reproductive health burden, affecting 8%–15% of reproductive‐age couples worldwide and carrying significant psychosocial and economic burdens [<xref rid="bib-0001" ref-type="bibr">1</xref>, <xref rid="bib-0002" ref-type="bibr">2</xref>]. Male factors contribute to approximately 50% of cases. However, the etiology of male infertility remains unexplained in approximately 30%–40% of cases [<xref rid="bib-0003" ref-type="bibr">3</xref>, <xref rid="bib-0004" ref-type="bibr">4</xref>]. Male infertility is a multifactorial disorder characterized by a heterogeneous clinical presentation, including abnormalities in sperm count, motility, and morphology. These are conventionally classified as oligozoospermia, asthenozoospermia, and teratozoospermia, often presenting as a combined oligo‐astheno‐teratozoospermia (OAT) phenotype [<xref rid="bib-0005" ref-type="bibr">5</xref>, <xref rid="bib-0006" ref-type="bibr">6</xref>]. Among these, asthenozoospermia is the most frequent isolated semen abnormality, identified in 19% infertile men, and is present in up to 63% when combined with oligozoospermia or teratozoospermia [<xref rid="bib-0007" ref-type="bibr">7</xref>, <xref rid="bib-0008" ref-type="bibr">8</xref>].</p><p>Primary ciliary dyskinesia (PCD) is an autosomal recessive disorder of motile cilia characterized by chronic respiratory disease, situs inversus, and infertility [<xref rid="bib-0009" ref-type="bibr">9</xref>–<xref rid="bib-0012" ref-type="bibr">12</xref>]. Pathogenic variants in more than 50 genes encoding axonemal dyneins, radial spokes, nexin–dynein regulatory complexes (N‐DRC), or cytoplasmic assembly factors have been implicated in PCD [<xref rid="bib-0012" ref-type="bibr">12</xref>–<xref rid="bib-0014" ref-type="bibr">14</xref>]. Respiratory motile cilia and sperm flagella share a highly conserved 9 + 2 axonemal architecture, consisting of nine peripheral doublet microtubules surrounding a CP of singlet microtubules. Consequently, mutations causing PCD frequently impair sperm motility and result in male infertility [<xref rid="bib-0015" ref-type="bibr">15</xref>–<xref rid="bib-0018" ref-type="bibr">18</xref>].</p><p>Multiple morphological abnormalities of the flagella (MMAF) represent one of the most severe forms of asthenozoospermia and is defined by the combination of absent, short, bent, coiled, or irregular flagella [<xref rid="bib-0019" ref-type="bibr">19</xref>–<xref rid="bib-0021" ref-type="bibr">21</xref>]. Whole‐exome sequencing (WES) has enabled the identification of multiple gene families strongly associated with the MMAF phenotype, including the dynein axonemal heavy chain (DNAH) family [<xref rid="bib-0022" ref-type="bibr">22</xref>–<xref rid="bib-0026" ref-type="bibr">26</xref>], the coiled‐coil domain‐containing (CCDC) protein family [<xref rid="bib-0022" ref-type="bibr">22</xref>, <xref rid="bib-0027" ref-type="bibr">27</xref>–<xref rid="bib-0030" ref-type="bibr">30</xref>] and the cilia‐ and flagella‐associated protein (CFAP) family [<xref rid="bib-0019" ref-type="bibr">19</xref>, <xref rid="bib-0022" ref-type="bibr">22</xref>, <xref rid="bib-0031" ref-type="bibr">31</xref>–<xref rid="bib-0036" ref-type="bibr">36</xref>]. Despite the established genetic basis of MMAF, the underlying causes remain unidentified in a substantial proportion of cases.</p><p>ARL2BP (ADP‐ribosylation factor‐like 2 binding protein) localizes to the basal body, transition zone, and axoneme of photoreceptor connecting cilia, where it stabilizes doublet microtubules and maintains intraflagellar transport [<xref rid="bib-0037" ref-type="bibr">37</xref>–<xref rid="bib-0039" ref-type="bibr">39</xref>]. Global <italic toggle="yes">Arl2bp</italic> knockout in mice displays retinal degeneration, impaired spermatogenesis, situs inversus, and enlarged brain ventricles [<xref rid="bib-0040" ref-type="bibr">40</xref>]. Since Davidson et al. [<xref rid="bib-0037" ref-type="bibr">37</xref>] first linked <italic toggle="yes">ARL2BP</italic> to autosomal recessive retinitis pigmentosa (RP), the associated phenotypic spectrum has progressively expanded. Moye et al. [<xref rid="bib-0040" ref-type="bibr">40</xref>] initially established the association between <italic toggle="yes">ARL2BP</italic> mutations and male infertility, reporting two consanguineous Portuguese families carrying homozygous variants (c.207+1G&gt;A and c.33_36delGTCT) in which affected individuals presented with RP and severe asthenozoospermia. The patient sperm have shortened and misassembled tails, loss of axonemal doublets, and complete immotility, and the <italic toggle="yes">Arl2bp</italic>‐knockout mouse model recapitulated the human phenotypes [<xref rid="bib-0040" ref-type="bibr">40</xref>]. Zhu et al. [<xref rid="bib-0041" ref-type="bibr">41</xref>] identified a Chinese patient with the variant c.22_23delAG presenting with the classic triad of RP, complete situs inversus, and oligozoospermia. More recently, Placidi et al. [<xref rid="bib-0042" ref-type="bibr">42</xref>] reported a case with a splice‐site variant (c.294‐1G&gt;C) causing rod‐cone dystrophy, situs inversus, asthenozoospermia, and unilateral renal agenesis with microcysts, further expanding the phenotypic spectrum.</p><p>In this study, WES of an infertile male with MMAF and PCD from a consanguineous family identified a novel homozygous splice‐site mutation (c.294‐2A&gt;G) in <italic toggle="yes">ARL2BP</italic>. This mutation leads to <italic toggle="yes">ARL2BP</italic> loss‐of‐function, resulting in disorganization of the axonemal structure and reduced sperm motility.</p></sec><sec id="sec-0002"><title>2. Materials and Methods</title><sec id="sec-0003"><title>2.1. Participants</title><p>A 23‐year‐old infertile patient with PCD from a Chinese consanguineous family was recruited for this study. Peripheral venous blood was collected from the patient and his family members for genetic analysis. This study was approved by the Ethics Committee of the First Affiliated Hospital of the University of Science and Technology of China (2024AH‐36‐01). Written informed consent was obtained from all participants in accordance with the Declaration of Helsinki and institutional ethical guidelines.</p></sec><sec id="sec-0004"><title>2.2. Semen Parameters and Sperm Morphological Analysis</title><p>Following a period of sexual abstinence from 2 to 7 days, semen samples were obtained via masturbation. Semen volume was calculated by weighting according to World Health Organization (WHO) guidelines [<xref rid="bib-0043" ref-type="bibr">43</xref>]. Sperm concentration and motility were evaluated using computer‐assisted sperm analysis (CASA, SAS‐II, Beijing, China). Sperm morphology was assessed via Diff‐Quick staining (Ankebio, Hefei, China). At least 200 spermatozoa per sample were examined under a light microscope (UB100i, UOP, Chongqing, China) at 100× magnification [<xref rid="bib-0043" ref-type="bibr">43</xref>]. Structural defects, including flagellar abnormalities, were recorded and quantified.</p></sec><sec id="sec-0005"><title>2.3. WES and variant filtration</title><p>WES was performed on the affected individual as previously described [<xref rid="bib-0032" ref-type="bibr">32</xref>, <xref rid="bib-0044" ref-type="bibr">44</xref>]. Genomic DNA was extracted from peripheral blood samples using the QIAamp DNA Blood Mini Kit (QIAGEN, Shanghai, China) according to the manufacturer′s protocol. Exome capture was carried out using the Agilent SureSelect Human All Exon Kit. Libraries were then prepared and sequenced on Illumina NextSeq 500 and NovaSeq 6000 (Illumina, San Diego, California, United States). The Burrows‐Wheeler Aligner (BWA) was subsequently used to align the FASTQ reads to the GRCh38/hg38 human reference genome [<xref rid="bib-0045" ref-type="bibr">45</xref>].</p><p>Variant filtering was performed as previously described with minor modifications [<xref rid="bib-0046" ref-type="bibr">46</xref>]. In detail, filtering criteria included: (1) inclusion of autosomal recessive variants, given the patient′s consanguineous family background; (2) inclusion of variants located within linkage regions with logarithm of the odds (LOD) scores &gt; 0.58; (3) inclusion of protein‐altering variants, including frameshift, splicing, stop‐gain, and nonsynonymous variants; (4) exclusion of variants with a minor allele frequency (MAF) &gt; 0.01 in the 1000 Genomes, ESP6500, ExAC, or gnomAD databases; (5) exclusion of variants that were predicted to be nondeleterious by &gt; 50% of in silico prediction tools; (6) exclusion of variants in genes with no established role in spermatogenesis, based on knockout mouse phenotypes recorded by the Mouse Genome Informatics (MGI) database [<xref rid="bib-0047" ref-type="bibr">47</xref>]; and (7) inclusion of variants in genes expressed in testis. Sanger sequencing was performed on the patient and his parents to validate candidate variants.</p></sec><sec id="sec-0006"><title>2.4. PCR and Real‐Time RT‐PCR</title><p>Sperm were collected by centrifugation and lysed with a solution containing 0.05% SDS, 1% Triton X‐100, and 1% DEPC water. RNA extraction and RT‐PCR were performed as previously described [<xref rid="bib-0046" ref-type="bibr">46</xref>]. The sequences of the primers used were as follows: <italic toggle="yes">ARL2BP</italic>, forward 5 <sup>′</sup>‐ACCTGGAGTTTGAAGACACAG‐3 <sup>′</sup> and reverse 5 <sup>′</sup>‐AGTCACCACTAAGCCACTGC‐3 <sup>′</sup>; <italic toggle="yes">ACTIN</italic>, forward 5 <sup>′</sup>‐AATGAGCTGCGTGTGGCTC‐3 <sup>′</sup> and reverse 5 <sup>′</sup>‐ATAGCACAGCCTGGATAGCAAC‐3 <sup>′</sup>.</p></sec><sec id="sec-0007"><title>2.5. Western Blot</title><p>Sperm were lysed in ice‐cold RIPA buffer supplemented with phosphatase and protease inhibitors [<xref rid="bib-0048" ref-type="bibr">48</xref>]. A total of 20 <italic toggle="yes">μ</italic>g of protein was loaded on a 12% SDS‐PAGE gel and subsequently transferred onto an Immobilon‐P membrane (IPVH00010; Millipore) with a pore size of 0.45 <italic toggle="yes">μ</italic>m. The membrane was blocked in TBST buffer (50 mM Tris, pH 7.4, 150 mM NaCl, and 0.1% Tween‐20) containing 5% nonfat milk for 1 h at room temperature. Primary antibody incubation proceeded overnight at 4°C with anti‐ARL2BP (1:1000; 10090‐2‐AP; Proteintech, China) and anti‐GAPDH (1:10,000; 60004‐1‐Ig; Proteintech, China). After washing with TBST, the membrane was further incubated with horseradish peroxidase (HRP)–conjugated secondary antibodies (1:5000, HRP donkey antirabbit IgG, 406401, BioLegend, United States; 1:5000, HRP goat antimouse IgG, 405306, BioLegend, United States) at room temperature. Immunoreactive bands were visualized by enhanced chemiluminescence.</p></sec><sec id="sec-0008"><title>2.6. Transmission Electron Microscopy (TEM) Analysis</title><p>Semen samples from the patient were centrifuged at 400 × g for 3 min at room temperature. After washing in PBS, the pellets were fixed overnight in 2.5% glutaraldehyde at 4°C. Following four rinses with 0.1‐M phosphate buffer, the samples were subjected to postfixation in 1% osmium tetroxide (OsO<sub>4</sub>). The samples were then dehydrated through a graded ethanol series, infiltrated with acetone, and embedded in epoxy resin. Ultrathin sections were cut using an ultramicrotome and examined by TEM. The sections were stained with lead citrate and uranyl acetate. TEM analysis of spermatozoa from the patient and control individuals was performed as described previously [<xref rid="bib-0049" ref-type="bibr">49</xref>].</p></sec><sec id="sec-0009"><title>2.7. Immunofluorescence (IF) Staining</title><p>Sperm samples were fixed in 4% paraformaldehyde for 30 min at 4°C, permeabilized with 0.3% Triton X‐100, and washed with PBS. After blocking with 5% bovine serum albumin (BSA) in PBS for 60 min at room temperature, samples were incubated with primary antibodies overnight at 4°C, followed by secondary antibodies for 1 h at 37°C. The following primary antibodies and secondary antibodies were used: anti‐DNAH3 (1:200; ab172632; Abcam, United States), anti–<italic toggle="yes">β</italic>‐tubulin (1:200; 66240‐1‐Ig; Proteintech, China), anti‐SPAG6 (1:200; D260971; Proteintech, China), anti‐ODF2 (1:200; 12058‐1; Sigma, United States), anti‐AKAP3 (1:200; 13907‐1‐AP; Proteintech, China), Alexa Fluor 488 (1:200; SA00013‐1; Thermo, United States), and Alexa Fluor 594 (1:200; SA00013‐4; Thermo, United States). Nuclei were counterstained with DAPI (1:500; C0060; Solarbio, China) for 15 min at 37°C</p></sec></sec><sec id="sec-0010"><title>3. Results</title><sec id="sec-0011"><title>3.1. Clinical Characteristics and Semen Parameters of the Infertile Patient</title><p>We recruited an infertile male from a consanguineous family who had been unable to conceive after at least 2 years of marriage. He had no history of smoking, alcohol consumption, or exposure to occupational toxicants. Physical examination revealed normal height, weight, external genitalia, and testicular volume. Chromosomal analysis showed a normal 46, XY karyotype, and no Y chromosome microdeletions were detected. Notably, chest radiography and computed tomography revealed dextrocardia (Figure <xref rid="fig-0001" ref-type="fig">1</xref>, red arrow) and bilateral pulmonary abnormalities, including cystic dilatation and infectious changes characterized by multifocal spot‐like and patchy opacities (Figure <xref rid="fig-0001" ref-type="fig">1</xref>, white arrow), suggestive of PCD. Semen analysis showed normal ejaculate volume, but sperm concentration was reduced to 4.32 ± 0.89 × 10<sup>6</sup>/mL, with a total count of 12.28 ± 4.76 × 10<sup>6</sup> per ejaculate. All spermatozoa displayed severely impaired progressive motility and flagellar morphological abnormalities (Table <xref rid="tbl-0001" ref-type="table">1</xref>). To further assess sperm morphology, Diff‐Quik staining was performed on spermatozoa from fertile controls and the patient (Figure <xref rid="fig-0002" ref-type="fig">2</xref>A). The patient′s spermatozoa exhibited a high frequency of flagellar abnormalities, including short (52.84<italic toggle="yes">%</italic> ± 1.84<italic toggle="yes">%</italic>), coiled (12.30<italic toggle="yes">%</italic> ± 2.89<italic toggle="yes">%</italic>), bent (8.00<italic toggle="yes">%</italic> ± 2.89<italic toggle="yes">%</italic>), absent (24.79<italic toggle="yes">%</italic> ± 3.62<italic toggle="yes">%</italic>), and irregular (2.07<italic toggle="yes">%</italic> ± 0.27<italic toggle="yes">%</italic>) (Figure <xref rid="fig-0002" ref-type="fig">2</xref>B). Collectively, these findings are consistent with a diagnosis of MMAF.</p><fig position="float" fig-type="Figure" id="fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Radiological examination of the proband (IV:1). (A) The x‐ray (i) reveals typical dextrocardia (indicated by the red arrow). (B) The chest high‐resolution computed tomography (HRCT) (ii) demonstrates multiple cystic bronchiectasis, thickening of the bronchial wall, and signs of infection, manifested as multiple spot‐ and sheet‐like areas of increased density in both lung lobes (indicated by the white arrow).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="HUMU-2026-7635300-g005.webp"/></fig><table-wrap position="float" id="tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Clinical characteristics of patient′s sperm.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1">Reference values</th><th align="center" rowspan="1" colspan="1">I</th><th align="center" rowspan="1" colspan="1">II</th><th align="center" rowspan="1" colspan="1">III</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">M</italic>
+<italic toggle="yes">e</italic>
+<italic toggle="yes">a</italic>
+<italic toggle="yes">n</italic> ± <italic toggle="yes">S</italic>
+<italic toggle="yes">D</italic>
+</th></tr></thead><tbody><tr><td colspan="6" align="left" rowspan="1">Semen parameters:</td></tr><tr><td align="left" rowspan="1" colspan="1"> Semen volume (mL)</td><td align="center" rowspan="1" colspan="1">≥ 1.5</td><td align="center" rowspan="1" colspan="1">3.0</td><td align="center" rowspan="1" colspan="1">3.2</td><td align="center" rowspan="1" colspan="1">2.1</td><td align="center" rowspan="1" colspan="1">2.77 ± 0.58</td></tr><tr><td align="left" rowspan="1" colspan="1"> Sperm concentration (10<sup>6</sup>/mL)</td><td align="center" rowspan="1" colspan="1">≥ 15</td><td align="center" rowspan="1" colspan="1">4.47</td><td align="center" rowspan="1" colspan="1">5.12</td><td align="center" rowspan="1" colspan="1">3.36</td><td align="center" rowspan="1" colspan="1">4.32 ± 0.89</td></tr><tr><td align="left" rowspan="1" colspan="1"> Sperm count (10<sup>6</sup>)</td><td align="center" rowspan="1" colspan="1">≥ 39</td><td align="center" rowspan="1" colspan="1">13.41</td><td align="center" rowspan="1" colspan="1">16.38</td><td align="center" rowspan="1" colspan="1">7.06</td><td align="center" rowspan="1" colspan="1">12.28 ± 4.76</td></tr><tr><td align="left" rowspan="1" colspan="1"> Semen pH</td><td align="center" rowspan="1" colspan="1">Alkaline</td><td align="center" rowspan="1" colspan="1">Alkaline</td><td align="center" rowspan="1" colspan="1">Alkaline</td><td align="center" rowspan="1" colspan="1">Alkaline</td><td align="center" rowspan="1" colspan="1">Alkaline</td></tr><tr><td align="left" rowspan="1" colspan="1"> Motile sperm (%)</td><td align="center" rowspan="1" colspan="1">≥ 40</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1"> Progressively motile sperm (%)</td><td align="center" rowspan="1" colspan="1">≥ 32</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1"> Immobile (IM) sperm (%)</td><td rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">100</td><td align="center" rowspan="1" colspan="1">100</td><td align="center" rowspan="1" colspan="1">100</td><td align="center" rowspan="1" colspan="1">100</td></tr><tr><td colspan="6" align="left" rowspan="1">Sperm morphology analysis:</td></tr><tr><td align="left" rowspan="1" colspan="1"> Tail defective sperm rate (%)</td><td rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">100</td><td align="center" rowspan="1" colspan="1">100</td><td align="center" rowspan="1" colspan="1">100</td><td align="center" rowspan="1" colspan="1">100</td></tr><tr><td align="left" rowspan="1" colspan="1"> Absent (%)</td><td rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">28.17</td><td align="center" rowspan="1" colspan="1">25.24</td><td align="center" rowspan="1" colspan="1">20.98</td><td align="center" rowspan="1" colspan="1">24.79 ± 3.62</td></tr><tr><td align="left" rowspan="1" colspan="1"> Short (%)</td><td rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">54.46</td><td align="center" rowspan="1" colspan="1">53.81</td><td align="center" rowspan="1" colspan="1">50.24</td><td align="center" rowspan="1" colspan="1">52.84 ± 1.84</td></tr><tr><td align="left" rowspan="1" colspan="1"> Coiled (%)</td><td rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">9.86</td><td align="center" rowspan="1" colspan="1">11.43</td><td align="center" rowspan="1" colspan="1">15.61</td><td align="center" rowspan="1" colspan="1">12.30 ± 2.89</td></tr><tr><td align="left" rowspan="1" colspan="1"> Bent (%)</td><td rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">5.68</td><td align="center" rowspan="1" colspan="1">7.14</td><td align="center" rowspan="1" colspan="1">11.22</td><td align="center" rowspan="1" colspan="1">8.00 ± 2.89</td></tr><tr><td align="left" rowspan="1" colspan="1"> Irregular caliber (%)</td><td rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">1.88</td><td align="center" rowspan="1" colspan="1">2.38</td><td align="center" rowspan="1" colspan="1">1.95</td><td align="center" rowspan="1" colspan="1">2.07 ± 0.27</td></tr><tr><td align="left" rowspan="1" colspan="1"> Normal morphology sperm rate (%)</td><td align="center" rowspan="1" colspan="1">≥ 4</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1"> Abnormality sperm rate (%)</td><td rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">100</td><td align="center" rowspan="1" colspan="1">100</td><td align="center" rowspan="1" colspan="1">100</td><td align="center" rowspan="1" colspan="1">100</td></tr></tbody></table><table-wrap-foot><fn id="note-0002"><p>
+<italic toggle="yes">Note:</italic> Data from three semen analyses (I–III) are presented as mean ± SD. Reference values are based on the WHO fifth edition guidelines. The criterion for collecting ejaculate Samples I, II, and III is a period of sexual abstinence within 2–7 days. Semen parameters included the total amount of ejaculate at one time, and at least 200 spermatozoa were assessed for morphology in each sample.</p></fn></table-wrap-foot></table-wrap><fig position="float" fig-type="Figure" id="fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>The patient with <italic toggle="yes">ARL2BP</italic> mutation exhibited a diverse range of abnormalities in sperm morphology. (A) Diff‐Quik staining revealed sperm morphological abnormalities in the patient, including absent (ii), short (iii), bent (iv), coiled (v, vi), or irregular (vii) sperm flagella (scale bars: 5 <italic toggle="yes">μ</italic>m). (B) The proportions of sperm flagellar abnormalities are presented as the mean ± SD. Three independent experiments were performed, and at least 200 sperm were examined for each time per individual.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="HUMU-2026-7635300-g004.webp"/></fig></sec><sec id="sec-0012"><title>3.2. Identification of a Pathogenic Splice‐Site Mutation in <italic toggle="yes">ARL2BP</italic>
+</title><p>Given that the patient was born to consanguineous parents (Figure <xref rid="fig-0003" ref-type="fig">3</xref>A), WES and bioinformatic analyses were performed to investigate the genetic basis of MMAF. A homozygous splice‐site mutation affecting the canonical acceptor site (GRCh38, ENST00000219204.8, c.294‐2A&gt;G) of <italic toggle="yes">ARL2BP</italic> was identified (Figure <xref rid="fig-0003" ref-type="fig">3</xref>A). Sanger sequencing confirmed the mutation, revealing homozygosity in the patient and heterozygosity in his parents (Figure <xref rid="fig-0003" ref-type="fig">3</xref>B). This finding is consistent with an autosomal recessive mode of inheritance.</p><fig position="float" fig-type="Figure" id="fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Identification of a homozygous <italic toggle="yes">ARL2BP</italic> variant in an infertile man born to first‐cousin parents. (A) Pedigree of the studied family. Squares denote males, whereas circles represent females. Solid symbols signify affected individuals, and open symbols represent unaffected individuals. Double horizontal lines indicate consanguineous unions. Slashes mark deceased members. Red arrows point to individuals selected for whole‐exome sequencing. (B) Sanger sequencing chromatograms of the identified variant (c.294‐2A&gt;G); the arrow indicates its location. (C) Schematic representation of normal and aberrant splicing patterns of <italic toggle="yes">ARL2BP</italic>. The c.294‐2A&gt;G mutation (GRCh38, ENST00000219204.8) is predicted to disrupt the canonical acceptor splice site at the Intron 4 to Exon 5 junction, leading to specific aberrant splicing, such as Exon 5 skipping or activation of an alternative splice site.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="HUMU-2026-7635300-g003.webp"/></fig><p>To evaluate the functional effect of the variant on splicing, in silico prediction analyses were performed using Human Splicing Finder and MaxEntScan [<xref rid="bib-0050" ref-type="bibr">50</xref>]. Both algorithms consistently predicted that the c.294‐2A&gt;G variant disrupts the canonical acceptor splice site at the Intron 4 to Exon 5 junction [<xref rid="bib-0050" ref-type="bibr">50</xref>]. The variant is predicted to impair normal mRNA processing, leading to Exon 5 skipping or aberrant splicing, which would ultimately result in protein truncation (p.His99Lysfs∗8) and loss of ARL2BP function (Figure <xref rid="fig-0003" ref-type="fig">3</xref>B).</p></sec><sec id="sec-0013"><title>3.3. Impact of the <italic toggle="yes">ARL2BP</italic> Mutation on Transcript and Protein Expression</title><p>Splice‐site mutations that introduce premature termination codons often trigger nonsense‐mediated mRNA decay [<xref rid="bib-0051" ref-type="bibr">51</xref>]. To assess this possibility, the expression of <italic toggle="yes">ARL2BP</italic> mRNA in sperm was evaluated via RT‐PCR. Agarose gel electrophoresis of the PCR products revealed a single band of the expected size (293 bp) in the control sample. In contrast, the patient′s sample exhibited a band of higher molecular weight with diminished intensity (Figure <xref rid="fig-0004" ref-type="fig">4</xref>A). Sanger sequencing verified that the c.294‐2A&gt;G variant disrupts normal pre‐mRNA splicing, resulting in multiple abnormal transcripts: (i) the insertion of 19 base pairs from the 3 <sup>′</sup> end of Intron 4 at the Intron 4 to Exon 5 junction and (ii) the complete skipping of Exon 5. Both transcripts are predicted to encode truncated proteins. These findings provide functional evidence validating the pathogenicity of this splice‐site mutation (Figure <xref rid="fig-0004" ref-type="fig">4</xref>B). Quantitative real‐time PCR results indicated that the residual level of ARL2BP mRNA in the patient was approximately 25% of that in the control group (Figure <xref rid="fig-0004" ref-type="fig">4</xref>C), which implies the instability of the mutant transcripts. Western blot analysis demonstrated the complete absence of the ARL2BP protein in the patient′s spermatozoa (Figure <xref rid="fig-0004" ref-type="fig">4</xref>D), consistent with reduced mRNA expression. IF staining showed that ARL2BP was localized along the entire flagellum in the control sperm, with normal axonemes marked by <italic toggle="yes">β</italic>‐tubulin staining (Figure <xref rid="fig-0004" ref-type="fig">4</xref>E). In the spermatozoa of the patient, only faint, presumably nonspecific staining was observed. Collectively, these findings indicate that the <italic toggle="yes">ARL2BP</italic> splice mutation leads to the complete loss of protein expression.</p><fig position="float" fig-type="Figure" id="fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Effect of the <italic toggle="yes">ARL2BP</italic> variant on gene expression. (A) Agarose gel electrophoresis of PCR‐amplified ARL2BP cDNA fragments encompassing Exons 3–6, derived from spermatozoa‐derived RNA. (B) Sanger sequencing chromatogram of the PCR product from the patient presented in Panel A. Sanger sequencing indicated that the c.294‐2A&gt;G mutation disrupted the canonical splice acceptor site, resulting in two aberrant splicing products. Exon 4 sequences are depicted in black, Exon 5 sequences in green, and Exon 6 sequences in blue. Intron 4 sequences retained via alternative splicing are highlighted in red. (C) Quantitative real‐time PCR analysis of <italic toggle="yes">ARL2BP</italic> mRNA expression in human spermatozoa from a normal control and the patient. <italic toggle="yes">ACTB</italic> was used as an internal control. (D) Western blot analysis of ARL2BP protein levels in sperm from a normal control and the patient. ARL2BP protein expression was undetected in the patient′s sperm. (E) Immunofluorescence staining of ARL2BP in human spermatozoa from a normal control and the patient. DAPI (blue), <italic toggle="yes">β</italic>‐tubulin (green), and ARL2BP (red). Scale bars: 5 <italic toggle="yes">μ</italic>m. For Panels C–E, three independent experiments were performed.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="HUMU-2026-7635300-g006.webp"/></fig></sec><sec id="sec-0014"><title>3.4. Disruption of Axonemal Structure in Patient Spermatozoa</title><p>To explore the mechanism underlying the sperm defects in the patient, the ultrastructure of mature sperm flagella was examined TEM. In comparison with the typical “9 + 2” axonemal arrangement observed in the fertile control, the majority of flagella from the patient presented severely disorganized axonemes, with loss of peripheral microtubule doublets and/or the CP. Additionally, supernumerary outer dense fibers (ODFs) were frequently observed (Figure <xref rid="fig-0005" ref-type="fig">5</xref>).</p><fig position="float" fig-type="Figure" id="fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>Ultrastructural flagellar abnormalities in the patient. Representative TEM micrographs showing cross sections of the midpiece, principal piece, and end piece of sperm flagella from a fertile control and the patient. Scale bars represent 100 nm.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="HUMU-2026-7635300-g002.webp"/></fig><p>To further characterize the ultrastructural defects, IF staining for SPAG6 (a CP marker), DNAH3 (an inner dynein arm [IDA] marker), ODF2 (an ODF marker), AKAP3 (a fibrous sheath [FS] marker), and <italic toggle="yes">α</italic>‐tubulin (a microtubule marker) was performed on spermatozoa from the patient and fertile controls. In control sperm, SPAG6 and DNAH3 were localized along the entire flagellum, whereas ODF2 was confined to the midpiece and principal piece, and AKAP3 was restricted to the principal piece, which was consistent with the known architecture of the flagellum (Figure <xref rid="fig-0006" ref-type="fig">6</xref>A–D). In the patient′s sperm, DNAH3 signals were normal in 65.6% of the spermatozoa that were examined, and 34.4% displayed weak DNAH3 signals, whereas SPAG6 staining was partially absent along the flagellum, indicating CP deficiency. Notably, both ODF2 and AKAP3 signals extended along the entire length of the flagellum, suggesting the absence of the distal principal piece and the entire end piece. These results indicate that <italic toggle="yes">ARL2BP</italic> deficiency impairs axonemal organization, contributing to the MMAF in the patient.</p><fig position="float" fig-type="Figure" id="fig-0006" orientation="portrait"><label>Figure 6</label><caption><p>Immunofluorescence staining of spermatozoa from a control individual and the proband (IV:1) using antibodies against flagellar proteins and <italic toggle="yes">β</italic>‐tubulin. (A–D) Representative images of spermatozoa from a fertile normal control and the patient costained for <italic toggle="yes">β</italic>‐tubulin and (A) SPAG6, (B) DNAH3, (C) ODF2, or (D) AKAP3. Scale bars: 5 <italic toggle="yes">μ</italic>m.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="HUMU-2026-7635300-g001.webp"/></fig></sec></sec><sec id="sec-0015"><title>4. Discussion</title><p>In the present study, a novel homozygous splice‐site mutation (c.294‐2A&gt;G) in <italic toggle="yes">ARL2BP</italic> was identified in a Chinese male patient presenting with PCD and MMAF. The patient exhibited typical manifestations of PCD, including dextrocardia and bronchial cystic dilatation, along with severe OAT characterized by the absent, short, coiled, bent, and irregular flagella. Molecular analyses showed that the mutation induced aberrant splicing, resulting in nonsense‐mediated mRNA decay and the complete absence of ARL2BP protein expression. TEM and IF analyses demonstrated severe ultrastructural defects of the axoneme. These findings support <italic toggle="yes">ARL2BP</italic> as a causative gene for male infertility associated with MMAF and broaden the phenotypic spectrum of <italic toggle="yes">ARL2BP</italic>‐related ciliopathies.</p><p>ARL2BP localizes to the distal region of the connecting cilium and the periciliary extension of the inner segment, where it plays a role in ciliary doublet formation and axoneme elongation. Since the initial report by Davidson et al. [<xref rid="bib-0037" ref-type="bibr">37</xref>], the association between <italic toggle="yes">ARL2BP</italic> mutations and ciliopathy phenotypes has been increasingly characterized. The classic triad of <italic toggle="yes">ARL2B</italic>P‐related disorders encompasses RP, situs inversus, and male infertility [<xref rid="bib-0040" ref-type="bibr">40</xref>]. Moye et al. [<xref rid="bib-0040" ref-type="bibr">40</xref>] reported patients with homozygous <italic toggle="yes">ARL2BP</italic> mutations presenting with RP and severe asthenozoospermia. Their spermatozoa displayed shortened and misassembled sperm tails, as well as the loss of axonemal doublets, findings comparable with those in our study. Since then, additional case reports have broadened the clinical manifestations associated with ARL2BP mutations. Zhu et al. [<xref rid="bib-0041" ref-type="bibr">41</xref>] identified a patient with the variant c.22_23delAG presenting with RP, complete situs inversus, and oligozoospermia, whereas Placidi et al. [<xref rid="bib-0042" ref-type="bibr">42</xref>] reported a case with rod‐cone dystrophy, situs inversus, asthenozoospermia, and unilateral renal agenesis with microcysts. Our patient exhibited overlapping characteristics with previously reported cases, including situs inversus and male infertility. Previous reports of ARL2BP‐related infertility mainly focused on basic semen parameters. In the present case, ultrastructural and IF analyses confirmed MMAF as the specific cause of spermatogenic failure, with spermatozoa showing characteristic defects such as partial absence of the CP microtubules, disorganization of peripheral doublets, and supernumerary ODFs. As reported for pathogenic variants in <italic toggle="yes">DNAH1</italic>, <italic toggle="yes">DNAH2</italic>, and <italic toggle="yes">CCDC39</italic>/<italic toggle="yes">40</italic>, <italic toggle="yes">ARL2BP</italic> deficiency causes severe disruption of the 9 + 2 axonemal architecture. However, several features appear particularly characteristic of <italic toggle="yes">ARL2BP</italic> loss‐of‐function. First, the consistent depletion of CP microtubules with SPAG6 deficiency, combined with peripheral doublet disarray, resembles the phenotype reported in <italic toggle="yes">Arl2bp</italic>‐knockout mice, in which no detectable doublet microtubules were observed. In contrast, <italic toggle="yes">DNAH1</italic> mutations typically cause loss of IDAs with relatively preserved CP structure, whereas <italic toggle="yes">CCDC39</italic>/<italic toggle="yes">40</italic> mutations primarily affect N‐DRC and radial spokes. Second, the presence of supernumerary ODFs and their disorganized distribution along the flagellum appear more prominent in ARL2BP deficiency, reflecting its specific role in microtubule doublet stabilization and accessory structure assembly. Third, the co‐occurrence of PCD and MMAF distinguishes <italic toggle="yes">ARL2BP</italic> from genes such as <italic toggle="yes">DNAH1</italic> or <italic toggle="yes">CFAP43</italic>/<italic toggle="yes">44</italic>, which typically cause isolated MMAF without respiratory manifestations. However, this case is remarkable for the absence of retinal involvement at presentation (Figure <xref rid="sec-0023" ref-type="sec">S1</xref>). Specifically, the fundus photographs revealed no bone spicule pigmentation or attenuated retinal vessels. Fundus autofluorescence showed no characteristic hyperautofluorescent ring or hypofluorescent patches. OCT demonstrated preserved retinal layer architecture with intact ellipsoid zone and outer nuclear layer. This difference may be attributed to the patient′s age (23 years), as RP in <italic toggle="yes">ARL2BP</italic>‐related disorders generally manifests during the third and fourth decades [<xref rid="bib-0037" ref-type="bibr">37</xref>, <xref rid="bib-0040" ref-type="bibr">40</xref>, <xref rid="bib-0041" ref-type="bibr">41</xref>]. The absence of visual symptoms in our patient implies the possibility of age‐dependent penetrance or variable expressivity of retinal disease, highlighting the necessity for longitudinal ophthalmological follow‐up.</p><p>The phenotypic heterogeneity detected in patients with <italic toggle="yes">ARL2BP</italic> mutations suggests the significance of comprehensive clinical management. In terms of fertility, <italic toggle="yes">ARL2BP</italic>‐associated MMAF prevents natural conception, limiting reproductive alternatives to assisted reproductive technologies. The severe flagellar aberrations and immotility in patients with <italic toggle="yes">ARL2BP</italic> deficiency make intracytoplasmic sperm injection (ICSI) the principal treatment option. For retinal complications, previous studies have shown that RP symptoms generally manifest in the third to fourth decade of life, with nyctalopia and visual field constriction progressing over subsequent decades [<xref rid="bib-0037" ref-type="bibr">37</xref>, <xref rid="bib-0040" ref-type="bibr">40</xref>]. Given the patient′s young age and the relatively well‐preserved central vision reported in the early stage of ARL2BP‐related RP, longitudinal ophthalmological follow‐up is necessary to detect potential delayed‐onset retinal degeneration.</p><p>In summary, this study identifies a novel splice‐site mutation in <italic toggle="yes">ARL2BP</italic> that is associated with a syndromic ciliopathy manifested as PCD and MMAF. We provide comprehensive ultrastructural and IF characterization of <italic toggle="yes">ARL2BP</italic>‐deficient sperm, specifically documenting consistent CP microtubule depletion and peripheral doublet disarray, features not previously detailed in human <italic toggle="yes">ARL2BP</italic> cases. These results broaden the recognized spectrum of <italic toggle="yes">ARL2BP</italic>‐related disorders, illustrate its role in preserving sperm flagellar axoneme integrity, and highlight the significance of genetic diagnosis in clinical management.</p></sec><sec id="sec-0016"><title>Author Contributions</title><p>M.L., S.B., and X.J. conceived of the study, and participated in its design and coordination and helped to draft the manuscript. M.L., W.T., and D.Y. performed the experiments. Q.J., C.Z., Q.Z., and P.J. recruited the patient and performed semen analysis. J.W. and B.X. revised the manuscript of the article. M.L. and W.T. contributed equally to this work and share co‐first authorship.</p></sec><sec id="sec-0018"><title>Funding</title><p>This study was supported by the 2024 Clinical Research Project of Anhui University of Chinese Medicine (2024YFYLCZX31); the China Postdoctoral Science Foundation (No. 2024M763169); Foundation for Innovative Research Groups of the National Natural Science Foundation of China (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.13039/501100001809" ext-link-type="uri">10.13039/501100001809</ext-link>; Nos. 82471657 and 82471657); the Health Research Program of Anhui (AHWJ2024Aa20579); and the Fundamental Research Funds for the Central Universities (WK9100000084).</p></sec><sec id="sec-0019"><title>Disclosure</title><p>All authors read and approved the final manuscript.</p></sec><sec sec-type="COI-statement" id="sec-0020"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec id="sec-0023"><title>Supporting Information</title><p>Additional supporting information can be found online in the Supporting Information section.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="link-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information 1</bold> Figure S1: Clinical features images of the patient′s eye examination. The top and the bottom panels show findings from the left and right eyes, respectively, at 23 years of age. (i) Color fundus photographs; (ii) fundus autofluorescence images; and (iii) optical coherence tomography images.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="HUMU-2026-7635300-s001.pptx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="link-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information 2</bold> Table S1: Overview of <italic toggle="yes">ARL2BP</italic> variant. The allele frequency of the <italic toggle="yes">ARL2BP</italic> mutant in the 1000 Genomes, ESP6500, ExAC, or gnomAD databases.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="HUMU-2026-7635300-s002.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="sec-0017"><title>Acknowledgments</title><p>We are grateful to all the volunteers for contributing biological samples and the collaborating physicians for their clinical support. This work was supported by the 2024 Clinical Research Project of Anhui University of Chinese Medicine (2024YFYLCZX31), the China Postdoctoral Science Foundation (No. 2024M763169), the National Natural Science Foundation of China (Nos. 82471644 and 82471657), the Health Research Program of Anhui (AHWJ2024Aa20579), and the Fundamental Research Funds for the Central Universities (WK9100000084).</p></ack><sec sec-type="data-availability" id="sec-0022"><title>Data Availability Statement</title><p>The data that support the findings of this study are available in the supporting information of this article.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Liang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mo</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Su</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Feng</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ruan</surname>
+<given-names>X.</given-names>
+</string-name>, <article-title>Global, Regional, and National Prevalence and Trends of Infertility Among Individuals of Reproductive Age (15-49 Years) From 1990 to 2021, With Projections to 2040</article-title>, <source>Human Reproduction</source>. (<year>2025</year>) <volume>40</volume>, no. 3, <fpage>529</fpage>–<lpage>544</lpage>, <pub-id pub-id-type="doi">10.1093/humrep/deae292</pub-id>, 39752330.<pub-id pub-id-type="pmid">39752330</pub-id>
+</mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Hotaling</surname>
+<given-names>J. M.</given-names>
+</string-name>, <article-title>Genetics of Male Infertility</article-title>, <source>Urologic Clinics of North America</source>. (<year>2014</year>) <volume>41</volume>, no. 1, <fpage>1</fpage>–<lpage>17</lpage>, <pub-id pub-id-type="doi">10.1016/j.ucl.2013.08.009</pub-id>.<pub-id pub-id-type="pmid">24286764</pub-id>
+</mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Tüttelmann</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ruckert</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Röpke</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Disorders of Spermatogenesis: Perspectives for Novel Genetic Diagnostics After 20 Years of Unchanged Routine</article-title>, <source>Medizinische Genetik</source>. (<year>2018</year>) <volume>30</volume>, no. 1, <fpage>12</fpage>–<lpage>20</lpage>, <pub-id pub-id-type="doi">10.1007/s11825-018-0181-7</pub-id>, 29527098.<pub-id pub-id-type="pmid">29527098</pub-id>
+<pub-id pub-id-type="pmcid">PMC5838132</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Houston</surname>
+<given-names>B. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Riera-Escamilla</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wyrwoll</surname>
+<given-names>M. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Salas-Huetos</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xavier</surname>
+<given-names>M. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nagirnaja</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Friedrich</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Conrad</surname>
+<given-names>D. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Aston</surname>
+<given-names>K. I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Krausz</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tüttelmann</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>O’Bryan</surname>
+<given-names>M. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Veltman</surname>
+<given-names>J. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Oud</surname>
+<given-names>M. S.</given-names>
+</string-name>, <article-title>A Systematic Review of the Validated Monogenic Causes of Human Male Infertility: 2020 Update and a Discussion of Emerging Gene-Disease Relationships</article-title>, <source>Human Reproduction Update</source>. (<year>2021</year>) <volume>28</volume>, no. 1, <fpage>15</fpage>–<lpage>29</lpage>, <pub-id pub-id-type="doi">10.1093/humupd/dmab030</pub-id>, 34498060.<pub-id pub-id-type="pmid">34498060</pub-id>
+<pub-id pub-id-type="pmcid">PMC8730311</pub-id></mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Cooper</surname>
+<given-names>T. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Noonan</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>von Eckardstein</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Auger</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Baker</surname>
+<given-names>H. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Behre</surname>
+<given-names>H. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Haugen</surname>
+<given-names>T. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kruger</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mbizvo</surname>
+<given-names>M. T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Vogelsong</surname>
+<given-names>K. M.</given-names>
+</string-name>, <article-title>World Health Organization Reference Values for Human Semen Characteristics</article-title>, <source>Human Reproduction Update</source>. (<year>2010</year>) <volume>16</volume>, no. 3, <fpage>231</fpage>–<lpage>245</lpage>, <pub-id pub-id-type="doi">10.1093/humupd/dmp048</pub-id>, 19934213.<pub-id pub-id-type="pmid">19934213</pub-id>
+</mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Minhas</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bettocchi</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Boeri</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Capogrosso</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Carvalho</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cilesiz</surname>
+<given-names>N. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cocci</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Corona</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dimitropoulos</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gül</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hatzichristodoulou</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jones</surname>
+<given-names>T. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kadioglu</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Martínez Salamanca</surname>
+<given-names>J. I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Milenkovic</surname>
+<given-names>U.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Modgil</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Russo</surname>
+<given-names>G. I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Serefoglu</surname>
+<given-names>E. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tharakan</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Verze</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Salonia</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>EAU Working Group on Male Sexual and Reproductive Health</surname>
+</string-name>, <article-title>European Association of Urology Guidelines on Male Sexual and Reproductive Health: 2021 Update on Male Infertility</article-title>, <source>European Urology</source>. (<year>2021</year>) <volume>80</volume>, no. 5, <fpage>603</fpage>–<lpage>620</lpage>, <pub-id pub-id-type="doi">10.1016/j.eururo.2021.08.014</pub-id>, 34511305.<pub-id pub-id-type="pmid">34511305</pub-id>
+</mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Cavarocchi</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Drouault</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ribeiro</surname>
+<given-names>J. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Simon</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Whitfield</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Touré</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Human Asthenozoospermia: Update on Genetic Causes, Patient Management, and Clinical Strategies</article-title>, <source>Andrology</source>. (<year>2025</year>) <volume>13</volume>, no. 5, <fpage>1044</fpage>–<lpage>1064</lpage>, <pub-id pub-id-type="doi">10.1111/andr.13828</pub-id>, 39748639.<pub-id pub-id-type="pmid">39748639</pub-id>
+<pub-id pub-id-type="pmcid">PMC12183016</pub-id></mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Pelzman</surname>
+<given-names>D. L.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Sandlow</surname>
+<given-names>J. I.</given-names>
+</string-name>, <article-title>Sperm Morphology: Evaluating Its Clinical Relevance in Contemporary Fertility Practice</article-title>, <source>Reproductive Medicine and Biology</source>. (<year>2024</year>) <volume>23</volume>, no. 1, <elocation-id>e12594</elocation-id>, <pub-id pub-id-type="doi">10.1002/rmb2.12594</pub-id>, 38915912.<pub-id pub-id-type="pmid">38915912</pub-id>
+<pub-id pub-id-type="pmcid">PMC11194684</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Bush</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chodhari</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Collins</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Copeland</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hall</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Harcourt</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hariri</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hogg</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mitchison</surname>
+<given-names>H. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>O′Callaghan</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Phillips</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>Primary Ciliary Dyskinesia: Current State of the Art</article-title>, <source>Archives of Disease in Childhood</source>. (<year>2007</year>) <volume>92</volume>, no. 12, <fpage>1136</fpage>–<lpage>1140</lpage>, <pub-id pub-id-type="doi">10.1136/adc.2006.096958</pub-id>, 17634184.<pub-id pub-id-type="pmid">17634184</pub-id>
+<pub-id pub-id-type="pmcid">PMC2066071</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Burgoyne</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kwan</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dixon</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Patel</surname>
+<given-names>M. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rogers</surname>
+<given-names>A. V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Onoufriadis</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Scully</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Daudvohra</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cullup</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Loebinger</surname>
+<given-names>M. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wilson</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chung</surname>
+<given-names>E. M. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bush</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mitchison</surname>
+<given-names>H. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Hogg</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>Primary Ciliary Dyskinesia With Normal Ultrastructure: Three-Dimensional Tomography Detects Absence of DNAH11</article-title>, <source>European Respiratory Journal</source>. (<year>2018</year>) <volume>51</volume>, no. 2, <elocation-id>1701809</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.01809-2017</pub-id>, 29467202.<pub-id pub-id-type="pmid">29467202</pub-id>
+</mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Despotes</surname>
+<given-names>K. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zariwala</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Davis</surname>
+<given-names>S. D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ferkol</surname>
+<given-names>T. W.</given-names>
+</string-name>, <article-title>Primary Ciliary Dyskinesia: A Clinical Review</article-title>, <source>Cells</source>. (<year>2024</year>) <volume>13</volume>, no. 11, <pub-id pub-id-type="doi">10.3390/cells13110974</pub-id>, 38891105.<pub-id pub-id-type="pmcid">PMC11171568</pub-id><pub-id pub-id-type="pmid">38891105</pub-id></mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Goutaki</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kinghorn</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ardura-Garcia</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Baz-Redón</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chilvers</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Davis</surname>
+<given-names>S. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>de Brandt</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dell</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dhar</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dixon</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ferkol</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hogg</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Legendre</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Leigh</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>J. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Manion</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rumman</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Toews</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Labonte</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wee</surname>
+<given-names>W. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kouis</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Horani</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>European Respiratory Society and American Thoracic Society Guidelines for the Diagnosis of Primary Ciliary Dyskinesia</article-title>, <source>European Respiratory Journal</source>. (<year>2025</year>) <volume>66</volume>, no. 6, <elocation-id>2500745</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.00745-2025</pub-id>, 41005984.<pub-id pub-id-type="pmid">41005984</pub-id>
+<pub-id pub-id-type="pmcid">PMC13101888</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Collison</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hyatali</surname>
+<given-names>S. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kamenova</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rashed</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Riley</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Stowell</surname>
+<given-names>J. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Loebinger</surname>
+<given-names>M. R.</given-names>
+</string-name>, <article-title>Primary Ciliary Dyskinesia: Aetiology, Diagnosis and Clinical Management</article-title>, <source>Clinical Medicine</source>. (<year>2025</year>) <volume>25</volume>, no. 3, <elocation-id>100319</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.clinme.2025.100319</pub-id>.<pub-id pub-id-type="pmid">40316143</pub-id>
+<pub-id pub-id-type="pmcid">PMC12149543</pub-id></mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Cant</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Chalmers</surname>
+<given-names>J. D.</given-names>
+</string-name>, <article-title>Primary Ciliary Dyskinesia: Integrating Genetics Into Clinical Practice</article-title>, <source>Current Pulmonology Reports</source>. (<year>2024</year>) <volume>13</volume>, no. 1, <fpage>57</fpage>–<lpage>66</lpage>, <pub-id pub-id-type="doi">10.1007/s13665-023-00332-x</pub-id>.</mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>Q. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>J. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>H. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hu</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jin</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>L. X.</given-names>
+</string-name>, <article-title>Novel Compound Heterozygous Mutations in DNAH1 Cause Primary Infertility in Han Chinese Males With Multiple Morphological Abnormalities of the Sperm Flagella</article-title>, <source>Asian Journal of Andrology</source>. (<year>2023</year>) <volume>25</volume>, no. 4, <fpage>512</fpage>–<lpage>519</lpage>, <pub-id pub-id-type="doi">10.4103/aja202292</pub-id>, 36510862.<pub-id pub-id-type="pmid">36510862</pub-id>
+<pub-id pub-id-type="pmcid">PMC10411265</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Tu</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nie</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Meng</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yuan</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>He</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Luo</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>du</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lu</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>Y. Q.</given-names>
+</string-name>, <article-title>Identification of <italic toggle="yes">DNAH6</italic> Mutations in Infertile Men With Multiple Morphological Abnormalities of the Sperm Flagella</article-title>, <source>Scientific Reports</source>. (<year>2019</year>) <volume>9</volume>, no. 1, <elocation-id>15864</elocation-id>, <pub-id pub-id-type="doi">10.1038/s41598-019-52436-7</pub-id>, 31676830.<pub-id pub-id-type="pmid">31676830</pub-id>
+<pub-id pub-id-type="pmcid">PMC6825154</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ni</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wei</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>B.</given-names>
+</string-name>, <article-title>Identification of a Homozygous Mutation of CCDC40 in a Chinese Infertile Man With MMAF and PCD-like Phenotypes</article-title>, <source>Genetic Testing and Molecular Biomarkers</source>. (<year>2024</year>) <volume>28</volume>, no. 8, <fpage>337</fpage>–<lpage>341</lpage>, <pub-id pub-id-type="doi">10.1089/gtmb.2023.0263</pub-id>, 38837151.<pub-id pub-id-type="pmid">38837151</pub-id>
+</mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Fassad</surname>
+<given-names>M. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Legendre</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hirst</surname>
+<given-names>R. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Koll</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>le Borgne</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Louis</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Daudvohra</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Patel</surname>
+<given-names>M. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dixon</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Burgoyne</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hayes</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nicholson</surname>
+<given-names>A. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cullup</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jenkins</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Carr</surname>
+<given-names>S. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Aurora</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lemullois</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Aubusson-Fleury</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Papon</surname>
+<given-names>J. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>O’Callaghan</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Amselem</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hogg</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Escudier</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tassin</surname>
+<given-names>A. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Mitchison</surname>
+<given-names>H. M.</given-names>
+</string-name>, <article-title>Mutations in Outer Dynein Arm Heavy Chain DNAH9 Cause Motile Cilia Defects and Situs Inversus</article-title>, <source>American Journal of Human Genetics</source>. (<year>2018</year>) <volume>103</volume>, no. 6, <fpage>984</fpage>–<lpage>994</lpage>, <pub-id pub-id-type="doi">10.1016/j.ajhg.2018.10.016</pub-id>, 30471717.<pub-id pub-id-type="pmid">30471717</pub-id>
+<pub-id pub-id-type="pmcid">PMC6288320</pub-id></mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Hu</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Meng</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Luo</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>He</surname>
+<given-names>W. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tu</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>du</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nie</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lu</surname>
+<given-names>G. X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>Y. Q.</given-names>
+</string-name>, <article-title>Biallelic CFAP61 Variants Cause Male Infertility in Humans and Mice With Severe Oligoasthenoteratozoospermia</article-title>, <source>Journal of Medical Genetics</source>. (<year>2023</year>) <volume>60</volume>, no. 2, <fpage>144</fpage>–<lpage>153</lpage>, <pub-id pub-id-type="doi">10.1136/jmedgenet-2021-108249</pub-id>, 35387802.<pub-id pub-id-type="pmid">35387802</pub-id>
+</mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bao</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ali</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Murtaza</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yin</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zubair</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hussain</surname>
+<given-names>H. M. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yousaf</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yuan</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tao</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hao</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>Q.</given-names>
+</string-name>, <article-title>A <italic toggle="yes">DNAH17</italic> Missense Variant Causes Flagella Destabilization and Asthenozoospermia</article-title>, <source>Journal of Experimental Medicine</source>. (<year>2020</year>) <volume>217</volume>, no. 2, <elocation-id>e20182365</elocation-id>, <pub-id pub-id-type="doi">10.1084/jem.20182365</pub-id>, 31658987.<pub-id pub-id-type="pmid">31658987</pub-id>
+<pub-id pub-id-type="pmcid">PMC7041708</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Han</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>W.</given-names>
+</string-name>, <article-title>CCDC146 Is Required for Sperm Flagellum Biogenesis and Male Fertility in Mice</article-title>, <source>Cellular and Molecular Life Sciences</source>. (<year>2024</year>) <volume>81</volume>, no. 1, <pub-id pub-id-type="doi">10.1007/s00018-023-05025-x</pub-id>.<pub-id pub-id-type="pmcid">PMC11072088</pub-id><pub-id pub-id-type="pmid">38038747</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>W.</given-names>
+</string-name>, <article-title>The Molecular Basis of Multiple Morphological Abnormalities of Sperm Flagella and Its Impact on Clinical Practice</article-title>, <source>Genes</source>. (<year>2024</year>) <volume>15</volume>, no. 10, <pub-id pub-id-type="doi">10.3390/genes15101315</pub-id>, 39457439.<pub-id pub-id-type="pmcid">PMC11506864</pub-id><pub-id pub-id-type="pmid">39457439</pub-id></mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hussain</surname>
+<given-names>H. M. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Muhammad</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ye</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhi</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Asim</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shah</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zeb</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ahmad</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>Q.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>B.</given-names>
+</string-name>, <article-title>Deficiency in DNAH12 Causes Male Infertility by Impairing DNAH1 and DNALI1 Recruitment in Humans and Mice</article-title>, <source>ELife</source>. (<year>2025</year>) <volume>13</volume>, <elocation-id>RP100350</elocation-id>, <pub-id pub-id-type="doi">10.7554/eLife.100350.3</pub-id>.<pub-id pub-id-type="pmid">40146200</pub-id>
+<pub-id pub-id-type="pmcid">PMC11949491</pub-id></mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Ben Khelifa</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Coutton</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zouari</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Karaouzène</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rendu</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bidart</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yassine</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pierre</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Delaroche</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hennebicq</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Grunwald</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Escalier</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pernet-Gallay</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jouk</surname>
+<given-names>P. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Thierry-Mieg</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Touré</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Arnoult</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ray</surname>
+<given-names>P. F.</given-names>
+</string-name>, <article-title>Mutations in DNAH1, Which Encodes an Inner Arm Heavy Chain Dynein, Lead to Male Infertility From Multiple Morphological Abnormalities of the Sperm Flagella</article-title>, <source>American Journal of Human Genetics</source>. (<year>2014</year>) <volume>94</volume>, no. 1, <fpage>95</fpage>–<lpage>104</lpage>, <pub-id pub-id-type="doi">10.1016/j.ajhg.2013.11.017</pub-id>, 24360805.<pub-id pub-id-type="pmid">24360805</pub-id>
+<pub-id pub-id-type="pmcid">PMC3882734</pub-id></mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Long</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hu</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Han</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liao</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>T.</given-names>
+</string-name>, <article-title>Patients With Mutations in DNAH2, DNAH6 and DNAH10 Causing Multiple Morphological Abnormalities of Human Sperm Flagella Achieve Good ICSI Outcomes</article-title>, <source>Reproductive BioMedicine Online</source>. (<year>2025</year>) <volume>51</volume>, no. 2, <elocation-id>104949</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.rbmo.2025.104949</pub-id>, 40592014.<pub-id pub-id-type="pmid">40592014</pub-id>
+</mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sha</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ding</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ji</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mei</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kong</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lu</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Qin</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhuang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lu</surname>
+<given-names>Z.</given-names>
+</string-name>, <article-title>
+<italic toggle="yes">DNAH2</italic> Is a Novel Candidate Gene Associated With Multiple Morphological Abnormalities of the Sperm Flagella</article-title>, <source>Clinical Genetics</source>. (<year>2019</year>) <volume>95</volume>, no. 5, <fpage>590</fpage>–<lpage>600</lpage>, <pub-id pub-id-type="doi">10.1111/cge.13525</pub-id>, 30811583.<pub-id pub-id-type="pmid">30811583</pub-id>
+</mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Long</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wei</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>CCDC113 Stabilizes Sperm Axoneme and Head-Tail Coupling Apparatus to Ensure Male Fertility</article-title>, <source>ELife</source>. (<year>2024</year>) <volume>13</volume>, <elocation-id>RP98016</elocation-id>, <pub-id pub-id-type="doi">10.7554/eLife.98016.3</pub-id>.<pub-id pub-id-type="pmid">39671309</pub-id>
+<pub-id pub-id-type="pmcid">PMC11643634</pub-id></mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shen</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cui</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>F.</given-names>
+</string-name>, <article-title>CCDC189 Affects Sperm Flagellum Formation by Interacting With CABCOCO1</article-title>, <source>National Science Review</source>. (<year>2023</year>) <volume>10</volume>, no. 9, <elocation-id>nwad181</elocation-id>, <pub-id pub-id-type="doi">10.1093/nsr/nwad181</pub-id>, 37601242.<pub-id pub-id-type="pmid">37601242</pub-id>
+<pub-id pub-id-type="pmcid">PMC10437088</pub-id></mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Aprea</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wilken</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Krallmann</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nöthe-Menchen</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Olbrich</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Loges</surname>
+<given-names>N. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dougherty</surname>
+<given-names>G. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bracht</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Brenker</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kliesch</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Strünker</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tüttelmann</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Raidt</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H.</given-names>
+</string-name>, <article-title>Pathogenic Gene Variants in <italic toggle="yes">CCDC39</italic>, <italic toggle="yes">CCDC40</italic>, <italic toggle="yes">RSPH1</italic>, <italic toggle="yes">RSPH9</italic>, <italic toggle="yes">HYDIN</italic>, and <italic toggle="yes">SPEF2</italic> Cause Defects of Sperm Flagella Composition and Male Infertility</article-title>, <source>Frontiers in Genetics</source>. (<year>2023</year>) <volume>14</volume>, <elocation-id>1117821</elocation-id>, <pub-id pub-id-type="doi">10.3389/fgene.2023.1117821</pub-id>, 36873931.<pub-id pub-id-type="pmid">36873931</pub-id>
+<pub-id pub-id-type="pmcid">PMC9981940</pub-id></mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Pasek</surname>
+<given-names>R. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Malarkey</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Berbari</surname>
+<given-names>N. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sharma</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kesterson</surname>
+<given-names>R. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tres</surname>
+<given-names>L. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kierszenbaum</surname>
+<given-names>A. L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yoder</surname>
+<given-names>B. K.</given-names>
+</string-name>, <article-title>Coiled-Coil Domain Containing 42 (Ccdc42) Is Necessary for Proper Sperm Development and Male Fertility in the Mouse</article-title>, <source>Developmental Biology</source>. (<year>2016</year>) <volume>412</volume>, no. 2, <fpage>208</fpage>–<lpage>218</lpage>, <pub-id pub-id-type="doi">10.1016/j.ydbio.2016.01.042</pub-id>, 26945718.<pub-id pub-id-type="pmid">26945718</pub-id>
+<pub-id pub-id-type="pmcid">PMC4826836</pub-id></mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Touré</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Martinez</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kherraf</surname>
+<given-names>Z. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cazin</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Beurois</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Arnoult</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ray</surname>
+<given-names>P. F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Coutton</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>The Genetic Architecture of Morphological Abnormalities of the Sperm Tail</article-title>, <source>Human Genetics</source>. (<year>2021</year>) <volume>140</volume>, no. 1, <fpage>21</fpage>–<lpage>42</lpage>, <pub-id pub-id-type="doi">10.1007/s00439-020-02113-x</pub-id>, 31950240.<pub-id pub-id-type="pmid">31950240</pub-id>
+</mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cit-0032">
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ali</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Abbas</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ali</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Muhammad</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dil</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shah</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shah</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Murtaza</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Iqbal</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>Q.</given-names>
+</string-name>, <article-title>Loss-of-Function Mutations in CFAP57 Cause Multiple Morphological Abnormalities of the Flagella in Humans and Mice</article-title>, <source>JCI Insight</source>. (<year>2023</year>) <volume>8</volume>, no. 3, <elocation-id>e166869</elocation-id>, <pub-id pub-id-type="doi">10.1172/jci.insight.166869</pub-id>, 36752199.<pub-id pub-id-type="pmid">36752199</pub-id>
+<pub-id pub-id-type="pmcid">PMC9977434</pub-id></mixed-citation></ref><ref id="bib-0033"><label>33</label><mixed-citation publication-type="journal" id="cit-0033">
+<string-name name-style="western">
+<surname>He</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lv</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ni</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tian</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cong</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Song</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhong</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhi</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mao</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fu</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ge</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shen</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Saiyin</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jin</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wei</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cao</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Bi-allelic Loss-of-Function Variants in CFAP58 Cause Flagellar Axoneme and Mitochondrial Sheath Defects and Asthenoteratozoospermia in Humans and Mice</article-title>, <source>American Journal of Human Genetics</source>. (<year>2020</year>) <volume>107</volume>, no. 3, <fpage>514</fpage>–<lpage>526</lpage>, <pub-id pub-id-type="doi">10.1016/j.ajhg.2020.07.010</pub-id>, 32791035.<pub-id pub-id-type="pmid">32791035</pub-id>
+<pub-id pub-id-type="pmcid">PMC7477015</pub-id></mixed-citation></ref><ref id="bib-0034"><label>34</label><mixed-citation publication-type="journal" id="cit-0034">
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhi</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jin</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Luo</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>F.</given-names>
+</string-name>, <article-title>Biallelic Mutations in CFAP43 and CFAP44 Cause Male Infertility With Multiple Morphological Abnormalities of the Sperm Flagella</article-title>, <source>American Journal of Human Genetics</source>. (<year>2017</year>) <volume>100</volume>, no. 6, <fpage>854</fpage>–<lpage>864</lpage>, <pub-id pub-id-type="doi">10.1016/j.ajhg.2017.04.012</pub-id>, 28552195.<pub-id pub-id-type="pmid">28552195</pub-id>
+<pub-id pub-id-type="pmcid">PMC5473723</pub-id></mixed-citation></ref><ref id="bib-0035"><label>35</label><mixed-citation publication-type="journal" id="cit-0035">
+<string-name name-style="western">
+<surname>Jin</surname>
+<given-names>H. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Geng</surname>
+<given-names>X. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>C. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>B. B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>S. R.</given-names>
+</string-name>, <article-title>CFAP70 Is a Solid and Valuable Target for the Genetic Diagnosis of Oligo-Astheno-Teratozoospermia in Infertile Men</article-title>, <source>EBioMedicine</source>. (<year>2023</year>) <volume>93</volume>, <elocation-id>104675</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.ebiom.2023.104675</pub-id>, 37352829.<pub-id pub-id-type="pmid">37352829</pub-id>
+<pub-id pub-id-type="pmcid">PMC10333438</pub-id></mixed-citation></ref><ref id="bib-0036"><label>36</label><mixed-citation publication-type="journal" id="cit-0036">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tian</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kherraf</surname>
+<given-names>Z. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ni</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lv</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shen</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Amiri-Yekta</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cazin</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zheng</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zha</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jin</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>He</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ray</surname>
+<given-names>P. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cao</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>F.</given-names>
+</string-name>, <article-title>Biallelic Mutations in <italic toggle="yes">CFAP65</italic> Cause Male Infertility With Multiple Morphological Abnormalities of the Sperm Flagella in Humans and Mice</article-title>, <source>Journal of Medical Genetics</source>. (<year>2020</year>) <volume>57</volume>, no. 2, <fpage>89</fpage>–<lpage>95</lpage>, <pub-id pub-id-type="doi">10.1136/jmedgenet-2019-106344</pub-id>, 31501240.<pub-id pub-id-type="pmid">31501240</pub-id>
+</mixed-citation></ref><ref id="bib-0037"><label>37</label><mixed-citation publication-type="journal" id="cit-0037">
+<string-name name-style="western">
+<surname>Davidson</surname>
+<given-names>A. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schwarz</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zelinger</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Stern-Schneider</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Spitzbarth</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gross</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Laxer</surname>
+<given-names>U.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sosna</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sergouniotis</surname>
+<given-names>P. I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Waseem</surname>
+<given-names>N. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wilson</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kahn</surname>
+<given-names>R. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Plagnol</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wolfrum</surname>
+<given-names>U.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Banin</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hardcastle</surname>
+<given-names>A. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cheetham</surname>
+<given-names>M. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sharon</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Webster</surname>
+<given-names>A. R.</given-names>
+</string-name>, <article-title>Mutations in ARL2BP, Encoding ADP-Ribosylation-Factor-Like 2 Binding Protein, Cause Autosomal-Recessive Retinitis Pigmentosa</article-title>, <source>American Journal of Human Genetics</source>. (<year>2013</year>) <volume>93</volume>, no. 2, <fpage>321</fpage>–<lpage>329</lpage>, <pub-id pub-id-type="doi">10.1016/j.ajhg.2013.06.003</pub-id>, 23849777.<pub-id pub-id-type="pmid">23849777</pub-id>
+<pub-id pub-id-type="pmcid">PMC3738823</pub-id></mixed-citation></ref><ref id="bib-0038"><label>38</label><mixed-citation publication-type="journal" id="cit-0038">
+<string-name name-style="western">
+<surname>Audo</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>El Shamieh</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Méjécase</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Michiels</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Demontant</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Antonio</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Condroyer</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Boyard</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Letexier</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Saraiva</surname>
+<given-names>J. P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Blanchard</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>ARL2BP Mutations Account for 0.1% of Autosomal Recessive Rod-Cone Dystrophies With the Report of a Novel Splice Variant</article-title>, <source>Clinical Genetics</source>. (<year>2017</year>) <volume>92</volume>, no. 1, <fpage>109</fpage>–<lpage>111</lpage>, <pub-id pub-id-type="doi">10.1111/cge.12909</pub-id>, 27790702.<pub-id pub-id-type="pmid">27790702</pub-id>
+</mixed-citation></ref><ref id="bib-0039"><label>39</label><mixed-citation publication-type="journal" id="cit-0039">
+<string-name name-style="western">
+<surname>Fiorentino</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Arno</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pontikos</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Halford</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Broadgate</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Michaelides</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Carss</surname>
+<given-names>K. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Raymond</surname>
+<given-names>F. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cheetham</surname>
+<given-names>M. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Webster</surname>
+<given-names>A. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Downes</surname>
+<given-names>S. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hardcastle</surname>
+<given-names>A. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>NIHR-BioResource Rare Diseases Consortium</surname>
+</string-name>, and 
+<string-name name-style="western">
+<surname>UK Inherited Retinal Dystrophy Consortium</surname>
+</string-name>, <article-title>Novel Homozygous Splicing Mutations in ARL2BP Cause Autosomal Recessive Retinitis Pigmentosa</article-title>, <source>Molecular Vision</source>. (<year>2018</year>) <volume>24</volume>, <fpage>603</fpage>–<lpage>612</lpage>, 30210231.<pub-id pub-id-type="pmid">30210231</pub-id>
+<pub-id pub-id-type="pmcid">PMC6128700</pub-id></mixed-citation></ref><ref id="bib-0040"><label>40</label><mixed-citation publication-type="journal" id="cit-0040">
+<string-name name-style="western">
+<surname>Moye</surname>
+<given-names>A. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bedoni</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cunningham</surname>
+<given-names>J. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sanzhaeva</surname>
+<given-names>U.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tucker</surname>
+<given-names>E. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mathers</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Peter</surname>
+<given-names>V. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Quinodoz</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Paris</surname>
+<given-names>L. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Coutinho-Santos</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Camacho</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Purcell</surname>
+<given-names>M. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Winkelmann</surname>
+<given-names>A. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Foster</surname>
+<given-names>J. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pugacheva</surname>
+<given-names>E. N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rivolta</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ramamurthy</surname>
+<given-names>V.</given-names>
+</string-name>, <article-title>Mutations in ARL2BP, a Protein Required for Ciliary Microtubule Structure, Cause Syndromic Male Infertility in Humans and Mice</article-title>, <source>PLoS Genetics</source>. (<year>2019</year>) <volume>15</volume>, no. 8, <elocation-id>e1008315</elocation-id>, <pub-id pub-id-type="doi">10.1371/journal.pgen.1008315</pub-id>, 31425546.<pub-id pub-id-type="pmid">31425546</pub-id>
+<pub-id pub-id-type="pmcid">PMC6715254</pub-id></mixed-citation></ref><ref id="bib-0041"><label>41</label><mixed-citation publication-type="journal" id="cit-0041">
+<string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wei</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>Z.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sui</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Novel Homozygous Variant inARL2BPassociated With Retinitis Pigmentosa, Situs Inversus, and Male Infertility in a Chinese Patient</article-title>, <source>Clinical Genetics</source>. (<year>2023</year>) <volume>103</volume>, no. 4, <fpage>472</fpage>–<lpage>477</lpage>, <pub-id pub-id-type="doi">10.1111/cge.14278</pub-id>.<pub-id pub-id-type="pmid">36507858</pub-id>
+</mixed-citation></ref><ref id="bib-0042"><label>42</label><mixed-citation publication-type="journal" id="cit-0042">
+<string-name name-style="western">
+<surname>Placidi</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>D′Agostino</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Maltese</surname>
+<given-names>P. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Savastano</surname>
+<given-names>M. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gambini</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rizzo</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bonetti</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bertelli</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chiurazzi</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Falsini</surname>
+<given-names>B.</given-names>
+</string-name>, <article-title>A Novel Homozygous Splice Site Variant in <italic toggle="yes">ARL2BP</italic> Causes a Syndromic Autosomal Recessive Rod-Cone Dystrophy With Situs Inversus, Asthenozoospermia, Unilateral Renal Agenesis and Microcysts</article-title>, <source>BMC Medical Genomics</source>. (<year>2024</year>) <volume>17</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s12920-024-01868-w</pub-id>, 38649918.<pub-id pub-id-type="pmcid">PMC11036775</pub-id><pub-id pub-id-type="pmid">38649918</pub-id></mixed-citation></ref><ref id="bib-0043"><label>43</label><mixed-citation publication-type="book" id="cit-0043">
+<string-name name-style="western">
+<surname>WHO</surname>
+</string-name>, <source>WHO Laboratory Manual for the Examination and Processing of Human Semen</source>, <year>2021</year>, <publisher-name>World Heath Organization</publisher-name>.</mixed-citation></ref><ref id="bib-0044"><label>44</label><mixed-citation publication-type="journal" id="cit-0044">
+<string-name name-style="western">
+<surname>Xie</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Murtaza</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ye</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zubair</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yin</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hou</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gong</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fan</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>Q.</given-names>
+</string-name>, <article-title>Biallelic <italic toggle="yes">HFM1</italic> Variants Cause Non-Obstructive Azoospermia With Meiotic Arrest in Humans by Impairing Crossover Formation to Varying Degrees</article-title>, <source>Human Reproduction</source>. (<year>2022</year>) <volume>37</volume>, no. 7, <fpage>1664</fpage>–<lpage>1677</lpage>, <pub-id pub-id-type="doi">10.1093/humrep/deac092</pub-id>, 35526155.<pub-id pub-id-type="pmid">35526155</pub-id>
+</mixed-citation></ref><ref id="bib-0045"><label>45</label><mixed-citation publication-type="journal" id="cit-0045">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>H.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Durbin</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Fast and Accurate Short Read Alignment With Burrows–Wheeler Transform</article-title>, <source>Bioinformatics</source>. (<year>2009</year>) <volume>25</volume>, no. 14, <fpage>1754</fpage>–<lpage>1760</lpage>, <pub-id pub-id-type="doi">10.1093/bioinformatics/btp324</pub-id>, 19451168.<pub-id pub-id-type="pmid">19451168</pub-id>
+<pub-id pub-id-type="pmcid">PMC2705234</pub-id></mixed-citation></ref><ref id="bib-0046"><label>46</label><mixed-citation publication-type="journal" id="cit-0046">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Abbas</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhi</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Murtaza</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shah</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zubair</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Iqbal</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>Q.</given-names>
+</string-name>, <article-title>A Homozygous Nonsense Variant in <italic toggle="yes">HENMT1</italic> Causes Male Infertility in Humans and Mice</article-title>, <source>Andrology</source>. (<year>2025</year>) <volume>13</volume>, no. 6, <fpage>1439</fpage>–<lpage>1450</lpage>, <pub-id pub-id-type="doi">10.1111/andr.13767</pub-id>, 39318356.<pub-id pub-id-type="pmid">39318356</pub-id>
+</mixed-citation></ref><ref id="bib-0047"><label>47</label><mixed-citation publication-type="journal" id="cit-0047">
+<string-name name-style="western">
+<surname>Blake</surname>
+<given-names>J. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Baldarelli</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kadin</surname>
+<given-names>J. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Richardson</surname>
+<given-names>J. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>C. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bult</surname>
+<given-names>C. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>the Mouse Genome Database Group</surname>
+</string-name>, 
+<string-name name-style="western">
+<surname>Anagnostopoulos</surname>
+<given-names>A. V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Beal</surname>
+<given-names>J. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bello</surname>
+<given-names>S. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Blodgett</surname>
+<given-names>O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Butler</surname>
+<given-names>N. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Campbell</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Christie</surname>
+<given-names>K. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Corbani</surname>
+<given-names>L. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dolan</surname>
+<given-names>M. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Drabkin</surname>
+<given-names>H. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Flores</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Giannatto</surname>
+<given-names>S. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Guerra</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hale</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hill</surname>
+<given-names>D. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Judd</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Law</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>McAndrews</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Miers</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mitchell</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Motenko</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ni</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Onda</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ormsby</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Perry</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Recla</surname>
+<given-names>J. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shaw</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sitnikov</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tomczuk</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wilming</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>Y. ‘. S.’.</given-names>
+</string-name>, <article-title>Mouse Genome Database (MGD): Knowledgebase for Mouse-Human Comparative Biology</article-title>, <source>Nucleic Acids Research</source>. (<year>2021</year>) <volume>49</volume>, no. D1, <fpage>D981</fpage>–<lpage>D987</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkaa1083</pub-id>, 33231642.<pub-id pub-id-type="pmid">33231642</pub-id>
+<pub-id pub-id-type="pmcid">PMC7779030</pub-id></mixed-citation></ref><ref id="bib-0048"><label>48</label><mixed-citation publication-type="journal" id="cit-0048">
+<string-name name-style="western">
+<surname>Rahim</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tao</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ali</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zeb</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dil</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Abbas</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hussain</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zubair</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hui</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shah</surname>
+<given-names>W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>Q.</given-names>
+</string-name>, <article-title>A Homozygous <italic toggle="yes">ARMC3</italic> Splicing Variant Causes Asthenozoospermia and Flagellar Disorganization in a Consanguineous Family</article-title>, <source>Clinical Genetics</source>. (<year>2024</year>) <volume>106</volume>, no. 4, <fpage>437</fpage>–<lpage>447</lpage>, <pub-id pub-id-type="doi">10.1111/cge.14575</pub-id>, 39221575.<pub-id pub-id-type="pmid">39221575</pub-id>
+</mixed-citation></ref><ref id="bib-0049"><label>49</label><mixed-citation publication-type="journal" id="cit-0049">
+<string-name name-style="western">
+<surname>Shuiqiao</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Clifford</surname>
+<given-names>J. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jianqiang</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huili</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bhupal</surname>
+<given-names>P. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yanagimachi</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yan</surname>
+<given-names>W.</given-names>
+</string-name>, <article-title>
+<italic toggle="yes">Spata6</italic> is Required for Normal Assembly of the Sperm Connecting Piece and Tight Head-Tail Conjunction</article-title>, <source>Proceedings of the National Academy of Sciences</source>. (<year>2015</year>) <volume>112</volume>, no. 5, <fpage>E430</fpage>–<lpage>E439</lpage>, <pub-id pub-id-type="doi">10.1073/pnas.1424648112</pub-id>.<pub-id pub-id-type="pmcid">PMC4321249</pub-id><pub-id pub-id-type="pmid">25605924</pub-id></mixed-citation></ref><ref id="bib-0050"><label>50</label><mixed-citation publication-type="journal" id="cit-0050">
+<string-name name-style="western">
+<surname>Desmet</surname>
+<given-names>F. O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hamroun</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lalande</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Collod-Béroud</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Claustres</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Béroud</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>Human Splicing Finder: An Online Bioinformatics Tool to Predict Splicing Signals</article-title>, <source>Nucleic Acids Research</source>. (<year>2009</year>) <volume>37</volume>, no. 9, <pub-id pub-id-type="doi">10.1093/nar/gkp215</pub-id>, 19339519.<pub-id pub-id-type="pmcid">PMC2685110</pub-id><pub-id pub-id-type="pmid">19339519</pub-id></mixed-citation></ref><ref id="bib-0051"><label>51</label><mixed-citation publication-type="journal" id="cit-0051">
+<string-name name-style="western">
+<surname>Supek</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lehner</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lindeboom</surname>
+<given-names>R. G. H.</given-names>
+</string-name>, <article-title>To NMD or Not To NMD: Nonsense-Mediated mRNA Decay in Cancer and Other Genetic Diseases</article-title>, <source>Trends in Genetics</source>. (<year>2021</year>) <volume>37</volume>, no. 7, <fpage>657</fpage>–<lpage>668</lpage>, <pub-id pub-id-type="doi">10.1016/j.tig.2020.11.002</pub-id>.<pub-id pub-id-type="pmid">33277042</pub-id>
+</mixed-citation></ref></ref-list></back></article>

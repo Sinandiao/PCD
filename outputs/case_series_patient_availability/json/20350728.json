@@ -1,0 +1,155 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Primary ciliary dyskinesia in Amish communities |\n| PMID                       | 20350728 |\n| DOI                        | 10.1016/j.jpeds.2010.01.054 |\n| Publication year           | 2010 |\n| Country                    | USA (implied by institutions: Washington University, UNC) |\n| Study design               | Cross-sectional / Case series with genetic analysis |\n| Total study population     | 23 individuals recruited; 15 males and 8 females evaluated (Total N=23) |\n| PCD population             | 9 subjects confirmed with PCD |\n| Non-PCD/control population | 14 subjects (evaluated but not confirmed with PCD based on ultrastructure) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A2 |\n| Classification confidence     | High |\n| Manual review required        | Yes |\n| Main classification rationale | The article identifies 9 individual patients with PCD. It provides specific clinical phenotypes (neonatal distress, situs inversus, chronic cough/congestion) and diagnostic results (TEM defects, nNO levels) for these patients. However, the data is largely presented as aggregate counts (e.g., \"8/9 had neonatal respiratory distress\") rather than a detailed table linking every specific symptom to every specific patient ID. While some linkage is possible via the pedigree figure description and specific genetic findings (3 patients with DNAI1 mutation), a complete row-by-row extraction of all clinical features for each of the 9 patients is not explicitly provided in text format. Thus, it is partially extractable. |\n| Main limitation               | Lack of a structured table mapping individual patient IDs to all specific clinical symptoms and test results. Data is reported as cohort statistics for the 9 PCD cases. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Partial      | Mixed      | 9 (identified as PCD cases, no unique IDs in text) | Results section |\n| Age                 | Yes          | Individual | 9 (Range/Median given, specific ages not listed per patient except range) | Results section |\n| Sex                 | Yes          | Group-level| 9 (6 male, 3 female implied) | Results section |\n| Birth history       | Partial      | Group-level| 9 (All born at term; 8/9 neonatal distress) | Results section |\n| Clinical phenotypes | Partial      | Group-level| 9 (Counts for symptoms like sinusitis, pneumonia) | Results section |\n| Neonatal history    | Partial      | Group-level| 9 (8/9 had distress) | Results section |\n| Situs abnormalities | Partial      | Group-level| 9 (5/9 had laterality defects) | Results section |\n| nNO                 | Yes          | Group-level| 9 (Range 1.2-11.1 nL/min) | Results section |\n| TEM                 | Yes          | Group-level| 9 (All had ODA defects) | Results section |\n| HSVM                | No           | Not reported| 0 | Methods/Results |\n| IF                  | No           | Not reported| 0 | Methods/Results |\n| Genetic variants    | Partial      | Individual | 3 (Specific DNAI1 mutation identified in 3 individuals) | Results/Figure |\n| Final diagnosis     | Yes          | Individual | 9 | Results section |\n| Symptom onset       | Unclear      | Not reported| 0 | Not specified per patient |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 23 evaluated.\n2. **Number of individually identifiable patients:** 9 (PCD confirmed).\n3. **Number of patients with individual clinical phenotype information:** 9 (Phenotypes are known for the group, but specific assignment to individual IDs is limited to aggregate counts, e.g., \"5/9 had situs inversus\").\n4. **Number of patients with individual diagnostic information:** 9 (TEM and nNO results are available for the group; specific values are ranges).\n5. **Number of patients with both individual clinical and diagnostic information:** 9 (The 9 PCD patients have both, though linked at group level mostly).\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 9 (Clinical history such as neonatal distress and chronic cough is described for the cohort). Note: Specific linkage of *which* patient had *which* combination of symptoms is difficult without the raw data or a detailed table. The Figure legend helps link 3 patients to a specific mutation and pedigree position, but full clinical-genetic linkage for all 9 is incomplete in the text.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Count | \"Based on ciliary ultrastructural analysis, 9 of the subjects... were confirmed to have dynein arm defects... consistent with PCD.\" | Results | Establishes the denominator for patient-level data as 9. |\n| Demographics | \"Subjects with PCD ranged in age from 3 months to 40 years (median age 14 years)... 6 male\" | Results | Provides demographic summary for the 9 patients. |\n| Clinical Phenotype | \"Every affected individual had persistent nasal congestion and coughing.\" | Results | Indicates universal presence of these two symptoms in all 9 patients. |\n| Clinical Phenotype | \"Other clinical findings included laterality defects (5/9), chronic rhinosinusitis (8/9), and pneumonia (5/9).\" | Results | Provides prevalence counts, implying individual variation but not specifying which patients had which conditions. |\n| Diagnostic Data | \"Nasal NO measurements were extremely low in these subjects ranging from 1.2 to 11.1 nL/min with all 9 PCD subjects having NO levels < 14 nL/min.\" | Results | Confirms nNO testing was done for all 9, with results available as a range. |\n| Genetic Data | \"Initial genetic testing... identified 3 individuals carrying a founder splice mutation (IVS1+2_3insT) of DNAI1... This mutation was present on a single allele... did not reveal a second mutation.\" | Results | Identifies 3 specific patients with a known genotype. |\n| Linkage | \"Figure. Pedigree... Three subjects with confirmed PCD carried a splice mutation... and the other 6 affected individuals were negative for this founder mutation.\" | Figure Legend | Links genetic status to pedigree positions, allowing partial identification of the 3 mutated vs 6 non-mutated patients. |\n\n### Section 6. Supplementary materials\n\n- **Whether supplementary materials are mentioned:** No explicit mention of separate supplementary files containing raw data tables.\n- **Whether their actual contents are included in the Markdown:** N/A.\n- **Whether additional patient-level information may be available:** The authors state they \"collected extensive clinical and family data,\" suggesting more detail exists but is not published in this short communication.\n- **Whether the current classification may need revision after supplementary material review:** If a detailed table of the 9 patients' individual characteristics were available, this could move to A1. Currently, it remains A2 due to aggregation in the text.\n\n### Section 7. Final recommendation\n\n**Priority 2: Suitable for partial patient-level extraction.**\n\n**Reason:** The article clearly defines a cohort of 9 PCD patients with confirmed diagnoses (TEM/nNO). Key clinical features (cough, congestion, neonatal distress, situs inversus) are reported with precise counts (e.g., 8/9, 5/9). While we cannot create a perfect row-by-row matrix for all 9 patients from the text alone (due to lack of individual IDs for each symptom), we can extract the existence of these phenotypes within the defined patient group. The genetic data allows for sub-grouping (3 with DNAI1 mutation, 6 without). This is valuable for understanding the spectrum of PCD in Amish populations but requires careful handling of the aggregated nature of the clinical data.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Primary ciliary dyskinesia in Amish communities",
+    "doi": "10.1016/j.jpeds.2010.01.054",
+    "pmid": "20350728",
+    "publication_year": 2010,
+    "country": "USA",
+    "study_design": "Cross-sectional / Case series",
+    "study_population": {
+      "total_population": 23,
+      "pcd_population": 9,
+      "non_pcd_population": 14,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A2",
+      "confidence": "High",
+      "manual_review_required": true,
+      "classification_rationale": "Individual patients (9 PCD cases) are identifiable as a distinct group with confirmed diagnoses. Clinical and diagnostic data are available for this group, but much of it is reported as aggregate counts (e.g., '5/9 had situs inversus') rather than a detailed table linking every specific finding to a unique patient identifier. Genetic data distinguishes 3 patients from the other 6. Therefore, patient-level extraction is possible but incomplete regarding specific symptom-to-patient mapping for all variables.",
+      "main_limitation": "Aggregated reporting of clinical phenotypes prevents definitive one-to-one mapping of all symptoms to specific patient IDs without external data.",
+      "priority": 2
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": false,
+      "total_identifiable_patients": 9,
+      "patients_with_individual_phenotypes": 9,
+      "patients_with_individual_diagnostic_data": 9,
+      "patients_with_linked_clinical_and_diagnostic_data": 9,
+      "patients_with_pre_diagnostic_information": 9
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": 9
+      },
+      "clinical_phenotypes": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 9
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 9
+      },
+      "situs_abnormalities": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 9
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Group-level",
+        "patient_count": 9
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Group-level",
+        "patient_count": 9
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "temporal_information": {
+        "availability": "Unclear",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": "Partial",
+      "diagnostic_to_patient_linkage": "Yes",
+      "genetic_to_patient_linkage": "Partial",
+      "clinical_to_diagnostic_linkage": "Yes",
+      "linkage_ambiguities": [
+        "Specific clinical symptoms (e.g., which of the 5 patients had situs inversus) are not mapped to individual patient IDs in the text.",
+        "Only 3 patients are genetically characterized with a specific mutation; the other 6 are grouped as 'negative'."
+      ]
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Neonatal respiratory distress (8/9), chronic cough/congestion (9/9), recurrent pneumonia (5/9) are reported prior to or leading to diagnosis.",
+      "limitations": "Cannot determine exact timeline or sequence of symptoms for individual patients beyond the group statistics."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": true
+    },
+    "evidence": [
+      {
+        "judgment": "Identification of PCD cohort",
+        "original_text": "Based on ciliary ultrastructural analysis, 9 of the subjects (6 male) evaluated were confirmed to have dynein arm defects (absence of outer dynein arm) consistent with PCD.",
+        "section_or_table": "Results",
+        "interpretation": "Defines the subset of patients with confirmed PCD for data extraction."
+      },
+      {
+        "judgment": "Universal clinical features",
+        "original_text": "Every affected individual had persistent nasal congestion and coughing.",
+        "section_or_table": "Results",
+        "interpretation": "Links these two phenotypes to all 9 patients."
+      },
+      {
+        "judgment": "Variable clinical features",
+        "original_text": "Other clinical findings included laterality defects (5/9), chronic rhinosinusitis (8/9), and pneumonia (5/9).",
+        "section_or_table": "Results",
+        "interpretation": "Provides counts for variable phenotypes, indicating heterogeneity among the 9 patients but lacking individual mapping."
+      },
+      {
+        "judgment": "Diagnostic confirmation",
+        "original_text": "Nasal NO measurements were extremely low in these subjects ranging from 1.2 to 11.1 nL/min with all 9 PCD subjects having NO levels < 14 nL/min.",
+        "section_or_table": "Results",
+        "interpretation": "Confirms nNO testing for all 9 patients, supporting the diagnosis."
+      },
+      {
+        "judgment": "Genetic subgrouping",
+        "original_text": "Initial genetic testing from those with confirmed PCD at selected exons identified 3 individuals carrying a founder splice mutation (IVS1+2_3insT) of DNAI1...",
+        "section_or_table": "Results",
+        "interpretation": "Identifies a specific genetic subgroup of 3 patients within the 9."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 2",
+      "reason": "Suitable for partial patient-level extraction. The 9 PCD patients can be identified as a cohort with confirmed diagnoses and key shared phenotypes. However, the lack of a detailed table mapping every specific clinical feature to each individual patient limits the creation of a fully resolved patient-level dataset without manual inference or access to unpublished data."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "20350728",
+    "model": "qwen3.8-flash",
+    "content_sha256": "1a4af29cf9d4f1b20d5b43600d55b489e780b02aea5fd456094e5510aa02c79d",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:51:55.224121+00:00"
+  }
+}

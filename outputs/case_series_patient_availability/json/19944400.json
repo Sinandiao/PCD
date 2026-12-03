@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Deletions and Point Mutations of LRRC50 Cause Primary Ciliary Dyskinesia Due to Dynein Arm Defects |\n| PMID                       | 19944400 |\n| DOI                        | Not reported in Markdown |\n| Publication year           | 2009 (Received Aug 26, 2009; Published online Nov 25, 2009) |\n| Country                    | Germany / USA (Affiliations indicate Freiburg, USA institutions) |\n| Study design               | Genetic linkage analysis, sequencing, functional studies (TEM, HSVM, IF), case series |\n| Total study population     | 7 consanguineous families initially screened; 58 additional PCD families analyzed for LRRC50 mutations |\n| PCD population             | 3 affected individuals with LRRC50 mutations identified (OP250-II1, OP473-II1, UNC65) |\n| Non-PCD/control population | Healthy controls mentioned for comparison in TEM/IF |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article explicitly identifies three individual patients (OP250-II1, OP473-II1, UNC65) by unique identifiers. It provides specific clinical phenotypes (situs inversus/solitus, bronchiectasis, lobectomy history, age at diagnosis), diagnostic findings (TEM showing ODA/IDA defects, HSVM showing immotile cilia, IF results), and genetic data (specific mutations/deletions) linked directly to these named individuals. This meets the criteria for explicitly extractable patient-level clinical data. |\n| Main limitation               | Detailed demographic data (exact birth dates, full family pedigree beyond probands) and comprehensive respiratory symptom history (e.g., onset of wet cough) are limited compared to large cohort studies. Some data is referenced in supplementary materials not included in the text. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 3                                       | Text throughout (OP250-II1, OP473-II1, UNC65) |\n| Age                 | Partial      | Individual | 3                                       | OP250-II1 (16y), OP473-II1 (4y), UNC65 (25y at surgery, 55y at check) |\n| Sex                 | Unclear      | Individual | 0                                       | Not explicitly stated for each ID, though names/pedigree imply male/female status indirectly or via context (e.g., 'child', 'patient') |\n| Birth history       | No           | Not reported | 0                                       | Not reported |\n| Clinical phenotypes | Partial      | Individual | 3                                       | Respiratory infections, bronchiectasis, situs abnormalities described per patient |\n| Neonatal history    | No           | Not reported | 0                                       | Not reported |\n| Situs abnormalities | Yes          | Individual | 3                                       | Figure 3G/H and text: OP250-II1 (situs inversus), UNC65 (situs inversus), OP473-II1 (situs solitus) |\n| nNO                 | No           | Not reported | 0                                       | Not reported |\n| TEM                 | Yes          | Individual | 3                                       | Figure 4A caption and text |\n| HSVM                | Yes          | Individual | 2                                       | Text: \"Two of the affected individuals were available...\" (likely OP250-II1 and OP473-II1 based on context of functional analyses) |\n| IF                  | Yes          | Individual | 2                                       | Text/Figure 4B-E: OP250-II1 and OP473-II1 |\n| Genetic variants    | Yes          | Individual | 3                                       | Text: Specific mutations/deletions assigned to each ID |\n| Final diagnosis     | Yes          | Individual | 3                                       | PCD due to LRRC50 mutations |\n| Symptom onset       | Partial      | Individual | 1                                       | OP250-II1 severe bronchiectasis at 16y; UNC65 lobectomy at 25y. Exact onset of first symptoms not detailed for all. |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 3 (with LRRC50 mutations).\n2. Number of individually identifiable patients: 3.\n3. Number of patients with individual clinical phenotype information: 3.\n4. Number of patients with individual diagnostic information: 3.\n5. Number of patients with both individual clinical and diagnostic information: 3.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 3 (though depth varies, key features like situs and respiratory disease are present).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"The affected 16-year-old patient (OP250-II1)...\" | Results | Explicit identifier and age provided. |\n| Patient Identification | \"...unable to perform PCR amplification... in a 4-year old child (OP473-II1)...\" | Results | Explicit identifier and age provided. |\n| Patient Identification | \"...identified in the U.S. PCD patient UNC65...\" | Results | Explicit identifier provided. |\n| Clinical Phenotype | \"At the age of 16 years, patient OP250-II1 showed severe bronchiectasis.\" | Results | Links specific clinical finding to specific patient. |\n| Clinical Phenotype | \"Because of destructive lung disease in patient UNC65 a partial lobectomy of the left lung was performed at age 25.\" | Results | Links specific surgical history to specific patient. |\n| Situs Abnormality | \"...two of them (OP250-II1 [Figure 3G] and UNC65) exhibit situs inversus totalis, and one (OP473-II1) has situs solitus...\" | Results | Links laterality defect to specific patients. |\n| Diagnostic (TEM) | \"Transmission electron micrographs of cross-sections from respiratory cilia from patients OP250-II1, UNC65, and OP473-II1.\" | Figure 4 Caption | Confirms TEM data exists for all three patients. |\n| Diagnostic (HSVM) | \"High-speed videomicroscopy evaluation... revealed immotile cilia in both individuals...\" | Results | Refers to \"Two of the affected individuals\" previously mentioned as available for functional analyses. |\n| Genetic Data | \"DNA sequencing of this patient [OP250-II1] identified a homozygous loss-of-function mutation (c.1349_1350insC)...\" | Results | Links specific variant to specific patient. |\n| Genetic Data | \"...child [OP473-II1] inherited a small maternal deletion... and a large paternal deletion...\" | Results | Describes compound heterozygous deletions for specific patient. |\n| Genetic Data | \"...identified in the U.S. PCD patient UNC65 a nonsense LRRC50 mutation (c.C811T)...\" | Results | Links specific variant to specific patient. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (\"Supplemental Data include three figures and three movies...\").\n- **Content Included:** No (Only references to Figures S1-S3 and Movies S1-S3 are in the text; actual content is not in the Markdown).\n- **Potential Additional Data:** Likely contains detailed pedigrees, raw SNP array data, and video files of ciliary beating which could provide more granular temporal or quantitative data.\n- **Revision Needed:** Current classification A1 is robust based on main text. Reviewing supplements might add minor details but unlikely to change the core patient-level extractability.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\nReason: The article provides clear, unambiguous linkage between three distinct patient identifiers (OP250-II1, OP473-II1, UNC65) and their respective genetic, ultrastructural (TEM), functional (HSVM/IF), and clinical (situs, respiratory disease) profiles. This allows for the creation of high-quality individual records suitable for a PCD screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Deletions and Point Mutations of LRRC50 Cause Primary Ciliary Dyskinesia Due to Dynein Arm Defects",
+    "doi": null,
+    "pmid": 19944400,
+    "publication_year": 2009,
+    "country": "Germany/USA",
+    "study_design": "Genetic linkage analysis and case series",
+    "study_population": {
+      "total_population": 65,
+      "pcd_population": 3,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Three individual patients are explicitly identified by unique codes (OP250-II1, OP473-II1, UNC65). For each, the article links specific genetic mutations, diagnostic test results (TEM, HSVM, IF), and clinical phenotypes (situs inversus/solitus, bronchiectasis, age at intervention). This satisfies the criteria for explicitly extractable patient-level data.",
+      "main_limitation": "Limited detailed longitudinal clinical history (e.g., exact age of symptom onset for chronic cough) and absence of nNO values. Supplementary materials containing further details are not included in the input.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 3,
+      "patients_with_individual_phenotypes": 3,
+      "patients_with_individual_diagnostic_data": 3,
+      "patients_with_linked_clinical_and_diagnostic_data": 3,
+      "patients_with_pre_diagnostic_information": 3
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "clinical_phenotypes": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 3
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Patients presented with chronic upper/lower airway infections and situs abnormalities prior to genetic confirmation. Ages at specific interventions (lobectomy at 25, diagnosis at 16/4) are noted.",
+      "limitations": "Exact age of first symptom onset (e.g., neonatal distress vs childhood cough) is not uniformly detailed for all three patients in the main text."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient OP250-II1 identified with specific mutation and phenotype",
+        "original_text": "The affected 16-year-old patient (OP250-II1)... DNA sequencing of this patient identified a homozygous loss-of-function mutation (c.1349_1350insC)... At the age of 16 years, patient OP250-II1 showed severe bronchiectasis.",
+        "section_or_table": "Results",
+        "interpretation": "Links ID, age, genotype, and clinical severity."
+      },
+      {
+        "judgment": "Patient OP473-II1 identified with deletion and situs solitus",
+        "original_text": "...unable to perform PCR amplification of exon 1 of LRRC50 in a 4-year old child (OP473-II1)... one (OP473-II1) has situs solitus",
+        "section_or_table": "Results",
+        "interpretation": "Links ID, age, genetic mechanism (deletion), and laterality."
+      },
+      {
+        "judgment": "Patient UNC65 identified with mutation and situs inversus",
+        "original_text": "...identified in the U.S. PCD patient UNC65 a nonsense LRRC50 mutation (c.C811T)... two of them (OP250-II1 [Figure 3G] and UNC65) exhibit situs inversus totalis",
+        "section_or_table": "Results",
+        "interpretation": "Links ID, genotype, and laterality."
+      },
+      {
+        "judgment": "TEM findings linked to all three patients",
+        "original_text": "Transmission electron micrographs of cross-sections from respiratory cilia from patients OP250-II1, UNC65, and OP473-II1.",
+        "section_or_table": "Figure 4 Caption",
+        "interpretation": "Confirms diagnostic imaging availability for all identified cases."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality linkage of individual patient IDs to genetic, diagnostic, and clinical data allows for direct extraction into a patient-level dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "19944400",
+    "model": "qwen3.8-flash",
+    "content_sha256": "6dfabdd1cbdae64654dbd61f15c58672121d93ab78770025bd61891e31af5eba",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:51:49.949358+00:00"
+  }
+}

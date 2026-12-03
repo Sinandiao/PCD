@@ -1,0 +1,563 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul71091" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12063519</article-id><article-id pub-id-type="pmcid-ver">PMC12063519.1</article-id><article-id pub-id-type="pmcaid">12063519</article-id><article-id pub-id-type="pmcaiid">12063519</article-id><article-id pub-id-type="pmid">40344341</article-id><article-id pub-id-type="doi">10.1002/ppul.71091</article-id><article-id pub-id-type="publisher-id">PPUL71091</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>The Association of Neonatal Respiratory Distress With Ciliary Ultrastructure and Genotype in Primary Ciliary Dyskinesia</article-title></title-group><contrib-group><contrib id="ppul71091-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Barber</surname><given-names initials="AT">Andrew T.</given-names></name><xref rid="ppul71091-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>andrew.barber@vcuhealth.org</email></address></contrib><contrib id="ppul71091-cr-0002" contrib-type="author"><name name-style="western"><surname>Davis</surname><given-names initials="SD">Stephanie D.</given-names></name><xref rid="ppul71091-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul71091-cr-0003" contrib-type="author"><name name-style="western"><surname>Ferkol</surname><given-names initials="TW">Thomas W.</given-names></name><xref rid="ppul71091-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul71091-cr-0004" contrib-type="author"><name name-style="western"><surname>Shapiro</surname><given-names initials="AJ">Adam J.</given-names></name><xref rid="ppul71091-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul71091-cr-0005" contrib-type="author"><name name-style="western"><surname>Atkinson</surname><given-names initials="J">Jeff</given-names></name><xref rid="ppul71091-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="ppul71091-cr-0006" contrib-type="author"><name name-style="western"><surname>Sagel</surname><given-names initials="SD">Scott D.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0001-6172-4465</contrib-id><xref rid="ppul71091-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="ppul71091-cr-0007" contrib-type="author"><name name-style="western"><surname>Dell</surname><given-names initials="SD">Sharon D.</given-names></name><xref rid="ppul71091-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="ppul71091-cr-0008" contrib-type="author"><name name-style="western"><surname>Olivier</surname><given-names initials="K">Kenneth</given-names></name><xref rid="ppul71091-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="ppul71091-cr-0009" contrib-type="author"><name name-style="western"><surname>Milla</surname><given-names initials="C">Carlos</given-names></name><xref rid="ppul71091-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref></contrib><contrib id="ppul71091-cr-0010" contrib-type="author"><name name-style="western"><surname>Rosenfeld</surname><given-names initials="M">Margaret</given-names></name><xref rid="ppul71091-aff-0009" ref-type="aff">
+<sup>9</sup>
+</xref></contrib><contrib id="ppul71091-cr-0011" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="L">Lang</given-names></name><xref rid="ppul71091-aff-0010" ref-type="aff">
+<sup>10</sup>
+</xref></contrib><contrib id="ppul71091-cr-0012" contrib-type="author"><name name-style="western"><surname>Lin</surname><given-names initials="FC">Feng‐Chang</given-names></name><xref rid="ppul71091-aff-0010" ref-type="aff">
+<sup>10</sup>
+</xref></contrib><contrib id="ppul71091-cr-0013" contrib-type="author"><name name-style="western"><surname>Sullivan</surname><given-names initials="KM">Kelli M.</given-names></name><xref rid="ppul71091-aff-0011" ref-type="aff">
+<sup>11</sup>
+</xref></contrib><contrib id="ppul71091-cr-0014" contrib-type="author"><name name-style="western"><surname>Capps</surname><given-names initials="NA">Nicole A.</given-names></name><xref rid="ppul71091-aff-0011" ref-type="aff">
+<sup>11</sup>
+</xref></contrib><contrib id="ppul71091-cr-0015" contrib-type="author"><name name-style="western"><surname>Zariwala</surname><given-names initials="MA">Maimoona A.</given-names></name><xref rid="ppul71091-aff-0012" ref-type="aff">
+<sup>12</sup>
+</xref></contrib><contrib id="ppul71091-cr-0016" contrib-type="author"><name name-style="western"><surname>Knowles</surname><given-names initials="MR">Michael R.</given-names></name><xref rid="ppul71091-aff-0013" ref-type="aff">
+<sup>13</sup>
+</xref></contrib><contrib id="ppul71091-cr-0017" contrib-type="author"><name name-style="western"><surname>Leigh</surname><given-names initials="MW">Margaret W.</given-names></name><xref rid="ppul71091-aff-0011" ref-type="aff">
+<sup>11</sup>
+</xref></contrib><contrib id="ppul71091-cr-0018" contrib-type="author"><collab collab-type="authors">the Genetic Disorders of Mucociliary Clearance Consortium (GDMCC)</collab></contrib></contrib-group><aff id="ppul71091-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>Virginia Commonwealth University</institution>
+<city>Richmond</city>
+<named-content content-type="country-part">Virginia</named-content>
+<country country="US">USA</country>
+</aff><aff id="ppul71091-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>University of North Carolina at Chapel Hill School of Medicine</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><aff id="ppul71091-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>Montreal Children's Hospital</institution>
+<city>Montreal</city>
+<named-content content-type="country-part">Quebec</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="ppul71091-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<institution>Washington University School of Medicine</institution>
+<city>St. Louis</city>
+<named-content content-type="country-part">Missouri</named-content>
+<country country="US">USA</country>
+</aff><aff id="ppul71091-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics, Children's Hospital Colorado</named-content>
+<institution>University of Colorado School of Medicine</institution>
+<city>Aurora</city>
+<named-content content-type="country-part">Colorado</named-content>
+<country country="US">USA</country>
+</aff><aff id="ppul71091-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>BC Children's Hospital</institution>
+<city>Vancouver</city>
+<named-content content-type="country-part">British Columbia</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="ppul71091-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine</named-content>
+<institution>University of North Carolina at Chapel Hill</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><aff id="ppul71091-aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>Stanford University</institution>
+<city>Palo Alto</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><aff id="ppul71091-aff-0009">
+<label>
+<sup>9</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>University of Washington School of Medicine</institution>
+<city>Seattle</city>
+<named-content content-type="country-part">Washington</named-content>
+<country country="US">USA</country>
+</aff><aff id="ppul71091-aff-0010">
+<label>
+<sup>10</sup>
+</label>
+<named-content content-type="organisation-division">Department of Biostatistics</named-content>
+<institution>University of North Carolina at Chapel Hill</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><aff id="ppul71091-aff-0011">
+<label>
+<sup>11</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics and Marsico Lung Institute</named-content>
+<institution>University of North Carolina School of Medicine</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><aff id="ppul71091-aff-0012">
+<label>
+<sup>12</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pathology/Lab Medicine and Marsico Lung Institute</named-content>
+<institution>University of North Carolina School of Medicine</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><aff id="ppul71091-aff-0013">
+<label>
+<sup>13</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine and Marsico Lung Institute</named-content>
+<institution>University of North Carolina School of Medicine</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Andrew T. Barber (<email>andrew.barber@vcuhealth.org</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>09</day><month>5</month><year>2025</year></pub-date><pub-date pub-type="ppub"><month>5</month><year>2025</year></pub-date><volume>60</volume><issue seq="20">5</issue><issue-id pub-id-type="pmc-issue-id">488252</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v60.5</issue-id><elocation-id>e71091</elocation-id><history><date date-type="rev-recd"><day>20</day><month>2</month><year>2025</year></date><date date-type="received"><day>29</day><month>9</month><year>2024</year></date><date date-type="accepted"><day>01</day><month>4</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>09</day><month>05</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>10</day><month>05</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-24 10:30:55.033"><day>24</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-60-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-60-0.pdf"/><abstract><title>ABSTRACT</title><sec id="ppul71091-sec-0010"><title>Objective</title><p>To evaluate the relationship between ciliary ultrastructure/genotype and prevalence of neonatal respiratory distress (NRD) in primary ciliary dyskinesia (PCD).</p></sec><sec id="ppul71091-sec-0020"><title>Study Design</title><p>This was a retrospective analysis from a multicenter, prospective study of children and adults with PCD. Participants were classified by ultrastructural defect associated with their diagnostic genetic variants: 1) outer dynein arm defect alone (ODA), 2) outer plus inner dynein arm defect (ODA/IDA), 3) inner dynein arm defect with microtubular disorganization (IDA/MTD), 4) <italic toggle="yes">DNAH11</italic> (encodes ODA protein but has normal ultrastructure), and 5) normal/near‐normal/other. The likelihood of NRD between ultrastructure groups or genotypes was evaluated by multivariate analysis using logistic regression, controlled for age, gender, race, and variant type. Similar analysis was performed within individual genotypes to assess association of NRD with the presence of 2 loss‐of‐function variants.</p></sec><sec id="ppul71091-sec-0030"><title>Results</title><p>Of the 455 participants analyzed, 305 (67.0%) reported NRD. The odds ratio for NRD in the <italic toggle="yes">DNAH11</italic> group was significantly lower (OR: 0.35, 95% CI: 0.16–0.76) compared to NRD in the ODA group. Within the <italic toggle="yes">DNAH5</italic> group, those with two loss‐of‐function variants were more likely to have NRD compared to those with possible residual function variants (OR: 3.06, 95% CI: 1.33–7).</p></sec><sec id="ppul71091-sec-0040"><title>Conclusion</title><p>NRD is less common in those with <italic toggle="yes">DNAH11</italic> variants, thus a high index of suspicion should remain for PCD in the absence of NRD. Variant type (loss‐of‐function vs. residual function) may explain phenotypic variability within individual PCD genes.</p></sec></abstract><kwd-group><kwd id="ppul71091-kwd-0001">genotype/phenotype correlation</kwd><kwd id="ppul71091-kwd-0002">neonatal respiratory distress</kwd><kwd id="ppul71091-kwd-0003">primary ciliary dyskinesia</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>Supported by the National Institute of Health (NIH) U54HL096458 funded by the Office of Rare Disease Research (National Center for Advancing Translational Science) and administered by NHLBI and the Carolina For The Kids Grant Program, US NIH/NHLBI grant R01HL071798 to MRK and MAZ, NIH/NCATS Colorado CTSA Grant Number UM1 TR004399. This study was performed at the University of North Carolina at Chapel Hill under IRB numbers 05‐2979 and 14‐1225.
+</institution><institution-id institution-id-type="doi">10.13039/100000050</institution-id></institution-wrap></funding-source></award-group></funding-group><counts><fig-count count="2"/><table-count count="4"/><page-count count="8"/><word-count count="5963"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.6 mode:remove_FC converted:09.05.2025</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="ppul71091-sec-0050"><label>1</label><title>Introduction</title><p>Primary ciliary dyskinesia (PCD) is a rare genetic disorder of motile cilia resulting in chronic oto‐sino‐pulmonary disease, organ laterality defects, and infertility [<xref rid="ppul71091-bib-0001" ref-type="bibr">1</xref>]. Neonatal respiratory distress (NRD) is a common early manifestation, occurring in approximately 80% of people with PCD [<xref rid="ppul71091-bib-0001" ref-type="bibr">1</xref>, <xref rid="ppul71091-bib-0002" ref-type="bibr">2</xref>, <xref rid="ppul71091-bib-0003" ref-type="bibr">3</xref>]. Affected neonates present with tachypnea and hypoxemia in the first days of life and often require supplemental oxygen for several days to weeks [<xref rid="ppul71091-bib-0003" ref-type="bibr">3</xref>, <xref rid="ppul71091-bib-0004" ref-type="bibr">4</xref>]. Chest imaging frequently reveals upper lobar collapse [<xref rid="ppul71091-bib-0004" ref-type="bibr">4</xref>]. The underlying cause of NRD remains unclear but may be related to retained lung fluid secondary to impaired ciliary function [<xref rid="ppul71091-bib-0005" ref-type="bibr">5</xref>]. This presentation can be erroneously attributed to transient tachypnea of the newborn (TTN) or neonatal pneumonia, thus delaying the diagnosis [<xref rid="ppul71091-bib-0006" ref-type="bibr">6</xref>].</p><p>To date, PCD disease‐causing variants have been identified in 54 genes, and in approximately 70%, characteristic ciliary ultrastructural defects are visualized on transmission electron microscopy (TEM) [<xref rid="ppul71091-bib-0007" ref-type="bibr">7</xref>, <xref rid="ppul71091-bib-0008" ref-type="bibr">8</xref>]. Multicenter studies have identified associations between genotype and clinical phenotype, while the type of genetic variants (i.e. loss‐of‐function vs possible residual function) may also influence phenotype [<xref rid="ppul71091-bib-0003" ref-type="bibr">3</xref>, <xref rid="ppul71091-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71091-bib-0010" ref-type="bibr">10</xref>, <xref rid="ppul71091-bib-0011" ref-type="bibr">11</xref>, <xref rid="ppul71091-bib-0012" ref-type="bibr">12</xref>, <xref rid="ppul71091-bib-0013" ref-type="bibr">13</xref>]. Furthermore, Wee and colleagues recently found an association between length of neonatal hospital stay and lung function measured years later in PCD [<xref rid="ppul71091-bib-0014" ref-type="bibr">14</xref>]. However, the association between genotype and/or ciliary ultrastructure and NRD has not been systematically examined.</p><p>The aim of this project was to investigate the association between ciliary ultrastructure with NRD in PCD, and more specifically the association between genotype with NRD. We also set out to determine the effect of loss‐of‐function (LOF) variants on the risk for NRD. Lastly, we aimed to determine whether ciliary ultrastructure was associated with length of hospital stay after birth. We hypothesized that infants with biallelic mutations in <italic toggle="yes">CCDC39</italic> and <italic toggle="yes">CCDC40</italic>, characterized by inner dynein arm defects with microtubular disorganization (IDA/MTD) and associated with worse lung disease [<xref rid="ppul71091-bib-0003" ref-type="bibr">3</xref>, <xref rid="ppul71091-bib-0009" ref-type="bibr">9</xref>], are at greater risk for NRD. Moreover, we postulated that the presence of two LOF variants in any PCD gene is also associated with a greater risk of NRD compared to those with one or more possible residual function variant.</p></sec><sec sec-type="methods" id="ppul71091-sec-0060"><label>2</label><title>Methods</title><sec id="ppul71091-sec-0070"><label>2.1</label><title>Study Sites, Participants, and Procedures</title><p>The participants studied were enrolled in prospective, multicenter projects conducted by the Genetic Disorders of Mucociliary Clearance Consortium (GDMCC). Individuals of any age with clinical features consistent with PCD were recruited by one of nine sites in the GDMCC. Institutional review board approval was obtained at all sites. Informed consent and assent were obtained from parents and participants, when appropriate. Clinical history (including presence or absence of NRD), genetic testing [<xref rid="ppul71091-bib-0002" ref-type="bibr">2</xref>, <xref rid="ppul71091-bib-0003" ref-type="bibr">3</xref>], and TEM results [<xref rid="ppul71091-bib-0001" ref-type="bibr">1</xref>, <xref rid="ppul71091-bib-0003" ref-type="bibr">3</xref>, <xref rid="ppul71091-bib-0015" ref-type="bibr">15</xref>] were collected from participants in a standardized fashion. Individuals were included in the study if they had a diagnosis of PCD based on: 1) two pathogenic or likely pathogenic (P/LP) variants in a known PCD gene identified on molecular genetic testing, and/or 2) characteristic ciliary ultrastructural defects on TEM. Exclusion criteria included complex congenital heart disease [<xref rid="ppul71091-bib-0016" ref-type="bibr">16</xref>], premature birth, defined as less than 37‐week gestation, or if the neonatal course was uncharacterized (unknown whether full term and/or whether NRD present). NRD was defined as the need for supplemental oxygen or positive pressure ventilatory support for greater than 24 hours following birth.</p><p>Participants were grouped based on the hallmark ultrastructural defect associated with their genotype using international consensus guidelines [<xref rid="ppul71091-bib-0017" ref-type="bibr">17</xref>], which included 1) outer dynein arm (ODA) defect, 2) outer dynein arm/inner dynein arm (ODA/IDA) defect, 3) inner dynein arm defect with microtubular disorganization (IDA/MTD), 4) normal ultrastructure associated with the <italic toggle="yes">DNAH11</italic> variants, and 5) normal or near‐normal ultrastructure (includes radial spoke and central apparatus defects but excludes <italic toggle="yes">DNAH11</italic> variants). When genetic diagnosis was not available, participants were characterized by directly observed ultrastructural defect on TEM.</p><p>American College of Medical Genetics and Genomics and Association for Molecular Pathology (ACMG/AMP) recommendations were used for variant classifications. Truncating or canonical splice site P/LP variants that are predicted to be null were considered as LOF, including frameshift, nonsense, start codon, canonical splice site, large copy number variants, and full gene deletion. Non‐truncating P/LP variants presumably retaining some protein function were considered as possibly having residual function, including missense, inframe indels, extended splice site (exonic or intronic), and intronic variants. Gene groups were stratified as either “two‐LOF” when both P/LP variants were classified as LOF or “possible residual function” when either one or both P/LP variants were classified as not‐LOF [<xref rid="ppul71091-bib-0018" ref-type="bibr">18</xref>].</p></sec><sec id="ppul71091-sec-0080"><label>2.2</label><title>Statistical Analysis</title><p>Descriptive statistics were used to report the participants’ demographic characteristics. The association between NRD and ciliary ultrastructure or genotype was evaluated by multivariable analysis using logistic regression with the ODA group as the reference group for ciliary ultrastructure and <italic toggle="yes">DNAH5</italic> as the reference group for genotype. Analysis was adjusted for age, gender, race (white vs. non‐white), and presence of two LOF variants. Logistic regression was used to compare likelihood of NRD between those with two LOF variants and those with one or more possible residual function variant in individual genes. Poisson regression was used to compare the hospital length of admission among ciliary ultrastructure groups adjusting for the same set of covariates. All analysis was performed first for the entire cohort and then separately only for those under age 18 at time of enrollment to account for potential recall bias due to age. Adjusted odds ratios (ORs) and 95% confidence intervals (CIs) were reported. Significance was defined as <italic toggle="yes">p</italic> &lt; 0.05. All analyses were performed using SAS software (version 9.4; SAS Institute, Cary NC).</p></sec></sec><sec sec-type="results" id="ppul71091-sec-0090"><label>3</label><title>Results</title><p>A total of 569 participants enrolled in Consortium projects were diagnosed with PCD (Figure <xref rid="ppul71091-fig-0001" ref-type="fig">1</xref>). Of those, 15 were excluded due to complex congenital cardiac disease, 50 for a history of prematurity, and 49 due to incomplete neonatal data. The remaining 455 participants were included in the analysis. 260 (57.1%) individuals were female with a median age at enrollment of 10.9 years (range: 0.01–71.9); 182 (40%) had ODA defects, 80 (17.6%) had ODA/IDA defects, 80 (17.6%) had IDA/MTD defects, 36 (7.9%) had normal ultrastructure associated with <italic toggle="yes">DNAH11</italic> variants, and 77 (16.9%) had normal/near‐normal/other ultrastructure not associated with <italic toggle="yes">DNAH11</italic> variants (Table <xref rid="ppul71091-tbl-0001" ref-type="table">1</xref>). NRD was reported in 305 (67.0%) individuals. By ultrastructure group, NRD was present in 63.7% of those with ODA defects, 77.5% of those with ODA/IDA defects, 75.0% of those with IDA/MTD defects, 38.9% of those with normal ultrastructure associated with <italic toggle="yes">DNAH11</italic> variants, and 68.8% of those with normal/near‐normal/other ultrastructure (Table <xref rid="ppul71091-tbl-0001" ref-type="table">1</xref>). Thirty‐five different PCD genes were represented in the cohort (Supplemental Table <xref rid="ppul71091-suppl-0001" ref-type="supplementary-material">1</xref>). Aside from <italic toggle="yes">DNAH11</italic>, the other three most common genes identified were <italic toggle="yes">DNAH5</italic>, <italic toggle="yes">CCDC40</italic>, and <italic toggle="yes">CCDC39</italic>, with rates of NRD of 66.7%, 79.5%, and 72.7%, respectively.</p><fig position="float" fig-type="Figure" id="ppul71091-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Enrollment of participants. NRD, neonatal respiratory distress; PCD, primary ciliary dyskinesia. [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PPUL-60-0-g002.jpg"/></fig><table-wrap position="float" id="ppul71091-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Demographics.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">Neonatal respiratory distress</th><th align="center" valign="bottom" rowspan="1" colspan="1">No neonatal respiratory distress</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">P</italic>‐value</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Total, n (%)</td><td align="center" valign="top" rowspan="1" colspan="1">305 (67.0%)</td><td align="center" valign="top" rowspan="1" colspan="1">150 (33.0%)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Gender, n (%)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">0.14<xref rid="ppul71091-tbl1-note-0002" ref-type="table-fn">a</xref>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Female</td><td align="center" valign="top" rowspan="1" colspan="1">167 (54.8%)</td><td align="center" valign="top" rowspan="1" colspan="1">93 (62.0%)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Male</td><td align="center" valign="top" rowspan="1" colspan="1">138 (45.2%)</td><td align="center" valign="top" rowspan="1" colspan="1">57 (38.0%)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Race, n (%)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">0.008<xref rid="ppul71091-tbl1-note-0002" ref-type="table-fn">a</xref>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">White</td><td align="center" valign="top" rowspan="1" colspan="1">259 (84.9%)</td><td align="center" valign="top" rowspan="1" colspan="1">112 (74.7%)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Asian</td><td align="center" valign="top" rowspan="1" colspan="1">22 (7.2%)</td><td align="center" valign="top" rowspan="1" colspan="1">20 (13.3%)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Black</td><td align="center" valign="top" rowspan="1" colspan="1">5 (1.6%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (3.3%)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Mixed/other</td><td align="center" valign="top" rowspan="1" colspan="1">14 (4.6%)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (8.7%)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Not reported</td><td align="center" valign="top" rowspan="1" colspan="1">5 (1.6%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Ethnicity, n (%)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">0.17<xref rid="ppul71091-tbl1-note-0002" ref-type="table-fn">a</xref>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Hispanic</td><td align="center" valign="top" rowspan="1" colspan="1">40 (13.1%)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (8.7%)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Non‐Hispanic</td><td align="center" valign="top" rowspan="1" colspan="1">265 (86.9%)</td><td align="center" valign="top" rowspan="1" colspan="1">137 (91.3%)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age at enrollment, y</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">&lt; 0.0001<xref rid="ppul71091-tbl1-note-0003" ref-type="table-fn">b</xref>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Median (range)</td><td align="center" valign="top" rowspan="1" colspan="1">9.4 (0.1–66.3)</td><td align="center" valign="top" rowspan="1" colspan="1">14.7 (0.1–71.9)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Ciliary ultrastructure</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">ODA (<italic toggle="yes">n</italic> = 182)</td><td align="center" valign="top" rowspan="1" colspan="1">116 (63.7%)</td><td align="center" valign="top" rowspan="1" colspan="1">66 (36.3%)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">ODA/IDA (<italic toggle="yes">n</italic> = 80)</td><td align="center" valign="top" rowspan="1" colspan="1">62 (77.5%)</td><td align="center" valign="top" rowspan="1" colspan="1">18 (22.5%)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">IDA/MTD (<italic toggle="yes">n</italic> = 80)</td><td align="center" valign="top" rowspan="1" colspan="1">60 (75.0%)</td><td align="center" valign="top" rowspan="1" colspan="1">20 (25.0%)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Normal associated with <italic toggle="yes">DNAH11</italic> (<italic toggle="yes">n</italic> = 36)</td><td align="center" valign="top" rowspan="1" colspan="1">14 (38.9%)</td><td align="center" valign="top" rowspan="1" colspan="1">22 (61.1%)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Normal/near‐normal/other (<italic toggle="yes">n</italic> = 77)</td><td align="center" valign="top" rowspan="1" colspan="1">53 (68.8%)</td><td align="center" valign="top" rowspan="1" colspan="1">24 (31.2%)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot><fn id="ppul71091-tbl1-note-0001"><p>Abbreviations: IDA, inner dynein arm; MTD, microtubular disorganization; ODA, outer dynein arm.</p></fn><fn id="ppul71091-tbl1-note-0002"><label>
+<sup>a</sup>
+</label><p>Chi‐Square test comparing white vs nonwhite individuals.</p></fn><fn id="ppul71091-tbl1-note-0003"><label>
+<sup>b</sup>
+</label><p>Kruskal‐Wallis test.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Individuals with <italic toggle="yes">DNAH11</italic> variants were less likely to have NRD than those with ODA defects (OR: 0.35, 95% CI: 0.16–0.76) (Table <xref rid="ppul71091-tbl-0002" ref-type="table">2</xref>). There was no difference in NRD in those with ODA/IDA defects, IDA/MTD defects, or normal/near‐normal/other ultrastructure compared to the ODA defect group (OR: 1.68, 95% CI: 0.88–3.22; OR: 1.56, 95% CI: 0.79–3.06; and OR: 1.14, 95% CI: 0.62–2.11, respectively). When analysis was performed only in individuals less than 18 years of age, NRD was still less likely in those with <italic toggle="yes">DNAH11</italic> variants compared to the ODA defect group (OR: 0.29, 95% CI: 0.11–0.74) (Supplemental Table <xref rid="ppul71091-suppl-0002" ref-type="supplementary-material">2</xref>). There was still no difference in NRD in those with ODA/IDA defects, IDA/MTD defects, or normal/near‐normal/other ultrastructure compared to the ODA defect group in participants less than 18 years of age (OR: 1.38, 95% CI: 0.61–3.12; OR: 1.63, 95% CI: 0.69–3.84; and OR: 1.10, 95% CI: 0.51–2.38, respectively).</p><table-wrap position="float" id="ppul71091-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Likelihood of neonatal respiratory distress by ultrastructure group compared to ODA group (adjusted for age, gender, race, and presence of two LOF variants).</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Ultrastructure group</th><th align="center" valign="bottom" rowspan="1" colspan="1">Odds ratio relative to ODA group (95% CI)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">ODA/IDA (<italic toggle="yes">n</italic> = 80)</td><td align="center" valign="top" rowspan="1" colspan="1">1.68 (0.88–3.22)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">IDA/MTD (<italic toggle="yes">n</italic> = 80)</td><td align="center" valign="top" rowspan="1" colspan="1">1.56 (0.79–3.06)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH11</italic> (<italic toggle="yes">n</italic> = 36)</td><td align="center" valign="top" rowspan="1" colspan="1">0.35 (0.16–0.76)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Normal/near‐normal/other (<italic toggle="yes">n</italic> = 77)</td><td align="center" valign="top" rowspan="1" colspan="1">1.14 (0.62–2.11)</td></tr></tbody></table><table-wrap-foot><fn id="ppul71091-tbl2-note-0001"><p>Abbreviations: IDA, inner dynein arm; MTD, microtubular disorganization; ODA, outer dynein arm.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>When comparing specific genes to one another, those with <italic toggle="yes">DNAH11</italic> variants had a lower likelihood of NRD compared to those with <italic toggle="yes">DNAH5</italic> variants (OR: 0.36, 95% CI: 0.16–0.82) (Table <xref rid="ppul71091-tbl-0003" ref-type="table">3</xref>). No difference was seen between those with variants in <italic toggle="yes">CCDC39/CCDC40</italic> and those with <italic toggle="yes">DNAH5</italic> variants (OR: 1.76, 95% CI: 0.86–3.60). In those less than 18 years of age, participants with variants in <italic toggle="yes">DNAH11</italic> still had a lower likelihood of NRD compared to those with variants in <italic toggle="yes">DNAH5</italic> (OR: 0.33, 95% CI: 0.12–0.89), and those with <italic toggle="yes">CCDC39/CCDC40</italic> variants were still not different (OR: 1.87, 95% CI: 0.75–4.63) from the <italic toggle="yes">DNAH5</italic> group.</p><table-wrap position="float" id="ppul71091-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Likelihood of neonatal respiratory distress by genotype compared to <italic toggle="yes">DNAH5</italic> group (adjusted for age, gender, race, and presence of two LOF variants).</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Genotype</th><th align="center" valign="bottom" rowspan="1" colspan="1">Odds ratio relative to <italic toggle="yes">DNAH5</italic> group (95% CI)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">CCDC39/CCDC40</italic> (<italic toggle="yes">n</italic> = 72)</td><td align="center" valign="top" rowspan="1" colspan="1">1.76 (0.86–3.60)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH11</italic> (<italic toggle="yes">n</italic> = 36)</td><td align="center" valign="top" rowspan="1" colspan="1">0.36 (0.16–0.82)</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Within the <italic toggle="yes">DNAH5</italic> group, individuals with two LOF variants had a higher likelihood of NRD compared to those with one or more possible residual function variant (OR 3.06, 95% CI 1.33‐7.0) (Supplemental Table <xref rid="ppul71091-suppl-0001" ref-type="supplementary-material">1</xref>). No difference was found between those with two LOF variants and those with one or more possible residual function variant in either the <italic toggle="yes">DNAH11</italic> or the <italic toggle="yes">CCDC39/CCDC40</italic> groups (OR: 0.79, 95% CI: 0.20–3.15 and OR: 0.36, 95% CI: 0.04–3.25, respectively). When individuals of every genotype were pooled (<italic toggle="yes">n</italic> = 424) there was no difference in likelihood of NRD in those with two LOF variants compared to those with one or more possible residual function variant (OR: 1.44, 95% CI: 0.93–2.22).</p><p>The mean number of days hospitalized based on ultrastructure group is shown in Table <xref rid="ppul71091-tbl-0004" ref-type="table">4</xref>. Those with IDA/MTD defects who had NRD and those with normal/near‐normal/other ultrastructure who had NRD had a greater risk for a longer hospital admission compared to those with ODA defects who had NRD [Rate ratio (RR) 1.52, 95% CI: 1.19‐1.93 and RR: 1.72, 95% CI: 1.34–2.21, respectively] (Figure <xref rid="ppul71091-fig-0002" ref-type="fig">2</xref>). Length of hospital admission was not significantly different in those with variants in <italic toggle="yes">DNAH11</italic> with NRD compared to those with ODA defects and NRD (RR: 0.91, 95% CI: 0.61–1.36).</p><table-wrap position="float" id="ppul71091-tbl-0004" content-type="Table" orientation="portrait"><label>Table 4</label><caption><p>Length of hospital admission after birth in those with neonatal respiratory distress.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">Days in hospital</th><th align="center" valign="bottom" rowspan="1" colspan="1">Standard deviation</th><th align="center" valign="bottom" rowspan="1" colspan="1">Range</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">ODA (<italic toggle="yes">n</italic> = 112)</td><td align="center" valign="top" rowspan="1" colspan="1">13.8</td><td align="center" valign="top" rowspan="1" colspan="1">7.4</td><td align="center" valign="top" rowspan="1" colspan="1">1–35</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">ODA/IDA (<italic toggle="yes">n</italic> = 57)</td><td align="center" valign="top" rowspan="1" colspan="1">14.5</td><td align="center" valign="top" rowspan="1" colspan="1">12.7</td><td align="center" valign="top" rowspan="1" colspan="1">2–90</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">IDA/MTD (<italic toggle="yes">n</italic> = 56)</td><td align="center" valign="top" rowspan="1" colspan="1">22.5</td><td align="center" valign="top" rowspan="1" colspan="1">27.3</td><td align="center" valign="top" rowspan="1" colspan="1">2–150</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Normal associated with <italic toggle="yes">DNAH11</italic> (<italic toggle="yes">n</italic> = 14)</td><td align="center" valign="top" rowspan="1" colspan="1">12.6</td><td align="center" valign="top" rowspan="1" colspan="1">7.0</td><td align="center" valign="top" rowspan="1" colspan="1">4–28</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Normal/near‐normal/other (<italic toggle="yes">n</italic> = 50)</td><td align="center" valign="top" rowspan="1" colspan="1">26.0</td><td align="center" valign="top" rowspan="1" colspan="1">46.7</td><td align="center" valign="top" rowspan="1" colspan="1">2–285</td></tr></tbody></table><table-wrap-foot><fn id="ppul71091-tbl4-note-0001"><p>Abbreviations: IDA, inner dynein arm; MTD, microtubular disorganization; ODA, outer dynein arm.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="Figure" id="ppul71091-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>All participants. Rate ratio for length of hospital admission for those with neonatal respiratory distress by ciliary ultrastructure group compared to ODA defect group. Asterisk, <italic toggle="yes">p</italic> = 0.0008; hashtag, <italic toggle="yes">p</italic> = &lt; 0.0001. IDA, inner dynein arm; MTD, microtubular disorganization; ODA, outer dynein arm.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PPUL-60-0-g001.jpg"/></fig></sec><sec sec-type="discussion" id="ppul71091-sec-0100"><label>4</label><title>Discussion</title><p>In this large, multicenter study examining the earliest clinical manifestations of PCD, we found that the likelihood of NRD is lower in participants with variants in <italic toggle="yes">DNAH11</italic> as compared to those with variants in <italic toggle="yes">DNAH5</italic>, the most common gene associated with PCD. Previous reports have shown PCD genotype‐phenotype relationships, which focused on ciliary beat frequency (CBF), severity of lung disease, and likelihood of organ laterality defects [<xref rid="ppul71091-bib-0003" ref-type="bibr">3</xref>, <xref rid="ppul71091-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71091-bib-0010" ref-type="bibr">10</xref>, <xref rid="ppul71091-bib-0011" ref-type="bibr">11</xref>, <xref rid="ppul71091-bib-0012" ref-type="bibr">12</xref>, <xref rid="ppul71091-bib-0019" ref-type="bibr">19</xref>]. This study expands upon these genotype‐phenotype relationships by demonstrating that certain ciliary ultrastructure defects and genotypes are associated with a greater risk for NRD and the presence of two LOF variants is also associated with greater risk for NRD in certain genes.</p><p>Using topological data analysis, Shoemark and colleagues examined distinct clinical phenotypes by genotype in a large cohort with PCD and found that those with variants in <italic toggle="yes">DNAH11</italic> reported lower rates of NRD [<xref rid="ppul71091-bib-0011" ref-type="bibr">11</xref>]. Our study examined a large North American cohort, and using different methods, we report similar findings, further strengthening this observation.</p><p>
+<italic toggle="yes">DNAH11</italic> was the third most common PCD gene in our cohort, accounting for almost 8% of participants. With a lower likelihood of NRD, <italic toggle="yes">DNAH11</italic> appears to have a distinct clinical phenotype from other genes that encode ODA proteins, which has implications for diagnostic genetic testing for PCD. Indeed, coupled with the absence of ultrastructural defects on TEM, the lower frequency of NRD in people with pathogenic <italic toggle="yes">DNAH11</italic> variants could contribute to the delayed or missed diagnosis of PCD compared to other genetic variants that are linked to characteristic ultrastructural defects on TEM.</p><p>The underlying cause of NRD in children with PCD is not fully understood. Furthermore, it remains unclear why some individuals present with NRD whereas others do not. Some postulate that impaired ciliary beating may lead to the retention of fetal lung fluid, resulting in atelectasis. Differences in CBF and pattern have been shown in animal models to differentially affect mucociliary transport and thus it is plausible that different genotypes and possibly even alleles within the same gene could result in variable clearance of fetal lung fluid [<xref rid="ppul71091-bib-0020" ref-type="bibr">20</xref>]. Previous studies have shown PCD ciliary ultrastructure groups, as well as individual genes, have distinct CBF and pattern [<xref rid="ppul71091-bib-0019" ref-type="bibr">19</xref>, <xref rid="ppul71091-bib-0021" ref-type="bibr">21</xref>, <xref rid="ppul71091-bib-0022" ref-type="bibr">22</xref>, <xref rid="ppul71091-bib-0023" ref-type="bibr">23</xref>, <xref rid="ppul71091-bib-0024" ref-type="bibr">24</xref>, <xref rid="ppul71091-bib-0025" ref-type="bibr">25</xref>]. Individuals with ODA defects have severely reduced CBF with a disorganized pattern, those with ODA/IDA defects have completely immotile cilia, and those with IDA/MTD defects exhibit a stiff beating pattern with a markedly reduced amplitude. Alternatively, individuals with PCD caused by variants in <italic toggle="yes">DNAH11</italic> have hyperkinetic, albeit stiff, cilia [<xref rid="ppul71091-bib-0026" ref-type="bibr">26</xref>, <xref rid="ppul71091-bib-0027" ref-type="bibr">27</xref>, <xref rid="ppul71091-bib-0028" ref-type="bibr">28</xref>]. Perhaps the increased CBF seen in individuals with variants in <italic toggle="yes">DNAH11</italic> leads to improved clearance of fetal lung fluid and could explain the lower likelihood of NRD.</p><p>Despite encoding an ODA protein, <italic toggle="yes">DNAH11</italic> clearly differs from other ODA genes. The underlying reason for this difference likely lies in its location within the ciliary axoneme. Studies using immunofluorescence microscopy have shown that the dynein heavy chain DNAH5 is located along the entire axoneme, whereas dynein heavy chain DNAH11 is restricted to the proximal segment of the axoneme and dynein heavy chain DNAH9 is restricted to the distal segment of the axoneme [<xref rid="ppul71091-bib-0023" ref-type="bibr">23</xref>, <xref rid="ppul71091-bib-0029" ref-type="bibr">29</xref>, <xref rid="ppul71091-bib-0030" ref-type="bibr">30</xref>]. Whereas pathogenic variants in <italic toggle="yes">DNAH5</italic> result in loss of both the γ‐heavy chain DNAH5 and β‐heavy chain DNAH9, pathogenic variants in <italic toggle="yes">DNAH11</italic> still allow for the normal assembly of both DNAH5 and DNAH9, resulting in visibly normal cilia under TEM. The loss of DNAH11 therefore causes reduced ciliary bending in the proximal region of the cilia but not the distal region, which may have implications in functionality. Further evidence of a difference in functionality between <italic toggle="yes">DNAH11</italic> and other ODA genes can be seen in a study by Raidt and colleagues, in which individuals with variants in <italic toggle="yes">DNAH11</italic> had higher median FEV<sub>1</sub> z‐scores compared to the rest of their cohort [<xref rid="ppul71091-bib-0031" ref-type="bibr">31</xref>].</p><p>We also report an association between the presence of two LOF variants and NRD within the <italic toggle="yes">DNAH5</italic> group. It is well‐known that in addition to phenotypic differences between PCD genes there is also phenotypic diversity within individual PCD genes. Shoemark and colleagues noted that individuals in the <italic toggle="yes">DNAH5</italic> group were phenotypically diverse and had the widest spectrum of gene variants [<xref rid="ppul71091-bib-0011" ref-type="bibr">11</xref>]; differing ciliary function within the <italic toggle="yes">DNAH5</italic> group may contribute to the heterogeneity of disease manifestations. Whereas two variants resulting in complete absence of protein may cause a more severe phenotype, it seems plausible that a missense variant resulting in residual protein production may retain some ciliary function. This could partially explain the phenotypic diversity seen within individual PCD genes. Horani and colleagues recently identified a gene dosage effect in mice with variants in <italic toggle="yes">Dnaaf5</italic>, wherein those with homozygous missense variants had partially preserved ciliary function and improved survival compared to those with homozygous null <italic toggle="yes">Dnaaf5</italic> alleles or heterozygous missense/null alleles [<xref rid="ppul71091-bib-0013" ref-type="bibr">13</xref>].</p><p>No difference was observed between those with two LOF variants and those with possible residual function variants in either the <italic toggle="yes">DNAH11</italic> or <italic toggle="yes">CCDC39/CCDC40</italic> groups, which may be related to inadequate statistical power due to lower sample sizes in these two groups. However, when individuals from the entire cohort with known genetics were pooled there was no difference in likelihood of NRD between those with two LOF variants and those with one or more possible residual function variant. Given that the difference was only seen within the <italic toggle="yes">DNAH5</italic> group, it may indicate differences in cilia variant functionality between different PCD genes. Recently, different disease‐causing <italic toggle="yes">CCDC103</italic> variants were shown to have unique ultrastructural defects and ciliary beat patterns between variants [<xref rid="ppul71091-bib-0032" ref-type="bibr">32</xref>]. Future investigation of ciliary beat pattern differences by variant type will likely help us better understand the phenotypic diversity in PCD, particularly within individual genes.</p><p>Wee and colleagues reported an association between the length of neonatal hospital admission and lung function measured years later in PCD [<xref rid="ppul71091-bib-0014" ref-type="bibr">14</xref>]. Our analysis showed that those with IDA/MTD defects had a greater likelihood of a longer neonatal hospital admission, which is congruent with these findings, given that individuals with IDA/MTD defects are known to have more severe lung disease and lower spirometric indices [<xref rid="ppul71091-bib-0003" ref-type="bibr">3</xref>]. Interestingly, we also found an association between those with normal/near‐normal/other ultrastructure and a longer neonatal hospital admission. It should be noted that this analysis did not control for other factors that could affect hospital length of stay, including hospital complications (e.g., infection) or PCD genotype, which limits our interpretation. The normal/near‐normal/other ultrastructure group is heterogeneous and includes various genes, including those that cause central apparatus defects, radial spoke defects, and reduced generation of multiple motile cilia. It is possible that this finding of a longer neonatal hospital admission in the normal/near‐normal/other ultrastructure group may be an indicator of more severe lung disease, perhaps in a subset of genes. Indeed, a large study by Raidt and colleagues found that individuals with PCD‐causing variants in <italic toggle="yes">CCNO</italic> (categorized in our study as normal/near‐normal/other ultrastructure) had lower FEV<sub>1</sub>
+<italic toggle="yes">z</italic>‐scores than the rest of their cohort [<xref rid="ppul71091-bib-0031" ref-type="bibr">31</xref>]. Further studies of individuals with radial spoke and central apparatus defects are necessary to elucidate this finding.</p><p>The impact of ciliary function in genotype/phenotype relationships in PCD is complex. At present, there are various ways to measure specific characteristics of ciliary function, such as CBF, pattern, amplitude, and percent ciliary beating. However, analysis of individual ciliary traits in isolation may not accurately predict effects on mucociliary clearance and downstream complications. Novel methods are being developed to comprehensively characterize effects of individual genes and alleles on mucociliary clearance [<xref rid="ppul71091-bib-0020" ref-type="bibr">20</xref>]. Larger studies using these new modalities are necessary to further understand differences in clinical outcomes both between PCD genes as well as between variant types within the same PCD gene.</p><p>The strengths of our study are the large number of PCD participants and the standardized approach to collection of data. Additionally, a genetic diagnosis was available in most participants, allowing us to analyze associations between the gene, variant type, and risk of NRD (although some individuals had no genetic abnormality identified and were diagnosed solely by ciliary ultrastructure defect). A weakness is that the study remains underpowered for analysis for many of the genes, which is not surprising considering the growing number of PCD‐associated genes. There is also the potential for recall bias when reporting NRD, particularly among older participants, though we controlled for age at enrollment in our analyses. We also performed sub‐analyses in participants under 18 years of age to limit recall bias and showed similar results to our primary analysis. The prevalence of NRD in those less than 18 years of age was 71.7%, which was not significantly different from the prevalence of NRD in the entire cohort (67.0%) (<italic toggle="yes">p</italic> = 0.17).</p><p>The overall prevalence of NRD in our cohort is lower than has been reported in previous studies. Bias could have occurred if we excluded more participants due to prematurity than is expected to occur in the general population. However, the prevalence of prematurity in our cohort was similar to that reported by the Centers for Disease Control (CDC), thus unlikely to be a cause of bias in our study. The overall percentage of individuals excluded from the ODA group was greater than the other ultrastructure groups due to higher prevalence of heterotaxy, and thus could result in underestimating NRD for those with ODA defects. This may also introduce bias in our evaluation of two LOF variants on prevalence of NRD within the <italic toggle="yes">DNAH5</italic> group. Lastly, using an absolute definition for NRD requiring supplemental oxygen use for at least one day may be a limitation. Some individuals with PCD may have tachypnea or increased work of breathing but never require supplemental oxygen and would thus be characterized as having no NRD by our definition. This binomial classification is also a limitation in that it groups all of those with NRD together, regardless of whether they needed supplemental oxygen for one day or much longer.</p><p>Our large, multicenter cohort study found a lower likelihood of NRD in <italic toggle="yes">DNAH11</italic> compared to <italic toggle="yes">DNAH5</italic>, suggesting ciliary functional differences between these genes that manifest immediately after birth. We also found differences in likelihood of NRD between those with two LOF variants and those with possible residual function variants within the largest gene group, <italic toggle="yes">DNAH5</italic>, indicating that variant functionality may also modulate ciliary function in certain genes. Further understanding of phenotypic differences between PCD genes and variant functionality will help improve the timely and accurate diagnosis of this rare and often underrecognized disease.</p></sec><sec id="ppul71091-sec-0110"><title>Author Contributions</title><p>
+<bold>Andrew T. Barber:</bold> conceptualization, methodology, writing – original draft. <bold>Stephanie D. Davis:</bold> investigation, conceptualization, methodology, writing – review and editing, supervision. <bold>Thomas W. Ferkol:</bold> investigation, writing – review and editing, supervision. <bold>Adam J. Shapiro:</bold> investigation, writing – review and editing. <bold>Jeff Atkinson:</bold> investigation, writing – review and editing. <bold>Scott D. Sagel:</bold> investigation, writing – review and editing. <bold>Sharon D. Dell:</bold> investigation, writing – review and editing. <bold>Kenneth Olivier:</bold> investigation, writing – review and editing. <bold>Carlos Milla:</bold> investigation, writing – review and editing. <bold>Margaret Rosenfeld:</bold> investigation, writing – review and editing. <bold>Lang Li:</bold> methodology, writing – review and editing, formal analysis. <bold>Feng‐Chang Lin:</bold> methodology, formal analysis, writing – review and editing. <bold>Kelli M. Sullivan:</bold> investigation, writing – review and editing, project administration. <bold>Nicole A. Capps:</bold> investigation, writing – review and editing, project administration. <bold>Maimoona A. Zariwala:</bold> investigation, data curation, writing – review and editing. <bold>Michael R. Knowles:</bold> investigation, writing – review and editing. <bold>Margaret W. Leigh:</bold> conceptualization, investigation, methodology, writing – review and editing.</p></sec><sec sec-type="COI-statement" id="ppul71091-sec-0150"><title>Conflicts of Interest</title><p>Stephanie D. Davis has grant support from the NIH and ReCode Therapeutics as well as support from the Primary Ciliary Dyskinesia Foundation. She also serves as a member of the of the Primary Ciliary Dyskinesia Medical and Scientific Advisory Council. Thomas W. Ferkol has grant support from the NIH (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="HL096458">HL096458</ext-link>, TR003860, TR3860, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="AI146999">AI146999</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="HL125241">HL125241</ext-link>, U01HL172658, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="HG009650">HG009650</ext-link>) as well as support from ReCode Therapeutics and Parion Sciences and also serves as a consultant for TransBio and Arrowhead Pharmaceuticals. He serves on the Clinical Study Advisory Board for ReCode Therapeutics. Adam J. Shapiro has received support from the Chest Foundation, the Primary Ciliary Dyskinesia Foundation, and serves as a consultant for Parion Sciences and Ethris GMBH. He serves as the medical director of the Primary Ciliary Dyskinesia Foundation and also has participated on a board for ReCode Therapeutics. Kenneth Olivier has received research grants from ReCode Therapeutics and serves on the Medical and Scientific Advisory Council of the Primary Ciliary Dyskinesia Foundation. Margaret Rosenfeld receives grant support from the NIH (U54 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="HL096458">HL096458</ext-link>). Scott D. Sagel has grant support from the NIH (U54 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="HL096458">HL096458</ext-link>, UL1 TR002535, R21 TR004057) and serves as a consultant for Pharming Healthcare/Precision Medicine Group. Sharon D. Dell has grant support from the BCCHRI Establishment Award and the NIH (U54 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="HL096458">HL096458</ext-link>). She serves as a consultant for Sanofi and Regeneron Pharmaceuticals. She has received honoraria for speaking to AstraZeneca Canada, Sanofi Aventis Canada, and Sanofi Genzyme Corporation. She serves on the scientific advisory board of Sanofi Aventis Canada and as Deputy Editor of Annals ATS. She receives support for clinical trials from Boehringer Ingelheim Canada, Sanofi Aventis Canada, Vertex Pharmaceuticals, Merck Research Laboratories, and GlaxoSmithKline UK. Maimoona A. Zariwala receives grant support from the NIH (U54 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="HL096458">HL096458</ext-link>, R01 HL071798). She serves on the Primary Ciliary Dyskinesia Medical and Scientific Advisory Council. Margaret W. Leigh has received grant support from the Primary Ciliary Dyskinesia Foundation and serves on the board of directors for the Primary Ciliary Dyskinesia Foundation.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="ppul71091-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supplemental table 1.</bold> Neonatal respiratory distress by genotype and variant type.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-60-0-s002.docx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="ppul71091-suppl-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supplemental table 2.</bold> Likelihood of neonatal respiratory distress by ultrastructure group compared to ODA group in participants less than age 18 (adjusted for age, gender, race, and presence of two LOF variants).</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-60-0-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="ppul71091-sec-0120"><title>Acknowledgments</title><p>The authors thank all participants in this study and their family members, Michele Manion and the US PCD Foundation. We thank the investigators and coordinators of the Genetic Disorders of Mucociliary Clearance Consortium (GDMCC) that is part of the Rare Disease Clinical Research Network; Dr. J. Stonebraker and E. Schecterman for technical support; Dr. Hong Dang for Bioinformatic support; and the Yale Center for Mendelian Genomics (UM1 HG006504) for providing whole exome sequencing and bioinformatics support. Supported by the National Institute of Health (NIH) U54HL096458 funded by the Office of Rare Disease Research (National Center for Advancing Translational Science) and administered by NHLBI and the Carolina For The Kids Grant Program, US NIH/NHLBI grant R01HL071798 to MRK and MAZ, NIH/NCATS Colorado CTSA Grant Number UM1 TR004399. This study was performed at the University of North Carolina at Chapel Hill under IRB numbers 05‐2979 and 14‐1225.</p></ack><sec sec-type="data-availability" id="ppul71091-sec-0140"><title>Data Availability Statement</title><p>The authors have nothing to report.</p></sec><ref-list content-type="cited-references" id="ppul71091-bibl-0001"><title>References</title><ref id="ppul71091-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul71091-cit-0001">
+<string-name name-style="western">
+<given-names>P. G.</given-names>
+<surname>Noone</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sannuti</surname>
+</string-name>, et al., “<article-title>Primary Ciliary Dyskinesia: Diagnostic and Phenotypic Features</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>169</volume>, no. <issue>4</issue> (February <year>2004</year>): <fpage>459</fpage>–<lpage>467</lpage>.<pub-id pub-id-type="pmid">14656747</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.200303-365OC</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul71091-cit-0002">
+<string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. W.</given-names>
+<surname>Ferkol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, et al., “<article-title>Clinical Features and Associated Likelihood of Primary Ciliary Dyskinesia in Children and Adolescents</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>13</volume>, no. <issue>8</issue> (August <year>2016</year>): <fpage>1305</fpage>–<lpage>1313</lpage>.<pub-id pub-id-type="pmid">27070726</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.201511-748OC</pub-id><pub-id pub-id-type="pmcid">PMC5021075</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul71091-cit-0003">
+<string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. W.</given-names>
+<surname>Ferkol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rosenfeld</surname>
+</string-name>, et al., “<article-title>Clinical Features of Childhood Primary Ciliary Dyskinesia by Genotype and Ultrastructural Phenotype</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>191</volume>, no. <issue>3</issue> (February <year>2015</year>): <fpage>316</fpage>–<lpage>324</lpage>.<pub-id pub-id-type="pmid">25493340</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201409-1672OC</pub-id><pub-id pub-id-type="pmcid">PMC4351577</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul71091-cit-0004">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Mullowney</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Manson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Stephens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Shah</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dell</surname>
+</string-name>, “<article-title>Primary Ciliary Dyskinesia and Neonatal Respiratory Distress</article-title>,” <source>Pediatrics</source>
+<volume>134</volume>, no. <issue>6</issue> (December <year>2014</year>): <fpage>1160</fpage>–<lpage>1166</lpage>.<pub-id pub-id-type="pmid">25422025</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1542/peds.2014-0808</pub-id><pub-id pub-id-type="pmcid">PMC4243067</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0005"><label>5</label><mixed-citation publication-type="book" id="ppul71091-cit-0005">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ferkol</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Leigh</surname>
+</string-name>, “<part-title>Primary Ciliary Dyskinesia and Newborn Respiratory Distress</part-title>,” in <source>Seminars in Perinatology</source>. (<publisher-name>WB Saunders</publisher-name>, December <year>2006</year>), <fpage>335</fpage>–<lpage>340</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1053/j.semperi.2005.11.001</pub-id><pub-id pub-id-type="pmid">17142159</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul71091-cit-0006">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Chowdhury</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. L.</given-names>
+<surname>Giles</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Dell</surname>
+</string-name>, “<article-title>Full‐Term Neonatal Respiratory Distress and Chronic Lung Disease</article-title>,” <source>Pediatric Annals</source>
+<volume>48</volume>, no. <issue>4</issue> (April <year>2019</year>): <fpage>e175</fpage>–<lpage>e181</lpage>.<pub-id pub-id-type="pmid">30986319</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3928/19382359-20190328-01</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul71091-cit-0007">
+<string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Knowles</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Daniels</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Zariwala</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, “<article-title>Primary Ciliary Dyskinesia. Recent Advances in Diagnostics, Genetics, and Characterization of Clinical Disease</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>188</volume>, no. <issue>8</issue> (October <year>2013</year>): <fpage>913</fpage>–<lpage>922</lpage>.<pub-id pub-id-type="pmid">23796196</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201301-0059CI</pub-id><pub-id pub-id-type="pmcid">PMC3826280</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul71091-cit-0008">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Horani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Brody</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. W.</given-names>
+<surname>Ferkol</surname>
+</string-name>, “<article-title>Picking up Speed: Advances in the Genetics of Primary Ciliary Dyskinesia</article-title>,” <source>Pediatric Research</source>
+<volume>75</volume>, no. <issue>1</issue> (January <year>2014</year>): <fpage>158</fpage>–<lpage>164</lpage>.<pub-id pub-id-type="pmid">24192704</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/pr.2013.200</pub-id><pub-id pub-id-type="pmcid">PMC3946436</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul71091-cit-0009">
+<string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rosenfeld</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Lee</surname>
+</string-name>, et al., “<article-title>Primary Ciliary Dyskinesia: Longitudinal Study of Lung Disease by Ultrastructure Defect and Genotype</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>199</volume>, no. <issue>2</issue> (January <year>2019</year>): <fpage>190</fpage>–<lpage>198</lpage>.<pub-id pub-id-type="pmid">30067075</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201803-0548OC</pub-id><pub-id pub-id-type="pmcid">PMC6353004</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul71091-cit-0010">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pifferi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Mariani</surname>
+</string-name>, et al., “<article-title>Lung Function Longitudinal Study by Phenotype and Genotype in Primary Ciliary Dyskinesia</article-title>,” <source>Chest</source>
+<volume>158</volume>, no. <issue>1</issue> (July <year>2020</year>): <fpage>117</fpage>–<lpage>120</lpage>.<pub-id pub-id-type="pmid">32059959</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.chest.2020.02.001</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul71091-cit-0011">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Rubbo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Legendre</surname>
+</string-name>, et al., “<article-title>Topological Data Analysis Reveals Genotype–Phenotype Relationships in Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>58</volume>, no. <issue>2</issue> (August <year>2021</year>): <elocation-id>2002359</elocation-id>.<pub-id pub-id-type="pmid">33479112</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.02359-2020</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul71091-cit-0012">
+<string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Barber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, et al., “<article-title>Laterality Defects in Primary Ciliary Dyskinesia: Relationship to Ultrastructural Defect or Genotype</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>20</volume>, no. <issue>3</issue> (March <year>2023</year>): <fpage>397</fpage>–<lpage>405</lpage>.<pub-id pub-id-type="pmid">36342963</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.202206-487OC</pub-id><pub-id pub-id-type="pmcid">PMC9993158</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul71091-cit-0013">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Horani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. K.</given-names>
+<surname>Gupta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Xu</surname>
+</string-name>, et al., “<article-title>The Effect of Dnaaf5 Gene Dosage on Primary Ciliary Dyskinesia Phenotypes</article-title>,” <source>JCI Insight</source>
+<volume>8</volume>, no. <issue>11</issue> (June <year>2023</year>): <elocation-id>e168836</elocation-id>.<pub-id pub-id-type="pmid">37104040</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/jci.insight.168836</pub-id><pub-id pub-id-type="pmcid">PMC10393236</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul71091-cit-0014">
+<string-name name-style="western">
+<given-names>W. B.</given-names>
+<surname>Wee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, et al., “<article-title>Association of Neonatal Hospital Length of Stay With Lung Function in Primary Ciliary Dyskinesia</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>19</volume>, no. <issue>11</issue> (November <year>2022</year>): <fpage>1865</fpage>–<lpage>1870</lpage>.<pub-id pub-id-type="pmid">35657736</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.202202-116OC</pub-id><pub-id pub-id-type="pmcid">PMC9667809</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul71091-cit-0015">
+<string-name name-style="western">
+<given-names>J. T.</given-names>
+<surname>Olin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Burns</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Carson</surname>
+</string-name>, et al., “<article-title>Diagnostic Yield of Nasal Scrape Biopsies in Primary Ciliary Dyskinesia: A Multicenter Experience</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>46</volume>, no. <issue>5</issue> (May <year>2011</year>): <fpage>483</fpage>–<lpage>488</lpage>.<pub-id pub-id-type="pmid">21284095</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.21402</pub-id><pub-id pub-id-type="pmcid">PMC3875629</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul71091-cit-0016">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ferkol</surname>
+</string-name>, et al., “<article-title>Laterality Defects Other Than Situs Inversus Totalis in Primary Ciliary Dyskinesia</article-title>,” <source>Chest</source>
+<volume>146</volume>, no. <issue>5</issue> (November <year>2014</year>): <fpage>1176</fpage>–<lpage>1186</lpage>.<pub-id pub-id-type="pmid">24577564</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1378/chest.13-1704</pub-id><pub-id pub-id-type="pmcid">PMC4219335</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul71091-cit-0017">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Brochhausen</surname>
+</string-name>, et al., “<article-title>International Consensus Guideline for Reporting Transmission Electron Microscopy Results in the Diagnosis of Primary Ciliary Dyskinesia (BEAT PCD TEM Criteria)</article-title>,” <source>European Respiratory Journal</source>
+<volume>55</volume>, no. <issue>4</issue> (April <year>2020</year>): <elocation-id>1900725</elocation-id>.<pub-id pub-id-type="pmid">32060067</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00725-2019</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul71091-cit-0018">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Richards</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Aziz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bale</surname>
+</string-name>, et al., “<article-title>Standards and Guidelines for the Interpretation of Sequence Variants: A Joint Consensus Recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology</article-title>,” <source>Genetics in Medicine</source>
+<volume>17</volume>, no. <issue>5</issue> (May <year>2015</year>): <fpage>405</fpage>–<lpage>424</lpage>.<pub-id pub-id-type="pmid">25741868</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/gim.2015.30</pub-id><pub-id pub-id-type="pmcid">PMC4544753</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul71091-cit-0019">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Raidt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wallmeier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hjeij</surname>
+</string-name>, et al., “<article-title>Ciliary Beat Pattern and Frequency in Genetic Variants of Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>44</volume>, no. <issue>6</issue> (December <year>2014</year>): <fpage>1579</fpage>–<lpage>1588</lpage>.<pub-id pub-id-type="pmid">25186273</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00052014</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul71091-cit-0020">
+<string-name name-style="western">
+<given-names>G. M.</given-names>
+<surname>Solomon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Francis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. K.</given-names>
+<surname>Chu</surname>
+</string-name>, et al., “<article-title>Assessment of Ciliary Phenotype in Primary Ciliary Dyskinesia by Micro‐Optical Coherence Tomography</article-title>,” <source>JCI Insight</source>
+<volume>2</volume>, no. <issue>5</issue> (March <year>2017</year>): <elocation-id>e91702</elocation-id>.<pub-id pub-id-type="pmid">28289722</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/jci.insight.91702</pub-id><pub-id pub-id-type="pmcid">PMC5333960</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul71091-cit-0021">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Chilvers</surname>
+</string-name>, “<article-title>Ciliary Beat Pattern Is Associated With Specific Ultrastructural Defects in Primary Ciliary Dyskinesia</article-title>,” <source>Journal of Allergy and Clinical Immunology</source>
+<volume>112</volume>, no. <issue>3</issue> (September <year>2003</year>): <fpage>518</fpage>–<lpage>524</lpage>.<pub-id pub-id-type="pmid">13679810</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0091-6749(03)01799-8</pub-id><pub-id pub-id-type="pmcid">PMC7126607</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul71091-cit-0022">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Blanchon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Legendre</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bottier</surname>
+</string-name>, et al., “<article-title>Deep Phenotyping, Including Quantitative Ciliary Beating Parameters, and Extensive Genotyping in Primary Ciliary Dyskinesia</article-title>,” <source>Journal of Medical Genetics</source>
+<volume>57</volume>, no. <issue>4</issue> (April <year>2020</year>): <fpage>237</fpage>–<lpage>244</lpage>.<pub-id pub-id-type="pmid">31772028</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jmedgenet-2019-106424</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul71091-cit-0023">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Fliegauf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Olbrich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Horvath</surname>
+</string-name>, et al., “<article-title>Mislocalization of DNAH5 and DNAH9 in Respiratory Cells from Patients With Primary Ciliary Dyskinesia</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>171</volume>, no. <issue>12</issue> (June <year>2005</year>): <fpage>1343</fpage>–<lpage>1349</lpage>.<pub-id pub-id-type="pmid">15750039</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.200411-1583OC</pub-id><pub-id pub-id-type="pmcid">PMC2718478</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul71091-cit-0024">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Hornef</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Olbrich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Horvath</surname>
+</string-name>, et al., “<article-title>DNAH5 Mutations Are a Common Cause of Primary Ciliary Dyskinesia With Outer Dynein Arm Defects</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>174</volume>, no. <issue>2</issue> (July <year>2006</year>): <fpage>120</fpage>–<lpage>126</lpage>.<pub-id pub-id-type="pmid">16627867</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.200601-084OC</pub-id><pub-id pub-id-type="pmcid">PMC2662904</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul71091-cit-0025">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Chioccioli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Feriani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Nguyen</surname>
+</string-name>, et al., “<article-title>Quantitative High‐Speed Video Profiling Discriminates between DNAH11 and HYDIN Variants of Primary Ciliary Dyskinesia</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>199</volume>, no. <issue>11</issue> (June <year>2019</year>): <fpage>1436</fpage>–<lpage>1438</lpage>.<pub-id pub-id-type="pmid">31116566</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201812-2256LE</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="ppul71091-cit-0026">
+<string-name name-style="western">
+<given-names>G. C.</given-names>
+<surname>Schwabe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hoffmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. T.</given-names>
+<surname>Loges</surname>
+</string-name>, et al., “<article-title>Primary Ciliary Dyskinesia Associated With Normal Axoneme Ultrastructure Is Caused by DNAH11 Mutations</article-title>,” <source>Human Mutation</source>
+<volume>29</volume>, no. <issue>2</issue> (February <year>2008</year>): <fpage>289</fpage>–<lpage>298</lpage>.<pub-id pub-id-type="pmid">18022865</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/humu.20656</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="ppul71091-cit-0027">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pifferi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Michelucci</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Conidi</surname>
+</string-name>, et al., “<article-title>New DNAH11 Mutations in Primary Ciliary Dyskinesia With Normal Axonemal Ultrastructure</article-title>,” <source>European Respiratory Journal</source>
+<volume>35</volume>, no. <issue>6</issue> (June <year>2010</year>): <fpage>1413</fpage>–<lpage>1416</lpage>.<pub-id pub-id-type="pmid">20513915</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00186209</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="ppul71091-cit-0028">
+<string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Knowles</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Carson</surname>
+</string-name>, et al., “<article-title>Mutations of DNAH11 in Patients With Primary Ciliary Dyskinesia With Normal Ciliary Ultrastructure</article-title>,” <source>Thorax</source>
+<volume>67</volume>, no. <issue>5</issue> (May <year>2012</year>): <fpage>433</fpage>–<lpage>441</lpage>.<pub-id pub-id-type="pmid">22184204</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2011-200301</pub-id><pub-id pub-id-type="pmcid">PMC3739700</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="ppul71091-cit-0029">
+<string-name name-style="western">
+<given-names>G. W.</given-names>
+<surname>Dougherty</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. T.</given-names>
+<surname>Loges</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Klinkenbusch</surname>
+</string-name>, et al., “<article-title>DNAH11 Localization in the Proximal Region of Respiratory Cilia Defines Distinct Outer Dynein Arm Complexes</article-title>,” <source>American Journal of Respiratory Cell and Molecular Biology</source>
+<volume>55</volume>, no. <issue>2</issue> (August <year>2016</year>): <fpage>213</fpage>–<lpage>224</lpage>.<pub-id pub-id-type="pmid">26909801</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1165/rcmb.2015-0353OC</pub-id><pub-id pub-id-type="pmcid">PMC4979367</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="ppul71091-cit-0030">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Burgoyne</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Kwan</surname>
+</string-name>, et al., “<article-title>Primary Ciliary Dyskinesia with Normal Ultrastructure: Three‐Dimensional Tomography Detects Absence of DNAH11</article-title>,” <source>European Respiratory Journal</source>
+<volume>51</volume>, no. <issue>2</issue> (February <year>2018</year>): <elocation-id>1701809</elocation-id>.<pub-id pub-id-type="pmid">29467202</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01809-2017</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="ppul71091-cit-0031">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Raidt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Riepenhausen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Pennekamp</surname>
+</string-name>, et al., “<article-title>Analyses of 1,236 Genotyped Primary Ciliary Dyskinesia Individuals Identify Regional Clusters of Distinct DNA Variants and Significant Genotype‐Phenotype Correlations</article-title>,” <source>European Respiratory Journal</source>
+<volume>64</volume> (<year>2024</year>): <elocation-id>2301769</elocation-id>.<pub-id pub-id-type="pmid">38871375</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01769-2023</pub-id><pub-id pub-id-type="pmcid">PMC11306806</pub-id></mixed-citation></ref><ref id="ppul71091-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="ppul71091-cit-0032">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Moya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Hirst</surname>
+</string-name>, et al., “<article-title>High Prevalence of CCDC103 P. His154Pro Mutation Causing Primary Ciliary Dyskinesia Disrupts Protein Oligomerisation and Is Associated With Normal Diagnostic Investigations</article-title>,” <source>Thorax</source>
+<volume>73</volume>, no. <issue>2</issue> (February <year>2018</year>): <fpage>157</fpage>–<lpage>166</lpage>.<pub-id pub-id-type="pmid">28790179</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2017-209999</pub-id><pub-id pub-id-type="pmcid">PMC5771957</pub-id></mixed-citation></ref></ref-list></back></article>

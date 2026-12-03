@@ -1,0 +1,675 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul71419" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12679337</article-id><article-id pub-id-type="pmcid-ver">PMC12679337.1</article-id><article-id pub-id-type="pmcaid">12679337</article-id><article-id pub-id-type="pmcaiid">12679337</article-id><article-id pub-id-type="pmid">41347296</article-id><article-id pub-id-type="doi">10.1002/ppul.71419</article-id><article-id pub-id-type="publisher-id">PPUL71419</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Taste and Smell Disorders in Children and Young Adults With Cystic Fibrosis and Primary Ciliary Dyskinesia—A Prospective Comparative Study</article-title></title-group><contrib-group><contrib id="ppul71419-cr-0001" contrib-type="author"><name name-style="western"><surname>Beermann</surname><given-names initials="LC">Lea Christiane</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-7107-0856</contrib-id><xref rid="ppul71419-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71419-cr-0002" contrib-type="author"><name name-style="western"><surname>Demski</surname><given-names initials="LS">Lisa Sophie</given-names></name><xref rid="ppul71419-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71419-cr-0003" contrib-type="author"><name name-style="western"><surname>Eitner</surname><given-names initials="L">Lynn</given-names></name><xref rid="ppul71419-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71419-cr-0004" contrib-type="author"><name name-style="western"><surname>Dillenhöfer</surname><given-names initials="S">Stefanie</given-names></name><xref rid="ppul71419-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71419-cr-0005" contrib-type="author"><name name-style="western"><surname>Schlegtendal</surname><given-names initials="A">Anne</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6737-3624</contrib-id><xref rid="ppul71419-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71419-cr-0006" contrib-type="author"><name name-style="western"><surname>Mallon</surname><given-names initials="C">Claire</given-names></name><xref rid="ppul71419-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71419-cr-0007" contrib-type="author"><name name-style="western"><surname>Brinkmann</surname><given-names initials="F">Folke</given-names></name><xref rid="ppul71419-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="ppul71419-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul71419-cr-0008" contrib-type="author"><name name-style="western"><surname>Maier</surname><given-names initials="C">Christoph</given-names></name><xref rid="ppul71419-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71419-cr-0009" contrib-type="author"><name name-style="western"><surname>Lücke</surname><given-names initials="T">Thomas</given-names></name><xref rid="ppul71419-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71419-cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Hoffmann</surname><given-names initials="AT">Anna Teresa</given-names></name><xref rid="ppul71419-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul71419-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><address><email>anna.hoffmann-n28@ruhr-uni-bochum.de</email></address></contrib></contrib-group><aff id="ppul71419-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">University Children's Hospital</named-content>
+<institution>Ruhr University Bochum</institution>
+<city>Bochum</city>
+<country country="DE">Germany</country>
+</aff><aff id="ppul71419-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Division of Paediatric Pneumology &amp; Allergology</named-content>
+<institution>University Medical Center Schleswig‐Holstein</institution>
+<city>Luebeck</city>
+<named-content content-type="country-part">Schleswig‐Holstein</named-content>
+<country country="DE">Germany</country>
+</aff><aff id="ppul71419-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Member of the German Center for Lung Research (DZL)</named-content>
+<institution>Airway Research Center North</institution>
+<city>ARCN</city>
+<country country="DE">Germany</country>
+</aff><aff id="ppul71419-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Division of Rare Diseases and Center for Rare Diseases Ruhr, Member of the European Reference Network on Rare Endocrine Conditions</named-content>
+<institution>University Children´s Hospital, Ruhr‐University Bochum</institution>
+<city>Bochum</city>
+<country country="DE">Germany</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Anna Teresa Hoffmann (<email>anna.hoffmann-n28@ruhr-uni-bochum.de</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>05</day><month>12</month><year>2025</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2025</year></pub-date><volume>60</volume><issue seq="20">12</issue><issue-id pub-id-type="pmc-issue-id">501907</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v60.12</issue-id><elocation-id>e71419</elocation-id><history><date date-type="rev-recd"><day>18</day><month>11</month><year>2025</year></date><date date-type="received"><day>04</day><month>8</month><year>2025</year></date><date date-type="accepted"><day>22</day><month>11</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>05</day><month>12</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>06</day><month>12</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-12-06 00:25:12.373"><day>06</day><month>12</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-60-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-60-0.pdf"/><abstract><title>ABSTRACT</title><sec id="ppul71419-sec-0010"><title>Background</title><p>In cystic fibrosis (CF), the defect of the CF transmembrane conductance regulator (CFTR) can also affect sensory nerve cell function, as recently demonstrated in animal models. The aim of this prospective cohort study was to investigate whether taste and smell disorders in CF correlate with persistent CFTR dysfunction detectable by iontophoresis or rather with inflammation or lung function. Participants with primary ciliary dyskinesia (PCD) and controls without pulmonary disease served as comparators.</p></sec><sec id="ppul71419-sec-0020"><title>Methods</title><p>In 65 participants (age median 19 years IQR [12−26]; CF <italic toggle="yes">n</italic> = 23, PCD <italic toggle="yes">n</italic> = 22, controls <italic toggle="yes">n</italic> = 20) at the University Children´s Hospital Bochum, we measured taste (salty, sweet, sour, bitter) at four concentrations (“Taste‐Strips,” score 0−16, hypogeusia age‐adjusted &lt; 8/&lt; 9/&lt; 9.9/&lt; 10 points) and smell (“U‐Sniff”‐test, score 0−12, reduced odor identification performance &lt; 8 points), pilocarpine iontophoresis, spirometry, inflammatory markers (e.g., CRP) and subjective chemosensory impairment. Statistics: Chi²/Fisher's‐exact, Mann−Whitney‐<italic toggle="yes">U</italic>, Kruskal−Wallis, linear regression; <italic toggle="yes">p</italic> &lt; 0.05.</p></sec><sec id="ppul71419-sec-0030"><title>Results</title><p>Hypogeusia occurred only in CF (17.4%). Particularly misidentification of the taste “salty” occurred significantly more frequently in CF (34.8% vs. PCD 19.3% and controls 17.5%), especially in the CF subgroup with elevated sweat chloride ≥ 60 mmol/l. Reduced odor identification performance was significantly more common in PCD (30% vs. CF 4%). Chemosensory disorders were not related to current lung function or inflammation.</p></sec><sec id="ppul71419-sec-0040"><title>Conclusion</title><p>Taste disorders in CF are mostly attributed to difficulties tasting salty and are associated with elevated sweat chloride, probably caused by increased salivary salt following CFTR dysfunction in salivary glands rather than in the nerve cells. Smell disorders, however, remain a significant issue, particularly in PCD.</p></sec></abstract><kwd-group><kwd id="ppul71419-kwd-0001">cystic fibrosis transmembrane conductance regulator</kwd><kwd id="ppul71419-kwd-0002">hypogeusia</kwd><kwd id="ppul71419-kwd-0003">hyposmia</kwd><kwd id="ppul71419-kwd-0004">smell disorders</kwd><kwd id="ppul71419-kwd-0005">taste disorders</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Part of the study was funded internally by the Ruhr University Bochum (material resources; No. F1080‐23).</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="3"/><table-count count="3"/><page-count count="10"/><word-count count="6364"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.6.6 mode:remove_FC converted:05.12.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ppul71419-cit-0041">
+<string-name name-style="western">
+<given-names>L. C.</given-names>
+<surname>Beermann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. S.</given-names>
+<surname>Demski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Eitner</surname>
+</string-name>, et al., “<article-title>Taste and Smell Disorders in Children and Young Adults With Cystic Fibrosis and Primary Ciliary Dyskinesia—A Prospective Comparative Study</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>60</volume> (<year>2025</year>): <fpage>1</fpage>‐<lpage>10</lpage>. <pub-id pub-id-type="doi">10.1002/ppul.71419</pub-id>.<pub-id pub-id-type="pmcid">PMC12679337</pub-id><pub-id pub-id-type="pmid">41347296</pub-id></mixed-citation>
+</p><fn-group><fn id="ppul71419-note-0001"><p>Parts of this study have been presented as a poster at the 45. Annual conference of the German Society for Pediatric Pneumology (14.‐16.03.2024) Beermann L.C., Demski L.S., Eitner L., Dillenhöfer S., Schlegtendal A., Mallon C., Brinkmann F., Maier C., Lücke T., Hoffmann A.T. Geruchs‐ und Geschmacksstörungen bei Cystischer Fibrose und Primärer Ciliärer Dyskinesie. DOI 10.1055/s‐0044‐1779390.</p></fn></fn-group></notes></front><body><def-list list-content="abbreviations"><title>Abbreviations</title><def-item><term>CF</term><def><p>cystic fibrosis</p></def></def-item><def-item><term>CFTR</term><def><p>cystic fibrosis transmembrane conductance regulator</p></def></def-item><def-item><term>CRP</term><def><p>C‐reactive protein</p></def></def-item><def-item><term>ENT</term><def><p>ear‐nose‐throat</p></def></def-item><def-item><term>FEV<sub>1</sub>
+</term><def><p>forced expiratory volume in the first second</p></def></def-item><def-item><term>IL</term><def><p>interleukin</p></def></def-item><def-item><term>IQR</term><def><p>interquartile range</p></def></def-item><def-item><term>PCD</term><def><p>primary ciliary dyskinesia</p></def></def-item><def-item><term>pwCF</term><def><p>people with cystic fibrosis</p></def></def-item><def-item><term>pwPCD</term><def><p>people with primary ciliary dyskinesia</p></def></def-item><def-item><term>TDI</term><def><p>threshold, discrimination and identification</p></def></def-item><def-item><term>TNF</term><def><p>tumor necrosis factor</p></def></def-item></def-list><sec id="ppul71419-sec-0050"><label>1</label><title>Introduction</title><p>Cystic fibrosis (CF) is a rare autosomal‐recessive disorder caused by CFTR (CF transmembrane conductance regulator) chloride channel gene mutation with disrupted chloride secretion [<xref rid="ppul71419-bib-0001" ref-type="bibr">1</xref>]. This leads to thickened mucus, impaired mucociliary clearance, and chronic rhinosinusitis with nasal polyposis [<xref rid="ppul71419-bib-0001" ref-type="bibr">1</xref>]. Data from animal models demonstrate that CFTR channel dysfunction also impairs neuronal cell function, leading to reduced axon density and decreased nerve conduction velocity [<xref rid="ppul71419-bib-0002" ref-type="bibr">2</xref>]. Recently, CFTR has been detected in human brains and cranial nerves [<xref rid="ppul71419-bib-0003" ref-type="bibr">3</xref>]. Whether CFTR dysfunction correlates with chemosensory disorders in people with CF (pwCF) is unknown. Smell dysfunction has been reported in 40%−80% of adults [<xref rid="ppul71419-bib-0004" ref-type="bibr">4</xref>, <xref rid="ppul71419-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71419-bib-0006" ref-type="bibr">6</xref>, <xref rid="ppul71419-bib-0007" ref-type="bibr">7</xref>], and olfactory threshold and discrimination were impaired in children with CF [<xref rid="ppul71419-bib-0008" ref-type="bibr">8</xref>]. Research on gustatory function in chronic pulmonary diseases remains limited. Older studies in pwCF often focused exclusively on salt taste [<xref rid="ppul71419-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71419-bib-0010" ref-type="bibr">10</xref>] and showed contradictory results. There is only one previous study in adult pwCF performing standardized testing (“Taste Strips”) including all four taste qualities [<xref rid="ppul71419-bib-0005" ref-type="bibr">5</xref>]. However, detecting chemosensory dysfunction is crucial, as it can impact safety [<xref rid="ppul71419-bib-0011" ref-type="bibr">11</xref>], mental health, and food intake [<xref rid="ppul71419-bib-0011" ref-type="bibr">11</xref>]. Particularly in CF, it may compromise nutrition and aggravate weight loss due to malabsorption [<xref rid="ppul71419-bib-0004" ref-type="bibr">4</xref>].</p><p>Similar to pwCF, olfactory dysfunction was observed in up to 70% of people with PCD (pwPCD) [<xref rid="ppul71419-bib-0012" ref-type="bibr">12</xref>, <xref rid="ppul71419-bib-0013" ref-type="bibr">13</xref>, <xref rid="ppul71419-bib-0014" ref-type="bibr">14</xref>]. PCD is an autosomal‐recessive or x‐linked motile ciliopathy with impaired mucociliary clearance, also resulting in frequent upper airway infections and chronic sinonasal inflammation [<xref rid="ppul71419-bib-0012" ref-type="bibr">12</xref>, <xref rid="ppul71419-bib-0015" ref-type="bibr">15</xref>]. In pwPCD, gustatory function has only been assessed once using electrogustometry [<xref rid="ppul71419-bib-0016" ref-type="bibr">16</xref>], not showing taste disorders.</p><p>Notable is the discrepancy between subjective impairment and test‐based olfactory disorders in both CF [<xref rid="ppul71419-bib-0004" ref-type="bibr">4</xref>] and PCD [<xref rid="ppul71419-bib-0016" ref-type="bibr">16</xref>]. Previous authors hypothesized a lack of awareness due to the early onset of upper airway involvement in childhood [<xref rid="ppul71419-bib-0004" ref-type="bibr">4</xref>].</p><p>The pathophysiological mechanisms of chemosensory disorders in chronic pulmonary diseases may be manifold. Besides CFTR dysfunction in CF, chronic inflammation is a possible cause for smell [<xref rid="ppul71419-bib-0017" ref-type="bibr">17</xref>, <xref rid="ppul71419-bib-0018" ref-type="bibr">18</xref>] and taste dysfunction [<xref rid="ppul71419-bib-0019" ref-type="bibr">19</xref>] in CF and PCD. Furthermore, pulmonary function as a marker of disease severity has been analyzed for its correlation with chemosensory disorders in CF [<xref rid="ppul71419-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71419-bib-0020" ref-type="bibr">20</xref>], but, to our knowledge, not in PCD.</p><p>The aim of this study was to quantify the frequency of taste and smell disorders in pwCF and pwPCD in comparison with each other and age‐matched controls without pulmonary disease, and to identify possible associations with CFTR dysfunction, decreased pulmonary function, or chronic inflammation.</p></sec><sec sec-type="materials-and-methods" id="ppul71419-sec-0060"><label>2</label><title>Materials and Methods</title><sec id="ppul71419-sec-0070"><label>2.1</label><title>Study Design and Participants</title><p>We conducted this monocentric prospective study as part of a larger project on pain and neural complications in CF and PCD at the University Children's Hospital Bochum, Germany. Additionally, the study was promoted by the PCD patient organization “Kartagener Syndrom und Primäre Ciliäre Dyskinesie e.V.”. The overall study was performed in accordance with the Declaration of Helsinki, approved by the ethical committee of the Ruhr University Bochum in March 2022 (Reg. No.: 22‐7467) and registered in the German Clinical Trials Register (DRKS‐Nr.00030406). We obtained written informed consent (in children verbal consent).</p><p>From November 2022 to April 2024, we recruited 65 participants: 23 with CF, 22 with PCD, and 20 age‐matched controls without known lung disease (Supporting Information S1: <xref rid="ppul71419-suppl-0001" ref-type="supplementary-material">1</xref>). Inclusion criteria for CF were a confirmed diagnosis according to the CF Foundation Consensus Guidelines [<xref rid="ppul71419-bib-0021" ref-type="bibr">21</xref>], for PCD a confirmed diagnosis or at least “highly likely” according to the European Respiratory Society guidelines criteria [<xref rid="ppul71419-bib-0015" ref-type="bibr">15</xref>] and for all an age over 7 years. Missing consent, language barrier, acute infection with fever, acute pulmonary exacerbation [<xref rid="ppul71419-bib-0022" ref-type="bibr">22</xref>] ≤4 weeks, acute SARS‐CoV‐2 infection ≤ 3 months, and Long‐COVID syndrome were exclusion criteria.</p><p>The tests were performed by two examiners in randomized order to reduce a bias of inter‐observer variability. According to study protocol, all examinations had to be completed within ≤4 weeks. Except for one child, for whom we had to perform the taste test on another day due to inattention, all participants completed all tests on 1 day.</p></sec><sec id="ppul71419-sec-0080"><label>2.2</label><title>Gustatory and Olfactory Testing</title><p>For taste assessment, we used “Taste Strips” (Burghardt Messtechnik GmbH, Holm, Germany) according to the standardized testing protocol [<xref rid="ppul71419-bib-0023" ref-type="bibr">23</xref>] validated from age five [<xref rid="ppul71419-bib-0023" ref-type="bibr">23</xref>, <xref rid="ppul71419-bib-0024" ref-type="bibr">24</xref>]. The test consists of 18 filter paper strips, two tasteless and 16 impregnated with the qualities sweet, sour, salty and bitter in four concentrations [<xref rid="ppul71419-bib-0023" ref-type="bibr">23</xref>]. After an hour of fasting, participants had to taste the strips and identify the taste from a set of four pictures. One point was given for each flavored strip identified correctly (max. 16 points) and quantity and quality of parageusia (wrong identification) were recorded. The cut‐off &lt; 9 points in participants older than 15 years (in those ≤ 15 years age‐adjusted: &lt; 8 points for boys 8−9 years/&lt; 10 points for girls 8−9 years/&lt; 10 points for boys 10−15 years/&lt; 9.9 points for girls 10−15 years [<xref rid="ppul71419-bib-0024" ref-type="bibr">24</xref>]) indicated hypogeusia according to the 10th percentile in healthy participants [<xref rid="ppul71419-bib-0023" ref-type="bibr">23</xref>, <xref rid="ppul71419-bib-0024" ref-type="bibr">24</xref>]. Moderate hypogeusia was defined 9−12 points (age‐adjusted: 8−12/9.9−12/10−12 points), reflecting a decline of more than one standard deviation from the mean taste score in our control group (13.65 ± 1.66) following a new proposed classification (Mallon et al. I can taste it, but it's disgusting. Submitted 04/25, currently in revision). Furthermore, we defined the inability to identify salt in the lowest or second‐lowest concentration as salt taste disorder.</p><p>For olfactory testing, we used the “U‐Sniff”‐test (Burghardt Messtechnik GmbH, Holm, Germany), validated from age 6‐17 [<xref rid="ppul71419-bib-0025" ref-type="bibr">25</xref>, <xref rid="ppul71419-bib-0026" ref-type="bibr">26</xref>]. Participants had to smell 12 felt‐tip pens (“Sniffin' Sticks”) with well‐known odors (e.g., banana, fish, rose) according to the standardized protocol [<xref rid="ppul71419-bib-0025" ref-type="bibr">25</xref>] and choose from four pictures (one target, three distractors). Participants received one point for each smell identified correctly (max. 12 points). As the test only measures odor identification, and a concurrent assessment of odor threshold and discrimination is recommended [<xref rid="ppul71419-bib-0027" ref-type="bibr">27</xref>] for participants over 17 years old to diagnose “hyposmia,” we have decided to use the term “reduced odor identification performance” to accurately reflect the findings of olfactory testing of this study group. The cut‐off value for reduced odor identification performance was &lt;8 points [<xref rid="ppul71419-bib-0025" ref-type="bibr">25</xref>, <xref rid="ppul71419-bib-0028" ref-type="bibr">28</xref>] and for moderate reduced odor identification performance 8−10 points in alignment with the classification of moderate hyposmia proposed by Lukasik et al. [<xref rid="ppul71419-bib-0029" ref-type="bibr">29</xref>].</p><p>Subjective impairment was evaluated by interview, assessing occurrence and impact on daily life.</p></sec><sec id="ppul71419-sec-0090"><label>2.3</label><title>Other Data</title><p>Participants were asked about their medication, current symptoms, prior medical history (respiratory tract infections, allergies, otorhinolaryngological surgeries, exacerbations within the last 6 months), and comorbidities. The data were completed by the responsible physician at our department. Clinical examination included lung auscultation and anterior rhinoscopy with a nasal speculum to recognize large polyps Meltzer Grade 4 [<xref rid="ppul71419-bib-0030" ref-type="bibr">30</xref>].</p><p>Sweat chloride concentration was measured with quantitative pilocarpine iontophoresis [<xref rid="ppul71419-bib-0031" ref-type="bibr">31</xref>] using the Macroduct Advanced System and ChloroChek Chloridometer (ELITechGroup Inc., Logan, Utah, United States). A concentration of ≥ 60mmol/L was considered elevated and indicative of relevant CFTR dysfunction, consistent with the diagnostic cut‐off for CF [<xref rid="ppul71419-bib-0031" ref-type="bibr">31</xref>].</p><p>Spirometric measurement was carried out by experienced personnel of our clinic. We used FEV<sub>1</sub> (forced expiratory volume in the first second) with a cut‐off of 80%—equivalent to a <italic toggle="yes">z</italic> value below −1.96—to define reduced pulmonary function.</p><p>To assess systemic inflammation, we quantified serum inflammatory markers. C‐reactive protein (CRP), interleukin‐1β (IL‐1β), interleukin‐6 (IL‐6), and tumor necrosis factor α (TNF‐α) were measured in collaboration with laboratory at University Hospital Charité, Berlin, using LEGENDplex Human Essential Immune Response Panel by BioLegend. We used the established normative values applied by our laboratory (CRP &lt; 5 mg/L; IL‐1β &lt; 16 pg/mL; IL‐6 &lt; 7 pg/mL; TNF‐α &lt; 12.2 pg/mL [<xref rid="ppul71419-bib-0032" ref-type="bibr">32</xref>]).</p></sec><sec id="ppul71419-sec-0100"><label>2.4</label><title>Statistical Analysis</title><p>Based on olfactory data in CF [<xref rid="ppul71419-bib-0004" ref-type="bibr">4</xref>, <xref rid="ppul71419-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71419-bib-0008" ref-type="bibr">8</xref>], sample size calculation using G*Power (power 95%, <italic toggle="yes">α</italic> error level 0.05) indicated a minimum of 14 participants per group. The calculated sample sizes for the overall project were larger, and all participants underwent the full set of measurements. We performed statistical analysis with SPSS 29.0.2.0 (IBM Corporation) using Shapiro−Wilk test, Chi‐square test, Fisher's‐exact, Kruskal−Wallis, <italic toggle="yes">t</italic>‐test, Mann−Whitney‐<italic toggle="yes">U</italic> test and univariate linear regression analysis. Differences were considered statistically significant at <italic toggle="yes">p</italic> ≤ 0.05.</p></sec></sec><sec sec-type="results" id="ppul71419-sec-0110"><label>3</label><title>Results</title><sec id="ppul71419-sec-0120"><label>3.1</label><title>Baseline Characteristics</title><p>There were no relevant group differences regarding gender, age, history of allergy (Table <xref rid="ppul71419-tbl-0001" ref-type="table">1</xref>), and further clinical characteristics (Table <xref rid="ppul71419-tbl-0002" ref-type="table">2</xref>). FEV<sub>1</sub> was on average 10% lower in participants with PCD than in CF (Table <xref rid="ppul71419-tbl-0002" ref-type="table">2</xref>), but the difference was not significant. Only the frequency of previous Ear Nose and Throat surgery (ENT surgery; mainly polypectomy/adenoidectomy) was with three quarters in PCD significantly higher than in CF and controls (Table <xref rid="ppul71419-tbl-0001" ref-type="table">1</xref>). Extensive nasal polyposis (Meltzer grade 4) was found in three participants by nasal inspection (PCD <italic toggle="yes">n</italic> = 2, CF <italic toggle="yes">n</italic> = 1). No participant had an acute exacerbation (exclusion criterion), yet about 30% of CF and 60% of PCD presented with pathological lung auscultation. None of the participants took any medication known to affect smell or taste (e.g., Linezolid). 83% of CF had at least one copy of F508del, the most common CFTR mutation in CF [<xref rid="ppul71419-bib-0001" ref-type="bibr">1</xref>]. In PCD, the most common mutation was DNAH5 with 27% (details on genetics in Supporting Information S1: <xref rid="ppul71419-suppl-0001" ref-type="supplementary-material">2</xref>).</p><table-wrap position="float" id="ppul71419-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Demographic and clinical data of participants with cystic fibrosis, primary ciliary dyskinesia and controls.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th rowspan="2" align="left" valign="bottom" colspan="1"/><th valign="middle" rowspan="2" align="center" colspan="1">Cystic fibrosis</th><th valign="middle" rowspan="2" align="center" colspan="1">Primary ciliary dyskinesia</th><th valign="middle" rowspan="2" align="center" colspan="1">Controls</th><th align="center" colspan="4" valign="bottom" rowspan="1">
+<italic toggle="yes">p</italic> value</th></tr><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">Primary ciliary dyskinesia versus cystic fibrosis</th><th align="center" valign="bottom" rowspan="1" colspan="1">Cystic fibrosis versus controls</th><th align="center" valign="bottom" rowspan="1" colspan="1">Primary ciliary dyskinesia versus controls</th><th align="center" valign="bottom" rowspan="1" colspan="1">All three groups</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">23</td><td align="center" valign="top" rowspan="1" colspan="1">22</td><td align="center" valign="top" rowspan="1" colspan="1">20</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Females</td><td align="center" valign="top" rowspan="1" colspan="1">11 (47.8%)</td><td align="center" valign="top" rowspan="1" colspan="1">15 (68.2%)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (65%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.231</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.359</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 1.000</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age in years (median, IQR)</td><td align="center" valign="top" rowspan="1" colspan="1">18 (10.5…24)</td><td align="center" valign="top" rowspan="1" colspan="1">18 (12.3…29.8)</td><td align="center" valign="top" rowspan="1" colspan="1">22,5 (13…25.5)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.665</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age groups</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.867</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">8−12 years</td><td align="center" valign="top" rowspan="1" colspan="1">8 (34.8%)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (27.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (20%)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">13−18 years</td><td align="center" valign="top" rowspan="1" colspan="1">4 (17.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (22.7%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (25%)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">&gt;18 years</td><td align="center" valign="top" rowspan="1" colspan="1">11 (47.8%)</td><td align="center" valign="top" rowspan="1" colspan="1">11 (50%)</td><td align="center" valign="top" rowspan="1" colspan="1">11 (55%)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Previous ENT surgery<xref rid="ppul71419-tbl1-note-0003" ref-type="table-fn">a</xref> (<italic toggle="yes">n</italic> = 64<xref rid="ppul71419-tbl1-note-0004" ref-type="table-fn">b</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">any ENT surgery</td><td align="center" valign="top" rowspan="1" colspan="1">7 (30.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">16 (76.2%)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (20%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">p</italic>
+</bold> = <bold>0.003</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.501</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">p</italic>
+</bold> &lt; <bold>0.001</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">previous polypectomy/adenoidectomy</td><td align="center" valign="top" rowspan="1" colspan="1">7 (30.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (61.9%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.068</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">History of allergy (<italic toggle="yes">n</italic> = 61<xref rid="ppul71419-tbl1-note-0004" ref-type="table-fn">b</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">at least one</td><td align="center" valign="top" rowspan="1" colspan="1">11 (47.8%)</td><td align="center" valign="top" rowspan="1" colspan="1">8 (42.1%)</td><td align="center" valign="top" rowspan="1" colspan="1">10 (52.6%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.763</td><td align="center" valign="top" rowspan="1" colspan="1">p = 1.000</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.746</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot><fn id="ppul71419-tbl1-note-0001"><p>
+<italic toggle="yes">Note:</italic> Percentages in brackets refer to the total number of available data in this category (missing answers excluded). Bold values are statistically significant.</p></fn><fn id="ppul71419-tbl1-note-0002"><p>Abbreviation: ENT = ear, nose and throat.</p></fn><fn id="ppul71419-tbl1-note-0003"><label>
+<sup>a</sup>
+</label><p>Polyposis surgery, adenoid surgery, tympanostomy tube, tonsillectomy;</p></fn><fn id="ppul71419-tbl1-note-0004"><label>b</label><p>Number of answers available in this category.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="ppul71419-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Clinical data of participants with cystic fibrosis and primary ciliary dyskinesia.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">Cystic fibrosis <italic toggle="yes">n</italic> = 23</th><th align="center" valign="bottom" rowspan="1" colspan="1">Primary ciliary dyskinesia <italic toggle="yes">n</italic> = 22</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> value</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Current medication</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Antibiotics (long term)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (13%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (4.5%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.608</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Steroids (oral or inhalative)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (21.7%)</td><td align="center" valign="top" rowspan="1" colspan="1">8 (36.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.337</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Pancreatic enzymes</td><td align="center" valign="top" rowspan="1" colspan="1">22 (95.7%)</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Inhalation therapy<xref rid="ppul71419-tbl2-note-0003" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">21 (91.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">19 (86.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.665</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Other</td><td align="center" valign="top" rowspan="1" colspan="1">16 (69.6%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (21.7%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.090</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Not any medication</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="center" valign="top" rowspan="1" colspan="1">9 (39.1%)</td><td align="center" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Current modulator therapy</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Kaftrio</td><td align="center" valign="top" rowspan="1" colspan="1">16 (69.6%)</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Orkambi</td><td align="center" valign="top" rowspan="1" colspan="1">1 (4.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">None</td><td align="center" valign="top" rowspan="1" colspan="1">6 (26.1%)</td><td align="center" valign="top" rowspan="1" colspan="1">—</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Disease exacerbation within last 6 months</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">At least one</td><td align="center" valign="top" rowspan="1" colspan="1">8 (34.8%)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (60%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.257</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Missing</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">12</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Lung function</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Median FEV<sub>1</sub> in % (IQR)</td><td align="center" valign="top" rowspan="1" colspan="1">95 (82.5…105.5)</td><td align="center" valign="top" rowspan="1" colspan="1">84 (69…95)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.061</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">FEV<sub>1</sub> ≤ 80%</td><td align="center" valign="top" rowspan="1" colspan="1">4 (17.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (50%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.059</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Missing</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">10</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot><fn id="ppul71419-tbl2-note-0001"><p>
+<italic toggle="yes">Note:</italic> Percentages in brackets refer to the total number of available data in this category (missing answers excluded).</p></fn><fn id="ppul71419-tbl2-note-0002"><p>Abbreviation: FEV<sub>1</sub> = Forced expiratory volume in the first second.</p></fn><fn id="ppul71419-tbl2-note-0003"><label>a</label><p>Inhalation therapy: hypertonic saline, salbutamol, recombinant human deoxyribonuclease I, or tiotropium bromide (excluding inhalative steroids).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="ppul71419-sec-0130"><label>3.2</label><title>Taste</title><p>Hypogeusia (cut‐off age‐adjusted &lt;8/&lt;9/&lt;9.9/&lt;10 points) only occurred in CF (Table <xref rid="ppul71419-tbl-0003" ref-type="table">3</xref>). One‐third of participants with PCD exhibited moderate hypogeusia (age‐adjusted 8−12/9−12/9.9−12/10−12‐points age‐adjusted), whereas a quarter of CF and controls did (Table <xref rid="ppul71419-tbl-0003" ref-type="table">3</xref>, Figure <xref rid="ppul71419-fig-0001" ref-type="fig">1</xref>). In both CF (<italic toggle="yes">R</italic>² = 0.005, <italic toggle="yes">p</italic> = 0.760) and PCD (<italic toggle="yes">R</italic>² = 0.000, <italic toggle="yes">p</italic> = 0.989), there was no significant influence of age as an independent variable on the total taste test score in a univariate linear regression model. The amount of wrong and not‐tasted strips across the four different concentrations of each taste quality (dose‐response pattern) was similar in all three groups, except for salty. Participants with CF misidentified salty (parageusia and ageusia, 34.8%) significantly more often than PCD (19.3%; <italic toggle="yes">p</italic> = 0.029) and controls (17.5%; <italic toggle="yes">p</italic> = 0.015) (Figure <xref rid="ppul71419-fig-0002" ref-type="fig">2</xref>). All CF participants with abnormal taste test (≤12‐points) showed a salt taste disorder (inability to identify salt in the lowest or second‐lowest concentration), whereas only half of those with PCD did (<italic toggle="yes">p</italic> = 0.023). The sum of incorrect identifications for sweet, sour, and bitter (excluding errors on salty strips) did not differ significantly between the groups: CF misidentified 19.6% of the strips, PCD 15.9% and controls 13.8%.</p><table-wrap position="float" id="ppul71419-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Results of taste and smell test and subjective impairment in all groups.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th rowspan="2" align="left" valign="bottom" colspan="1"/><th valign="middle" rowspan="2" align="center" colspan="1">Cystic fibrosis</th><th valign="middle" rowspan="2" align="center" colspan="1">Primary ciliary dyskinesia</th><th valign="middle" rowspan="2" align="center" colspan="1">Controls</th><th align="center" colspan="2" valign="bottom" rowspan="1">
+<italic toggle="yes">p</italic> value</th></tr><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">Cystic fibrosis versus primary ciliary dyskinesia</th><th align="center" valign="bottom" rowspan="1" colspan="1">All three groups</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Taste test</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">23</td><td align="center" valign="top" rowspan="1" colspan="1">22</td><td align="center" valign="top" rowspan="1" colspan="1">20</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Median score [IQR]</td><td align="center" valign="top" rowspan="1" colspan="1">13 (10.5…14)</td><td align="center" valign="top" rowspan="1" colspan="1">14 (12…14)</td><td align="center" valign="top" rowspan="1" colspan="1">14 (12.8…15)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.217</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.191</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Minimum−maximum score</td><td align="center" valign="top" rowspan="1" colspan="1">8−15</td><td align="center" valign="top" rowspan="1" colspan="1">10−16</td><td align="center" valign="top" rowspan="1" colspan="1">10−16</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Hypogeusia</td><td align="center" valign="top" rowspan="1" colspan="1">4 (17.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.109</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">p</italic>
+</bold> = <bold>0.020</bold>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Moderate hypogeusia</td><td align="center" valign="top" rowspan="1" colspan="1">6 (26.1%)</td><td align="center" valign="top" rowspan="1" colspan="1">8 (36.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (25%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.530</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.662</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Normogeusia</td><td align="center" valign="top" rowspan="1" colspan="1">13 (56.5%)</td><td align="center" valign="top" rowspan="1" colspan="1">14 (63.6%)</td><td align="center" valign="top" rowspan="1" colspan="1">15 (75%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.763</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.447</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Subjective taste impairment<xref rid="ppul71419-tbl3-note-0003" ref-type="table-fn">*</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (14.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.100</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">p</italic>
+</bold> = <bold>0.043</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Smell test</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">23</td><td align="center" valign="top" rowspan="1" colspan="1">20</td><td align="center" valign="top" rowspan="1" colspan="1">20</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Median score [IQR]</td><td align="center" valign="top" rowspan="1" colspan="1">10 (10…11)</td><td align="center" valign="top" rowspan="1" colspan="1">9 (7…11)</td><td align="center" valign="top" rowspan="1" colspan="1">11.5 (11…12)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.143</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">p</italic>
+</bold> = <bold>0.005</bold>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Minimum−maximum score</td><td align="center" valign="top" rowspan="1" colspan="1">0−12</td><td align="center" valign="top" rowspan="1" colspan="1">1−12</td><td align="center" valign="top" rowspan="1" colspan="1">9−12</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Reduced odor identification performance</td><td align="center" valign="top" rowspan="1" colspan="1">1 (4.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (30%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">p</italic>
+</bold> = <bold>0.038</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">p</italic>
+</bold> = <bold>0.005</bold>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Moderate reduced odor identification performance</td><td align="center" valign="top" rowspan="1" colspan="1">11 (47.8%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (25%)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (15%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.206</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 0.054</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Normosmia</td><td align="center" valign="top" rowspan="1" colspan="1">11 (47.8%)</td><td align="center" valign="top" rowspan="1" colspan="1">9 (45%)</td><td align="center" valign="top" rowspan="1" colspan="1">17 (85%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = 1.000</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">p</italic>
+</bold> = <bold>0.015</bold>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Subjective smell impairment<xref rid="ppul71419-tbl3-note-0004" ref-type="table-fn">b</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2 (8.7%)</td><td align="center" valign="top" rowspan="1" colspan="1">9 (47.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">p</italic>
+</bold> = <bold>0.011</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">P</italic>
+</bold> &lt; <bold>0.001</bold>
+</td></tr></tbody></table><table-wrap-foot><fn id="ppul71419-tbl3-note-0001"><p>
+<italic toggle="yes">Note:</italic> Cut‐off values: hypogeusia age‐adjusted &lt; 8/&lt;9/&lt;9.9/&lt;10 points; moderate hypogeusia age‐adjusted 8−12/9−12/9.9−12/10−12‐points; reduced odor identification performance &lt; 8 points; moderate reduced odor identification performance 8−10 points. Percentages in brackets refer to the total number of available data in this category (missing answers excluded). Bold values are statistically significant.</p></fn><fn id="ppul71419-tbl3-note-0002"><p>Abbreviation: IQR = interquartile range.</p></fn><fn id="ppul71419-tbl3-note-0003"><label>a</label><p>Data available in <italic toggle="yes">n</italic> = 21 participants with primary ciliary dyskinesia;</p></fn><fn id="ppul71419-tbl3-note-0004"><label>b</label><p>Data available in <italic toggle="yes">n</italic> = 19 participants with primary ciliary dyskinesia.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="Figure" id="ppul71419-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Distribution of taste and smell test scores in cystic fibrosis, primary ciliary dyskinesia and controls. (a) Distribution of total taste test score values. (b) Distribution of total smell test score values. The “x” in the figure indicates the mean values of taste and smell test scores in each group. Number of participants per group: cystic fibrosis <italic toggle="yes">n</italic> = 23; primary ciliary dyskinesia <italic toggle="yes">n</italic> = 22; Controls <italic toggle="yes">n</italic> = 20. [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PPUL-60-0-g001.jpg"/></fig><fig position="float" fig-type="Figure" id="ppul71419-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Number of wrong and not tasted strips per group (cystic fibrosis, primary ciliary dyskinesia and controls) according to taste quality (sweet, salty, sour, bitter) and four different concentrations within each quality. (a) Sweet taste strips (sucrose), (b) Salty taste strips (sodium chloride), (c) Sour taste strips (citric acid) and (d) Bitter taste strips (quinine hydrochloride). Parageusia = wrong taste identification; PCD = primary ciliary dyskinesia; CF = cystic fibrosis. [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PPUL-60-0-g003.jpg"/></fig><p>In CF with elevated sweat chloride ≥ 60 mmol/L (<italic toggle="yes">n</italic> = 11/20; Figure <xref rid="ppul71419-fig-0003" ref-type="fig">3</xref>), abnormal taste tests occurred more than twice as often (54.4% vs. 22.2% in CF with &lt; 60 mmol/L; <italic toggle="yes">p</italic> = 0.197) and total taste scores were lower (<italic toggle="yes">p</italic> = 0.067). There was a significant increase in salt taste disorders (90.9% vs. 22.2%; <italic toggle="yes">p</italic> = 0.005) and in misidentifications of salty (<italic toggle="yes">p</italic> = 0.020) in the ≥ 60 mmol/L group compared to CF with &lt; 60 mmol/L sweat chloride.</p><fig position="float" fig-type="Figure" id="ppul71419-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Association of total taste and smell test scores with sweat chloride concentration in pilocarpine iontophoresis in participants with cystic fibrosis. (a) Association of total taste test score values and sweat chloride concentration. (b) Association of total smell test score values and sweat chloride concentration. Data available in <italic toggle="yes">n</italic> = 20 participants with cystic fibrosis. A concentration of ≥ 60 mmol/L chloride in sweat was considered elevated and indicative of relevant CFTR dysfunction. Elevated sweat chloride concentrations ≥ 60 mmol/L occurred in <italic toggle="yes">n</italic> = 11 (55%) of participants with CF. In CF with ≥ 60 mmol/L sweat chloride, total taste test scores were lower, with the difference being near significance (<italic toggle="yes">p</italic> = 0.067, Mann−Whitney‐<italic toggle="yes">U</italic> test). The distribution of total smell test scores across the subgroups ≥ 60 mmol/l and &lt; 60 mmol/L did not differ (<italic toggle="yes">p</italic> = 0.941, Mann−Whitney‐<italic toggle="yes">U</italic> test). [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="PPUL-60-0-g002.jpg"/></fig><p>FEV<sub>1</sub> was decreased (≤ 80%) in less than a quarter of CF and in half of PCD (Table <xref rid="ppul71419-tbl-0002" ref-type="table">2</xref>). The severity of pulmonary involvement appears to be unrelated to taste disorders in both CF and PCD, as participants with abnormal taste tests (Supporting Information S1: <xref rid="ppul71419-suppl-0001" ref-type="supplementary-material">3</xref>) as well as salt disorders in CF (63.2% vs. 75.0%) were similarly distributed across the subgroups FEV<sub>1</sub> &gt; 80% and ≤ 80%.</p><p>At least one inflammatory marker (CRP, IL‐1β, IL‐6, or TNF‐α) was elevated in about 40% of CF and two thirds of PCD (IL‐1 β Supporting Information S1: <xref rid="ppul71419-suppl-0001" ref-type="supplementary-material">3</xref>, other markers Supporting Information S1: <xref rid="ppul71419-suppl-0001" ref-type="supplementary-material">4</xref>). Frequency of abnormal taste tests didn't differ significantly between the subgroups of inflammatory status (at least one inflammatory marker elevated vs. all in normal range) in CF (55.5% vs. 41.6%) and PCD (40% vs. 40%). Also, salt taste disorders occurred similarly often in CF with elevated and normal inflammatory markers (55.5% vs. 66.6%).</p><p>Subjective taste impairment (Table <xref rid="ppul71419-tbl-0003" ref-type="table">3</xref>) was only reported in PCD (<italic toggle="yes">n</italic> = 3), although test‐based hypogeusia was not present in PCD but in 9% of CF.</p></sec><sec id="ppul71419-sec-0140"><label>3.3</label><title>Smell</title><p>Nearly one‐third of PCD presented with reduced odor identification performance (cut‐off &lt; 8 points), whereas only one participant with CF and none of the controls did (Table <xref rid="ppul71419-tbl-0003" ref-type="table">3</xref>, Figure <xref rid="ppul71419-fig-0001" ref-type="fig">1</xref>). Univariate linear regression analysis did not show any significant influence of age on the total smell test score, neither in CF (<italic toggle="yes">R</italic>² = 0.097, <italic toggle="yes">p</italic> = 0.147) nor in PCD (<italic toggle="yes">R</italic>² = 0.006, <italic toggle="yes">p</italic> = 0.745).</p><p>All participants with reduced odor identification performance reported a history of ENT surgery. There was no significant difference in the frequency of moderate reduced odor identification performance (8−10 points) between CF and PCD, but the prevalence was almost significantly lower in the control group (Table <xref rid="ppul71419-tbl-0003" ref-type="table">3</xref>). Olfactory dysfunction was present in all three participants with Meltzer grade 4 polyposis, one exhibiting reduced odor identification performance and two moderate reduced odor identification performance.</p><p>There was no association between sweat chloride concentration (Figure <xref rid="ppul71419-fig-0003" ref-type="fig">3</xref>), FEV<sub>1</sub> value, or blood level of inflammatory markers and smell test score, neither in CF nor in PCD (Supporting Information S1: <xref rid="ppul71419-suppl-0001" ref-type="supplementary-material">3</xref>, Supporting Information S1: <xref rid="ppul71419-suppl-0001" ref-type="supplementary-material">4</xref>).</p><p>Subjective smell impairment was significantly more common among PCD than CF (Table <xref rid="ppul71419-tbl-0003" ref-type="table">3</xref>). All participants with test‐based reduced odor identification performance also reported subjective impairment, but few participants (CF <italic toggle="yes">n</italic> = 1, PCD <italic toggle="yes">n</italic> = 3) reported subjective impairment, whereas no objective disorder was measurable.</p></sec></sec><sec sec-type="discussion" id="ppul71419-sec-0150"><label>4</label><title>Discussion</title><p>In summary, a third of PCD and a quarter of CF had moderate taste disorders, whereas severe taste disorder (hypogeusia) was only present in CF. An isolated salt taste disorder occurred significantly more frequently in CF. Remarkably, this salt taste disorder was four times more common among CF with elevated sweat chloride. Smell disorders occurred in both CF and PCD, but severe disorders appeared almost exclusively in PCD with one‐third of participants being hyposmic. There was no association between chemosensory disorders with chronic inflammation or reduced pulmonary function.</p><p>The rare frequency of hypogeusia in CF we found is consistent with the few previous studies. Two recent studies in pwCF aged 5 years and older also comprehensively assessing all four taste qualities [<xref rid="ppul71419-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71419-bib-0020" ref-type="bibr">20</xref>] didn't find any differences compared to healthy controls. Earlier studies showed contradictory results: One found an increased gustatory sensitivity in CF [<xref rid="ppul71419-bib-0033" ref-type="bibr">33</xref>], which could never be confirmed [<xref rid="ppul71419-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71419-bib-0010" ref-type="bibr">10</xref>]. Some of these studies with small groups of CF (<italic toggle="yes">n</italic> ≤ 11) observed phenomena of reduced salt sensitivity similar to our findings [<xref rid="ppul71419-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71419-bib-0010" ref-type="bibr">10</xref>], although not significant compared to controls. Our data suggest an association of taste disorders with elevated sweat chloride, indicating a pathophysiological relation to persistent CFTR dysfunction. In animal models, CFTR dysfunction was associated with impaired nerve function. But because the taste disorders in CF were predominantly based on reduced salt perception and the increase in misidentifications of other taste qualities in CF was only slight and not significant, a general negative influence of CFTR dysfunction on neuronal taste perception cannot be substantiated from our data. A more convincing answer is provided by studies detecting significantly elevated salivary concentrations of sodium chloride in CF mice [<xref rid="ppul71419-bib-0034" ref-type="bibr">34</xref>] and pwCF [<xref rid="ppul71419-bib-0035" ref-type="bibr">35</xref>]. Furthermore, adaption to increased salivary sodium chloride was associated with reduced salt sensitivity [<xref rid="ppul71419-bib-0036" ref-type="bibr">36</xref>]. In this context, the repeated therapeutic application of hypertonic saline in CF should also be considered. Based on our data and that of another study using electrogustometry [<xref rid="ppul71419-bib-0016" ref-type="bibr">16</xref>], there is no indication that hypogeusia plays any role in PCD. Moderate hypogeusia was found in a third of PCD and in a quarter of CF and controls. This cut‐off is relatively new (Mallon et al. I can taste it, but it's disgusting. Submitted 04/25, currently in revision), prior data in CF and PCD are not available. Evaluating pathophysiological backgrounds of gustatory disorders, we analyzed associations with pulmonary function and systemic inflammation. In agreement with other authors [<xref rid="ppul71419-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71419-bib-0020" ref-type="bibr">20</xref>], decreased FEV<sub>1</sub> values were not associated with gustatory dysfunction in CF. Prior data in PCD are not available. Interestingly, taste dysfunction and inflammation also were not associated, which contrasts with reports on inflammation‐related gustatory deficits in other medical conditions [<xref rid="ppul71419-bib-0017" ref-type="bibr">17</xref>, <xref rid="ppul71419-bib-0018" ref-type="bibr">18</xref>, <xref rid="ppul71419-bib-0019" ref-type="bibr">19</xref>].</p><p>Reduced odor identification performance occurred only in 4% of participants with CF, whereas previous studies report 40%−80% hyposmia in adults [<xref rid="ppul71419-bib-0004" ref-type="bibr">4</xref>, <xref rid="ppul71419-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71419-bib-0006" ref-type="bibr">6</xref>, <xref rid="ppul71419-bib-0007" ref-type="bibr">7</xref>, <xref rid="ppul71419-bib-0037" ref-type="bibr">37</xref>] and impaired olfactory threshold and discrimination in children by TDI test (Threshold, Discrimination and Identification) [<xref rid="ppul71419-bib-0008" ref-type="bibr">8</xref>]. The low prevalence we observed can be explained in part using the “U‐Sniff”‐test also in adults, although the test is specifically designed for children and only validated for the age of 6−17 years. This is particularly important, as research on normative values for the TDI test revealed a disproportionately high prevalence of hyposmia in young participants [<xref rid="ppul71419-bib-0038" ref-type="bibr">38</xref>]. At the same time, one study using the age‐adjusted “U‐Sniff”‐test found 40% hyposmia in children with CF [<xref rid="ppul71419-bib-0039" ref-type="bibr">39</xref>]. This indicates, the extrapolation to young adults in this study could have led to an underestimation of olfactory deficits, as sensory threshold and discrimination are not covered by the “U‐Sniff”‐test. In CF, especially olfactory threshold may be impaired following chronic rhinosinusitis with or without nasal polyposis [<xref rid="ppul71419-bib-0004" ref-type="bibr">4</xref>]. A recent study reported, that 10% of their participants (children and adults with CF) were normosmic on identification but impaired in the threshold test [<xref rid="ppul71419-bib-0027" ref-type="bibr">27</xref>]. Although the univariate linear regression analysis did not reveal any significant influence of age on the smell test scores in our participants, the conclusions regarding the prevalence of olfactory dysfunction in CF remain limited in this study and are primarily representative in the context of comparison with PCD. It should also be considered that nearly three‐quarters of participants with CF in this study received modulator therapy, known to reduce nasal polyposis [<xref rid="ppul71419-bib-0040" ref-type="bibr">40</xref>] associated with smell dysfunction [<xref rid="ppul71419-bib-0018" ref-type="bibr">18</xref>]. In PCD, our finding of 30% reduced odor identification performance is as well below that of prior studies (74% by TDI test [<xref rid="ppul71419-bib-0012" ref-type="bibr">12</xref>] and 52% by “U‐Sniff”‐test [<xref rid="ppul71419-bib-0016" ref-type="bibr">16</xref>]). In the latter study [<xref rid="ppul71419-bib-0016" ref-type="bibr">16</xref>], the authors state that most participants did not receive adequate rhinosinusitis treatment [<xref rid="ppul71419-bib-0016" ref-type="bibr">16</xref>]. Participants in this study might experience less severe upper airway involvement, receiving specific sinusitis treatment (nasal steroids or nasal saline sprays/irrigation) in nearly 40%. All participants with reduced odor identification performance reported a history of ENT surgery. Whether there is a causal relation between ENT surgery and smell disorders or whether the need for ENT surgery indicates severe upper airway involvement is unclear. Also, possible functional deficits of olfactory cilia in PCD as motile ciliopathy have been discussed [<xref rid="ppul71419-bib-0012" ref-type="bibr">12</xref>] but not conclusively assessed. Moderate reduced odor identification performance was significantly less common in the control group than in PCD and CF. The only study including assessment of mild/moderate hyposmia in PCD [<xref rid="ppul71419-bib-0013" ref-type="bibr">13</xref>] found 72% smell disorders, whereas we observed reduced odor identification performance in 55%. Their participants' median age was 20 years older, and the authors themselves demonstrated reduced smell with increasing age. Decreased FEV<sub>1</sub> was not associated with lower smell test scores, consistent with three previous studies in CF [<xref rid="ppul71419-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71419-bib-0020" ref-type="bibr">20</xref>, <xref rid="ppul71419-bib-0027" ref-type="bibr">27</xref>]. Prior data in PCD are not available. Inflammation and olfactory disorders were not associated in CF and PCD, neither of which, to our knowledge, has been studied. The differences in prevalence of subjective impairment and test‐based disorders observed in CF and PCD have been described before [<xref rid="ppul71419-bib-0004" ref-type="bibr">4</xref>, <xref rid="ppul71419-bib-0016" ref-type="bibr">16</xref>], emphasizing the need for objective testing.</p><p>The key strength of this study lies in using a taste test with a comprehensive assessment of all four qualities, allowing us to detect the specific salt taste disorder in CF, whereas other qualities are mostly unaffected. Confounding effects of age‐related decline in olfaction [<xref rid="ppul71419-bib-0013" ref-type="bibr">13</xref>, <xref rid="ppul71419-bib-0014" ref-type="bibr">14</xref>, <xref rid="ppul71419-bib-0018" ref-type="bibr">18</xref>] and gustation [<xref rid="ppul71419-bib-0019" ref-type="bibr">19</xref>] on comparisons between groups can be excluded given the homogeneous age structure across all groups.</p></sec><sec id="ppul71419-sec-0160"><label>5</label><title>Limitations</title><p>Due to the monocentric design and CF and PCD being rare diseases, our findings are limited by the sample size. The “U‐Sniff”‐test is only validated for 6−17 years, therefore, the extrapolation to young adults in this study allows only limited conclusions regarding the prevalence of olfactory disorders in CF and PCD and the findings primarily provide information in the context of comparison with each other. Furthermore, there is a risk of selection bias by possibly recruiting pwPCD and pwCF, particularly interested in healthcare and treatment. Lung function and inflammatory markers could not be assessed in all participants because some refused the blood draw or were unable to perform spirometry for organizational reasons. Two controls for whom a therapy with Lisdexamfetamine was identified after testing were not excluded secondarily, as they did not show any current signs of attention deficit hyperactivity disorder. Although likely minimal, the impact of this medication cannot definitively be eliminated. Lastly, we used psychophysical chemosensory tests, which may be influenced by reduced concentration/motivation.</p></sec><sec sec-type="conclusions" id="ppul71419-sec-0170"><label>6</label><title>Conclusion and Implications</title><p>This study shows taste disorders in CF, which are mainly attributed to reduced salt sensitivity. They are associated with elevated sweat chloride levels, indicating persistent CFTR dysfunction. A general negative effect of CFTR dysfunction on neuronal perception of smell and taste cannot be substantiated from our data. Adaptation phenomena to increased salivary salt content seem more plausible and require further investigation. Olfactory disorders however, remain a widespread condition, particularly in PCD. Our data suggest no association of pulmonary function or inflammation and chemosensory disorders, but further research in larger study populations is required.</p></sec><sec id="ppul71419-sec-0180"><title>Author Contributions</title><p>
+<bold>Lea Christiane Beermann:</bold> investigation, writing −,original draft, visualization, formal analysis, validation, data curation, writing − review and editing. <bold>Lisa Sophie Demski:</bold> investigation, writing − review and editing; data curation. <bold>Lynn Eitner:</bold> methodology, resources, writing − review and editing, supervision. <bold>Stefanie Dillenhöfer:</bold> resources, investigation, writing − review and editing. <bold>Anne Schlegtendal:</bold> investigation, resources, writing − review and editing. <bold>Claire Mallon:</bold> writing − review and editing, methodology, resources. <bold>Folke Brinkmann:</bold> conceptualization, writing − review and editing. <bold>Christoph Maier:</bold> conceptualization, methodology, writing − review and editing, data curation, supervision. <bold>Thomas Lücke:</bold> conceptualization, writing − review and editing, funding acquisition. <bold>Anna Teresa Hoffmann:</bold> project administration, conceptualization, investigation, funding acquisition, writing − review and editing, supervision.</p></sec><sec id="ppul71419-sec-0200"><title>Ethics Statement</title><p>Approved by the local ethics committee of the Ruhr University Bochum (Reg. No.: 22‐7467, 09.03.2022) and registered in the German Clinical Trials Register (DRKS‐Nr.00030406).</p></sec><sec sec-type="COI-statement" id="ppul71419-sec-0210"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="ppul71419-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting 1:</bold> STROBE flowchart. <bold>Supporting 2:</bold> Distribution of mutations in participants with cystic fibrosis and primary ciliary dyskinesia. <bold>Supporting 3:</bold> Association of total taste and smell test scores with pulmonary function (FEV<sub>1</sub>) and serum concentration of the inflammatory cytokine IL‐1β. <bold>Supporting 4:</bold> Detailed data on taste and smell test results in association with serum inflammatory cytokines IL‐6, IL‐1β, TNFα and CRP.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-60-0-s001.rtf" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="ppul71419-sec-0190"><title>Acknowledgments</title><p>We thank the Department of Pulmonology at the University Children´s Hospital for their help during the recruiting process and for carrying out spirometry. LE and especially ATH and CM contributed fundamentally to the realization of this project. We also thank Cordula Koerner‐Rettberg at the Children's Hospital Wesel in Germany and “Kartagener Syndrom und Primäre Ciliäre Dyskinesie e.V.” for promoting the study and all participants for their time and effort. Part of the study was funded internally by the Ruhr University Bochum (material resources; No. F1080‐23). No external funding was acquired for this study. Open Access funding enabled and organized by Projekt DEAL.</p></ack><sec sec-type="data-availability" id="ppul71419-sec-0230"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="ppul71419-bibl-0001"><title>References</title><ref id="ppul71419-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul71419-cit-0001">
+<string-name name-style="western">
+<given-names>N. L.</given-names>
+<surname>Turcios</surname>
+</string-name>, “<article-title>Cystic Fibrosis Lung Disease: An Overview</article-title>,” <source>Respiratory Care</source>
+<volume>65</volume>, no. <issue>2</issue> (<year>2020</year>): <fpage>233</fpage>–<lpage>251</lpage>, <pub-id pub-id-type="doi">10.4187/respcare.06697</pub-id>.<pub-id pub-id-type="pmid">31772069</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul71419-cit-0002">
+<string-name name-style="western">
+<given-names>L. R.</given-names>
+<surname>Reznikov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Dong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐H.</given-names>
+<surname>Chen</surname>
+</string-name>, et al., “<article-title>CFTR‐Deficient Pigs Display Peripheral Nervous System Defects at Birth</article-title>,” <source>Proceedings of the National Academy of Sciences</source>
+<volume>110</volume>, no. <issue>8</issue> (<year>2013</year>): <fpage>3083</fpage>–<lpage>3088</lpage>, <pub-id pub-id-type="doi">10.1073/pnas.1222729110</pub-id>.<pub-id pub-id-type="pmcid">PMC3581923</pub-id><pub-id pub-id-type="pmid">23382208</pub-id></mixed-citation></ref><ref id="ppul71419-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul71419-cit-0003">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Marcorelles</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Friocourt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Uguen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ledé</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Férec</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Laquerrière</surname>
+</string-name>, “<article-title>Cystic Fibrosis Transmembrane Conductance Regulator Protein (CFTR) Expression in the Developing Human Brain: Comparative Immunohistochemical Study Between Patients With Normal and Mutated CFTR</article-title>,” <source>Journal of Histochemistry &amp; Cytochemistry</source>
+<volume>62</volume>, no. <issue>11</issue> (<year>2014</year>): <fpage>791</fpage>–<lpage>801</lpage>, <pub-id pub-id-type="doi">10.1369/0022155414546190</pub-id>.<pub-id pub-id-type="pmid">25062999</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul71419-cit-0004">
+<string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Di Lullo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Iacotucci</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Comegna</surname>
+</string-name>, et al., “<article-title>Cystic Fibrosis: The Sense of Smell</article-title>,” <source>American Journal of Rhinology &amp; Allergy</source>
+<volume>34</volume>, no. <issue>1</issue> (<year>2020</year>): <fpage>35</fpage>–<lpage>42</lpage>, <pub-id pub-id-type="doi">10.1177/1945892419870450</pub-id>.<pub-id pub-id-type="pmid">31430187</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul71419-cit-0005">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lindig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Steger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Beiersdorf</surname>
+</string-name>, et al., “<article-title>Smell in Cystic Fibrosis</article-title>,” <source>European Archives of Oto‐Rhino‐Laryngology</source>
+<volume>270</volume>, no. <issue>3</issue> (<year>2013</year>): <fpage>915</fpage>–<lpage>921</lpage>, <pub-id pub-id-type="doi">10.1007/s00405-012-2124-2</pub-id>.<pub-id pub-id-type="pmid">22890694</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul71419-cit-0006">
+<string-name name-style="western">
+<given-names>M. L.</given-names>
+<surname>Aitken</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Martinez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>McDonald</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. C.</given-names>
+<surname>Seifert</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Burke</surname>
+</string-name>, “<article-title>Sensation of Smell Does Not Determine Nutritional Status in Patients With Cystic Fibrosis</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>24</volume>, no. <issue>1</issue> (<year>1997</year>): <fpage>52</fpage>–<lpage>56</lpage>, <pub-id pub-id-type="doi">10.1002/(sici)1099-0496(199707)24:1&lt;52:aid-ppul9&gt;3.0.co;2-l</pub-id>.<pub-id pub-id-type="pmid">9261854</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul71419-cit-0007">
+<string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Fischer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Lee</surname>
+</string-name>, et al., “<article-title>Olfaction, Eating Preference, and Quality of Life in Cystic Fibrosis Chronic Rhinosinusitis</article-title>,” <source>Laryngoscope</source>
+<volume>135</volume>, no. <issue>7</issue> (<year>2025</year>): <fpage>2476</fpage>–<lpage>2488</lpage>, <pub-id pub-id-type="doi">10.1002/lary.32155</pub-id>.<pub-id pub-id-type="pmid">40156369</pub-id>
+<pub-id pub-id-type="pmcid">PMC12230906</pub-id></mixed-citation></ref><ref id="ppul71419-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul71419-cit-0008">
+<string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Mueller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Quint</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Gulesserian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. F. P.</given-names>
+<surname>Temmel</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hummel</surname>
+</string-name>, “<article-title>Olfactory Function in Children with Cystic Fibrosis</article-title>,” <source>Acta Paediatrica</source>
+<volume>96</volume>, no. <issue>1</issue> (<year>2007</year>): <fpage>148</fpage>–<lpage>149</lpage>, <pub-id pub-id-type="doi">10.1111/j.1651-2227.2007.00034.x</pub-id>.<pub-id pub-id-type="pmid">17187629</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul71419-cit-0009">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hertz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. S.</given-names>
+<surname>Cain</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. M.</given-names>
+<surname>Bartoshuk</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. F.</given-names>
+<surname>Dolan</surname>
+</string-name>, “<article-title>Olfactory and Taste Sensitivity in Children With Cystic Fibrosis</article-title>,” <source>Physiology &amp; Behavior</source>
+<volume>14</volume>, no. <issue>1</issue> (<year>1975</year>): <fpage>89</fpage>–<lpage>94</lpage>, <pub-id pub-id-type="doi">10.1016/0031-9384(75)90147-x</pub-id>.<pub-id pub-id-type="pmid">1153539</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul71419-cit-0010">
+<string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Desor</surname>
+</string-name> and <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Maller</surname>
+</string-name>, “<article-title>Taste Correlates of Disease States: Cystic Fibrosis</article-title>,” <source>Journal of Pediatrics</source>
+<volume>87</volume>, no. <issue>1</issue> (<year>1975</year>): <fpage>93</fpage>–<lpage>96</lpage>, <pub-id pub-id-type="doi">10.1016/s0022-3476(75)80080-1</pub-id>.<pub-id pub-id-type="pmid">1151556</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul71419-cit-0011">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>van den Brink</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>IJpma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. J. E.</given-names>
+<surname>Tissing</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. C.</given-names>
+<surname>Havermans</surname>
+</string-name>, “<article-title>Taste Dysfunction in Children‐A Clinical Perspective and Review of Assessment Methods</article-title>,” <source>Chemical Senses</source>
+<volume>46</volume> (<year>2021</year>): <elocation-id>bjab035</elocation-id>, <pub-id pub-id-type="doi">10.1093/chemse/bjab035</pub-id>.<pub-id pub-id-type="pmid">34374747</pub-id>
+<pub-id pub-id-type="pmcid">PMC8412178</pub-id></mixed-citation></ref><ref id="ppul71419-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul71419-cit-0012">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pifferi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rizzo</surname>
+</string-name>, et al., “<article-title>Olfactory Dysfunction Is Worse in Primary Ciliary Dyskinesia Compared With Other Causes of Chronic Sinusitis in Children</article-title>,” <source>Thorax</source>
+<volume>73</volume>, no. <issue>10</issue> (<year>2018</year>): <fpage>980</fpage>–<lpage>982</lpage>, <pub-id pub-id-type="doi">10.1136/thoraxjnl-2017-210661</pub-id>.<pub-id pub-id-type="pmid">29490941</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul71419-cit-0013">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Farzal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Sullivan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Zariwala</surname>
+</string-name>, et al., “<article-title>Olfactory Dysfunction in Primary Ciliary Dyskinesia</article-title>,” <source>OTO Open</source>
+<volume>9</volume>, no. <issue>1</issue> (<year>2025</year>): <elocation-id>e70084</elocation-id>, <pub-id pub-id-type="doi">10.1002/oto2.70084</pub-id>.<pub-id pub-id-type="pmid">39896853</pub-id>
+<pub-id pub-id-type="pmcid">PMC11783683</pub-id></mixed-citation></ref><ref id="ppul71419-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul71419-cit-0014">
+<string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>De Jesús</surname>
+</string-name> and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>De jesús‐Rojas</surname>
+</string-name>, “<article-title>Assessing Olfactory Acuity in Primary Ciliary Dyskinesia With the RSPH4A Founder Mutation</article-title>,” <source>Journal of Clinical Medicine</source>
+<volume>14</volume>, no. <issue>10</issue> (<year>2025</year>): <elocation-id>3612</elocation-id>, <pub-id pub-id-type="doi">10.3390/jcm14103612</pub-id>.<pub-id pub-id-type="pmid">40429607</pub-id>
+<pub-id pub-id-type="pmcid">PMC12111981</pub-id></mixed-citation></ref><ref id="ppul71419-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul71419-cit-0015">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Barbato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Collins</surname>
+</string-name>, et al., “<article-title>European Respiratory Society Guidelines for the Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>49</volume>, no. <issue>1</issue> (<year>2017</year>): <elocation-id>1601090</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.01090-2016</pub-id>.<pub-id pub-id-type="pmid">27836958</pub-id>
+<pub-id pub-id-type="pmcid">PMC6054534</pub-id></mixed-citation></ref><ref id="ppul71419-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul71419-cit-0016">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Zawawi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. E.</given-names>
+<surname>Wolter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. C.</given-names>
+<surname>Papsin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. J.</given-names>
+<surname>Propst</surname>
+</string-name>, “<article-title>Olfaction and Gustation in Children with Primary Ciliary Dyskinesia</article-title>,” <source>OTO Open</source>
+<volume>7</volume>, no. <issue>1</issue> (<year>2023</year>): <elocation-id>e28</elocation-id>, <pub-id pub-id-type="doi">10.1002/oto2.28</pub-id>.<pub-id pub-id-type="pmid">36998551</pub-id>
+<pub-id pub-id-type="pmcid">PMC10046730</pub-id></mixed-citation></ref><ref id="ppul71419-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul71419-cit-0017">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Leon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. T.</given-names>
+<surname>Troscianko</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. C.</given-names>
+<surname>Woo</surname>
+</string-name>, “<article-title>Inflammation and Olfactory Loss Are Associated With at Least 139 Medical Conditions</article-title>,” <source>Frontiers in Molecular Neuroscience</source>
+<volume>17</volume> (<year>2024</year>): <elocation-id>1455418</elocation-id>, <pub-id pub-id-type="doi">10.3389/fnmol.2024.1455418</pub-id>.<pub-id pub-id-type="pmid">39464255</pub-id>
+<pub-id pub-id-type="pmcid">PMC11502474</pub-id></mixed-citation></ref><ref id="ppul71419-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul71419-cit-0018">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hummel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. N.</given-names>
+<surname>Landis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.‐B.</given-names>
+<surname>Hüttenbrink</surname>
+</string-name>, “<article-title>Smell and Taste Disorders</article-title>,” <source>GMS Current Topics in Otorhinolaryngology, Head and Neck Surgery</source>
+<volume>10</volume> (<year>2011</year>): <fpage>04</fpage>, <pub-id pub-id-type="doi">10.3205/cto000077</pub-id>.<pub-id pub-id-type="pmcid">PMC3341581</pub-id><pub-id pub-id-type="pmid">22558054</pub-id></mixed-citation></ref><ref id="ppul71419-bib-0019"><label>19</label><mixed-citation publication-type="book" id="ppul71419-cit-0019">
+<string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Bromley</surname>
+</string-name> and <string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>Doty</surname>
+</string-name>, “<part-title>Clinical Disorders Affecting Taste: An Update</part-title>,” In <source>Handbook of Olfaction and Gustation</source>, ed. <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>Doty</surname>
+</string-name>
+</person-group>. <publisher-name>Wiley</publisher-name>, <year>2015</year>), <fpage>887</fpage>–<lpage>910</lpage>.</mixed-citation></ref><ref id="ppul71419-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul71419-cit-0020">
+<string-name name-style="western">
+<given-names>D. G.</given-names>
+<surname>Laing</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Armstrong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Aitken</surname>
+</string-name>, et al., “<article-title>Chemosensory Function and Food Preferences of Children With Cystic Fibrosis</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>45</volume>, no. <issue>8</issue> (<year>2010</year>): <fpage>807</fpage>–<lpage>815</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.21261</pub-id>.<pub-id pub-id-type="pmid">20597084</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul71419-cit-0021">
+<string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Farrell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. B.</given-names>
+<surname>White</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Ren</surname>
+</string-name>, et al., “<article-title>Diagnosis of Cystic Fibrosis: Consensus Guidelines From the Cystic Fibrosis Foundation</article-title>,” <source>The Journal of Pediatrics</source>
+<volume>181S</volume> (<year>2017</year>): <fpage>S4</fpage>–<lpage>S15.e1</lpage>, <pub-id pub-id-type="doi">10.1016/j.jpeds.2016.09.064</pub-id>.<pub-id pub-id-type="pmid">28129811</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul71419-cit-0022">
+<string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Fuchs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Borowitz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Christiansen</surname>
+</string-name>, et al., “<article-title>Effect of Aerosolized Recombinant Human DNase on Exacerbations of Respiratory Symptoms and on Pulmonary Function in Patients With Cystic Fibrosis</article-title>,” <source>New England Journal of Medicine</source>
+<volume>331</volume>, no. <issue>10</issue> (<year>1994</year>): <fpage>637</fpage>–<lpage>642</lpage>, <pub-id pub-id-type="doi">10.1056/NEJM199409083311003</pub-id>.<pub-id pub-id-type="pmid">7503821</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul71419-cit-0023">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Mueller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kallert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Renner</surname>
+</string-name>, et al., “<article-title>Quantitative Assessment of Gustatory Function in a Clinical Context Using Impregnated “Taste Strips</article-title>,” <source>Rhinology</source>
+<volume>41</volume>, no. <issue>1</issue> (<year>2003</year>): <fpage>2</fpage>–<lpage>6</lpage>.<pub-id pub-id-type="pmid">12677732</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul71419-cit-0024">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>van den Brink</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>IJpma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Fiocco</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. J. E.</given-names>
+<surname>Tissing</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. C.</given-names>
+<surname>Havermans</surname>
+</string-name>, “<article-title>Taste Function in Children: Normative Values and Associated Factors</article-title>,” <source>Pediatric Research</source>
+<volume>92</volume>, no. <issue>4</issue> (<year>2022</year>): <fpage>1175</fpage>–<lpage>1180</lpage>, <pub-id pub-id-type="doi">10.1038/s41390-021-01920-w</pub-id>.<pub-id pub-id-type="pmid">34963699</pub-id>
+<pub-id pub-id-type="pmcid">PMC8713146</pub-id></mixed-citation></ref><ref id="ppul71419-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul71419-cit-0025">
+<string-name name-style="western">
+<given-names>V. A.</given-names>
+<surname>Schriever</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Agosin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Altundag</surname>
+</string-name>, et al., “<article-title>Development of an International Odor Identification Test for Children: The Universal Sniff Test</article-title>,” <source>Journal of Pediatrics</source>
+<volume>198</volume> (<year>2018</year>): <fpage>265</fpage>–<lpage>272.e3</lpage>, <pub-id pub-id-type="doi">10.1016/j.jpeds.2018.03.011</pub-id>.<pub-id pub-id-type="pmid">29730147</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="ppul71419-cit-0026">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Gellrich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.‐M.</given-names>
+<surname>Sparing‐Paschke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Thieme</surname>
+</string-name>, et al., “<article-title>Normative Data for Olfactory Threshold and Odor Identification in Children and Adolescents</article-title>,” <source>International Journal of Pediatric Otorhinolaryngology</source>
+<volume>123</volume> (<year>2019</year>): <fpage>5</fpage>–<lpage>9</lpage>, <pub-id pub-id-type="doi">10.1016/j.ijporl.2019.01.009</pub-id>.<pub-id pub-id-type="pmid">31054538</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="ppul71419-cit-0027">
+<string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Tervo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Moore</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>DiMango</surname>
+</string-name>, et al., “<article-title>Domain‐Specific Olfaction in Children and Adults in the Era of Modulator Therapy for Cystic Fibrosis</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>60</volume>, no. <issue>10</issue> (<year>2025</year>): <elocation-id>e71348</elocation-id>, <pub-id pub-id-type="doi">10.1002/ppul.71348</pub-id>.<pub-id pub-id-type="pmid">41090247</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="ppul71419-cit-0028">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Dworschak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Alizadeh</surname>
+</string-name>, et al., “<article-title>U‐Sniff”—The International Odor Identification Test for Children: An Extension of Its Normative Database and Study of Global Reliability</article-title>,” <source>Rhinology</source>
+<volume>58</volume>, no. <issue>5</issue> (<year>2020</year>): <fpage>471</fpage>–<lpage>476</lpage>, <pub-id pub-id-type="doi">10.4193/Rhin19.355</pub-id>.<pub-id pub-id-type="pmid">32333750</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="ppul71419-cit-0029">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Lukasik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Grote</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bogaert</surname>
+</string-name>, et al., “<article-title>Olfactory Disorders In Childhood: A Comparative Study of Olfaction in Children With Adenoid Hyperplasia Versus a Control Group and the Postoperative Effects of Adenoidectomy With Respect to Olfactory Ability</article-title>,” <source>International Journal of Pediatric Otorhinolaryngology</source>
+<volume>174</volume> (<year>2023</year>): <elocation-id>111735</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.ijporl.2023.111735</pub-id>.<pub-id pub-id-type="pmid">37801831</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="ppul71419-cit-0030">
+<string-name name-style="western">
+<given-names>E. O.</given-names>
+<surname>Meltzer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Hamilos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Hadley</surname>
+</string-name>, et al., “<article-title>Rhinosinusitis: Developing Guidance for Clinical Trials</article-title>,” supplement, <source>Journal of Allergy and Clinical Immunology</source>
+<volume>118</volume>, no. <issue>S5</issue> (<year>2006</year>): <fpage>S17</fpage>–<lpage>S61</lpage>, <pub-id pub-id-type="doi">10.1016/j.jaci.2006.09.005</pub-id>.<pub-id pub-id-type="pmid">17084217</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="ppul71419-cit-0031">
+<string-name name-style="western">
+<given-names>V. A.</given-names>
+<surname>LeGrys</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Yankaskas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. M.</given-names>
+<surname>Quittell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. C.</given-names>
+<surname>Marshall</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Mogayzel</surname>
+</string-name>, “<article-title>Diagnostic Sweat Testing: The Cystic Fibrosis Foundation Guidelines</article-title>,” <source>Journal of Pediatrics</source>
+<volume>151</volume>, no. <issue>1</issue> (<year>2007</year>): <fpage>85</fpage>–<lpage>89</lpage>, <pub-id pub-id-type="doi">10.1016/j.jpeds.2007.03.002</pub-id>.<pub-id pub-id-type="pmid">17586196</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0032"><label>32</label><mixed-citation publication-type="miscellaneous" id="ppul71419-cit-0032">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Eberhardt</surname>
+</string-name>. Analysenverzeichnis. [place unknown]: [publisher unknown]; 2025 [updated 2025 Jun 16], accessed Jun 16, 2025, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.medizin-zentrum-dortmund.de" ext-link-type="uri">https://www.medizin-zentrum-dortmund.de/de/laboratoriumsmedizin/untersuchungsprogramm/?tx_ccdmmvz_pi1%5Baction%5D=list&amp;tx_ccdmmvz_pi1%5Bchapter%5D=6&amp;tx_ccdmmvz_pi1%5Bcontroller%5D=Chapter&amp;cHash=dbe4469609d5ac7d60f00a7c33b03afd</ext-link>.</mixed-citation></ref><ref id="ppul71419-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="ppul71419-cit-0033">
+<string-name name-style="western">
+<given-names>R. I.</given-names>
+<surname>Henkin</surname>
+</string-name> and <string-name name-style="western">
+<given-names>G. F.</given-names>
+<surname>Powell</surname>
+</string-name>, “<article-title>Increased Sensitivity of Taste and Smell in Cystic Fibrosis</article-title>,” <source>Science</source>
+<volume>138</volume>, no. <issue>3545</issue> (<year>1962</year>): <fpage>1107</fpage>–<lpage>1108</lpage>, <pub-id pub-id-type="doi">10.1126/science.138.3545.1107</pub-id>.<pub-id pub-id-type="pmid">13953737</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="ppul71419-cit-0034">
+<string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Catalán</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Nakamoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gonzalez‐Begne</surname>
+</string-name>, et al., “<article-title>Cftr and ENaC Ion Channels Mediate NACL Absorption In the Mouse Submandibular Gland</article-title>,” <source>Journal of Physiology</source>
+<volume>588</volume>, no. <issue>Pt 4</issue> (<year>2010</year>): <fpage>713</fpage>–<lpage>724</lpage>, <pub-id pub-id-type="doi">10.1113/jphysiol.2009.183541</pub-id>.<pub-id pub-id-type="pmid">20026617</pub-id>
+<pub-id pub-id-type="pmcid">PMC2828142</pub-id></mixed-citation></ref><ref id="ppul71419-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="ppul71419-cit-0035">
+<string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Gonçalves</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. A. L.</given-names>
+<surname>Marson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. M. H.</given-names>
+<surname>Mendonça</surname>
+</string-name>, et al., “<article-title>Chloride and Sodium Ion Concentrations in Saliva and Sweat as a Method to Diagnose Cystic Fibrosis</article-title>,” <source>Jornal de Pediatria</source>
+<volume>95</volume>, no. <issue>4</issue> (<year>2019</year>): <fpage>443</fpage>–<lpage>450</lpage>, <pub-id pub-id-type="doi">10.1016/j.jped.2018.04.005</pub-id>.<pub-id pub-id-type="pmid">29782810</pub-id>
+</mixed-citation></ref><ref id="ppul71419-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="ppul71419-cit-0036">
+<string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>McBurney</surname>
+</string-name> and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Pfaffmann</surname>
+</string-name>, “<article-title>Gustatory Adaptation to Saliva and Sodium Chloride</article-title>,” <source>Journal of Experimental Psychology</source>
+<volume>65</volume>, no. <issue>6</issue> (<year>1963</year>): <fpage>523</fpage>–<lpage>529</lpage>, <pub-id pub-id-type="doi">10.1037/h0047573</pub-id>.</mixed-citation></ref><ref id="ppul71419-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="ppul71419-cit-0037">
+<string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Beswick</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Humphries</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. D.</given-names>
+<surname>Balkissoon</surname>
+</string-name>, et al., “<article-title>Olfactory Dysfunction in People With Cystic Fibrosis With at Least One Copy of F508del</article-title>,” <source>International Forum of Allergy &amp; Rhinology</source>
+<volume>12</volume>, no. <issue>7</issue> (<year>2022</year>): <fpage>963</fpage>–<lpage>966</lpage>, <pub-id pub-id-type="doi">10.1002/alr.22946</pub-id>.<pub-id pub-id-type="pmid">34908251</pub-id>
+<pub-id pub-id-type="pmcid">PMC9373915</pub-id></mixed-citation></ref><ref id="ppul71419-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="ppul71419-cit-0038">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Oleszkiewicz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. A.</given-names>
+<surname>Schriever</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Croy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hähner</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hummel</surname>
+</string-name>, “<article-title>Updated Sniffin' Sticks Normative Data Based on an Extended Sample of 9139 Subjects</article-title>,” <source>European Archives of Oto‐Rhino‐Laryngology</source>
+<volume>276</volume>, no. <issue>3</issue> (<year>2019</year>): <fpage>719</fpage>–<lpage>728</lpage>, <pub-id pub-id-type="doi">10.1007/s00405-018-5248-1</pub-id>.<pub-id pub-id-type="pmid">30554358</pub-id>
+<pub-id pub-id-type="pmcid">PMC6411676</pub-id></mixed-citation></ref><ref id="ppul71419-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="ppul71419-cit-0039">
+<string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Saak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Tervo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Moore</surname>
+</string-name>, et al., “<article-title>Exploration of Olfaction and ChiPSO in Pediatric Cystic Fibrosis</article-title>,” <source>Journal of Clinical Medicine</source>
+<volume>14</volume>, no. <issue>8</issue> (<year>2025</year>): <elocation-id>2583</elocation-id>, <pub-id pub-id-type="doi">10.3390/jcm14082583</pub-id>.<pub-id pub-id-type="pmid">40283411</pub-id>
+<pub-id pub-id-type="pmcid">PMC12027488</pub-id></mixed-citation></ref><ref id="ppul71419-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="ppul71419-cit-0040">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Uyttebroek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Claeyssens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Jorissen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Dupont</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>van Gerven</surname>
+</string-name>, “<article-title>Dual and Triple Modulator Therapy for Chronic Rhinosinusitis in Cystic Fibrosis Patients</article-title>,” <source>Rhinology</source>
+<volume>62</volume>, no. <issue>4</issue> (<year>2024</year>): <fpage>457</fpage>–<lpage>465</lpage>, <pub-id pub-id-type="doi">10.4193/Rhin23.487</pub-id>.<pub-id pub-id-type="pmid">38530204</pub-id>
+</mixed-citation></ref></ref-list></back></article>

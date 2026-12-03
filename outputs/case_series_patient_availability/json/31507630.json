@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Identification of Pathogenic Mutations and Investigation of the NOTCH Pathway Activation in Kartagener Syndrome |\n| PMID                       | 31507630 |\n| DOI                        | 10.3389/fgene.2019.00749 |\n| Publication year           | 2019 |\n| Country                    | China |\n| Study design               | Case series / Genetic study |\n| Total study population     | 14 (5 patients, 9 familial controls) |\n| PCD population             | 5 |\n| Non-PCD/control population | 9 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides explicit patient identifiers (KT1-KT5, LEI), individual demographic data (age, sex), specific clinical phenotypes (situs inversus, bronchiectasis, etc.), diagnostic findings (TEM results for specific patients), and detailed genetic variants linked to these individuals via tables. This allows for reliable extraction of patient-level records. |\n| Main limitation               | Detailed neonatal history and precise age at symptom onset are not explicitly reported for each patient, though general childhood onset is mentioned. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 5                                       | Table 1, Tables 2 & 3 |\n| Age                 | Yes          | Individual | 5                                       | Table 1 |\n| Sex                 | Yes          | Individual | 5                                       | Table 1 |\n| Birth history       | No           | Not reported | 0                                     | N/A |\n| Clinical phenotypes | Yes          | Individual | 5                                       | Table 1, Results text |\n| Neonatal history    | Unclear      | Group-level | 0                                      | Results text mentions \"since the age of diagnosis at childhood\" generally |\n| Situs abnormalities | Yes          | Individual | 5                                       | Table 1 |\n| nNO                 | No           | Not reported | 0                                     | N/A |\n| TEM                 | Partial      | Mixed      | 1 (LEI described individually; others implied by diagnosis criteria) | Results text, Figure 2 caption |\n| HSVM                | No           | Not reported | 0                                     | N/A |\n| IF                  | No           | Not reported | 0                                     | N/A |\n| Genetic variants    | Yes          | Individual | 5                                       | Tables 2 & 3 |\n| Final diagnosis     | Yes          | Individual | 5                                       | Methods, Table 1 |\n| Symptom onset       | Partial      | Group-level | 5                                      | Results text: \"history of recurrent cough... since the age of diagnosis at childhood\" |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 5.\n2. Number of individually identifiable patients: 5.\n3. Number of patients with individual clinical phenotype information: 5.\n4. Number of patients with individual diagnostic information: 5 (Genetic variants are fully linked; TEM is partially linked but diagnosis is confirmed).\n5. Number of patients with both individual clinical and diagnostic information: 5.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 5 (Clinical symptoms like cough, rhinorrhea, and situs inversus are documented prior to or leading to diagnosis).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient ID & Demographics | \"Table 1 Demographics of the KTS participants.\" Columns: KTS ID, Age, Gender, Inflammation, Situs inversus, Bronchiectasis, Bronchitis. Rows: KT1, KT2, LEI, KT4, KT5. | Table 1 | Explicit identification of 5 patients with individual age, sex, and key clinical features. |\n| Clinical Phenotype Linkage | \"All patients with KTS had a history of recurrent cough, expectoration, and rhinorrhea since the age of diagnosis at childhood (Table 1).\" | Results - Characteristics of Patients | Confirms respiratory symptoms for all identified patients. |\n| Diagnostic Linkage (TEM) | \"The structural abnormalities of cilia included disarrangement, reduction, and absence of IDA and ODA structures of the subject LEI.\" | Results - Characteristics of Patients | Specific TEM findings attributed to patient LEI. |\n| Genetic Linkage | Table 3 lists \"KTS Carrier\" column with values like \"KT1\", \"KT2\", \"LEI\", \"KT4\", \"KT5\" alongside specific gene variants (e.g., LRRC6 c.64dupT for KT1). | Table 3 | Direct mapping of pathogenic/likely pathogenic variants to specific patient IDs. |\n| Diagnosis Criteria | \"Patients with KTS were diagnosed based on the presence of chronic sinusitis, situs inversus, bronchiectasis, and ciliary ultrastructural defects.\" | Methods - Subjects | Defines the diagnostic criteria applied to the cohort. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplemental Table S1, S2, S3; Supplemental Figure S1).\n- **Content included in Markdown:** No. Only references to them are present.\n- **Potential additional patient-level information:** Supplemental Table S3 likely contains the full list of 30 filtered variants per patient, which could provide more granular genetic data than Tables 2 and 3. Supplemental Figure S1 shows segregation analysis for KT4.\n- **Classification revision needed:** Unlikely to change from A1, as core patient-level data is already present in the main text and tables. However, access to Supp Table S3 would enhance genetic completeness.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The study clearly identifies 5 individual patients with unique IDs (KT1, KT2, LEI, KT4, KT5). It provides linked data across demographics, clinical phenotypes (including situs inversus status), and genetic variants. The linkage between patient identity and their specific genetic mutations is explicit in Tables 2 and 3. This structure supports the creation of high-quality patient-level records for a PCD/Kartagener syndrome dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Identification of Pathogenic Mutations and Investigation of the NOTCH Pathway Activation in Kartagener Syndrome",
+    "doi": "10.3389/fgene.2019.00749",
+    "pmid": "31507630",
+    "publication_year": 2019,
+    "country": "China",
+    "study_design": "Case series / Genetic study",
+    "study_population": {
+      "total_population": 14,
+      "pcd_population": 5,
+      "non_pcd_population": 9,
+      "control_population": 9
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Explicit patient identifiers (KT1-KT5, LEI) are used throughout the text and tables. Individual demographic data, clinical phenotypes (situs inversus, bronchiectasis), and genetic variants are reliably linked to these specific patients.",
+      "main_limitation": "Detailed neonatal history and precise age at first symptom onset are not individually specified beyond general statements about childhood onset.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 5,
+      "patients_with_individual_phenotypes": 5,
+      "patients_with_individual_diagnostic_data": 5,
+      "patients_with_linked_clinical_and_diagnostic_data": 5,
+      "patients_with_pre_diagnostic_information": 5
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": 1
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 5
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 lists clinical symptoms (Inflammation, Situs inversus, Bronchiectasis) present at diagnosis. Text states 'history of recurrent cough, expectoration, and rhinorrhea since the age of diagnosis at childhood'.",
+      "limitations": "Specific age at first symptom onset is not provided for each patient individually."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "Table 1 Demographics of the KTS participants. | KTS ID | Age | Gender ... | KT1 | 7 | Female ... | KT2 | 8 | Male ... | LEI | 6 | Male ... | KT4 | 7 | Female ... | KT5 | 3 | Male",
+        "section_or_table": "Table 1",
+        "interpretation": "Five distinct patients are identified with individual ages and sexes."
+      },
+      {
+        "judgment": "Genetic Variant Linkage",
+        "original_text": "Table 3 ... | chr8 | 133673819 | LRRC6 | NM_001321961:exon2:c.64dupT:p.S22fs | KT1 | NA | No | Unavailable | Pathogenic | Homozygote",
+        "section_or_table": "Table 3",
+        "interpretation": "Specific pathogenic variant in LRRC6 is explicitly linked to patient KT1."
+      },
+      {
+        "judgment": "Clinical Phenotype Linkage",
+        "original_text": "The structural abnormalities of cilia included disarrangement, reduction, and absence of IDA and ODA structures of the subject LEI.",
+        "section_or_table": "Results - Characteristics of Patients and Diagnosis of KTS",
+        "interpretation": "TEM findings are specifically attributed to patient LEI."
+      },
+      {
+        "judgment": "Situs Inversus Status",
+        "original_text": "Table 1 ... | Situs inversus | ... | Yes | Yes | Yes | Yes | Yes",
+        "section_or_table": "Table 1",
+        "interpretation": "All five patients are individually marked as having situs inversus."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains high-quality, extractable patient-level data with clear links between patient IDs, clinical phenotypes, and genetic variants for 5 individuals."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "31507630",
+    "model": "qwen3.8-flash",
+    "content_sha256": "aaf3ab8a361f5b94fa8a0a8aac7371e5f2f0e1d3894dcb08f1d92e519e1a36cb",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:57.632421+00:00"
+  }
+}

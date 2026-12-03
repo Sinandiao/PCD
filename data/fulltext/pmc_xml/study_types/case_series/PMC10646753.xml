@@ -1,0 +1,589 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Afr J Thorac Crit Care Med</journal-id><journal-id journal-id-type="iso-abbrev">Afr J Thorac Crit Care Med</journal-id><journal-id journal-id-type="pmc-domain-id">4036</journal-id><journal-id journal-id-type="pmc-domain">ajtccm</journal-id><journal-id journal-id-type="nlm-id">101751995</journal-id><journal-id journal-id-type="publisher-id">AJTCCM</journal-id><journal-id journal-id-type="publisher-id">PMCID</journal-id><journal-title-group><journal-title>African Journal of Thoracic and Critical Care Medicine</journal-title></journal-title-group><issn pub-type="ppub">2617-0191</issn><issn pub-type="epub">2617-0205</issn><publisher><publisher-name>South African Medical Association</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10646753</article-id><article-id pub-id-type="pmcid-ver">PMC10646753.1</article-id><article-id pub-id-type="pmcaid">10646753</article-id><article-id pub-id-type="pmcaiid">10646753</article-id><article-id pub-id-type="pmid">38028243</article-id><article-id pub-id-type="doi">10.7196/AJTCCM.2023.v29i3.425</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Review</subject></subj-group></article-categories><title-group><article-title>Which side are they on? Diagnosing primary ciliary dyskinesias 
+in low- or middle-income countries: A review and case series</article-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Surdut</surname><given-names initials="SP">S P</given-names></name><xref rid="A1" ref-type="aff">1</xref><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9789-9504</contrib-id></contrib><contrib contrib-type="author"><name name-style="western"><surname>van der Merwe</surname><given-names initials="E">E</given-names></name><xref rid="A1" ref-type="aff">1</xref><xref rid="A2" ref-type="aff">2</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Goussard</surname><given-names initials="P">P</given-names></name><xref rid="A3" ref-type="aff">3</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Urban</surname><given-names initials="MF">M F</given-names></name><xref rid="A4" ref-type="aff">4</xref><xref rid="A5" ref-type="aff">5</xref></contrib></contrib-group><aff id="A1">
+<label>1</label> Respiratory Clinic, Department of Internal Medicine, Livingstone Tertiary Hospital, Gqeberha, South Africa
+</aff><aff id="A2">
+<label>2</label> Faculty of Health Sciences, Nelson Mandela University, Gqeberha, South Africa
+</aff><aff id="A3">
+<label>3</label> Department of Paediatrics, Tygerberg Hospital and Faculty of Medicine and Health Sciences, Stellenbosch University, Cape Town, South Africa
+</aff><aff id="A4">
+<label>4</label> Clinical Unit of Medical Genetics, Tygerberg Hospital and Division of Molecular Biology and Human Genetics, Faculty of Medicine and Health Sciences,
+Stellenbosch University, Cape Town, South Africa
+</aff><aff id="A5">
+<label>5</label> Division of Human Genetics, National Health Laboratory Service, and School of Pathology, Faculty of Health Sciences, University of the Witwatersrand,
+Johannesburg, South Africa
+</aff><author-notes><corresp id="COR1">
+<bold>Correspondence: </bold>S P Surdut - <email> s.p.surdut@gmail.com</email>
+</corresp><fn id="FN2"><p><bold>Declaration: </bold>PG is a member of the editorial board.</p></fn><fn id="FN3"><p><bold>Author Contributions: </bold>Conceptualisation: SPS, EvdM, MFU. Study 
+design: SPS, MFU. Data collection: SPS, EvdM, PG, MFU. Literature 
+review: SPS, MFU. SPS and MFU wrote the article, and MFU, EvdM and 
+PG revised it and approved the final version.</p></fn><fn id="FN4"><p><bold>Funding: </bold>KICC (Kidneys, Critical Care and Infectious Diseases), a not-for-profit organisation, paid for the genetic analysis for two of the patients.</p></fn><fn id="FN5" fn-type="COI-statement"><p><bold>Conflicts of interest: </bold>None.</p></fn></author-notes><pub-date pub-type="epub"><day>19</day><month>9</month><year>2023</year></pub-date><pub-date pub-type="collection"><year>2023</year></pub-date><volume>29</volume><issue>3</issue><issue-id pub-id-type="pmc-issue-id">449026</issue-id><elocation-id>10.7196/AJTCCM.2023.v29i3.425</elocation-id><history><date date-type="received"><day>07</day><month>11</month><year>2022</year></date><date date-type="accepted"><day>19</day><month>9</month><year>2023</year></date></history><pub-history><event event-type="pmc-release"><date><day>19</day><month>09</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>19</day><month>09</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-01-28 04:25:19.250"><day>28</day><month>01</month><year>2024</year></date></event></pub-history><permissions><copyright-statement>Copyright © 2022, Surdut et al.
+Copyright of published material remains in the Authors’ name.
+This allows authors to use their work for their own non-commercial purposes without seeking permission from the
+Publisher, subject to properly acknowledging the Journal as the original place of publication.
+</copyright-statement><copyright-year>2022</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>
+The AJTCCM is published under an <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:show="new" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">Attribution-NonCommercial 4.0 International (CC-BY-NC 4.0)</ext-link> license.
+Under this license, authors agree to make articles available to users, without permission or fees, for any lawful, non-commercial purpose.
+Users may read, copy, or re-use published content as long as the author and original place of publication are properly cited.</license-p><license-p>Exceptions to this license model is allowed for UKRI and research funded by organisations requiring that research be published open-access without embargo, under a CC-BY licence. As per the journals archiving policy, authors are permitted to self-archive the author-accepted manuscript (AAM) in a repository.
+This is an open-access article distributed under the terms of the ,
+which permits unrestricted use, distribution, and reproduction in any medium, provided the original work
+is properly cited.
+</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="AJTCCM-29-3-425.pdf"/><abstract><sec id="s1"><title>Background</title><p>
+Primary ciliary dyskinesia (PCD) is a rare genetic condition with a variable clinical presentation, making its diagnosis a challenge. 
+We describe two unrelated sibling pairs with PCD: adult siblings in the first and perinatal/neonatal in the second. Both families highlight 
+the more common and rarer clinical manifestations of PCD. We use these cases to highlight: (<italic toggle="yes">i</italic>) current understanding of the underlying 
+genetic and pathophysiological mechanisms of PCD; (<italic toggle="yes">ii</italic>) the diversity of cardiac and respiratory features of PCD across a wide age range; (<italic toggle="yes">iii</italic>) 
+aspects of the history and clinical examination that should raise suspicion of PCD; and (<italic toggle="yes">iv</italic>) the role of next-generation sequencing gene panel 
+testing in confirmation of the diagnosis. We note genomic evidence predicting that PCD is relatively common in black African populations.
+</p></sec><sec id="s2"><title>Study synopsis</title><p><bold>What the study adds.</bold> This review of two sibling pairs illustrates the variable histories, presentations, diagnostic processes and clinical 
+courses of primary ciliary dyskinesia (PCD) in low- or middle-income countries (LMICs), highlighting the diagnostic challenges faced 
+when encountering such patients in settings where there may not be access to specialised resources. Possible diagnostic tools that can be 
+used are discussed, weighing up their pros and cons in an LMIC setting, and a potential diagnostic approach that can be adapted to the 
+treating clinician’s own context is provided.</p><p><bold>Implications of the findings.</bold> Confirmation of the diagnosis of primary ciliary dyskinesia is no longer limited to well-resourced institutions, 
+but can be done in less specialised environments using novel, highly accurate next-generation sequencing gene panel testing, reducing the 
+need to transport patients as well as the overall cost to the healthcare system. Well-resourced institutions that see high volumes of patients 
+with PCD can invest in new highly sensitive diagnostic tools such as high-speed video microscopy. There is a need for research investigating 
+the validity of tools such as ciliary immunofluorescence in the South African population.
+</p></sec></abstract><kwd-group><kwd>primary ciliary dyskinesias</kwd><kwd>review</kwd><kwd>ciliary immunofluorescence</kwd></kwd-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec sec-type="Background" id="s3"><title>Background</title><p>
+Primary ciliary dyskinesia (PCD) is a rare genetic condition that 
+mainly affects the upper and lower respiratory tract and cardiovascular 
+system. The best-known clinical feature is mirror-image dextrocardia 
+and situs inversus of abdominal organs which, when combined, 
+is referred to as situs inversus totalis (SIT) and raises a red flag for 
+Kartagener syndrome, a condition associated with chronic respiratory 
+tract problems caused by ciliary dysfunction. Based on studies of 
+SIT, the incidence of PCD has for many years been considered to be 
+approximately 1 in 15 000 - 20 000 live births, although it is known 
+that PCD is markedly underdiagnosed.<sup><xref rid="R1" ref-type="bibr">[1]</xref></sup>
+</p><p>
+More than half of people with PCD do not have SIT, so individual 
+cases often go unsuspected.<sup><xref rid="R2" ref-type="bibr">[2</xref>,<xref rid="R3" ref-type="bibr">3]</xref></sup> Of children with PCD, half have normal situs, and ~10% have heterotaxy, which is defined as a 
+disorder comprising abnormal symmetry of the thoracoabdominal 
+organs about the right-to-left axis.<sup><xref rid="R4" ref-type="bibr">[4]</xref></sup> Heterotaxy represents a failure 
+to break symmetry during embryonic development, which results in 
+either bilateral right-sidedness or left-sidedness of several thoracic 
+and abdominal organs, termed termed right or left isomerism, 
+respectively.
+</p><p>
+Right-sided isomerism is characterised by the atria both having 
+right atrial morphology, and bilateral sinoatrial (SA) nodes with 
+one being dominant. The lungs are trilobar bilaterally, and the right 
+and left bronchi arise above the pulmonary arteries (eparterial 
+morphology), which can be used to assist in the diagnosis of right-sided isomerism.<sup><xref rid="R5" ref-type="bibr">[5]</xref></sup> Abdominal findings often include a rather 
+centrally positioned liver that is palpable in the epigastrium.</p><p>Left-sided isomerism is characterised by both atria having left atrial 
+morphology, with a hypoplastic or absent SA node and absence of 
+the inferior vena cava with venous drainage typically via the azygous 
+system.<sup><xref rid="R6" ref-type="bibr">[6</xref>–<xref rid="R8" ref-type="bibr">8]</xref></sup> The ventricles tend to have a more normal morphology, 
+and cardiac defects are usually milder.<sup><xref rid="R9" ref-type="bibr">[9]</xref></sup> The lungs are typically bilobar 
+with hyparterial bronchi (bronchi arising below the pulmonary 
+arteries).<sup><xref rid="R5" ref-type="bibr">[5]</xref></sup> The liver may be symmetrical or asymmetrical.
+</p><p>
+We present four cases of PCD from two families that demonstrate 
+a range of laterality disturbances, but also a range of respiratory 
+findings that highlight how PCD can mimic common conditions 
+such as neonatal respiratory distress syndrome and post-infectious 
+bronchiectasis. We discuss associated clinical features, particularly 
+those with greater specificity for PCD. We highlight new diagnostic 
+modalities, and especially the role of next-generation sequencing 
+(NGS) gene panel testing in facilitating diagnosis and management 
+in an African setting.
+</p></sec><sec sec-type="Pathophysiology of PCD" id="s4"><title>Pathophysiology of PCD</title><p>
+The biological basis for PCD relates to abnormal function of the motile 
+and nodal cilia. Motile cilia are minute hair-like structures on the surface 
+of respiratory tract and certain other epithelial cells, that direct the flow of 
+fluid or material in a particular direction. <xref rid="F1" ref-type="fig">Fig. 1</xref> shows the ultrastructure 
+of a motile cilium, comprising a microtubular pair surrounded by 
+nine microtubular doublets forming a cytoskeleton structure that is 
+maintained by radial spokes and nexins. The microtubular doublets have 
+inner and outer dynein arms, which are motor proteins that hydrolyse 
+adenosine triphosphate to produce motion.<sup><xref rid="R10" ref-type="bibr">[10]</xref></sup>
+</p><fig position="anchor" id="F1" orientation="portrait"><label>Fig. 1</label><caption><p>Ultrastructure of a motile cilium. (A) outer dynein arm; (B) 
+inner dynein arm; (C) radial spoke; (D) microtubular pair; (E) nexin; 
+(F) microtubular doublet.
+</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="AJTCCM-29-3-425-fig1.jpg"/></fig><p>
+Nodal cilia are found in the primitive node in early embryonic 
+development. They are of similar structure to motile cilia except that 
+they lack the central apparatus. As a result, they have a rotary motion 
+that underlies embryological left/right axis determination in a manner 
+that remains incompletely understood.<sup><xref rid="R11" ref-type="bibr">[11]</xref></sup>
+</p></sec><sec sec-type="Case vignettes" id="s5"><title>Case vignettes</title><sec id="s5a"><title>Family A</title><fig position="anchor" id="F2" orientation="portrait"><label>Fig. 2</label><caption><p>Radiological findings in family A. Patient 1: (A) chest radiograph showing centrally 
+positioned heart, bowel gas in both the right and left hypochondrium, and evidence of 
+bronchiectasis in both lungs, most prominently in the lower lung fields; (B) coronal computed 
+tomography scan showing polysplenia in the left hypochondrium. Patient 2: (C) chest radiograph 
+showing evidence of mirror-image dextrocardia with situs inversus, as well as evidence of 
+infiltrates and/or bronchiectasis in the lower lung fields.
+</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="AJTCCM-29-3-425-fig2.jpg"/></fig><p>
+A man in his late 20s (patient 1) was referred to a respiratory clinic with 
+bronchiectasis presumed to be secondary to unconfirmed pulmonary 
+tuberculosis (TB). Further enquiry revealed that he had had a cough 
+and respiratory problems since childhood, as well as chronic upper 
+respiratory tract problems, predominantly rhinosinusitis. Because 
+of his chronic cough and unexplained weight loss, he had had many 
+investigations over the years for pulmonary TB, which included 
+sputum testing with GeneXpert, auramine staining and cultures for 
+<italic toggle="yes">Mycobacterium tuberculosis</italic>. All were negative. He was admitted to a 
+specialist TB hospital at the time of referral, and he was completing 
+a course of empirical TB treatment but was not improving. His chest 
+radiograph (<xref rid="F2" ref-type="fig">Figure 2A</xref>) showed chronic lung changes, mesocardia, and 
+intestinal gas below both the right and left hemidiaphragm.
+</p><p>
+The initial differential diagnosis included post-TB bronchiectasis 
+and cystic fibrosis. However, a computed tomography (CT) scan of 
+the chest and abdomen (<xref rid="F2" ref-type="fig">Figure 2B</xref>) showed an abundance of pathological 
+features including bilateral bronchiectasis, bilateral left atrial 
+appendages, an interrupted hepatic inferior vena cava (IVC) with the 
+IVC continuing into the azygous system, and polysplenia without a 
+parent spleen. These findings strongly suggested heterotaxy with left 
+isomerism in the context of the other features of PCD.
+</p><p>
+The final piece of the puzzle was volunteered by the patient, 
+namely that his 34-year-old sister (patient 2) also suffered from upper 
+respiratory problems and a chronic productive cough. Her chest 
+radiograph demonstrated dextrocardia and SIT (<xref rid="F2" ref-type="fig">Figure 2C</xref>). In addition, 
+she had clinical and radiological features of bilateral bronchiectasis, 
+and primary infertility.
+</p><p>
+The findings in both patients were suggestive of PCD, although 
+their clinical features differed. For confirmation of the diagnosis, an 
+NGS gene panel test on patient 1 was requested via an international 
+clinical genomics provider (Invitae Corp., USA). This included full 
+sequencing of the exons and flanking DNA, and deletion/duplication 
+analysis of 34 genes associated with PCD. A homozygous deletion 
+of a single base pair in exon 11 of the <italic toggle="yes">DNAAF3</italic> (dynein axonemal 
+assembly factor 3) gene was identified. The same homozygous variant 
+was subsequently also found in patient 2 <xref rid="T1" ref-type="table">(Table 1)</xref>.
+</p><table-wrap position="anchor" id="T1" orientation="portrait"><label>Table 1</label><caption><title>Actionable genetic variants detected on next-generation sequencing panel testing</title></caption><table frame="hsides" rules="groups" width="100%"><thead><tr><td align="left" valign="bottom" rowspan="1" colspan="1"/><td align="left" valign="bottom" rowspan="1" colspan="1">
+<bold>Gene</bold>
+</td><td align="left" valign="bottom" rowspan="1" colspan="1">
+<bold>Variant</bold>
+</td><td align="left" valign="bottom" rowspan="1" colspan="1">
+<bold>Classification</bold>
+</td><td align="left" valign="bottom" rowspan="1" colspan="1">
+<bold>Zygosity</bold>
+</td></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<bold>Family A</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">  Patient 1</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF3</italic>
+</td><td align="left" rowspan="1" colspan="1">c.1396del (p.Ala466Profs*9)</td><td align="left" rowspan="1" colspan="1">Pathogenic</td><td align="left" rowspan="1" colspan="1">Homozygous</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH8</italic>
+</td><td align="left" rowspan="1" colspan="1">c.2084del (p.His695Profs*3)</td><td align="left" rowspan="1" colspan="1">Pathogenic</td><td align="left" rowspan="1" colspan="1">Heterozygous</td></tr><tr><td align="left" rowspan="1" colspan="1">  Patient 2</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF3</italic>
+</td><td align="left" rowspan="1" colspan="1">c.1396del (p.Ala466Profs*9)</td><td align="left" rowspan="1" colspan="1">Pathogenic</td><td align="left" rowspan="1" colspan="1">Homozygous</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Family B</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">  Patient 3</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF1</italic>
+</td><td align="left" rowspan="1" colspan="1">c.811C&gt;T (p.Arg271*)</td><td align="left" rowspan="1" colspan="1">Pathogenic</td><td align="left" rowspan="1" colspan="1">Heterozygous</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF1</italic>
+</td><td align="left" rowspan="1" colspan="1">c.1018_1019delAG (p.Gln341Argfs*10)</td><td align="left" rowspan="1" colspan="1">Pathogenic</td><td align="left" rowspan="1" colspan="1">Heterozygous</td></tr><tr><td align="left" rowspan="1" colspan="1">  Patient 4</td><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF1</italic>
+</td><td align="left" rowspan="1" colspan="1">c.811C&gt;T (p.Arg271*)</td><td align="left" rowspan="1" colspan="1">Pathogenic</td><td align="left" rowspan="1" colspan="1">Heterozygous</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF1</italic>
+</td><td align="left" rowspan="1" colspan="1">c.1018_1019delAG (p.Gln341Argfs*10)</td><td align="left" rowspan="1" colspan="1">Pathogenic</td><td align="left" rowspan="1" colspan="1">Heterozygous</td></tr></tbody></table></table-wrap><p>
+The variant leads to a shift in the transcriptional reading frame, 
+with a premature stop signal slightly downstream. This is expected 
+to truncate the last 143 amino acids of the protein, and leads 
+to a loss-of-function effect. Although this variant has not been 
+described previously, it could be classified as pathogenic based 
+on its characteristics, and was added to the ClinVar database of 
+variants with known phenotype associations.<sup><xref rid="R12" ref-type="bibr">[12]</xref></sup> Homozygosity for 
+this variant therefore confirmed a diagnosis of autosomal recessive 
+PCD in both siblings.
+</p></sec><sec id="s5b"><title>Family B</title><p>
+A term male infant (patient 3) was born by normal delivery to a young, 
+healthy and non-consanguineous couple. He had a birth weight of 
+3 060 g and good Apgar scores. Respiratory distress was noted later 
+on day 1, and a chest radiograph showed clear lung fields but a boot-shaped heart. The baby was referred to a tertiary-level neonatal unit, 
+where continuous positive airway pressure (CPAP), oxygen and first-line antimicrobial therapy were started. Echocardiography showed a tetralogy of Fallot, which was considered a possible cause for the 
+respiratory distress.
+</p><fig position="anchor" id="F3" orientation="portrait"><label>Fig. 3</label><caption><p>Fig. 3. Radiological findings in family B. Patient 3: (A - D) chest radiographs showing apparently 
+normal position of the heart and abdominal organs. They also show (A) segmental right upper 
+and lower lobe atelectasis; (B) complete left lung collapse and right middle lobe atelectasis; 
+(C) right middle and lower lobe collapse and consolidation; and (D) right upper lobe collapse 
+and consolidation and segmental left lower lobe collapse. A coronal computed tomography 
+scan (E) shows collapse and consolidation of the right upper lobe and segmental left upper lobe, 
+patent bronchi, and normal position of the nasogastric tube. Patient 4: chest radiographs on 
+days 1 (F) and 4 (G) of life showing mirror-image dextrocardia and situs inversus and increasing 
+infiltrates in the left lung. </p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="AJTCCM-29-3-425-fig3.jpg"/></fig><p>
+On day 5 there was respiratory deterioration due to right upper 
+lobe atelectasis. Despite appropriate management, progressive 
+bilateral atelectasis leading to ventilator dependence followed. This 
+was complicated by infection with methicillin-resistant <italic toggle="yes">Staphylococcus aureus</italic> and persistent infection with <italic toggle="yes">Pseudomonas aeruginosa</italic>, and the 
+baby eventually died at 48 days of age. <xref rid="F3" ref-type="fig">Figure 3 A - D</xref> show the chest 
+radiographic findings over several weeks.
+</p><p>The differential diagnosis for the respiratory findings included 
+a congenital airway anomaly, cystic fibrosis and primary 
+immunodeficiency. The trachea and bronchi were patent on a CT scan 
+of the chest (<xref rid="F3" ref-type="fig">Figure 3E</xref>) and bronchoscopy, a 50-mutation panel for cystic 
+fibrosis was negative, and the results of first-line immunological tests 
+were normal. The presence of tetralogy of Fallot raised the possibility 
+of DiGeorge syndrome, but no evidence of deletion at the 22q11.2 
+locus was found on genetic testing. After excluding these differential 
+diagnoses as far as possible, the possibility of PCD as an explanation of 
+the cardiac and respiratory features was considered at 1 month of age.</p><p>
+An NGS gene panel test of 31 genes associated with PCD was 
+requested via the abovementioned clinical genomics provider. Two 
+different heterozygous pathogenic variants in the <italic toggle="yes">DNAAF1</italic> gene 
+were detected <xref rid="T1" ref-type="table">(Table 1)</xref>, one being maternally derived and the other 
+paternally derived. One was a single-nucleotide variant inducing a 
+premature stop codon at amino acid position 271 (i.e. a ‘nonsense’ 
+change), and the other a deletion of exon 7, resulting in a shift in the 
+reading frame. The former variant has previously been reported as 
+pathogenic, whereas the latter was novel but classified as pathogenic 
+based on its characteristics. Taken together, these variants cause 
+loss of function of both copies of the gene, confirming the diagnosis 
+of PCD.
+</p><p>
+In the couple’s second pregnancy, a fetal anatomy ultrasound 
+scan at 21 weeks’ gestation showed mirror-image dextrocardia and 
+situs inversus. Following non-directive genetic counselling about a 
+high probability of PCD recurrence, the couple decided to continue 
+the pregnancy. A female infant (patient 4) was born at 39 weeks’ 
+gestation with a birth weight of 3 880 g and good Apgar scores. The 
+infant had mild respiratory distress from day 1 and was treated with 
+nasal CPAP and oxygen, and first-line antimicrobial therapy. There 
+was ongoing respiratory distress, but no severe exacerbations. Nasal 
+CPAP was required until day 21, and oxygen until day 24. A chest 
+radiograph confirmed mirror-image dextrocardia and situs inversus, 
+and the presence of bilateral lung infiltrates (<xref rid="F3" ref-type="fig">Figure 3 F and G</xref>). An 
+echocardiogram showed an atrial septal defect requiring expectant 
+management only. Genetic testing for the ‘family variants’ confirmed 
+the presence of both pathogenic variants in the <italic toggle="yes">DNAAF1</italic> gene (also 
+known as the <italic toggle="yes">LRRC50</italic> gene). Treatment with physiotherapy and 
+prophylactic antibiotics was continued after hospital discharge, and 
+at 6 months of age the baby was growing and developing well, with no 
+further respiratory complications.
+</p></sec></sec><sec sec-type="Discussion" id="s6"><title>Discussion</title><p>
+These four patients from two families highlight the diversity of 
+respiratory and cardiac presentations of PCD. In each family, the 
+initial patient did not have SIT that would raise early suspicion of 
+Kartagener syndrome, but presented with other predominantly respiratory features that flag the possibility of PCD. Clinicians need 
+to be aware of these other clinical features.
+</p><sec id="s6a"><title>Respiratory presenting features</title><p>
+Neonatal respiratory distress has many common causes, including 
+hyaline membrane disease, pneumonia, meconium aspiration 
+syndrome and transient tachypnoea of the newborn. The respiratory 
+distress of PCD can be difficult to suspect if typical cardiac findings 
+are not present. Respiratory features that increase the chance of PCD 
+include term gestation with normal delivery, a brief asymptomatic 
+period before the onset of respiratory distress, persistent respiratory 
+distress, and radiographic findings that include persistent pulmonary 
+infiltrates or recurrent migratory atelectasis.<sup><xref rid="R13" ref-type="bibr">[13]</xref></sup> Patients 3 and 4 
+demonstrated several of these features.
+</p><p>
+If the patient survives the neonatal period, the respiratory distress 
+tends to improve as the child, and the bronchi, grow. Respiratory 
+symptoms persist, however: the chronic daily productive cough and 
+chronic nasal obstruction found in family A are usually present from 
+early childhood or even infancy, and sinusitis is often present when the 
+sinuses complete their development in childhood. Bronchiectasis is 
+common in childhood and nearly universal by early adulthood, most 
+typically involving the middle and lower lobes.<sup><xref rid="R14" ref-type="bibr">[14]</xref></sup>
+</p><p>
+Bronchiectasis has diverse aetiologies, and an identifiable cause 
+is not found in 35 - 50% of cases. However, it is still recommended 
+to proceed with diagnostic work-up, since it may influence the 
+management and prognosis.<sup><xref rid="R15" ref-type="bibr">[15]</xref></sup> Bronchiectasis is more common in 
+low- and middle-income countries than in high-income ones, and 
+more often attributed to pulmonary TB, HIV infection, and other 
+types of bacterial and viral pneumonias (particularly adenovirus 
+and varicella) that may have occurred in childhood or as adult.<sup><xref rid="R16" ref-type="bibr">[16</xref>–<xref rid="R18" ref-type="bibr">18]</xref></sup>
+Considering the high prevalence of TB in South Africa (SA), as well 
+as the considerable variability of presentations of post-TB structural 
+lung disease, it is often prudent to consider empirical TB treatment 
+for untreated disease.<sup><xref rid="R19" ref-type="bibr">[19</xref>,<xref rid="R20" ref-type="bibr">20]</xref></sup> However, as was the case in patient 1, not 
+considering other diagnoses can deflect attention for years from rarer 
+possible diagnoses such as cystic fibrosis, primary immunodeficiency 
+diseases and PCD. Where it has been studied, PCD accounts for 
+2.5 - 10% of bronchiectasis in adulthood.<sup><xref rid="R21" ref-type="bibr">[21</xref>–<xref rid="R23" ref-type="bibr">23]</xref></sup>
+</p></sec><sec id="s6b"><title>Laterality defects</title><p>
+With regard to laterality defects, the second patient in each family 
+had typical SIT. In family A this helped to clarify the phenotype, and 
+in family B it facilitated prenatal diagnosis. However, patients 1 and 
+3 had more clinically subtle disturbances of laterality. Patient 1 had 
+heterotaxy with left isomerism, and patient 3 had apparently normal 
+situs but with a congenital heart defect.
+</p><p>
+A study of 305 patients with PCD found that 47% had situs solitus 
+(normal situs), 41% SIT, and 12.1% other situs anomalies – 9.5% with 
+classic heterotaxy and 2.6% with subtle laterality defects.<sup><xref rid="R24" ref-type="bibr">[24]</xref></sup> Heterotaxy 
+as found in patient 1 is therefore an uncommon presentation of a rare 
+disease.
+</p><p>
+Congenital heart defects (CHDs) are common in PCD and can 
+be found in patients with SIT and in those with apparently normal 
+situs, but are particularly common in association with heterotaxy. 
+Surprisingly, perhaps, our only patient with a congenital heart defect 
+was the one with normal situs, and in this case the presence of a CHD in addition to the persistent pulmonary 
+findings was important in suspecting the 
+diagnosis.
+</p><p>
+In patients with heterotaxy, CHDs are less 
+common and usually less severe in those with 
+left isomerism than right isomerism, with the 
+result that patients reaching adulthood are 
+more likely to have left isomerism, as with 
+patient 1. Cardiovascular defects associated 
+with left isomerism include interruption 
+of the inferior vena cava with drainage 
+via the azygous system (very common), 
+atrioventricular septal defects, and partial 
+anomalous pulmonary venous drainage (both moderately common). Right isomerism it is 
+very often associated with more complex 
+cardiac defects that may include one or more 
+of complete atrioventricular septal defect 
+with a single atrioventricular valve, total 
+anomalous pulmonary venous drainage, and 
+severe pulmonary stenosis or atresia.<sup><xref rid="R6" ref-type="bibr">[6</xref>,<xref rid="R9" ref-type="bibr">9]</xref></sup>
+</p><p>
+Heterotaxy of abdominal organs may also 
+cause health problems. Polysplenia without 
+a dominant spleen, as seen in patient 1, is 
+a common feature of left atrial isomerism. 
+This finding should prompt assessment for 
+functional asplenia, which may occur and 
+then requires the same prophylaxis and treatment as for the anatomical asplenia<sup><xref rid="R25" ref-type="bibr">[25</xref>,<xref rid="R26" ref-type="bibr">26]</xref></sup>
+found in right isomerism, where vaccinations 
+against encapsulated organisms play a critical 
+role. Intestinal malrotation may lead to 
+obstruction or volvulus.<sup><xref rid="R27" ref-type="bibr">[27]</xref></sup> Biliary atresia may 
+occur in early life, and should be suspected 
+if an infant with PCD has jaundice.<sup><xref rid="R28" ref-type="bibr">[28]</xref></sup> None 
+of these complications were detected in our 
+patient.
+</p></sec><sec id="s6c"><title>Clinical predictive tools</title><p>
+To improve detection of PCD, other clinical 
+clues must be specifically sought. Leigh 
+<italic toggle="yes">et al</italic>.
+<sup><xref rid="R1" ref-type="bibr">[1]</xref></sup> found that four clinical features have 
+good sensitivity and specificity for PCD 
+in children and adolescents. These are: 
+(<italic toggle="yes">i</italic>) unexplained neonatal respiratory distress, 
+often from the day of birth; (<italic toggle="yes">ii</italic>) an early-onset 
+year-round wet cough, often from infancy; 
+(<italic toggle="yes">iii</italic>) early-onset perennial nasal congestion, 
+often from infancy; and (<italic toggle="yes">iv</italic>) a laterality defect. 
+The presence of all four features indicates a 
+very high likelihood of PCD, and the presence 
+of any two features should prompt diagnostic 
+testing for PCD.<sup><xref rid="R29" ref-type="bibr">[29]</xref></sup> Absence of these features 
+should allay suspicion.
+</p><p>
+Of our patients, all but patient 3 had at 
+least two of the above features. Other features 
+also contributed to making the correct 
+diagnosis, particularly the presence of a 
+family history compatible with autosomal 
+recessive inheritance (in these families the 
+presence of affected siblings of both sexes, 
+but consanguinity should also be sought). 
+This emphasises the importance of targeted 
+assessment for specific clues in the personal 
+and family history, clinical examination and 
+chest radiographs.
+</p><p>
+Another published clinical tool is the 
+PICADAR score, which looks for seven 
+predictive parameters: full-term gestation, 
+neonatal chest symptoms, neonatal intensive 
+care admission, chronic rhinitis, ear 
+symptoms, situs inversus and congenital 
+cardiac defects. The presence of five features 
+has a sensitivity and specificity of 90% and 
+75%, respectively.<sup><xref rid="R30" ref-type="bibr">[30]</xref></sup>
+</p></sec><sec id="s6d"><title>Screening and diagnostic tests</title><p>
+For many years, transmission electron 
+microscopy (TEM) of a nasal mucosa 
+biopsy specimen was considered the gold-standard diagnostic test for PCD, although 
+the usefulness of TEM is reduced by its high 
+capital costs and the expertise required for 
+sample processing and interpretation. Fresher evidence suggests that TEM has high specificity for PCD but has a 30% 
+false-negative rate.<sup><xref rid="R29" ref-type="bibr">[29</xref>,<xref rid="R31" ref-type="bibr">31]</xref></sup>
+</p><p>
+Other diagnostic modalities have become available more recently 
+<xref rid="T2" ref-type="table">(Table 2)</xref>. These include measurement of the nasal nitric oxide (nNO) 
+concentration and genetic testing. Ideally multiple diagnostic methods 
+should be available because each has limitations, but in SA, genetic 
+testing has assumed importance owing to its greater accessibility and 
+usefulness at all ages.
+</p><table-wrap position="anchor" id="T2" orientation="portrait"><label>Table 2</label><caption><title>Screening and diagnostic tests used for PCD</title></caption><table frame="hsides" rules="groups" width="100%"><thead><tr><td align="left" valign="bottom" rowspan="1" colspan="1">
+<bold>Test</bold>
+</td><td align="left" valign="bottom" rowspan="1" colspan="1">
+<bold>Technique</bold>
+</td><td align="left" valign="bottom" rowspan="1" colspan="1">
+<bold>Validity and usefulness</bold>
+</td><td align="left" valign="bottom" rowspan="1" colspan="1">
+<bold>Limitations</bold>
+</td></tr></thead><tbody><tr><td align="left" colspan="4" rowspan="1">
+<bold>Screening tests</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>nNO</bold>
+</td><td align="left" rowspan="1" colspan="1">Air measured from a single nostril and measured by either a stationary or portable chemiluminenscence NO analyser.<break/>
+An nNO level &lt;77 nL/min should prompt further investigation</td><td align="left" rowspan="1" colspan="1">Good sensitivity and specificity (&gt;95%) in stationary analysers in experienced centres<sup><xref rid="R32" ref-type="bibr">[32]</xref></sup>.<break/>
+Portable analyser may be a cheaper and easier alternative.<break/>
+Requires patient co-operation (challenging in young (age &lt;5 years) or unco-operative patients).<break/>
+Appropriate as a screening tool</td><td align="left" rowspan="1" colspan="1">Requires additional tests to confirm the diagnosis of PCD.<break/>
+Not available at all health centres.<break/>
+Lack of consensus for cut-off values.<break/>
+Requires a high pretest probability to achieve accuracy.<break/>
+Can have false positives in cystic fibrosis patients<sup><xref rid="R32" ref-type="bibr">[32]</xref></sup>.<break/>
+Portable analysers may maintain a high sensitivity, but lack the specificity and robust evidence of stationary analysers</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>HSVM</bold>
+</td><td align="left" rowspan="1" colspan="1">Nasal ciliated epithelium obtained by brush sampling of inferior nasal turbinate.<break/>
+Live cilia analysed under high magnification and ultra-high frame-rate video (usually 500 frames per second).</td><td align="left" rowspan="1" colspan="1">Highly sensitive for detecting PCD (up to 100% sensitive)</td><td align="left" rowspan="1" colspan="1">Requires confirmatory testing.<break/>
+Expensive equipment.<break/>
+Requires highly trained and experienced microscopists.<break/>
+Cannot differentiate primary from secondary ciliary dyskinesias.<break/>
+Improper sampling (damaging of cilia) can cause false positives</td></tr><tr><td align="left" colspan="4" rowspan="1">
+<bold>Confirmatory tests</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>TEM</bold>
+</td><td align="left" rowspan="1" colspan="1">Direct assessment of the ciliary ultrastructure of nasal or bronchial tissue under TEM</td><td align="left" rowspan="1" colspan="1">Highly specific for detecting PCD (100% specific)<sup><xref rid="R33" ref-type="bibr">[33]</xref></sup></td><td align="left" rowspan="1" colspan="1">Up 30% false negatives<sup><xref rid="R33" ref-type="bibr">[33]</xref></sup>.<break/>
+Expensive equipment.<break/>
+Experienced technical staff required</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Ciliary immunofluorescence</bold>
+</td><td align="left" rowspan="1" colspan="1">Antibodies with fluorescent tags used to identify the lack of, or mislocation of, specific proteins</td><td align="left" rowspan="1" colspan="1">More cost-effective and requires less expertise than TEM.<break/>
+Highly specific<sup><xref rid="R34" ref-type="bibr">[34]</xref></sup></td><td align="left" rowspan="1" colspan="1">Limited sensitivity (12% of PCD were missed, and many results were inconclusive, in a study by Shoemark et al.<sup><xref rid="R34" ref-type="bibr">[34]</xref></sup>).<break/>
+In local populations the sensitivity and specificity is uncertain but probably lower, owing to lack of local data on the proteins that are more commonly affected</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>NGS</bold>
+</td><td align="left" rowspan="1" colspan="1">Saliva specimen utilised and tested with multigene panels using molecular assays</td><td align="left" rowspan="1" colspan="1">Reasonably sensitive (and improving with increased genomic testing)<break/>
+Highly specific (up to 100%)<break/>
+No technical skills required for sampling<break/>
+Specimens can be obtained at any health facility<break/>
+Reasonably cost-effective</td><td align="left" rowspan="1" colspan="1">Currently requires outsourcing to international laboratories<break/>
+Less sensitive but more specific than nNO and HSVM, and sensitivity improving rapidly</td></tr></tbody></table><table-wrap-foot><p>PCD = primary ciliary dyskinesia</p><p>nNO = nasal nitric oxide</p><p>NO = nitric oxide</p><p>HSVM = high-speed video microscopy</p><p>TEM = transmission electron microscopy</p><p>NGS = next-generation sequencing</p></table-wrap-foot></table-wrap><p>
+Measurement of the nNO concentration has been shown to have 
+value as a screening and diagnostic test.<sup><xref rid="R29" ref-type="bibr">[29]</xref></sup> In addition, nitric oxide 
+analysers need not be unduly expensive, and are a possible testing 
+option in lower-resource settings.<sup><xref rid="R35" ref-type="bibr">[35]</xref></sup> However, the value of nNO as 
+a diagnostic tool is limited by the facts that it is not specific for PCD 
+and that it requires a co-operative patient, and is therefore less useful 
+in children aged &lt;5 years.
+</p><p>
+Immunofluorescence is a standard microscopy technique, using 
+fluorescently labelled monoclonal antibody probes targeting one 
+or more specific proteins in the cilium. Loss of fluorescence with a 
+particular probe indicates that the target protein is absent or defective. 
+This technique is less costly than TEM and requires less specific 
+expertise.<sup><xref rid="R34" ref-type="bibr">[34]</xref></sup> Furthermore, Shoemark et al.
+<sup><xref rid="R34" ref-type="bibr">[34]</xref></sup> found that a panel of 
+fluorescent probes targeting six ciliary proteins had good specificity, 
+although limited sensitivity, for the diagnosis of PCD in the UK.<sup><xref rid="R34" ref-type="bibr">[34]</xref></sup>
+Immunofluorescence therefore has some promise as a diagnostic 
+test and is potentially relevant to low-resource settings. A difficulty 
+is that the proteins associated with PCD are widely diverse, not all 
+are known, and those that are more commonly associated with PCD 
+may vary between populations. Without a good knowledge of the 
+frequency with which specific proteins are associated with PCD in 
+our population, it is difficult to select optimal antibody probes.
+</p><p>
+Given that proteins are encoded by genes, genetic testing 
+encounters a similar difficulty to immunofluorescence. Over 200 
+genes are known to be associated with the motile cilia, and over 
+40 are known to be associated with PCD.<sup><xref rid="R36" ref-type="bibr">[36]</xref></sup> In addition, there is 
+significant inter-individual variation in the DNA sequence of each 
+gene. While some DNA changes are obviously pathogenic or benign, 
+the appropriate classification of many variants is a work in progress, 
+meaning that there remain many variants of uncertain significance 
+(VUS). Compared with immunofluorescence tests, genomic tests 
+such as NGS gene panels are more flexible and scalable. For example, 
+genes that are newly associated with PCD can be added to NGS gene 
+panels, and classification of VUS improves over time. Although the 
+accuracy of genomic testing is less good in under-studied compared with well-studied populations, it is improving rapidly across the 
+board. In addition, the costs of genomic testing are falling. For these 
+reasons, genomic testing is a very promising diagnostic technique for 
+the diagnosis of PCD.
+</p><p>
+A review published in 2018 found that NGS gene panels correctly 
+detected PCD in 80% of cases, if &gt;12 genes were included in the panel.
+<sup><xref rid="R29" ref-type="bibr">[29]</xref></sup> The detection rate increases with the number of relevant genes 
+included, and if the method detects large deletions and duplications 
+in addition to single-nucleotide variants.
+</p><p>
+While the above review related to the North American setting, 
+there is evidence that genomic approaches are likely to be important 
+in African populations. Hannah <italic toggle="yes">et al</italic>.
+<sup><xref rid="R37" ref-type="bibr">[37]</xref></sup> found that current genomic 
+approaches identify many pathogenic variants in genes associated 
+with PCD in populations from all continents, but with differences in 
+the prevalence of particular variants and genes. Genomic testing is 
+therefore expected to be useful in the diagnosis of PCD in Africa.
+</p><p>
+Using the fact that most PCD is associated with autosomal 
+recessive inheritance, the same study<sup><xref rid="R37" ref-type="bibr">[37]</xref></sup> assessed carrier frequencies in 
+populations from various continents and predicted that PCD should 
+be relatively common in Africa, with a probable prevalence of at least 
+1 in 10 000.
+</p><p>
+Genomic testing is continuing to improve and is likely to increasingly 
+become a mainstay of PCD diagnostics in all settings. However, current 
+testing has deficiencies that are likely to be magnified in under-studied 
+populations. It would therefore be ideal to complement genetic testing 
+with tests such as nNO or immunofluorescence. Findings from these 
+tests would also be useful in elucidating VUS, e.g. a lack of protein 
+immunofluorescence for a gene with VUS findings would suggest 
+pathogenicity of the VUS.
+</p><p>
+In our families, NGS gene panel testing, taken together with the 
+clinical findings, provided effective confirmation of the diagnosis. They 
+also demonstrated some of the complexities of interpreting genetic 
+results: there was an incidental finding (the heterozygous pathogenic 
+variant in <italic toggle="yes">DNAH8</italic> in patient 1 was considered an incidental carrier 
+state), and several VUS in various genes associated with PCD. For 
+this reason, and to discuss family implications, a genetics health 
+professional should be involved in feedback of results.
+</p><p>
+Although the underlying genetic cause of PCD can be in any one 
+of more than 40 genes encoding a variety of ciliary components, the 
+genetic findings in our patients relate to the dynein arms that are 
+important in generating motion in both primary and nodal cilia, and 
+therefore explain both the respiratory and laterality features found. 
+The <italic toggle="yes">DNAAF1</italic> gene encodes a component of the outer dynein arm, and the <italic toggle="yes">DNAAF3</italic> gene encodes a cytoplasmic factor that is essential 
+for the assembly of dyneins into complexes before their transport into 
+cilia.<sup><xref rid="R38" ref-type="bibr">[38</xref>,<xref rid="R39" ref-type="bibr">39]</xref></sup> Of note, neither of these two genes is among those predicted 
+by Hannah et al.
+<sup><xref rid="R37" ref-type="bibr">[37]</xref></sup> to be most common in black Africans (or other 
+populations on the African continent). This finding highlights the 
+need to test a broad NGS gene panel.
+</p><p>
+Two final questions are whether a diagnosis, or specifically a genetic 
+diagnosis, has clinical and/or personal usefulness. For PCD, like 
+many other rare diseases, there are no randomised controlled trials 
+to directly determine the benefit of specific diagnosis and treatment. However, it is evident that an earlier diagnosis in patient 1 would 
+have spared him the ‘harm’ of multiple investigations, treatment, and 
+hospital admissions for suspected TB. It is also possible that early 
+diagnosis would have been beneficial: much of the recommended 
+respiratory treatment for PCD is borrowed from treatment for cystic 
+fibrosis, where early diagnosis to facilitate daily physiotherapy, regular 
+follow-up and targeted antibiotic treatment has made a dramatic 
+difference to life expectancy.<sup><xref rid="R35" ref-type="bibr">[35]</xref></sup>
+</p><p>
+With regard to the potential additional benefit of <italic toggle="yes">genetic</italic> diagnosis, 
+current expert opinion endorses NGS gene panel testing to facilitate genetic counselling as well as for prenatal or preimplantation genetic 
+diagnosis.<sup><xref rid="R29" ref-type="bibr">[29]</xref></sup> Infertility is the rule in affected males, and fertility is 
+often reduced in females (as noted in patient 2), but it can be addressed 
+with assisted reproductive techniques where these are available. Lastly, 
+a genetic diagnosis has the potential to identify genotypes that are 
+associated with poorer clinical outcome, and eventually to facilitate 
+development of mutation-specific therapies.<sup><xref rid="R29" ref-type="bibr">[29]</xref></sup>
+</p></sec></sec><sec sec-type="Conclusion" id="s7"><title>Conclusion</title><p>
+Primary ciliary dyskinesia is an uncommon but underdiagnosed 
+condition that has a significant impact on individuals and families. 
+In this review, we present vignettes of two families where access to 
+genetic diagnostic testing for PCD facilitated improved clinical care. 
+We show that a timeous diagnosis of PCD requires awareness of the 
+condition, the variety of possible presentations, and attention to specific 
+clues in the personal and family history, and on clinical examination 
+and the chest radiograph. We discuss the increasing role of genomic 
+testing in PCD diagnosis, and the fact that genomic studies predict 
+PCD to be relatively common in Africa. Ongoing improvements in 
+genomics have increased the availability of multigene NGS gene panel 
+tests, and state-of-the-art gene panels have good clinical sensitivity 
+and high specificity. As in one of the case vignettes, novel genetic 
+variants found on diagnostic testing can be added to public databases 
+that correlate genotypes and phenotypes, which will help improve the 
+usefulness of genomic testing over time.
+</p></sec></body><back><ack><p>
+None.
+</p></ack><ref-list><title>References</title><ref id="R1"><label>1</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Leigh</surname><given-names>MW</given-names></name><name name-style="western"><surname>Ferkol</surname><given-names>TW</given-names></name><name name-style="western"><surname>Davis</surname><given-names>SD</given-names></name><etal/></person-group><article-title>Clinical features and associated likelihood of primary ciliary dyskinesia in children and adolescents.</article-title><source>Ann Am Thorac Soc</source><year>2016</year><volume>13</volume><issue>8</issue><fpage>1305</fpage><lpage>1313</lpage><pub-id pub-id-type="doi">10.1513/AnnalsATS.201511-748OC</pub-id><pub-id pub-id-type="pmid">27070726</pub-id><pub-id pub-id-type="pmcid">PMC5021075</pub-id></element-citation></ref><ref id="R2"><label>2</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Torgersen</surname><given-names>J</given-names></name></person-group><article-title>Situs inversus, asymmetry, and twinning.</article-title><source>Am J Hum Genet</source><year>1950</year><volume>2</volume><issue>4</issue><fpage>361</fpage><lpage>370</lpage><pub-id pub-id-type="pmid">14837905</pub-id><pub-id pub-id-type="pmcid">PMC1716380</pub-id></element-citation></ref><ref id="R3"><label>3</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Katsuhara</surname><given-names>K</given-names></name><name name-style="western"><surname>Kawamoto</surname><given-names>S</given-names></name><name name-style="western"><surname>Wakabayashi</surname><given-names>T</given-names></name><name name-style="western"><surname>Belsky</surname><given-names>JL</given-names></name></person-group><article-title>Situs inversus totalis and Kartagener’s syndrome in a Japanese population.</article-title><source>Chest</source><year>1972</year><volume>61</volume><issue>1</issue><fpage>56</fpage><lpage>61</lpage><pub-id pub-id-type="doi">10.1378/chest.61.1.56</pub-id><pub-id pub-id-type="pmid">4538074</pub-id></element-citation></ref><ref id="R4"><label>4</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Shapiro</surname><given-names>A</given-names></name><name name-style="western"><surname>Davis</surname><given-names>S</given-names></name><name name-style="western"><surname>Ferkol</surname><given-names>T</given-names></name><etal/></person-group><article-title>Laterality defects other than situs inversus totalis in primary ciliary dyskinesia: Insights into situs ambiguus and heterotaxy.</article-title><source>Chest</source><year>2014</year><volume>146</volume><issue>5</issue><fpage>1176</fpage><lpage>1186</lpage><pub-id pub-id-type="doi">10.1378/chest.13-1704</pub-id><pub-id pub-id-type="pmid">24577564</pub-id><pub-id pub-id-type="pmcid">PMC4219335</pub-id></element-citation></ref><ref id="R5"><label>5</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Calder</surname><given-names>AL</given-names></name></person-group><article-title>Thoracic situs as an indicator of atrial appendage morphology: A postmortem study of 306 specimens with situs solitus in 250 and heterotaxy in 56 cases.</article-title><source>Pediatr Cardiol</source><year>2011</year><volume>32</volume><issue>7</issue><fpage>875</fpage><lpage>884</lpage><pub-id pub-id-type="doi">10.1007/s00246-011-0003-z</pub-id><pub-id pub-id-type="pmid">21614568</pub-id></element-citation></ref><ref id="R6"><label>6</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Yildirim</surname><given-names>SV</given-names></name><name name-style="western"><surname>Tokel</surname><given-names>K</given-names></name><name name-style="western"><surname>Varan</surname><given-names>B</given-names></name><name name-style="western"><surname>Aslamaci</surname><given-names>S</given-names></name><name name-style="western"><surname>Ekici</surname><given-names>E</given-names></name></person-group><article-title>Clinical investigations over 13 years to establish the nature of the cardiac defects in patients having abnormalities of lateralization.</article-title><source>Cardiol Young</source><year>2007</year><volume>17</volume><issue>3</issue><fpage>275</fpage><lpage>282</lpage><pub-id pub-id-type="doi">10.1017/s1047951107000479</pub-id><pub-id pub-id-type="pmid">17615645</pub-id></element-citation></ref><ref id="R7"><label>7</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Smith</surname><given-names>A</given-names></name><name name-style="western"><surname>Ho</surname><given-names>SY</given-names></name><name name-style="western"><surname>Anderson</surname><given-names>RH</given-names></name><etal/></person-group><article-title>The diverse cardiac morphology seen in hearts with isomerism of the atrial appendages with reference to the disposition of the specialised conduction system.</article-title><source>Cardiol Young</source><year>2006</year><volume>16</volume><issue>5</issue><fpage>437</fpage><lpage>454</lpage><pub-id pub-id-type="doi">10.1017/S1047951106000382</pub-id><pub-id pub-id-type="pmid">16984696</pub-id></element-citation></ref><ref id="R8"><label>8</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Uemura</surname><given-names>H</given-names></name><name name-style="western"><surname>Ho</surname><given-names>SY</given-names></name><name name-style="western"><surname>Devine</surname><given-names>WA</given-names></name><etal/></person-group><article-title>Atrial appendages and venoatrial connections in hearts from patients with visceral heterotaxy.</article-title><source>Ann Thorac Surg</source><year>1995</year><volume>60</volume><issue>3</issue><fpage>561</fpage><lpage>569</lpage><pub-id pub-id-type="doi">10.1016/0003-4975(95)00538-V</pub-id><pub-id pub-id-type="pmid">7677481</pub-id></element-citation></ref><ref id="R9"><label>9</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Uemura</surname><given-names>H</given-names></name><name name-style="western"><surname>Ho</surname><given-names>SY</given-names></name><name name-style="western"><surname>Anderson</surname><given-names>RH</given-names></name><etal/></person-group><article-title>Ventricular morphology and coronary arterial anatomy in hearts with isometric atrial appendages.</article-title><source>Ann Thorac Surg</source><year>1999</year><volume>67</volume><issue>5</issue><fpage>1403</fpage><lpage>1411</lpage><pub-id pub-id-type="doi">10.1016/s0003-4975(99)00118-6</pub-id><pub-id pub-id-type="pmid">10355421</pub-id></element-citation></ref><ref id="R10"><label>10</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Ishikawa</surname><given-names>T</given-names></name></person-group><article-title>Axoneme structure from motile cilia.</article-title><source>Cold Spring Harb Perspect Biol</source><year>2017</year><volume>9</volume><issue>1</issue><fpage>a028076</fpage><pub-id pub-id-type="doi">10.1101/cshperspect.a028076</pub-id><pub-id pub-id-type="pmid">27601632</pub-id><pub-id pub-id-type="pmcid">PMC5204319</pub-id></element-citation></ref><ref id="R11"><label>11</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Djenoune</surname><given-names>L</given-names></name><name name-style="western"><surname>Berg</surname><given-names>K</given-names></name><name name-style="western"><surname>Brueckner</surname><given-names>M</given-names></name><etal/></person-group><article-title>A change of heart: New roles for cilia in cardiac development and disease.</article-title><source>Nat Rev Cardiol</source><year>2022</year><volume>19</volume><issue>4</issue><fpage>211</fpage><lpage>227</lpage><pub-id pub-id-type="doi">10.1038/s41569-021-00635-z</pub-id><pub-id pub-id-type="pmid">34862511</pub-id><pub-id pub-id-type="pmcid">PMC10161238</pub-id></element-citation></ref><ref id="R12"><label>12</label><element-citation publication-type="gov"><collab>National Center for Biotechnology Information</collab><article-title>ClinVar VCV001073351.2</article-title><date-in-citation content-type="access-date">16 May 2022</date-in-citation><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/clinvar/variation/VCV001073351.2" ext-link-type="uri">https://www.ncbi.nlm.nih.gov/clinvar/variation/VCV001073351.2</ext-link></element-citation></ref><ref id="R13"><label>13</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Primo</surname><given-names>AEL</given-names></name><name name-style="western"><surname>Brock Zacharias</surname><given-names>RS</given-names></name><name name-style="western"><surname>de Moraes</surname><given-names>AD</given-names></name><etal/></person-group><article-title>Primary ciliary dyskinesia as a cause of repeating atelectasis in the neonatal period.</article-title><source>Am J Case Rep</source><year>2020</year><volume>21</volume><fpage>e921949</fpage><pub-id pub-id-type="doi">10.12659/AJCR.921949</pub-id><pub-id pub-id-type="pmid">32522973</pub-id><pub-id pub-id-type="pmcid">PMC7304650</pub-id></element-citation></ref><ref id="R14"><label>14</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Contarini</surname><given-names>M</given-names></name><name name-style="western"><surname>Shoemark</surname><given-names>A</given-names></name><name name-style="western"><surname>Rademacher</surname><given-names>J</given-names></name><etal/></person-group><article-title>Why, when and how to investigate primary ciliary dyskinesia in adult patients with bronchiectasis.</article-title><source>Multidiscip Respir Med</source><year>2018</year><volume>13</volume><issue>Suppl 1</issue><fpage>26</fpage><pub-id pub-id-type="doi">10.1186/s40248-018-0143-6</pub-id><pub-id pub-id-type="pmid">30151188</pub-id><pub-id pub-id-type="pmcid">PMC6101078</pub-id></element-citation></ref><ref id="R15"><label>15</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Chalmers</surname><given-names>JD</given-names></name><name name-style="western"><surname>Aliberti</surname><given-names>S</given-names></name><name name-style="western"><surname>Blasi</surname><given-names>F</given-names></name></person-group><article-title>Management of bronchiectasis in adults.</article-title><source>Eur Respir J</source><year>2015</year><volume>45</volume><issue>5</issue><fpage>1446</fpage><lpage>1462</lpage><pub-id pub-id-type="doi">10.1183/09031936.00119114</pub-id><pub-id pub-id-type="pmid">25792635</pub-id></element-citation></ref><ref id="R16"><label>16</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Jordan</surname><given-names>TS</given-names></name><name name-style="western"><surname>Spencer</surname><given-names>EM</given-names></name><name name-style="western"><surname>Davies</surname><given-names>P</given-names></name></person-group><article-title>Tuberculosis, bronchiectasis and chronic airflow obstruction.</article-title><source>Respirology</source><year>2010</year><volume>15</volume><issue>4</issue><fpage>623</fpage><lpage>628</lpage><pub-id pub-id-type="doi">10.1111/j.1440-1843.2010.01749.x</pub-id><pub-id pub-id-type="pmid">20409028</pub-id></element-citation></ref><ref id="R17"><label>17</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Singleton</surname><given-names>R</given-names></name><name name-style="western"><surname>Morris</surname><given-names>A</given-names></name><name name-style="western"><surname>Redding</surname><given-names>G</given-names></name><etal/></person-group><article-title>Bronchiectasis in Alaska Native children: Causes and clinical courses.</article-title><source>Pediatr Pulmonol</source><year>2000</year><volume>29</volume><issue>3</issue><fpage>182</fpage><lpage>187</lpage><pub-id pub-id-type="doi">10.1002/(sici)1099-0496(200003)29:3</pub-id><pub-id pub-id-type="pmid">10686038</pub-id></element-citation></ref><ref id="R18"><label>18</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Brower</surname><given-names>KS</given-names></name><name name-style="western"><surname>del Vecchio</surname><given-names>MT</given-names></name><name name-style="western"><surname>Aronoff</surname><given-names>SC</given-names></name></person-group><article-title>The etiologies of non-CF bronchiectasis in childhood: A systematic review of 989 subjects.</article-title><source>BMC Pediatr</source><year>2014</year><volume>14</volume><fpage>4</fpage><pub-id pub-id-type="doi">10.1186/s12887-014-0299-y</pub-id><pub-id pub-id-type="pmcid">PMC4275950</pub-id><pub-id pub-id-type="pmid">25492164</pub-id></element-citation></ref><ref id="R19"><label>19</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Moyo</surname><given-names>S</given-names></name><name name-style="western"><surname>Ismail</surname><given-names>F</given-names></name><name name-style="western"><surname>van der Walt</surname><given-names>M</given-names></name><etal/></person-group><article-title>Prevalence of bacteriologically confirmed pulmonary tuberculosis in South Africa, 2017 - 19: A multistage, cluster-based, crosssectional survey.</article-title><source>Lancet Infect Dis</source><year>2022</year><volume>22</volume><issue>8</issue><fpage>1172</fpage><lpage>1180</lpage><pub-id pub-id-type="doi">10.1016/S1473-3099(22)00149-9</pub-id><pub-id pub-id-type="pmid">35594897</pub-id><pub-id pub-id-type="pmcid">PMC9300471</pub-id></element-citation></ref><ref id="R20"><label>20</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Allwood</surname><given-names>BW</given-names></name><name name-style="western"><surname>Byrne</surname><given-names>A</given-names></name><name name-style="western"><surname>Meghji</surname><given-names>J</given-names></name><etal/></person-group><article-title>Posttuberculosis lung disease: Clinical review of an under-recognised global challenge.</article-title><source>Respiration</source><year>2021</year><volume>100</volume><issue>8</issue><fpage>751</fpage><lpage>763</lpage><pub-id pub-id-type="doi">10.1159/000512531</pub-id><pub-id pub-id-type="pmid">33401266</pub-id></element-citation></ref><ref id="R21"><label>21</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Shoemark</surname><given-names>A</given-names></name><name name-style="western"><surname>Ozerovitch</surname><given-names>L</given-names></name><name name-style="western"><surname>Wilson</surname><given-names>R</given-names></name></person-group><article-title>Aetiology in adult patients with bronchiectasis.</article-title><source>Respir Med</source><year>2007</year><volume>101</volume><issue>6</issue><fpage>1163</fpage><lpage>1170</lpage><pub-id pub-id-type="doi">10.1016/j.rmed.2006.11.008</pub-id><pub-id pub-id-type="pmid">17223027</pub-id></element-citation></ref><ref id="R22"><label>22</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Gao</surname><given-names>Y-H</given-names></name><name name-style="western"><surname>Guan</surname><given-names>W-J</given-names></name><name name-style="western"><surname>Liu</surname><given-names>S-X</given-names></name><etal/></person-group><article-title>Aetiology of bronchiectasis in adults: A systematic literature review.</article-title><source>Respirology</source><year>2016</year><volume>21</volume><issue>8</issue><fpage>1376</fpage><lpage>1383</lpage><pub-id pub-id-type="doi">10.1111/resp.12832</pub-id><pub-id pub-id-type="pmid">27321896</pub-id></element-citation></ref><ref id="R23"><label>23</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Lonni</surname><given-names>S</given-names></name><name name-style="western"><surname>Chalmers</surname><given-names>JD</given-names></name><name name-style="western"><surname>Goeminne</surname><given-names>PC</given-names></name><etal/></person-group><article-title>Etiology of non-cystic fibrosis bronchiectasis in adults and its correlation to disease severity.</article-title><source>Ann Am Thorac Soc</source><year>2015</year><volume>12</volume><issue>12</issue><fpage>1764</fpage><lpage>1770</lpage><pub-id pub-id-type="doi">10.1513/AnnalsATS.201507-472OC</pub-id><pub-id pub-id-type="pmid">26431397</pub-id><pub-id pub-id-type="pmcid">PMC5467084</pub-id></element-citation></ref><ref id="R24"><label>24</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Kennedy</surname><given-names>MP</given-names></name><name name-style="western"><surname>Omran</surname><given-names>H</given-names></name><name name-style="western"><surname>Leigh</surname><given-names>MW</given-names></name><etal/></person-group><article-title>Congenital heart disease and other heterotaxic defects in a large cohort of patients with primary ciliary dyskinesia.</article-title><source>Circulation</source><year>2007</year><volume>115</volume><issue>22</issue><fpage>2814</fpage><lpage>2821</lpage><pub-id pub-id-type="doi">10.3410/f.1087116.540096</pub-id><pub-id pub-id-type="pmid">17515466</pub-id></element-citation></ref><ref id="R25"><label>25</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Chiu</surname><given-names>SN</given-names></name><name name-style="western"><surname>Shao</surname><given-names>PL</given-names></name><name name-style="western"><surname>Wang</surname><given-names>JK</given-names></name><etal/></person-group><article-title>Severe bacterial infection in patients with heterotaxy syndrome.</article-title><source>J Pediatr</source><year>2014</year><volume>164</volume><issue>1</issue><fpage>99</fpage><lpage>104</lpage><pub-id pub-id-type="doi">10.1016/j.jpeds.2013.08.051</pub-id><pub-id pub-id-type="pmid">24112867</pub-id></element-citation></ref><ref id="R26"><label>26</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Loomba</surname><given-names>RS</given-names></name><name name-style="western"><surname>Geddes</surname><given-names>GC</given-names></name><name name-style="western"><surname>Basel</surname><given-names>D</given-names></name><etal/></person-group><article-title>Bacteremia in patients with heterotaxy: A review and implications for management.</article-title><source>Congenit Heart Dis</source><year>2016</year><volume>11</volume><issue>6</issue><fpage>537</fpage><lpage>547</lpage><pub-id pub-id-type="doi">10.1111/chd.12395</pub-id><pub-id pub-id-type="pmid">27425254</pub-id></element-citation></ref><ref id="R27"><label>27</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Hill</surname><given-names>SJ</given-names></name><name name-style="western"><surname>Heiss</surname><given-names>KF</given-names></name><name name-style="western"><surname>Mittal</surname><given-names>R</given-names></name><etal/></person-group><article-title>Heterotaxy syndrome and malrotation: Does isomerism influence risk and decision to treat.</article-title><source>J Pediatr Surg</source><year>2014</year><volume>49</volume><issue>6</issue><fpage>934</fpage><lpage>937</lpage><pub-id pub-id-type="doi">10.1016/j.jpedsurg.2014.01.026</pub-id><pub-id pub-id-type="pmid">24888838</pub-id></element-citation></ref><ref id="R28"><label>28</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Gilljam</surname><given-names>T</given-names></name><name name-style="western"><surname>McCrindle</surname><given-names>BW</given-names></name><name name-style="western"><surname>Smallhorn</surname><given-names>JF</given-names></name><name name-style="western"><surname>Williams</surname><given-names>WG</given-names></name><name name-style="western"><surname>Freedom</surname><given-names>RM</given-names></name></person-group><article-title>Outcomes of left atrial isomerism over a 28-year period at a single institution.</article-title><source>J Am Coll Cardiol</source><year>2000</year><volume>36</volume><issue>3</issue><fpage>908</fpage><lpage>916</lpage><pub-id pub-id-type="doi">10.1016/s0735-1097(00)00812-3</pub-id><pub-id pub-id-type="pmid">10987619</pub-id></element-citation></ref><ref id="R29"><label>29</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Shapiro</surname><given-names>A</given-names></name><name name-style="western"><surname>Davis</surname><given-names>S</given-names></name><name name-style="western"><surname>Polineni</surname><given-names>D</given-names></name><etal/><collab>American Thoracic Society Assembly on Pediatrics</collab></person-group><article-title>Diagnosis of primary ciliary dyskinesia: An official American Thoracic Society clinical practice guideline.</article-title><source>Am J Respir Crit Care Med</source><year>2018</year><pub-id pub-id-type="doi">10.1164/rccm.201805-0819st</pub-id><pub-id pub-id-type="pmcid">PMC6006411</pub-id><pub-id pub-id-type="pmid">29905515</pub-id></element-citation></ref><ref id="R30"><label>30</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Behan</surname><given-names>L</given-names></name><name name-style="western"><surname>Dimitrov</surname><given-names>BD</given-names></name><name name-style="western"><surname>Kuehni</surname><given-names>CE</given-names></name><etal/></person-group><article-title>PICADAR: A diagnostic predictive tool for primary ciliary dyskinesia.</article-title><source>Eur Respir J</source><year>2016</year><volume>47</volume><issue>4</issue><fpage>1103</fpage><lpage>1112</lpage><pub-id pub-id-type="doi">10.1183/13993003.01551-2015</pub-id><pub-id pub-id-type="pmid">26917608</pub-id><pub-id pub-id-type="pmcid">PMC4819882</pub-id></element-citation></ref><ref id="R31"><label>31</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Lucas</surname><given-names>JS</given-names></name><name name-style="western"><surname>Barbato</surname><given-names>A</given-names></name><name name-style="western"><surname>Collins</surname><given-names>SA</given-names></name><etal/></person-group><article-title>European Respiratory Society guidelines for the diagnosis of primary ciliary dyskinesia.</article-title><source>Eur Respir J</source><year>2017</year><volume>49</volume><issue>1</issue><fpage>1601090</fpage><pub-id pub-id-type="doi">10.1183/13993003.01090-2016</pub-id><pub-id pub-id-type="pmid">27836958</pub-id><pub-id pub-id-type="pmcid">PMC6054534</pub-id></element-citation></ref><ref id="R32"><label>32</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Leigh</surname><given-names>MW</given-names></name><name name-style="western"><surname>Hazucha</surname><given-names>MJ</given-names></name><name name-style="western"><surname>Chawla</surname><given-names>KK</given-names></name><etal/></person-group><article-title>Standardizing nasal nitric oxide measurement as a test for primary ciliary dyskinesia.</article-title><source>Ann Am Thorac Soc</source><year>2013</year><volume>10</volume><issue>6</issue><fpage>574</fpage><lpage>581</lpage><pub-id pub-id-type="doi">10.1513/AnnalsATS.201305-110OC</pub-id><pub-id pub-id-type="pmid">24024753</pub-id><pub-id pub-id-type="pmcid">PMC3960971</pub-id></element-citation></ref><ref id="R33"><label>33</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Papon</surname><given-names>JF</given-names></name><name name-style="western"><surname>Coste</surname><given-names>A</given-names></name><name name-style="western"><surname>Roudot-Thoraval</surname><given-names>F</given-names></name><etal/></person-group><article-title>A 20-year experience of electron microscopy in the diagnosis of primary ciliary dyskinesia.</article-title><source>Eur Respir J</source><year>2010</year><volume>35</volume><issue>5</issue><fpage>1057</fpage><lpage>1063</lpage><pub-id pub-id-type="doi">10.1183/09031936.00046209</pub-id><pub-id pub-id-type="pmid">19840971</pub-id></element-citation></ref><ref id="R34"><label>34</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Shoemark</surname><given-names>A</given-names></name><name name-style="western"><surname>Frost</surname><given-names>E</given-names></name><name name-style="western"><surname>Dixon</surname><given-names>M</given-names></name><etal/></person-group><article-title>Accuracy of immunofluorescence in the diagnosis of primary ciliary dyskinesia.</article-title><source>Am J Respir Crit Care Med</source><year>2017</year><volume>196</volume><issue>1</issue><fpage>94</fpage><lpage>101</lpage><pub-id pub-id-type="doi">10.1164/rccm.201607-1351OC</pub-id><pub-id pub-id-type="pmid">28199173</pub-id><pub-id pub-id-type="pmcid">PMC5519960</pub-id></element-citation></ref><ref id="R35"><label>35</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Rumman</surname><given-names>N</given-names></name><name name-style="western"><surname>Jackson</surname><given-names>C</given-names></name><name name-style="western"><surname>Collins</surname><given-names>S</given-names></name><name name-style="western"><surname>Goggin</surname><given-names>P</given-names></name><name name-style="western"><surname>Coles</surname><given-names>J</given-names></name><name name-style="western"><surname>Lucas</surname><given-names>JS</given-names></name></person-group><article-title> Diagnosis of primary ciliary dyskinesia: Potential options for resource-limited countries.</article-title><source> Eur Respir Rev </source><year>2017</year><volume>26</volume><issue>143</issue><fpage>160058</fpage><pub-id pub-id-type="doi">10.1183/16000617.0058-2016</pub-id><pub-id pub-id-type="pmid">28096286</pub-id><pub-id pub-id-type="pmcid">PMC9489105</pub-id></element-citation></ref><ref id="R36"><label>36</label><element-citation publication-type="webpage"><source>OMIM, John Hopkins University [Internet]</source><article-title>Ciliary dyskinesia, primary, 1; Cild1</article-title><year>2022</year><comment>13 February 2023</comment><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.omim.org/entry/244400" ext-link-type="uri">https://www.omim.org/entry/244400</ext-link></element-citation></ref><ref id="R37"><label>37</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Hannah</surname><given-names>WB</given-names></name><name name-style="western"><surname>Seifert</surname><given-names>BA</given-names></name><name name-style="western"><surname>Truty</surname><given-names>R</given-names></name><etal/></person-group><article-title> The global prevalence and ethnic heterogeneity of primary ciliary dyskinesia gene variants: A genetic database analysis.</article-title><source>Lancet Respir Med </source><year>2022</year><volume>10</volume><issue>5</issue><fpage>459</fpage><lpage>468</lpage><pub-id pub-id-type="doi">10.1016/S2213-2600(21)00453-7</pub-id><pub-id pub-id-type="pmid">35051411</pub-id><pub-id pub-id-type="pmcid">PMC9064931</pub-id></element-citation></ref><ref id="R38"><label>38</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Van Rooijen</surname><given-names>E</given-names></name><name name-style="western"><surname>Giles</surname><given-names>RH</given-names></name><name name-style="western"><surname>Voest</surname><given-names>EE</given-names></name></person-group><article-title> LRRC50, a conserved ciliary protein implicated in polycystic kidney disease.</article-title><source>J Am Soc Nephrol </source><year>2008</year><volume>19</volume><issue>6</issue><fpage>1128</fpage><lpage>1138</lpage><pub-id pub-id-type="doi">10.1681/ASN.2007080917</pub-id><pub-id pub-id-type="pmid">18385425</pub-id><pub-id pub-id-type="pmcid">PMC2396934</pub-id></element-citation></ref><ref id="R39"><label>39</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Mitchison</surname><given-names>HM</given-names></name><name name-style="western"><surname>Schmidts</surname><given-names>M</given-names></name><name name-style="western"><surname>Loges</surname><given-names>NT</given-names></name><etal/></person-group><article-title> Mutations in axonemal dynein assembly factor <italic toggle="yes">DNAAF3</italic> cause primary ciliary dyskinesia.</article-title><source>Nat Genet</source><year>2012</year><volume>44</volume><issue>4</issue><fpage>381</fpage><lpage>389</lpage><pub-id pub-id-type="doi">10.1038/ng.1106</pub-id><pub-id pub-id-type="pmid">22387996</pub-id><pub-id pub-id-type="pmcid">PMC3315610</pub-id></element-citation></ref></ref-list></back></article>

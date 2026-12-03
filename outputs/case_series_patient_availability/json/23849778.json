@@ -1,0 +1,149 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | ARMC4 Mutations Cause Primary Ciliary Dyskinesia with Randomization of Left/Right Body Asymmetry |\n| PMID                       | 23849778 |\n| DOI                        | Not reported in Markdown |\n| Publication year           | 2013 (Received: April 3, 2013; Published: July 11, 2013) |\n| Country                    | Germany / USA (Affiliations indicate University of Muenster/Freiburg and US institutions) |\n| Study design               | Genetic association study / Case series |\n| Total study population     | 96 ciliopathy individuals screened for CNVs; 135 PCD individuals sequenced |\n| PCD population             | 12 individuals with ARMC4 mutations identified |\n| Non-PCD/control population | 229 healthy controls (for CNV exclusion); unspecified number of controls for IF/TEM |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A2                    |\n| Classification confidence     | High                  |\n| Manual review required        | Yes                   |\n| Main classification rationale | The article identifies 12 specific patients with ARMC4 mutations. Individual patient identifiers (e.g., OP-589II1, OP-38II1, F-637II3) are provided for some cases, linking them to specific genetic variants and diagnostic findings (TEM, IF, nNO). However, detailed clinical phenotypes (symptom onset, severity, specific respiratory history) are largely reported at the cohort level (\"All affected individuals displayed...\", \"Seven of 12 had...\"). Table S2 is referenced as containing individual data but is not included in the Markdown. Thus, while patients are identifiable and genetically linked, full clinical extraction requires supplementary materials. |\n| Main limitation               | Detailed individual clinical phenotype data are missing from the main text and are likely contained in Supplementary Table S2, which is not provided. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Partial      | Individual | ~4 explicitly named in text (OP-589II1, OP-589II2, OP-38II1, F-637II3, OP-25II2) | Text, Figure Legends |\n| Age                 | No           | Not reported | 0                                       | N/A               |\n| Sex                 | No           | Not reported | 0                                       | N/A               |\n| Birth history       | No           | Not reported | 0                                       | N/A               |\n| Clinical phenotypes | Partial      | Mixed      | Cohort-level summary for all 12; specific imaging for OP-38II1 | Text, Fig 1D      |\n| Neonatal history    | Partial      | Group-level| 7 of 12 (aggregate)                     | Text              |\n| Situs abnormalities | Partial      | Mixed      | 8 of 12 (aggregate); specific X-ray for OP-38II1 | Text, Fig 1D      |\n| nNO                 | Partial      | Group-level| All tested individuals (aggregate)      | Text              |\n| TEM                 | Partial      | Mixed      | Defects confirmed for group; specific images implied for mutants | Text, Fig 5G      |\n| HSVM                | Partial      | Group-level| Most cilia exhibited reduced beating (aggregate) | Text              |\n| IF                  | Partial      | Individual | Specific localization shown for F-637II3, PCD 09-II1 | Fig 4, Fig 6      |\n| Genetic variants    | Yes          | Individual | 12 individuals                          | Text, Fig 1B      |\n| Final diagnosis     | Yes          | Individual | 12 individuals                          | Text              |\n| Symptom onset       | No           | Not reported | 0                                       | N/A               |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 12 individuals with ARMC4 mutations.\n2. **Number of individually identifiable patients:** At least 5 are explicitly named in the text or figure legends (OP-589II1, OP-589II2, OP-38II1, F-637II3, OP-25II2). The remaining 7 are part of the cohort but not individually named in the main text.\n3. **Number of patients with individual clinical phenotype information:** Limited. Only OP-38II1 has a specific clinical image (Chest X-ray showing situs inversus and bronchiectasis). Others have aggregate descriptions.\n4. **Number of patients with individual diagnostic information:** 12 have genetic diagnoses. Diagnostic tests (TEM, IF, nNO) are reported for the group, with specific visual evidence for a few individuals (e.g., F-637II3).\n5. **Number of patients with both individual clinical and diagnostic information:** Low. OP-38II1 has genetic + imaging. F-637II3 has genetic + IF. Full clinical profiles are missing.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 0 based on main text alone. Requires Table S2.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"We identified a homozygous deletion in individual OP-589II1... This CNV segregated with the disease status in the PCD family OP-589 because the other affected sibling OP-589II2 also carried the same homozygous deletion.\" | Results, Para 2 | Explicit patient IDs allow linkage of genotype to family/patient. |\n| Clinical Phenotype (Group) | \"All affected individuals displayed a clinical phenotype consistent with PCD including recurrent upper and lower airway disease as well as bronchiectasis. Seven of 12 individuals had neonatal respiratory distress syndrome.\" | Results, Para 4 | Aggregate statistics prevent assigning these specific symptoms to individual patients without Table S2. |\n| Clinical Phenotype (Individual) | \"Chest X-ray of individual OP-38II1 shows situs inversus totalis... and left paracardial opacities with cystic lesions suggestive for middle lobe atelectasis and bronchiectasis.\" | Figure 1 Legend D | Links specific radiological findings to a named patient. |\n| Genetic Variant (Individual) | \"We found a homozygous variant c.2780T>G predicting a p.Leu927Trp missense mutation... This indicates that the predicted p.Leu927Trp protein present in OP-25II2 probably retains some functionality.\" | Results, Para 3 & 10 | Links specific mutation and functional consequence to patient OP-25II2. |\n| Diagnostic Linkage (IF) | \"Respiratory epithelial cells from control and PCD-affected individual F-637II3... were double-labeled... In respiratory cells lacking ARMC4 (individual F-637II3), CCDC114 still localizes...\" | Figure 4 & 6 Legends | Links immunofluorescence results to patient F-637II3. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes. \"Supplemental Data include eight figures, two tables...\"\n- **Content included in Markdown:** No. The actual content of Table S1, Table S2, Figures S1-S8, and Movies S1-S8 is not present.\n- **Potential additional patient data:** High. Table S2 is explicitly cited as containing the segregation pattern and likely the individual clinical/genetic details for the 12 patients. Without it, individual clinical extraction is incomplete.\n- **Requires further review:** Yes. Accessing Table S2 is necessary to upgrade this paper to Category A1 if it contains row-by-row patient data.\n\n### Section 7. Final recommendation\n\n**Priority 2: Suitable for partial patient-level extraction.**\nThe paper provides strong genetic and diagnostic evidence for 12 patients, with some individual identifiers. However, the lack of individual clinical symptom data in the main text (relying on aggregates) and the absence of the key supplementary table (S2) limits immediate full extraction. It is valuable for validating genetic-diagnostic links but requires supplementary files for a complete clinical dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "ARMC4 Mutations Cause Primary Ciliary Dyskinesia with Randomization of Left/Right Body Asymmetry",
+    "doi": null,
+    "pmid": "23849778",
+    "publication_year": 2013,
+    "country": "Germany/USA",
+    "study_design": "Genetic association study / Case series",
+    "study_population": {
+      "total_population": 231,
+      "pcd_population": 12,
+      "non_pcd_population": 229,
+      "control_population": 229
+    },
+    "classification": {
+      "category": "A2",
+      "confidence": "High",
+      "manual_review_required": true,
+      "classification_rationale": "Patients are identifiable by ID (e.g., OP-589II1) and linked to specific genetic variants and some diagnostic tests (TEM/IF/X-ray). However, detailed clinical phenotypes are mostly reported as cohort aggregates (e.g., '7 of 12 had neonatal distress'), requiring Supplementary Table S2 for individual-level clinical extraction.",
+      "main_limitation": "Individual clinical phenotype data are not fully detailed in the main text; reliance on unprovided Supplementary Table S2.",
+      "priority": 2
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 12,
+      "patients_with_individual_phenotypes": 1,
+      "patients_with_individual_diagnostic_data": 12,
+      "patients_with_linked_clinical_and_diagnostic_data": 1,
+      "patients_with_pre_diagnostic_information": 0
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "clinical_phenotypes": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": 1
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": 1
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 12
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 12
+      },
+      "temporal_information": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": false,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": false,
+      "linkage_ambiguities": [
+        "Clinical symptoms (cough, infections) are reported as group statistics ('All affected individuals...', 'Seven of 12...') rather than per-patient rows in the main text.",
+        "Specific patient IDs (OP-589II1, etc.) are mentioned, but their full clinical profile is not detailed alongside the ID in the text."
+      ]
+    },
+    "pre_diagnostic_information": {
+      "available": false,
+      "evidence": "Text mentions 'recurrent upper and lower airway disease' for the group, but no timeline or specific pre-diagnostic events are linked to individual IDs in the main text.",
+      "limitations": "Requires Supplementary Table S2 to determine if individual pre-diagnostic histories are recorded."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": true
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "We identified a homozygous deletion in individual OP-589II1... the other affected sibling OP-589II2 also carried the same homozygous deletion.",
+        "section_or_table": "Results, Paragraph 2",
+        "interpretation": "Explicit patient identifiers are used, allowing distinction between individuals within families."
+      },
+      {
+        "judgment": "Aggregate clinical reporting",
+        "original_text": "All affected individuals displayed a clinical phenotype consistent with PCD including recurrent upper and lower airway disease as well as bronchiectasis. Seven of 12 individuals had neonatal respiratory distress syndrome.",
+        "section_or_table": "Results, Paragraph 4",
+        "interpretation": "Clinical features are summarized for the cohort, preventing direct assignment to specific patients without external tables."
+      },
+      {
+        "judgment": "Individual diagnostic linkage",
+        "original_text": "Chest X-ray of individual OP-38II1 shows situs inversus totalis... and left paracardial opacities...",
+        "section_or_table": "Figure 1 Legend D",
+        "interpretation": "Links a specific diagnostic finding (X-ray) to a named patient."
+      },
+      {
+        "judgment": "Genetic linkage",
+        "original_text": "This indicates that the predicted p.Leu927Trp protein present in OP-25II2 probably retains some functionality.",
+        "section_or_table": "Results, Paragraph 10",
+        "interpretation": "Links a specific genetic variant and its functional consequence to a named patient."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 2",
+      "reason": "The article contains identifiable patients with linked genetic and some diagnostic data. However, comprehensive clinical phenotyping is missing from the main text and resides in unprovided supplementary materials, limiting immediate full patient-level extraction."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "23849778",
+    "model": "qwen3.8-flash",
+    "content_sha256": "6bfc3d286d6d778b73d09acfb0819c12a16ed53eeff4a2d7c6ebd07a674a5fee",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:08.703154+00:00"
+  }
+}

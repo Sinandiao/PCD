@@ -1,0 +1,164 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | A Novel Homozygous Variant in GAS2L2 in Two Sisters with Primary Ciliary Dyskinesia |\n| PMID                       | 36104176 |\n| DOI                        | 10.2169/internalmedicine.8884-21 |\n| Publication year           | 2022 |\n| Country                    | Japan (inferred from authors, institution Mie University, and Japanese population databases) |\n| Study design               | Case Report |\n| Total study population     | 2 patients (plus family members for genetic analysis) |\n| PCD population             | 2 |\n| Non-PCD/control population | Not applicable (family members used for segregation analysis only) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed individual case descriptions for two distinct patients (Patient 1 and Patient 2). It links specific clinical phenotypes (cough, sinusitis, bronchiectasis on CT), diagnostic test results (nNO levels, TEM findings for Patient 2), and genetic variants (GAS2L2 homozygous variant) to each identified patient. |\n| Main limitation               | TEM data is missing for Patient 1 due to sample quality issues. HSVM/IF data is not reported. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Case Report section |\n| Age                 | Yes          | Individual | 2                                       | Case Report section |\n| Sex                 | Yes          | Individual | 2                                       | Case Report section |\n| Birth history       | Yes          | Individual | 2                                       | Case Report section |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Case Report section |\n| Neonatal history    | Partial      | Individual | 2                                       | Case Report section (full term, no distress mentioned explicitly but implied by 'born at full term' and lack of NICU mention) |\n| Situs abnormalities | Yes          | Individual | 2                                       | Case Report section |\n| nNO                 | Yes          | Individual | 2                                       | Case Report section |\n| TEM                 | Partial      | Individual | 1                                       | Case Report section (Patient 2 only; Patient 1 sample unsatisfactory) |\n| HSVM                | No           | Not reported | 0                                       | N/A |\n| IF                  | No           | Not reported | 0                                       | N/A |\n| Genetic variants    | Yes          | Individual | 2                                       | Case Report section |\n| Final diagnosis     | Yes          | Individual | 2                                       | Abstract, Discussion |\n| Symptom onset       | Yes          | Individual | 2                                       | Case Report section |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 2 sisters.\n2. **Number of individually identifiable patients:** 2 (Patient 1 and Patient 2).\n3. **Number of patients with individual clinical phenotype information:** 2.\n4. **Number of patients with individual diagnostic information:** 2 (both have nNO and CT; one has TEM).\n5. **Number of patients with both individual clinical and diagnostic information:** 2.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 2.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Patient 1 was a 24-year-old woman...\" / \"Patient 2 was the 23-year-old sister of Patient 1.\" | Case Report | Distinct individuals are clearly labeled and described separately. |\n| Clinical Phenotype (P1) | \"productive wet cough of 1 year's duration... rhinosinusitis from two years old... Chest computed tomography (CT) showed consolidation with bronchiectasis...\" | Case Report | Specific symptoms and imaging findings attributed to Patient 1. |\n| Clinical Phenotype (P2) | \"productive wet cough since junior high school... rhinosinusitis from two years old... Chest CT showed micronodules... bronchiectasis...\" | Case Report | Specific symptoms and imaging findings attributed to Patient 2. |\n| Diagnostic Test (nNO) | \"Her nasal nitric oxide (nNO)... was 369.2 nL/min... Her nNO concentration was within the normal range (201.5 nL/min).\" | Case Report | Individual quantitative nNO values provided for both patients. |\n| Diagnostic Test (TEM) | \"Transmission electron microscopy (TEM) of the bronchus cilia from patient 2 revealed a random orientation... Unfortunately, the sample from patient 1 was not satisfactory...\" | Case Report | TEM results linked specifically to Patient 2; absence noted for Patient 1. |\n| Genetic Data | \"identified a missense homozygous variant in GAS2L2 [NM_139285.4: c.(182C>T);(182C>T), p.(Thr61Met);(Thr61Met)] in both sisters.\" | Case Report | Specific HGVS notation provided and linked to both patients. |\n| Diagnosis | \"Genetic examinations of the family confirmed that the sisters both harbored a homozygous variant... This is the third report of a family with PCD caused by a GAS2L2 variant.\" | Abstract/Discussion | Confirms PCD diagnosis based on genetics and clinical presentation. |\n\n### Section 6. Supplementary materials\n\n- **Supplementary materials mentioned:** No explicit supplementary files listed in the text provided, though figures are referenced.\n- **Content included in Markdown:** Figures 1-4 are described in captions, but images themselves are not available as data tables. Text contains all relevant clinical data.\n- **Additional patient-level information may be available:** Unlikely, as this is a short case report. All key data appears in the main text.\n- **Classification revision needed:** No.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides comprehensive, linked patient-level data for two individuals, including demographics, detailed clinical history, specific diagnostic test results (nNO, CT, TEM for one), and precise genetic variants. This fits the criteria for Category A1 perfectly.",
+  "assessment": {
+    "publication_id": null,
+    "title": "A Novel Homozygous Variant in GAS2L2 in Two Sisters with Primary Ciliary Dyskinesia",
+    "doi": "10.2169/internalmedicine.8884-21",
+    "pmid": "36104176",
+    "publication_year": 2022,
+    "country": "Japan",
+    "study_design": "Case Report",
+    "study_population": {
+      "total_population": 2,
+      "pcd_population": 2,
+      "non_pcd_population": 0,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article presents two distinct cases (sisters) with individually attributed clinical phenotypes, diagnostic test results (nNO, CT, TEM), and genetic variants. The linkage between patient identity and data is explicit and unambiguous.",
+      "main_limitation": "TEM data is unavailable for Patient 1 due to sample quality. HSVM and Immunofluorescence data are not reported.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "TEM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Detailed history of symptom onset (cough duration, age of sinusitis start) and initial diagnostic workup (CT, nNO) is provided before the final genetic confirmation.",
+      "limitations": "None significant for screening purposes."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient 1 Identification and Demographics",
+        "original_text": "Patient 1 was a 24-year-old woman who was referred to our hospital with a productive wet cough of 1 year's duration. She was born at full term...",
+        "section_or_table": "Case Report",
+        "interpretation": "Explicitly identifies Patient 1 with age, sex, and birth history."
+      },
+      {
+        "judgment": "Patient 1 Clinical Phenotype",
+        "original_text": "rhinosinusitis from two years old... Chest computed tomography (CT) showed consolidation with bronchiectasis in the right middle lobe...",
+        "section_or_table": "Case Report",
+        "interpretation": "Links specific respiratory and upper airway symptoms to Patient 1."
+      },
+      {
+        "judgment": "Patient 1 Diagnostic Results",
+        "original_text": "Her nasal nitric oxide (nNO)... was 369.2 nL/min... PICADAR score... was 3",
+        "section_or_table": "Case Report",
+        "interpretation": "Provides quantitative diagnostic test results for Patient 1."
+      },
+      {
+        "judgment": "Patient 2 Identification and Demographics",
+        "original_text": "Patient 2 was the 23-year-old sister of Patient 1. She had also been born at full term...",
+        "section_or_table": "Case Report",
+        "interpretation": "Explicitly identifies Patient 2 with age, sex, and relationship to Patient 1."
+      },
+      {
+        "judgment": "Patient 2 Clinical Phenotype",
+        "original_text": "productive wet cough since junior high school... Chest CT showed micronodules... bronchiectasis in the peripheral area of the left lingula.",
+        "section_or_table": "Case Report",
+        "interpretation": "Links specific respiratory symptoms and imaging findings to Patient 2."
+      },
+      {
+        "judgment": "Patient 2 Diagnostic Results",
+        "original_text": "Her nNO concentration was within the normal range (201.5 nL/min)... Transmission electron microscopy (TEM) of the bronchus cilia from patient 2 revealed a random orientation",
+        "section_or_table": "Case Report",
+        "interpretation": "Provides quantitative nNO and qualitative TEM results for Patient 2."
+      },
+      {
+        "judgment": "Genetic Linkage",
+        "original_text": "identified a missense homozygous variant in GAS2L2 [NM_139285.4: c.(182C>T);(182C>T), p.(Thr61Met);(Thr61Met)] in both sisters.",
+        "section_or_table": "Case Report",
+        "interpretation": "Confirms the same specific genetic variant for both patients, linking genotype to phenotype."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality, fully linked patient-level data suitable for direct extraction into a clinical screening dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "36104176",
+    "model": "qwen3.8-flash",
+    "content_sha256": "f4afe2bdec9bbac87550555e11c20538106570a2a8b0ce7b4578ab121d3086d2",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:53:56.885799+00:00"
+  }
+}

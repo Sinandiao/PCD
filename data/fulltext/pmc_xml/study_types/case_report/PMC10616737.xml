@@ -1,0 +1,612 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="rcr21240" xml:lang="en" article-type="case-report" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Respirol Case Rep</journal-id><journal-id journal-id-type="iso-abbrev">Respirol Case Rep</journal-id><journal-id journal-id-type="pmc-domain-id">2562</journal-id><journal-id journal-id-type="pmc-domain">respcasrep</journal-id><journal-id journal-id-type="nlm-id">101631052</journal-id><journal-id journal-id-type="publisher-id">RCR2</journal-id><journal-title-group><journal-title>Respirology Case Reports</journal-title></journal-title-group><issn pub-type="epub">2051-3380</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10616737</article-id><article-id pub-id-type="pmcid-ver">PMC10616737.1</article-id><article-id pub-id-type="pmcaid">10616737</article-id><article-id pub-id-type="pmcaiid">10616737</article-id><article-id pub-id-type="pmid">37915370</article-id><article-id pub-id-type="doi">10.1002/rcr2.1240</article-id><article-id pub-id-type="publisher-id">RCR21240</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Case Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Case Reports</subject></subj-group></article-categories><title-group><article-title>X ‐linked inheritance of primary ciliary dyskinesia and retinitis pigmentosa due to <italic toggle="no">RPGR</italic> variant: A case report and literature review</article-title><alt-title alt-title-type="right-running-head">X‐LINKED <styled-content style="fixed-case" toggle="no">PCD</styled-content> AND <styled-content style="fixed-case" toggle="no">RP</styled-content> DUE TO <italic toggle="no">RPGR</italic> VARIANT</alt-title><alt-title alt-title-type="left-running-head">Kuroda et al.</alt-title></title-group><contrib-group><contrib id="rcr21240-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Kuroda</surname><given-names initials="A">Aoi</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8751-9600</contrib-id><xref rid="rcr21240-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>aoik02aoik02@gmail.com</email></address></contrib><contrib id="rcr21240-cr-0002" contrib-type="author"><name name-style="western"><surname>Namkoong</surname><given-names initials="H">Ho</given-names></name><xref rid="rcr21240-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="rcr21240-cr-0003" contrib-type="author"><name name-style="western"><surname>Iwami</surname><given-names initials="E">Eri</given-names></name><xref rid="rcr21240-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="rcr21240-cr-0004" contrib-type="author"><name name-style="western"><surname>Tsutsumi</surname><given-names initials="A">Akihiro</given-names></name><xref rid="rcr21240-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="rcr21240-cr-0005" contrib-type="author"><name name-style="western"><surname>Nakajima</surname><given-names initials="T">Takahiro</given-names></name><xref rid="rcr21240-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="rcr21240-cr-0006" contrib-type="author"><name name-style="western"><surname>Shinoda</surname><given-names initials="H">Hajime</given-names></name><xref rid="rcr21240-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="rcr21240-cr-0007" contrib-type="author"><name name-style="western"><surname>Katada</surname><given-names initials="Y">Yusaku</given-names></name><xref rid="rcr21240-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="rcr21240-cr-0008" contrib-type="author"><name name-style="western"><surname>Iimura</surname><given-names initials="J">Jiro</given-names></name><xref rid="rcr21240-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="rcr21240-cr-0009" contrib-type="author"><name name-style="western"><surname>Suzuki</surname><given-names initials="H">Hisato</given-names></name><xref rid="rcr21240-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="rcr21240-cr-0010" contrib-type="author"><name name-style="western"><surname>Kosaki</surname><given-names initials="K">Kenjiro</given-names></name><xref rid="rcr21240-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="rcr21240-cr-0011" contrib-type="author"><name name-style="western"><surname>Terashima</surname><given-names initials="T">Takeshi</given-names></name><xref rid="rcr21240-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="rcr21240-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Respiratory Medicine</named-content>
+<institution>Tokyo Dental College Ichikawa General Hospital</institution>
+<city>Ichikawa</city>
+<country country="JP">Japan</country>
+</aff><aff id="rcr21240-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Infectious Diseases</named-content>
+<institution>Keio University School of Medicine</institution>
+<city>Shinjuku‐ku</city>
+<country country="JP">Japan</country>
+</aff><aff id="rcr21240-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Ophthalmology</named-content>
+<institution>Keio University School of Medicine</institution>
+<city>Shinjuku‐ku</city>
+<country country="JP">Japan</country>
+</aff><aff id="rcr21240-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Otorhinolaryngology</named-content>
+<institution>Tokyo Dental College Ichikawa General Hospital</institution>
+<city>Ichikawa</city>
+<country country="JP">Japan</country>
+</aff><aff id="rcr21240-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Center for Medical Genetics</named-content>
+<institution>Keio University School of Medicine</institution>
+<city>Shinjuku‐ku</city>
+<country country="JP">Japan</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Aoi Kuroda, Department of Respiratory Medicine, Tokyo Dental College, Ichikawa General Hospital, 5‐11‐13 Sugano, Ichikawa, Chiba 272‐8513, Japan.<break/>
+Email: <email>aoik02aoik02@gmail.com</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>31</day><month>10</month><year>2023</year></pub-date><pub-date pub-type="collection"><month>12</month><year>2023</year></pub-date><volume>11</volume><issue seq="80">12</issue><issue-id pub-id-type="pmc-issue-id">448226</issue-id><issue-id pub-id-type="doi">10.1002/rcr2.v11.12</issue-id><elocation-id>e01240</elocation-id><history><date date-type="received"><day>15</day><month>7</month><year>2023</year></date><date date-type="accepted"><day>23</day><month>10</month><year>2023</year></date></history><pub-history><event event-type="pmc-release"><date><day>31</day><month>10</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>01</day><month>11</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-09-27 10:25:44.963"><day>27</day><month>09</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2023 The Authors. <italic toggle="yes">Respirology Case Reports</italic> published by John Wiley &amp; Sons Australia, Ltd on behalf of The Asian Pacific Society of Respirology.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="RCR2-11-e01240.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:RCR2-11-e01240.pdf"/><abstract><title>Abstract</title><p>Bronchiectasis is a chronic respiratory condition characterized by irreversible bronchial dilation, often caused by infection or inflammation. It can be associated with primary ciliary dyskinesia (PCD), a hereditary disorder affecting cilia function in various organs and flagella. PCD's genetic heterogeneity leads to varying disease severity. PCD may be more prevalent in Asia, but its diagnosis is often delayed in Japan. This study reviewed a case of PCD and retinitis pigmentosa (RP) with the relevant literature. The patient had a persistent cough, sputum, and diffuse bronchiectasis. He was diagnosed with a combination of PCD and RP, with the presence of an X‐linked retinitis pigmentosa GTPase regulator (<italic toggle="no">RPGR</italic>) variant confirmed through electron microscopy, retinal scan, and genetic testing. Although co‐occurrence of bronchiectasis and RP is rare, PCD should be considered in cases of persistent wet cough in childhood or unidentified bronchiectasis aetiology. Ophthalmologists should consider concomitant PCD in RP patients<italic toggle="no">.</italic>
+</p></abstract><abstract abstract-type="graphical"><p>This study reviewed a case of primary ciliary dyskinesia (PCD) and retinitis pigmentosa (RP) with the relevant literature. The patient had a persistent cough, sputum, and diffuse bronchiectasis. He was diagnosed with a combination of PCD and RP, with the presence of an X‐linked retinitis pigmentosa GTPase regulator (RPGR) variant confirmed through electron microscopy, retinal scan, and genetic testing. Although co‐occurrence of bronchiectasis and RP is rare, PCD should be considered in cases of persistent wet cough in childhood or unidentified bronchiectasis aetiology. Ophthalmologists should consider concomitant PCD in RP patients.<boxed-text position="anchor" content-type="graphic" id="rcr21240-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="RCR2-11-e01240-g001.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="rcr21240-kwd-0001">bronchiectasis</kwd><kwd id="rcr21240-kwd-0002">inherited retinal dystrophy</kwd><kwd id="rcr21240-kwd-0003">primary ciliary dyskinesia</kwd><kwd id="rcr21240-kwd-0004">retinitis pigmentosa</kwd><kwd id="rcr21240-kwd-0005">retinitis pigmentosa GTPase regulator</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Japan Science and Technology Agency (JST) PRESTO program</funding-source><award-id>JPMJPR21R7</award-id></award-group><award-group id="funding-0002"><funding-source><institution-wrap><institution>Japan Agency for Medical Research and Development
+</institution><institution-id institution-id-type="doi">10.13039/100009619</institution-id></institution-wrap></funding-source><award-id>21fk0108621h0001</award-id><award-id>21wm0325044h0001</award-id></award-group><award-group id="funding-0003"><funding-source>Institute for Rare and Undiagnosed Diseases (IRUD)</funding-source><award-id>JP22ek0109549</award-id></award-group></funding-group><counts><fig-count count="3"/><table-count count="1"/><page-count count="5"/><word-count count="3479"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2023</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.3.4 mode:remove_FC converted:31.10.2023</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="rcr21240-cit-9001">
+<string-name name-style="western">
+<surname>Kuroda</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Namkoong</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iwami</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsutsumi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakajima</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shinoda</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>X ‐linked inheritance of primary ciliary dyskinesia and retinitis pigmentosa due to <italic toggle="no">RPGR</italic> variant: A case report and literature review</article-title>. <source>Respirology Case Reports</source>. <year>2023</year>;<volume>11</volume>:<elocation-id>e01240</elocation-id>. <pub-id pub-id-type="doi">10.1002/rcr2.1240</pub-id>
+<pub-id pub-id-type="pmcid">PMC10616737</pub-id><pub-id pub-id-type="pmid">37915370</pub-id></mixed-citation>
+</p><fn-group id="rcr21240-ntgp-0001"><fn id="rcr21240-note-0001"><p>
+<bold>Associate Editor:</bold> Lucy Morgan</p></fn></fn-group></notes></front><body id="rcr21240-body-0001"><sec id="rcr21240-sec-0001"><title>INTRODUCTION</title><p>Bronchiectasis is characterized by excessive mucus production, causing bronchial dilation. It affects approximately 350,000–500,000 individuals in the United States,<xref rid="rcr21240-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> with an annual incidence of 7 per 1000 individuals aged 65 and older.<xref rid="rcr21240-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> The potential causes of bronchiectasis include nontuberculous mycobacteria, diffuse panbronchiolitis, sinus bronchial syndrome, childhood lung infections, and cystic fibrosis. Diagnostic algorithms utilizing nasal nitric oxide (NO) measurements, high‐speed video microscopy (HSVM), transmission electron microscopy (TEM), and genetic testing, can aid in the diagnosis of primary ciliary dyskinesia (PCD),<xref rid="rcr21240-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> although diagnostic criteria remain unclear in Japan. Non‐specific bronchiectasis symptoms, including chronic cough and sputum contribute to delayed diagnosis, and the underlying cause may remain unknown. We present a case of PCD suspected based on the presence of juvenile bronchiectasis and retinitis pigmentosa (RP), revealing a retinitis pigmentosa GTPase regulator (<italic toggle="yes">RPGR)</italic> gene abnormality. There are few reports of PCD and RP co‐occurrence and we include six further reported cases.</p></sec><sec id="rcr21240-sec-0002"><title>CASE REPORT</title><p>A 32‐year‐old male presented with a chronic, productive cough. He was diagnosed with RP due to night blindness before entering elementary school, similar to his maternal grandfather. Aged 8 years, he developed a persistent cough with sputum and was diagnosed with bronchiectasis. He also experienced recurrent bilateral otitis media. He resumed regular visits to our hospital after undergoing sinus surgery, aged 32 years.</p><p>Chest computed tomography (CT) revealed marked diffuse bronchiectasis in both lungs (Figure <xref rid="rcr21240-fig-0001" ref-type="fig">1</xref>), and the patient experienced a persistent cough, green sputum, and intermittent low‐grade fever. Bronchoscopy was performed; the bronchial lavage fluid was neutrophil‐dominant with no predominant bacteria. A dose of 600 mg/day of erythromycin was initiated, and the sputum and fever mildly improved. Blood tests were performed every 3 months, and the C‐reactive protein (CRP) levels remained between 2 and 3 mg/L. Over a period of 2 years, the cough became more severe, and CRP levels were consistently 5–6 mg/L. The patient's weight fell from 65 to 54 kg over 5 years. CT revealed worsening bronchiectasis and worsening of the wet cough disrupted daily life. PCD was suspected based on the RP and worsening juvenile bronchiectasis. Nasal NO measurement is available in limited facilities in Japan,<xref rid="rcr21240-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="rcr21240-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> therefore, a morphological examination of the respiratory cilia was used as a PCD screening tool. The mucosa was surgically harvested from both inferior turbinates. TEM of the samples revealed sparse cilia with interspersed microvilli in the longitudinal section of the epithelial cell layer.</p><fig position="float" fig-type="FIGURE" id="rcr21240-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Chest radiograph and computed tomography. Prominent bronchiectasis was observed predominantly in the right upper lobe and both lower lobes of the lungs. Some cases of bronchiectasis exhibit cystic dilatation and contain mucous plugs.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="RCR2-11-e01240-g003.jpg"/></fig><p>The absence of outer dynein arms (ODA) in most microtubule doublets and inner dynein arms (IDA) in all microtubule doublets was observed (Figure <xref rid="rcr21240-fig-0002" ref-type="fig">2A</xref>). There were disruptions of the 9 + 2 symmetry of the microtubules and the absence of the whole part of the IDA structure from all the microtubular doublets (Figure <xref rid="rcr21240-fig-0002" ref-type="fig">2B</xref>). According to the ‘international consensus guideline for reporting transmission electron microscopy results in the diagnosis of primary ciliary dyskinesia’, these abnormalities are categorized as Class 1 defects, strongly suggesting PCD.<xref rid="rcr21240-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+</p><fig position="float" fig-type="FIGURE" id="rcr21240-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Electron micrographs of transverse sections of the axonemes of the patient's nasal cilia (×200,000). (A) Absence of outer dynein arms (ODA, dashed white arrow) in seven of the nine outer microtubule doublets and of inner dynein arms (IDA, white arrow) in all nine outer microtubule doublets. There is also a complete loss of central microtubules (black arrow). (B) Disruptions of the 9 + 2 symmetry of the microtubules (hatched arrow) and absence of the whole part of the IDA structure from all the microtubular doublets (white arrow). There is also a partial loss of central microtubules (black arrow).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="RCR2-11-e01240-g002.jpg"/></fig><p>As the patient had young children and desired further testing for future planning, he was referred to the Center for Medical Genetics at Keio University School of Medicine to determine the causative gene and then to the Initiative on Rare and Undiagnosed Diseases (IRUD), led by the Japan Agency for Medical Research and Development (AMED), that diagnoses rare, intractable, and new diseases through genetic testing, where conventional medical methods are ineffective.<xref rid="rcr21240-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Blood samples were collected and genomic deoxyribonucleic acid (DNA) was extracted from the whole blood. Genomic DNA was enriched for target regions using the Twist Comprehensive Exome Panel (Twist Bioscience, San Francisco, United States), and exome sequencing was performed using NovaSeq 6000 (Illumina Inc., San Diego, United States). Exome analysis identified a heterozygous <italic toggle="yes">RPGR</italic> variant (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001034853.2">NM_001034853.2</ext-link>), that is, c.1234C &gt; T, p.(Arg412Ter). The presence of this nonsense variant was confirmed using Sanger sequencing. This rare variant is registered as pathogenic in ClinVar<xref rid="rcr21240-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> and has not been reported in gnomAD or any representative Japanese database.</p><p>Given the progression of respiratory symptoms, a PCD diagnosis is plausible. At present, the pulmonary function remains intact; however, the patient is amenable to various future medical interventions, such as vaccination, physical rehabilitation, nutritional guidance, psychological counselling, and lung transplantation, if necessary.</p></sec><sec sec-type="discussion" id="rcr21240-sec-0003"><title>DISCUSSION</title><p>We diagnosed a 38‐year‐old male who had been diagnosed with bronchiectasis and inherited RP in childhood, with PCD. Further investigation revealed that both PCD and RP were caused by X chromosomal <italic toggle="yes">RPGR</italic> gene abnormalities.</p><p>PCD is a rare genetic disorder causing abnormalities in flagella and cilia. Typical PCD symptoms include neonatal dyspnoea, an early onset cough, sputum production, recurrent lower respiratory tract infection, bronchiectasis, otitis media, and sinusitis.</p><p>Although several algorithms can aid PCD diagnosis using nasal NO measurement, HSVM, TEM, and genetic testing, the diagnostic criteria remain unclear in Asia. Most diagnostic methods are multi‐phase and not covered by insurance. Although nasal NO is used for PCD screening elsewhere, this measurement is only available in a few facilities throughout Japan.<xref rid="rcr21240-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="rcr21240-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Therefore, TEM is the primary diagnosis method for PCD in Japan.<xref rid="rcr21240-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+</p><p>In patients with suspected PCD, diagnosis can be confirmed through genetic testing. The most common pattern of inheritance is autosomal recessive, although X‐chromosome and autosomal dominant inheritances have also been observed. Over 40 PCD‐associated genetic variants have been identified.<xref rid="rcr21240-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> A study of 244 Chinese individuals from 52 studies reported that <italic toggle="yes">DNAH5, DNAH11, CCDC39</italic>, and <italic toggle="yes">CCDC40</italic> were the most frequently detected variants and that the spectrum was similar to that observed in Western countries, except for a higher frequency of HYDIN1 variants. The frequency of PCD in Japan is estimated to be one in 8000–10,000.<xref rid="rcr21240-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> The PCD gene variant may have a higher prevalence in Asia compared with Europe and the United States.<xref rid="rcr21240-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> A recent report suggests that PCD is genetically heterogeneous between different ethnicities, and Japanese PCD patients have a characteristic genetic spectrum.<xref rid="rcr21240-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+</p><p>Most patients with PCD develop bronchiectasis, which is common and increasing in incidence in Asia.<xref rid="rcr21240-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="rcr21240-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="rcr21240-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> The average age of PCD diagnosis in the Chinese population is 13.1 years, later than the age of diagnosis in Europe (5.3 years).<xref rid="rcr21240-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> A meta‐analysis also showed later PCD diagnosis in Japan, with 46.8% of cases diagnosed at 18 years or older.<xref rid="rcr21240-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+</p><p>Inherited retinal dystrophy (IRD) is a comprehensive term for progressive disorders caused by genetic variants. To date, more than 300 distinct genetic variants have been identified. RP is the most prevalent form of IRD and causes extensive degeneration of photoreceptors and the retinal pigment epithelium. This degeneration results in progressive visual impairment and is the second leading cause of visual impairment in Japan. The frequency of RP is approximately 1 in 4000–5000. The mode of inheritance can be autosomal recessive, autosomal dominant, or X‐linked. In 1996, the <italic toggle="yes">RPGR</italic> gene was identified as the causative gene for RP.<xref rid="rcr21240-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> A genetic panel analysis of 677 Danish individuals with diagnosed or suspected inherited RP revealed that approximately half had some genetic abnormality, with approximately 17% being <italic toggle="yes">RPGR</italic> variants.<xref rid="rcr21240-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> A study that analysed 1210 Japanese families with IRDs reported that 12% of RP cases were X‐linked, with <italic toggle="yes">RPGR</italic> being the causative gene in approximately 67% of cases. Mammalian photoreceptors are equipped with specialized connecting cilia that link their inner and outer segments, where the <italic toggle="yes">RPGR</italic> protein localizes. The mechanism underlying the ocular phenotype in patients with the <italic toggle="yes">RPGR</italic> variant is thought to be due to dysfunction of the photoreceptors connecting the cilia, and is currently being studied.<xref rid="rcr21240-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+</p><p>The <italic toggle="yes">RPGR</italic> gene was discovered approximately 30 years ago. Although the number of PCD studies has increased in recent years owing to the proliferation of genetic diagnostic techniques, few case reports exist on the co‐occurrence of RP and PCD, with only six cases identified to date (Table <xref rid="rcr21240-tbl-0001" ref-type="table">1</xref>).</p><table-wrap position="float" id="rcr21240-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Case reports of the co‐occurrence of RP and PCD.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">No.</th><th align="left" valign="bottom" rowspan="1" colspan="1">Publication</th><th align="left" valign="bottom" rowspan="1" colspan="1">Region/race</th><th align="left" valign="bottom" rowspan="1" colspan="1">Gene</th><th align="left" valign="bottom" rowspan="1" colspan="1">Pedigree of family</th><th align="left" valign="bottom" rowspan="1" colspan="1">References</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1992</td><td align="left" valign="top" rowspan="1" colspan="1">Netherland</td><td align="left" valign="top" rowspan="1" colspan="1">RP3 locus (in Xp21.1‐p11.4)</td><td align="left" valign="top" rowspan="1" colspan="1">Four generations</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="rcr21240-bib-0015" ref-type="bibr">15</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="left" valign="top" rowspan="1" colspan="1">2003</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001034853.2">NM_001034853.2</ext-link>:c.517G &gt; C</td><td align="left" valign="top" rowspan="1" colspan="1">Six generations</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="rcr21240-bib-0016" ref-type="bibr">16</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="left" valign="top" rowspan="1" colspan="1">2003</td><td align="left" valign="top" rowspan="1" colspan="1">UK</td><td align="left" valign="top" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001034853.2">NM_001034853.2</ext-link>:c.789_790del</td><td align="left" valign="top" rowspan="1" colspan="1">Four generations</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="rcr21240-bib-0017" ref-type="bibr">17</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">4</td><td align="left" valign="top" rowspan="1" colspan="1">2006</td><td align="left" valign="top" rowspan="1" colspan="1">France</td><td align="left" valign="top" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001034853.2">NM_001034853.2</ext-link>:c.572_619 + 9del</td><td align="left" valign="top" rowspan="1" colspan="1">Two generations</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="rcr21240-bib-0018" ref-type="bibr">18</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">5</td><td rowspan="2" align="left" valign="top" colspan="1">2012</td><td align="left" valign="top" rowspan="1" colspan="1">Poland</td><td align="left" valign="top" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001034853.2">NM_001034853.2</ext-link>:c.154G &gt; A</td><td align="left" valign="top" rowspan="1" colspan="1">Seven generations</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="rcr21240-bib-0019" ref-type="bibr">19</xref>, <xref rid="rcr21240-bib-0020" ref-type="bibr">20</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">6</td><td align="left" valign="top" rowspan="1" colspan="1">Australia</td><td align="left" valign="top" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001034853.2">NM_001034853.2</ext-link>:c.824G &gt; T</td><td align="left" valign="top" rowspan="1" colspan="1">de novo</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="rcr21240-bib-0020" ref-type="bibr">20</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Present case</td><td align="left" valign="top" rowspan="1" colspan="1">2023</td><td align="left" valign="top" rowspan="1" colspan="1">Japan</td><td align="left" valign="top" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001034853.2">NM_001034853.2</ext-link>:c.1234C &gt; T</td><td align="left" valign="top" rowspan="1" colspan="1">Three generations</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr></tbody></table></table-wrap><p>In 1980, the nasal cilia in patients with RP who frequently had concurrent sinusitis and bronchiectasis demonstrated microstructural abnormalities under TEM. An X‐linked gene was subsequently identified in a family with multiple members with RP, and seven of the 10 affected males had evidence of recurrent respiratory infections or biopsy evidence of PCD.<xref rid="rcr21240-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> All three affected male members of a family with X‐linked RP presented with hearing loss and recurrent infections of the upper respiratory tract.<xref rid="rcr21240-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> In a family affected by X‐linked RP in the UK, three of four impacted male members exhibited a persistent pattern of chest infections from an early age, continuing into adulthood.<xref rid="rcr21240-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> In a family from France affected by X‐linked RP, both impacted male members displayed recurring episodes of bronchitis, sinusitis, and otitis media persisting from an early age.<xref rid="rcr21240-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> A study of a seven‐generation family with X‐linked inheritance of both RP and PCD reported that four of the 14 male members with RP were also diagnosed with PCD, suggesting a potential association.<xref rid="rcr21240-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="rcr21240-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> A 17‐year‐old male with no family history of RP or PCD exhibited progressive symptoms of RP and diagnostic indications for PCD from age 2 years.<xref rid="rcr21240-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>
+</p><p>This study presents the case of a 38‐year‐old male diagnosed with combined PCD and RP caused by an <italic toggle="yes">RPGR</italic> gene variant. Although reports of PCD have increased in recent years, this is the seventh reported case of concurrent PCD and RP. Patients with PCD often reach adulthood without a diagnosis unless they have a typical clinical course, such as requiring neonatal intensive care or experiencing situs inversus. PCD and RP are difficult to treat at present; however, early diagnosis allows the implementation of management strategies that can halt disease progression. The diagnosis rate of PCD may increase if physicians proactively consider PCD as a differential when patients present with a wet cough or bronchiectasis since childhood and if ophthalmologists are aware that PCD may occur in combination with RP.</p></sec><sec id="rcr21240-sec-0004"><title>AUTHOR CONTRIBUTIONS</title><p>All the authors have read and approved the final version of the manuscript. Aoi Kuroda wrote the manuscript. Ho Namkoong, Eri Iwami, Akihiro Tsutsumi, and Takahiro Nakajima collected patient information. Ho Namkoong, Hisato Suzuki, and Jiro Iimura made the clinical diagnoses. Hajime Shinoda and Kenjiro Kosaki performed the genetic analyses and genetic counselling of the patient. Ho Namkoong and Takeshi Terashima reviewed and supervised the manuscript.</p></sec><sec id="rcr21240-sec-0006"><title>FUNDING INFORMATION</title><p>This study was supported by grants from the Japan Agency for Medical Research and Development (AMED) (21fk0108621h0001, 21wm0325044h0001) and the Japan Science and Technology Agency (JST) PRESTO program (JPMJPR21R7) to HN, and a grant from the Institute for Rare and Undiagnosed Diseases (IRUD) (JP22ek0109549) to HS and KK.</p></sec><sec sec-type="COI-statement" id="rcr21240-sec-0007"><title>CONFLICT OF INTEREST STATEMENT</title><p>None declared.</p></sec><sec id="rcr21240-sec-0008"><title>ETHICS STATEMENT</title><p>The authors declare that appropriate written informed consent was obtained for the publication of this manuscript and accompanying images.</p></sec></body><back><ack id="rcr21240-sec-0005"><title>ACKNOWLEDGMENTS</title><p>We thank the patient for his support and for providing informed consent.</p></ack><sec sec-type="data-availability" id="rcr21240-sec-0010"><title>DATA AVAILABILITY STATEMENT</title><p>The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.</p></sec><ref-list id="rcr21240-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="rcr21240-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="rcr21240-cit-0001">
+<string-name name-style="western">
+<surname>Weycker</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hansen</surname>
+<given-names>GL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seifer</surname>
+<given-names>FD</given-names>
+</string-name>. <article-title>Prevalence and incidence of noncystic fibrosis bronchiectasis among US adults in 2013</article-title>. <source>Chron Respir Dis</source>. <year>2017</year>;<volume>14</volume>:<fpage>377</fpage>–<lpage>384</lpage>. <pub-id pub-id-type="doi">10.1177/1479972317709649</pub-id>
+<pub-id pub-id-type="pmid">28555504</pub-id><pub-id pub-id-type="pmcid">PMC5729734</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="rcr21240-cit-0002">
+<string-name name-style="western">
+<surname>Henkle</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chan</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Curtis</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aksamit</surname>
+<given-names>TR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daley</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Winthrop</surname>
+<given-names>KL</given-names>
+</string-name>. <article-title>Characteristics and health‐care utilization history of patients with bronchiectasis in US Medicare enrollees with prescription drug plans, 2006 to 2014</article-title>. <source>Chest</source>. <year>2018</year>;<volume>154</volume>:<fpage>1311</fpage>–<lpage>1320</lpage>. <pub-id pub-id-type="doi">10.1016/j.chest.2018.07.014</pub-id>
+<pub-id pub-id-type="pmid">30055168</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="rcr21240-cit-0003">
+<string-name name-style="western">
+<surname>Nussbaumer</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kieninger</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tschanz</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Savas</surname>
+<given-names>ST</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Casaulta</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goutaki</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Diagnosis of primary ciliary dyskinesia: discrepancy according to different algorithms</article-title>. <source>ERJ Open Res</source>. <year>2021</year>;<volume>7</volume>:<fpage>353</fpage>–<lpage>2021</lpage>. <pub-id pub-id-type="doi">10.1183/23120541.00353-2021</pub-id>
+<pub-id pub-id-type="pmcid">PMC8558472</pub-id><pub-id pub-id-type="pmid">34729370</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="rcr21240-cit-0004">
+<string-name name-style="western">
+<surname>Morimoto</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hijikata</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nykamp</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Inaba</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guo</surname>
+<given-names>TC</given-names>
+</string-name>, et al. <article-title>Recurring large deletion in DRC1 (CCDC164) identified as causing primary ciliary dyskinesia in two Asian patients</article-title>. <source>Mol Genet Genomic Med</source>. <year>2019</year>;<volume>7</volume>:<elocation-id>e838</elocation-id>. <pub-id pub-id-type="doi">10.1002/mgg3.838</pub-id>
+<pub-id pub-id-type="pmid">31270959</pub-id><pub-id pub-id-type="pmcid">PMC6687623</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="rcr21240-cit-0005">
+<string-name name-style="western">
+<surname>Takeuchi</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kitano</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chiyonobu</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abo</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ikegami</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Copy number variation in DRC1 is the major cause of primary ciliary dyskinesia in the Japanese population</article-title>. <source>Mol Genet Genomic Med.</source>
+<year>2020</year>;<volume>8</volume>:<elocation-id>e1137</elocation-id>. <pub-id pub-id-type="doi">10.1002/mgg3.1137</pub-id>
+<pub-id pub-id-type="pmid">31960620</pub-id><pub-id pub-id-type="pmcid">PMC7057087</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="rcr21240-cit-0006">
+<string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boon</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brochhausen</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bukowy‐Bieryllo</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Santi</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goggin</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>International consensus guideline for reporting transmission electron microscopy results in the diagnosis of primary ciliary dyskinesia (BEAT PCD TEM criteria)</article-title>. <source>Eur Respir J</source>. <year>2020</year>;<volume>55</volume>:<elocation-id>1900725</elocation-id>. <pub-id pub-id-type="doi">10.1183/13993003.00725-2019</pub-id>
+<pub-id pub-id-type="pmid">32060067</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="rcr21240-cit-0007">
+<string-name name-style="western">
+<surname>Takahashi</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Date</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oi</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adachi</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Imanishi</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kimura</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Six years' accomplishment of the initiative on rare and undiagnosed diseases: nationwide project in Japan to discover causes, mechanisms, and cures</article-title>. <source>J Hum Genet</source>. <year>2022</year>;<volume>67</volume>:<fpage>505</fpage>–<lpage>513</lpage>. <pub-id pub-id-type="doi">10.1038/s10038-022-01025-0</pub-id>
+<pub-id pub-id-type="pmid">35318459</pub-id><pub-id pub-id-type="pmcid">PMC9402437</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="rcr21240-cit-0008">
+<string-name name-style="western">
+<surname>Jespersgaard</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fang</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bertelsen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dang</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jensen</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>Molecular genetic analysis using targeted NGS analysis of 677 individuals with retinal dystrophy</article-title>. <source>Sci Rep</source>. <year>2019</year>;<volume>9</volume>:<fpage>1219</fpage>. <pub-id pub-id-type="doi">10.1038/s41598-018-38007-2</pub-id>
+<pub-id pub-id-type="pmid">30718709</pub-id><pub-id pub-id-type="pmcid">PMC6362094</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="rcr21240-cit-0009">
+<string-name name-style="western">
+<surname>Inaba</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Furuhata</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morimoto</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rahman</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Takahashi</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hijikata</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Primary ciliary dyskinesia in Japan: systematic review and meta‐analysis</article-title>. <source>BMC Pulm Med</source>. <year>2019</year>;<volume>19</volume>:<fpage>135</fpage>. <pub-id pub-id-type="doi">10.1186/s12890-019-0897-4</pub-id>
+<pub-id pub-id-type="pmid">31345208</pub-id><pub-id pub-id-type="pmcid">PMC6659197</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="rcr21240-cit-0010">
+<string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Primary ciliary dyskinesia in the genomics age</article-title>. <source>Lancet Respir Med</source>. <year>2020</year>;<volume>8</volume>:<fpage>202</fpage>–<lpage>216</lpage>. <pub-id pub-id-type="doi">10.1016/S2213-2600(19)30374-1</pub-id>
+<pub-id pub-id-type="pmid">31624012</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="rcr21240-cit-0011">
+<string-name name-style="western">
+<surname>O'Callaghan</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chetcuti</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moya</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>High prevalence of primary ciliary dyskinesia in a British Asian population</article-title>. <source>Arch Dis Child</source>. <year>2010</year>;<volume>95</volume>:<fpage>51</fpage>–<lpage>52</lpage>. <pub-id pub-id-type="doi">10.1136/adc.2009.158493</pub-id>
+<pub-id pub-id-type="pmid">19720631</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="rcr21240-cit-0012">
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feng</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yano</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Masuda</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nagao</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gotoh</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Characteristic genetic spectrum of primary ciliary dyskinesia in Japanese patients and global ethnic heterogeneity: population‐based genomic variation database analysis</article-title>. <source>J Hum Genet</source>. <year>2023</year>;<volume>68</volume>:<fpage>455</fpage>–<lpage>461</lpage>. <pub-id pub-id-type="doi">10.1038/s10038-023-01142-4</pub-id>
+<pub-id pub-id-type="pmid">36864285</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="rcr21240-cit-0013">
+<string-name name-style="western">
+<surname>Choi</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nam</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kyoung</surname>
+<given-names>DS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sim</surname>
+<given-names>YS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Park</surname>
+<given-names>HY</given-names>
+</string-name>, et al. <article-title>Population‐based prevalence of bronchiectasis and associated comorbidities in South Korea</article-title>. <source>Eur Respir J</source>. <year>2019</year>;<volume>54</volume>:<elocation-id>1900194</elocation-id>. <pub-id pub-id-type="doi">10.1183/13993003.00194-2019</pub-id>
+<pub-id pub-id-type="pmid">31048349</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="rcr21240-cit-0014">
+<string-name name-style="western">
+<surname>Feng</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sun</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sun</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>G</given-names>
+</string-name>, et al. <article-title>Increasing prevalence and burden of bronchiectasis in urban Chinese adults, 2013–2017: a nationwide population‐based cohort study</article-title>. <source>Respir Res</source>. <year>2022</year>;<volume>23</volume>:<fpage>111</fpage>. <pub-id pub-id-type="doi">10.1186/s12931-022-02023-8</pub-id>
+<pub-id pub-id-type="pmid">35509081</pub-id><pub-id pub-id-type="pmcid">PMC9066779</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="rcr21240-cit-0015">
+<string-name name-style="western">
+<surname>Kadowaki</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yano</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wakabayashi</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kobayashi</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ishikawa</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kimura</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>An analysis of etiology, causal pathogens, imaging patterns, and treatment of Japanese patients with bronchiectasis</article-title>. <source>Respir Investig</source>. <year>2015</year>;<volume>53</volume>:<fpage>37</fpage>–<lpage>44</lpage>. <pub-id pub-id-type="doi">10.1016/j.resinv.2014.09.004</pub-id>
+<pub-id pub-id-type="pmid">25542602</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="rcr21240-cit-0016">
+<string-name name-style="western">
+<surname>Peng</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gao</surname>
+<given-names>YH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xie</surname>
+<given-names>JQ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>He</surname>
+<given-names>XW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>CC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>
+<given-names>JF</given-names>
+</string-name>, et al. <article-title>Clinical and genetic spectrum of primary ciliary dyskinesia in Chinese patients: a systematic review</article-title>. <source>Orphanet J Rare Dis</source>. <year>2022</year>;<volume>17</volume>:<fpage>283</fpage>. <pub-id pub-id-type="doi">10.1186/s13023-022-02427-1</pub-id>
+<pub-id pub-id-type="pmid">35854386</pub-id><pub-id pub-id-type="pmcid">PMC9295413</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="rcr21240-cit-0017">
+<string-name name-style="western">
+<surname>Meindl</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dry</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Herrmann</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manson</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ciccodicola</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Edgar</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>A gene (<italic toggle="yes">RPGR</italic>) with homology to the RCC1 guanine nucleotide exchange factor is mutated in X–linked retinitis pigmentosa (RP3)</article-title>. <source>Nat Genet</source>. <year>1996</year>;<volume>13</volume>:<fpage>35</fpage>–<lpage>42</lpage>. <pub-id pub-id-type="doi">10.1038/ng0596-35</pub-id>
+<pub-id pub-id-type="pmid">8673101</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="rcr21240-cit-0018">
+<string-name name-style="western">
+<surname>Megaw</surname>
+<given-names>RD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soares</surname>
+<given-names>DC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wright</surname>
+<given-names>AF</given-names>
+</string-name>. <article-title>
+<italic toggle="yes">RPGR</italic>: its role in photoreceptor physiology, human disease, and future therapies</article-title>. <source>Exp Eye Res</source>. <year>2015</year>;<volume>138</volume>:<fpage>32</fpage>–<lpage>41</lpage>. <pub-id pub-id-type="doi">10.1016/j.exer.2015.06.007</pub-id>
+<pub-id pub-id-type="pmid">26093275</pub-id><pub-id pub-id-type="pmcid">PMC4553903</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="rcr21240-cit-0019">
+<string-name name-style="western">
+<surname>van Dorp</surname>
+<given-names>DB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wright</surname>
+<given-names>AF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carothers</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bleeker‐Wagemakers</surname>
+<given-names>EM</given-names>
+</string-name>. <article-title>A family with RP3 type of X‐linked retinitis pigmentosa: an association with ciliary abnormalities</article-title>. <source>Hum Genet</source>. <year>1992</year>;<volume>88</volume>:<fpage>331</fpage>–<lpage>334</lpage>. <pub-id pub-id-type="doi">10.1007/BF00197269</pub-id>
+<pub-id pub-id-type="pmid">1733835</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="rcr21240-cit-0020">
+<string-name name-style="western">
+<surname>Iannaccone</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Breuer</surname>
+<given-names>DK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>XF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuo</surname>
+<given-names>SF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Normando</surname>
+<given-names>EM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Filippova</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Clinical and immunohistochemical evidence for an X linked retinitis pigmentosa syndrome with recurrent infections and hearing loss in association with an <italic toggle="yes">RPGR</italic> mutation</article-title>. <source>J Med Genet</source>. <year>2003</year>;<volume>40</volume>:<elocation-id>e118</elocation-id>. <pub-id pub-id-type="doi">10.1136/jmg.40.11.e118</pub-id>
+<pub-id pub-id-type="pmid">14627685</pub-id><pub-id pub-id-type="pmcid">PMC1735323</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="rcr21240-cit-0021">
+<string-name name-style="western">
+<surname>Zito</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Downes</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patel</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cheetham</surname>
+<given-names>ME</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ebenezer</surname>
+<given-names>ND</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jenkins</surname>
+<given-names>SA</given-names>
+</string-name>, et al. <article-title>
+<italic toggle="yes">RPGR</italic> mutation associated with retinitis pigmentosa, impaired hearing, and sinorespiratory infections</article-title>. <source>J Med Genet</source>. <year>2003</year>;<volume>40</volume>:<fpage>609</fpage>–<lpage>615</lpage>. <pub-id pub-id-type="doi">10.1136/jmg.40.8.609</pub-id>
+<pub-id pub-id-type="pmid">12920075</pub-id><pub-id pub-id-type="pmcid">PMC1735548</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="rcr21240-cit-0022">
+<string-name name-style="western">
+<surname>Moore</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Escudier</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roger</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tamalet</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pelosse</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marlin</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>
+<italic toggle="yes">RPGR</italic> is mutated in patients with a complex X linked phenotype combining primary ciliary dyskinesia and retinitis pigmentosa</article-title>. <source>J Med Genet</source>. <year>2006</year>;<volume>43</volume>:<fpage>326</fpage>–<lpage>333</lpage>. <pub-id pub-id-type="doi">10.1136/jmg.2005.034868</pub-id>
+<pub-id pub-id-type="pmid">16055928</pub-id><pub-id pub-id-type="pmcid">PMC2563225</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="rcr21240-cit-0023">
+<string-name name-style="western">
+<surname>Krawczyński</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Witt</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>PCD and RP: X‐linked inheritance of both disorders?</article-title>
+<source>Pediatr Pulmonol</source>. <year>2004</year>;<volume>38</volume>:<fpage>88</fpage>–<lpage>89</lpage>. <pub-id pub-id-type="doi">10.1002/ppul.30001</pub-id>
+<pub-id pub-id-type="pmid">15170879</pub-id></mixed-citation></ref><ref id="rcr21240-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="rcr21240-cit-0024">
+<string-name name-style="western">
+<surname>Bukowy‐Bieryłło</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ziętkiewicz</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loges</surname>
+<given-names>NT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wittmer</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Geremek</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olbrich</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>
+<italic toggle="yes">RPGR</italic> mutations might cause reduced orientation of respiratory cilia</article-title>. <source>Pediatr Pulmonol</source>. <year>2013</year>;<volume>48</volume>:<fpage>352</fpage>–<lpage>363</lpage>. <pub-id pub-id-type="doi">10.1002/ppul.22632</pub-id>
+<pub-id pub-id-type="pmid">22888088</pub-id></mixed-citation></ref></ref-list></back></article>

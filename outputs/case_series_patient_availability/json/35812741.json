@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Novel RSPH4A Variants Associated With Primary Ciliary Dyskinesia–Related Infertility in Three Chinese Families |\n| PMID                       | 35812741 |\n| DOI                        | 10.3389/fgene.2022.922287 |\n| Publication year           | 2022 |\n| Country                    | China |\n| Study design               | Case series / Family study |\n| Total study population     | 3 patients (plus family members) |\n| PCD population             | 3 patients |\n| Non-PCD/control population | Healthy controls mentioned for comparison, no individual data provided |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article presents three distinct patients (Patient 1, Patient 2, Patient 3) with individually identifiable clinical phenotypes (bronchiectasis, infertility, respiratory symptoms), diagnostic results (nNO levels, HSVA findings, genetic variants), and demographic data. Table 1 explicitly links these findings to specific patient identifiers. |\n| Main limitation               | Patient 2 died before some tests could be completed (e.g., nNO not reported for Patient 3, TEM not performed due to COVID-19). Some clinical details are summarized rather than exhaustively listed per patient in the text, but the table provides sufficient linkage. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 3                                       | Table 1, Case Presentation |\n| Age                 | Yes          | Individual | 3                                       | Table 1, Case Presentation |\n| Sex                 | Yes          | Individual | 3                                       | Table 1, Case Presentation |\n| Birth history       | Partial      | Individual | 3 (Consanguinity only)                  | Table 1 |\n| Clinical phenotypes | Yes          | Individual | 3                                       | Table 1, Case Presentation |\n| Neonatal history    | Unclear      | Not reported | 0                                     | Not explicitly detailed per patient |\n| Situs abnormalities | Yes          | Individual | 3 (All stated as no situs inversus)     | Case Presentation |\n| nNO                 | Partial      | Individual | 2                                       | Table 1, Case Presentation |\n| TEM                 | No           | Not reported | 0                                     | Discussion (not performed) |\n| HSVM                | Partial      | Individual | 2                                       | Table 1, Results |\n| IF                  | Partial      | Individual | 2                                       | Results (Patient 1 sperm, Patient 3 cilia) |\n| Genetic variants    | Yes          | Individual | 3                                       | Table 2, Results |\n| Final diagnosis     | Yes          | Individual | 3                                       | Abstract, Case Presentation |\n| Symptom onset       | Yes          | Individual | 3                                       | Table 1 (Childhood) |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 3.\n2. Number of individually identifiable patients: 3.\n3. Number of patients with individual clinical phenotype information: 3.\n4. Number of patients with individual diagnostic information: 3 (Genetics for all; nNO/HSVA for subsets).\n5. Number of patients with both individual clinical and diagnostic information: 3.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 3.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Patient 1 was a 22-year-old male... Patient 2 was a 34-year-old female... Patient 3 was a 45-year-old female\" | Case Presentation | Explicit identification of three distinct individuals. |\n| Clinical Phenotype Linkage | \"They all presented over 10 years of history of chronic cough, daily nasal congestion, and yellowish purulent... HRCT showed bronchiectasis in all patients\" | Case Presentation | Group statement applies to all 3 identified patients. |\n| Diagnostic Linkage (nNO) | \"The nasal nitric oxide level was markedly reduced both in patient 1 (24.6 nl/min) and patient 2 (6.6 nl/min).\" | Case Presentation | Specific values linked to specific patients. |\n| Diagnostic Linkage (Genetics) | \"Novel compound heterozygous variants... were detected in this patient [Patient 1]... Two homozygous RSPH4A variants... were detected, respectively [Patients 2 and 3].\" | Abstract, Results | Genetic variants clearly attributed to specific patients. |\n| Diagnostic Linkage (HSVA) | \"HSVA showed that most of the cilia in patients 1 and 3 were with abnormal rotational movement.\" | Abstract, Results | Functional test results linked to Patients 1 and 3. |\n| Outcome Linkage | \"Patient 2 died of pulmonary infection and respiratory failure at the age of 35 during follow-up.\" | Abstract, Case Presentation | Mortality outcome linked to Patient 2. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Videos S1-S3, Supplementary Tables S1-S2).\n- **Content included in Markdown:** No, only references to them are present.\n- **Potential additional patient data:** Supplementary Table S2 contains literature review data on other patients, not the current cohort. Supplementary videos show ciliary beating but do not add new tabular patient-level data beyond what is in the main text.\n- **Requires further review:** No, the main text provides sufficient patient-level data for classification A1.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides clear, linked individual data for three patients, including demographics, clinical symptoms, diagnostic test results (genetic, functional, biochemical), and outcomes. This fits the criteria for high-quality patient-level extraction.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Novel RSPH4A Variants Associated With Primary Ciliary Dyskinesia–Related Infertility in Three Chinese Families",
+    "doi": "10.3389/fgene.2022.922287",
+    "pmid": "35812741",
+    "publication_year": 2022,
+    "country": "China",
+    "study_design": "Case series / Family study",
+    "study_population": {
+      "total_population": 3,
+      "pcd_population": 3,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Three distinct patients are individually identified with linked clinical phenotypes, demographic data, and diagnostic results (genetic, nNO, HSVA).",
+      "main_limitation": "TEM was not performed; some diagnostic tests (nNO, HSVA) were missing for one or two patients.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 3,
+      "patients_with_individual_phenotypes": 3,
+      "patients_with_individual_diagnostic_data": 3,
+      "patients_with_linked_clinical_and_diagnostic_data": 3,
+      "patients_with_pre_diagnostic_information": 3
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "neonatal_history": {
+        "availability": "Unclear",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "IF": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 lists 'Onset' as 'Childhood' for all three patients. Case presentation describes >10 years of chronic cough and nasal congestion prior to diagnosis.",
+      "limitations": "Specific age at first symptom is not numerically reported, only categorized as childhood."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "Patient 1 was a 22-year-old male... Patient 2 was a 34-year-old female... Patient 3 was a 45-year-old female",
+        "section_or_table": "Case Presentation",
+        "interpretation": "Explicitly identifies three unique patients."
+      },
+      {
+        "judgment": "Clinical Phenotype Linkage",
+        "original_text": "HRCT showed bronchiectasis in all patients",
+        "section_or_table": "Case Presentation",
+        "interpretation": "Links radiological finding to the group of 3 identified patients."
+      },
+      {
+        "judgment": "Diagnostic Linkage (nNO)",
+        "original_text": "The nasal nitric oxide level was markedly reduced both in patient 1 (24.6 nl/min) and patient 2 (6.6 nl/min).",
+        "section_or_table": "Case Presentation",
+        "interpretation": "Specific quantitative diagnostic value linked to specific patient IDs."
+      },
+      {
+        "judgment": "Genetic Linkage",
+        "original_text": "Novel compound heterozygous variants... were detected in this patient [Patient 1]... Two homozygous RSPH4A variants... were detected, respectively [Patients 2 and 3].",
+        "section_or_table": "Abstract",
+        "interpretation": "Genetic variants are clearly attributed to individual patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains fully linked patient-level data for three individuals, covering demographics, clinical history, and multiple diagnostic modalities."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "35812741",
+    "model": "qwen3.8-flash",
+    "content_sha256": "119fa1e9429d010909fc58e846064c2a645797acb5ed7441d12dae6371c89bb5",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:53:51.589729+00:00"
+  }
+}

@@ -1,0 +1,800 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="mgg32235" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Mol Genet Genomic Med</journal-id><journal-id journal-id-type="iso-abbrev">Mol Genet Genomic Med</journal-id><journal-id journal-id-type="pmc-domain-id">2232</journal-id><journal-id journal-id-type="pmc-domain">mggmopen</journal-id><journal-id journal-id-type="nlm-id">101603758</journal-id><journal-id journal-id-type="publisher-id">MGG3</journal-id><journal-title-group><journal-title>Molecular Genetics &amp; Genomic Medicine</journal-title></journal-title-group><issn pub-type="epub">2324-9269</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10496049</article-id><article-id pub-id-type="pmcid-ver">PMC10496049.1</article-id><article-id pub-id-type="pmcaid">10496049</article-id><article-id pub-id-type="pmcaiid">10496049</article-id><article-id pub-id-type="pmid">37469238</article-id><article-id pub-id-type="doi">10.1002/mgg3.2235</article-id><article-id pub-id-type="publisher-id">MGG32235</article-id><article-id pub-id-type="other">MGG3-2023-03-0404.R1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Clinical Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Clinical Reports</subject></subj-group></article-categories><title-group><article-title>A novel heterozygous variant of <italic toggle="no">FOXJ1</italic> in a Chinese female with primary ciliary dyskinesia and hydrocephalus: A case report and literature review</article-title><alt-title alt-title-type="left-running-head">Gao et al.</alt-title></title-group><contrib-group><contrib id="mgg32235-cr-0001" contrib-type="author"><name name-style="western"><surname>Gao</surname><given-names initials="S">Shiyang</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0005-1338-6891</contrib-id><address><email>g13898199031@163.com</email></address><xref rid="mgg32235-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mgg32235-cr-0002" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="Q">Qianwen</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8115-982X</contrib-id><xref rid="mgg32235-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mgg32235-cr-0003" contrib-type="author"><name name-style="western"><surname>Feng</surname><given-names initials="B">Biyun</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0828-3036</contrib-id><xref rid="mgg32235-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mgg32235-cr-0004" contrib-type="author"><name name-style="western"><surname>Gu</surname><given-names initials="S">Shili</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0003-6466-4551</contrib-id><xref rid="mgg32235-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mgg32235-cr-0005" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="Z">Zhiying</given-names></name><xref rid="mgg32235-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mgg32235-cr-0006" contrib-type="author"><name name-style="western"><surname>Sun</surname><given-names initials="L">Lianping</given-names></name><xref rid="mgg32235-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mgg32235-cr-0007" contrib-type="author"><name name-style="western"><surname>Yao</surname><given-names initials="RE">Ru‐en</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4147-5291</contrib-id><xref rid="mgg32235-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="mgg32235-cr-0008" contrib-type="author"><name name-style="western"><surname>Yu</surname><given-names initials="T">Tingting</given-names></name><xref rid="mgg32235-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="mgg32235-cr-0009" contrib-type="author" corresp="yes"><name name-style="western"><surname>Ding</surname><given-names initials="Y">Yu</given-names></name><xref rid="mgg32235-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>dingyuscmc@sohu.com</email></address></contrib><contrib id="mgg32235-cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Wang</surname><given-names initials="X">Xiumin</given-names></name><xref rid="mgg32235-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>wangxiumin1019@126.com</email></address></contrib></contrib-group><aff id="mgg32235-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology, Metabolism and Genetics, Shanghai Children's Medical Center</named-content>
+<institution>Shanghai Jiao Tong University School of Medicine</institution>
+<city>Shanghai</city>
+<country country="CN">China</country>
+</aff><aff id="mgg32235-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Neurosurgery, Shanghai Children's Medical Center</named-content>
+<institution>Shanghai Jiao Tong University School of Medicine</institution>
+<city>Shanghai</city>
+<country country="CN">China</country>
+</aff><aff id="mgg32235-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Genetic Molecular Diagnostic Laboratory, Shanghai Children's Medical Center</named-content>
+<institution>Shanghai Jiao Tong University School of Medicine</institution>
+<city>Shanghai</city>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Yu Ding and Xiumin Wang, Department of Endocrinology, Metabolism and Genetics, Shanghai Children's Medical Center, Shanghai Jiao Tong University School of Medicine, Shanghai 200127, China.<break/>
+Email: <email>dingyuscmc@sohu.com</email> and <email>wangxiumin1019@126.com</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>19</day><month>7</month><year>2023</year></pub-date><pub-date pub-type="collection"><month>9</month><year>2023</year></pub-date><volume>11</volume><issue seq="150">9</issue><issue-id pub-id-type="pmc-issue-id">445153</issue-id><issue-id pub-id-type="doi">10.1002/mgg3.v11.9</issue-id><elocation-id>e2235</elocation-id><history><date date-type="rev-recd"><day>02</day><month>6</month><year>2023</year></date><date date-type="received"><day>28</day><month>3</month><year>2023</year></date><date date-type="accepted"><day>28</day><month>6</month><year>2023</year></date></history><pub-history><event event-type="pmc-release"><date><day>19</day><month>07</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>13</day><month>09</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2023-09-14 12:25:10.207"><day>14</day><month>09</month><year>2023</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2023 The Authors. <italic toggle="yes">Molecular Genetics &amp; Genomic Medicine</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="MGG3-11-e2235.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:MGG3-11-e2235.pdf"/><abstract><title>Abstract</title><sec id="mgg32235-sec-0001"><title>Background</title><p>Primary ciliary dyskinesia (PCD) is a type of ciliary dyskinesia that is usually caused by autosomal recessive inheritance and can manifest as recurrent respiratory infections, bronchiectasis, infertility, laterality defects, and chronic otolaryngological disease. Although ependymal cilia, which affect the flow of cerebrospinal fluid in the central nervous system, have much in common with respiratory cilia in terms of structure and function, hydrocephalus is rarely associated with PCD. Recently, variants of Forkhead box J1 (<italic toggle="no">FOXJ1)</italic> have been found to cause PCD combined with hydrocephalus in a de novo, autosomal dominant inheritance pattern.</p></sec><sec id="mgg32235-sec-0002"><title>Methods</title><p>We performed DNA extraction, whole‐exome sequencing (WES) analysis, and mutation analysis of <italic toggle="no">FOXJ1</italic> and analyzed the patient's clinical and genetic data.</p></sec><sec id="mgg32235-sec-0003"><title>Results</title><p>The patient was a 4‐year‐old female exhibiting normal growth and development. At 3 years and 2 months of age, the patient experienced hand shaking and weakness in the lower limbs. Cardiac ultrasonography showed a right‐sided heart, and cranial magnetic resonance imaging showed obstructive hydrocephalus. The nasal nitric oxide level was 54 nL/min. WES indicated a de novo, heterozygous variant of <italic toggle="no">FOXJ1</italic>, c.734–735 ins20. This variant was novel, not included in the Human Gene Mutation and Genome Aggregation Database, and likely pathogenic according to the American College of Medical Genetics and Genomics, causing earlier termination of amino acid translation. The patient underwent a neuroendoscopic third ventriculostomy after the diagnosis of obstructive hydrocephalus. Six months after the operation, the patient's motor deficits had improved.</p></sec><sec id="mgg32235-sec-0004"><title>Conclusion</title><p>This is the first report of a de novo, autosomal dominant pattern of <italic toggle="no">FOXJ1</italic> causing PCD combined with hydrocephalus in China. The patient's clinical symptoms were similar to those previously reported. WES confirmed that a novel variant of <italic toggle="no">FOXJ1</italic> was the cause of the PCD combined with hydrocephalus, expanding the spectrum of the genotypes associated with this condition. Physicians should be aware of the correlation of hydrocephalus and PCD and test for <italic toggle="no">FOXJ1</italic> variants.</p></sec></abstract><abstract abstract-type="graphical"><p>We report a case of primary ciliary dyskinesia (PCD) combined with obstructive hydrocephalus. Whole‐exome sequencing indicated a de novo heterozygous variant of FOXJ1, c.734–735 ins20, which was the cause of the PCD combined with hydrocephalus, which is the first to report a de novo mutated autosomal dominant pattern of FOXJ1 causing PCD combined with hydrocephalus in China.<boxed-text position="anchor" content-type="graphic" id="mgg32235-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="MGG3-11-e2235-g002.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="mgg32235-kwd-0001">case report</kwd><kwd id="mgg32235-kwd-0002">
+<italic toggle="no">FOXJ1</italic> gene</kwd><kwd id="mgg32235-kwd-0003">hydrocephalus</kwd><kwd id="mgg32235-kwd-0004">primary ciliary dyskinesia</kwd><kwd id="mgg32235-kwd-0005">whole‐exome sequencing</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Shanghai Clinical Research Center for rare diseases in children</funding-source><award-id>20MC1920400</award-id></award-group><award-group id="funding-0002"><funding-source>Shanghai Health and Family Planning Commission Fund</funding-source><award-id>20204Y0346</award-id></award-group></funding-group><counts><fig-count count="5"/><table-count count="2"/><page-count count="9"/><word-count count="5136"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2023</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.3.3 mode:remove_FC converted:12.09.2023</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="MGG32235-cit-2001">
+<string-name name-style="western">
+<surname>Gao</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feng</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gu</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sun</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yao</surname>, <given-names>R.‐e.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ding</surname>, <given-names>Y.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Wang</surname>, <given-names>X.</given-names>
+</string-name> (<year>2023</year>). <article-title>A novel heterozygous variant of <italic toggle="no">FOXJ1</italic> in a Chinese female with primary ciliary dyskinesia and hydrocephalus: A case report and literature review</article-title>. <source>Molecular Genetics &amp; Genomic Medicine</source>, <volume>11</volume>, <elocation-id>e2235</elocation-id>. <pub-id pub-id-type="doi">10.1002/mgg3.2235</pub-id>
+<pub-id pub-id-type="pmcid">PMC10496049</pub-id><pub-id pub-id-type="pmid">37469238</pub-id></mixed-citation>
+</p><fn-group id="mgg32235-ntgp-0001"><fn fn-type="equal" id="mgg32235-note-0001"><p>Shiyang Gao and Qianwen Zhang contributed equally to this work.</p></fn></fn-group></notes></front><body id="mgg32235-body-0001"><sec id="mgg32235-sec-0005"><label>1</label><title>INTRODUCTION</title><p>Primary ciliary dyskinesia (PCD, OMIM 244400) is a clinically and genetically heterogeneous disease caused by developmental defects in ciliary structures, resulting in ciliary dyskinesia (Hapiro et al., <xref rid="mgg32235-bib-0010" ref-type="bibr">2016</xref>). Respiratory symptoms often begin in childhood, and the main clinical symptoms include recurrent respiratory infections, sinusitis, otitis media, bronchiectasis, laterality defects, and infertility (Lucas et al., <xref rid="mgg32235-bib-0022" ref-type="bibr">2011</xref>). The prevalence of PCD is estimated to be 1:10,000 (Leigh et al., <xref rid="mgg32235-bib-0018" ref-type="bibr">2016</xref>). Although ependymal cilia have much in common with respiratory cilia in structure and function, hydrocephalus is rarely associated with PCD (Behan et al., <xref rid="mgg32235-bib-0004" ref-type="bibr">2016</xref>). Cilia in the brain have functional diversities and therefore ciliopathies may lead to hydrocephalus through different mechanisms (Hasanain et al., <xref rid="mgg32235-bib-0011" ref-type="bibr">2022</xref>). Hydrocephalus refers to the pathological accumulation of cerebrospinal fluid in the ventricular system, which is caused by the inadequate flow of cerebrospinal fluid from its place of production to its point of absorption (Bondurant &amp; Jimenez, <xref rid="mgg32235-bib-0006" ref-type="bibr">1995</xref>). Secondary hydrocephalus is commonly caused by brain tumors, meningitis, or hemorrhage (Bondurant &amp; Jimenez, <xref rid="mgg32235-bib-0006" ref-type="bibr">1995</xref>). Congenital hydrocephalus (CH, OMIM 617967) does not have a clear etiology or identifiable obstructive factors (Tully &amp; Dobyns, <xref rid="mgg32235-bib-0028" ref-type="bibr">2014</xref>). Single gene variants are important factors in CH. Although it is estimated that 40% of CH cases are related to genetic factors (Zhang et al., <xref rid="mgg32235-bib-0032" ref-type="bibr">2006</xref>), the majority of CH cases remain genetically unexplained. To date, the identified pathogenic genes account for &lt;5% of CH cases (Adle‐Biassette et al., <xref rid="mgg32235-bib-0001" ref-type="bibr">2013</xref>). Therefore, the continued discovery of genetic molecular mechanisms responsible for CH is important.</p><p>Forkhead box J1 (<italic toggle="yes">FOXJ1</italic>, OMIM 618699, 602291<italic toggle="yes">)</italic> is located on chromosome 17q22‐25 and contains three exons encoding a protein of 421 amino acids. Forkhead transcription factor (HFH‐4), encoded by <italic toggle="yes">FOXJ1</italic>, is a member of the Forkhead family of transcription factors, involved in the occurrence of motor cilia and expressed in ciliated cells of the airway, vas deferens, fallopian tubes, and ependyma (Blatt et al., <xref rid="mgg32235-bib-0005" ref-type="bibr">1999</xref>). In 2019, Wallmeier et al. proposed that mutations in <italic toggle="yes">FOXJ1</italic> result in PCD combined with hydrocephalus, which are often inherited in a de novo, autosomal dominant manner (Wallmeier et al., <xref rid="mgg32235-bib-0029" ref-type="bibr">2019</xref>).</p><p>Herein, we report a case of PCD combined with obstructive hydrocephalus caused by a varia in <italic toggle="yes">FOXJ1</italic>. In all, 11 cases have been reported worldwide. Our patient presented with recurrent lower respiratory tract infections, rhinitis, hydrocephalus, and a right‐sided heart. We identified a novel variant of <italic toggle="yes">FOXJ1</italic> (c.734–735 ins20) using whole‐exome sequencing (WES). This is the first case of a patient with a <italic toggle="yes">FOXJ1</italic> variant in China.</p></sec><sec sec-type="methods" id="mgg32235-sec-0006"><label>2</label><title>METHODS</title><sec id="mgg32235-sec-0007"><label>2.1</label><title>Ethical compliance</title><p>The study was approved by the ethics committee of the Shanghai Children's Medical Center (approval no. SCMCIRB‐Y2019049). Written informed consent was obtained from the patient's parents prior to performing WES and for the inclusion of the patient's clinical and imaging details in publications.</p></sec><sec id="mgg32235-sec-0008"><label>2.2</label><title>Genetic sequencing</title><p>Candidate variants were screened by a minor allele frequency &lt;1% against the 1000 Genomes Project, the NHLBI exome variant server or in 50 HapMap control exomes. Hydrocephalus and laterality defect were selected as the filtering clinical symptoms to further analyze those variants. Variants detected were confirmed by Sanger sequencing in the patient and her parents. All variants were re‐identified by the geneticists at Shanghai Children's Medical Center according to the guidelines recommended by the American College of Medical Genetics and Genomics (ACMG).</p><p>Chromas software was used to align the sequencing data using reference sequences from GenBank (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001454.4">NM_001454.4</ext-link>).</p></sec><sec id="mgg32235-sec-0009"><label>2.3</label><title>Literature review</title><p>We searched in PubMed, China National Knowledge Infrastructure, and Wanfang Database for articles published before March 2023. Articles selection criteria included the following: (1) case reports of PCD and hydrocephalus due to <italic toggle="yes">FOXJ1</italic> variants, (2) individual has both defined variants and clinical manifestations, and (3) language was limited to English and Chinese.</p></sec></sec><sec sec-type="results" id="mgg32235-sec-0010"><label>3</label><title>RESULTS</title><sec id="mgg32235-sec-0011"><label>3.1</label><title>History of illness and physical examination</title><p>A 4‐year‐old female patient was referred to the neurosurgery department of Shanghai Children's Medical Center on April 11, 2022, after experiencing shaking hands and weakness in the lower limbs for more than 8 months. The patient was diagnosed with intentional tremor at a previous hospital due to her hand tremors when eating with chopsticks or playing with blocks, as noticed by her parents. The patient, referred to as G1P1, was delivered via cesarean section at 37 weeks, with a birth weight of 3500 g and no asphyxia during delivery. In addition to rhinitis and repeated lower respiratory tract infections (more than twice a year), milk allergy, diet, and sleep are normal. Her family history was normal and her healthy parents denied consanguineous marriages.</p><p>Physical examination: height 101 cm (P25–P50), weight 14.15 kg (P10–P25), body mass index 13.87 kg/m<sup>2</sup>, and head circumference 50 cm. The patient had normal hearing, vision, cognitive development, and expression ability. There were no significant abnormalities in cardiopulmonary and abdominal examinations and no deformity of the spine or limbs. Neurological examination revealed a Glasgow Coma Scale score of 15 points, bilateral pupils were round and equal in size, light reflex was sensitive, the neck was soft, and knee and tendon reflexes were normal. Brudzinski, Kernig, and Babinski signs were negative. Her hands were shaking and her muscle tension was normal.</p></sec><sec id="mgg32235-sec-0012"><label>3.2</label><title>Laboratory and radiology results</title><p>Laboratory investigations revealed normal levels of liver function, renal function, and serum calcium. The nasal nitric oxide level was 54 nL/min, far below than normal. Cardiac ultrasound revealed a right‐sided heart, intact atrial and ventricular septum, and the cardiac function was normal. An orthopantomogram of the chest showed a right‐sided heart and a gastric bubble on the right side (Figure <xref rid="mgg32235-fig-0001" ref-type="fig">1</xref>). The cranial magnetic resonance imaging (MRI) showed severe supratentorial hydrocephalus, and obvious obstruction of the aqueduct (Figure <xref rid="mgg32235-fig-0002" ref-type="fig">2</xref>). Magnetic resonance angiography showed no obvious abnormality of the vascular ring at the base of the brain. The patient's parents refused to undergo ciliary electron microscopy because the child was too young. Obstructive hydrocephalus and interstitial hydrocephalus were considered in this case.</p><fig position="float" fig-type="FIGURE" id="mgg32235-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Anteroposterior chest radiograph of the patient. Orthopantomogram of the chest shows no obvious abnormality in both lungs, but showed a right‐sided heart and the gastric bubble is on the right side.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="MGG3-11-e2235-g003.jpg"/></fig><fig position="float" fig-type="FIGURE" id="mgg32235-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Preoperative and postoperative magnetic resonance imaging of the patient's brain. (a) The bilateral lateral ventricles were significantly enlarged, the interventricular was edematous, the parenchyma was compressed and thinner, and the sulcus and the gyrus were shallow. (b) The third ventricle was enlarged and the base was depressed (blue arrow), the fourth ventricle was narrowed. (c) The third ventricle was enlarged and the circulation of cerebrospinal fluid was not seen. (d) The bilateral lateral ventricles were smaller than pre‐operation, the interventricular edema had subsided, the ventricular tension was relieved, the sulcus and the gyrus were appeared enlarged. (e) The third ventricle was smaller and the base was raised (yellow arrow). (f) The third ventricle was smaller and the circulation of cerebrospinal fluid could be seen (red arrow).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="MGG3-11-e2235-g005.jpg"/></fig></sec><sec id="mgg32235-sec-0013"><label>3.3</label><title>Molecular results</title><p>WES was performed to clarify the molecular diagnosis. Sequencing was performed and clusters were generated with an Illumina HiSeq 2000 system (Illumina, Inc.) and an Illumina cBot system (Illumina Inc, San Diego, CA, USA), respectively. According to the American College of Medical Genetics and Genomics (ACMG), a frameshift variant: c.734–735 ins20 in <italic toggle="yes">FOXJ1</italic> may contribute to the patient's condition (PS2 + PM2 + PP3 + PP4), it was classified as a “likely pathogenic” (Table <xref rid="mgg32235-tbl-0001" ref-type="table">1</xref>) and novel variant (not included in HGMD and gnomAD databases, gnomAD:ALL:0.000%). In addition, sanger sequencing of this nucleotide position in her parents' genomes was negative for the variant (Figure <xref rid="mgg32235-fig-0003" ref-type="fig">3</xref>). Therefore, she may carry a novel mutation.</p><table-wrap position="float" id="mgg32235-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Identification of variants in <italic toggle="no">FOXJ1</italic> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001454.4">NM_001454.4</ext-link>) of the patient and pathogenicity classification based on the ACMG guidelines.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Patient</th><th align="left" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Transcriptional position</th><th align="left" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Amino acid position</th><th align="left" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Exon/intron</th><th align="left" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Homo/Het</th><th align="left" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Novelty</th><th align="left" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Carrier</th><th align="left" colspan="3" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">Evidence for pathogenicity</th><th align="left" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Classification</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Strong</th><th align="left" valign="bottom" rowspan="1" colspan="1">Moderate</th><th align="left" valign="bottom" rowspan="1" colspan="1">Supporting</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">c.734–735 ins20</td><td align="left" valign="top" rowspan="1" colspan="1">p.Glu246Alafs*3</td><td align="left" valign="top" rowspan="1" colspan="1">Exon3</td><td align="left" valign="top" rowspan="1" colspan="1">Het</td><td align="left" valign="top" rowspan="1" colspan="1">Novel</td><td align="left" valign="top" rowspan="1" colspan="1">De novo</td><td align="left" valign="top" rowspan="1" colspan="1">PS2</td><td align="left" valign="top" rowspan="1" colspan="1">PM2</td><td align="left" valign="top" rowspan="1" colspan="1">PP3 + PP4</td><td align="left" valign="top" rowspan="1" colspan="1">LP</td></tr></tbody></table><table-wrap-foot id="mgg32235-ntgp-0002"><fn id="mgg32235-note-0002"><p>Abbreviations: LP, likely pathogenic; PM, pathogenic moderate; PP, pathogenic supporting; PS, pathogenic strong.</p></fn></table-wrap-foot></table-wrap><fig position="float" fig-type="FIGURE" id="mgg32235-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Verification of the c.734‐735 ins20 in the <italic toggle="yes">FOXJ1</italic> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001454.4">NM_001454.4</ext-link>; Chr.17q25.1). (a) Pedigree of the family. (b) Sanger sequencing showed a heterozygous frameshift mutation (c.734–735 ins20, p.Glu246Alafs*3 in exon 3) in the patient, which was not present in the parents.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="MGG3-11-e2235-g004.jpg"/></fig></sec><sec id="mgg32235-sec-0014"><label>3.4</label><title>Treatment and clinical outcome<xref rid="mgg32235-fig-0001" ref-type="fig">1</xref>
+</title><p>The patient underwent a neuroendoscopic third ventriculostomy (ETV) in the neurosurgery department after the diagnosis of obstructive hydrocephalus on April 16, 2022. She developed fever within 1 week after surgery and was cured by symptomatic treatment, without surgical complications. Six months after the operation, the patient showed no hand shaking but still made use of only a single leg for moving up and down steps. An MRI showed that the bilateral ventricles and third ventricle were smaller than before surgery, the fourth ventricle was normal (Figure <xref rid="mgg32235-fig-0002" ref-type="fig">2</xref>).The patient in this study presented with recurrent respiratory tract infections, likely due to her young age. The patient did not present with bronchiectasis during the current study, but this should be checked during follow‐up examinations. It was suggested that the patient should undergo further intellectual assessment and rehabilitation training if necessary.</p></sec></sec><sec id="mgg32235-sec-0015"><label>4</label><title>DISCUSSION AND CONCLUSION</title><p>The four key clinical features for detection of PCD in childhood include the following: unexplained neonatal respiratory distress, laterality defects, early‐onset year‐round wet cough, and early‐onset year‐round nasal congestion (Leigh et al., <xref rid="mgg32235-bib-0018" ref-type="bibr">2016</xref>). The diagnosis of PCD is highly likely if two or more of these key clinical features are present (Leigh et al., <xref rid="mgg32235-bib-0018" ref-type="bibr">2016</xref>). Transmission electron microscopy analysis of ciliary biopsy is the gold standard for diagnosis of PCD; however, approximately 30% of patients with PCD do not have ultrastructural abnormalities of cilia (Kouis et al., <xref rid="mgg32235-bib-0016" ref-type="bibr">2017</xref>). In addition, high‐speed photomicrographic analysis can be performed to observe cilia oscillation frequency and oscillation pattern, and nasal nitric oxide measurement can be used as an adjunctive test in children older than 5 years to provide additional support for the diagnosis of PCD (Lucas et al., <xref rid="mgg32235-bib-0020" ref-type="bibr">2017</xref>; Shapiro et al., <xref rid="mgg32235-bib-0026" ref-type="bibr">2018</xref>). Owing to the heterogeneity of the clinical phenotype of PCD, it is easy to miss the diagnosis, through only clinical manifestations and laboratory examination; therefore, molecular genetic testing is required. To date, over 50 genes have been associated with PCD (Lucas et al., <xref rid="mgg32235-bib-0021" ref-type="bibr">2020</xref>). Except for <italic toggle="yes">FOXJ1</italic>, which is inherited in an autosomal dominant pattern, and <italic toggle="yes">PIH1D3</italic> (Olcese et al., <xref rid="mgg32235-bib-0023" ref-type="bibr">2017</xref>) and <italic toggle="yes">OFD1</italic> (Yang et al., <xref rid="mgg32235-bib-0030" ref-type="bibr">2022</xref>), which are X‐linked, PCD is often inherited in an autosomal recessive manner. However, associated pathogenic genes have not been found in 20–30% of PCD patients (Zariwala et al., <xref rid="mgg32235-bib-0031" ref-type="bibr">2007</xref>). Therefore, a multitest diagnostic pathway is recommended (Lucas et al., <xref rid="mgg32235-bib-0020" ref-type="bibr">2017</xref>; Shapiro et al., <xref rid="mgg32235-bib-0026" ref-type="bibr">2018</xref>). Although PCD‐related pathogenic genes are also involved in the growth and development of ventricular meningeal cilia in the nervous system, PCD is rarely combined with hydrocephalus (Behan et al., <xref rid="mgg32235-bib-0004" ref-type="bibr">2016</xref>). Abnormal brain development due to genetic factors during the embryonic and fetal periods is the main cause of CH in some patients (Jin et al., <xref rid="mgg32235-bib-0014" ref-type="bibr">2020</xref>). Traditional targeted sequencing has confirmed that <italic toggle="yes">L1CAM</italic> (Rosenthal et al., <xref rid="mgg32235-bib-0024" ref-type="bibr">1992</xref>), <italic toggle="yes">MPDZ</italic> (Al‐Dosari et al., <xref rid="mgg32235-bib-0002" ref-type="bibr">2013</xref>), <italic toggle="yes">CCDC88C</italic> (Ekici et al., <xref rid="mgg32235-bib-0008" ref-type="bibr">2010</xref>), and <italic toggle="yes">WDR8I</italic> (Shaheen et al., <xref rid="mgg32235-bib-0025" ref-type="bibr">2017</xref>) are CH pathogenic genes, and other genetic variants cause CH as a phenotype of a syndrome affecting various tissues such as respiratory, cardiac, and renal tissues (Kousi &amp; Katsanis, <xref rid="mgg32235-bib-0017" ref-type="bibr">2016</xref>).</p><p>In 2019, Wallmeier et al. (<xref rid="mgg32235-bib-0029" ref-type="bibr">2019</xref>) first reported a case of de novo, heterozygous mutation in <italic toggle="yes">FOXJ1</italic> that caused ciliary dyskinesia and obstructive hydrocephalus in an autosomal dominant manner with bronchodilation and visceral inversions. <italic toggle="yes">FOXJ1</italic>, which encodes a member of the Forkhead transcription factor, is involved in the generation of motor cilia and is expressed in the airway, vas deferens, oviductal, and ependymal cilia cells (Blatt et al., <xref rid="mgg32235-bib-0005" ref-type="bibr">1999</xref>). In mice, <italic toggle="yes">FOXJ1</italic> mutation reduces the number of multiple cilia and stroma mislocalization (Brody et al., <xref rid="mgg32235-bib-0007" ref-type="bibr">2000</xref>). Moreover, <italic toggle="yes">FOXJ1</italic> is involved in ependymal cell maturation, promoting the differentiation of radial glial cells into ependymal cells and some astrocytes into neural stem cells (Jacquet et al., <xref rid="mgg32235-bib-0013" ref-type="bibr">2009</xref>), and facilitating the passage of cerebrospinal fluid through stenoses during the formation of ventricles (Ibañez‐Tallon et al., <xref rid="mgg32235-bib-0012" ref-type="bibr">2004</xref>). Therefore, <italic toggle="yes">FOXJ1</italic> expression is essential for cilia generation and ependymal cell differentiation, and its variants can cause PCD and hydrocephalus (Wallmeier et al., <xref rid="mgg32235-bib-0029" ref-type="bibr">2019</xref>).</p><p>At present, a total of 11 cases of FOXJ1 mutations have been reported internationally, and the main clinical symptoms are hydrocephalus, which often requires cerebrospinal fluid shunts, and causes postnatal respiratory distress, recurrent nasal congestion, upper and lower respiratory tract infections, congenital heart disease, visceral retroposition, and growth retardation (Table <xref rid="mgg32235-tbl-0002" ref-type="table">2</xref>; Jin et al., <xref rid="mgg32235-bib-0014" ref-type="bibr">2020</xref>; Shapiro et al., <xref rid="mgg32235-bib-0027" ref-type="bibr">2021</xref>; Wallmeier et al., <xref rid="mgg32235-bib-0029" ref-type="bibr">2019</xref>). More detailed information is showed in Supporting Table <xref rid="mgg32235-supitem-0001" ref-type="supplementary-material">S2</xref>. Our patient is the first case of PCD combined with obstructive hydrocephalus caused by <italic toggle="yes">FOXJ1</italic> mutation in China, with symptoms similar to those previously reported: rhinorrhea, recurrent lower respiratory tract infections (pneumonia more than twice within 1 year), dextrocardia, and obstructive hydrocephalus. The age of hydrocephalus onset varied in those patients. Some patients had hydrocephalus in infancy (Shapiro et al., <xref rid="mgg32235-bib-0027" ref-type="bibr">2021</xref>), while others developed it in adulthood (Wallmeier et al., <xref rid="mgg32235-bib-0029" ref-type="bibr">2019</xref>). Ventricular enlargement persists in several CH patients after insertion of cerebrospinal fluid shunts or ETV, and the operation often does not improve neurodevelopment in such population (Lindquist &amp; Carlsson, <xref rid="mgg32235-bib-0019" ref-type="bibr">2006</xref>). This suggests that CH is not just a disease of the “brain duct” that can be treated by cerebrospinal fluid transfer but a complex neurodevelopmental disorder with functional deficits associated with brain parenchyma (Kahle et al., <xref rid="mgg32235-bib-0015" ref-type="bibr">2016</xref>). Moreover, mental disorders, neurodevelopmental delays, epilepsy, autism, and other diseases related to abnormal brain development are common in CH patients (Allington et al., <xref rid="mgg32235-bib-0003" ref-type="bibr">2021</xref>). It is reasonable to deduce that hydrocephalus and brain dysplasia due to <italic toggle="yes">FOXJ1</italic> variation together contribute to the neurological manifestations, such as shaking hands and weak legs observed in our patient. CSF diversion reduced intracranial pressure and could ameliorate the compression of cranial nerves and partially relieve neurological manifestations. However, brain dysplasia was still present, so the patient still had motor deficits. Further exploration of the involvement of ciliary protein involvement in human cerebrospinal flow is important. The patient in our study had a low nasal nitric oxide level (54 nL/min), while the patients reported by Wallmeier et al. (<xref rid="mgg32235-bib-0029" ref-type="bibr">2019</xref>) and Shapiro et al. (<xref rid="mgg32235-bib-0027" ref-type="bibr">2021</xref>) had a normal nasal nitric oxide level. Furthermore, Shapiro et al. (<xref rid="mgg32235-bib-0027" ref-type="bibr">2021</xref>) found that the numbers of respiratory cilia and ciliary ultrastructure were normal in the cases included in the study, contrary to those reported from past <italic toggle="yes">FOXJ1</italic> analyses (Wallmeier et al., <xref rid="mgg32235-bib-0029" ref-type="bibr">2019</xref>), indicating that respiratory cilium production in patients with <italic toggle="yes">FOXJ1</italic> mutations can be variable. It was suggested that the patient in our study should accept high‐speed photomicrographic analysis and transmission electron microscopy analysis to assess ciliary structure and function. Most of the previously reported <italic toggle="yes">FOXJ1</italic> variants were located in the exon 3 region, indicating that this region is a mutation hotspot (Figure <xref rid="mgg32235-fig-0004" ref-type="fig">4</xref>). Our patient had a mutation in c.734–735 ins20, which is also located in exon 3. Moreover, the variant c.826C&gt;T (p.Gln276*) was previously reported in three unrelated individuals, indicating that this site is prone to mutations.</p><table-wrap position="float" id="mgg32235-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Clinical manifestations of patients with mutations in the <italic toggle="no">FOXJ1</italic> gene.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Case no.</th><th align="left" valign="bottom" rowspan="1" colspan="1">Gender</th><th align="left" valign="bottom" rowspan="1" colspan="1">Nationality</th><th align="left" valign="bottom" rowspan="1" colspan="1">Hydrocephalus</th><th align="left" valign="bottom" rowspan="1" colspan="1">Cerebral shunt</th><th align="left" valign="bottom" rowspan="1" colspan="1">RDS</th><th align="left" valign="bottom" rowspan="1" colspan="1">Bronchiectasis</th><th align="left" valign="bottom" rowspan="1" colspan="1">Recurrent respiratory infections</th><th align="left" valign="bottom" rowspan="1" colspan="1">Situs inversus</th><th align="left" valign="bottom" rowspan="1" colspan="1">ASD/VSD</th><th align="left" valign="bottom" rowspan="1" colspan="1">Developmental retardation</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">FOXJ1</italic> variants</th><th align="left" valign="bottom" rowspan="1" colspan="1">Inheritance</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">1(this study)</td><td align="left" valign="top" rowspan="1" colspan="1">Female</td><td align="left" valign="top" rowspan="1" colspan="1">Chinese</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">c.734_735 ins20</td><td align="left" valign="top" rowspan="1" colspan="1">de novo</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="left" valign="top" rowspan="1" colspan="1">Male</td><td align="left" valign="top" rowspan="1" colspan="1">German</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">NA</td><td align="left" valign="top" rowspan="1" colspan="1">c.901G&gt;T</td><td align="left" valign="top" rowspan="1" colspan="1">de novo</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="left" valign="top" rowspan="1" colspan="1">Male</td><td align="left" valign="top" rowspan="1" colspan="1">German</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">VSD</td><td align="left" valign="top" rowspan="1" colspan="1">NA</td><td align="left" valign="top" rowspan="1" colspan="1">c.826C&gt;T</td><td align="left" valign="top" rowspan="1" colspan="1">de novo</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">4</td><td align="left" valign="top" rowspan="1" colspan="1">Female</td><td align="left" valign="top" rowspan="1" colspan="1">German</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">NA</td><td align="left" valign="top" rowspan="1" colspan="1">c.868_871dup</td><td align="left" valign="top" rowspan="1" colspan="1">de novo</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">5</td><td align="left" valign="top" rowspan="1" colspan="1">Female</td><td align="left" valign="top" rowspan="1" colspan="1">British</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">NA</td><td align="left" valign="top" rowspan="1" colspan="1">c.967delG</td><td align="left" valign="top" rowspan="1" colspan="1">de novo</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">6</td><td align="left" valign="top" rowspan="1" colspan="1">Male</td><td align="left" valign="top" rowspan="1" colspan="1">U.S.</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">NA</td><td align="left" valign="top" rowspan="1" colspan="1">c.826C&gt;T</td><td align="left" valign="top" rowspan="1" colspan="1">de novo</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">7</td><td align="left" valign="top" rowspan="1" colspan="1">Male</td><td align="left" valign="top" rowspan="1" colspan="1">U.S.</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">NA</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">NA</td><td align="left" valign="top" rowspan="1" colspan="1">c.939delc</td><td align="left" valign="top" rowspan="1" colspan="1">de novo?</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">8</td><td align="left" valign="top" rowspan="1" colspan="1">Female</td><td align="left" valign="top" rowspan="1" colspan="1">European</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">c.967delG</td><td align="left" valign="top" rowspan="1" colspan="1">de novo</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">9</td><td align="left" valign="top" rowspan="1" colspan="1">Male</td><td align="left" valign="top" rowspan="1" colspan="1">European</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">c.826C&gt;T</td><td align="left" valign="top" rowspan="1" colspan="1">de novo</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="left" valign="top" rowspan="1" colspan="1">Male</td><td align="left" valign="top" rowspan="1" colspan="1">European</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">c.287C&gt;G</td><td align="left" valign="top" rowspan="1" colspan="1">carrier mother</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">11</td><td align="left" valign="top" rowspan="1" colspan="1">Female</td><td align="left" valign="top" rowspan="1" colspan="1">German</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">ASD</td><td align="left" valign="top" rowspan="1" colspan="1">NA</td><td align="left" valign="top" rowspan="1" colspan="1">c.945delC</td><td align="left" valign="top" rowspan="1" colspan="1">de novo</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">12</td><td align="left" valign="top" rowspan="1" colspan="1">Male</td><td align="left" valign="top" rowspan="1" colspan="1">Irish</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">−</td><td align="left" valign="top" rowspan="1" colspan="1">+</td><td align="left" valign="top" rowspan="1" colspan="1">c.929_932delACTG</td><td align="left" valign="top" rowspan="1" colspan="1">de novo? (father &amp; 3 sibs are wild type)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Total</td><td align="left" valign="top" rowspan="1" colspan="1">7 Males 5 females</td><td align="left" valign="top" rowspan="1" colspan="1">/</td><td align="left" valign="top" rowspan="1" colspan="1">12/12</td><td align="left" valign="top" rowspan="1" colspan="1">12/12</td><td align="left" valign="top" rowspan="1" colspan="1">5/11</td><td align="left" valign="top" rowspan="1" colspan="1">7/12</td><td align="left" valign="top" rowspan="1" colspan="1">9/11</td><td align="left" valign="top" rowspan="1" colspan="1">4/12</td><td align="left" valign="top" rowspan="1" colspan="1">2/12</td><td align="left" valign="top" rowspan="1" colspan="1">4/5</td><td align="left" valign="top" rowspan="1" colspan="1">/</td><td align="left" valign="top" rowspan="1" colspan="1">/</td></tr></tbody></table><table-wrap-foot id="mgg32235-ntgp-0003"><fn id="mgg32235-note-0003"><p>Abbreviations: ASD, atrial septal defect; NA, not available; RDS, respiratory distress syndrome; VSD, ventricular septal defect.</p></fn></table-wrap-foot></table-wrap><fig position="float" fig-type="FIGURE" id="mgg32235-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>The schematic diagram of the distribution of 10 reported variants as well as c.734–735 ins20 in the <italic toggle="yes">FOXJ1</italic> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001454.4">NM_001454.4</ext-link>).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="MGG3-11-e2235-g001.jpg"/></fig><p>Many people only get a PCD diagnosis late into adulthood or stay undiagnosed throughout life (Goutaki &amp; Shoemark, <xref rid="mgg32235-bib-0009" ref-type="bibr">2022</xref>). <italic toggle="yes">FOXJ1</italic> should be examined in patients with hydrocephalus and classic PCD symptoms of neonatal respiratory distress, chronic otolaryngological disease, and laterality defects. In conclusion, this study reports a Chinese patient with PCD combined with hydrocephalus. Furthermore, a de novo, heterozygous mutation in the <italic toggle="yes">FOXJ1</italic> gene, c.734–735 ins20, was identified as the pathogenic factor. The clinical phenotype of the patient was similar to that of previously reported cases. Identification of more patients with <italic toggle="yes">FOXJ1</italic>‐related PCD will expand the genotypes and phenotypes, and provide valuable prognostic data to guide future medical therapies in these cases.</p></sec><sec id="mgg32235-sec-0016"><title>AUTHOR CONTRIBUTIONS</title><p>Shiyang Gao and Qianwen Zhang wrote the main manuscript text, Biyun Feng, Gushi Li, and Zhiying Li carried out the molecular genetic experiments. Lianping Sun, Ru‐en Yao, and Tingting Yu prepared the clinical data and imaging data. Yu Ding critically revised the manuscript. Xiumin Wang checked the revision and genetic evaluation. All authors reviewed, read, and approved the final manuscript.</p></sec><sec id="mgg32235-sec-0018"><title>FUNDING INFORMATION</title><p>Shanghai Health and Family Planning Commission Fund, Grant/Award Number: 20204Y0346. Shanghai Clinical Research Center for rare diseases in children, Grant/Award Number: 20MC1920400.</p></sec><sec sec-type="COI-statement" id="mgg32235-sec-0019"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare that they have no conflict of interest.</p></sec><sec id="mgg32235-sec-0022"><title>ETHICS STATEMENT</title><p>This study was approved by the Ethics Committee of the Shanghai Children's Medical Center (approval no. SCMCIRB‐Y2019049). Prior to conducting whole‐exome sequencing, informed consent was obtained from the patient's parents, including for the patient's clinical and imaging details in the manuscript for the purpose of publication.</p></sec><sec id="mgg32235-sec-0023"><title>CONSENT FOR PUBLICATION</title><p>The patient's parents provided written informed consent for performing whole‐exome sequencing and publishing of this report.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="mgg32235-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+TableS1.
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="MGG3-11-e2235-s001.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="mgg32235-sec-0017"><title>ACKNOWLEDGMENTS</title><p>This work was supported by the Shanghai Health and Family Planning Commission Fund (Grant 20204Y0346) and Shanghai Clinical Research Center for rare diseases in children (Grant 20MC1920400).</p></ack><sec sec-type="data-availability" id="mgg32235-sec-0021"><title>DATA AVAILABILITY STATEMENT</title><p>The raw sequence datasets generated during the current study are not publicly available because it is possible that individual privacy could be compromised but they are available from the corresponding author on reasonable request.</p></sec><ref-list content-type="cited-references" id="mgg32235-bibl-0001"><title>REFERENCES</title><ref id="mgg32235-bib-0001"><mixed-citation publication-type="journal" id="mgg32235-cit-0001">
+<string-name name-style="western">
+<surname>Adle‐Biassette</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saugier‐Veber</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fallet‐Bianco</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Delezoide</surname>, <given-names>A. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Razavi</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drouot</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bazin</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beaufrère</surname>, <given-names>A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bessières</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blesson</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bucourt</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carles</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Devisme</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dijoud</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fabre</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fernandez</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gaillard</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gonzales</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jossic</surname>, <given-names>F.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Laquerrière</surname>, <given-names>A.</given-names>
+</string-name> (<year>2013</year>). <article-title>Neuropathological review of 138 cases genetically tested for X‐linked hydrocephalus: Evidence for closely related clinical entities of unknown molecular bases</article-title>. <source>Acta Neuropathologica</source>, <volume>126</volume>(<issue>3</issue>), <fpage>427</fpage>–<lpage>442</lpage>. <pub-id pub-id-type="doi">10.1007/s00401-013-1146-1</pub-id>
+<pub-id pub-id-type="pmid">23820807</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0002"><mixed-citation publication-type="journal" id="mgg32235-cit-0002">
+<string-name name-style="western">
+<surname>Al‐Dosari</surname>, <given-names>M. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Al‐Owain</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tulbah</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kurdi</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adly</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Al‐Hemidan</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Masoodi</surname>, <given-names>T. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Albash</surname>, <given-names>B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Alkuraya</surname>, <given-names>F. S.</given-names>
+</string-name> (<year>2013</year>). <article-title>Mutation in MPDZ causes severe congenital hydrocephalus</article-title>. <source>Journal of Medical Genetics</source>, <volume>50</volume>(<issue>1</issue>), <fpage>54</fpage>–<lpage>58</lpage>. <pub-id pub-id-type="doi">10.1136/jmedgenet-2012-101294</pub-id>
+<pub-id pub-id-type="pmid">23240096</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0003"><mixed-citation publication-type="journal" id="mgg32235-cit-0003">
+<string-name name-style="western">
+<surname>Allington</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Duy</surname>, <given-names>P. Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ryou</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singh</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kiziltug</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robert</surname>, <given-names>S. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kundishora</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>King</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haider</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kahle</surname>, <given-names>K. T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Jin</surname>, <given-names>S. C.</given-names>
+</string-name> (<year>2021</year>). <article-title>Genomic approaches to improve the clinical diagnosis and management of patients with congenital hydrocephalus</article-title>. <source>Journal of Neurosurgery. Pediatrics</source>, <volume>29</volume>, <fpage>1</fpage>–<lpage>10</lpage>. <pub-id pub-id-type="doi">10.3171/2021.8.PEDS21368</pub-id>
+<pub-id pub-id-type="pmid">34715668</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0004"><mixed-citation publication-type="journal" id="mgg32235-cit-0004">
+<string-name name-style="western">
+<surname>Behan</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dimitrov</surname>, <given-names>B. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuehni</surname>, <given-names>C. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hogg</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carroll</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Evans</surname>, <given-names>H. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goutaki</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harris</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Packham</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walker</surname>, <given-names>W. T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lucas</surname>, <given-names>J. S.</given-names>
+</string-name> (<year>2016</year>). <article-title>PICADAR: A diagnostic predictive tool for primary ciliary dyskinesia</article-title>. <source>The European Respiratory Journal</source>, <volume>47</volume>(<issue>4</issue>), <fpage>1103</fpage>–<lpage>1112</lpage>. <pub-id pub-id-type="doi">10.1183/13993003.01551-2015</pub-id>
+<pub-id pub-id-type="pmid">26917608</pub-id><pub-id pub-id-type="pmcid">PMC4819882</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0005"><mixed-citation publication-type="journal" id="mgg32235-cit-0005">
+<string-name name-style="western">
+<surname>Blatt</surname>, <given-names>E. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yan</surname>, <given-names>X. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wuerffel</surname>, <given-names>M. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hamilos</surname>, <given-names>D. L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Brody</surname>, <given-names>S. L.</given-names>
+</string-name> (<year>1999</year>). <article-title>Forkhead transcription factor HFH‐4 expression is temporally related to ciliogenesis</article-title>. <source>American Journal of Respiratory Cell and Molecular Biology</source>, <volume>21</volume>(<issue>2</issue>), <fpage>168</fpage>–<lpage>176</lpage>. <pub-id pub-id-type="doi">10.1165/ajrcmb.21.2.3691</pub-id>
+<pub-id pub-id-type="pmid">10423398</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0006"><mixed-citation publication-type="journal" id="mgg32235-cit-0006">
+<string-name name-style="western">
+<surname>Bondurant</surname>, <given-names>C. P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Jimenez</surname>, <given-names>D. F.</given-names>
+</string-name> (<year>1995</year>). <article-title>Epidemiology of cerebrospinal fluid shunting</article-title>. <source>Pediatric Neurosurgery</source>, <volume>23</volume>(<issue>5</issue>), <fpage>254</fpage>–<lpage>259</lpage>. <pub-id pub-id-type="doi">10.1159/000120968</pub-id>
+<pub-id pub-id-type="pmid">8688350</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0007"><mixed-citation publication-type="journal" id="mgg32235-cit-0007">
+<string-name name-style="western">
+<surname>Brody</surname>, <given-names>S. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yan</surname>, <given-names>X. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wuerffel</surname>, <given-names>M. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Song</surname>, <given-names>S. K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>S. D.</given-names>
+</string-name> (<year>2000</year>). <article-title>Ciliogenesis and left‐right axis defects in forkhead factor HFH‐4‐null mice</article-title>. <source>American Journal of Respiratory Cell and Molecular Biology</source>, <volume>23</volume>(<issue>1</issue>), <fpage>45</fpage>–<lpage>51</lpage>. <pub-id pub-id-type="doi">10.1165/ajrcmb.23.1.4070</pub-id>
+<pub-id pub-id-type="pmid">10873152</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0008"><mixed-citation publication-type="journal" id="mgg32235-cit-0008">
+<string-name name-style="western">
+<surname>Ekici</surname>, <given-names>A. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hilfinger</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jatzwauk</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thiel</surname>, <given-names>C. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wenzel</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lorenz</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boltshauser</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goecke</surname>, <given-names>T. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Staatz</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morris‐Rosendahl</surname>, <given-names>D. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sticht</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hehr</surname>, <given-names>U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reis</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Rauch</surname>, <given-names>A.</given-names>
+</string-name> (<year>2010</year>). <article-title>Disturbed Wnt Signalling due to a mutation in CCDC88C causes an autosomal recessive non‐syndromic hydrocephalus with medial diverticulum</article-title>. <source>Molecular Syndromology</source>, <volume>1</volume>(<issue>3</issue>), <fpage>99</fpage>–<lpage>112</lpage>. <pub-id pub-id-type="doi">10.1159/000319859</pub-id>
+<pub-id pub-id-type="pmid">21031079</pub-id><pub-id pub-id-type="pmcid">PMC2957845</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0009"><mixed-citation publication-type="journal" id="mgg32235-cit-0009">
+<string-name name-style="western">
+<surname>Goutaki</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Shoemark</surname>, <given-names>A.</given-names>
+</string-name> (<year>2022</year>). <article-title>Diagnosis of primary ciliary dyskinesia</article-title>. <source>Clinics in Chest Medicine</source>, <volume>43</volume>(<issue>1</issue>), <fpage>127</fpage>–<lpage>140</lpage>. <pub-id pub-id-type="doi">10.1016/j.ccm.2021.11.008</pub-id>
+<pub-id pub-id-type="pmid">35236553</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0010"><mixed-citation publication-type="journal" id="mgg32235-cit-0010">
+<string-name name-style="western">
+<surname>Hapiro</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sagel</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenfeld</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olivier</surname>, <given-names>K. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Milla</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daniel</surname>, <given-names>S. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kimple</surname>, <given-names>A. J.</given-names>
+</string-name> (<year>2016</year>). <article-title>Diagnosis, monitoring, and treatment of primary ciliary dyskinesia:PCD foundation consensus recommendations based on state of the art review[J]</article-title>. <source>Pediatric Pulmonology</source>, <volume>51</volume>(<issue>2</issue>), <fpage>115</fpage>–<lpage>132</lpage>. <pub-id pub-id-type="doi">10.1002/ppul.23304</pub-id>
+<pub-id pub-id-type="pmid">26418604</pub-id><pub-id pub-id-type="pmcid">PMC4912005</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0011"><mixed-citation publication-type="journal" id="mgg32235-cit-0011">
+<string-name name-style="western">
+<surname>Hasanain</surname>, <given-names>A. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soliman</surname>, <given-names>M. A. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elwy</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ezzat</surname>, <given-names>A. A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abdel‐Bari</surname>, <given-names>S. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marx</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jenkins</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>El Refaee</surname>, <given-names>E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Zohdi</surname>, <given-names>A.</given-names>
+</string-name> (<year>2022</year>). <article-title>An eye on the future for defeating hydrocephalus, ciliary dyskinesia‐related hydrocephalus: Review article</article-title>. <source>British Journal of Neurosurgery</source>, <volume>36</volume>(<issue>3</issue>), <fpage>329</fpage>–<lpage>339</lpage>. <pub-id pub-id-type="doi">10.1080/02688697.2022.2074373</pub-id>
+<pub-id pub-id-type="pmid">35579079</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0012"><mixed-citation publication-type="journal" id="mgg32235-cit-0012">
+<string-name name-style="western">
+<surname>Ibañez‐Tallon</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pagenstecher</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fliegauf</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olbrich</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kispert</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ketelsen</surname>, <given-names>U. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>North</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heintz</surname>, <given-names>N.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Omran</surname>, <given-names>H.</given-names>
+</string-name> (<year>2004</year>). <article-title>Dysfunction of axonemal dynein heavy chain Mdnah5 inhibits ependymal flow and reveals a novel mechanism for hydrocephalus formation</article-title>. <source>Human Molecular Genetics</source>, <volume>13</volume>(<issue>18</issue>), <fpage>2133</fpage>–<lpage>2141</lpage>. <pub-id pub-id-type="doi">10.1093/hmg/ddh219</pub-id>
+<pub-id pub-id-type="pmid">15269178</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0013"><mixed-citation publication-type="journal" id="mgg32235-cit-0013">
+<string-name name-style="western">
+<surname>Jacquet</surname>, <given-names>B. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Salinas‐Mondragon</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liang</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Therit</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buie</surname>, <given-names>J. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dykstra</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Campbell</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ostrowski</surname>, <given-names>L. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brody</surname>, <given-names>S. L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ghashghaei</surname>, <given-names>H. T.</given-names>
+</string-name> (<year>2009</year>). <article-title>FoxJ1‐dependent gene expression is required for differentiation of radial glia into ependymal cells and a subset of astrocytes in the postnatal brain</article-title>. <source>Development (Cambridge, England)</source>, <volume>136</volume>(<issue>23</issue>), <fpage>4021</fpage>–<lpage>4031</lpage>. <pub-id pub-id-type="doi">10.1242/dev.041129</pub-id>
+<pub-id pub-id-type="pmid">19906869</pub-id><pub-id pub-id-type="pmcid">PMC3118431</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0014"><mixed-citation publication-type="journal" id="mgg32235-cit-0014">
+<string-name name-style="western">
+<surname>Jin</surname>, <given-names>S. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dong</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kundishora</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Panchagnula</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moreno‐De‐Luca</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Furey</surname>, <given-names>C. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Allocco</surname>, <given-names>A. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walker</surname>, <given-names>R. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nelson‐Williams</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dunbar</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Conine</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zeng</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sierant</surname>, <given-names>M. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knight</surname>, <given-names>J. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sullivan</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Duy</surname>, <given-names>P. Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>DeSpenza</surname>, <given-names>T.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Kahle</surname>, <given-names>K. T.</given-names>
+</string-name> (<year>2020</year>). <article-title>Exome sequencing implicates genetic disruption of prenatal neuro‐gliogenesis in sporadic congenital hydrocephalus</article-title>. <source>Nature Medicine</source>, <volume>26</volume>(<issue>11</issue>), <fpage>1754</fpage>–<lpage>1765</lpage>. <pub-id pub-id-type="doi">10.1038/s41591-020-1090-2</pub-id>
+<pub-id pub-id-type="pmcid">PMC7871900</pub-id><pub-id pub-id-type="pmid">33077954</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0015"><mixed-citation publication-type="journal" id="mgg32235-cit-0015">
+<string-name name-style="western">
+<surname>Kahle</surname>, <given-names>K. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kulkarni</surname>, <given-names>A. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Limbrick</surname>, <given-names>D. D.</given-names>, <suffix>Jr.</suffix>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Warf</surname>, <given-names>B. C.</given-names>
+</string-name> (<year>2016</year>). <article-title>Hydrocephalus in children</article-title>. <source>Lancet (London, England)</source>, <volume>387</volume>(<issue>10020</issue>), <fpage>788</fpage>–<lpage>799</lpage>. <pub-id pub-id-type="doi">10.1016/S0140-6736(15)60694-8</pub-id>
+<pub-id pub-id-type="pmid">26256071</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0016"><mixed-citation publication-type="journal" id="mgg32235-cit-0016">
+<string-name name-style="western">
+<surname>Kouis</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yiallouros</surname>, <given-names>P. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Middleton</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Evans</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kyriacou</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Papatheodorou</surname>, <given-names>S. I.</given-names>
+</string-name> (<year>2017</year>). <article-title>Prevalence of primary ciliary dyskinesia in consecutive referrals of suspect cases and the transmission electron microscopy detection rate: A systematic review and meta‐analysis</article-title>. <source>Pediatric Research</source>, <volume>81</volume>(<issue>3</issue>), <fpage>398</fpage>–<lpage>405</lpage>. <pub-id pub-id-type="doi">10.1038/pr.2016.263</pub-id>
+<pub-id pub-id-type="pmid">27935903</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0017"><mixed-citation publication-type="journal" id="mgg32235-cit-0017">
+<string-name name-style="western">
+<surname>Kousi</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Katsanis</surname>, <given-names>N.</given-names>
+</string-name> (<year>2016</year>). <article-title>The genetic basis of hydrocephalus</article-title>. <source>Annual Review of Neuroscience</source>, <volume>39</volume>, <fpage>409</fpage>–<lpage>435</lpage>. <pub-id pub-id-type="doi">10.1146/annurev-neuro-070815-014023</pub-id>
+<pub-id pub-id-type="pmid">27145913</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0018"><mixed-citation publication-type="journal" id="mgg32235-cit-0018">
+<string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>, <given-names>T. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>, <given-names>H. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenfeld</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sagel</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Milla</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olivier</surname>, <given-names>K. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sullivan</surname>, <given-names>K. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pittman</surname>, <given-names>J. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carson</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krischer</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hazucha</surname>, <given-names>M. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Knowles</surname>, <given-names>M. R.</given-names>
+</string-name> (<year>2016</year>). <article-title>Clinical features and associated likelihood of primary ciliary dyskinesia in children and adolescents</article-title>. <source>Annals of the American Thoracic Society</source>, <volume>13</volume>(<issue>8</issue>), <fpage>1305</fpage>–<lpage>1313</lpage>. <pub-id pub-id-type="doi">10.1513/AnnalsATS.201511-748OC</pub-id>
+<pub-id pub-id-type="pmid">27070726</pub-id><pub-id pub-id-type="pmcid">PMC5021075</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0019"><mixed-citation publication-type="journal" id="mgg32235-cit-0019">
+<string-name name-style="western">
+<surname>Lindquist</surname>, <given-names>B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Carlsson</surname>, <given-names>G.</given-names>
+</string-name> (<year>2006</year>). <article-title>Persson EK &amp; Uvebrant P Behavioural problems and autism in children with hydrocephalus: A population‐based study</article-title>. <source>European Child &amp; Adolescent Psychiatry</source>, <volume>15</volume>, <fpage>214</fpage>–<lpage>219</lpage>.<pub-id pub-id-type="pmid">16502210</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00787-006-0525-8</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0020"><mixed-citation publication-type="journal" id="mgg32235-cit-0020">
+<string-name name-style="western">
+<surname>Lucas</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barbato</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collins</surname>, <given-names>S. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goutaki</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Behan</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caudri</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eber</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Escudier</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hirst</surname>, <given-names>R. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hogg</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jorissen</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Latzin</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Legendre</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Midulla</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>, <given-names>K. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omran</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Papon</surname>, <given-names>J. F.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Kuehni</surname>, <given-names>C. E.</given-names>
+</string-name> (<year>2017</year>). <article-title>European Respiratory Society guidelines for the diagnosis of primary ciliary dyskinesia</article-title>. <source>The European Respiratory Journal</source>, <volume>49</volume>(<issue>1</issue>), <elocation-id>1601090</elocation-id>. <pub-id pub-id-type="doi">10.1183/13993003.01090-2016</pub-id>
+<pub-id pub-id-type="pmid">27836958</pub-id><pub-id pub-id-type="pmcid">PMC6054534</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0021"><mixed-citation publication-type="journal" id="mgg32235-cit-0021">
+<string-name name-style="western">
+<surname>Lucas</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omran</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Shoemark</surname>, <given-names>A.</given-names>
+</string-name> (<year>2020</year>). <article-title>Primary ciliary dyskinesia in the genomics age</article-title>. <source>The Lancet. Respiratory Medicine</source>, <volume>8</volume>(<issue>2</issue>), <fpage>202</fpage>–<lpage>216</lpage>. <pub-id pub-id-type="doi">10.1016/S2213-2600(19)30374-1</pub-id>
+<pub-id pub-id-type="pmid">31624012</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0022"><mixed-citation publication-type="book" id="mgg32235-cit-0022">
+<string-name name-style="western">
+<surname>Lucas</surname>, <given-names>J. S. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walker</surname>, <given-names>W. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuehni</surname>, <given-names>C. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lazor</surname>, <given-names>R.</given-names>
+</string-name> (<year>2011</year>). <part-title>Primary ciliary dyskinesia</part-title>. In <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Courdier</surname>
+</string-name>
+</person-group> (Ed.), <source>Orphan lung diseases</source> (pp. <fpage>201</fpage>–<lpage>217</lpage>). <publisher-name>European Respiratory Monograph</publisher-name>.</mixed-citation></ref><ref id="mgg32235-bib-0023"><mixed-citation publication-type="journal" id="mgg32235-cit-0023">
+<string-name name-style="western">
+<surname>Olcese</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patel</surname>, <given-names>M. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoemark</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kiviluoto</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Legendre</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>, <given-names>H. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vaughan</surname>, <given-names>C. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hayward</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goldenberg</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Emes</surname>, <given-names>R. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Munye</surname>, <given-names>M. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dyer</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cahill</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bevillard</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gehrig</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guipponi</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chantot</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Duquesnoy</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomas</surname>, <given-names>L.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Mitchison</surname>, <given-names>H. M.</given-names>
+</string-name> (<year>2017</year>). <article-title>X‐linked primary ciliary dyskinesia due to mutations in the cytoplasmic axonemal dynein assembly factor PIH1D3</article-title>. <source>Nature Communications</source>, <volume>8</volume>, <elocation-id>14279</elocation-id>. <pub-id pub-id-type="doi">10.1038/ncomms14279</pub-id>
+<pub-id pub-id-type="pmcid">PMC5309803</pub-id><pub-id pub-id-type="pmid">28176794</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0024"><mixed-citation publication-type="journal" id="mgg32235-cit-0024">
+<string-name name-style="western">
+<surname>Rosenthal</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jouet</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kenwrick</surname>, <given-names>S.</given-names>
+</string-name> (<year>1992</year>). <article-title>Aberrant splicing of neural cell adhesion molecule L1 mRNA in a family with X‐linked hydrocephalus</article-title>. <source>Nature Genetics</source>, <volume>2</volume>(<issue>2</issue>), <fpage>107</fpage>–<lpage>112</lpage>. <pub-id pub-id-type="doi">10.1038/ng1092-107</pub-id>
+<pub-id pub-id-type="pmid">1303258</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0025"><mixed-citation publication-type="journal" id="mgg32235-cit-0025">
+<string-name name-style="western">
+<surname>Shaheen</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sebai</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patel</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ewida</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kurdi</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Altweijri</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sogaty</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Almardawi</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seidahmed</surname>, <given-names>M. Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alnemri</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Madirevula</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ibrahim</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abdulwahab</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hashem</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Al‐Sheddi</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alomar</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alobeid</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sallout</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>AlBaqawi</surname>, <given-names>B.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Alkuraya</surname>, <given-names>F. S.</given-names>
+</string-name> (<year>2017</year>). <article-title>The genetic landscape of familial congenital hydrocephalus</article-title>. <source>Annals of Neurology</source>, <volume>81</volume>(<issue>6</issue>), <fpage>890</fpage>–<lpage>897</lpage>. <pub-id pub-id-type="doi">10.1002/ana.24964</pub-id>
+<pub-id pub-id-type="pmid">28556411</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0026"><mixed-citation publication-type="journal" id="mgg32235-cit-0026">
+<string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polineni</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manion</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenfeld</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chilvers</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>, <given-names>T. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sagel</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Josephson</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morgan</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yilmaz</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olivier</surname>, <given-names>K. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Milla</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pittman</surname>, <given-names>J. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daniels</surname>, <given-names>M. L. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jones</surname>, <given-names>M. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Janahi</surname>, <given-names>I. A.</given-names>
+</string-name>, … <collab collab-type="authors">American Thoracic Society Assembly on Pediatrics American Thoracic Society Assembly on Pediatrics</collab>
+. (<year>2018</year>). <article-title>Diagnosis of primary ciliary dyskinesia. An official American Thoracic Society clinical practice guideline</article-title>. <source>American Journal of Respiratory and Critical Care Medicine</source>, <volume>197</volume>(<issue>12</issue>), <fpage>e24</fpage>–<lpage>e39</lpage>. <pub-id pub-id-type="doi">10.1164/rccm.201805-0819ST</pub-id>
+<pub-id pub-id-type="pmid">29905515</pub-id><pub-id pub-id-type="pmcid">PMC6006411</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0027"><mixed-citation publication-type="journal" id="mgg32235-cit-0027">
+<string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaspy</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daniels</surname>, <given-names>M. L. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stonebraker</surname>, <given-names>J. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>, <given-names>V. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Joyal</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knowles</surname>, <given-names>M. R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name> (<year>2021</year>). <article-title>Autosomal dominant variants in FOXJ1 causing primary ciliary dyskinesia in two patients with obstructive hydrocephalus</article-title>. <source>Molecular Genetics &amp; Genomic Medicine</source>, <volume>9</volume>(<issue>7</issue>), <elocation-id>e1726</elocation-id>. <pub-id pub-id-type="doi">10.1002/mgg3.1726</pub-id>
+<pub-id pub-id-type="pmid">34132502</pub-id><pub-id pub-id-type="pmcid">PMC8372090</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0028"><mixed-citation publication-type="journal" id="mgg32235-cit-0028">
+<string-name name-style="western">
+<surname>Tully</surname>, <given-names>H. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Dobyns</surname>, <given-names>W. B.</given-names>
+</string-name> (<year>2014</year>). <article-title>Infantile hydrocephalus: A review of epidemiology, classification and causes</article-title>. <source>European Journal of Medical Genetics</source>, <volume>57</volume>(<issue>8</issue>), <fpage>359</fpage>–<lpage>368</lpage>. <pub-id pub-id-type="doi">10.1016/j.ejmg.2014.06.002</pub-id>
+<pub-id pub-id-type="pmid">24932902</pub-id><pub-id pub-id-type="pmcid">PMC4334358</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0029"><mixed-citation publication-type="journal" id="mgg32235-cit-0029">
+<string-name name-style="western">
+<surname>Wallmeier</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frank</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoemark</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nöthe‐Menchen</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cindric</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olbrich</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loges</surname>, <given-names>N. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aprea</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dougherty</surname>, <given-names>G. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pennekamp</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaiser</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mitchison</surname>, <given-names>H. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hogg</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carr</surname>, <given-names>S. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Atkinson</surname>, <given-names>J.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Omran</surname>, <given-names>H.</given-names>
+</string-name> (<year>2019</year>). <article-title>De novo mutations in FOXJ1 result in a motile ciliopathy with hydrocephalus and randomization of left/right body asymmetry</article-title>. <source>American Journal of Human Genetics</source>, <volume>105</volume>(<issue>5</issue>), <fpage>1030</fpage>–<lpage>1039</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajhg.2019.09.022</pub-id>
+<pub-id pub-id-type="pmid">31630787</pub-id><pub-id pub-id-type="pmcid">PMC6849114</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0030"><mixed-citation publication-type="journal" id="mgg32235-cit-0030">
+<string-name name-style="western">
+<surname>Yang</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lei</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guo</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Luo</surname>, <given-names>H.</given-names>
+</string-name> (<year>2022</year>). <article-title>Identification of a novel OFD1 variant in a patient with primary ciliary dyskinesia</article-title>. <source>Pharmacogenomics and Personalized Medicine</source>, <volume>15</volume>, <fpage>697</fpage>–<lpage>704</lpage>. <pub-id pub-id-type="doi">10.2147/PGPM.S365740</pub-id>
+<pub-id pub-id-type="pmid">35847568</pub-id><pub-id pub-id-type="pmcid">PMC9285985</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0031"><mixed-citation publication-type="book" id="mgg32235-cit-0031">
+<string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knowles</surname>, <given-names>M. R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name> (<year>2007</year>). <part-title>Primary ciliary dyskinesia</part-title>. In <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>M. P.</given-names>
+<surname>Adam</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>H. H.</given-names>
+<surname>Ardinger</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Pagon</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Wallace</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>L. J.</given-names>
+<surname>Bean</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>K. W.</given-names>
+<surname>Gripp</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>G. M.</given-names>
+<surname>Mirzaa</surname>
+</string-name>
+</person-group>, &amp; <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Amemiya</surname>
+</string-name>
+</person-group> (Eds.), <source>GeneReviews®</source>. <publisher-name>University of Washington</publisher-name>.<pub-id pub-id-type="pmid">20301301</pub-id></mixed-citation></ref><ref id="mgg32235-bib-0032"><mixed-citation publication-type="journal" id="mgg32235-cit-0032">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>, <given-names>M. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Rigamonti</surname>, <given-names>D.</given-names>
+</string-name> (<year>2006</year>). <article-title>Genetics of human hydrocephalus</article-title>. <source>Journal of Neurology</source>, <volume>253</volume>(<issue>10</issue>), <fpage>1255</fpage>–<lpage>1266</lpage>. <pub-id pub-id-type="doi">10.1007/s00415-006-0245-5</pub-id>
+<pub-id pub-id-type="pmid">16773266</pub-id><pub-id pub-id-type="pmcid">PMC1705504</pub-id></mixed-citation></ref></ref-list></back></article>

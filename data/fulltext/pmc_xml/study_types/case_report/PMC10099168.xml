@@ -1,0 +1,409 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="cge14251" xml:lang="en" article-type="brief-report" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Clin Genet</journal-id><journal-id journal-id-type="iso-abbrev">Clin Genet</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">0253664</journal-id><journal-id journal-id-type="publisher-id">CGE</journal-id><journal-title-group><journal-title>Clinical Genetics</journal-title></journal-title-group><issn pub-type="ppub">0009-9163</issn><issn pub-type="epub">1399-0004</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10099168</article-id><article-id pub-id-type="pmcid-ver">PMC10099168.1</article-id><article-id pub-id-type="pmcaid">10099168</article-id><article-id pub-id-type="pmcaiid">10099168</article-id><article-id pub-id-type="pmid">36273371</article-id><article-id pub-id-type="doi">10.1111/cge.14251</article-id><article-id pub-id-type="publisher-id">CGE14251</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Short Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Short Reports</subject></subj-group></article-categories><title-group><article-title>Biallelic variants in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">CEP164</italic>
+</styled-content> cause a motile ciliopathy‐like syndrome</article-title><alt-title alt-title-type="left-running-head">Devlin et al.</alt-title></title-group><contrib-group><contrib id="cge14251-cr-0001" contrib-type="author"><name name-style="western"><surname>Devlin</surname><given-names initials="LA">Laura A.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4251-9903</contrib-id><xref rid="cge14251-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cge14251-cr-0002" contrib-type="author"><name name-style="western"><surname>Coles</surname><given-names initials="J">Janice</given-names></name><xref rid="cge14251-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cge14251-cr-0003" contrib-type="author"><name name-style="western"><surname>Jackson</surname><given-names initials="CL">Claire L.</given-names></name><xref rid="cge14251-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cge14251-cr-0004" contrib-type="author"><name name-style="western"><surname>Barroso‐Gil</surname><given-names initials="M">Miguel</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8245-1929</contrib-id><xref rid="cge14251-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cge14251-cr-0005" contrib-type="author"><name name-style="western"><surname>Green</surname><given-names initials="B">Ben</given-names></name><xref rid="cge14251-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cge14251-cr-0006" contrib-type="author"><name name-style="western"><surname>Walker</surname><given-names initials="WT">Woolf T.</given-names></name><xref rid="cge14251-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cge14251-cr-0007" contrib-type="author"><name name-style="western"><surname>Thomas</surname><given-names initials="NS">N. Simon</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1494-2467</contrib-id><xref rid="cge14251-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><xref rid="cge14251-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="cge14251-cr-0008" contrib-type="author"><name name-style="western"><surname>Thompson</surname><given-names initials="J">James</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9285-1317</contrib-id><xref rid="cge14251-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cge14251-cr-0009" contrib-type="author"><name name-style="western"><surname>Rock</surname><given-names initials="SA">Simon A.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8531-1534</contrib-id><xref rid="cge14251-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="cge14251-cr-0010" contrib-type="author"><name name-style="western"><surname>Neatu</surname><given-names initials="R">Ruxandra</given-names></name><xref rid="cge14251-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cge14251-cr-0011" contrib-type="author"><name name-style="western"><surname>Powell</surname><given-names initials="L">Laura</given-names></name><xref rid="cge14251-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cge14251-cr-0012" contrib-type="author"><name name-style="western"><surname>Molinari</surname><given-names initials="E">Elisa</given-names></name><xref rid="cge14251-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cge14251-cr-0013" contrib-type="author"><collab collab-type="authors">Genomics England Research Consortium</collab></contrib><contrib id="cge14251-cr-0014" contrib-type="author"><name name-style="western"><surname>Wilson</surname><given-names initials="IJ">Ian J.</given-names></name><xref rid="cge14251-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="cge14251-cr-0015" contrib-type="author"><name name-style="western"><surname>Cordell</surname><given-names initials="HJ">Heather J.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1879-5572</contrib-id><xref rid="cge14251-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref></contrib><contrib id="cge14251-cr-0016" contrib-type="author"><name name-style="western"><surname>Olinger</surname><given-names initials="E">Eric</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1178-7980</contrib-id><xref rid="cge14251-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cge14251-cr-0017" contrib-type="author"><name name-style="western"><surname>Miles</surname><given-names initials="CG">Colin G.</given-names></name><xref rid="cge14251-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cge14251-cr-0018" contrib-type="author" corresp="yes"><name name-style="western"><surname>Sayer</surname><given-names initials="JA">John A.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1881-3782</contrib-id><xref rid="cge14251-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="cge14251-aff-0009" ref-type="aff">
+<sup>9</sup>
+</xref><xref rid="cge14251-aff-0010" ref-type="aff">
+<sup>10</sup>
+</xref><address><email>john.sayer@newcastle.ac.uk</email></address></contrib><contrib id="cge14251-cr-0019" contrib-type="author"><name name-style="western"><surname>Wheway</surname><given-names initials="G">Gabrielle</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0494-0783</contrib-id><xref rid="cge14251-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="cge14251-cr-0020" contrib-type="author" corresp="yes"><name name-style="western"><surname>Lucas</surname><given-names initials="JS">Jane S.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8701-9975</contrib-id><xref rid="cge14251-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>jlucas1@soton.ac.uk</email></address></contrib></contrib-group><aff id="cge14251-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Translational and Clinical Research Institute, Faculty of Medical Sciences</named-content>
+<institution>Newcastle University</institution>
+<city>Newcastle upon Tyne</city>
+<country country="GB">UK</country>
+</aff><aff id="cge14251-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Primary Ciliary Dyskinesia Centre, NIHR Southampton Biomedical Research Centre</named-content>
+<institution>University of Southampton Faculty of Medicine and University Hospital Southampton NHS Foundation Trust</institution>
+<city>Southampton</city>
+<country country="GB">UK</country>
+</aff><aff id="cge14251-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Respiratory Medicine</named-content>
+<institution>University Hospitals NHS Trust</institution>
+<city>Portsmouth</city>
+<country country="GB">UK</country>
+</aff><aff id="cge14251-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Human Development and Health, Faculty of Medicine</named-content>
+<institution>University of Southampton</institution>
+<city>Southampton</city>
+<country country="GB">UK</country>
+</aff><aff id="cge14251-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Wessex Regional Genetics Laboratory</named-content>
+<institution>Salisbury NSF Foundation Trust, Salisbury District Hospital</institution>
+<city>Salisbury</city>
+<country country="GB">UK</country>
+</aff><aff id="cge14251-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">North East Innovation Lab</named-content>
+<institution>The Newcastle upon Tyne Hospitals NHS Foundation Trust, The Biosphere</institution>
+<city>Newcastle upon Tyne</city>
+<country country="GB">UK</country>
+</aff><aff id="cge14251-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">Biosciences Institute, Faculty of Medical Sciences</named-content>
+<institution>Newcastle University</institution>
+<city>Newcastle upon Tyne</city>
+<country country="GB">UK</country>
+</aff><aff id="cge14251-aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<named-content content-type="organisation-division">Population Health Sciences Institute, Faculty of Medical Sciences</named-content>
+<institution>Newcastle University</institution>
+<city>Newcastle upon Tyne</city>
+<country country="GB">UK</country>
+</aff><aff id="cge14251-aff-0009">
+<label>
+<sup>9</sup>
+</label>
+<named-content content-type="organisation-division">Renal Services Centre</named-content>
+<institution>The Newcastle upon Tyne Hospitals NHS Foundation Trust</institution>
+<city>Newcastle upon Tyne</city>
+<country country="GB">UK</country>
+</aff><aff id="cge14251-aff-0010">
+<label>
+<sup>10</sup>
+</label>
+<institution>National Institute for Health Research Newcastle Biomedical Research Centre</institution>
+<city>Newcastle upon Tyne</city>
+<country country="GB">UK</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+John A. Sayer, Translational and Clinical Research Institute, Faculty of Medical Sciences, Newcastle University, Central Parkway, Newcastle upon Tyne, NE1 3BZ, UK.<break/>
+Email: <email>john.sayer@newcastle.ac.uk</email>
+<break/>
+Jane S. Lucas, Primary Ciliary Dyskinesia Centre, NIHR Southampton Biomedical Research Centre, University of Southampton Faculty of Medicine and University Hospital Southampton NHS Foundation Trust, Southampton, SO16 6YD, UK.<break/>
+Email: <email>jlucas1@soton.ac.uk</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>03</day><month>11</month><year>2022</year></pub-date><pub-date pub-type="ppub"><month>3</month><year>2023</year></pub-date><volume>103</volume><issue seq="90">3</issue><issue-id pub-id-type="pmc-issue-id">433423</issue-id><issue-id pub-id-type="doi">10.1111/cge.v103.3</issue-id><fpage>330</fpage><lpage>334</lpage><history><date date-type="rev-recd"><day>21</day><month>9</month><year>2022</year></date><date date-type="received"><day>28</day><month>7</month><year>2022</year></date><date date-type="accepted"><day>15</day><month>10</month><year>2022</year></date></history><pub-history><event event-type="pmc-release"><date><day>13</day><month>04</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>14</day><month>04</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-08-18 14:25:15.653"><day>18</day><month>08</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2022 The Authors. <italic toggle="yes">Clinical Genetics</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="CGE-103-330.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:CGE-103-330.pdf"/><abstract><title>Abstract</title><p>Ciliopathies may be classed as primary or motile depending on the underlying ciliary defect and are usually considered distinct clinical entities. Primary ciliopathies are associated with multisystem syndromes typically affecting the brain, kidney, and eye, as well as other organ systems such as the liver, skeleton, auditory system, and metabolism. Motile ciliopathies are a heterogenous group of disorders with defects in specialised motile ciliated tissues found within the lung, brain, and reproductive system, and are associated with primary ciliary dyskinesia, bronchiectasis, infertility and rarely hydrocephalus. Primary and motile cilia share defined core ultra‐structures with an overlapping proteome, and human disease phenotypes can reflect both primary and motile ciliopathies. <italic toggle="no">CEP164</italic> encodes a centrosomal distal appendage protein vital for primary ciliogenesis. Human <italic toggle="no">CEP164</italic> mutations are typically described in patients with nephronophthisis‐related primary ciliopathies but have also been implicated in motile ciliary dysfunction. Here we describe a patient with an atypical motile ciliopathy phenotype and biallelic <italic toggle="no">CEP164</italic> variants. This work provides further evidence that <italic toggle="no">CEP164</italic> mutations can contribute to both primary and motile ciliopathy syndromes, supporting their functional and clinical overlap, and informs the investigation and management of <italic toggle="no">CEP164</italic> ciliopathy patients.</p></abstract><abstract abstract-type="graphical"><p>
+<boxed-text position="anchor" content-type="graphic" id="cge14251-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="CGE-103-330-g002.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="cge14251-kwd-0001">CEP164</kwd><kwd id="cge14251-kwd-0002">ciliopathy</kwd><kwd id="cge14251-kwd-0003">genetics</kwd><kwd id="cge14251-kwd-0004">mutation</kwd><kwd id="cge14251-kwd-0005">primary ciliary dyskinesia</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>AAIR Charity
+</institution><institution-id institution-id-type="doi">10.13039/501100005188</institution-id></institution-wrap></funding-source><award-id>1129698</award-id></award-group><award-group id="funding-0002"><funding-source><institution-wrap><institution>Kidney Research UK
+</institution><institution-id institution-id-type="doi">10.13039/501100000291</institution-id></institution-wrap></funding-source><award-id>Paed_RP_001_20180925</award-id><award-id>ST_001_20171120</award-id></award-group><award-group id="funding-0003"><funding-source>MRC DiMeN DTP</funding-source></award-group><award-group id="funding-0004"><funding-source><institution-wrap><institution>National Institute for Health Research
+</institution><institution-id institution-id-type="doi">10.13039/501100000272</institution-id></institution-wrap></funding-source><award-id>RfPB PB‐PG‐1215‐20014 200470</award-id></award-group><award-group id="funding-0005"><funding-source>NHS England</funding-source></award-group><award-group id="funding-0006"><funding-source><institution-wrap><institution>Northern Counties Kidney Research Fund
+</institution><institution-id institution-id-type="doi">10.13039/501100004185</institution-id></institution-wrap></funding-source><award-id>2019/01</award-id></award-group><award-group id="funding-0007"><funding-source><institution-wrap><institution>Swiss National Science Foundation
+</institution><institution-id institution-id-type="doi">10.13039/501100001711</institution-id></institution-wrap></funding-source><award-id>P2ZHP3_195181 &amp; P500PB_206851</award-id></award-group></funding-group><counts><fig-count count="2"/><table-count count="1"/><page-count count="5"/><word-count count="3279"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>March 2023</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.2.7 mode:remove_FC converted:13.04.2023</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="cge14251-cit-9001">
+<string-name name-style="western">
+<surname>Devlin</surname>
+<given-names>LA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coles</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jackson</surname>
+<given-names>CL</given-names>
+</string-name>, et al. <article-title>Biallelic variants in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">CEP164</italic>
+</styled-content> cause a motile ciliopathy‐like syndrome</article-title>. <source>Clinical Genetics</source>. <year>2023</year>;<volume>103</volume>(<issue>3</issue>):<fpage>330</fpage>‐<lpage>334</lpage>. doi:<pub-id pub-id-type="doi">10.1111/cge.14251</pub-id>
+<pub-id pub-id-type="pmid">36273371</pub-id><pub-id pub-id-type="pmcid">PMC10099168</pub-id></mixed-citation>
+</p><fn-group id="cge14251-ntgp-0001"><fn id="cge14251-note-0001"><p>Laura A. Devlin, Janice Coles, Claire L. Jackson are joint first authors.</p></fn><fn id="cge14251-note-0002"><p>John A. Sayer and Jane S. Lucas joint corresponding authors.</p></fn><fn id="cge14251-note-1002"><p>
+<bold>Funding information</bold> AAIR Charity, Grant/Award Number: 1129698; Kidney Research UK, Grant/Award Numbers: Paed_RP_001_20180925, ST_001_20171120; MRC DiMeN DTP; National Institute for Health Research, Grant/Award Number: RfPB PB‐PG‐1215‐20014 200470; NHS England; Northern Counties Kidney Research Fund, Grant/Award Number: 2019/01; Swiss National Science Foundation, Grant/Award Number: P2ZHP3_195181 &amp; P500PB_206851</p></fn></fn-group></notes></front><body id="cge14251-body-0001"><sec id="cge14251-sec-0001"><label>1</label><title>INTRODUCTION</title><p>The primary cilium is a microtubule‐based cellular appendage, which functions as a vital signalling hub with key roles in organogenesis, growth, tissue function and regeneration. It is a non‐motile organelle present on nearly every mammalian cell, consisting of a core basal body (BB), distal and sub‐distal appendages, the central ciliary axoneme, and transition zone.<xref rid="cge14251-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Primary ciliopathies are defined as a group of inherited multi‐organ diseases sharing a critical defect in the biogenesis, functioning or maintenance of the primary cilium. They display a wide spectrum of overlapping clinical manifestations such as cystic kidney disease, retinal degeneration, neurological disorders, skeletal defects, and developmental defects.</p><p>Another subtype of cilia are motile cilia, which are located as groups of organelles and are required to move fluid or debris across the cell or move the cell within fluid.<xref rid="cge14251-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> They are found on specialised tissues including the respiratory tract, oviduct/fallopian tract, and ventricles of the central nervous system; the sperm flagellum is also a specialised motile cilium, as well as the embryonic nodal cilia. Motile cilia share a similar ultrastructure to primary cilia but typically have a central inner microtubule pair with accessory structures that form the motility apparatus. Abnormalities in the motile cilium typically lead to primary ciliary dyskinesia (PCD) or reduced generation of multiple motile cilia. Patients often present with defective mucociliary clearance and airway disease, including a daily wet cough from infancy, bronchiectasis, serous otitis media and rhino sinusitis. Aberrations in motile cilia can also cause male and female subfertility/infertility (common), <italic toggle="yes">situs inversus</italic> (50%), and hydrocephalus (rare).<xref rid="cge14251-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+</p><p>Centrosomal protein 164 kDa (CEP164) (OMIM: 614848) is a centriolar protein, localised to the distal appendages of the ciliary BB.<xref rid="cge14251-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> CEP164 is essential for ciliary vesicle recruitment, correct BB docking and axonemal extension.<xref rid="cge14251-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="cge14251-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Recent studies have indicated that CEP164 might also be involved in motile ciliogenesis, specifically in vesicle recruitment.<xref rid="cge14251-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> Biallelic <italic toggle="yes">CEP164</italic> variants have been identified in patients with nephronophthisis (NPHP)‐related ciliopathies (NPHP‐RC), a primary ciliopathy disease spectrum which can be accompanied by retinal, neurological, skeletal, and developmental abnormalities (Table <xref rid="cge14251-supitem-0001" ref-type="supplementary-material">S1</xref>).<xref rid="cge14251-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="cge14251-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="cge14251-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="cge14251-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="cge14251-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> There are a few patients recorded with <italic toggle="yes">CEP164</italic>‐ciliopathy disease lacking a renal phenotype. More recently, <italic toggle="yes">CEP164</italic> variants have been associated with motile‐ciliary phenotypes.<xref rid="cge14251-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+</p><p>Here we describe a patient with bronchiectasis in whom we identified biallelic <italic toggle="yes">CEP164</italic> mutations as the likely cause of an atypical motile ciliary phenotype. This finding has important consequences for the investigation, management, and prognosis of patients with <italic toggle="yes">CEP164</italic> mutations, and for the diagnostic work up of those with PCD.</p></sec><sec sec-type="materials-and-methods" id="cge14251-sec-0002"><label>2</label><title>MATERIALS AND METHODS</title><p>Genetic, clinical, and in vitro investigations were carried out on a patient diagnosed with non‐cystic fibrosis (CF) bronchiectasis. Detailed methodology and ethical approval are presented within supporting information.</p></sec><sec sec-type="results" id="cge14251-sec-0003"><label>3</label><title>RESULTS</title><sec id="cge14251-sec-0004"><label>3.1</label><title>A patient with bronchiectasis and motile ciliary defects is explained by biallelic <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">CEP164</italic>
+</styled-content> variants</title><p>The Genomics England 100,000 Genomes Project database is a rich data source for the study of ciliopathies. Filtering for biallelic or compound heterozygous <italic toggle="yes">CEP164</italic> variants in the rare disease cohort, we identified an adult patient recruited under “non‐CF bronchiectasis” in whom we identified compound heterozygous stop gain variants in <italic toggle="yes">CEP164</italic> (Figure <xref rid="cge14251-fig-0001" ref-type="fig">1A</xref>, Figure <xref rid="cge14251-supitem-0001" ref-type="supplementary-material">S1</xref>). The first variant, (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_014956.5">NM_014956.5</ext-link> c.1726C &gt; T; <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="NP_055771.4">NP_055771.4</ext-link>:p.R576*, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001271933.2">NM_001271933.2</ext-link>:c.1735C &gt; T, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="NP_001258862.1">NP_001258862.1</ext-link>:p.R579*) was a known <italic toggle="yes">CEP164</italic>‐ciliopathy rare allele (Table <xref rid="cge14251-tbl-0001" ref-type="table">1</xref>, Table <xref rid="cge14251-supitem-0001" ref-type="supplementary-material">S1</xref>), with a gnomAD allele frequency of 0.000008<xref rid="cge14251-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="cge14251-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> (Table <xref rid="cge14251-tbl-0001" ref-type="table">1</xref>). The second <italic toggle="yes">CEP164</italic> variant identified in this patient (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_014956.5">NM_014956.5</ext-link> c.4228C &gt; T; Q1410*), was a stop gain in the penultimate exon, not been described previously in <italic toggle="yes">CEP164</italic>‐ciliopathy patients, with an allele frequency in gnomAD of 0.0008 (Table <xref rid="cge14251-tbl-0001" ref-type="table">1</xref>). Each parent of the individual was heterozygous for one <italic toggle="yes">CEP164</italic> variant, confirming segregation of these alleles. No tier 1 or 2 pathogenic variants were found within the patient's whole genome, or deleterious biallelic/compound heterozygous variants in bronchiectasis‐associated genes <italic toggle="yes">CFTR, SCNN1B, SCNN1A, SCNN1G</italic>, 42 OMIM primary ciliary dyskinesia genes or 301 gold standard Syscilia genes (Tables <xref rid="cge14251-supitem-0001" ref-type="supplementary-material">S2</xref> and <xref rid="cge14251-supitem-0001" ref-type="supplementary-material">S3</xref>), and the patient was considered unsolved by Genomics England. There were heterozygous variants found in 5 ciliary genes (<italic toggle="yes">DNAH6, MYO15A, DNAH2, BBS9, RTTN</italic>), however none of these genes had a second pathogenic variant (Table <xref rid="cge14251-supitem-0001" ref-type="supplementary-material">S4</xref>).</p><fig position="float" fig-type="FIGURE" id="cge14251-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Non‐CF bronciectasis patient with <italic toggle="yes">CEP164</italic> compound heterozygous variants, motile ciliary defects and loss of CEP164 from the ciliary brush border. (A) Pedigree diagram showing the single affected male patient (arrow) with non‐CF bronchiectasis. Compound heterozygous stop gain <italic toggle="yes">CEP164</italic> variants, segregating from each parent were identified. The patient had phenotypes shown. RTI, respiratory tract infection. (B) Immunofluorescence labelling of NB and ALI cultured epithelial cells, showing expression of the centriolar marker gamma tubulin (red), CEP164 (green) and DAPI nuclear counterstain. In the healthy controls, CEP164 colocalises with gamma tubulin, marking the centriolar region. The patient's NB and ALI‐cultured cells show loss of CEP164 in the centriolar region (arrows), but some aggregate CEP164 staining remains in the cell cytoplasm. (C) Still images from high‐speed video microscopy showing the patient's NB epithelium which had uncoordinated cilia with reduced ciliary beat amplitude, and lack of mucociliary clearance. There is variable cilia length, with some long cilia (arrows). (D) TEM of patient's ALI cells show that motile cilia have a mostly normal microtubule structure. (E) Analysis of TEM images of motile cilia show that only a few cilia have microtubule defects, mainly disarranged microtubules (MT), but the ultrastructure is largely normal. The 108 cilia were counted. MT, microtubule; MTD, microtubular defect; IDA, inner dynein arm defect; ODA, outer dynein arm defect. [Colour figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="CGE-103-330-g001.jpg"/></fig><table-wrap position="float" id="cge14251-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Compound heterozygous <italic toggle="no">CEP164</italic> variants identified in a non‐CF bronchiectasis patient within The Genomics England 100,000 Genomes Project</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Diagnosis</th><th align="left" valign="bottom" rowspan="1" colspan="1">Sex</th><th align="left" valign="bottom" rowspan="1" colspan="1">GRCh37</th><th align="left" valign="bottom" rowspan="1" colspan="1">GRCh38</th><th align="left" valign="bottom" rowspan="1" colspan="1">Transcript</th><th align="left" valign="bottom" rowspan="1" colspan="1">Coding. change</th><th align="left" valign="bottom" rowspan="1" colspan="1">Protein. change</th><th align="left" valign="bottom" rowspan="1" colspan="1">Exon</th><th align="left" valign="bottom" rowspan="1" colspan="1">Zygosity</th><th align="left" valign="bottom" rowspan="1" colspan="1">GnomAD AF</th></tr></thead><tbody valign="top"><tr><td rowspan="2" align="left" valign="top" colspan="1">Non‐CF bronchiectasis (Candidate PCD)</td><td rowspan="2" align="left" valign="top" colspan="1">Male</td><td align="left" valign="top" rowspan="1" colspan="1">11:117257920 (maternal)</td><td align="left" valign="top" rowspan="1" colspan="1">11:117387204</td><td rowspan="2" align="left" valign="top" colspan="1">CEP164: ENST00000278935.8</td><td align="left" valign="top" rowspan="1" colspan="1">c.1726C &gt; T</td><td align="left" valign="top" rowspan="1" colspan="1">p.R576*</td><td align="left" valign="top" rowspan="1" colspan="1">15/33</td><td align="left" valign="top" rowspan="1" colspan="1">Het</td><td align="left" valign="top" rowspan="1" colspan="1">7.9 E‐06</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">11:117282575 (paternal)</td><td align="left" valign="top" rowspan="1" colspan="1">11:117411859</td><td align="left" valign="top" rowspan="1" colspan="1">c.4228C &gt; T</td><td align="left" valign="top" rowspan="1" colspan="1">p.Q1410*</td><td align="left" valign="top" rowspan="1" colspan="1">32/33</td><td align="left" valign="top" rowspan="1" colspan="1">Het</td><td align="left" valign="top" rowspan="1" colspan="1">0.000815</td></tr></tbody></table></table-wrap><p>The patient, in his 50's, of Caucasian origin, underwent deep phenotypic analysis as part of his diagnostic work‐up for non‐CF bronchiectasis, in particular PCD. The patient had a long‐standing history of recurrent lower respiratory tract infections and asthma, with a lifelong wet cough. The patient also reported recurrent ear infections, had tinnitus and wears hearing aids. The patient was also overweight, with a BMI of 28. There was no evidence of kidney or retinal defects following a renal ultrasound and ophthalmologist review, and the patient was fertile, having fathered a son. The patient had some difficulty reading and mild learning difficulties, but formal cognitive testing was not completed.</p><p>The patient was diagnosed with probable PCD. The diagnostic findings included low‐equivocal nasal nitric oxide (164 nL/min, Normal &gt;250 nL/min, PCD usually &lt;77 nL/min).<xref rid="cge14251-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> Analysis of the patient's ciliated nasal epithelium following nasal brushings (NB) and air‐liquid‐interface (ALI) culture showed a complete loss of CEP164 protein at the cilia brush border (Figure <xref rid="cge14251-fig-0001" ref-type="fig">1B</xref>), consistent with the pathogenicity of the identified <italic toggle="yes">CEP164</italic> alleles. CEP164 intracellular aggregates were found in the NB and ALI‐cultured cells, indicating mislocalisation of the CEP164 protein. High‐speed video microscopy analysis of the NB sample showed the motile cilia had a dyskinetic‐uncoordinated ciliary beat (accurate ciliary beat frequencies was indeterminable), whilst after ALI‐culture the ciliary function appeared to have improved beat coordination with a ciliary beat frequency of 14.5 Hz (within normal ‘local’ range, at 37°C), but an abnormal ‘staggered beat’ was present. Elongated cilia were observed in both the NB and the ALI‐cultured epithelial cells; most pronounced in NB samples (Figure <xref rid="cge14251-fig-0001" ref-type="fig">1C</xref>) (Movie <xref rid="cge14251-supitem-0001" ref-type="supplementary-material">S1</xref>, <xref rid="cge14251-supitem-0003" ref-type="supplementary-material">S2</xref>, <xref rid="cge14251-supitem-0004" ref-type="supplementary-material">S3</xref>). Transmission electron microscopy (TEM) following ALI culture showed the motile cilia had a largely normal ultrastructure (76.9%), with only few cilia with microtubule or dynein defects (23.1%) (Figure <xref rid="cge14251-fig-0001" ref-type="fig">1D, E</xref>).</p></sec></sec><sec sec-type="discussion" id="cge14251-sec-0005"><label>4</label><title>DISCUSSION</title><p>In this study we utilised the Genomics England 100,000 Genomes Project to identify and deep phenotype a non‐CF bronchiectasis patient with compound heterozygous variants in <italic toggle="yes">CEP164</italic>. One variant (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_014956.5">NM_014956.5</ext-link> c.1726C &gt; T; R576*) was a known allele, previously found homozygous in <italic toggle="yes">CEP164</italic> patients with NPHP‐RC and motile ciliary defects.<xref rid="cge14251-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="cge14251-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> The second variant (c.4228C &gt; T; Q1410*) is a stop gain within the penultimate exon, not previously described in <italic toggle="yes">CEP164</italic>‐ciliopathy patients, however mutations in the final exon of <italic toggle="yes">CEP164</italic> have been previously identified.<xref rid="cge14251-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Although this second variant is annotated with ‘conflicting interpretation of pathogenicity’ in ClinVar and has a relatively high gnomAD frequency (0.0008, no homozygotes recorded), the patient's NB and ALI‐cultured epithelial cells demonstrated loss of CEP164 at the base of the motile cilia brush border, supporting the pathogenicity of the identified <italic toggle="yes">CEP164</italic> variants. CEP164 aggregates were found in the cytoplasm of the patient's cells, suggesting that CEP164 may be mislocalised, potentially due to the loss of a functioning C‐terminus which normally localises CEP164 to the centriole.<xref rid="cge14251-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> The patient's NB and ALI‐cultured epithelial cells demonstrated defects in ciliary movement but ultrastructure remained largely normal. A loss of cilia was not apparent, but cilia length was occasionally elongated. We suggest that CEP164 may have roles within motile cilia aside from initial ciliary formation. This is the first <italic toggle="yes">CEP164</italic> patient described with a largely exclusive motile ciliary disease. The patient also showed a high BMI, which may further link <italic toggle="yes">CEP164</italic> variants to an obesity phenotype, as seen in ciliopathies such as Bardet‐Biedl syndrome.<xref rid="cge14251-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+</p><p>The findings from our patient suggest that pathogenic variants in <italic toggle="yes">CEP164</italic> can cause both primary and motile ciliopathies, correlating with known CEP164 expression patterns in the human and mouse.<xref rid="cge14251-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> Indeed, there is growing evidence for ‘primary cilia genes’ to have overlapping clinical manifestations with motile ciliopathies. Some patients with pathogenic variants in <italic toggle="yes">INVS</italic> have NPHP, <italic toggle="yes">situs inversus totalis</italic>, and motile cilia dysgenesis.<xref rid="cge14251-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> Also, mutations in <italic toggle="yes">RPGR</italic> and <italic toggle="yes">OFD1</italic> are found in some patients with PCD, often associated with elongated airway cilia.<xref rid="cge14251-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="cge14251-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Patients with polycystic kidney disease also have an increased risk of bronchiectasis, and often show PCD phenotypes.<xref rid="cge14251-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> Our patient with mutations in <italic toggle="yes">CEP164</italic> was previously found in a cohort analysis of bronchiectasis patients, whereby monogenic ciliopathy gene variants were found in 12% of the cohort.<xref rid="cge14251-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> With an overlapping ultrastructure, and evidence pointing towards a partially shared proteome, the role of typically ‘primary cilia’ genes in motile ciliopathies is now important. Extending genetic panels for patients with motile ciliary phenotypes such as bronchiectasis would allow more patients with these phenotypes to be diagnosed.</p><p>In conclusion, variants in <italic toggle="yes">CEP164</italic> now need to be correlated with both primary ciliopathy and motile ciliopathy phenotypes. Patients with <italic toggle="yes">CEP164</italic> genetic variants must be fully assessed and investigated for all relevant phenotypes to allow optimal and personalised management.</p></sec><sec id="cge14251-sec-0006"><title>AUTHOR CONTRIBUTIONS</title><p>Gabrielle Wheway, John A. Sayer, Colin G. Miles and Jane S. Lucas conceived the study with input from Laura A. Devlin. Gabrielle Wheway, Laura A. Devlin and Miguel Barroso‐Gil carried out genomic research analysis, and N. Simon Thomas carried out clinical variant analysis. Ian J. Wilson, Eric Olinger, Heather J. Cordell and Ruxandra Neatu assisted with variant interpretation. Simon A. Rock, Laura Powell and Elisa Molinari assisted in drafting and revising the manuscript. Ben Green and Jane S. Lucas clinically phenotyped the patient. Janice Coles, Claire L. Jackson, James Thompson, Woolf T. Walker, and Jane S. Lucas collected and analysed the airway data, which was interpreted with Laura A. Devlin. Laura A. Devlin wrote the initial manuscript.</p></sec><sec sec-type="COI-statement" id="cge14251-sec-0008"><title>CONFLICT OF INTEREST</title><p>The authors declare no competing interests.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="cge14251-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Appendix S1</bold> Supporting Information</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CGE-103-330-s002.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="cge14251-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Movie S1</bold> Non‐CF bronchiectasis patient NB high‐speed video microscopy. Cilia move abnormally, with no coordination and no ciliary clearance. Occasional long cilia are present.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CGE-103-330-s004.avi" mimetype="video" mime-subtype="x-msvideo" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="cge14251-supitem-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Movie S2</bold> Non‐CF bronchiectasis patient NB high‐speed video microscopy, movie 2, separate area to movie 1. Cilia move abnormally, no coordination and no ciliary clearance. Occasional long cilia are present.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CGE-103-330-s001.avi" mimetype="video" mime-subtype="x-msvideo" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="cge14251-supitem-0004" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Movie S3</bold> Non‐CF bronchiectasis patient ALI‐culture high‐speed video microscopy. Cilia move abnormally, but with improved beat amplitude and coordination, yet there is a ‘staggered beat’ pattern. Mucociliary clearance is seen. Ciliary beat frequency is in normal range at 37°C (14.49 Hz).</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CGE-103-330-s003.avi" mimetype="video" mime-subtype="x-msvideo" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="cge14251-sec-0007"><title>ACKNOWLEDGEMENT</title><p>The authors thank the family for involvement in the study. See supporting information for full acknowledgements.</p></ack><sec sec-type="data-availability" id="cge14251-sec-0010"><title>DATA AVAILABILITY STATEMENT</title><p>Data availability statement within manuscript: “Data availability The identified variants are available within the Genomics England 100,000 Genomes project rare disease arm.”</p></sec><ref-list id="cge14251-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="cge14251-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cge14251-cit-0001">
+<string-name name-style="western">
+<surname>Reiter</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leroux</surname>
+<given-names>MR</given-names>
+</string-name>. <article-title>Genes and molecular pathways underpinning ciliopathies</article-title>. <source>Nat Rev Mol Cell Biol</source>. <year>2017</year>;<volume>18</volume>(<issue>9</issue>):<fpage>533</fpage>‐<lpage>547</lpage>.<pub-id pub-id-type="pmid">28698599</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrm.2017.60</pub-id><pub-id pub-id-type="pmcid">PMC5851292</pub-id></mixed-citation></ref><ref id="cge14251-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cge14251-cit-0002">
+<string-name name-style="western">
+<surname>Mitchison</surname>
+<given-names>HM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valente</surname>
+<given-names>EM</given-names>
+</string-name>. <article-title>Motile and non‐motile cilia in human pathology: from function to phenotypes</article-title>. <source>J Pathol</source>. <year>2017</year>;<volume>241</volume>(<issue>2</issue>):<fpage>294</fpage>‐<lpage>309</lpage>.<pub-id pub-id-type="pmid">27859258</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/path.4843</pub-id></mixed-citation></ref><ref id="cge14251-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cge14251-cit-0003">
+<string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Primary ciliary dyskinesia in the genomics age</article-title>. <source>Lancet Respir Med</source>. <year>2020</year>;<volume>8</volume>(<issue>2</issue>):<fpage>202</fpage>‐<lpage>216</lpage>.<pub-id pub-id-type="pmid">31624012</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2213-2600(19)30374-1</pub-id></mixed-citation></ref><ref id="cge14251-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cge14251-cit-0004">
+<string-name name-style="western">
+<surname>Schmidt</surname>
+<given-names>KN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuhns</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neuner</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hub</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zentgraf</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pereira</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Cep164 mediates vesicular docking to the mother centriole during early steps of ciliogenesis</article-title>. <source>J Cell Biol</source>. <year>2012</year>;<volume>199</volume>(<issue>7</issue>):<fpage>1083</fpage>‐<lpage>1101</lpage>.<pub-id pub-id-type="pmid">23253480</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1083/jcb.201202126</pub-id><pub-id pub-id-type="pmcid">PMC3529528</pub-id></mixed-citation></ref><ref id="cge14251-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cge14251-cit-0005">
+<string-name name-style="western">
+<surname>Rosa</surname>
+<given-names>ESI, Binó L, Johnson CM</given-names>
+</string-name>, et al. <article-title>Molecular mechanisms underlying the role of the centriolar CEP164‐TTBK2 complex in ciliopathies</article-title>. <source>Structure</source>. <year>2022</year>;<volume>30</volume>(<issue>1</issue>):<fpage>114</fpage>‐<lpage>128 e9</lpage>.<pub-id pub-id-type="pmid">34499853</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.str.2021.08.007</pub-id><pub-id pub-id-type="pmcid">PMC8752127</pub-id></mixed-citation></ref><ref id="cge14251-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cge14251-cit-0006">
+<string-name name-style="western">
+<surname>Siller</surname>
+<given-names>SS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sharma</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Conditional knockout mice for the distal appendage protein CEP164 reveal its essential roles in airway multiciliated cell differentiation</article-title>. <source>PLoS Genet</source>. <year>2017</year>;<volume>13</volume>(<issue>12</issue>):<elocation-id>e1007128</elocation-id>.<pub-id pub-id-type="pmid">29244804</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pgen.1007128</pub-id><pub-id pub-id-type="pmcid">PMC5747467</pub-id></mixed-citation></ref><ref id="cge14251-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cge14251-cit-0007">
+<string-name name-style="western">
+<surname>Chaki</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Airik</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ghosh</surname>
+<given-names>AK</given-names>
+</string-name>, et al. <article-title>Exome capture reveals ZNF423 and CEP164 mutations, linking renal ciliopathies to DNA damage response signaling</article-title>. <source>Cell</source>. <year>2012</year>;<volume>150</volume>(<issue>3</issue>):<fpage>533</fpage>‐<lpage>548</lpage>.<pub-id pub-id-type="pmid">22863007</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2012.06.028</pub-id><pub-id pub-id-type="pmcid">PMC3433835</pub-id></mixed-citation></ref><ref id="cge14251-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cge14251-cit-0008">
+<string-name name-style="western">
+<surname>Maria</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lamers</surname>
+<given-names>IJC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmidts</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Genetic and clinical characterization of Pakistani families with Bardet‐Biedl syndrome extends the genetic and phenotypic spectrum</article-title>. <source>Sci Rep</source>. <year>2016</year>;<volume>6</volume>:<fpage>34764</fpage>.<pub-id pub-id-type="pmid">27708425</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/srep34764</pub-id><pub-id pub-id-type="pmcid">PMC5052523</pub-id></mixed-citation></ref><ref id="cge14251-bib-0009"><label>9</label><mixed-citation publication-type="miscellaneous" id="cge14251-cit-0009">
+<string-name name-style="western">
+<surname>Fujimaru</surname>, <given-names>T.</given-names>
+</string-name>, <article-title>Genetic Background and Clinicopathologic Features of Adult‐Onset Nephronophthisis</article-title>
+<year>2021</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ekir.2021.02.005</pub-id><pub-id pub-id-type="pmcid">PMC8116764</pub-id><pub-id pub-id-type="pmid">34013113</pub-id></mixed-citation></ref><ref id="cge14251-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cge14251-cit-0010">
+<string-name name-style="western">
+<surname>Strong</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simone</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krentz</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Expanding the genetic landscape of oral‐facial‐digital syndrome with two novel genes</article-title>. <source>Am J Med Genet A</source>. <year>2021</year>;<volume>185</volume>(<issue>8</issue>):<fpage>2409</fpage>‐<lpage>2416</lpage>.<pub-id pub-id-type="pmid">34132027</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ajmg.a.62337</pub-id><pub-id pub-id-type="pmcid">PMC8361718</pub-id></mixed-citation></ref><ref id="cge14251-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cge14251-cit-0011">
+<string-name name-style="western">
+<surname>Vilboux</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doherty</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glass</surname>
+<given-names>IA</given-names>
+</string-name>, et al. <article-title>Molecular genetic findings and clinical correlations in 100 patients with Joubert syndrome and related disorders prospectively evaluated at a single center</article-title>. <source>Genet Med</source>. <year>2017</year>;<volume>19</volume>(<issue>8</issue>):<fpage>875</fpage>‐<lpage>882</lpage>.<pub-id pub-id-type="pmid">28125082</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/gim.2016.204</pub-id><pub-id pub-id-type="pmcid">PMC11528337</pub-id></mixed-citation></ref><ref id="cge14251-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cge14251-cit-0012">
+<string-name name-style="western">
+<surname>Shamseldin</surname>
+<given-names>HE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaheen</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ewida</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>The morbid genome of ciliopathies: an update</article-title>. <source>Genet Med</source>. <year>2020</year>;<volume>22</volume>(<issue>6</issue>):<fpage>1051</fpage>‐<lpage>1060</lpage>.<pub-id pub-id-type="pmid">32055034</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41436-020-0761-1</pub-id></mixed-citation></ref><ref id="cge14251-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cge14251-cit-0013">
+<string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gaston</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>Nasal nitric oxide measurement in primary ciliary dyskinesia. A technical paper on standardized testing protocols</article-title>. <source>Ann Am Thorac Soc</source>. <year>2020</year>;<volume>17</volume>(<issue>2</issue>):<fpage>e1</fpage>‐<lpage>e12</lpage>.<pub-id pub-id-type="pmid">31770003</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.201904-347OT</pub-id><pub-id pub-id-type="pmcid">PMC6993796</pub-id></mixed-citation></ref><ref id="cge14251-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cge14251-cit-0014">
+<string-name name-style="western">
+<surname>Devlin</surname>
+<given-names>LA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramsbottom</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Overman</surname>
+<given-names>LM</given-names>
+</string-name>, et al. <article-title>Embryonic and foetal expression patterns of the ciliopathy gene CEP164</article-title>. <source>PLoS One</source>. <year>2020</year>;<volume>15</volume>(<issue>1</issue>):<elocation-id>e0221914</elocation-id>.<pub-id pub-id-type="pmid">31990917</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0221914</pub-id><pub-id pub-id-type="pmcid">PMC6986751</pub-id></mixed-citation></ref><ref id="cge14251-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cge14251-cit-0015">
+<string-name name-style="western">
+<surname>Moalem</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Keating</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shannon</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>Broadening the ciliopathy spectrum: motile cilia dyskinesia, and nephronophthisis associated with a previously unreported homozygous mutation in the INVS/NPHP2 gene</article-title>. <source>Am J Med Genet A</source>. <year>2013</year>;<volume>161A</volume>(<issue>7</issue>):<fpage>1792</fpage>‐<lpage>1796</lpage>.<pub-id pub-id-type="pmid">23713026</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ajmg.a.36036</pub-id></mixed-citation></ref><ref id="cge14251-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cge14251-cit-0016">
+<string-name name-style="western">
+<surname>Moore</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Escudier</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roger</surname>
+<given-names>G</given-names>
+</string-name>, et al. <article-title>RPGR is mutated in patients with a complex X linked phenotype combining primary ciliary dyskinesia and retinitis pigmentosa</article-title>. <source>J Med Genet</source>. <year>2006</year>;<volume>43</volume>(<issue>4</issue>):<fpage>326</fpage>‐<lpage>333</lpage>.<pub-id pub-id-type="pmid">16055928</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jmg.2005.034868</pub-id><pub-id pub-id-type="pmcid">PMC2563225</pub-id></mixed-citation></ref><ref id="cge14251-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cge14251-cit-0017">
+<string-name name-style="western">
+<surname>Bukowy‐Bieryllo</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rabiasz</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dabrowski</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Truncating mutations in exons 20 and 21 of OFD1 can cause primary ciliary dyskinesia without associated syndromic symptoms</article-title>. <source>J Med Genet</source>. <year>2019</year>;<volume>56</volume>(<issue>11</issue>):<fpage>769</fpage>‐<lpage>777</lpage>.<pub-id pub-id-type="pmid">31366608</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jmedgenet-2018-105918</pub-id></mixed-citation></ref><ref id="cge14251-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cge14251-cit-0018">
+<string-name name-style="western">
+<surname>Moua</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zand</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hartman</surname>
+<given-names>RP</given-names>
+</string-name>, et al. <article-title>Radiologic and clinical bronchiectasis associated with autosomal dominant polycystic kidney disease</article-title>. <source>PLoS One</source>. <year>2014</year>;<volume>9</volume>(<issue>4</issue>):<elocation-id>e93674</elocation-id>.<pub-id pub-id-type="pmid">24747723</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0093674</pub-id><pub-id pub-id-type="pmcid">PMC3991584</pub-id></mixed-citation></ref><ref id="cge14251-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cge14251-cit-0019">
+<string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Griffin</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wheway</surname>
+<given-names>G</given-names>
+</string-name>, et al. <article-title>Genome sequencing reveals underdiagnosis of primary ciliary dyskinesia in bronchiectasis</article-title>. <source>Eur Respir J</source>. <year>2022</year>;<fpage>2200176</fpage>. [Epub ahead of print].<pub-id pub-id-type="pmid">35728977</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00176-2022</pub-id></mixed-citation></ref></ref-list></back></article>

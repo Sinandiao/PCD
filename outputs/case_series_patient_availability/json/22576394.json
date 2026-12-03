@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Two Cases of Primary Ciliary Dyskinesia with Different Responses to Macrolide Treatment |\n| PMID                       | 22576394 |\n| DOI                        | 10.2169/internalmedicine.51.6617 |\n| Publication year           | 2012 |\n| Country                    | Japan (inferred from authors' affiliations and context) |\n| Study design               | Case Report |\n| Total study population     | 2 |\n| PCD population             | 2 |\n| Non-PCD/control population | 0 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article presents two distinct case reports (Case 1 and Case 2). For each patient, individual demographic data, detailed clinical history, specific diagnostic findings (TEM ultrastructure), and treatment responses are explicitly described and linked to the specific patient identifier. This allows for reliable extraction of patient-level records. |\n| Main limitation               | Genetic testing results (gene mutations) are not reported; diagnosis is based on TEM ultrastructural defects. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Case Reports section |\n| Age                 | Yes          | Individual | 2                                       | Abstract, Case Reports |\n| Sex                 | Yes          | Individual | 2                                       | Abstract, Case Reports |\n| Birth history       | Partial      | Individual | 2                                       | Case Reports (neonatal/childhood symptoms mentioned) |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Case Reports |\n| Neonatal history    | Partial      | Individual | 2                                       | Case Reports (symptoms since childhood/infancy implied) |\n| Situs abnormalities | Unclear      | Not reported | 0                                     | Not explicitly stated as present or absent in text |\n| nNO                 | No           | Not reported | 0                                     | Not measured/reported |\n| TEM                 | Yes          | Individual | 2                                       | Case Reports, Figure 3 |\n| HSVM                | No           | Not reported | 0                                     | Not measured/reported |\n| IF                  | No           | Not reported | 0                                     | Not measured/reported |\n| Genetic variants    | No           | Not reported | 0                                     | Not tested/reported |\n| Final diagnosis     | Yes          | Individual | 2                                       | Case Reports |\n| Symptom onset       | Partial      | Individual | 2                                       | Case Reports (\"since childhood\", \"persistent cough\") |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 2\n2. Number of individually identifiable patients: 2\n3. Number of patients with individual clinical phenotype information: 2\n4. Number of patients with individual diagnostic information: 2\n5. Number of patients with both individual clinical and diagnostic information: 2\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 2\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Case 1: a 17-year-old Japanese man... Case 2: a 70-year-old Japanese man...\" | Abstract / Case Reports | Two distinct patients are clearly identified by age, sex, and case number. |\n| Clinical Phenotype (Case 1) | \"diagnosed and treated for chronic sinusitis, exudative otitis media and bronchial asthma since his childhood... productive cough and green sputum... right middle lobe bronchiectasis\" | Case Reports | Detailed respiratory and upper airway symptoms are attributed specifically to Case 1. |\n| Diagnostic Finding (Case 1) | \"An electron microscopic examination... revealed the combined defect of both IDA and ODA in the cilia... diagnosed to have PCD.\" | Case Reports | TEM result is explicitly linked to Case 1's diagnosis. |\n| Clinical Phenotype (Case 2) | \"medical history of chronic sinusitis... persistent cough and yellow sputum... diffuse fine granular shadows and thickened bronchial walls\" | Case Reports | Symptoms and imaging findings are attributed specifically to Case 2. |\n| Diagnostic Finding (Case 2) | \"The deficiency of IDA in the cilia was revealed by the electron microscopic examination... suggesting a diagnosis of PCD.\" | Case Reports | TEM result is explicitly linked to Case 2's diagnosis. |\n| Treatment Response | \"Case 1... unsuccessfully treated with long-term macrolides... Case 2... successfully treated with clarithromycin.\" | Abstract / Discussion | Individual treatment outcomes are reported for each patient. |\n\n### Section 6. Supplementary materials\n\n- Whether supplementary materials are mentioned: No.\n- Whether their actual contents are included in the Markdown: N/A.\n- Whether additional patient-level information may be available: Unlikely, as this is a short case report series without mention of appendices.\n- Whether the current classification may need revision after supplementary material review: No.\n\n### Section 7. Final recommendation\n\nPriority 1: Suitable for detailed patient-level clinical data extraction.\n\nReason: The article provides comprehensive, linked clinical and diagnostic data for two individual patients. Although genetic data is missing, the phenotypic and ultrastructural diagnostic data are robust and clearly attributable to specific individuals, making them highly valuable for building a patient-level PCD dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Two Cases of Primary Ciliary Dyskinesia with Different Responses to Macrolide Treatment",
+    "doi": "10.2169/internalmedicine.51.6617",
+    "pmid": "22576394",
+    "publication_year": 2012,
+    "country": "Japan",
+    "study_design": "Case Report",
+    "study_population": {
+      "total_population": 2,
+      "pcd_population": 2,
+      "non_pcd_population": 0,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article presents two distinct case reports with explicit patient identifiers (Case 1, Case 2). Individual demographics, clinical phenotypes, and diagnostic findings (specifically TEM ultrastructure) are clearly described and linked to each patient. This meets the criteria for explicitly extractable patient-level clinical data.",
+      "main_limitation": "No genetic testing data is reported; diagnosis relies solely on TEM ultrastructural analysis.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Unclear",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": null,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Case 1 had symptoms since childhood (sinusitis, otitis media, asthma) and was diagnosed at 17. Case 2 had chronic sinusitis history before admission at 70.",
+      "limitations": "Specific ages of symptom onset are not always precise (e.g., 'since childhood'), but clear temporal sequence exists."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Case 1: a 17-year-old Japanese man... Case 2: a 70-year-old Japanese man...",
+        "section_or_table": "Abstract",
+        "interpretation": "Two patients are explicitly distinguished by case number, age, and sex."
+      },
+      {
+        "judgment": "Clinical phenotype linkage",
+        "original_text": "He had been diagnosed and treated for chronic sinusitis, exudative otitis media and bronchial asthma since his childhood... productive cough and green sputum",
+        "section_or_table": "Case Reports - Case 1",
+        "interpretation": "Respiratory and upper airway symptoms are directly attributed to Case 1."
+      },
+      {
+        "judgment": "Diagnostic finding linkage",
+        "original_text": "An electron microscopic examination of biopsy specimens obtained from the bronchial mucosa revealed the combined defect of both IDA and ODA in the cilia... Based on these findings, the patient was diagnosed to have PCD.",
+        "section_or_table": "Case Reports - Case 1",
+        "interpretation": "TEM findings are linked to the final diagnosis for Case 1."
+      },
+      {
+        "judgment": "Diagnostic finding linkage",
+        "original_text": "The deficiency of IDA in the cilia was revealed by the electron microscopic examination... suggesting a diagnosis of PCD.",
+        "section_or_table": "Case Reports - Case 2",
+        "interpretation": "TEM findings are linked to the diagnosis for Case 2."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains high-quality, linked patient-level data for two cases, including detailed clinical histories and definitive diagnostic evidence (TEM), suitable for direct extraction into a PCD clinical dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "22576394",
+    "model": "qwen3.8-flash",
+    "content_sha256": "afbce24d7a9d7d753c246ee22aaf2a53a22368f4de3a473d478b527718d10bce",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:51:45.879696+00:00"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | ZMYND10 Is Mutated in Primary Ciliary Dyskinesia and Interacts with LRRC6 |\n| PMID                       | 23891469 |\n| DOI                        | Not reported |\n| Publication year           | 2013 |\n| Country                    | Multi-national (USA, Germany, Poland, Kuwait, etc.) |\n| Study design               | Genetic study / Case series |\n| Total study population     | >300 individuals screened; 14 families with ZMYND10 mutations identified |\n| PCD population             | 14 families (ZMYND10) + 13 families (LRRC6) + others mentioned |\n| Non-PCD/control population | Healthy controls used for comparison |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A2 |\n| Classification confidence     | High |\n| Manual review required        | Yes |\n| Main classification rationale | The article provides detailed individual-level genetic data (Table 1) for 14 families/individuals with ZMYND10 mutations, including specific variants, zygosity, and some diagnostic results (TEM, IF, Video Microscopy). However, clinical phenotype information is extremely limited, mostly restricted to situs status (SI/SS) and broad statements about PCD features. Detailed respiratory symptoms, age of onset, or nNO values are not provided at the individual level in the main text. |\n| Main limitation               | Lack of comprehensive individual clinical phenotypes (e.g., chronic cough history, neonatal distress details, lung function) prevents full A1 classification. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 14                                      | Table 1 (Family/Individual columns) |\n| Age                 | No           | Not reported | 0                                     | Not present in Markdown |\n| Sex                 | No           | Not reported | 0                                     | Not present in Markdown |\n| Birth history       | No           | Not reported | 0                                     | Not present in Markdown |\n| Clinical phenotypes | Partial      | Mixed      | 14 (Situs only)                         | Table 1 (Other column) |\n| Neonatal history    | No           | Not reported | 0                                     | Not present in Markdown |\n| Situs abnormalities | Yes          | Individual | 14                                      | Table 1 (Other column: SI/SS) |\n| nNO                 | No           | Not reported | 0                                     | Not present in Markdown |\n| TEM                 | Partial      | Individual | ~7                                      | Table 1 (TEM column); Figures 2A-D |\n| HSVM                | Partial      | Individual | ~5                                      | Table 1 (Video Microscopy column) |\n| IF                  | Partial      | Individual | ~5                                      | Table 1 (IF column); Figures 2E-G |\n| Genetic variants    | Yes          | Individual | 14                                      | Table 1 |\n| Final diagnosis     | Yes          | Individual | 14                                      | Implied by mutation identification and context |\n| Symptom onset       | No           | Not reported | 0                                     | Not present in Markdown |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 14 families with ZMYND10 mutations are explicitly detailed in Table 1. Additional families with LRRC6 mutations are mentioned but not individually tabulated in the main text.\n2. **Number of individually identifiable patients:** 14 (based on Table 1 entries).\n3. **Number of patients with individual clinical phenotype information:** 14 (limited to Situs Inversus/Solitus status).\n4. **Number of patients with individual diagnostic information:** 14 (Genetic variants for all; TEM/IF/Video for subsets).\n5. **Number of patients with both individual clinical and diagnostic information:** 14 (Clinical = Situs; Diagnostic = Genetics/TEM/etc.).\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 0 (No symptom history, age of onset, or respiratory details provided).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Individual genetic data available | \"Table 1 . M u t a t i o n s o f Z M Y N D 1 0 i n 1 4 F a m i l i e s...\" | Table 1 | Lists specific nucleotide and protein changes for each family/individual. |\n| Situs status linked to patient | \"Other (Clinical Features)... SI\" / \"SS\" | Table 1 | Indicates whether the patient has Situs Inversus or Solitus. |\n| TEM results linked to patient | \"TEM... ODA and IDA defects\" / \"normal\" | Table 1 | Provides ultrastructural findings for specific individuals. |\n| Limited clinical detail | \"characterized by recurrent respiratory infections and male infertility\" | Abstract | General description of PCD, not patient-specific. |\n| Specific patient example | \"Homozygosity mapping in an Israeli individual (A4231) with situs inversus...\" | Text | Links identifier A4231 to situs inversus and genetic finding. |\n\n### Section 6. Supplementary materials\n\n- **Supplementary materials mentioned:** Yes (Figure S1-S13, Table S1-S4, Movies S1-S4).\n- **Content included in Markdown:** No (Only references to them exist).\n- **Potential additional patient data:** Likely contains more detailed clinical histories, ages, sexes, and possibly nNO values for the families listed in Tables S1/S2.\n- **Requires further review:** Yes, to upgrade classification to A1 if supplementary tables contain detailed phenotypic data.\n\n### Section 7. Final recommendation\n\n**Priority 2: Suitable for partial patient-level extraction.**\nThe article provides high-quality, traceable genetic and diagnostic (TEM/IF) data for 14 individuals/families. However, the lack of detailed clinical phenotypes (symptoms, age, sex) in the main text limits its utility for building a comprehensive clinical screening dataset without accessing supplementary files.",
+  "assessment": {
+    "publication_id": null,
+    "title": "ZMYND10 Is Mutated in Primary Ciliary Dyskinesia and Interacts with LRRC6",
+    "doi": null,
+    "pmid": "23891469",
+    "publication_year": 2013,
+    "country": "Multi-national",
+    "study_design": "Genetic study / Case series",
+    "study_population": {
+      "total_population": null,
+      "pcd_population": 14,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A2",
+      "confidence": "High",
+      "manual_review_required": true,
+      "classification_rationale": "Detailed individual-level genetic and diagnostic data (TEM, IF) are available for 14 families/individuals in Table 1. However, clinical phenotype data is limited primarily to situs status, lacking detailed respiratory symptoms, age, and sex.",
+      "main_limitation": "Insufficient individual clinical phenotype data in the main text.",
+      "priority": 2
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 14,
+      "patients_with_individual_phenotypes": 14,
+      "patients_with_individual_diagnostic_data": 14,
+      "patients_with_linked_clinical_and_diagnostic_data": 14,
+      "patients_with_pre_diagnostic_information": 0
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "clinical_phenotypes": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": 14
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 14
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "HSVM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "IF": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 14
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 14
+      },
+      "temporal_information": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": [
+        "Clinical linkage is limited to situs status; other symptoms are not linked to specific patients."
+      ]
+    },
+    "pre_diagnostic_information": {
+      "available": false,
+      "evidence": null,
+      "limitations": "No age of onset or symptom duration reported for individuals."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": true
+    },
+    "evidence": [
+      {
+        "judgment": "Individual genetic variants reported",
+        "original_text": "Table 1 . M u t a t i o n s o f Z M Y N D 1 0 i n 1 4 F a m i l i e s...",
+        "section_or_table": "Table 1",
+        "interpretation": "Provides specific mutations for 14 distinct family/individual entries."
+      },
+      {
+        "judgment": "Situs status linked to individuals",
+        "original_text": "Other (Clinical Features)... SI",
+        "section_or_table": "Table 1",
+        "interpretation": "Indicates Situs Inversus for specific rows/patients."
+      },
+      {
+        "judgment": "TEM results linked to individuals",
+        "original_text": "TEM... ODA and IDA defects",
+        "section_or_table": "Table 1",
+        "interpretation": "Diagnostic test results attributed to specific family/individual IDs."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 2",
+      "reason": "Suitable for partial extraction due to strong genetic/diagnostic linkage but weak clinical phenotyping in the main text."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "23891469",
+    "model": "qwen3.8-flash",
+    "content_sha256": "2e4f72898a82ab984ec6cfa82a883a44c2ba12eea95e115419fdef21c89a00b9",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:05.274507+00:00"
+  }
+}

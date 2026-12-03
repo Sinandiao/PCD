@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Novel dynein axonemal assembly factor 1 mutations identified using whole-exome sequencing in patients with primary ciliary dyskinesia |\n| PMID                       | 33174003 |\n| DOI                        | 10.3892/mmr.2020.11562 |\n| Publication year           | 2020 |\n| Country                    | China |\n| Study design               | Case series / Cohort study (7 patients) |\n| Total study population     | 7 |\n| PCD population             | 7 |\n| Non-PCD/control population | Not reported |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed individual case descriptions for two probands (Patient 1 and Patient 2) who have confirmed DNAAF1 mutations. For these two patients, specific clinical phenotypes (symptoms, imaging results), diagnostic findings (TEM, genetic variants), and demographic data are explicitly linked to the individual patient identity. This meets the criteria for A1 (Explicitly extractable patient-level clinical data). |\n| Main limitation               | Detailed patient-level data is only available for 2 out of the 7 enrolled patients. The other 5 patients are described primarily at the cohort level or with limited individual details in tables not fully reproduced in the text analysis. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Results: \"Proband 1\", \"Proband 2\" |\n| Age                 | Yes          | Individual | 2                                       | Results: Proband 1 (32y), Proband 2 (37y) |\n| Sex                 | Yes          | Individual | 2                                       | Results: Proband 1 (male), Proband 2 (female) |\n| Birth history       | Partial      | Individual | 2                                       | Results: Consanguinity mentioned for both |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Results: Detailed symptom lists for both probands |\n| Neonatal history    | No           | Not reported | 0                                     | Not reported for individuals |\n| Situs abnormalities | Yes          | Individual | 2                                       | Results: Both had situs inversus on CT |\n| nNO                 | No           | Not reported | 0                                     | Not performed/reported |\n| TEM                 | Yes          | Individual | 2                                       | Results: Proband 1 (sperm flagella), Proband 2 (not enough cilia/undetermined but genetic confirmed) |\n| HSVM                | No           | Not reported | 0                                     | Not performed/reported |\n| IF                  | No           | Not reported | 0                                     | Not performed/reported |\n| Genetic variants    | Yes          | Individual | 2                                       | Results: Specific HGVS variants listed for each proband |\n| Final diagnosis     | Yes          | Individual | 2                                       | Results: PCD/Kartagener syndrome confirmed |\n| Symptom onset       | Partial      | Individual | 2                                       | Results: Duration of symptoms given (e.g., >20 years, diagnosed at 12y) |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 7.\n2. Number of individually identifiable patients: 2 (Proband 1 and Proband 2).\n3. Number of patients with individual clinical phenotype information: 2.\n4. Number of patients with individual diagnostic information: 2.\n5. Number of patients with both individual clinical and diagnostic information: 2.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 2.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Proband 1 was a 32-year old, male... Proband 2 was a 37-year old female...\" | Results | Two distinct patients are explicitly named and described. |\n| Clinical Phenotype Linkage | \"He showed recurrent hemoptysis... Chest CT results showed bronchiectasis... and situs inversus.\" | Results | Symptoms and imaging findings are directly attributed to Proband 1. |\n| Diagnostic Linkage | \"TEM... demonstrating both IDA and ODA defects... compared with the normal cilia construction\" | Results | TEM findings are linked to Proband 1. |\n| Genetic Linkage | \"Proband 1 carried three point mutations... exon 4: c.509delG and exon 1: c.[3G>A;124+1G>C]\" | Results | Specific genetic variants are attributed to Proband 1. |\n| Genetic Linkage | \"proband 2 was homozygous for exon 7: c.943A>T\" | Results | Specific genetic variant is attributed to Proband 2. |\n| Outcome | \"she died due to a severe lung infection and poor heart function\" | Results | Mortality outcome is linked to Proband 2. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes, Table I and Table II are referenced in the text (\"clinical data for all subjects are summarized in Table I\", \"Information on all seven patients is listed in Table II\"). Figures 1-6 are also referenced.\n- **Content included in Markdown:** No. The actual content of Tables I and II and the images for Figures are not present in the provided Markdown text. Only the narrative description of the two probands is available.\n- **Potential additional patient data:** Yes. Tables I and II likely contain individual data for the remaining 5 patients (demographics, basic clinical features, and potentially genetic status if they were negative for DNAAF1 or had other genes tested, though the text focuses on DNAAF1). However, without the table content, this cannot be extracted.\n- **Requires further review:** Yes, to determine if the other 5 patients have extractable individual data from the missing tables.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\nReason: Although only 2 of the 7 patients have detailed narrative data, those 2 cases provide high-quality, linked patient-level data including demographics, comprehensive clinical phenotypes, imaging results, TEM findings, and specific genetic variants with inheritance patterns. This makes them highly valuable for the PCD clinical screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Novel dynein axonemal assembly factor 1 mutations identified using whole-exome sequencing in patients with primary ciliary dyskinesia",
+    "doi": "10.3892/mmr.2020.11562",
+    "pmid": "33174003",
+    "publication_year": 2020,
+    "country": "China",
+    "study_design": "Case series",
+    "study_population": {
+      "total_population": 7,
+      "pcd_population": 7,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article provides detailed individual case descriptions for two probands with confirmed DNAAF1 mutations, linking specific clinical phenotypes, diagnostic findings (TEM, genetics), and demographics to individual patient identities.",
+      "main_limitation": "Detailed patient-level data is only available for 2 out of 7 patients in the narrative text; data for the other 5 is likely in unprovided tables.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Symptom duration and age at diagnosis are reported for both probands (e.g., Proband 1 had cough/sputum for >20 years; Proband 2 diagnosed with bronchiectasis at 12 years).",
+      "limitations": "Exact dates of first medical consultation or first PCD suspicion are not explicitly detailed beyond symptom duration."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": true
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Proband 1 was a 32-year old, male... Proband 2 was a 37-year old female...",
+        "section_or_table": "Results",
+        "interpretation": "Two patients are explicitly distinguished by identifier, age, and sex."
+      },
+      {
+        "judgment": "Clinical phenotype linkage",
+        "original_text": "Chest CT results showed bronchiectasis in multiple lobes of the lung and situs inversus... Paranasal CT results revealed bilateral maxillary sinusitis...",
+        "section_or_table": "Results",
+        "interpretation": "Imaging findings are directly attributed to Proband 1."
+      },
+      {
+        "judgment": "Genetic linkage",
+        "original_text": "Proband 1 carried three point mutations (exon 4: c.509delG and exon 1: c.[3G>A;124+1G>C])",
+        "section_or_table": "Results",
+        "interpretation": "Specific genetic variants are linked to Proband 1."
+      },
+      {
+        "judgment": "Diagnostic linkage",
+        "original_text": "TEM... demonstrating both IDA and ODA defects",
+        "section_or_table": "Results",
+        "interpretation": "TEM results are linked to Proband 1."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality linked patient-level data (clinical, genetic, diagnostic) is available for two probands, making them suitable for direct extraction into a PCD screening dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "33174003",
+    "model": "qwen3.8-flash",
+    "content_sha256": "ba51e74adfb0a8b4ad29aeca478812499fb15a245da9f28cfd287fc8f5929edb",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:53:33.864236+00:00"
+  }
+}

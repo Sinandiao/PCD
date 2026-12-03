@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | A novel splicing mutation DNAH5 c.13,338 + 5G > C is involved in the pathogenesis of primary ciliary dyskinesia in a family with primary familial brain calcification |\n| PMID                       | 39014333 |\n| DOI                        | 10.1186/s12890-024-03164-w |\n| Publication year           | 2024 |\n| Country                    | China (Fujian) |\n| Study design               | Family study / Case series |\n| Total study population     | 9 family members |\n| PCD population             | 2 diagnosed patients (II8, II10) |\n| Non-PCD/control population | 7 unaffected/carrier family members |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed individual clinical phenotypes, diagnostic test results (TEM, nNO, CT), and genetic variants for two specific patients (II8 and II10). These data are explicitly linked to patient identifiers in Table 1 and the Results section. |\n| Main limitation               | Limited number of patients (N=2). Some diagnostic details (e.g., HSVM) are not reported for all patients or at all. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 9                                       | Table 1, Fig 2a   |\n| Age                 | Yes          | Individual | 9                                       | Table 1           |\n| Sex                 | Yes          | Individual | 9                                       | Table 1           |\n| Birth history       | Partial      | Individual | 2                                       | Results (Clinical phenotype) |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Table 1, Results  |\n| Neonatal history    | Partial      | Individual | 2                                       | Results (Clinical phenotype) |\n| Situs abnormalities | Yes          | Individual | 2                                       | Table 1, Results  |\n| nNO                 | Partial      | Individual | 1                                       | Results (Proband II10 only) |\n| TEM                 | Partial      | Individual | 1                                       | Results (Proband II10 only) |\n| HSVM                | No           | Not reported | 0                                     | N/A               |\n| IF                  | No           | Not reported | 0                                     | N/A               |\n| Genetic variants    | Yes          | Individual | 2                                       | Results, Table 2  |\n| Final diagnosis     | Yes          | Individual | 2                                       | Results           |\n| Symptom onset       | Yes          | Individual | 2                                       | Table 1           |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 9 family members.\n2. **Number of individually identifiable patients:** 9 (using IDs I1-I2, II1-II10, III1-III2).\n3. **Number of patients with individual clinical phenotype information:** 2 (II8, II10 have detailed respiratory/neurological symptoms; others have negative findings in Table 1).\n4. **Number of patients with individual diagnostic information:** 2 (II8, II10 confirmed by genetics/clinical criteria; II10 has TEM/nNO).\n5. **Number of patients with both individual clinical and diagnostic information:** 2 (II8, II10).\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 2 (Onset ages and symptom histories provided for II8 and II10).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Two of the nine members were diagnosed with PCD combined with PFBC (II 8, II 10).\" | Results - Clinical phenotype | Explicit identification of affected individuals. |\n| Clinical Phenotype (II10) | \"The proband (II 10)... had a history of repeated cough, sputum and nasal congestion for more than 30 years... Chest CT showed multiple bronchiectasis... nitric oxide in the nasal exhalation was determined as 22ppb.\" | Results - Clinical phenotype | Detailed individual clinical and diagnostic data for II10. |\n| Clinical Phenotype (II8) | \"The sister (II 8) of the proband had cough, purulent sputum and nasal congestion since childhood... Chest CT showed multiple bronchiectasis... without visceral inversion.\" | Results - Clinical phenotype | Detailed individual clinical data for II8. |\n| Genetic Linkage | \"Sanger sequencing revealed that... II8 carried a compound heterozygous variant of DNAH5 c. 13,338 + 5G > C and DNAH5 c.4314delT...\" | Results - Screening for gene mutations | Variants explicitly linked to patient II8. |\n| Diagnostic Test (TEM) | \"The ultrastructural observation of respiratory cilia [of II10] revealed abnormalities in the ciliary axoneme...\" | Results - Clinical phenotype | TEM result linked specifically to II10. |\n| Table Data | Table 1 lists ID, Sex, Age, Bronchiectasis, Sinusitis, Visceral inversion, etc., for each member. | Table 1 | Structured patient-level data available for all 9 members. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (\"The online version contains supplementary material...\").\n- **Content included in Markdown:** No (Only references to figures and tables within the main text are present; actual supplementary files are not embedded).\n- **Potential additional patient data:** Possibly raw sequencing data or additional family member genotyping details, but unlikely to change the core patient-level extraction for the 2 affected cases which are already well-described.\n- **Requires further review:** No, the main text provides sufficient data for A1 classification.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article clearly distinguishes between affected and unaffected family members using unique identifiers (II8, II10). It provides rich, linked data including demographic information, specific clinical symptoms (cough, sinusitis, bronchiectasis), diagnostic test results (CT, nNO, TEM), and genetic variants (DNAH5, MYORG) for the affected individuals. This meets the highest standard for constructing a patient-level PCD dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "A novel splicing mutation DNAH5 c.13,338 + 5G > C is involved in the pathogenesis of primary ciliary dyskinesia in a family with primary familial brain calcification",
+    "doi": "10.1186/s12890-024-03164-w",
+    "pmid": "39014333",
+    "publication_year": 2024,
+    "country": "China",
+    "study_design": "Family study",
+    "study_population": {
+      "total_population": 9,
+      "pcd_population": 2,
+      "non_pcd_population": 7,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Individual patients (II8, II10) are explicitly identified with linked clinical phenotypes, diagnostic findings (TEM, nNO, CT), and genetic variants.",
+      "main_limitation": "Small sample size (N=2 affected); some diagnostic tests (HSVM) not reported.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 9,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "TEM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 reports 'Age of onset' for II8 (3 years) and II10 (4 years). Text describes symptoms starting in childhood.",
+      "limitations": "Specific dates of first medical consultation or suspicion are not explicitly detailed beyond symptom onset."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "Two of the nine members were diagnosed with PCD combined with PFBC (II 8, II 10).",
+        "section_or_table": "Results - Clinical phenotype",
+        "interpretation": "Explicitly identifies the two affected patients."
+      },
+      {
+        "judgment": "Clinical Phenotype II10",
+        "original_text": "The proband (II 10)... had a history of repeated cough, sputum and nasal congestion for more than 30 years... Chest CT showed multiple bronchiectasis... nitric oxide in the nasal exhalation was determined as 22ppb.",
+        "section_or_table": "Results - Clinical phenotype",
+        "interpretation": "Links specific symptoms and diagnostic tests to patient II10."
+      },
+      {
+        "judgment": "Genetic Variant II8",
+        "original_text": "II8 carried a compound heterozygous variant of DNAH5 c. 13,338 + 5G > C and DNAH5 c.4314delT",
+        "section_or_table": "Results - Screening for gene mutations",
+        "interpretation": "Links genetic findings to patient II8."
+      },
+      {
+        "judgment": "Table 1 Data",
+        "original_text": "| II8 | F | 3 / 42 | + | + | - | + | - | + | Under treatment |",
+        "section_or_table": "Table 1",
+        "interpretation": "Structured row for patient II8 with individual clinical features."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality patient-level data with clear linkage between identity, phenotype, diagnostics, and genetics for the affected cases."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "39014333",
+    "model": "qwen3.8-flash",
+    "content_sha256": "eb12275279f311d5f381083e12eae498853b7ee446ae0027e75ce38483fa2e1a",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:54:52.832621+00:00"
+  }
+}

@@ -1,0 +1,2020 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="humu3241521" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Hum Mutat</journal-id><journal-id journal-id-type="iso-abbrev">Hum Mutat</journal-id><journal-id journal-id-type="pmc-domain-id">4659</journal-id><journal-id journal-id-type="pmc-domain">humu</journal-id><journal-id journal-id-type="nlm-id">9215429</journal-id><journal-id journal-id-type="publisher-id">HUMU</journal-id><journal-title-group><journal-title>Human Mutation</journal-title></journal-title-group><issn pub-type="ppub">1059-7794</issn><issn pub-type="epub">1098-1004</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13539433</article-id><article-id pub-id-type="pmcid-ver">PMC13539433.1</article-id><article-id pub-id-type="pmcaid">13539433</article-id><article-id pub-id-type="pmcaiid">13539433</article-id><article-id pub-id-type="pmid">42694451</article-id><article-id pub-id-type="doi">10.1155/humu/3241521</article-id><article-id pub-id-type="publisher-id">HUMU3241521</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Potentially Deleterious Nonsynonymous Single Nucleotide Polymorphisms (nsSNPs) in the Human <italic toggle="yes">MCPH1</italic> Gene: Systematic In Silico Predictions and Implications for Structure and Function</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Kousar</surname><given-names initials="R">Rizwana</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5149-7753</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>rizwana.kousar@aiou.edu.pk</email></address></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Latif</surname><given-names initials="S">Sadia</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2357-0773</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Alharthi</surname><given-names initials="MTH">Mohammed Turki Hussain</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1730-2086</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Tabassum</surname><given-names initials="S">Sidra</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0009-6540-1044</contrib-id><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author" corresp="yes"><name name-style="western"><surname>Khan</surname><given-names initials="MA">Muzammil Ahmad</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8591-0377</contrib-id><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><address><email>m.ahmad@gu.edu.pk</email></address></contrib><contrib id="cr-0006" contrib-type="author"><name name-style="western"><surname>Alayoubi</surname><given-names initials="AM">Abdulfatah M.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9250-940X</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0007" contrib-type="author"><name name-style="western"><surname>Qarmali</surname><given-names initials="M">Morad</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0002-8489-0217</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0008" contrib-type="author" corresp="yes"><name name-style="western"><surname>Latif</surname><given-names initials="M">Muhammad</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4858-3324</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><address><email>mmuradkhan@taibahu.edu.sa</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0009" contrib-type="editor"><name name-style="western"><surname>Rawal</surname><given-names initials="N">Neetu</given-names></name><address><email>nrawal@wiley.com</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Biology</named-content>, <institution>Allama Iqbal Open University</institution>, <city>Islamabad</city>, <country>Pakistan</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://aiou.edu.pk" ext-link-type="uri">aiou.edu.pk</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Basic Medical Sciences</named-content>, <named-content content-type="organisation-division">College of Medicine</named-content>, <institution>Taibah University</institution>, <city>Madinah</city>, <country>Saudi Arabia</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://taibahu.edu.sa" ext-link-type="uri">taibahu.edu.sa</ext-link>
+</aff><aff id="aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Federal Medical College</institution>, <city>Islamabad</city>, <country>Pakistan</country>
+</aff><aff id="aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Gomal Centre of Biochemistry and Biotechnology</named-content>, <institution>Gomal University</institution>, <city>Dera Ismail Khan (D.I. Khan)</city>, <named-content content-type="country-part">Khyber Pakhtunkhwa</named-content>, <country>Pakistan</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://gu.edu.pk" ext-link-type="uri">gu.edu.pk</ext-link>
+</aff><aff id="aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Center for Genetics and Inherited Diseases</named-content>, <institution>Taibah University</institution>, <city>Madinah</city>, <country>Saudi Arabia</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://taibahu.edu.sa" ext-link-type="uri">taibahu.edu.sa</ext-link>
+</aff><pub-date pub-type="epub"><day>03</day><month>9</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">503686</issue-id><elocation-id>3241521</elocation-id><history><date date-type="rev-recd"><day>04</day><month>8</month><year>2026</year></date><date date-type="received"><day>07</day><month>10</month><year>2025</year></date><date date-type="accepted"><day>05</day><month>8</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>03</day><month>09</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>04</day><month>09</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-04 15:11:08.090"><day>04</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Rizwana Kousar et al. Human Mutation published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="HUMU-2026-3241521.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:HUMU-2026-3241521.pdf"/><abstract><sec id="sec-0001"><title>Background</title><p>The <italic toggle="yes">microcephalin 1</italic>/<italic toggle="yes">BRITI1</italic> (<italic toggle="yes">MCPH1</italic>) gene has been implicated in microcephaly (MCPH), primary ciliary dyskinesia (PCD) syndrome, enlarged cranial volume, and pancreatic and breast cancers. It functions as a tumor suppressor and shows reduced expression in various cancer types. Therefore, the identification of <italic toggle="yes">MCPH1</italic> polymorphisms is of paramount importance.</p></sec><sec id="sec-0002"><title>Aims and Objectives</title><p>Considering the multifaceted role of <italic toggle="yes">MCPH1</italic>, this study is aimed at examining the structural and functional impact of nonsynonymous single nucleotide polymorphisms (nsSNPs) on <italic toggle="yes">MCPH1</italic> using in silico tools to understand its potential role in pathogenesis.</p></sec><sec id="sec-0003"><title>Methodology</title><p>In the present investigation, a wide array of in silico tools was deployed to explicate putative pathogenic missense/nsSNPs that might impact the structural integrity and molecular functions of <italic toggle="yes">MCPH1</italic>. The mining of damaging nsSNPs was carried out based on the evolutionary conservation of sequence information, prediction of protein stability, interaction analysis, and their potential impact was assessed using structure prediction and 3D modeling, and interaction with other genes/pathways.</p></sec><sec id="sec-0004"><title>Results</title><p>In the initial screening, SIFT, PolyPhen‐2, SNAP2, Align GVGD, PhD‐SNP, PANTHER, and SNPs&amp;GO revealed 23 potential deleterious SNPs in <italic toggle="yes">MCPH1</italic>. Population frequency analysis using gnomAD revealed that the prioritized variants were extremely rare in the global population. I‐mutant and ConSurf further revealed that 16 nsSNPs exhibited a decrease in protein stability due to changes in size and charge. I‐TASSER was used to predict wild‐type and mutant protein 3D structures. The potential effect of variation on 3D protein structure was assessed using the Chimera tool, which presented the probable structural loss in eight variants, including p.A11D, p.H49D, p.T59I, p.W60S, p.W60C, p.L74P, p.C79G, and p.L781P. Most of these potential variants resided in the <italic toggle="yes">N</italic>‐terminal BRCT domain, which is implicated in neurodevelopment, and thus may lead to the pathogenesis of primary microcephaly. Furthermore, single‐cell transcriptomic mapping of MCPH1 against dataset of 33,206 cells from malformations of cortical development detected MCPH1 expression across multiple cellular populations. This broad distribution suggested potential MCPH1 function across several neural and glial cell populations.</p></sec><sec id="sec-0005"><title>Conclusion</title><p>The potentially deleterious nsSNPs predicted in this study can be of great significance in understanding <italic toggle="yes">MCPH1-</italic>related diseases and may serve as potential targets for future functional validation and therapeutic interventions.</p></sec></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">in silico tools</kwd><kwd id="kwd-0002">MCPH</kwd><kwd id="kwd-0003"><italic toggle="yes">MCPH1</italic></kwd><kwd id="kwd-0004">nsSNPs</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Research, Development, and Innovation Authority, Kingdom of Saudi Arabia</institution></institution-wrap>
+</funding-source><award-id>12996-iau-2023-TAU-R-3-1-HW-</award-id></award-group></funding-group><counts><fig-count count="7"/><table-count count="5"/><ref-count count="55"/><page-count count="16"/><word-count count="6882"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.6 mode:remove_FC converted:03.09.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="humu3241521-cit-2001">
+<string-name name-style="western">
+<surname>Kousar</surname>, <given-names>Rizwana</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Latif</surname>, <given-names>Sadia</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Alharthi</surname>, <given-names>Mohammed Turki Hussain</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tabassum</surname>, <given-names>Sidra</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khan</surname>, <given-names>Muzammil Ahmad</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Alayoubi</surname>, <given-names>Abdulfatah M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Qarmali</surname>, <given-names>Morad</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Latif</surname>, <given-names>Muhammad</given-names>
+</string-name>, 
+<article-title>Potentially Deleterious Nonsynonymous Single Nucleotide Polymorphisms (nsSNPs) in the Human <italic toggle="yes">MCPH1</italic> Gene: Systematic In Silico Predictions and Implications for Structure and Function</article-title>, 
+<source>Human Mutation</source>, <volume>2026</volume>, <elocation-id>3241521</elocation-id>, 16 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/humu/3241521</pub-id>
+</mixed-citation>
+</p><fn-group id="humu3241521-ntgp-0001"><fn id="humu3241521-note-0001"><p>
+<bold>Academic Editor:</bold> Neetu Rawal</p></fn></fn-group></notes></front><body><sec id="sec-0006"><title>1. Introduction</title><p>The human genome consists of 3.055 billion base pairs residing in every nucleated body cell [<xref rid="bib-0001" ref-type="bibr">1</xref>]. The International 1000 Genome Project Consortium unlocked 4.1–5.0 million sites in which a typical human genome varies from the reference genome, and &gt; 99.9% of the reported variants are single nucleotide polymorphisms (SNPs) [<xref rid="bib-0002" ref-type="bibr">2</xref>]. Although multiallelic SNPs do exist, SNPs are usually biallelic and of transversions (A ↔ C or T; and G ↔ C or T) and transition types (A ↔ G or C ↔ T), occurring approximately every 100–300 bp in the human genome [<xref rid="bib-0003" ref-type="bibr">3</xref>]. Approximately 50% of SNPs are in the noncoding regions, 25% are synonymous, whereas the remaining 25% are nonsynonymous, accountable for altering amino acid sequence and protein composition thereby affecting protein–protein interactions, protein dynamics, geometry and stability, physicochemical properties, protein folding, charge, hydrophobicity, translation, and posttranslational modification, which may lead to human diseases [<xref rid="bib-0004" ref-type="bibr">4</xref>–<xref rid="bib-0008" ref-type="bibr">8</xref>].</p><p>Bioinformatics tools have been successfully deployed in a substantial number of studies to predict the impact of nsSNPs on the structural integrity and molecular functions of the respective proteins [<xref rid="bib-0009" ref-type="bibr">9</xref>–<xref rid="bib-0011" ref-type="bibr">11</xref>]. Several studies have revealed the potential role of nsSNPs in various human diseases, such as neurodegenerative diseases, breast cancer, and neurodevelopmental disorders [<xref rid="bib-0012" ref-type="bibr">12</xref>–<xref rid="bib-0014" ref-type="bibr">14</xref>]. Although the analyses reported in the literature were conducted using in silico tools that necessitate experimental validation, these remain valuable as an initial screening method to minimize labor‐intensive and expensive laboratory procedures [<xref rid="bib-0015" ref-type="bibr">15</xref>].</p><p>The Human <italic toggle="yes">microcephalin 1</italic>/<italic toggle="yes">BRITI1</italic> (<italic toggle="yes">MCPH1</italic>) gene comprises 14 exons and is located on chromosome 8p23.1 [<xref rid="bib-0016" ref-type="bibr">16</xref>]. <italic toggle="yes">MCPH1</italic> encodes a centrosomal protein encompassing three BRCT domains, including <italic toggle="yes">N</italic>‐terminal BRCT1, C‐terminal BRCT2, and BRCT3, and it is mutated in autosomal recessive primary microcephaly (MCPH, OMIM251200) and premature chromosome condensation syndrome [<xref rid="bib-0017" ref-type="bibr">17</xref>]. MCPH is characterized by reduced brain size due to defects in neural progenitors during neurodevelopment. Human forebrain organoid models offer a robust framework for understanding the molecular basis of human microcephaly [<xref rid="bib-0018" ref-type="bibr">18</xref>]. More than 28 genes that play critical roles in the regulation of neurogenesis have been identified. A total of 39 mutations have been reported in the <italic toggle="yes">MCPH1</italic> gene, including 19 implicated in primary microcephaly (HGMD; accessed on April 18, 2026). <italic toggle="yes">MCPH1</italic> was the first gene identified in a consanguineous family exhibiting a marked reduction in the cerebral cortex [<xref rid="bib-0019" ref-type="bibr">19</xref>, <xref rid="bib-0020" ref-type="bibr">20</xref>]. <italic toggle="yes">MCPH1</italic> is downregulated in breast, prostate, and ovarian cancers and acts as a tumor suppressor gene regulated by miR‐27a. <italic toggle="yes">MCPH1</italic> has also been implicated in lung cancer, and its overexpression leads to cell cycle arrest at the S and G2/M phases. <italic toggle="yes">MCPH1</italic> regulates p53 expression via p53 ubiquitination [<xref rid="bib-0021" ref-type="bibr">21</xref>]. <italic toggle="yes">MCPH1</italic> is also implicated in aging and age‐related diseases [<xref rid="bib-0022" ref-type="bibr">22</xref>].</p><p>MCPH is a multifaceted protein that plays a key role in several cellular pathways, including cell cycle progression, DNA damage response, oncogenic pathways, chromatin remodeling, and chromosome condensation [<xref rid="bib-0023" ref-type="bibr">23</xref>, <xref rid="bib-0024" ref-type="bibr">24</xref>]. Damaging nsSNPs in <italic toggle="yes">MCPH1</italic> may hamper its function and disturb the underlying molecular pathways. Considering the multifunctional role of MCPH1, the present study was designed to identify potential pathogenic nsSNPs and to elucidate their potential structural and functional impact on the MCPH1 protein using in silico tools. In brief, the mining of damaging nsSNPs was carried out based on the evolutionary conservation of sequence information, prediction of protein stability, 3D structures prediction and modelling, and interaction with other genes/pathways. Filtered predicted pathogenic variants in MCPH1 may serve as a benchmark for understanding disease predisposition and may contribute to the development of future therapeutic strategies following experimental validation.</p></sec><sec id="sec-0007"><title>2. Methods</title><sec id="sec-0008"><title>2.1. Data Collection</title><p>The <italic toggle="yes">MCPH1</italic> sequence was retrieved from the NCBI (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov" ext-link-type="uri">https://www.ncbi.nlm.nih.gov</ext-link>) database (accessed on December 04, 2022). The primary sequence of the protein (UniProt accession ID <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="Q8NEM0">Q8NEM0</ext-link>) was retrieved from UniProt (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.uniprot.org/" ext-link-type="uri">https://www.uniprot.org/</ext-link>) (accessed on December 12, 2022). SNPs identified in <italic toggle="yes">MCPH1</italic> were obtained from the dbSNP database (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.gov/SNP/" ext-link-type="uri">https://www.ncbi.nlm.gov/SNP/</ext-link>). Only missense nsSNPs were preferred for further analysis because of their profound effect on the structural arrangement and function of the encoded MCPH1 protein.</p></sec><sec id="sec-0009"><title>2.2. Prediction of Deleterious nsSNPs</title><p>Several online tools were integrated to investigate damaging missense nsSNPs reported in MCPH1. A summary of in silico tools used to retrieve damaging SNPs in the <italic toggle="yes">MCPH1</italic> gene is depicted in Figure <xref rid="fig-0001" ref-type="fig">1</xref>.</p><fig position="float" fig-type="Figure" id="fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>A summary of in silico tools used to retrieve damaging SNPs in the <italic toggle="yes">MCPH1</italic> gene.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="HUMU-2026-3241521-g007.webp"/></fig><p>Initially, missense nsSNPs of <italic toggle="yes">MCPH1</italic> obtained from the dbSNP database were submitted to Sorting Intolerant from Tolerant (SIFT; <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://sift.bii.a-star.edu.sg/" ext-link-type="uri">https://sift.bii.a-star.edu.sg/</ext-link>; v 5.2.2). SIFT determines the intolerant (probability score &lt; 0.05) and tolerated SNPs (probability score ≥ 0.05) based on sequence alignment and homology. The nsSNPs predicted to be damaging by SIFT were then sequentially submitted to PolyPhen‐2 (Polymorphism Phenotyping v2) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://genetics.bwh.harvard.edu/pph2/" ext-link-type="uri">http://genetics.bwh.harvard.edu/pph2/</ext-link>), SNAP2 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.rostlab.org/services/SNAP/" ext-link-type="uri">https://www.rostlab.org/services/SNAP/</ext-link>) (accessed February 4, 2023), Align GVGD (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://agvgd.hci.utah.edu/" ext-link-type="uri">http://agvgd.hci.utah.edu/</ext-link>) (accessed on March 2, 2023), PhD‐SNP (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://snps.biofold.org/phd-snp/phd-snp.html" ext-link-type="uri">https://snps.biofold.org/phd-snp/phd-snp.html</ext-link>), and PANTHER 17.0 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pantherdb.org/tools/csnpScoreForm.jsp" ext-link-type="uri">http://pantherdb.org/tools/csnpScoreForm.jsp</ext-link>), and SNPs&amp;GO tools (accessed on May 2, 2023) [<xref rid="bib-0025" ref-type="bibr">25</xref>–<xref rid="bib-0030" ref-type="bibr">30</xref>]. Default parameters were applied to all in silico tools to ensure reproducibility. PolyPhen v2 predicted the amino acid substitution as probably damaging, possibly damaging, or benign, along with a numerical score ranging from 0.0 (benign) to 1.0 (damaging) as output. The output score of SNAP2 ranged from −100 (strong neutral prediction) to +100 (strong effect prediction), which indicated the likelihood of a specific sequence variant to change the native protein function with expected accuracy. In Align GVGD, variants classified as C65 were most likely to affect protein function. PANTHER classified nsSNPs as probably damaging or probably benign based on evolutionary relationship, molecular functions, and their interactions with other proteins.</p></sec><sec id="sec-0010"><title>2.3. Analysis of Protein Structural Stability by I‐Mutant</title><p>The I‐Mutant‐2 tool (accessed on May 20, 2023) was employed to investigate the effects of single‐point mutations on protein stability. This web server accepts protein sequences or structures as input queries. This support vector machine (SVM)–based tool computes the Gibbs free energy change by analyzing the tertiary structure and sequence. It categorizes mutations as largely unstable (DDG &lt; −0.5 kcal/mol), largely stable (DDG &gt; 0.5 kcal/mol), or neutral (−0.5 ≤ DDG ≤ 0.5 kcal/mol) [<xref rid="bib-0031" ref-type="bibr">31</xref>]. Here, the protein sequence of <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="Q8NEM0">Q8NEM0</ext-link> and the sequence variant position and mutated residue were used as the input query, and the DDG value and the corresponding increase or decrease in protein stability were used as the output results.</p></sec><sec id="sec-0011"><title>2.4. Evolutionary Conservation Analysis of Damaging nsSNPs by ConSurf</title><p>The ConSurf web server (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://consurf.tau.ac.il/" ext-link-type="uri">http://consurf.tau.ac.il/</ext-link>) (accessed on June 24, 2023) was used to analyze the evolutionary conservation of amino acids in <italic toggle="yes">MCPH1</italic>. The conservation of an amino acid or nucleotide position in a protein molecule depends on its structural and functional significance. The protein sequence in FASTA format was submitted to ConSurf as an input query [<xref rid="bib-0032" ref-type="bibr">32</xref>]. Based on the phylogenetic relationship between homologous sequences, this web server computes the conservation score (1–9) of amino acids using a color scheme, thus categorizing amino acids into variable, average, and highly conserved.</p></sec><sec id="sec-0012"><title>2.5. Predicting the Effect of Amino Acids on the Structural Integrity of <italic toggle="yes">Microcephalin</italic>
+</title><p>The Missense 3D v.1 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://missense3d.bc.ac.uk/missense3d/" ext-link-type="uri">http://missense3d.bc.ac.uk/missense3d/</ext-link> assessed on July 5, 2024) tool was used to assess the impact of amino acid substitutions on protein structure. The position on protein sequence option was used to input wild‐type amino acids, mutant amino acids, and residue numbers by choosing <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="Q8NEM0">Q8NEM0</ext-link> as the Uniprot ID and 3KTf and 3SHT as PDB codes.</p></sec><sec id="sec-0013"><title>2.6. 3D Modelling of Wild‐Type Microcephalin and Its Mutants</title><p>Nine experimental structures, including 3KTF, 3PA6, 3T1N, 2WT8, 3SHT, 3SZM, 3U3Z, 7C5D, and 3SHV, have been submitted to the PDB (accessed on July 7, 2024). However, none of these covers the full‐length MCPH protein. Therefore, I‐TASSER was used to predict the full‐length structure [<xref rid="bib-0033" ref-type="bibr">33</xref>]. The energy minimization of the predicted structures was performed using Chiron and refined using Galaxy [<xref rid="bib-0034" ref-type="bibr">34</xref>]. The models with the highest C‐scores were subjected to structural validation using ERRAT, PROCHECK, ProSA‐Web, and SWISS‐MODEL to assess the credibility of the generated models. The SWISS‐MODEL structure assessment tool predicts the MolProbity score and QMEAN Z‐score and approves a model based on a low MolProbity score and a high QMEAN Z‐score. If the ERRAT quality score is &gt; 50%, the model is generally considered to be of good quality [<xref rid="bib-0035" ref-type="bibr">35</xref>]. For wild‐type microcephalin, ERRAT computed an overall quality factor of 78.90, whereas the ProSA‐Web and MolProbity SWISS‐MODEL structure assessment tool predicted a 3.11 <italic toggle="yes">Z</italic>‐score, 2.16 MolProbity score, and −9.17 QMEAN <italic toggle="yes">Z</italic>‐score, respectively, indicating that the predicted protein structures satisfied the quality criteria [<xref rid="bib-0036" ref-type="bibr">36</xref>]. The negative QMEAN <italic toggle="yes">Z</italic>‐score observed in the generated models indicated instability in the protein structure.</p></sec><sec id="sec-0014"><title>2.7. Prediction of <italic toggle="yes">MCPH1</italic> Structure and Mutant Analysis by the Project Have (y) Our Protein Explained (HOPE) Server</title><p>HOPE is a web‐based approach for analyzing point mutations in the structural conformation and function of proteins [<xref rid="bib-0037" ref-type="bibr">37</xref>]. The protein FASTA sequence is an input query, and the effect of mutation on proteins with text, figures, and animations is the output result.</p></sec><sec id="sec-0015"><title>2.8. Solvent Accessibility Prediction by NetsurfP‐2.0</title><p>NetSurfP‐2.0 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.cbs.dtu.dk/services/NetSurfP/" ext-link-type="uri">http://www.cbs.dtu.dk/services/NetSurfP/</ext-link>) server explores the surface accessibility, secondary structure, disorder, and phi/psi dihedral angles of amino acids in an amino acid sequence [<xref rid="bib-0038" ref-type="bibr">38</xref>]. The FASTA sequence of the MCPH1 protein was used as the input query, and the buried and exposed regions of the protein structure were obtained as the output.</p></sec><sec id="sec-0016"><title>2.9. Gene–Gene Interactions Prediction and Enrichment Analysis</title><p>GeneMANIA (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.genemania.org/" ext-link-type="uri">http://www.genemania.org/</ext-link>) and Search Tool for Retrieval of Interacting Genes/Proteins (STRING) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://string-db.org/" ext-link-type="uri">http://string-db.org/</ext-link>) (accessed on August 20, 2024) are web‐based tools for assessing and integrating gene–gene interactions. These tools generate information on gene coexpression, colocalization, shared protein domains, and targeted metabolic pathways based on associations with other databases of physical interactions and curated biological pathways [<xref rid="bib-0039" ref-type="bibr">39</xref>, <xref rid="bib-0040" ref-type="bibr">40</xref>]. <italic toggle="yes">Microcephalin1</italic> was subjected to GeneMANIA and STRING analyses to generate a gene–gene/protein interaction network.</p><p>Furthermore, MCPH1 expression was examined using SCP1815 for enrichment mapping. The gene was queried in the portal′s scatter/UMAP visualization, and expression was displayed using a red intensity scale. Cells were annotated according to the provided ontology labels, including pyramidal neurons, inhibitory interneurons, astrocytes, oligodendrocytes, oligodendrocyte precursor cells, microglia, endothelial cells, and unclassified cells. The analysis was descriptive and based on the portal‐provided normalized expression visualization.</p></sec></sec><sec id="sec-0017"><title>3. Results</title><sec id="sec-0018"><title>3.1. SNPs Recruitment</title><p>SNPs reported in the human <italic toggle="yes">MCPH1</italic> gene were obtained from the NCBI database (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/SNP/snp_ref.cgi?locusId=79648" ext-link-type="uri">https://www.ncbi.nlm.nih.gov/SNP/snp_ref.cgi?locusId=79648</ext-link>). It comprised a total of 1127 SNPs, of which 771 were categorized as missense (nsSNP), 263 as synonymous, 46 as frameshift, 37 as nonsense, and 10 as deletion/insertions (Figure <xref rid="fig-0002" ref-type="fig">2</xref>). The present study was performed on nsSNPs of the <italic toggle="yes">MCPH1</italic> gene only, which accounted for 68.5% of the total SNPs reported in the human <italic toggle="yes">MCPH1</italic> gene.</p><fig position="float" fig-type="Figure" id="fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Distribution of SNPs in different functional classes of the <italic toggle="yes">MCPH1</italic> gene.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="HUMU-2026-3241521-g006.webp"/></fig></sec><sec id="sec-0019"><title>3.2. Screening of Deleterious nsSNPs in <italic toggle="yes">MCPH1</italic>
+</title><p>Missense SNPs associated with the <italic toggle="yes">MCPH1</italic> gene were subjected to in silico analysis using various bioinformatics tools, including SIFT, Polyphen‐2, SNAP2, Align GVGD, PhD‐SNP, PANTHER, and SNPs&amp;GO. For the initial screening of deleterious SNPs, SIFT predictions were performed for 771 missense SNPs. Among these, SIFT classified 331 nsSNPs as damaging. To filter the SIFT results, several other tools, including Polyphen‐2, SNAP2, Align GVGD, PhD‐SNP, PANTHER, and SNPs&amp;GO, were used. The proportion of damaging variants predicted by these tools included 278 by Polyphen‐2, 289 by SNAP2, 184 by Align GVGD, 75 by PhD‐SNPs, 160 by Panther, and 34 by SNPs&amp;GO. Among all these variants, 23 were considered the most deleterious (Table <xref rid="tbl-0001" ref-type="table">1</xref>). These variants were considered for further analysis because of their potential pathogenicity.</p><table-wrap position="float" id="tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>List of deleterious SNPs predicted in the <italic toggle="yes">MCPH1</italic> gene by deploying seven prediction tools.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">S. no.</th><th align="center" rowspan="1" colspan="1">rs# SNP id</th><th align="center" rowspan="1" colspan="1">Chro. position</th><th align="center" rowspan="1" colspan="1">SNP</th><th align="center" rowspan="1" colspan="1">Position</th><th align="center" rowspan="1" colspan="1">AA change</th><th colspan="2" align="center" rowspan="1">SIFT</th><th colspan="2" align="center" rowspan="1">Polyphen</th><th colspan="2" align="center" rowspan="1">SNAP2</th><th colspan="2" align="center" rowspan="1">Align GVGD</th><th colspan="2" align="center" rowspan="1">PhD‐SNP</th><th colspan="3" align="center" rowspan="1">Panther</th><th colspan="2" align="center" rowspan="1">SNPs&amp;GO</th></tr><tr><th rowspan="1" colspan="1"/><th rowspan="1" colspan="1"/><th rowspan="1" colspan="1"/><th rowspan="1" colspan="1"/><th rowspan="1" colspan="1"/><th rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1">Pred</th><th align="center" rowspan="1" colspan="1">Pro</th><th align="center" rowspan="1" colspan="1">Pred</th><th align="center" rowspan="1" colspan="1">Pro</th><th align="center" rowspan="1" colspan="1">Pred</th><th align="center" rowspan="1" colspan="1">Score</th><th align="center" rowspan="1" colspan="1">Class</th><th align="center" rowspan="1" colspan="1">GD score</th><th align="center" rowspan="1" colspan="1">Pred</th><th align="center" rowspan="1" colspan="1">Score</th><th align="center" rowspan="1" colspan="1">Pred</th><th align="center" rowspan="1" colspan="1">Preservation time</th><th align="center" rowspan="1" colspan="1">Score</th><th align="center" rowspan="1" colspan="1">Pred</th><th align="center" rowspan="1" colspan="1">Score</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">rs767448816</td><td align="center" rowspan="1" colspan="1">6409288</td><td align="center" rowspan="1" colspan="1">C/A</td><td align="center" rowspan="1" colspan="1">11</td><td align="center" rowspan="1" colspan="1">A/D</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">21</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">99.13</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">455</td><td align="center" rowspan="1" colspan="1">0.57</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">rs372088330</td><td align="center" rowspan="1" colspan="1">6414795</td><td align="center" rowspan="1" colspan="1">C/G</td><td align="center" rowspan="1" colspan="1">49</td><td align="center" rowspan="1" colspan="1">H/D</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">92</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">81.24</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1368</td><td align="center" rowspan="1" colspan="1">0.86</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">rs1333885096</td><td align="center" rowspan="1" colspan="1">6414826</td><td align="center" rowspan="1" colspan="1">C/G</td><td align="center" rowspan="1" colspan="1">59</td><td align="center" rowspan="1" colspan="1">T/I</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">51</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">89.28</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">750</td><td align="center" rowspan="1" colspan="1">0.74</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">rs751733149</td><td align="center" rowspan="1" colspan="1">6414829</td><td align="center" rowspan="1" colspan="1">G/C</td><td align="center" rowspan="1" colspan="1">60</td><td align="center" rowspan="1" colspan="1">W/S</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">93</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">176.5</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">750</td><td align="center" rowspan="1" colspan="1">0.74</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">rs1240826704</td><td align="center" rowspan="1" colspan="1">6414830</td><td align="center" rowspan="1" colspan="1">G/C</td><td align="center" rowspan="1" colspan="1">60</td><td align="center" rowspan="1" colspan="1">W/C</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">78</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">214.3</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">750</td><td align="center" rowspan="1" colspan="1">0.74</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="center" rowspan="1" colspan="1">rs1278624882</td><td align="center" rowspan="1" colspan="1">6414871</td><td align="center" rowspan="1" colspan="1">T/C</td><td align="center" rowspan="1" colspan="1">74</td><td align="center" rowspan="1" colspan="1">L/P</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">63</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">97.78</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1368</td><td align="center" rowspan="1" colspan="1">0.86</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">rs1349038447</td><td align="center" rowspan="1" colspan="1">6431500</td><td align="center" rowspan="1" colspan="1">T/G</td><td align="center" rowspan="1" colspan="1">79</td><td align="center" rowspan="1" colspan="1">C/G</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">78</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">158.23</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1628</td><td align="center" rowspan="1" colspan="1">0.89</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">3</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">rs772186443</td><td align="center" rowspan="1" colspan="1">6436054</td><td align="center" rowspan="1" colspan="1">T/C</td><td align="center" rowspan="1" colspan="1">110</td><td align="center" rowspan="1" colspan="1">C/R</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">77</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">179.5</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">750</td><td align="center" rowspan="1" colspan="1">0.74</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="center" rowspan="1" colspan="1">rs368136293</td><td align="center" rowspan="1" colspan="1">6436055</td><td align="center" rowspan="1" colspan="1">G/A</td><td align="center" rowspan="1" colspan="1">110</td><td align="center" rowspan="1" colspan="1">C/Y</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">69</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">193.7</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">750</td><td align="center" rowspan="1" colspan="1">0.74</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">rs376996626</td><td align="center" rowspan="1" colspan="1">6480817</td><td align="center" rowspan="1" colspan="1">C/T</td><td align="center" rowspan="1" colspan="1">693</td><td align="center" rowspan="1" colspan="1">R/C</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">69</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">179.5</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1368</td><td align="center" rowspan="1" colspan="1">0.86</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">11</td><td align="center" rowspan="1" colspan="1">rs761698331</td><td align="center" rowspan="1" colspan="1">6480847</td><td align="center" rowspan="1" colspan="1">C/T</td><td align="center" rowspan="1" colspan="1">703</td><td align="center" rowspan="1" colspan="1">R/C</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">58</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">179.5</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">Pos D</td><td align="center" rowspan="1" colspan="1">324</td><td align="center" rowspan="1" colspan="1">0.5</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">5</td></tr><tr><td align="left" rowspan="1" colspan="1">12</td><td align="center" rowspan="1" colspan="1">rs988591006</td><td align="center" rowspan="1" colspan="1">6480854</td><td align="center" rowspan="1" colspan="1">G/A</td><td align="center" rowspan="1" colspan="1">705</td><td align="center" rowspan="1" colspan="1">C/Y</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">60</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">193.7</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1368</td><td align="center" rowspan="1" colspan="1">0.86</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">7</td></tr><tr><td align="left" rowspan="1" colspan="1">13</td><td align="center" rowspan="1" colspan="1">rs1366813272</td><td align="center" rowspan="1" colspan="1">6480857</td><td align="center" rowspan="1" colspan="1">G/C</td><td align="center" rowspan="1" colspan="1">706</td><td align="center" rowspan="1" colspan="1">W/S</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">76</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">176.5</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">9</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1368</td><td align="center" rowspan="1" colspan="1">0.86</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">8</td></tr><tr><td align="left" rowspan="1" colspan="1">14</td><td align="center" rowspan="1" colspan="1">rs1344916776</td><td align="center" rowspan="1" colspan="1">6480869</td><td align="center" rowspan="1" colspan="1">A/G</td><td align="center" rowspan="1" colspan="1">710</td><td align="center" rowspan="1" colspan="1">Y/C</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0.01</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">45</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">193.7</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">Pos D</td><td align="center" rowspan="1" colspan="1">324</td><td align="center" rowspan="1" colspan="1">0.5</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">2</td></tr><tr><td align="left" rowspan="1" colspan="1">15</td><td align="center" rowspan="1" colspan="1">rs753362195</td><td align="center" rowspan="1" colspan="1">6480874</td><td align="center" rowspan="1" colspan="1">T/G</td><td align="center" rowspan="1" colspan="1">712</td><td align="center" rowspan="1" colspan="1">W/G</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">79</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">183.7</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1628</td><td align="center" rowspan="1" colspan="1">0.89</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">4</td></tr><tr><td align="left" rowspan="1" colspan="1">16</td><td align="center" rowspan="1" colspan="1">rs758843237</td><td align="center" rowspan="1" colspan="1">6480875</td><td align="center" rowspan="1" colspan="1">G/C</td><td align="center" rowspan="1" colspan="1">712</td><td align="center" rowspan="1" colspan="1">W/S</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">75</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">176.5</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1628</td><td align="center" rowspan="1" colspan="1">0.89</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">6</td></tr><tr><td align="left" rowspan="1" colspan="1">17</td><td align="center" rowspan="1" colspan="1">rs778229284</td><td align="center" rowspan="1" colspan="1">6480876</td><td align="center" rowspan="1" colspan="1">G/C</td><td align="center" rowspan="1" colspan="1">712</td><td align="center" rowspan="1" colspan="1">W/C</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">56</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">214.3</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1628</td><td align="center" rowspan="1" colspan="1">0.89</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">6</td></tr><tr><td align="left" rowspan="1" colspan="1">18</td><td align="center" rowspan="1" colspan="1">rs746294778</td><td align="center" rowspan="1" colspan="1">6499874</td><td align="center" rowspan="1" colspan="1">G/T</td><td align="center" rowspan="1" colspan="1">720</td><td align="center" rowspan="1" colspan="1">G/V</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">0.99</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">33</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">108.7</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">144</td><td align="center" rowspan="1" colspan="1">0.57</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">19</td><td align="center" rowspan="1" colspan="1">rs758637845</td><td align="center" rowspan="1" colspan="1">6621503</td><td align="center" rowspan="1" colspan="1">T/C</td><td align="center" rowspan="1" colspan="1">755</td><td align="center" rowspan="1" colspan="1">L/P</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">76</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">97.79</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">6</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1368</td><td align="center" rowspan="1" colspan="1">0.86</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">3</td></tr><tr><td align="left" rowspan="1" colspan="1">20</td><td align="center" rowspan="1" colspan="1">rs1208842915</td><td align="center" rowspan="1" colspan="1">6621581</td><td align="center" rowspan="1" colspan="1">T/C</td><td align="center" rowspan="1" colspan="1">781</td><td align="center" rowspan="1" colspan="1">L/P</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">76</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">97.78</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1368</td><td align="center" rowspan="1" colspan="1">0.86</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">3</td></tr><tr><td align="left" rowspan="1" colspan="1">21</td><td align="center" rowspan="1" colspan="1">rs189716626</td><td align="center" rowspan="1" colspan="1">6621586</td><td align="center" rowspan="1" colspan="1">G/A</td><td align="center" rowspan="1" colspan="1">783</td><td align="center" rowspan="1" colspan="1">G/R</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">77</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">125.1</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1628</td><td align="center" rowspan="1" colspan="1">O.89</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">22</td><td align="center" rowspan="1" colspan="1">rs781673106</td><td align="center" rowspan="1" colspan="1">6621617</td><td align="center" rowspan="1" colspan="1">C/A</td><td align="center" rowspan="1" colspan="1">793</td><td align="center" rowspan="1" colspan="1">A/D</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">77</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">125.7</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">6</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1368</td><td align="center" rowspan="1" colspan="1">0.86</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">2</td></tr><tr><td align="left" rowspan="1" colspan="1">23</td><td align="center" rowspan="1" colspan="1">rs777703312</td><td align="center" rowspan="1" colspan="1">6621691</td><td align="center" rowspan="1" colspan="1">G/A</td><td align="center" rowspan="1" colspan="1">818</td><td align="center" rowspan="1" colspan="1">D/H</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">E</td><td align="center" rowspan="1" colspan="1">73</td><td align="center" rowspan="1" colspan="1">C65</td><td align="center" rowspan="1" colspan="1">81.24</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">ProD</td><td align="center" rowspan="1" colspan="1">1036</td><td align="center" rowspan="1" colspan="1">0.85</td><td align="center" rowspan="1" colspan="1">D</td><td align="center" rowspan="1" colspan="1">0</td></tr></tbody></table><table-wrap-foot><fn id="humu3241521-note-0002"><p>Abbreviations: AA, amino acid; Chr, chromosome; D, damaging; E, effect; Pos D, possibly damaging;Pred, prediction; Prob, probability; ProD, probably damaging.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec-0020"><title>3.3. Variant Frequency</title><p>The gnomAD (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://gnomad.broadinstitute.org/" ext-link-type="uri">https://gnomad.broadinstitute.org/</ext-link> assessed on April 15, 2026) was used to evaluate the frequency of commonly predicted nsSNPs. The findings revealed a very low frequency (&lt; 0.0001) in the global population database, which supports the findings of the prediction tools deployed in the current study.</p></sec><sec id="sec-0021"><title>3.4. Prediction of MCPH1 Protein Structural Stability</title><p>Among the 23 variants, 21 (p.A11D, p.H49D, p.T59I, p.W60S, p.W60C, p.L74P, p.C79G, p.C110R, p.R693C, p.R703C, p.C705Y, p.W706S, p.Y710C, p.W712G, p.W712S, p.W712C, p.G720V, p.L755P, p.L781P, p.G783R, and p.D818H) were predicted to potentially decrease protein stability by I‐Mutant‐2 (Table S1) due to changes in the charge, size, and hydrophobicity of the alternate variant, thus resulting in potential conformational strain.</p></sec><sec id="sec-0022"><title>3.5. Amino Acid Conservation Profile of <italic toggle="yes">MCPH1</italic> Protien</title><p>The ConSurf web server was used to analyze 23 nsSNPs to assess evolutionary conservation for putative structural and functional impact. The ConSurf output predicted 16 variants (p.A11D, p.H49D, p.T59I, p.W60S, p.W60C, p.L74P, p.C79G, p.R693C, p.R703C, p.C705Y, p.W706S, p.G720V, p.L755P, p.L781P, p.A793D, and p.D818H) as highly conserved residues (conservation score of 9). Among these highly conserved residues, six variants were predicted to be functional and exposed, whereas the remaining 10 variants were of structural significance and were found to be buried (Figure <xref rid="fig-0003" ref-type="fig">3</xref> and Table S1).</p><fig position="float" fig-type="Figure" id="fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Conservation profile of <italic toggle="yes">MCPH1</italic> protein (amino acids 1–841) using ConSurf.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="HUMU-2026-3241521-g005.webp"/></fig><p>The Missense3D tool was deployed to predict the impact of 16 potential variants on the <italic toggle="yes">MCPH1</italic> structure following amino acid substitutions. The Missense3D tool detected potential structural damage in eight mutants: p.A11D, p.H49D, p.T59I, p.W60S, p.W60C, p.L74P, p.C79G, and p.L781P. Briefly, eight missense variants showing consistent findings of deleteriousness using in silico pathogenicity prediction tools, depicting potential protein structural and evolutionary consequences and demonstrating low population allele frequency were prioritized. Two prioritized variants (rs372088330 and rs1278624882) were reported in ClinVar with uncertain significance (Table S2). For the remaining variants, no ClinVar and/or HGMD records were available at the time of analysis (accessed on August 1, 2026). The absence of ClinVar records reflected the lack of submitted or curated clinical evidence rather than evidence of benignity. Consequently, these variants were further investigated using additional in silico structural and functional analyses.</p></sec><sec id="sec-0023"><title>3.6. Microcephalin 3D Full‐Length Structure Prediction and 3D Modelling</title><p>Wild‐type <italic toggle="yes">microcephalin</italic> and the mutants were submitted to I‐TASSER, which is a comparatively advanced tool that recognizes structural templates from the PDB using a multiple threading approach. I‐TASSER predicted five models for the understudied full‐length proteins comprising 835 amino acids and each of its mutants. The generated structures were submitted to Chiron for energy minimization (Table <xref rid="tbl-0002" ref-type="table">2</xref>) and were further refined using GalaxyWeb. The eight mutant predicted models were validated using validation tools, and the results showed that all the generated mutant models were of good quality (Table <xref rid="tbl-0003" ref-type="table">3</xref>).</p><table-wrap position="float" id="tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Initial and final numbers of clashes predicted by the Chiron.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">S. no.</th><th align="center" rowspan="1" colspan="1">SNP ID</th><th align="center" rowspan="1" colspan="1">Structure</th><th align="center" rowspan="1" colspan="1">Initial number of clashes</th><th align="center" rowspan="1" colspan="1">Final number of clashes</th></tr></thead><tbody><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">Wild type</td><td align="center" rowspan="1" colspan="1">488</td><td align="center" rowspan="1" colspan="1">268</td></tr><tr><td align="left" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">rs767448816</td><td align="center" rowspan="1" colspan="1">p.A11D</td><td align="center" rowspan="1" colspan="1">836</td><td align="center" rowspan="1" colspan="1">329</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">rs372088330</td><td align="center" rowspan="1" colspan="1">p.H49D</td><td align="center" rowspan="1" colspan="1">828</td><td align="center" rowspan="1" colspan="1">434</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">rs1333885096</td><td align="center" rowspan="1" colspan="1">p.T59I</td><td align="center" rowspan="1" colspan="1">838</td><td align="center" rowspan="1" colspan="1">431</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">rs1240826704</td><td align="center" rowspan="1" colspan="1">p.W60C</td><td align="center" rowspan="1" colspan="1">830</td><td align="center" rowspan="1" colspan="1">348</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">rs751733149</td><td align="center" rowspan="1" colspan="1">p.W60S</td><td align="center" rowspan="1" colspan="1">556</td><td align="center" rowspan="1" colspan="1">317</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="center" rowspan="1" colspan="1">rs1278624882</td><td align="center" rowspan="1" colspan="1">p.L74P</td><td align="center" rowspan="1" colspan="1">756</td><td align="center" rowspan="1" colspan="1">330</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">rs1349038447</td><td align="center" rowspan="1" colspan="1">p.C79G</td><td align="center" rowspan="1" colspan="1">775</td><td align="center" rowspan="1" colspan="1">423</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">rs1208842915</td><td align="center" rowspan="1" colspan="1">p.L781P</td><td align="center" rowspan="1" colspan="1">783</td><td align="center" rowspan="1" colspan="1">303</td></tr></tbody></table></table-wrap><table-wrap position="float" id="tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Score prediction using ERRAT, ProSA‐web, and the SWISS‐MODEL structure assessment tool for generated models.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">S. no.</th><th align="center" rowspan="1" colspan="1">SNP ID</th><th align="center" rowspan="1" colspan="1">Structure</th><th align="center" rowspan="1" colspan="1">ERRAT</th><th align="center" rowspan="1" colspan="1">ProSA‐web Z‐score</th><th colspan="2" align="center" rowspan="1">SWISS‐MODEL structure assessment tool</th></tr><tr><th align="left" rowspan="1" colspan="1">—</th><th align="center" rowspan="1" colspan="1">—</th><th align="center" rowspan="1" colspan="1">—</th><th align="center" rowspan="1" colspan="1">—</th><th align="center" rowspan="1" colspan="1">—</th><th align="center" rowspan="1" colspan="1">MolProbity score</th><th align="center" rowspan="1" colspan="1">QMEAN <italic toggle="yes">Z</italic> score</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">Wild type</td><td align="center" rowspan="1" colspan="1">78.90</td><td align="center" rowspan="1" colspan="1">−3.11</td><td align="center" rowspan="1" colspan="1">2.16</td><td align="center" rowspan="1" colspan="1">−9.17</td></tr><tr><td align="left" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">rs767448816</td><td align="center" rowspan="1" colspan="1">p.A11D</td><td align="center" rowspan="1" colspan="1">75.18</td><td align="center" rowspan="1" colspan="1">−3.88</td><td align="center" rowspan="1" colspan="1">2.14</td><td align="center" rowspan="1" colspan="1">−6.54</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">rs372088330</td><td align="center" rowspan="1" colspan="1">p.H49D</td><td align="center" rowspan="1" colspan="1">79.5</td><td align="center" rowspan="1" colspan="1">−3.37</td><td align="center" rowspan="1" colspan="1">2.41</td><td align="center" rowspan="1" colspan="1">−7.59</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">rs1333885096</td><td align="center" rowspan="1" colspan="1">p.T59I</td><td align="center" rowspan="1" colspan="1">71.92</td><td align="center" rowspan="1" colspan="1">−4.02</td><td align="center" rowspan="1" colspan="1">2.19</td><td align="center" rowspan="1" colspan="1">−6.91</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">rs1240826704</td><td align="center" rowspan="1" colspan="1">p.W60C</td><td align="center" rowspan="1" colspan="1">64.87</td><td align="center" rowspan="1" colspan="1">−4.67</td><td align="center" rowspan="1" colspan="1">2.27</td><td align="center" rowspan="1" colspan="1">−6.67</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">rs751733149</td><td align="center" rowspan="1" colspan="1">p.W60S</td><td align="center" rowspan="1" colspan="1">66.20</td><td align="center" rowspan="1" colspan="1">−4.67</td><td align="center" rowspan="1" colspan="1">2.27</td><td align="center" rowspan="1" colspan="1">−6.67</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="center" rowspan="1" colspan="1">rs1278624882</td><td align="center" rowspan="1" colspan="1">p.L74P</td><td align="center" rowspan="1" colspan="1">75.62</td><td align="center" rowspan="1" colspan="1">−3.82</td><td align="center" rowspan="1" colspan="1">2.30</td><td align="center" rowspan="1" colspan="1">−7.19</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">rs1349038447</td><td align="center" rowspan="1" colspan="1">p.C79G</td><td align="center" rowspan="1" colspan="1">79.5</td><td align="center" rowspan="1" colspan="1">−3.26</td><td align="center" rowspan="1" colspan="1">2.48</td><td align="center" rowspan="1" colspan="1">−7.98</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">rs1208842915</td><td align="center" rowspan="1" colspan="1">p.L781P</td><td align="center" rowspan="1" colspan="1">70.46</td><td align="center" rowspan="1" colspan="1">−3.60</td><td align="center" rowspan="1" colspan="1">2.04</td><td align="center" rowspan="1" colspan="1">−6.91</td></tr></tbody></table></table-wrap><p>The predicted models for mutants with the highest C values were superimposed on the wild‐type model using TM‐Align, yielding TM‐score and RMSD values (Table <xref rid="tbl-0004" ref-type="table">4</xref>).</p><table-wrap position="float" id="tbl-0004" content-type="Table" orientation="portrait"><label>Table 4</label><caption><p>TM align predicted the TM score and RMSD values for the eight MCPH1 mutants.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">S. no.</th><th align="center" rowspan="1" colspan="1">SNPs ID</th><th align="center" rowspan="1" colspan="1">Mutant</th><th align="center" rowspan="1" colspan="1">TM score</th><th align="center" rowspan="1" colspan="1">RMSD value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">rs767448816</td><td align="center" rowspan="1" colspan="1">p.A11D</td><td align="center" rowspan="1" colspan="1">0.218</td><td align="center" rowspan="1" colspan="1">8.60</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">rs372088330</td><td align="center" rowspan="1" colspan="1">p.H49D</td><td align="center" rowspan="1" colspan="1">0.215</td><td align="center" rowspan="1" colspan="1">8.68</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">rs1333885096</td><td align="center" rowspan="1" colspan="1">p.T59I</td><td align="center" rowspan="1" colspan="1">0.218</td><td align="center" rowspan="1" colspan="1">8.73</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">rs1240826704</td><td align="center" rowspan="1" colspan="1">p.W60S</td><td align="center" rowspan="1" colspan="1">0.177</td><td align="center" rowspan="1" colspan="1">8.88</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">rs751733149</td><td align="center" rowspan="1" colspan="1">p.W60C</td><td align="center" rowspan="1" colspan="1">0.215</td><td align="center" rowspan="1" colspan="1">8.48</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="center" rowspan="1" colspan="1">rs1278624882</td><td align="center" rowspan="1" colspan="1">p.L74P</td><td align="center" rowspan="1" colspan="1">0.219</td><td align="center" rowspan="1" colspan="1">8.72</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">rs1349038447</td><td align="center" rowspan="1" colspan="1">p.C79G</td><td align="center" rowspan="1" colspan="1">0.216</td><td align="center" rowspan="1" colspan="1">8.62</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">rs1208842915</td><td align="center" rowspan="1" colspan="1">p.L781P</td><td align="center" rowspan="1" colspan="1">0.218</td><td align="center" rowspan="1" colspan="1">8.50</td></tr></tbody></table></table-wrap><p>UCSF Chimera 1.16 was used to superimpose predicted mutant structures showing the highest RMSD values over the predicted wild‐type microcephalin (Figures <xref rid="fig-0004" ref-type="fig">4</xref>a–i). The topological similarity between the predicted wild‐type and mutant proteins was assessed using the TM score, whereas the mean distance between the backbone atoms of both proteins was depicted by RMSD values. The TM‐score provides information about the topological similarities between two proteins, and RMSD values show the average distance between the backbone atoms of the wild‐type and mutant proteins. High RMSD values of the mutant structures indicated a greater deviation from the wild type.</p><fig position="float" fig-type="Figure" id="fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>(a) Structure of the wild‐type MCPH1 protein. (b) Superimposed wild‐type MCPH1 protein and mutant having an alanine‐to‐aspartic acid mutation at Position 11 (A11D). (c) Superimposed wild‐type MCPH1 protein and mutant having a histidine‐to‐aspartic acid mutation at Position 49 (H49D). (d) Superimposed wild‐type MCPH1 protein and mutant having a tyrosine‐to‐isoleucine mutation at Position 59 (T59I). (e) Superimposed wild‐type MCPH1 protein and mutant having a tryptophan‐to‐cysteine mutation at Position 60 (W60C). (f) Superimposed wild‐type MCPH1 protein and mutant having a tryptophan‐to‐serine mutation at Position 60 (W60S). (g) Superimposed wild‐type MCPH1 protein and mutant having a leucine‐to‐proline mutation at Position 74 (L74P). (h) Superimposed wild‐type MCPH1 protein and mutant having a cysteine‐to‐lycine mutation at Position 79 (C79G). (i) Superimposed wild‐type MCPH1 protein and mutant with a leucine‐to‐proline mutation at Position 781 (L781P).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="HUMU-2026-3241521-g004.webp"/></fig></sec><sec id="sec-0024"><title>3.7. Analysis for Mutation Effects on the Structure and Function of the MCPH1 Protein From Project HOPE</title><p>Project HOPE software was used to obtain information regarding the potential effect of mutant residues on the structure and function of proteins based on size, hydrophobicity, and charge. HOPE predictions demonstrated differences in the properties of the wild‐type and mutant residues and the possible effects of polymorphic amino acids on the domain and conservation (Table <xref rid="tbl-0005" ref-type="table">5</xref>). 3D predictions of the MCPH1 protein are illustrated as a comparison of wild‐type and mutant residues (Figure <xref rid="fig-0005" ref-type="fig">5</xref>).</p><table-wrap position="float" id="tbl-0005" content-type="Table" orientation="portrait"><label>Table 5</label><caption><p>HOPE server predicted the effect of residual change on MCPH1 structure and function.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1">Amino acid properties</th><th align="center" rowspan="1" colspan="1">Location of amino acid</th><th align="center" rowspan="1" colspan="1">Effect of polymorphism on protein structure and function</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">p.A11D</td><td align="center" rowspan="1" colspan="1">There is a difference in charge, size, and hydrophobicity between the wild‐type and mutant amino acids.</td><td align="center" rowspan="1" colspan="1">The mutation is located within BRCT1 domain, and the residue is found buried in the core of the domain.</td><td align="center" rowspan="1" colspan="1">The mutant residue introduced a charge and was larger than the wild type. It probably will not fit and result in the loss of hydrophobic interactions, which can lead to protein folding problems.</td></tr><tr><td align="left" rowspan="1" colspan="1">p.H49D</td><td align="center" rowspan="1" colspan="1">There is a difference in charge and size between wild‐type and mutant amino acids.</td><td align="center" rowspan="1" colspan="1">The mutation is located within the BRCT1 domain. The residue is found buried in the core of the domain.</td><td align="center" rowspan="1" colspan="1">The mutant residue can lead to protein folding effects due to its negative charge. Additionally, it is predicted to cause space in the core of the protein due to its smaller size, which can disturb this domain and abolish its function</td></tr><tr><td align="left" rowspan="1" colspan="1">p.T59H</td><td align="center" rowspan="1" colspan="1">The wild‐type and mutant amino acids differed in size and hydrophobicity.</td><td align="center" rowspan="1" colspan="1">The mutation is located within BRCT1 domain. The residue is found buried in the core of the domain.</td><td align="center" rowspan="1" colspan="1">The mutant residue is larger and will probably not fit, causing the loss of hydrophobic interactions in the core of the protein.</td></tr><tr><td align="left" rowspan="1" colspan="1">p.W60S</td><td align="center" rowspan="1" colspan="1">The wild‐type and mutant amino acids differed in size and hydrophobicity.</td><td align="center" rowspan="1" colspan="1">The mutation is located within BRCT1 domain The residue is buried in the core of the domain.</td><td align="center" rowspan="1" colspan="1">The mutant residue lost hydrogen bonding with glutamic acid at Position 14. Due to the smaller size, the mutant residue may cause an empty space in the core of the protein and might disturb the core structure of this domain.</td></tr><tr><td align="left" rowspan="1" colspan="1">p.W60C</td><td align="center" rowspan="1" colspan="1">The mutant residue was smaller than the wild‐type residue.</td><td align="center" rowspan="1" colspan="1">The mutation is located within BRCT1 domain The residue is buried in the core of the domain.</td><td align="center" rowspan="1" colspan="1">The mutation may cause an empty space in the core of the protein and has potential impact on protein folding.</td></tr><tr><td align="left" rowspan="1" colspan="1">p.L74P</td><td align="center" rowspan="1" colspan="1">The mutant residue was smaller than the wild‐type residue.</td><td align="center" rowspan="1" colspan="1">The mutated residue is located on the surface of the BRAT1 domain, with an unknown function.</td><td align="center" rowspan="1" colspan="1">Due to the size difference, the mutation is predicted to result in loss of external interactions.</td></tr><tr><td align="left" rowspan="1" colspan="1">p.C79G</td><td align="center" rowspan="1" colspan="1">The wild‐type and mutant amino acids differed in size and hydrophobicity.</td><td align="center" rowspan="1" colspan="1">The residue is buried in the core of the BRCT1 domain.</td><td align="center" rowspan="1" colspan="1">This mutation introduces a glycine at this position. Glycine is highly flexible and can disrupt the required rigidity of the protein at this position.</td></tr><tr><td align="left" rowspan="1" colspan="1">p.L781P</td><td align="center" rowspan="1" colspan="1">The mutant residue was smaller than the wild‐type residue.</td><td align="center" rowspan="1" colspan="1">The mutation is buried in the core of the BRCT3 domain.</td><td align="center" rowspan="1" colspan="1">The mutation may induce an empty space in the core of the protein thus potential disturbance in the core structure of this domain.</td></tr></tbody></table></table-wrap><fig position="float" fig-type="Figure" id="fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>Structural changes predicted by project HOPE for the MCPH1 mutant protein. The protein is colored gray. The side chains of both the wild‐type and mutant residues are shown in green and red, respectively.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="HUMU-2026-3241521-g003.webp"/></fig></sec><sec id="sec-0025"><title>3.8. Prediction of Solvent Accessibility</title><p>NetsurfP was used to investigate the potential solvent accessibility and stability of eight nsSNPs (p.A11D, p.H49D, p.T59I, p.W60S, p.W60C, p.L74P, p.C79G, and p.L781P). Among these potentially damaging nsSNPs, the p.L74P variant and its respective wild type were found on the surface, whereas six variants (p.A11D, p.H49D, p.T59I, p.W60S, p.W60C, and p.C79G) and their respective wild variants were found buried (Figure <xref rid="fig-0006" ref-type="fig">6</xref> and Table S3). For one variant, NetSurfP did not provide any prediction.</p><fig position="float" fig-type="Figure" id="fig-0006" orientation="portrait"><label>Figure 6</label><caption><p>Surface accessibility and secondary structure of <italic toggle="yes">MCPH1</italic> protein.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="HUMU-2026-3241521-g002.webp"/></fig></sec><sec id="sec-0026"><title>3.9. Analysis of the <italic toggle="yes">MCPH1</italic> Gene and Protein Interaction With Other Genes and Proteins</title><p>Allelic variants of a gene interact with other genetic and environmental factors, thus increasing or decreasing the susceptibility to diseases [<xref rid="bib-0041" ref-type="bibr">41</xref>]. GeneMANIA predicted a composite gene–gene interaction network, in which <italic toggle="yes">MCPH1</italic> showed functional potential interactions with 20 other genes. These genes included <italic toggle="yes">NCPAH2</italic>, <italic toggle="yes">NCPAG2</italic>, <italic toggle="yes">NCAPD3</italic>, <italic toggle="yes">SET</italic>, <italic toggle="yes">CRACR2A</italic>, <italic toggle="yes">SMC4</italic>, <italic toggle="yes">SMC2</italic>, <italic toggle="yes">BRCA1</italic>, <italic toggle="yes">TERF2IP</italic>, <italic toggle="yes">E2F2</italic>, <italic toggle="yes">TERF2</italic>, <italic toggle="yes">PAXIP1</italic>, <italic toggle="yes">PES1</italic>, <italic toggle="yes">TOPBP1</italic>, <italic toggle="yes">E2F1</italic>, <italic toggle="yes">NCCRP1</italic>, <italic toggle="yes">CCDC77</italic>, <italic toggle="yes">B3GALT6</italic>, <italic toggle="yes">COL27A1</italic>, and <italic toggle="yes">C6orf62</italic>. The top 20 genes predicted by STRING were <italic toggle="yes">TERF2</italic>, <italic toggle="yes">CHD4</italic>, <italic toggle="yes">ATM</italic>, <italic toggle="yes">E2F1</italic>, <italic toggle="yes">BRCA2</italic>, <italic toggle="yes">FOXP2</italic>, <italic toggle="yes">H2AFX</italic>, <italic toggle="yes">RBBP8</italic>, <italic toggle="yes">STIL</italic>, <italic toggle="yes">CENPJ</italic>, <italic toggle="yes">WDR62</italic>, <italic toggle="yes">CEP152</italic>, <italic toggle="yes">ASPM</italic>, <italic toggle="yes">PCNT</italic>, <italic toggle="yes">CDK5RAP2</italic>, <italic toggle="yes">CEP135</italic>, <italic toggle="yes">NCAPD3</italic>, <italic toggle="yes">SET</italic>, <italic toggle="yes">NCAPG2</italic>, and <italic toggle="yes">CDC27</italic> (Figure S1). <italic toggle="yes">ASPM</italic>, <italic toggle="yes">WDR62</italic>, <italic toggle="yes">STIL</italic>, <italic toggle="yes">CENPJ</italic>, <italic toggle="yes">CEP152</italic>, <italic toggle="yes">PCNT</italic>, <italic toggle="yes">CDK5RAP2</italic>, and <italic toggle="yes">CEP135</italic> have been implicated in the proliferation of neural progenitors, whereas <italic toggle="yes">BRCA1</italic>, <italic toggle="yes">ATM</italic>, <italic toggle="yes">E2F1</italic>, <italic toggle="yes">TOPBP1</italic>, <italic toggle="yes">H2AFX</italic>, and <italic toggle="yes">RBBP8</italic> have profound contributions to the cell cycle and DNA damage pathways. Thus, mutated <italic toggle="yes">MCPH1</italic> variants potentially impair the normal functioning of interacting proteins, leading to disease. Furthermore, Single‐cell transcriptomic mapping of MCPH1 was performed in a dataset of 33,206 cells, with pyramidal neurons representing the largest population (11,591 cells), followed by astrocytes (5534 cells) and inhibitory interneurons (4546 cells). MCPH1 expression was distributed across the UMAP rather than concentrated within one distinct cluster. Most cells showed weak expression, whereas scattered cells and localized regions exhibited relatively higher signal (Figure <xref rid="fig-0007" ref-type="fig">7</xref>). MCPH1‐positive cells were observed within neuronal and nonneuronal compartments, indicating heterogeneous expression across the cortical cell landscape.</p><fig position="float" fig-type="Figure" id="fig-0007" orientation="portrait"><label>Figure 7</label><caption><p>Heterogeneous MCPH1 expression across neuronal and glial cell populations in cortical malformations.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="HUMU-2026-3241521-g001.webp"/></fig></sec></sec><sec id="sec-0027"><title>4. Discussion</title><p>SNPs are variations in the DNA sequence that occur with a frequency of ≥ 1% in the human population and are considered the most abundant form of genetic variation. SNPs are crucial in disease prognosis and serve as biomarkers for predicting the body′s response to various treatment regimens in pharmacokinetics, thereby influencing the field of precision medicine. Several in silico studies have been performed to predict whether nsSNPs have deleterious effects on the encoded proteins [<xref rid="bib-0009" ref-type="bibr">9</xref>–<xref rid="bib-0011" ref-type="bibr">11</xref>, <xref rid="bib-0042" ref-type="bibr">42</xref>]. However, the prediction precision depends on the authentic and accurate input of raw data. Therefore, it is recommended to use multiple tools for a single task and compare the outputs to develop a consensus. Furthermore, in silico results should be validated using gold‐standard wet‐lab experiments.</p><p>The <italic toggle="yes">MCPH1</italic> gene encodes a centrosomal protein with three BRCT (<italic toggle="yes">BRCA1</italic> C‐terminal) domains that are mutated in autosomal recessive primary microcephaly and premature chromosome condensation syndromes [<xref rid="bib-0017" ref-type="bibr">17</xref>]. <italic toggle="yes">Microcephalin1</italic> is downregulated in various cancer types, including breast, prostate, and ovarian cancers, and acts as a tumor suppressor gene [<xref rid="bib-0043" ref-type="bibr">43</xref>]. Several missense and nonsense mutations in the microcephalin gene have been attributed to MCPH [<xref rid="bib-0023" ref-type="bibr">23</xref>, <xref rid="bib-0044" ref-type="bibr">44</xref>]. The association of MCPH1 polymorphisms has been established in various diseases, including bipolar disorder and schizophrenia [<xref rid="bib-0045" ref-type="bibr">45</xref>], breast cancer [<xref rid="bib-0046" ref-type="bibr">46</xref>], larger cranial volume [<xref rid="bib-0047" ref-type="bibr">47</xref>], late‐onset Alzheimer′s disease [<xref rid="bib-0048" ref-type="bibr">48</xref>], and impaired neurocognitive function in patients with glioma.</p><p>In the present study, a total of 1127 SNPs were obtained from dbSNP, of which 771 nonsynonymous were subjected to seven in silico tools, including SIFT, Polyphen‐2, SNAP2, Align GVGD, PhD‐SNP, PANTHER, and SNPs&amp;GO. These bioinformatics tools predicted 23 nsSNPs to be potentially deleterious, which were further subjected to analysis to investigate their potential damaging impact on the encoded protein. Prioritized variants were very rare (MAF &lt; 0.0001). Furthermore, 50% of the prioritized potential eight variants depicted a Combined Annotation‐Dependent Depletion (CADD) score ≥ 20, whereas the rest depicted a score &gt; 30, predicted to be among the 1% and 0.1% most pathogenic variants. Based on the ensemble predictor, Rare Exome Variant Ensemble Learner (REVEL), all variants exhibited REVEL scores &gt; 0.5, except one, suggesting a higher probability of deleterious impact on the MCPH1 protein.</p><p>All prioritized potentially pathogenic SNPs decreased protein stability, as predicted by the I‐Mutant‐2, except for C110Y and A793D. Less stable proteins are degraded, misfolded, or aggregated, resulting in cellular dysfunction [<xref rid="bib-0049" ref-type="bibr">49</xref>]. The evolutionary conservation profile of a protein accounts for the severity of detrimental mutations. Missense SNPs residing in highly conserved regions are more likely to be detrimental than missense SNPs found in variable regions [<xref rid="bib-0050" ref-type="bibr">50</xref>]. ConSurf analysis of MCPH1 conservation predicted 10 variants, including p.A11D, p.W60S, p.W60C, p.L74P, p.C79G, p.R703C, p.C705Y, p.W706S, p.L755P, and p.L781P as highly conserved and buried residues, whereas six variants, including p.H49D, p.T59I, p.R693C, p.G720V, and p.D818H, were predicted to be highly conserved and exposed.</p><p>A missense 3D tool was used to assess the potential effects of 16 nsSNPs on the structural stability of <italic toggle="yes">MCPH1</italic>. Eight nsSNPs were predicted to cause 3D structural damage. Hence, these eight nsSNPs were selected for further in silico analyses. I‐TASSER was used to predict the structure of <italic toggle="yes">MCPH1</italic> and its mutants. Based on the analysis using Chimera, potentially damaging SNPs were predicted to have detrimental effects on protein structure and, hence, may compromise its function. In the current study, increased RMSD values were observed for the predicted structures of mutant <italic toggle="yes">MCPH1</italic> compared with the wild‐type, predicting that the variants may hamper the structural integrity of the protein.</p><p>The HOPE project predicted the impact of nsSNPs on protein domains and structures by considering the physicochemical properties of wild‐type and mutated residues. It was observed that seven of the potentially damaging mutations predicted in the present study were located in the BRCT1 domain, and one is in the BRCT3 domain. Predicted mutations can alter the interaction of the <italic toggle="yes">N</italic>‐terminal BRCT domain with the chromatin remodeling complex SWI/SNF and may disturb DNA repair mechanisms [<xref rid="bib-0051" ref-type="bibr">51</xref>]. Likewise, predicted mutations can interrupt ionizing radiation (IR)–induced foci (IRIF) formation and E2F1‐mediated transcriptional regulation of Chk1 and BRCA1 at the G2/M checkpoint [<xref rid="bib-0052" ref-type="bibr">52</xref>, <xref rid="bib-0053" ref-type="bibr">53</xref>], which may result in disease development. The <italic toggle="yes">N</italic>‐terminal BRCT domain is also implicated in brain development. A mouse model lacking the N <sup>′</sup>‐BRCT domain of <italic toggle="yes">MCPH1</italic> exhibited reduced brain size [<xref rid="bib-0048" ref-type="bibr">48</xref>]. Most of the loss‐of‐function mutations reported in <italic toggle="yes">MCPH1</italic> are located in Exons 2 and 3, encoding the <italic toggle="yes">N</italic>‐terminal BRCT domain, providing insight into domain‐specific vulnerability and its relevance to neurodevelopment. The solvent‐accessible surface area of a protein classifies the amino acid residues as potentially exposed or buried and affects protein folding and stability [<xref rid="bib-0054" ref-type="bibr">54</xref>, <xref rid="bib-0055" ref-type="bibr">55</xref>]. Solvent accessibility analysis using NetsurfP predicted that one variant (L74P) and its respective wild type were exposed to the surface, whereas six variants (p.A11D, p.H49D, p.T59I, p.W60S, p.W60C, and p.C79G) and their respective wild‐type variants were found to be potentially buried. Mutations in buried residues may lead to profound effects on structural integrity, whereas mutations in exposed residues result in functional consequences.</p><p>Gene–gene interaction analysis was performed to investigate the interacting potential partners of the MCPH1 protein. The damaging nsSNPs predicted in the present study may affect the interacting network of <italic toggle="yes">MCPH1</italic> with other proteins, especially <italic toggle="yes">ASPM</italic>, <italic toggle="yes">STIL</italic>, <italic toggle="yes">CEP135</italic>, <italic toggle="yes">CDK5RAP2</italic>, <italic toggle="yes">WDR62</italic>, <italic toggle="yes">SMC4</italic>, <italic toggle="yes">BRCA1</italic>, <italic toggle="yes">and BRCA2</italic>, and thus may hamper relevant cellular pathways. Single‐cell transcriptome mapping of MCPH1 performed against a dataset of 33,206 cells revealed its diffused and heterogeneous expression pattern consistent with a role that is not exclusive to one cortical cell lineage. Expression across neuronal, glial, and progenitor‐associated populations indicated potential influence of altered MCPH1 function on multiple developmental processes relevant to cortical malformations.</p><p>The limitations of the present study include predictive findings rather than definitive as these are based entirely on computational analyses. Although several in silico tools were deployed to prioritize variants and evaluate their potential impact on protein structure, stability, evolutionary conservation, and structure, computational predictions cannot establish pathogenicity. In addition, structural models of potential mutant proteins were generated through computational modeling representing predicted conformations rather than experimentally determined structures. Consequently, the observed structural alterations should be interpreted as speculated rather than confirmed molecular changes. Furthermore, none of the disease models were considered for performing the current in silico analysis. Alleles retrieved from databases physically exist in the population. However, to demonstrate autosomal recessive disorders such as MCPH, both alleles must be inherited following a homozygous recessive pattern. The presence of both recessive alleles in a single individual can be either by chance or due to consanguineous marriage. Hence, regardless of the inheritance pattern, the potential damaging effects of nsSNPs have been hypothesized. SNPs found in the noncoding regions of the <italic toggle="yes">MCPH</italic> gene were not included in the present investigation, despite their profound impact on gene expression.</p></sec><sec id="sec-0028"><title>5. Conclusion</title><p>The current study predicted the potential impact of nsSNPs on the structural integrity that may impair the function of the MCPH1 protein. MCPH1 is a multifaceted protein that plays a crucial role in various cellular pathways, including cell cycle progression, DNA damage signaling and repair, chromosome condensation, brain development, and tumorigenesis. <italic toggle="yes">MCPH1</italic> is comprised of three BRCT domains that mediate protein–protein interactions with its partners. For instance, BRCT domains interact with phosphorylated proteins during DNA damage and repair signaling. Thus, the structural conformation of BRCT domains is essential for executing these vital functions. All eight nsSNPs prioritized in the current study lie in the BRCT domains and lead to a potential decrease in protein stability. Based on computational tools, the present study provides insights into the potentially damaging impact of nsSNPs that might hamper protein structure and function. Filtered potential pathogenic disease variants in <italic toggle="yes">MCPH1</italic> may be a benchmark for understanding disease predisposition and will help in designing future therapeutic interventions following experimental validation. The present study may assist molecular geneticists in interpreting variant pathogenicity and designing therapeutic interventions required for personalized medicine. However, additional in vitro and in vivo experimental and clinical studies are required to validate prioritized candidate variants.</p></sec><sec id="sec-0029"><title>Author Contributions</title><p>Conceptualization: R.K. and M.A.K. Methodology: S.L., S.T., R.K., M.Q., and M.L. Data collection: S.L., A.M.A., S.T., M.T.H.A., and M.A.K. Formal analysis: M.Q., S.T., R.K., and M.Q. Software: R.K., S.T., S.L., M.Q., and M.T.H.A. Resources: R.K., M.A.K., and M.L. Writing—original draft preparation: R.K., M.Q., S.L., S.T., M.A.K., A.M.A., M.T.H.A., and M.L. Writing—review and editing: S.L, R.K., S.T., M.A.K., M.T.H.A., M.Q., A.M.A., and M.L. Visualization: A.M.A., R.K., S.S., M.T.H.A., and M.L. Supervision: M.A.K. and R.K. Project administration: R.K., M.A.K., and M.L. Funding acquisition: R.K.</p></sec><sec id="sec-0031"><title>Funding</title><p>This project was funded by the Research, Development and Innovation Authority, Kingdom of Saudi Arabia, Award Number (12996‐iau‐2023‐TAU‐R‐3‐1‐HW‐).</p></sec><sec id="sec-0032"><title>Disclosure</title><p>All authors have read and agreed to the published version of this manuscript.</p></sec><sec id="sec-0033"><title>Ethics Statement</title><p>This study did not require ethical approval. No animals were involved in this study.</p></sec><sec id="sec-0034"><title>Consent</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="sec-0035"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="link-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information</bold> Additional supporting information can be found online in the Supporting Information section. Table S1: Prediction of structural stability and evolutionary conservation for selected deleterious SNPs in <italic toggle="yes">MCPH1</italic>. Table S2: A summary of available ClinVar annotations for the prioritized missense variants. Table S3: Solvent accessibility and stability profile of <italic toggle="yes">MCPH1</italic>. Figure S1: The interaction network of <italic toggle="yes">MCPH1</italic> with other genes: (a) GeneMANIA prediction and (b) STRING prediction.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="HUMU-2026-3241521-s001.pdf" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="sec-0030"><title>Acknowledgments</title><p>We extend our sincere gratitude to Dr. Yusra Sajid (Department of Bioinformatics, National University of Science and Technology, Islamabad, Pakistan) for her invaluable feedback during the preparation of this manuscript.</p></ack><sec sec-type="data-availability" id="sec-0037"><title>Data Availability Statement</title><p>All data generated or analyzed during this study are included in this article and its Supporting Information files.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Nurk</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Koren</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rhie</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rautiainen</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bzikadze</surname>
+<given-names>A. V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mikheenko</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Vollger</surname>
+<given-names>M. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Altemose</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Uralsky</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gershman</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Aganezov</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hoyt</surname>
+<given-names>S. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Diekhans</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Logsdon</surname>
+<given-names>G. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Alonge</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Antonarakis</surname>
+<given-names>S. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Borchers</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bouffard</surname>
+<given-names>G. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Brooks</surname>
+<given-names>S. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Caldas</surname>
+<given-names>G. V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>N. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chin</surname>
+<given-names>C. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chow</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>de Lima</surname>
+<given-names>L. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dishuck</surname>
+<given-names>P. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Durbin</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dvorkina</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fiddes</surname>
+<given-names>I. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Formenti</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fulton</surname>
+<given-names>R. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fungtammasan</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Garrison</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Grady</surname>
+<given-names>P. G. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Graves-Lindsay</surname>
+<given-names>T. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hall</surname>
+<given-names>I. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hansen</surname>
+<given-names>N. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hartley</surname>
+<given-names>G. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Haukness</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Howe</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hunkapiller</surname>
+<given-names>M. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jain</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jain</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jarvis</surname>
+<given-names>E. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kerpedjiev</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kirsche</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kolmogorov</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Korlach</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kremitzki</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Maduro</surname>
+<given-names>V. V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Marschall</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>McCartney</surname>
+<given-names>A. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>McDaniel</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Miller</surname>
+<given-names>D. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mullikin</surname>
+<given-names>J. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Myers</surname>
+<given-names>E. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Olson</surname>
+<given-names>N. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Paten</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Peluso</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pevzner</surname>
+<given-names>P. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Porubsky</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Potapova</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rogaev</surname>
+<given-names>E. I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rosenfeld</surname>
+<given-names>J. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Salzberg</surname>
+<given-names>S. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schneider</surname>
+<given-names>V. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sedlazeck</surname>
+<given-names>F. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shafin</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shew</surname>
+<given-names>C. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shumate</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sims</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Smit</surname>
+<given-names>A. F. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Soto</surname>
+<given-names>D. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sović</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Storer</surname>
+<given-names>J. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Streets</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sullivan</surname>
+<given-names>B. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Thibaud-Nissen</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Torrance</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wagner</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Walenz</surname>
+<given-names>B. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wenger</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wood</surname>
+<given-names>J. M. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xiao</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yan</surname>
+<given-names>S. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Young</surname>
+<given-names>A. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zarate</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Surti</surname>
+<given-names>U.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>McCoy</surname>
+<given-names>R. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dennis</surname>
+<given-names>M. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Alexandrov</surname>
+<given-names>I. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gerton</surname>
+<given-names>J. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>O’Neill</surname>
+<given-names>R. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Timp</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zook</surname>
+<given-names>J. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schatz</surname>
+<given-names>M. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Eichler</surname>
+<given-names>E. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Miga</surname>
+<given-names>K. H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Phillippy</surname>
+<given-names>A. M.</given-names>
+</string-name>, <article-title>The Complete Sequence of a Human Genome</article-title>, <source>Science</source>. (<year>2022</year>) <volume>376</volume>, no. 6588, <fpage>44</fpage>–<lpage>53</lpage>, <pub-id pub-id-type="doi">10.1126/science.abj6987</pub-id>, 35357919.<pub-id pub-id-type="pmid">35357919</pub-id>
+<pub-id pub-id-type="pmcid">PMC9186530</pub-id></mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Auton</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Brooks</surname>
+<given-names>L. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Durbin</surname>
+<given-names>R. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Garrison</surname>
+<given-names>E. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kang</surname>
+<given-names>H. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Korbel</surname>
+<given-names>J. O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Marchini</surname>
+<given-names>J. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>McCarthy</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>McVean</surname>
+<given-names>G. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Abecasis</surname>
+<given-names>G. R.</given-names>
+</string-name>, <article-title>A Global Reference for Human Genetic Variation</article-title>, <source>Nature</source>. (<year>2015</year>) <volume>526</volume>, <fpage>68</fpage>–<lpage>74</lpage>, <pub-id pub-id-type="doi">10.1038/nature15393.10.1038/nature15393</pub-id>.<pub-id pub-id-type="pmid">26432245</pub-id>
+<pub-id pub-id-type="pmcid">PMC4750478</pub-id></mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>D. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fan</surname>
+<given-names>J. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Siao</surname>
+<given-names>C. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Berno</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Young</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sapolsky</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ghandour</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Perkins</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Winchester</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Spencer</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kruglyak</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Stein</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hsie</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Topaloglou</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hubbell</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Robinson</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mittmann</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Morris</surname>
+<given-names>M. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shen</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kilburn</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rioux</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nusbaum</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rozen</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hudson</surname>
+<given-names>T. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lipshutz</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chee</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lander</surname>
+<given-names>E. S.</given-names>
+</string-name>, <article-title>Large-Scale Identification, Mapping, and Genotyping of Single-Nucleotide Polymorphisms in the Human Genome</article-title>, <source>Science</source>. (<year>1998</year>) <volume>280</volume>, no. 5366, <fpage>1077</fpage>–<lpage>1082</lpage>, <pub-id pub-id-type="doi">10.1126/science.280.5366.1077</pub-id>.<pub-id pub-id-type="pmid">9582121</pub-id>
+</mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Halushka</surname>
+<given-names>M. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fan</surname>
+<given-names>J. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bentley</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hsie</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shen</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Weder</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cooper</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lipshutz</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Chakravarti</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Patterns of Single-Nucleotide Polymorphisms in Candidate Genes for Blood-Pressure Homeostasis</article-title>, <source>Nature Genetics</source>. (<year>1999</year>) <volume>22</volume>, <fpage>239</fpage>–<lpage>247</lpage>, <pub-id pub-id-type="doi">10.1038/10297.10.1038/10297</pub-id>.<pub-id pub-id-type="pmid">10391210</pub-id>
+</mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Chasman</surname>
+<given-names>D.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Adams</surname>
+<given-names>R. M.</given-names>
+</string-name>, <article-title>Predicting the Functional Consequences of Non-Synonymous Single Nucleotide Polymorphisms: Structure-Based Assessment of Amino Acid Variation</article-title>, <source>Journal of Molecular Biology</source>. (<year>2001</year>) <volume>307</volume>, <fpage>683</fpage>–<lpage>706</lpage>, <pub-id pub-id-type="doi">10.1006/jmbi.2001.4510.10.1006/jmbi.2001.4510</pub-id>.<pub-id pub-id-type="pmid">11254390</pub-id>
+</mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Yates</surname>
+<given-names>C. M.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Sternberg</surname>
+<given-names>M. J.</given-names>
+</string-name>, <article-title>The Effects of Non-Synonymous Single Nucleotide Polymorphisms (nsSNPs) on Protein-Protein Interactions</article-title>, <source>Journal of Molecular Biology</source>. (<year>2013</year>) <volume>425</volume>, <fpage>3949</fpage>–<lpage>3963</lpage>, <pub-id pub-id-type="doi">10.1016/j.jmb.2013.07.012.10.1016/j.jmb.2013.07.012</pub-id>.<pub-id pub-id-type="pmid">23867278</pub-id>
+</mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Petukh</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kucukkal</surname>
+<given-names>T. G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Alexov</surname>
+<given-names>E.</given-names>
+</string-name>, <article-title>On Human Disease-Causing Amino Acid Variants: Statistical Study of Sequence and Structural Patterns</article-title>, <source>Human Mutation</source>. (<year>2015</year>) <volume>36</volume>, <fpage>524</fpage>–<lpage>534</lpage>, <pub-id pub-id-type="doi">10.1002/humu.22770.10.1002/humu.22770</pub-id>.<pub-id pub-id-type="pmid">25689729</pub-id>
+<pub-id pub-id-type="pmcid">PMC4409542</pub-id></mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Kucukkal</surname>
+<given-names>T. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Petukh</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Alexov</surname>
+<given-names>E.</given-names>
+</string-name>, <article-title>Structural and Physico-Chemical Effects of Disease and Non-Disease nsSNPs on Proteins</article-title>, <source>Current Opinion in Structural Biology</source>. (<year>2015</year>) <volume>32</volume>, <fpage>18</fpage>–<lpage>24</lpage>, <pub-id pub-id-type="doi">10.1016/j.sbi.2015.01.003</pub-id>, 25658850.<pub-id pub-id-type="pmid">25658850</pub-id>
+<pub-id pub-id-type="pmcid">PMC4511717</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Hossain</surname>
+<given-names>M. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Roy</surname>
+<given-names>A. S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Islam</surname>
+<given-names>M. S.</given-names>
+</string-name>, <article-title>In Silico Analysis Predicting Effects of Deleterious SNPs of Human RASSF5 Gene on Its Structure and Functions</article-title>, <source>Scientific Reports</source>. (<year>2020</year>) <volume>10</volume>, <pub-id pub-id-type="doi">10.1038/s41598-020-71457-1.10.1038/s41598-020-71457-1</pub-id>.<pub-id pub-id-type="pmcid">PMC7471297</pub-id><pub-id pub-id-type="pmid">32884013</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Pavithran</surname>
+<given-names>H.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Kumavath</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>In Silico Analysis of nsSNPs in CYP19A1 Gene Affecting Breast Cancer Associated Aromatase Enzyme</article-title>, <source>Journal of Genetics</source>. (<year>2021</year>) <volume>100</volume>, no. 2, <pub-id pub-id-type="doi">10.1007/s12041-021-01274-6</pub-id>.<pub-id pub-id-type="pmid">34187970</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Yasmin</surname>
+<given-names>T.</given-names>
+</string-name>, <article-title>In Silico Comprehensive Analysis of Coding and Non-Coding SNPs in Human mTOR Protein</article-title>, <source>PLoS One</source>. (<year>2022</year>) <volume>17</volume>, <elocation-id>e0270919</elocation-id>, <pub-id pub-id-type="doi">10.1371/journal.pone.0270919.10.1371/journal.pone.0270919</pub-id>.<pub-id pub-id-type="pmid">35788771</pub-id>
+<pub-id pub-id-type="pmcid">PMC9255762</pub-id></mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Shah</surname>
+<given-names>A. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Amjad</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hassan</surname>
+<given-names>J. U.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ullah</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mahmood</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Deng</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ali</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gul</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Xia</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Molecular Insights Into the Role of Pathogenic nsSNPs in GRIN2B Gene Provoking Neurodevelopmental Disorders</article-title>, <source>Genes</source>. (<year>2022</year>) <volume>13</volume>, no. 8, <pub-id pub-id-type="doi">10.3390/genes13081332</pub-id>, 35893069.<pub-id pub-id-type="pmcid">PMC9394290</pub-id><pub-id pub-id-type="pmid">35893069</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>S. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Girish</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sutar</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Premanand</surname>
+<given-names>S. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Garg</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yadav</surname>
+<given-names>A. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shukla</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Murthy</surname>
+<given-names>T. P. K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Singh</surname>
+<given-names>T. R.</given-names>
+</string-name>, <article-title>A Computational Study on Structural and Functional Consequences of nsSNPs in Human Dopa Decarboxylase</article-title>, <source>Journal of Biomolecular Structure &amp; Dynamics</source>. (<year>2025</year>) <volume>43</volume>, <fpage>2503</fpage>–<lpage>2517</lpage>, <pub-id pub-id-type="doi">10.1080/07391102.2023.2301517.10.1080/07391102.2023.2301517</pub-id>.<pub-id pub-id-type="pmid">38193892</pub-id>
+</mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Shinde</surname>
+<given-names>S. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Satpute</surname>
+<given-names>D. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Behera</surname>
+<given-names>S. K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>Computational Biology of BRCA2 in Male Breast Cancer, Through Prediction of Probable nsSNPs, and Hit Identification</article-title>, <source>ACS omega</source>. (<year>2022</year>) <volume>7</volume>, <fpage>30447</fpage>–<lpage>30461</lpage>, <pub-id pub-id-type="doi">10.1021/acsomega.2c03851.10.1021/acsomega.2c03851</pub-id>.<pub-id pub-id-type="pmid">36061650</pub-id>
+<pub-id pub-id-type="pmcid">PMC9434626</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Yazar</surname>
+<given-names>M.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Özbek</surname>
+<given-names>P.</given-names>
+</string-name>, <article-title>In Silico Tools and Approaches for the Prediction of Functional and Structural Effects of Single-Nucleotide Polymorphisms on Proteins: An Expert Review</article-title>, <source>Omics: A Journal of Integrative Biology</source>. (<year>2021</year>) <volume>25</volume>, <fpage>23</fpage>–<lpage>37</lpage>, <pub-id pub-id-type="doi">10.1089/omi.2020.0141.10.1089/omi.2020.0141</pub-id>.<pub-id pub-id-type="pmid">33058752</pub-id>
+</mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Jackson</surname>
+<given-names>A. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Eastwood</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bell</surname>
+<given-names>S. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Adu</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Toomes</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Carr</surname>
+<given-names>I. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Roberts</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hampshire</surname>
+<given-names>D. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Crow</surname>
+<given-names>Y. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mighell</surname>
+<given-names>A. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Karbani</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jafri</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rashid</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mueller</surname>
+<given-names>R. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Markham</surname>
+<given-names>A. F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Woods</surname>
+<given-names>C. G.</given-names>
+</string-name>, <article-title>Identification of Microcephalin, a Protein Implicated in Determining the Size of the Human Brain</article-title>, <source>American Journal of Human Genetics</source>. (<year>2002</year>) <volume>71</volume>, no. 1, <fpage>136</fpage>–<lpage>142</lpage>, <pub-id pub-id-type="doi">10.1086/341283</pub-id>, 12046007.<pub-id pub-id-type="pmid">12046007</pub-id>
+<pub-id pub-id-type="pmcid">PMC419993</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Barbelanne</surname>
+<given-names>M.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Tsang</surname>
+<given-names>W. Y.</given-names>
+</string-name>, <article-title>Molecular and Cellular Basis of Autosomal Recessive Primary Microcephaly</article-title>, <source>BioMed Research International</source>. (<year>2014</year>) <volume>2014</volume>, <elocation-id>547986</elocation-id>, <pub-id pub-id-type="doi">10.1155/2014/547986.10.1155/2014/547986</pub-id>.<pub-id pub-id-type="pmid">25548773</pub-id>
+<pub-id pub-id-type="pmcid">PMC4274849</pub-id></mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Pallavicini</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Moccia</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Iegiani</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Parolisi</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Peirent</surname>
+<given-names>E. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Berto</surname>
+<given-names>G. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lorenzati</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tshuva</surname>
+<given-names>R. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ferraro</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Balzac</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Turco</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Salvi</surname>
+<given-names>S. U.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Myklebust</surname>
+<given-names>H. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Eisenberg</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chitale</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Girgla</surname>
+<given-names>N. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Boda</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Reiner</surname>
+<given-names>O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Buffo</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>di Cunto</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bielas</surname>
+<given-names>S. L.</given-names>
+</string-name>, <article-title>Modeling Primary Microcephaly With Human Brain Organoids Reveals Fundamental Roles of CIT Kinase Activity</article-title>, <source>Journal of Clinical Investigation</source>. (<year>2024</year>) <volume>134</volume>, no. 21, <elocation-id>e175435</elocation-id>, <pub-id pub-id-type="doi">10.1172/JCI175435</pub-id>, 39316437.<pub-id pub-id-type="pmid">39316437</pub-id>
+<pub-id pub-id-type="pmcid">PMC11527453</pub-id></mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Hussain</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nawaz</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hamid</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ullah</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>I. N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Afshan</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rehman</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nawaz</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Halswick</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rehman</surname>
+<given-names>S. U.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ahmad</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Muzammal</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Muhammad</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jan</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Windpassinger</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>M. A.</given-names>
+</string-name>, <article-title>Mutation Screening of Multiple Pakistani MCPH Families Revealed Novel and Recurrent Protein-Truncating Mutations of ASPM</article-title>, <source>Biotechnology and Applied Biochemistry</source>. (<year>2022</year>) <volume>69</volume>, no. 6, <fpage>2296</fpage>–<lpage>2303</lpage>, <pub-id pub-id-type="doi">10.1002/bab.2286</pub-id>, 34826358.<pub-id pub-id-type="pmid">34826358</pub-id>
+</mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Blatterer</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kuster</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kaufmann</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kroisel</surname>
+<given-names>P. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Vincent</surname>
+<given-names>J. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zubair</surname>
+<given-names>B. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Muzammal</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ahmad</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Abbas</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shah</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ali</surname>
+<given-names>M. Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hussain</surname>
+<given-names>M. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Thiele</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nürnberg</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wagner</surname>
+<given-names>K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Windpassinger</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>Genetic Analysis in a Consanguineous MCPH Family Revealed a Refinement of the MCPH12 Locus and a Founder Effect of the Recurrent CDK6 Variant [c.589G&gt;A, p.(Ala197Thr)] in the Pakistani Population</article-title>, <source>Journal of Genetics</source>. (<year>2025</year>) <volume>104</volume>, no. 2, <pub-id pub-id-type="doi">10.1007/s12041-025-01505-0</pub-id>.<pub-id pub-id-type="pmid">40801391</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Alsolami</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Aboalola</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Malibari</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Alghamdi</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Alshekhi</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jad</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rumbold-Hall</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Altowairqi</surname>
+<given-names>A. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bell</surname>
+<given-names>S. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Alsiary</surname>
+<given-names>R. A.</given-names>
+</string-name>, <article-title>The Emerging Role of MCPH1/BRIT1 in Carcinogenesis</article-title>, <source>Frontiers in Oncology</source>. (<year>2023</year>) <volume>13</volume>, <elocation-id>1047588</elocation-id>, <pub-id pub-id-type="doi">10.3389/fonc.2023.1047588</pub-id>, 36845691.<pub-id pub-id-type="pmid">36845691</pub-id>
+<pub-id pub-id-type="pmcid">PMC9951231</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Rai</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dai</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Multani</surname>
+<given-names>A. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chin</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gray</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lahad</surname>
+<given-names>J. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mills</surname>
+<given-names>G. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Meric-Bernstam</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>S. Y.</given-names>
+</string-name>, <article-title>BRIT1 Regulates Early DNA Damage Response, Chromosomal Integrity, and Cancer</article-title>, <source>Cancer Cell</source>. (<year>2006</year>) <volume>10</volume>, no. 2, <fpage>145</fpage>–<lpage>157</lpage>, <pub-id pub-id-type="doi">10.1016/j.ccr.2006.07.002</pub-id>, 16872911.<pub-id pub-id-type="pmid">16872911</pub-id>
+<pub-id pub-id-type="pmcid">PMC1557410</pub-id></mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Kristofova</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ori</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Z. Q.</given-names>
+</string-name>, <article-title>Multifaceted Microcephaly-Related Gene MCPH1</article-title>, <source>Cells</source>. (<year>2022</year>) <volume>11</volume>, <elocation-id>275</elocation-id>, <pub-id pub-id-type="doi">10.3390/cells11020275.10.3390/cells11020275</pub-id>.<pub-id pub-id-type="pmid">35053391</pub-id>
+<pub-id pub-id-type="pmcid">PMC8774270</pub-id></mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Borsellini</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Conti</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cutts</surname>
+<given-names>E. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Harris</surname>
+<given-names>R. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Walstein</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Graziadei</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cecatiello</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Aarts</surname>
+<given-names>T. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xie</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mazouzi</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sen</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hoencamp</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pleuger</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ghetti</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Oberste-Lehn</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pan</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bange</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Haarhuis</surname>
+<given-names>J. H. I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Perrakis</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Brummelkamp</surname>
+<given-names>T. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rowland</surname>
+<given-names>B. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Musacchio</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Vannini</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Condensin II Activation by M18BP1</article-title>, <source>Molecular cell</source>. (<year>2025</year>) <volume>85</volume>, no. 14, <fpage>2688</fpage>–<lpage>2700.e11</lpage>, <pub-id pub-id-type="doi">10.1016/j.molcel.2025.06.014</pub-id>, 40614722.<pub-id pub-id-type="pmid">40614722</pub-id>
+</mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Capriotti</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Calabrese</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Casadio</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Predicting the Insurgence of Human Genetic Diseases Associated to Single Point Protein Mutations With Support Vector Machines and Evolutionary Information</article-title>, <source>Bioinformatics</source>. (<year>2006</year>) <volume>22</volume>, <fpage>2729</fpage>–<lpage>2734</lpage>, <pub-id pub-id-type="doi">10.1093/bioinformatics/btl423.10.1093/bioinformatics/btl423</pub-id>.<pub-id pub-id-type="pmid">16895930</pub-id>
+</mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Bromberg</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yachdav</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Rost</surname>
+<given-names>B.</given-names>
+</string-name>, <article-title>SNAP Predicts Effect of Mutations on Protein Function</article-title>, <source>Bioinformatics</source>. (<year>2008</year>) <volume>24</volume>, <fpage>2397</fpage>–<lpage>2398</lpage>, <pub-id pub-id-type="doi">10.1093/bioinformatics/btn435.10.1093/bioinformatics/btn435</pub-id>.<pub-id pub-id-type="pmid">18757876</pub-id>
+<pub-id pub-id-type="pmcid">PMC2562009</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Calabrese</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Capriotti</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fariselli</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Martelli</surname>
+<given-names>P. L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Casadio</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Functional Annotations Improve the Predictive Score of Human Disease-Related Mutations in Proteins</article-title>, <source>Human Mutation</source>. (<year>2009</year>) <volume>30</volume>, <fpage>1237</fpage>–<lpage>1244</lpage>, <pub-id pub-id-type="doi">10.1002/humu.21047.10.1002/humu.21047</pub-id>.<pub-id pub-id-type="pmid">19514061</pub-id>
+</mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>H.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>P. D.</given-names>
+</string-name>, <article-title>PANTHER-PSEP: Predicting Disease-Causing Genetic Variants Using Position-Specific Evolutionary Preservation</article-title>, <source>Bioinformatics</source>. (<year>2016</year>) <volume>32</volume>, <fpage>2230</fpage>–<lpage>2232</lpage>, <pub-id pub-id-type="doi">10.1093/bioinformatics/btw222.10.1093/bioinformatics/btw222</pub-id>.<pub-id pub-id-type="pmid">27193693</pub-id>
+</mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Adzhubei</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jordan</surname>
+<given-names>D. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sunyaev</surname>
+<given-names>S. R.</given-names>
+</string-name>, <article-title>Predicting Functional Effect of Human Missense Mutations Using Poly Phen-2</article-title>, <source>Current Protocols in Human Genetics</source>. (<year>2013</year>) <volume>76</volume>, no. 1, <fpage>7</fpage>–<lpage>20</lpage>, <pub-id pub-id-type="doi">10.1002/0471142905.hg0720s76.10.1002/0471142905.hg0720s76</pub-id>.<pub-id pub-id-type="pmcid">PMC4480630</pub-id><pub-id pub-id-type="pmid">23315928</pub-id></mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Hoda</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bixheku</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lika Çekani</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Computational Analysis of Non-Synonymous Single Nucleotide Polymorphism in the Bovine PKLR Gene Computational Analysis of Bovine PKLR Gene</article-title>, <source>Journal of Biomolecular Structure &amp; Dynamics</source>. (<year>2024</year>) <volume>42</volume>, <fpage>4155</fpage>–<lpage>4168</lpage>, <pub-id pub-id-type="doi">10.1080/07391102.2023.2219315.10.1080/07391102.2023.2219315</pub-id>.<pub-id pub-id-type="pmid">37278385</pub-id>
+</mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Capriotti</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fariselli</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Casadio</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>I-Mutant 2.0: Predicting Stability Changes Upon Mutation From the Protein Sequence or Structure</article-title>, <source>Nucleic Acids Research</source>. (<year>2005</year>) <volume>33</volume>, <fpage>W306</fpage>–<lpage>W310</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gki375.10.1093/nar/gki375</pub-id>.<pub-id pub-id-type="pmid">15980478</pub-id>
+<pub-id pub-id-type="pmcid">PMC1160136</pub-id></mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cit-0032">
+<string-name name-style="western">
+<surname>Ashkenazy</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Erez</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Martz</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pupko</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ben-Tal</surname>
+<given-names>N.</given-names>
+</string-name>, <article-title>Con Surf 2010: Calculating Evolutionary Conservation in Sequence and Structure of Proteins and Nucleic Acids</article-title>, <source>Nucleic Acids Research</source>. (<year>2010</year>) <volume>38</volume>, <fpage>W529</fpage>–<lpage>W533</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkq399.10.1093/nar/gkq399</pub-id>.<pub-id pub-id-type="pmid">20478830</pub-id>
+<pub-id pub-id-type="pmcid">PMC2896094</pub-id></mixed-citation></ref><ref id="bib-0033"><label>33</label><mixed-citation publication-type="journal" id="cit-0033">
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>J.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>I-TASSER Server: New Development for Protein Structure and Function Predictions</article-title>, <source>Nucleic Acids Research</source>. (<year>2015</year>) <volume>43</volume>, <fpage>W174</fpage>–<lpage>W181</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkv342.10.1093/nar/gkv342</pub-id>.<pub-id pub-id-type="pmid">25883148</pub-id>
+<pub-id pub-id-type="pmcid">PMC4489253</pub-id></mixed-citation></ref><ref id="bib-0034"><label>34</label><mixed-citation publication-type="journal" id="cit-0034">
+<string-name name-style="western">
+<surname>Ramachandran</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kota</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ding</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Dokholyan</surname>
+<given-names>N. V.</given-names>
+</string-name>, <article-title>Automated Minimization of Steric Clashes in Protein Structures</article-title>, <source>Proteins</source>. (<year>2011</year>) <volume>79</volume>, <fpage>261</fpage>–<lpage>270</lpage>, <pub-id pub-id-type="doi">10.1002/prot.22879.10.1002/prot.22879</pub-id>.<pub-id pub-id-type="pmid">21058396</pub-id>
+<pub-id pub-id-type="pmcid">PMC3058769</pub-id></mixed-citation></ref><ref id="bib-0035"><label>35</label><mixed-citation publication-type="journal" id="cit-0035">
+<string-name name-style="western">
+<surname>Mora Lagares</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Minovski</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Caballero Alfonso</surname>
+<given-names>A. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Benfenati</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wellens</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Culot</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gosselet</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Novič</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Homology Modeling of the Human P-Glycoprotein (ABCB1) and Insights Into Ligand Binding Through Molecular Docking Studies</article-title>, <source>International Journal of Molecular Sciences</source>. (<year>2020</year>) <volume>21</volume>, no. 11, <pub-id pub-id-type="doi">10.3390/ijms21114058</pub-id>, 32517082.<pub-id pub-id-type="pmcid">PMC7312539</pub-id><pub-id pub-id-type="pmid">32517082</pub-id></mixed-citation></ref><ref id="bib-0036"><label>36</label><mixed-citation publication-type="journal" id="cit-0036">
+<string-name name-style="western">
+<surname>Irfan</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Iqbal</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hashmi</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ghani</surname>
+<given-names>U.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bhatti</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>In Silico Prediction and Functional Analysis of Nonsynonymous SNPs in Human CTLA4 Gene</article-title>, <source>Scientific Reports</source>. (<year>2022</year>) <volume>12</volume>, <elocation-id>20441</elocation-id>, <pub-id pub-id-type="doi">10.1038/s41598-022-24699-0.10.1038/s41598-022-24699-0</pub-id>.<pub-id pub-id-type="pmid">36443461</pub-id>
+<pub-id pub-id-type="pmcid">PMC9705290</pub-id></mixed-citation></ref><ref id="bib-0037"><label>37</label><mixed-citation publication-type="journal" id="cit-0037">
+<string-name name-style="western">
+<surname>Venselaar</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Te Beek</surname>
+<given-names>T. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kuipers</surname>
+<given-names>R. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hekkelman</surname>
+<given-names>M. L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Vriend</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>Protein Structure Analysis of Mutations Causing Inheritable Diseases. An e-Science Approach With Life Scientist Friendly Interfaces</article-title>, <source>BMC Bioinformatics</source>. (<year>2010</year>) <volume>11</volume>, <pub-id pub-id-type="doi">10.1186/1471-2105-11-548.10.1186/1471-2105-11-548</pub-id>.<pub-id pub-id-type="pmcid">PMC2992548</pub-id><pub-id pub-id-type="pmid">21059217</pub-id></mixed-citation></ref><ref id="bib-0038"><label>38</label><mixed-citation publication-type="journal" id="cit-0038">
+<string-name name-style="western">
+<surname>Petersen</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Petersen</surname>
+<given-names>T. N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Andersen</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lundegaard</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>A Generic Method for Assignment of Reliability Scores Applied to Solvent Accessibility Predictions</article-title>, <source>BMC Structural Biology</source>. (<year>2009</year>) <volume>9</volume>, <pub-id pub-id-type="doi">10.1186/1472-6807-9-51.10.1186/1472-6807-9-51</pub-id>.<pub-id pub-id-type="pmcid">PMC2725087</pub-id><pub-id pub-id-type="pmid">19646261</pub-id></mixed-citation></ref><ref id="bib-0039"><label>39</label><mixed-citation publication-type="journal" id="cit-0039">
+<string-name name-style="western">
+<surname>Warde-Farley</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Donaldson</surname>
+<given-names>S. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Comes</surname>
+<given-names>O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zuberi</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Badrawi</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chao</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Franz</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Grouios</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kazi</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lopes</surname>
+<given-names>C. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Maitland</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mostafavi</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Montojo</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shao</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wright</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bader</surname>
+<given-names>G. D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Morris</surname>
+<given-names>Q.</given-names>
+</string-name>, <article-title>The GeneMANIA Prediction Server: Biological Network Integration for Gene Prioritization and Predicting Gene Function</article-title>, <source>Nucleic Acids Research</source>. (<year>2010</year>) <volume>38</volume>, no. supplement 2, <fpage>W214</fpage>–<lpage>W220</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkq537</pub-id>, 20576703.<pub-id pub-id-type="pmid">20576703</pub-id>
+<pub-id pub-id-type="pmcid">PMC2896186</pub-id></mixed-citation></ref><ref id="bib-0040"><label>40</label><mixed-citation publication-type="journal" id="cit-0040">
+<string-name name-style="western">
+<surname>Szklarczyk</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gable</surname>
+<given-names>A. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lyon</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Junge</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wyder</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huerta-Cepas</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Simonovic</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Doncheva</surname>
+<given-names>N. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Morris</surname>
+<given-names>J. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bork</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jensen</surname>
+<given-names>L. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Mering</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>STRING v11: Protein-Protein Association Networks With Increased Coverage, Supporting Functional Discovery in Genome-Wide Experimental Datasets</article-title>, <source>Nucleic Acids Research</source>. (<year>2019</year>) <volume>47</volume>, no. D1, <fpage>D607</fpage>–<lpage>D613</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gky1131</pub-id>, 30476243.<pub-id pub-id-type="pmid">30476243</pub-id>
+<pub-id pub-id-type="pmcid">PMC6323986</pub-id></mixed-citation></ref><ref id="bib-0041"><label>41</label><mixed-citation publication-type="journal" id="cit-0041">
+<string-name name-style="western">
+<surname>Gilbert-Diamond</surname>
+<given-names>D.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Moore</surname>
+<given-names>J. H.</given-names>
+</string-name>, <article-title>Analysis of Gene-Gene Interactions</article-title>, <source>Current Protocols in Human Genetics</source>. (<year>2011</year>) <volume>70</volume>, no. 1, <fpage>1</fpage>–<lpage>14</lpage>, <pub-id pub-id-type="doi">10.1002/0471142905.hg0114s70.10.1002/0471142905.hg0114s70</pub-id>.<pub-id pub-id-type="pmcid">PMC4086055</pub-id><pub-id pub-id-type="pmid">21735376</pub-id></mixed-citation></ref><ref id="bib-0042"><label>42</label><mixed-citation publication-type="journal" id="cit-0042">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lv</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>X.</given-names>
+</string-name>, <article-title>In Silico Analysis of Non-Synonymous Single Nucleotide Polymorphisms (nsSNPs) in the Human GJA3 Gene Associated With Congenital Cataract</article-title>, <source>BMC Molecular and Cell Biology</source>. (<year>2020</year>) <volume>21</volume>, <pub-id pub-id-type="doi">10.1186/s12860-020-00252-7.10.1186/s12860-020-00252-7</pub-id>.<pub-id pub-id-type="pmcid">PMC7060521</pub-id><pub-id pub-id-type="pmid">32143568</pub-id></mixed-citation></ref><ref id="bib-0043"><label>43</label><mixed-citation publication-type="journal" id="cit-0043">
+<string-name name-style="western">
+<surname>Venkatesh</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nagashri</surname>
+<given-names>M. N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Swamy</surname>
+<given-names>S. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mohiyuddin</surname>
+<given-names>S. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gopinath</surname>
+<given-names>K. S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Primary Microcephaly Gene MCPH1 Shows Signatures of Tumor Suppressors and Is Regulated by miR-27a in Oral Squamous Cell Carcinoma</article-title>, <source>PLoS One</source>. (<year>2013</year>) <volume>8</volume>, <elocation-id>e54643</elocation-id>, <pub-id pub-id-type="doi">10.1371/journal.pone.0054643.10.1371/journal.pone.0054643</pub-id>.<pub-id pub-id-type="pmid">23472065</pub-id>
+<pub-id pub-id-type="pmcid">PMC3589425</pub-id></mixed-citation></ref><ref id="bib-0044"><label>44</label><mixed-citation publication-type="journal" id="cit-0044">
+<string-name name-style="western">
+<surname>Papoulidis</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Eleftheriades</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Manolakos</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Petersen</surname>
+<given-names>M. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liappi</surname>
+<given-names>S. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Konstantinidou</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Papamichail</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Papadopoulos</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Garas</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sotiriou</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Papastefanou</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Daskalakis</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ristic</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Prenatal Identification of a Novel Mutation in the MCPH1 Gene Associated With Autosomal Recessive Primary Microcephaly (MCPH) Using Next Generation Sequencing (NGS): A Case Report and Review of the Literature</article-title>, <source>Children</source>. (<year>2022</year>) <volume>9</volume>, no. 12, <pub-id pub-id-type="doi">10.3390/children9121879</pub-id>, 36553323.<pub-id pub-id-type="pmcid">PMC9776937</pub-id><pub-id pub-id-type="pmid">36553323</pub-id></mixed-citation></ref><ref id="bib-0045"><label>45</label><mixed-citation publication-type="journal" id="cit-0045">
+<string-name name-style="western">
+<surname>Al Eissa</surname>
+<given-names>M. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sharp</surname>
+<given-names>S. I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>O′Brien</surname>
+<given-names>N. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fiorentino</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bass</surname>
+<given-names>N. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Curtis</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>McQuillin</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Genetic Association and Functional Characterization of MCPH1 Gene Variation in Bipolar Disorder and Schizophrenia. American Journal of Medical Genetics. Part B, Neuropsychiatric Genetics: The Official Publication of the International Society of</article-title>, <source>Psychiatric Genetics</source>. (<year>2019</year>) <volume>180</volume>, <fpage>258</fpage>–<lpage>265</lpage>, <pub-id pub-id-type="doi">10.1002/ajmg.b.32722.10.1002/ajmg.b.32722</pub-id>.<pub-id pub-id-type="pmcid">PMC8005923</pub-id><pub-id pub-id-type="pmid">30859703</pub-id></mixed-citation></ref><ref id="bib-0046"><label>46</label><mixed-citation publication-type="journal" id="cit-0046">
+<string-name name-style="western">
+<surname>Jo</surname>
+<given-names>Y. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>H. O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>S. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cho</surname>
+<given-names>C. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kang</surname>
+<given-names>I. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Choe</surname>
+<given-names>W. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Baik</surname>
+<given-names>H. H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yoon</surname>
+<given-names>K. S.</given-names>
+</string-name>, <article-title>MCPH1 Protein Expression and Polymorphisms Are Associated With Risk of Breast Cancer</article-title>, <source>Gene</source>. (<year>2013</year>) <volume>517</volume>, <fpage>184</fpage>–<lpage>190</lpage>, <pub-id pub-id-type="doi">10.1016/j.gene.2012.12.088.10.1016/j.gene.2012.12.088</pub-id>.<pub-id pub-id-type="pmid">23296058</pub-id>
+</mixed-citation></ref><ref id="bib-0047"><label>47</label><mixed-citation publication-type="journal" id="cit-0047">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Su</surname>
+<given-names>B.</given-names>
+</string-name>, <article-title>A Common SNP of MCPH1 Is Associated With Cranial Volume Variation in Chinese Population</article-title>, <source>Human Molecular Genetics</source>. (<year>2008</year>) <volume>17</volume>, <fpage>1329</fpage>–<lpage>1335</lpage>, <pub-id pub-id-type="doi">10.1093/hmg/ddn021.10.1093/hmg/ddn021</pub-id>.<pub-id pub-id-type="pmid">18204051</pub-id>
+</mixed-citation></ref><ref id="bib-0048"><label>48</label><mixed-citation publication-type="journal" id="cit-0048">
+<string-name name-style="western">
+<surname>Erten-Lyons</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wilmot</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Anur</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>McWeeney</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Westaway</surname>
+<given-names>S. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Silbert</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kramer</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kaye</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Microcephaly Genes and Risk of Late-Onset Alzheimer Disease</article-title>, <source>Alzheimer Disease and Associated Disorders</source>. (<year>2011</year>) <volume>25</volume>, <fpage>276</fpage>–<lpage>282</lpage>, <pub-id pub-id-type="doi">10.1097/WAD.0b013e31820a1d32.10.1097/WAD.0b013e31820a1d32</pub-id>.<pub-id pub-id-type="pmid">21297427</pub-id>
+<pub-id pub-id-type="pmcid">PMC3136560</pub-id></mixed-citation></ref><ref id="bib-0049"><label>49</label><mixed-citation publication-type="journal" id="cit-0049">
+<string-name name-style="western">
+<surname>Deller</surname>
+<given-names>M. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kong</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Rupp</surname>
+<given-names>B.</given-names>
+</string-name>, <article-title>Protein Stability: A Crystallographer′s Perspective. Acta Crystallographica. Section F, Structural Biology</article-title>, <source>Communications</source>. (<year>2016</year>) <volume>72</volume>, <fpage>72</fpage>–<lpage>95</lpage>, <pub-id pub-id-type="doi">10.1107/s2053230x15024619.10.1107/s2053230x15024619</pub-id>.<pub-id pub-id-type="pmcid">PMC4741188</pub-id><pub-id pub-id-type="pmid">26841758</pub-id></mixed-citation></ref><ref id="bib-0050"><label>50</label><mixed-citation publication-type="journal" id="cit-0050">
+<string-name name-style="western">
+<surname>Miller</surname>
+<given-names>M. P.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Understanding Human Disease Mutations Through the Use of Interspecific Genetic Variation</article-title>, <source>Human Molecular Genetics</source>. (<year>2001</year>) <volume>10</volume>, <fpage>2319</fpage>–<lpage>2328</lpage>, <pub-id pub-id-type="doi">10.1093/hmg/10.21.2319.10.1093/hmg/10.21.2319</pub-id>.<pub-id pub-id-type="pmid">11689479</pub-id>
+</mixed-citation></ref><ref id="bib-0051"><label>51</label><mixed-citation publication-type="journal" id="cit-0051">
+<string-name name-style="western">
+<surname>Peng</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yim</surname>
+<given-names>E. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dai</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jackson</surname>
+<given-names>A. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Burgt</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pan</surname>
+<given-names>M. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hu</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>S. Y.</given-names>
+</string-name>, <article-title>BRIT1/MCPH1 Links Chromatin Remodelling to DNA Damage Response</article-title>, <source>Nature Cell Biology</source>. (<year>2009</year>) <volume>11</volume>, <fpage>865</fpage>–<lpage>872</lpage>, <pub-id pub-id-type="doi">10.1038/ncb1895.10.1038/ncb1895</pub-id>.<pub-id pub-id-type="pmid">19525936</pub-id>
+<pub-id pub-id-type="pmcid">PMC2714531</pub-id></mixed-citation></ref><ref id="bib-0052"><label>52</label><mixed-citation publication-type="journal" id="cit-0052">
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>S. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rai</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>Z. X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Elledge</surname>
+<given-names>S. J.</given-names>
+</string-name>, <article-title>BRIT1/MCPH1 Is a DNA Damage Responsive Protein That Regulates the Brca1-Chk1 Pathway, Implicating Checkpoint Dysfunction in Microcephaly</article-title>, <source>Proceedings of the National Academy of Sciences</source>. (<year>2005</year>) <volume>102</volume>, <fpage>15105</fpage>–<lpage>15109</lpage>, <pub-id pub-id-type="doi">10.1073/pnas.0507722102.10.1073/pnas.0507722102</pub-id>.<pub-id pub-id-type="pmcid">PMC1257745</pub-id><pub-id pub-id-type="pmid">16217032</pub-id></mixed-citation></ref><ref id="bib-0053"><label>53</label><mixed-citation publication-type="journal" id="cit-0053">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhan</surname>
+<given-names>Q.</given-names>
+</string-name>, <article-title>BRCA1 Regulates Caveolin-1 Expression and Inhibits Cell Invasiveness</article-title>, <source>Biochemical and Biophysical Research Communications</source>. (<year>2008</year>) <volume>370</volume>, <fpage>201</fpage>–<lpage>206</lpage>, <pub-id pub-id-type="doi">10.1016/j.bbrc.2008.03.031.10.1016/j.bbrc.2008.03.031</pub-id>.<pub-id pub-id-type="pmid">18343216</pub-id>
+</mixed-citation></ref><ref id="bib-0054"><label>54</label><mixed-citation publication-type="journal" id="cit-0054">
+<string-name name-style="western">
+<surname>Kabsch</surname>
+<given-names>W.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Sander</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>Dictionary of Protein Secondary Structure: Pattern Recognition of Hydrogen-Bonded and Geometrical Features</article-title>, <source>Biopolymers</source>. (<year>1983</year>) <volume>22</volume>, <fpage>2577</fpage>–<lpage>2637</lpage>, <pub-id pub-id-type="doi">10.1002/bip.360221211.10.1002/bip.360221211</pub-id>.<pub-id pub-id-type="pmid">6667333</pub-id>
+</mixed-citation></ref><ref id="bib-0055"><label>55</label><mixed-citation publication-type="journal" id="cit-0055">
+<string-name name-style="western">
+<surname>Pal</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Debnath</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jana</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Chakraborty</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Solvent Accessible Surface Area Normalized Protein-Water Hydrogen Bonds Define Protein Folded State Stability and Amyloid Formation</article-title>, <source>Physical Chemistry Chemical Physics: PCCP</source>. (<year>2026</year>) <volume>28</volume>, <fpage>4321</fpage>–<lpage>4332</lpage>, <pub-id pub-id-type="doi">10.1039/d5cp04425a.10.1039/d5cp04425a</pub-id>.<pub-id pub-id-type="pmid">41614633</pub-id>
+</mixed-citation></ref></ref-list></back></article>

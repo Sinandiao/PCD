@@ -1,0 +1,158 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Two Distinct Clinical Presentations of Primary Ciliary Dyskinesia (PCD): Diagnostic Utility of Whole-Exome Sequencing in a Genetically Heterogeneous Disorder |\n| PMID                       | 41948467 |\n| DOI                        | 10.2147/TACG.S549665 |\n| Publication year           | 2026 |\n| Country                    | Poland |\n| Study design               | Case Report |\n| Total study population     | 2 |\n| PCD population             | 2 |\n| Non-PCD/control population | 0 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article presents two distinct case reports with detailed individual patient data, including demographics, clinical phenotypes, diagnostic results (WES), and genetic variants explicitly linked to each specific patient. |\n| Main limitation               | Traditional diagnostic tests (nNO, TEM, HSVM) were not performed due to limited access, relying solely on WES and clinical evaluation for diagnosis. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Case Presentation sections |\n| Age                 | Yes          | Individual | 2                                       | Case Presentation sections |\n| Sex                 | Yes          | Individual | 2                                       | Case Presentation sections |\n| Birth history       | Yes          | Individual | 2                                       | Case Presentation sections |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Case Presentation sections, Table 2 |\n| Neonatal history    | Yes          | Individual | 2                                       | Case Presentation sections |\n| Situs abnormalities | Yes          | Individual | 2                                       | Case Presentation sections, Table 2 |\n| nNO                 | No           | Not reported | 0                                     | Additional Diagnostic Methods section |\n| TEM                 | No           | Not reported | 0                                     | Additional Diagnostic Methods section |\n| HSVM                | No           | Not reported | 0                                     | Additional Diagnostic Methods section |\n| IF                  | No           | Not reported | 0                                     | Not mentioned |\n| Genetic variants    | Yes          | Individual | 2                                       | Case Presentation sections, Table 1 |\n| Final diagnosis     | Yes          | Individual | 2                                       | Case Presentation sections |\n| Symptom onset       | Partial      | Individual | 2                                       | Case Presentation sections |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 2\n2. Number of individually identifiable patients: 2\n3. Number of patients with individual clinical phenotype information: 2\n4. Number of patients with individual diagnostic information: 2\n5. Number of patients with both individual clinical and diagnostic information: 2\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 2\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"In this case report, we present two male infants...\" | Abstract | Confirms two distinct patients are described. |\n| Case 1 Demographics/Phenotype | \"A male infant... presented with perinatal respiratory distress... situs inversus, dextrocardia... recurrent otitis media.\" | Case Presentation - Case 1 | Detailed individual clinical data available for Patient 1. |\n| Case 1 Genetics | \"WES identified a known pathogenic homozygous variant c.461A>C (p.His154Pro), in the CCDC103 gene.\" | Case Presentation - Case 1 | Specific genetic finding linked to Patient 1. |\n| Case 2 Demographics/Phenotype | \"The second patient is a male infant... multiple congenital anomalies, including situs inversus, dextrocardia, absence of the pericardium... diaphragmatic hernia...\" | Case Presentation - Case 2 | Detailed individual clinical data available for Patient 2. |\n| Case 2 Genetics | \"WES identified two variants in both DNAH5 and DNAH9... Parental testing identified the maternal origin... paternal origin... de novo.\" | Case Presentation - Case 2 | Specific genetic findings linked to Patient 2. |\n| Diagnostic Limitations | \"Due to limited access, diagnostic tests such as nasal nitric oxide (nNO) measurement, high-speed video microscopy (HSVM), and transmission electron microscopy (TEM) were not performed.\" | Additional Diagnostic Methods Regarding Case 1 and Case 2 | Explicitly states absence of standard functional/structural diagnostics for these patients. |\n\n### Section 6. Supplementary materials\n\n- Whether supplementary materials are mentioned: No.\n- Whether their actual contents are included in the Markdown: N/A.\n- Whether additional patient-level information may be available: Unlikely, as the main text contains comprehensive case details.\n- Whether the current classification may need revision after supplementary material review: No.\n\n### Section 7. Final recommendation\n\nPriority 1: Suitable for detailed patient-level clinical data extraction.\n\nReason: The article provides rich, explicit, and linked patient-level data for two individuals, covering demographics, detailed clinical history, physical examination findings, and specific genetic results. Although traditional diagnostic tests (nNO, TEM) are missing, the genetic and clinical data are sufficient for constructing a high-quality patient record.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Two Distinct Clinical Presentations of Primary Ciliary Dyskinesia (PCD): Diagnostic Utility of Whole-Exome Sequencing in a Genetically Heterogeneous Disorder",
+    "doi": "10.2147/TACG.S549665",
+    "pmid": "41948467",
+    "publication_year": 2026,
+    "country": "Poland",
+    "study_design": "Case Report",
+    "study_population": {
+      "total_population": 2,
+      "pcd_population": 2,
+      "non_pcd_population": 0,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article presents two distinct case reports with detailed individual patient data, including demographics, clinical phenotypes, diagnostic results (WES), and genetic variants explicitly linked to each specific patient.",
+      "main_limitation": "Traditional diagnostic tests (nNO, TEM, HSVM) were not performed due to limited access, relying solely on WES and clinical evaluation for diagnosis.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Detailed clinical history including neonatal distress, recurrent infections, and physical exam findings prior to WES confirmation.",
+      "limitations": "Diagnosis was established via WES; traditional functional tests were unavailable."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "In this case report, we present two male infants...",
+        "section_or_table": "Abstract",
+        "interpretation": "Confirms two distinct patients are described."
+      },
+      {
+        "judgment": "Case 1 Demographics/Phenotype",
+        "original_text": "A male infant... presented with perinatal respiratory distress... situs inversus, dextrocardia... recurrent otitis media.",
+        "section_or_table": "Case Presentation - Case 1",
+        "interpretation": "Detailed individual clinical data available for Patient 1."
+      },
+      {
+        "judgment": "Case 1 Genetics",
+        "original_text": "WES identified a known pathogenic homozygous variant c.461A>C (p.His154Pro), in the CCDC103 gene.",
+        "section_or_table": "Case Presentation - Case 1",
+        "interpretation": "Specific genetic finding linked to Patient 1."
+      },
+      {
+        "judgment": "Case 2 Demographics/Phenotype",
+        "original_text": "The second patient is a male infant... multiple congenital anomalies, including situs inversus, dextrocardia, absence of the pericardium... diaphragmatic hernia...",
+        "section_or_table": "Case Presentation - Case 2",
+        "interpretation": "Detailed individual clinical data available for Patient 2."
+      },
+      {
+        "judgment": "Case 2 Genetics",
+        "original_text": "WES identified two variants in both DNAH5 and DNAH9... Parental testing identified the maternal origin... paternal origin... de novo.",
+        "section_or_table": "Case Presentation - Case 2",
+        "interpretation": "Specific genetic findings linked to Patient 2."
+      },
+      {
+        "judgment": "Diagnostic Limitations",
+        "original_text": "Due to limited access, diagnostic tests such as nasal nitric oxide (nNO) measurement, high-speed video microscopy (HSVM), and transmission electron microscopy (TEM) were not performed.",
+        "section_or_table": "Additional Diagnostic Methods Regarding Case 1 and Case 2",
+        "interpretation": "Explicitly states absence of standard functional/structural diagnostics for these patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article provides rich, explicit, and linked patient-level data for two individuals, covering demographics, detailed clinical history, physical examination findings, and specific genetic results. Although traditional diagnostic tests (nNO, TEM) are missing, the genetic and clinical data are sufficient for constructing a high-quality patient record."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "41948467",
+    "model": "qwen3.8-flash",
+    "content_sha256": "5abb03273ee22bb7df51d8c04be957b48d9ab13c160018c61b9e72f7f1d91005",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:54.025524+00:00"
+  }
+}

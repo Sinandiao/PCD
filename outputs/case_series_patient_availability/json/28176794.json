@@ -1,0 +1,152 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | X-linked primary ciliary dyskinesia due to mutations in the cytoplasmic axonemal dynein assembly factor PIH1D3 |\n| PMID                       | 28176794 |\n| DOI                        | 10.1038/ncomms14279 |\n| Publication year           | 2017 |\n| Country                    | Not reported (Multi-center: UK, Switzerland, France) |\n| Study design               | Genetic association study / Case series with functional validation |\n| Total study population     | Not explicitly stated as a single number; cohorts of 76 families (WES), 133 families (Panel), 32 independent males screened |\n| PCD population             | 13 affected males from 9 independent families identified with PIH1D3 mutations |\n| Non-PCD/control population | Healthy controls mentioned for comparison (e.g., nasal biopsy, HSVM videos) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article identifies 13 specific male patients with PIH1D3 mutations across 9 families. Individual patient identifiers (e.g., PCD12 II:1, DCP68) are used throughout the text and figures. Clinical phenotypes (situs inversus, respiratory symptoms), diagnostic results (TEM, HSVM, IF), and genetic variants are explicitly linked to these individual identifiers. Supplementary Table 2 is referenced as containing detailed clinical data for these individuals. |\n| Main limitation               | Detailed demographic data (exact age, birth weight) and comprehensive symptom lists are primarily located in Supplementary Table 2, which is not included in the Markdown. However, sufficient core clinical and diagnostic data are present in the main text to allow patient-level extraction. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 13                                      | Results section \"PIH1D3 mutations cause PCD\"; Fig 1a |\n| Age                 | Unclear      | Group-level/Supp | 0                                   | Not in main text; likely in Supp Table 2 |\n| Sex                 | Yes          | Individual | 13                                      | Text states \"affected males\", \"X-linked\" |\n| Birth history       | Partial      | Individual | 13                                      | Text mentions \"neonatal respiratory distress\" for all |\n| Clinical phenotypes | Yes          | Individual | 13                                      | Text lists classic PCD features for all; specific notes on developmental delay/intellectual disability for specific IDs |\n| Neonatal history    | Yes          | Individual | 13                                      | Text: \"All have classic PCD features including neonatal respiratory distress...\" |\n| Situs abnormalities | Yes          | Individual | 13                                      | Text: \"6 had situs inversus totalis\"; others implied solitus or heterotaxy |\n| nNO                 | Unclear      | Not reported | 0                                     | Methods mention measurement, but no individual values in text |\n| TEM                 | Yes          | Individual | 13                                      | Fig 2; Text describes ultrastructural defects for specific IDs (GVA30, DCP855, etc.) |\n| HSVM                | Yes          | Individual | 13                                      | Text: \"All affected individuals had immotile cilia\"; Specific examples PCD392, PCD12 |\n| IF                  | Yes          | Individual | 13                                      | Fig 1c, Fig 3; Specific staining patterns described for GVA30, PCD12 |\n| Genetic variants    | Yes          | Individual | 13                                      | Text lists specific HGVS variants for each family/patient ID |\n| Final diagnosis     | Yes          | Individual | 13                                      | Confirmed by genetic testing and clinical criteria |\n| Symptom onset       | Partial      | Individual | 13                                      | Neonatal onset implied for all; specific ages not in main text |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 13 (identified with PIH1D3 mutations).\n2. Number of individually identifiable patients: 13.\n3. Number of patients with individual clinical phenotype information: 13 (General phenotypes applied to all; specific deviations noted for some).\n4. Number of patients with individual diagnostic information: 13 (Genetic, TEM, HSVM, IF linked to IDs).\n5. Number of patients with both individual clinical and diagnostic information: 13.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 13 (Neonatal distress and chronic respiratory symptoms are standard PCD features reported for the cohort, applicable to individuals via the \"All have...\" statement).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Overall, these studies led to the identification of PIH1D3 molecular defects in affected males from nine independent families... three nonsense mutations (... in PCD12 II:1; ... in PCD392 II:1; ... in DCP1218)...\" | Results: PIH1D3 mutations cause PCD | Explicit patient/family identifiers are provided for genetic findings. |\n| Clinical Phenotype Linkage | \"Of the total 13 affected males, 6 had situs inversus totalis... All have classic PCD features including neonatal respiratory distress, recurrent respiratory infections, chronic cough, sinusitis, recurrent pneumonia, otitis media and bronchiectasis\" | Results: PIH1D3 mutations cause PCD | General clinical features are attributed to the group of 13, allowing inference that these apply to individuals unless specified otherwise. |\n| Diagnostic Linkage (TEM) | \"The spectrum of dynein arm loss arising from PIH1D3 mutation comprised cilia from GVA30 II:1, DCP855, DCP1337, DCP603, DCP1747, DCP894, DCP1218 and DCP68 displaying an almost complete loss... whilst PCD392 II:1... displayed comparatively less IDA loss... However, PCD12 II:1... appeared to be an unusual outlier\" | Results: PIH1D3 mutations confer variable dynein arm defects | TEM findings are explicitly linked to specific patient identifiers. |\n| Diagnostic Linkage (HSVM) | \"All affected individuals had immotile cilia consistent with dynein arm loss: as a representative example... only entirely static cilia could be seen in PCD392 II:1... However in PCD12 II:1... the cilia retained some movement\" | Results: PIH1D3 mutations confer variable dynein arm defects | HSVM motility status is linked to the cohort and specific individuals. |\n| Genetic Linkage | \"one missense change (c.397G>T, p.Asp133Tyr in DCP68)\" | Results: PIH1D3 mutations cause PCD | Specific variant is linked to specific patient ID. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Figs 1-13, Tables 1-5, Videos 1-9).\n- **Content Included:** No. Only captions/references are present.\n- **Potential Additional Patient Data:** High. Supplementary Table 2 is explicitly cited as containing clinical details (symptoms, sperm motility, etc.) for the patients. Supplementary Figure 1 contains pedigree charts which may provide more demographic context.\n- **Requires Further Review:** Yes, to extract exact ages, detailed symptom severity, and specific nNO values if available in Supp Table 2.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides clear individual identifiers for 13 patients, links them to specific genetic variants, and reports individual diagnostic test results (TEM, HSVM, IF). While some granular demographic data is in supplementary files, the core clinical and diagnostic linkage is robust and explicit in the main text, making it highly suitable for constructing a patient-level dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "X-linked primary ciliary dyskinesia due to mutations in the cytoplasmic axonemal dynein assembly factor PIH1D3",
+    "doi": "10.1038/ncomms14279",
+    "pmid": "28176794",
+    "publication_year": 2017,
+    "country": null,
+    "study_design": "Genetic association study / Case series",
+    "study_population": {
+      "total_population": null,
+      "pcd_population": 13,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Individual patients are identifiable by unique codes (e.g., PCD12 II:1, DCP68). Clinical phenotypes, diagnostic results (TEM, HSVM, IF), and genetic variants are explicitly linked to these identifiers in the main text.",
+      "main_limitation": "Detailed demographics and some specific clinical metrics are in Supplementary Table 2, which is not included in the input.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 13,
+      "patients_with_individual_phenotypes": 13,
+      "patients_with_individual_diagnostic_data": 13,
+      "patients_with_linked_clinical_and_diagnostic_data": 13,
+      "patients_with_pre_diagnostic_information": 13
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": 13
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "nNO": {
+        "availability": "Unclear",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 13
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Text states 'All have classic PCD features including neonatal respiratory distress...' referring to the 13 identified patients.",
+      "limitations": "Specific age at first consultation or precise timeline of symptom progression is not detailed in the main text."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": true
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "Overall, these studies led to the identification of PIH1D3 molecular defects in affected males from nine independent families... three nonsense mutations (... in PCD12 II:1; ... in PCD392 II:1; ... in DCP1218)...",
+        "section_or_table": "Results: PIH1D3 mutations cause PCD",
+        "interpretation": "Explicit patient identifiers are provided for genetic findings."
+      },
+      {
+        "judgment": "Clinical Phenotype Linkage",
+        "original_text": "Of the total 13 affected males, 6 had situs inversus totalis... All have classic PCD features including neonatal respiratory distress, recurrent respiratory infections, chronic cough, sinusitis, recurrent pneumonia, otitis media and bronchiectasis",
+        "section_or_table": "Results: PIH1D3 mutations cause PCD",
+        "interpretation": "General clinical features are attributed to the group of 13, allowing inference that these apply to individuals."
+      },
+      {
+        "judgment": "Diagnostic Linkage (TEM)",
+        "original_text": "The spectrum of dynein arm loss arising from PIH1D3 mutation comprised cilia from GVA30 II:1, DCP855, DCP1337, DCP603, DCP1747, DCP894, DCP1218 and DCP68 displaying an almost complete loss... whilst PCD392 II:1... displayed comparatively less IDA loss... However, PCD12 II:1... appeared to be an unusual outlier",
+        "section_or_table": "Results: PIH1D3 mutations confer variable dynein arm defects",
+        "interpretation": "TEM findings are explicitly linked to specific patient identifiers."
+      },
+      {
+        "judgment": "Diagnostic Linkage (HSVM)",
+        "original_text": "All affected individuals had immotile cilia consistent with dynein arm loss: as a representative example... only entirely static cilia could be seen in PCD392 II:1... However in PCD12 II:1... the cilia retained some movement",
+        "section_or_table": "Results: PIH1D3 mutations confer variable dynein arm defects",
+        "interpretation": "HSVM motility status is linked to the cohort and specific individuals."
+      },
+      {
+        "judgment": "Genetic Linkage",
+        "original_text": "one missense change (c.397G>T, p.Asp133Tyr in DCP68)",
+        "section_or_table": "Results: PIH1D3 mutations cause PCD",
+        "interpretation": "Specific variant is linked to specific patient ID."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article provides clear individual identifiers for 13 patients, links them to specific genetic variants, and reports individual diagnostic test results (TEM, HSVM, IF). Core clinical and diagnostic linkage is robust and explicit in the main text."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "28176794",
+    "model": "qwen3.8-flash",
+    "content_sha256": "c4cfae344e0a5a064e1b99f5dc4516598b2f87916381c62a58dda476ff334d99",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:24.763192+00:00"
+  }
+}

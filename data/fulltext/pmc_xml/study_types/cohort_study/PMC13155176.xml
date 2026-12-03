@@ -1,0 +1,620 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul71659" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13155176</article-id><article-id pub-id-type="pmcid-ver">PMC13155176.1</article-id><article-id pub-id-type="pmcaid">13155176</article-id><article-id pub-id-type="pmcaiid">13155176</article-id><article-id pub-id-type="pmid">42101371</article-id><article-id pub-id-type="doi">10.1002/ppul.71659</article-id><article-id pub-id-type="publisher-id">PPUL71659</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Function and Structure Relationships With Inflammation Differ in Two Chronic Suppurative Lung Diseases</article-title></title-group><contrib-group><contrib id="ppul71659-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Fuchs</surname><given-names initials="T">Teresa</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1002-1185</contrib-id><xref rid="ppul71659-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul71659-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="ppul71659-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="ppul71659-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><address><email>teresa.fuchs@i-med.ac.at</email></address></contrib><contrib id="ppul71659-cr-0002" contrib-type="author"><name name-style="western"><surname>Donovan</surname><given-names initials="J">Jacqueline</given-names></name><xref rid="ppul71659-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul71659-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="ppul71659-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul71659-cr-0003" contrib-type="author"><name name-style="western"><surname>Ives</surname><given-names initials="A">Andrew</given-names></name><xref rid="ppul71659-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul71659-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul71659-cr-0004" contrib-type="author"><name name-style="western"><surname>Irving</surname><given-names initials="S">Samantha</given-names></name><xref rid="ppul71659-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul71659-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul71659-cr-0005" contrib-type="author"><name name-style="western"><surname>Davies</surname><given-names initials="G">Gwyneth</given-names></name><xref rid="ppul71659-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="ppul71659-cr-0006" contrib-type="author"><name name-style="western"><surname>Hogg</surname><given-names initials="C">Claire</given-names></name><xref rid="ppul71659-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul71659-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="ppul71659-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul71659-cr-0007" contrib-type="author"><name name-style="western"><surname>Alton</surname><given-names initials="E">Eric</given-names></name><xref rid="ppul71659-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul71659-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul71659-cr-0008" contrib-type="author"><name name-style="western"><surname>Wilson</surname><given-names initials="G">Gemma</given-names></name><xref rid="ppul71659-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul71659-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="ppul71659-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul71659-cr-0009" contrib-type="author"><name name-style="western"><surname>Bush</surname><given-names initials="A">Andrew</given-names></name><xref rid="ppul71659-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul71659-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="ppul71659-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul71659-cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Davies</surname><given-names initials="JC">Jane C.</given-names></name><xref rid="ppul71659-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul71659-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="ppul71659-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>J.Davies@rbht.nhs.uk</email></address></contrib></contrib-group><aff id="ppul71659-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>National Heart &amp; Lung Institute, Imperial College London</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><aff id="ppul71659-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Imperial Biomedical Research Centre</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><aff id="ppul71659-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Royal Brompton Hospital, Guy's &amp; St Thomas' Trust</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><aff id="ppul71659-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Child and Adolescent Health</named-content>
+<institution>Paediatrics III, Medical University of Innsbruck, Cystic Fibrosis Centre</institution>
+<city>Innsbruck</city>
+<country country="AT">Austria</country>
+</aff><aff id="ppul71659-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<institution>Population Policy and Practice, UCL Great Ormond Street Institute of Child Health</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Teresa Fuchs (<email>teresa.fuchs@i-med.ac.at</email>)<break/>
+Jane C. Davies (<email>J.Davies@rbht.nhs.uk</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>08</day><month>5</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>5</month><year>2026</year></pub-date><volume>61</volume><issue-id pub-id-type="pmc-issue-id">513305</issue-id><elocation-id>e71659</elocation-id><history><date date-type="rev-recd"><day>29</day><month>4</month><year>2026</year></date><date date-type="received"><day>24</day><month>10</month><year>2025</year></date><date date-type="accepted"><day>05</day><month>5</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>08</day><month>05</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>09</day><month>05</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-05-09 10:25:17.520"><day>09</day><month>05</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-61-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-61-0.pdf"/><abstract><title>ABSTRACT</title><sec id="ppul71659-sec-0010"><title>Rationale</title><p>Cystic fibrosis (CF) and primary ciliary dyskinesia (PCD) are characterized by neutrophilic airway inflammation but differ in clinical features.</p></sec><sec id="ppul71659-sec-0020"><title>Objectives</title><p>We investigated relationships of pulmonary and systemic inflammatory markers with functional and structural lung disease.</p></sec><sec id="ppul71659-sec-0030"><title>Methods</title><p>Systemic (CRP, IgG, IL‐6, and IL‐8) and sputum (calprotectin, IL‐6, and IL‐8) markers were measured at baseline. Relationships were explored with spirometry, lung clearance index and lung computed tomography (CT) scores at baseline and with spirometry 10 years later.</p></sec><sec id="ppul71659-sec-0040"><title>Results</title><p>42 patients (21 CF, 21 PCD) of similar age (median CF 27 y [12–59], PCD 27 y [11–62]) and lung function (median ppFEV<sub>1</sub>CF 59% [40–99], PCD 67% [30–101]) were enrolled in 2009. Systemic inflammation was significantly higher in CF (Neutrophils, <italic toggle="yes">p</italic> &lt; 0.05, IL‐6 and 8, <italic toggle="yes">p</italic> &lt; 0.01). Conversely, sputum IL‐6 and 8 were higher in PCD (<italic toggle="yes">p</italic> &lt; 0.01). In CF, sputum IL‐6 counter‐intuitively correlated with better CT scores (<italic toggle="yes">r</italic> = −0.51/<italic toggle="yes">p</italic> &lt; 0.05) at baseline and with better spirometry (<italic toggle="yes">r</italic> = 0.58, <italic toggle="yes">p</italic> &lt; 0.05) 10 years later. Conversely, high sputum IL‐6 at baseline was associated with worse lung function in PCD (<italic toggle="yes">r</italic> = 0.81/<italic toggle="yes">p</italic> = 0.001) after 10 years.</p></sec><sec id="ppul71659-sec-0050"><title>Conclusion</title><p>This study emphasizes the differences of functional and structural aspects in both diseases. Markers that predict long‐term outcome in PCD and in CF were identified. The most striking and unanticipated finding was that sputum IL‐6 correlated with better CT scores and lung function in CF. This paradox merits further research but challenges whether sputum IL‐6 in CF is always a bad prognostic indicator.</p></sec></abstract><kwd-group><kwd id="ppul71659-kwd-0001">cystic fibrosis</kwd><kwd id="ppul71659-kwd-0002">inflammation</kwd><kwd id="ppul71659-kwd-0003">long‐term</kwd><kwd id="ppul71659-kwd-0004">primary ciliary dyskinesia</kwd><kwd id="ppul71659-kwd-0005">sputum</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Cystic Fibrosis Trust</institution><institution-id institution-id-type="doi">10.13039/501100000292</institution-id></institution-wrap>
+</funding-source></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>National Institute for Health &amp; Care Research</institution></institution-wrap>
+</funding-source></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>Brompton Clinical Research Facility</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="2"/><table-count count="4"/><page-count count="9"/><word-count count="5640"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.6 mode:remove_FC converted:08.05.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ppul71659-cit-0030">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Fuchs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Donovan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ives</surname>
+</string-name>, et al., “<article-title>Function and Structure Relationships With Inflammation Differ in Two Chronic Suppurative Lung Diseases</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>61</volume> (<year>2026</year>): <elocation-id>e71659</elocation-id>, <pub-id pub-id-type="doi">10.1002/ppul.71659</pub-id>.<pub-id pub-id-type="pmid">42101371</pub-id>
+<pub-id pub-id-type="pmcid">PMC13155176</pub-id></mixed-citation>
+</p><fn-group><fn id="ppul71659-note-0001"><p>Teresa Fuchs and Jacqueline Donovan are Joint first authors.</p></fn></fn-group></notes></front><body><def-list list-content="abbreviations"><title>Abbreviations</title><def-item><term>AS</term><def><p>airway surface</p></def></def-item><def-item><term>CF</term><def><p>cystic fibrosis</p></def></def-item><def-item><term>CRP</term><def><p>c‐reactive protein</p></def></def-item><def-item><term>CT</term><def><p>computer tomography</p></def></def-item><def-item><term>ETI</term><def><p>elexacaftor/tezacaftor/ivacaftor</p></def></def-item><def-item><term>FEV1</term><def><p>forced expiratory volume in the first second</p></def></def-item><def-item><term>FVC</term><def><p>forced vital capacity</p></def></def-item><def-item><term>IgG</term><def><p>immunoglobulin G</p></def></def-item><def-item><term>IL</term><def><p>interleukins</p></def></def-item><def-item><term>LCI</term><def><p>Lung Clearance Index</p></def></def-item><def-item><term>MCC</term><def><p>mucociliary clearance</p></def></def-item><def-item><term>NE</term><def><p>neutrophil elastase</p></def></def-item><def-item><term>PCD</term><def><p>primary ciliary dyskinesia</p></def></def-item><def-item><term>WCC</term><def><p>white cell count</p></def></def-item></def-list><sec id="ppul71659-sec-0060"><label>1</label><title>Introduction</title><p>Cystic fibrosis (CF) is a single gene disorder characterized by loss of function of the CF transmembrane conductance regulator protein, a chloride and bicarbonate channel expressed in the apical membrane of multiple epithelial cells [<xref rid="ppul71659-bib-0001" ref-type="bibr">1</xref>]. In the lungs, thick mucus and airway surface (AS) dehydration impair mucociliary clearance (MCC). Abnormal AS pH has also been described in CF animals leading to impaired function of pH sensitive antimicrobial host defences. Early onset inflammation and recurrent infections result in progressive lung damage, detectable on lung function testing and computer tomography (CT) scanning [<xref rid="ppul71659-bib-0001" ref-type="bibr">1</xref>].</p><p>Primary ciliary dyskinesia (PCD) is predominantly inherited as an autosomal recessive condition; mutations have been described in multiple genes encoding structural ciliary and assembly proteins resulting in impaired MCC [<xref rid="ppul71659-bib-0002" ref-type="bibr">2</xref>]. In PCD, diagnosis is often delayed, causing repeated infections including sinusitis, otitis media and bronchitis. Clinical manifestations in PCD typically include onset of respiratory symptoms at birth with an early onset of a productive cough and rhinitis [<xref rid="ppul71659-bib-0003" ref-type="bibr">3</xref>].</p><p>Thus, despite different mechanisms of impaired MCC and mucus accumulation, pathophysiological consequences are similar with recurrent infections and chronic inflammation in both diseases. However, clinical outcomes differ [<xref rid="ppul71659-bib-0004" ref-type="bibr">4</xref>]. Understanding the factors that favor PCD patients is less clear. Better cough clearance and differences in the age of onset of bronchopulmonary pathogens such as <italic toggle="yes">Staphyloccocus aureus</italic> and <italic toggle="yes">Pseudomonas aeruginosa</italic> have been proposed [<xref rid="ppul71659-bib-0005" ref-type="bibr">5</xref>]. There are also significant differences in the inflammatory processes between the diseases, but both are characterized by neutrophil dominated airway inflammation [<xref rid="ppul71659-bib-0006" ref-type="bibr">6</xref>, <xref rid="ppul71659-bib-0007" ref-type="bibr">7</xref>]. In CF, pathologically altered neutrophils release excessive amounts of granule contents including neutrophil elastase (NE) [<xref rid="ppul71659-bib-0006" ref-type="bibr">6</xref>]. Increased concentrations of other pro‐inflammatory mediators such as interleukin (IL)‐1β, IL‐6, or IL‐8 are also found in the CF airways [<xref rid="ppul71659-bib-0008" ref-type="bibr">8</xref>]. Inflammation in PCD is also strongly associated with IL‐8 concentrations and airway neutrophilia [<xref rid="ppul71659-bib-0009" ref-type="bibr">9</xref>]. However, the ciliary abnormalities in PCD do not appear to lead to the same degree of inflammation as in CF. Comparison of inflammatory markers in sputum in patients with CF and PCD during pulmonary exacerbations showed higher values in PCD [<xref rid="ppul71659-bib-0010" ref-type="bibr">10</xref>]. Analyzing the same markers in response to treatment of pulmonary exacerbations also showed a diverse pattern between the diseases indicating differences in airway inflammation [<xref rid="ppul71659-bib-0010" ref-type="bibr">10</xref>]. Another study has shown no difference between biophysical properties of sputum between the two diseases; however, IL‐8 was found to be higher in PCD [<xref rid="ppul71659-bib-0009" ref-type="bibr">9</xref>].</p><p>The primary aim of this study was to compare systemic (serum) and local (airway lumen) inflammatory markers in people with CF and PCD and to investigate relationships with functional and structural measures of lung disease. We opportunistically looked at a limited dataset after a 10‐year period to further interrogate relationships observed. We hypothesized that there would be differences in the relationship between inflammatory markers and prognosis between these two diseases.</p></sec><sec sec-type="methods" id="ppul71659-sec-0070"><label>2</label><title>Methods</title><sec id="ppul71659-sec-0080"><label>2.1</label><title>Study Population</title><p>Age and sex matched patients diagnosed with CF and PCD on standard criteria [<xref rid="ppul71659-bib-0011" ref-type="bibr">11</xref>, <xref rid="ppul71659-bib-0012" ref-type="bibr">12</xref>] treated at the Royal Brompton Hospital, London were recruited for the study. Participants were included according to the following criteria: &gt;10 years of age, forced expiratory volume in the first second (FEV<sub>1</sub>) ≥ 40%, and clinical stability for at least 1 week prior to the study visit. Pulmonary chronic infection with <italic toggle="yes">Burkholderia cepacia complex</italic>, chronic oxygen requirement, lung transplant, and pregnancy were exclusion criteria. Local and systemic inflammatory markers, chest CT scans, multiple breath washout, and spirometry were performed at baseline. Long‐term follow‐up analysis included correlation of baseline inflammatory markers with spirometry 10 years later. Lung function data in 2019 was collected retrospectively as part of the annual reviews. Clinical stability was assessed based on medical history. From the original CF cohort, four patients were lost to follow‐up and two died. We excluded one further subject who had been prescribed ivacaftor, none of the remaining CF patients received dual‐combination CFTR modulator therapy in 2019. From the original PCD cohort, six were lost to follow up and two died. Thus, 14 patients with CF and 13 with PCD were included in this analysis. The study was approved by local ethics committee (National Research Ethics Service, Kings College Hospital Research Ethics Committee, REC reference 07/Q0703/78; 2007).</p></sec><sec id="ppul71659-sec-0090"><label>2.2</label><title>Cytokine Analysis</title><p>Systemic markers analyzed were white cell count (WCC), absolute neutrophil count, C‐reactive protein (CRP), Immunoglobulin G (IgG), serum calprotectin, and IL‐6, and 8. WCC, neutrophils, IgG and CRP were measured as part of clinical assessment in the clinical laboratory. Detailed information regarding cytokine measurements is shown in the online supplement. Sputum was obtained by spontaneous expectoration and processed for analysis of total cell count, IL‐6, 8 and 1β, NE, and sputum calprotectin. In four patients (one with PCD, three with CF) sputum was induced; however, due to the small number, these samples were not analyzed separately. Details of the assay kits and their lower limits of detection are described in the online supplement (Table <xref rid="ppul71659-suppl-0001" ref-type="supplementary-material">E8</xref>).</p></sec><sec id="ppul71659-sec-0100"><label>2.3</label><title>Assessment of structural and functional lung disease</title><p>The performance of spirometry and multiple breath washout measurements are described in more detail in the online supplement. Chest CT imaging was scored on a lobar basis by two independent radiologists using a grading system based on Roberts et al. [<xref rid="ppul71659-bib-0013" ref-type="bibr">13</xref>]. The following features were assessed in the chest CT: overall score and total bronchiectasis score, extent of bronchiectasis, wall thickness, small and large plugs as well as air trapping (see online supplement).</p></sec><sec id="ppul71659-sec-0110"><label>2.4</label><title>Statistical Analysis</title><p>Normality testing was performed using the Kolmogorov‐Smirnov test. Depending on distribution, groups at baseline were compared using T‐test or Mann‐Whitney <italic toggle="yes">U</italic> test. Values were corrected for multiple comparisons using Bonferroni correction. The Mann‐Whitney <italic toggle="yes">U</italic> test was used for comparison with the follow‐up visits. A paired T‐test was used for longitudinal comparison within the groups. Correlations were performed using the Spearman non‐parametric correlation. The study was exploratory and hypothesis generating; correlations were not corrected for multiplicity and p values should be considered nominal. Data are expressed as median and range and the null hypothesis rejected at <italic toggle="yes">p</italic> &lt; 0.05. Statistical analysis was performed with IBM SPSS, version 29.0 (IBM, Ehningen, Germany) and Prism, version 9.5.1 (GraphPad Software Inc. Boston, U.S.A).</p></sec></sec><sec sec-type="results" id="ppul71659-sec-0120"><label>3</label><title>Results</title><sec id="ppul71659-sec-0130"><label>3.1</label><title>Baseline Patient Demographics</title><p>Forty‐two people, 21 each with CF and PCD, contributed baseline data, samples for inflammatory markers and CT scans (Table <xref rid="ppul71659-tbl-0001" ref-type="table">1</xref>). While age and gender were deliberately matched between disease groups, FEV<sub>1</sub> percent predicted and Lung Clearance Index (LCI) serendipitously also showed comparable values. The LCI was abnormal (&gt;7.4) for every participant in both groups and most of the patients showed reduced FEV<sub>1</sub>% (median FEV<sub>1</sub>% 59.3 in CF and 67.1 in PCD, not significant). For CT scans, median total disease score and bronchiectasis score were significantly greater in CF, with more severe structural lung damage compared to PCD (<italic toggle="yes">p</italic> &lt; 0.001). Ten patients with CF and seven with PCD were considered as chronically infected with <italic toggle="yes">P. aeruginosa</italic> (<italic toggle="yes">p</italic> &lt; 0.05) [<xref rid="ppul71659-bib-0015" ref-type="bibr">15</xref>].</p><table-wrap position="float" id="ppul71659-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Demographic data and differences of study groups at baseline 2009.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Variable</th><th align="center" valign="bottom" rowspan="1" colspan="1">CF</th><th align="center" valign="bottom" rowspan="1" colspan="1">PCD</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐Value</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Number</td><td align="center" valign="top" rowspan="1" colspan="1">21</td><td align="center" valign="top" rowspan="1" colspan="1">21</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age, (y) median (range)</td><td align="center" valign="top" rowspan="1" colspan="1">27 (12–59)</td><td align="center" valign="top" rowspan="1" colspan="1">27 (11–62)</td><td align="center" valign="top" rowspan="1" colspan="1">ns<xref rid="ppul71659-tbl1-note-0002" ref-type="table-fn">a</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Sex, <italic toggle="yes">n</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">ns<xref rid="ppul71659-tbl1-note-0002" ref-type="table-fn">a</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Male (%)</td><td align="center" valign="top" rowspan="1" colspan="1">11 (52.4)</td><td align="center" valign="top" rowspan="1" colspan="1">11 (52.4)</td><td rowspan="2" align="center" valign="top" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Female (%)</td><td align="center" valign="top" rowspan="1" colspan="1">10 (47.6)</td><td align="center" valign="top" rowspan="1" colspan="1">10 (47.6)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">FEV<sub>1</sub>%, median (range)</td><td align="center" valign="top" rowspan="1" colspan="1">59.3 (39.7–98.9)</td><td align="center" valign="top" rowspan="1" colspan="1">67.1 (29.5–101.2)</td><td align="center" valign="top" rowspan="1" colspan="1">ns<xref rid="ppul71659-tbl1-note-0003" ref-type="table-fn">b</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">LCI, median (range)</td><td align="center" valign="top" rowspan="1" colspan="1">12.6 (10.4–19)</td><td align="center" valign="top" rowspan="1" colspan="1">10.9 (7.6–18.7)</td><td align="center" valign="top" rowspan="1" colspan="1">ns<xref rid="ppul71659-tbl1-note-0003" ref-type="table-fn">b</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CT total score, median (range)</td><td align="center" valign="top" rowspan="1" colspan="1">53.7 (24–70)</td><td align="center" valign="top" rowspan="1" colspan="1">31.5 (8.8–63)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+<xref rid="ppul71659-tbl1-note-0002" ref-type="table-fn">a</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CT bronchiectasis score, median (range)</td><td align="center" valign="top" rowspan="1" colspan="1">34.5 (17.5–41.5)</td><td align="center" valign="top" rowspan="1" colspan="1">18 (0–37.5)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+<xref rid="ppul71659-tbl1-note-0002" ref-type="table-fn">a</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Chronic <italic toggle="yes">P. aeruginosa</italic>, <italic toggle="yes">n</italic> (%) [<xref rid="ppul71659-bib-0014" ref-type="bibr">14</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">10 (47.6)</td><td align="center" valign="top" rowspan="1" colspan="1">7 (33.4)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.031</bold>
+<xref rid="ppul71659-tbl1-note-0004" ref-type="table-fn">c</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Azithromycin therapy, <italic toggle="yes">n</italic> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">14 (66.7)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (9.5)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+<xref rid="ppul71659-tbl1-note-0004" ref-type="table-fn">c</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>CF genetics</bold>
+</td><td rowspan="4" align="center" valign="top" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td rowspan="4" align="center" valign="top" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">F508del homozygote</td><td align="center" valign="top" rowspan="1" colspan="1">9</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">F508del heterozygote</td><td align="center" valign="top" rowspan="1" colspan="1">11</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">other</td><td align="center" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>PCD defects</bold>
+</td><td rowspan="5" align="center" valign="top" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td rowspan="5" align="center" valign="top" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Outer dynein arm defect</td><td align="center" valign="top" rowspan="1" colspan="1">13</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Combined outer and inner dynein arm defect</td><td align="center" valign="top" rowspan="1" colspan="1">4</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Microtubular disorganization and inner dynein arm defect</td><td align="center" valign="top" rowspan="1" colspan="1">2</td></tr><tr style="border-bottom:solid 1px #000000"><td align="left" valign="top" rowspan="1" colspan="1">Microtubular transposition defect</td><td align="center" valign="top" rowspan="1" colspan="1">2</td></tr></tbody></table><table-wrap-foot><fn id="ppul71659-tbl1-note-0001"><p>
+<italic toggle="yes">Note:</italic> Data is presented as median (range) or percentage. ns, not significant.</p></fn><fn id="ppul71659-tbl1-note-0002"><label>
+<sup>a</sup>
+</label><p>Mann Whitney Test.</p></fn><fn id="ppul71659-tbl1-note-0003"><label>
+<sup>b</sup>
+</label><p>Unpaired <italic toggle="yes">T</italic>‐Test.</p></fn><fn id="ppul71659-tbl1-note-0004"><label>
+<sup>c</sup>
+</label><p>Chi‐Square Test.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="ppul71659-sec-0140"><label>3.2</label><title>Cross Sectional Comparison of Inflammatory Markers Between Groups</title><p>Comparison of <italic toggle="yes">systemic</italic> inflammatory markers measured in serum between the two disease groups showed overall higher values in CF. Significant differences were seen in neutrophil number (<italic toggle="yes">p</italic> &lt; 0.05) and IL‐8 (<italic toggle="yes">p</italic> &lt; 0.01). WCC and IgG were higher in CF, however not significantly. Serum IL‐6 was undetectable in all PCD patients but was detectable in CF patients (<italic toggle="yes">p</italic> &lt; 0.01) (Figure <xref rid="ppul71659-fig-0001" ref-type="fig">1</xref> and Table <xref rid="ppul71659-suppl-0001" ref-type="supplementary-material">E1</xref>).</p><fig position="float" fig-type="Figure" id="ppul71659-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Comparison of systemic inflammatory markers between CF and PCD. Serum WCC (a)<sup>1</sup>, neutrophils (b)<sup>1</sup>, and IgG (c)<sup>2</sup> show higher values in CF (red squares) compared to PCD (blue circles). IL‐6 (d)<sup>1</sup> and IL‐8 (e)<sup>1</sup> are significantly higher in CF. Line represents median and <italic toggle="yes">p</italic>‐value represent results of <sup>1</sup> Mann‐Whitney <italic toggle="yes">U</italic> test or<sup>2</sup>
+<italic toggle="yes">T</italic>‐test. Results were corrected for multiple comparison using Bonferoni correction. *<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01. [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PPUL-61-0-g001.jpg"/></fig><p>Inflammatory markers measured in <italic toggle="yes">sputum</italic> showed a more variable pattern: IL‐1β, absolute cell count, NE and calprotectin did not differ between groups. IL‐6 (<italic toggle="yes">p</italic> &lt; 0.01) and IL‐8 (<italic toggle="yes">p</italic> &lt; 0.01) were significantly higher in PCD sputum (Figure <xref rid="ppul71659-fig-0002" ref-type="fig">2</xref> and Table <xref rid="ppul71659-suppl-0001" ref-type="supplementary-material">E2</xref>).</p><fig position="float" fig-type="Figure" id="ppul71659-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Comparison of sputum inflammatory markers between CF and PCD. Sputum IL‐1β (a)<sup>1</sup>, absolute cell count (b)<sup>1</sup>, NE (c)<sup>2</sup>, IL‐6 (d)<sup>1</sup>, and IL‐8 (e)<sup>1</sup> in CF (red squares) and PCD (blue circles) patients show significantly higher values in PCD for IL‐6 and IL‐8. Line represents median and <italic toggle="yes">p</italic>‐value represent results of<sup>1</sup> Mann‐Whitney <italic toggle="yes">U</italic> test or<sup>2</sup>
+<italic toggle="yes">T</italic>‐test. One high outlier for each IL‐6 and IL‐8 have been removed in PCD in the figure. Results were corrected for multiple comparison using Bonferoni correction. **<italic toggle="yes">p</italic> &lt; 0.01. [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PPUL-61-0-g002.jpg"/></fig></sec><sec id="ppul71659-sec-0150"><label>3.3</label><title>Assessing Relationships Between Inflammatory Markers Within and Between Compartments</title><p>To further explore disease‐related differences, we assessed the relationships between inflammatory markers and whether these relationships were different for CF and PCD. In the <italic toggle="yes">serum</italic> (Table <xref rid="ppul71659-suppl-0001" ref-type="supplementary-material">E3</xref>), significant correlations were observed for total WBC with neutrophil number and with calprotectin, with similar significance in the two disease groups. Neutrophil count correlated significantly with calprotectin and CRP only in the PCD group. IL‐6 correlated with CRP and IgG in CF but could not be assessed in PCD due to being below the levels of detection in all patients.</p><p>In the <italic toggle="yes">sputum</italic> (Table <xref rid="ppul71659-suppl-0001" ref-type="supplementary-material">E4</xref>), NE was significantly correlated with calprotectin in a similar way in both disease groups. A number of other markers demonstrated correlations only in one disease group and not the other. Most notable in CF, total cell count correlated with NE and calprotectin⊡ In PCD on the other hand, total cell count correlated with IL‐8 and IL‐1β. IL‐6, the outlier in our cross‐sectional disease comparison, was again an outlier here, correlating with no other marker in either disease group.</p><p>Investigating relationships <italic toggle="yes">between compartments</italic> (Table <xref rid="ppul71659-suppl-0001" ref-type="supplementary-material">E5</xref>), three markers were measured in both sample types (IL‐6, IL‐8 and calprotectin); none of them correlated across sample type in either disease group. Sputum IL‐8 was the only lung marker relating to systemic inflammation (total WBC only) in both disease groups. Sputum NE related more broadly to systemic inflammation, but only in PCD (calprotectin, CRP, and WBC). Thus, in general, the two compartments appear somewhat distinct from each other with no relationships seen between the same inflammatory markers. CF and PCD relationships also differ from each other.</p></sec><sec id="ppul71659-sec-0160"><label>3.4</label><title>Do inflammatory markers relate to functional or structural lung disease?</title><p>Analysis of relationships between <italic toggle="yes">serum</italic> inflammatory markers, FEV<sub>1</sub>%, LCI, and CT scores showed multiple significant correlations in both disease groups. For LCI and CT scores correlations were positive ie. higher values, worse disease and <italic toggle="yes">vice versa</italic> for FEV<sub>1</sub> (Tables <xref rid="ppul71659-tbl-0002" ref-type="table">2</xref> and <xref rid="ppul71659-suppl-0001" ref-type="supplementary-material">E6</xref>). Notably however, with only one exception (IgG and airway wall thickness), there was no overlap between the relationships demonstrated in CF and those in PCD. Analysis of <italic toggle="yes">sputum</italic> (Tables <xref rid="ppul71659-tbl-0003" ref-type="table">3</xref> and <xref rid="ppul71659-suppl-0001" ref-type="supplementary-material">E7</xref>) was notable in four regards: (i) relationships with physiological measures were largely absent; (ii) several positive correlations were observed with CT scores, indicative of increased inflammation being associated with worse structural lung abnormalities. These correlations, most notably with NE, were exclusive to patients with PCD; (iii) one CT feature, the percentage of air trapping, was highly significantly negatively related to PCD inflammation (IL‐1 β, total cell count); (iv) the only airway inflammatory marker observed to correlate with CT scores in CF was IL‐6 (total score, bronchiectasis severity and wall thickening, the latter <italic toggle="yes">p</italic> &lt; 0.01); however, all relationships, both those non‐significant and significant, were negative (i.e., high IL‐6, better CT scores). Interestingly, although none were statistically significant, the PCD group's CT scores showed a trend towards negative correlation coefficients with markers measured in sputum (Tables <xref rid="ppul71659-tbl-0003" ref-type="table">3</xref> and <xref rid="ppul71659-suppl-0001" ref-type="supplementary-material">E7</xref>).</p><table-wrap position="float" id="ppul71659-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Selected values of correlations of inflammatory markers measured in serum with CT scores and lung function.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th colspan="2" style="border-bottom:solid 1px #000000" align="center" valign="bottom" rowspan="1">IL‐6 serum</th><th colspan="2" style="border-bottom:solid 1px #000000" align="center" valign="bottom" rowspan="1">IL‐8 serum</th><th align="center" colspan="2" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">IgG</th><th align="center" valign="bottom" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">r</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">r</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">r</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1"/></tr></thead><tbody valign="top"><tr><td valign="middle" rowspan="2" align="left" colspan="1">FEV<sub>1</sub>%</td><td align="center" valign="top" rowspan="1" colspan="1">−0.26</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.25</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.24</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">
+<xref rid="ppul71659-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">−0.11</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.23</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">LCI</td><td align="center" valign="top" rowspan="1" colspan="1">0.13</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.26</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.60</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">
+<xref rid="ppul71659-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">−0.09</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.13</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CT total score</td><td align="center" valign="top" rowspan="1" colspan="1">−0.42</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.30</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.44</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">
+<xref rid="ppul71659-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">0.17</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.48</td><td align="center" valign="top" rowspan="1" colspan="1">0.047</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">CT severity Bx</td><td align="center" valign="top" rowspan="1" colspan="1">0.47</td><td align="center" valign="top" rowspan="1" colspan="1">0.036</td><td align="center" valign="top" rowspan="1" colspan="1">−0.32</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.54</td><td align="center" valign="top" rowspan="1" colspan="1">0.011</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">
+<xref rid="ppul71659-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">0.02</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.36</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">CT wall thickness</td><td align="center" valign="top" rowspan="1" colspan="1">0.74</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 0.001</td><td align="center" valign="top" rowspan="1" colspan="1">−0.09</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.55</td><td align="center" valign="top" rowspan="1" colspan="1">0.009</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">
+<xref rid="ppul71659-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">0.52</td><td align="center" valign="top" rowspan="1" colspan="1">0.015</td><td align="center" valign="top" rowspan="1" colspan="1">0.44</td><td align="center" valign="top" rowspan="1" colspan="1">0.042</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">CT small plugs</td><td align="center" valign="top" rowspan="1" colspan="1">0.22</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.07</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.09</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">
+<xref rid="ppul71659-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">0.00</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.43</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">CT large plugs</td><td align="center" valign="top" rowspan="1" colspan="1">0.43</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.37</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.33</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">
+<xref rid="ppul71659-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">0.18</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.22</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">CT air trapping</td><td align="center" valign="top" rowspan="1" colspan="1">−0.23</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.02</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.02</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">
+<xref rid="ppul71659-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">−0.00</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.03</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr></tbody></table><table-wrap-foot><fn id="ppul71659-tbl2-note-0001"><p>
+<italic toggle="yes">Note:</italic> Spearman correlation coefficient (<italic toggle="yes">r</italic>) and statistically significant <italic toggle="yes">p</italic>‐value (<italic toggle="yes">p</italic>) is given ns, not significant.</p></fn><fn id="ppul71659-tbl2-note-0002"><label>
+<sup>a</sup>
+</label><p>Not measurable.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="ppul71659-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Selected values of correlations of inflammatory markers measured in sputum with markers measured in serum.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th colspan="2" style="border-bottom:solid 1px #000000" align="center" valign="bottom" rowspan="1">IL‐6 sputum</th><th colspan="2" style="border-bottom:solid 1px #000000" align="center" valign="bottom" rowspan="1">IL‐8 sputum</th><th align="center" colspan="2" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">NE sputum</th><th align="center" valign="bottom" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">r</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">r</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">r</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1"/></tr></thead><tbody valign="top"><tr><td valign="middle" rowspan="2" align="left" colspan="1">FEV<sub>1</sub>%</td><td align="center" valign="top" rowspan="1" colspan="1">0.24</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.03</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.11</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">0.06</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.40</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.28</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">LCI</td><td align="center" valign="top" rowspan="1" colspan="1">−0.07</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.21</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.28</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">−0.09</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.10</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.17</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">CT total score</td><td align="center" valign="top" rowspan="1" colspan="1">−0.51</td><td align="center" valign="top" rowspan="1" colspan="1">0.024</td><td align="center" valign="top" rowspan="1" colspan="1">0.02</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.11</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">−0.33</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.40</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.80</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 0.001</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">CT total Bx score</td><td align="center" valign="top" rowspan="1" colspan="1">−0.34</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.03</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.05</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">−0.19</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.38</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.81</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 0.001</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">CT extent Bx</td><td align="center" valign="top" rowspan="1" colspan="1">−0.15</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.01</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.05</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">−0.18</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.41</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.81</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 0.001</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CT severity Bx</td><td align="center" valign="top" rowspan="1" colspan="1">−0.52</td><td align="center" valign="top" rowspan="1" colspan="1">0.017</td><td align="center" valign="top" rowspan="1" colspan="1">0.04</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.05</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">−0.20</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.35</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.79</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 0.001</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">CT wall thickness</td><td align="center" valign="top" rowspan="1" colspan="1">−0.61</td><td align="center" valign="top" rowspan="1" colspan="1">0.004</td><td align="center" valign="top" rowspan="1" colspan="1">0.09</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.15</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">−0.43</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.08</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.53</td><td align="center" valign="top" rowspan="1" colspan="1">0.13</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">CT small plugs</td><td align="center" valign="top" rowspan="1" colspan="1">−0.42</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.14</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.00</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">−0.15</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.20</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.77</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 0.001</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">CT large plugs</td><td align="center" valign="top" rowspan="1" colspan="1">−0.42</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.10</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.23</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">−0.34</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.30</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.54</td><td align="center" valign="top" rowspan="1" colspan="1">0.001</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">CT air trapping</td><td align="center" valign="top" rowspan="1" colspan="1">−0.33</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.30</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.29</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">−0.16</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.43</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.00</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr></tbody></table><table-wrap-foot><fn id="ppul71659-tbl3-note-0001"><p>
+<italic toggle="yes">Note:</italic> Spearman correlation coefficient (<italic toggle="yes">r</italic>) and statistically significant <italic toggle="yes">p</italic>‐value (<italic toggle="yes">p</italic>) is given; ns, not significant.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="ppul71659-sec-0170"><label>3.5</label><title>Long‐Term Relationships</title><p>We assessed the relationship between baseline inflammation and data collected 10 years later. In the two disease groups, gender distribution remained roughly balanced; median FEV<sub>1</sub> was 53% in CF and 71% in PCD (ns). At the time of data collection, none of the CF patients were receiving highly effective modulator therapy. Demographic data are shown in Table <xref rid="ppul71659-suppl-0001" ref-type="supplementary-material">E9</xref>.</p><p>Due to the small sample size, we used a paired <italic toggle="yes">T</italic>‐test to compare 2009 with 2019. In CF (<italic toggle="yes">n</italic> = 14), median FEV<sub>1</sub>% declined from 67.3 to 53 (range 28.0–98.0, ns), whereas in PCD (<italic toggle="yes">n</italic> = 13), sustained stable lung function was shown over the observation period (median FEV<sub>1</sub> 68% in 2009 and 71% in 2019 [range 35.0–104.1, ns]). Figure <xref rid="ppul71659-suppl-0001" ref-type="supplementary-material">E1</xref> shows the absolute change in FEV₁% compared to baseline FEV1% for both disease groups, with trends over the 10‐year period, although no statistically significant changes were observed in either group.</p><p>Correlation analysis between inflammatory markers at baseline and <italic toggle="yes">lung function</italic> parameters in 10 years later was performed. In CF, multiple inflammatory markers (serum IL‐6, CRP, IgG and sputum calprotectin) correlated significantly with later lung function (i.e., high inflammation, low lung function; this was strongest for IL‐6 serum with percentage forced vital capacity (FVC%): <italic toggle="yes">r</italic> = −0.78, <italic toggle="yes">p</italic> &lt; 0.01). Sputum IL‐6 in CF stood out again: higher baseline levels correlated significantly with better FEV<sub>1</sub>% 10 years later (<italic toggle="yes">r</italic> = 0.58, <italic toggle="yes">p</italic> &lt; 0.05). In contrast, high sputum IL‐6 in PCD correlated with worse FEV<sub>1</sub>% and FVC% (<italic toggle="yes">r</italic> = −0.6, <italic toggle="yes">p</italic> &lt; 0.05 and <italic toggle="yes">r</italic> = −0.81, <italic toggle="yes">p</italic> = 0.001); no other relationships were observed in PCD (Table <xref rid="ppul71659-tbl-0004" ref-type="table">4</xref>).</p><table-wrap position="float" id="ppul71659-tbl-0004" content-type="Table" orientation="portrait"><label>Table 4</label><caption><p>Correlation of inflammatory marker measured in 2009 with lung function in 2019.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom"><th align="left" valign="bottom" rowspan="1" colspan="1">Parameter</th><th colspan="2" style="border-bottom:solid 1px #000000" align="center" valign="bottom" rowspan="1">FEV<sub>1</sub>% 2019</th><th align="center" colspan="2" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">FVC% 2019</th><th align="center" valign="bottom" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">Spearman's <italic toggle="yes">r</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> value</th><th align="center" valign="bottom" rowspan="1" colspan="1">Spearman's <italic toggle="yes">r</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> value</th><th align="center" valign="bottom" rowspan="1" colspan="1"/></tr></thead><tbody valign="top"><tr><td valign="middle" rowspan="2" align="left" colspan="1">IL 6 serum 2009</td><td align="center" valign="top" rowspan="1" colspan="1">−0.58</td><td align="center" valign="top" rowspan="1" colspan="1">0.035</td><td align="center" valign="top" rowspan="1" colspan="1">−0.78</td><td align="center" valign="top" rowspan="1" colspan="1">0.002</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">
+<xref rid="ppul71659-tbl4-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">
+<xref rid="ppul71659-tbl4-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">IL 8 serum 2009</td><td align="center" valign="top" rowspan="1" colspan="1">−0.15</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.11</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">0.04</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.16</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">Calprotectin serum 2009</td><td align="center" valign="top" rowspan="1" colspan="1">0.19</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.28</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">0.38</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.23</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">CRP serum 2009</td><td align="center" valign="top" rowspan="1" colspan="1">−0.65</td><td align="center" valign="top" rowspan="1" colspan="1">0.012</td><td align="center" valign="top" rowspan="1" colspan="1">−0.60</td><td align="center" valign="top" rowspan="1" colspan="1">0.022</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">−0.24</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.00</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">IgG serum 2009</td><td align="center" valign="top" rowspan="1" colspan="1">−0.38</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.57</td><td align="center" valign="top" rowspan="1" colspan="1">0.032</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">0.31</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.06</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">IL‐6 sputum 2009</td><td align="center" valign="top" rowspan="1" colspan="1">0.58</td><td align="center" valign="top" rowspan="1" colspan="1">0.029</td><td align="center" valign="top" rowspan="1" colspan="1">0.48</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">−0.60</td><td align="center" valign="top" rowspan="1" colspan="1">0.028</td><td align="center" valign="top" rowspan="1" colspan="1">−0.81</td><td align="center" valign="top" rowspan="1" colspan="1">0.001</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">IL‐8 sputum 2009</td><td align="center" valign="top" rowspan="1" colspan="1">0.39</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.31</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">0.35</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.13</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">Calprotectin sputum 2009</td><td align="center" valign="top" rowspan="1" colspan="1">−0.55</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.60</td><td align="center" valign="top" rowspan="1" colspan="1">0.037</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">0.12</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.32</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">IL‐1β sputum 2009</td><td align="center" valign="top" rowspan="1" colspan="1">−0.20</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.19</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">0.17</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.04</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">NE sputum 2009</td><td align="center" valign="top" rowspan="1" colspan="1">−0.26</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">−0.27</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">CF</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">0.48</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">0.44</td><td align="center" valign="top" rowspan="1" colspan="1">ns</td><td align="center" valign="top" rowspan="1" colspan="1">PCD</td></tr></tbody></table><table-wrap-foot><fn id="ppul71659-tbl4-note-0001"><p>
+<italic toggle="yes">Note:</italic> Spearman correlation coefficient (<italic toggle="yes">r</italic>) and statistically significant <italic toggle="yes">p</italic>‐value (<italic toggle="yes">p</italic>) is given.</p></fn><fn id="ppul71659-tbl4-note-0002"><label>
+<sup>a</sup>
+</label><p>Not measurable.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec></sec><sec sec-type="discussion" id="ppul71659-sec-0180"><label>4</label><title>Discussion</title><p>In the first part of this study, we compared systemic and local inflammatory markers in patients with CF and PCD in a cross‐sectional format. The second part consisted of long‐term observation using real‐world data.</p><p>Comparing systemic inflammatory markers at baseline between CF and PCD showed distinct differences, with significantly higher values in CF patients. This is consistent with the assumption that CF is a multi‐system disease with inflammatory processes affecting multiple organ systems. Two well‐known pro‐inflammatory markers were found to be significantly higher in PCD when measured in sputum: IL‐6 and IL‐8. This is consistent with findings of previous studies [<xref rid="ppul71659-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71659-bib-0010" ref-type="bibr">10</xref>]. However, in those studies, markers were measured during pulmonary exacerbation and not during clinical stability [<xref rid="ppul71659-bib-0010" ref-type="bibr">10</xref>]. Another older study compared people with CF to patients with non‐CF bronchiectasis and showed higher sputum IL‐6 levels in non‐CF patients whereas sputum IL‐8 appeared to be higher in CF. Correlations with clinical outcomes were not observed [<xref rid="ppul71659-bib-0016" ref-type="bibr">16</xref>].</p><p>There are numerous studies investigating inflammation in CF and it has been recognized as a hallmark of the disease [<xref rid="ppul71659-bib-0008" ref-type="bibr">8</xref>]. Much less research has been carried out in PCD and little is known about the relationship between inflammatory markers and clinical outcomes. A recent study by Sagel et al. investigated the relationship between sputum biomarkers and lung function in pediatric PCD patients, showing that high sputum NE, IL‐1β, and IL‐8 correlated with worse lung function and chest CT scores at baseline [<xref rid="ppul71659-bib-0017" ref-type="bibr">17</xref>]. This is consistent with our results, as NE correlated strongly with almost all features scored in CT at baseline. Our data suggest that sputum IL‐6 may be a long‐term marker in PCD, as high IL‐6 correlated with impaired lung function 10 years later. Taking our results and those of Sagel et al. together, we conclude that local lung inflammation in PCD plays a crucial role regarding long‐term outcome and is not a feature limited to patients with CF.</p><p>While there is a consensus that inflammatory processes are the main driver of disease progression in CF, the search for suitable biomarkers has been difficult and results are often conflicting [<xref rid="ppul71659-bib-0018" ref-type="bibr">18</xref>]. In our cohort, systemic inflammatory markers were higher in CF patients and more significant correlations with clinical parameters were shown compared to those measured in sputum. At baseline, high IgG, CRP and serum IL‐6 correlated with worse CT scores. These same baseline markers correlated with worse lung function a decade later. The importance of IgG as a long‐term marker is consistent with previous studies [<xref rid="ppul71659-bib-0019" ref-type="bibr">19</xref>, <xref rid="ppul71659-bib-0020" ref-type="bibr">20</xref>]. Interestingly, NE did not show long‐term correlations with lung function perhaps related to patients in our cohort being older and NE as a long‐term marker was mainly described in pediatric patients [<xref rid="ppul71659-bib-0021" ref-type="bibr">21</xref>, <xref rid="ppul71659-bib-0022" ref-type="bibr">22</xref>, <xref rid="ppul71659-bib-0023" ref-type="bibr">23</xref>]. One possible explanation for the higher systemic inflammatory marker levels observed in CF is the presence of a more pronounced systemic inflammatory burden, potentially related to CFTR dysfunction, and extrapulmonary disease manifestations. In contrast, the higher concentrations of inflammatory markers in sputum from patients with PCD may reflect a predominantly compartmentalized airway inflammation.</p><p>Although significantly lower levels of sputum IL‐6 were present compared to PCD, it was the only sputum marker that showed correlations with clinical outcomes in patients with CF. Unexpectedly, high sputum IL‐6 load correlated with better CT scores at baseline and better lung function 10 years later. Sputum IL‐6 has also been described in other diseases such as asthma and obesity, in association with lower lung function and more frequent asthma exacerbation rates [<xref rid="ppul71659-bib-0024" ref-type="bibr">24</xref>]. However, its role in CF appears to be different. Low levels of IL‐6 in CF sputum have also been confirmed in other studies raising the possibility that degradation of IL‐6 differs from that of other cytokines [<xref rid="ppul71659-bib-0014" ref-type="bibr">14</xref>, <xref rid="ppul71659-bib-0025" ref-type="bibr">25</xref>]. Our data also indicate a different pathophysiological pattern between sputum and serum IL‐6, as only the latter showed high values and long‐term correlations with disease severity. IL‐6 has been primarily discussed as a pro‐inflammatory mediator in CF; however, via classic signaling through the membrane‐bound IL‐6 receptor, it can ultimately promote IL‐10 production, thereby limiting excessive pro‐inflammatory cytokine responses [<xref rid="ppul71659-bib-0026" ref-type="bibr">26</xref>]. We are not the first to report an association between high sputum IL‐6 and better lung function. Nixon et al. previously reported on sputum IL‐6 concentrations in patients with chronic pulmonary infection with <italic toggle="yes">P. aeruginosa</italic>, showing a positive correlation between IL‐6 and spirometry and high concentrations of this cytokine after antibiotic treatment [<xref rid="ppul71659-bib-0026" ref-type="bibr">26</xref>]. They hypothesized that these findings may reflect changes in the cytokine network that regulates IL‐6 secretion locally [<xref rid="ppul71659-bib-0027" ref-type="bibr">27</xref>]. The PROMISE‐Inflammation sub‐study analyzed sputum cytokine profiles in 223 patients with CF before and after initiation of elexacaftor/tezacaftor/ivacaftor (ETI) therapy and reported findings concordant with our results. Specifically, sputum IL‐6 concentrations were lower in patients infected with <italic toggle="yes">P. aeruginosa</italic> and in those with reduced FEV₁, and IL‐6 levels increased after 2 years of ETI treatment while other inflammatory markers declined [<xref rid="ppul71659-bib-0028" ref-type="bibr">28</xref>]. A recent study investigated the role of azithromycin on macrophages in patients with CF. A significant increase in IL‐6 and IL‐10 in M1 macrophages following azithromycin treatment was observed leading to a promotion of bacterial phagocytosis. The cytokines IL‐6 and IL‐10 were thus found to have anti‐inflammatory properties in the case of azithromycin therapy [<xref rid="ppul71659-bib-0029" ref-type="bibr">29</xref>]. In our cohort, 76% of patients received this therapy and median sputum IL‐6 levels were higher in this group compared to non‐azithromycin therapy (18.6 vs. 7.1 pg/mL). However, numbers were too small for further statistical analysis. In summary, elevated sputum IL‐6 in the context of CF may indicate improved epithelial and immunoregulatory function, favoring regulated inflammatory responses. In contrast, sputum IL‐6 in patients with PCD is more likely to reflect ongoing pro‐inflammatory signaling associated with active infection and tissue injury.</p><p>Limitations of this study include the small sample size, especially regarding long‐term follow up and the absence of correction for multiple comparisons in the correlation analysis. However, this was intentionally omitted to preserve the exploratory and hypothesis‐generating nature of the study. This study primarily addresses adult patients, and inflammatory processes in the pediatric population are not fully represented. Additionally, our results reflect the inflammatory status in CF prior modulator therapy, they do not account for potential changes induced by modulator therapy or how these changes may further influence differences in inflammatory processes in patients with CF and PCD. Ultimately, the real‐world nature of the study at the follow‐up time point precludes longitudinal analyzes of systemic inflammatory markers, and therefore correlations between systemic inflammation and lung function cannot be demonstrated.</p><p>The strengths of the study include the long follow‐up period of 10 years in both disease groups. Additionally, the disease groups were well matched—intentionally for sex and age, and unintentionally for ppFEV₁—and were all treated at the same centre.</p><p>In conclusion, our study emphasizes the fundamental role of inflammatory processes in both diseases but also highlights how they differ. We were able to identify markers that correlated with long‐term deterioration of lung function in PCD (NE, sputum IL‐6) and in CF (IgG, CRP, and serum IL‐6). However, the most striking finding was the correlation between high IL‐6 levels and better CT scores at baseline as well as improved lung function 10 years later. This raises the possibility that IL‐6 may be a protective cytokine in this condition, or associated with a parallel protective mechanism. In the future, further exploration of this pathway may lead to new therapeutic approaches.</p></sec><sec id="ppul71659-sec-0190"><title>Author Contributions</title><p>
+<bold>Teresa Fuchs:</bold> conceptualization, writing – original draft, resources, formal analysis. <bold>Jacqueline Donovan:</bold> conceptualization, funding acquisition, methodology, writing – review and editing. <bold>Andrew Ives:</bold> writing – review and editing. <bold>Samantha Irving:</bold> writing – review and editing. <bold>Gwyneth Davies:</bold> writing – review and editing. <bold>Claire Hogg:</bold> writing – review and editing. <bold>Eric Alton:</bold> writing – review and editing. <bold>Gemma Wilson:</bold> writing – review and editing. <bold>Andrew Bush:</bold> writing – review and editing. <bold>Jane C Davies:</bold> conceptualization, writing – review and editing, supervision.</p></sec><sec id="ppul71659-sec-0210"><title>Consent</title><p>All persons involved had provided their informed consent prior to inclusion in the study. The study was approved by the Kings College Hospital Research Ethics Committee.</p></sec><sec sec-type="COI-statement" id="ppul71659-sec-0220"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="ppul71659-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting File:</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-61-0-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="ppul71659-sec-0200"><title>Acknowledgments</title><p>The study received funding from the Cystic Fibrosis Trust. The work was also supported by the National Institute for Health &amp; Care Research through the Imperial Biomedical Research Centre, the Brompton Clinical Research Facility and Senior Investigator Awards (J.C.D. and E.A.).</p></ack><sec sec-type="data-availability" id="ppul71659-sec-0240"><title>Data Availability Statement</title><p>The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.</p></sec><ref-list content-type="cited-references" id="ppul71659-bibl-0001"><title>References</title><ref id="ppul71659-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul71659-cit-0001">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shteinberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. J.</given-names>
+<surname>Haq</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Polineni</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Davies</surname>
+</string-name>, “<article-title>Cystic Fibrosis</article-title>,” <source>Lancet</source>
+<volume>397</volume>, no. <issue>10290</issue> (<year>2021</year>): <fpage>2195</fpage>–<lpage>2211</lpage>.<pub-id pub-id-type="pmid">34090606</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(20)32542-3</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul71659-cit-0002">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Pereira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Barbosa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Cardoso</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Sá</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Sousa</surname>
+</string-name>, “<article-title>Cystic Fibrosis and Primary Ciliary Dyskinesia: Similarities and Differences</article-title>,” <source>Respiratory Medicine</source>
+<volume>209</volume> (<year>2023</year>): <elocation-id>107169</elocation-id>.<pub-id pub-id-type="pmid">36828173</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rmed.2023.107169</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul71659-cit-0003">
+<string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Knowles</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Daniels</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Zariwala</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, “<article-title>Primary Ciliary Dyskinesia. Recent Advances in Diagnostics, Genetics, and Characterization of Clinical Disease</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>188</volume>, no. <issue>8</issue> (<year>2013</year>): <fpage>913</fpage>–<lpage>922</lpage>.<pub-id pub-id-type="pmid">23796196</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201301-0059CI</pub-id><pub-id pub-id-type="pmcid">PMC3826280</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul71659-cit-0004">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Cohen‐Cymberknoh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Simanovsky</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Hiller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. G.</given-names>
+<surname>Hillel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Shoseyov</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Kerem</surname>
+</string-name>, “<article-title>Differences in Disease Expression Between Primary Ciliary Dyskinesia and Cystic Fibrosis with and Without Pancreatic Insufficiency</article-title>,” <source>Chest</source>
+<volume>145</volume>, no. <issue>4</issue> (<year>2014</year>): <fpage>738</fpage>–<lpage>744</lpage>.<pub-id pub-id-type="pmid">24091606</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1378/chest.13-1162</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul71659-cit-0005">
+<string-name name-style="western">
+<given-names>P. G.</given-names>
+<surname>Noone</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sannuti</surname>
+</string-name>, et al., “<article-title>Primary Ciliary Dyskinesia</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>169</volume>, no. <issue>4</issue> (<year>2004</year>): <fpage>459</fpage>–<lpage>467</lpage>.<pub-id pub-id-type="pmid">14656747</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.200303-365OC</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul71659-cit-0006">
+<string-name name-style="western">
+<given-names>V. D.</given-names>
+<surname>Giacalone</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. S.</given-names>
+<surname>Dobosh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Gaggar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Tirouvanziam</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Margaroli</surname>
+</string-name>, “<article-title>Immunomodulation in Cystic Fibrosis: Why and How?</article-title>,” <source>International Journal of Molecular Sciences</source>
+<volume>21</volume>, no. <issue>9</issue> (<year>2020</year>): <fpage>3331</fpage>.<pub-id pub-id-type="pmid">32397175</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ijms21093331</pub-id><pub-id pub-id-type="pmcid">PMC7247557</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul71659-cit-0007">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Cockx</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gouwy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>van Damme</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Struyf</surname>
+</string-name>, “<article-title>Chemoattractants and Cytokines in Primary Ciliary Dyskinesia and Cystic Fibrosis: Key Players in Chronic Respiratory Diseases</article-title>,” <source>Cellular &amp; Molecular Immunology</source>
+<volume>15</volume>, no. <issue>4</issue> (<year>2018</year>): <fpage>312</fpage>–<lpage>323</lpage>.<pub-id pub-id-type="pmid">29176750</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/cmi.2017.118</pub-id><pub-id pub-id-type="pmcid">PMC6052842</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul71659-cit-0008">
+<string-name name-style="western">
+<given-names>E. A.</given-names>
+<surname>Roesch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. P.</given-names>
+<surname>Nichols</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Chmiel</surname>
+</string-name>, “<article-title>Inflammation in Cystic Fibrosis: An Update</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>53</volume>, no. <issue>S3</issue> (<year>2018</year>): <fpage>S30</fpage>–<lpage>S50</lpage>.<pub-id pub-id-type="pmid">29999593</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.24129</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul71659-cit-0009">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Payne</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Pike</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Jenkins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. O.</given-names>
+<surname>Henke</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. K.</given-names>
+<surname>Rubin</surname>
+</string-name>, “<article-title>Mucus Properties In Children with Primary Ciliary Dyskinesia</article-title>,” <source>Chest</source>
+<volume>129</volume>, no. <issue>1</issue> (<year>2006</year>): <fpage>118</fpage>–<lpage>123</lpage>.<pub-id pub-id-type="pmid">16424421</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1378/chest.129.1.118</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul71659-cit-0010">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ratjen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Waters</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Klingel</surname>
+</string-name>, et al., “<article-title>Changes in Airway Inflammation During Pulmonary Exacerbations in Patients with Cystic Fibrosis and Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>47</volume>, no. <issue>3</issue> (<year>2016</year>): <fpage>829</fpage>–<lpage>836</lpage>.<pub-id pub-id-type="pmid">26585432</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01390-2015</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul71659-cit-0011">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Castellani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. J.</given-names>
+<surname>Simmonds</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Barben</surname>
+</string-name>, et al., “<article-title>Standards for the Care of People With Cystic Fibrosis (CF): A Timely and Accurate Diagnosis</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>22</volume>, no. <issue>6</issue> (<year>2023</year>): <fpage>963</fpage>–<lpage>968</lpage>.<pub-id pub-id-type="pmid">37775442</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcf.2023.09.008</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul71659-cit-0012">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Barbato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Collins</surname>
+</string-name>, et al., “<article-title>European Respiratory Society Guidelines for the Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>49</volume>, no. <issue>1</issue> (<year>2017</year>): <elocation-id>1601090</elocation-id>.<pub-id pub-id-type="pmid">27836958</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01090-2016</pub-id><pub-id pub-id-type="pmcid">PMC6054534</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul71659-cit-0013">
+<string-name name-style="western">
+<given-names>H. R.</given-names>
+<surname>Roberts</surname>
+</string-name>, “<article-title>Airflow Obstruction in Bronchiectasis: Correlation Between Computed Tomography Features and Pulmonary Function Tests</article-title>,” <source>Thorax</source>
+<volume>55</volume>, no. <issue>3</issue> (<year>2000</year>): <fpage>198</fpage>–<lpage>204</lpage>.<pub-id pub-id-type="pmid">10679538</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thorax.55.3.198</pub-id><pub-id pub-id-type="pmcid">PMC1745694</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul71659-cit-0014">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Majka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Mazurek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Strus</surname>
+</string-name>, et al., “<article-title>Chronic Bacterial Pulmonary Infections in Advanced Cystic Fibrosis Differently Affect the Level of Sputum Neutrophil Elastase, IL‐8 and IL‐6</article-title>,” <source>Clinical and Experimental Immunology</source>
+<volume>205</volume>, no. <issue>3</issue> (<year>2021</year>): <fpage>391</fpage>–<lpage>405</lpage>.<pub-id pub-id-type="pmid">34031873</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/cei.13624</pub-id><pub-id pub-id-type="pmcid">PMC8374217</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul71659-cit-0015">
+<string-name name-style="western">
+<given-names>T. W. R.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Brownlee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>Conway</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Denton</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Littlewood</surname>
+</string-name>, “<article-title>Evaluation of a New Definition for Chronic Pseudomonas aeruginosa Infection in Cystic Fibrosis Patients</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>2</volume>, no. <issue>1</issue> (<year>2003</year>): <fpage>29</fpage>–<lpage>34</lpage>.<pub-id pub-id-type="pmid">15463843</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S1569-1993(02)00141-8</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul71659-cit-0016">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Osika</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cavaillon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Chadelat</surname>
+</string-name>, et al., “<article-title>Distinct Sputum Cytokine Profiles in Cystic Fibrosis and Other Chronic Inflammatory Airway Disease</article-title>,” <source>European Respiratory Journal</source>
+<volume>14</volume>, no. <issue>2</issue> (<year>1999</year>): <fpage>339</fpage>–<lpage>346</lpage>.<pub-id pub-id-type="pmid">10515411</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1034/j.1399-3003.1999.14b17.x</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul71659-cit-0017">
+<string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Sagel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Kupfer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>Wagner</surname>
+</string-name>, et al., “<article-title>Airway Inflammation in Children with Primary Ciliary Dyskinesia</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>20</volume>, no. <issue>1</issue> (<year>2023</year>): <fpage>67</fpage>–<lpage>74</lpage>.<pub-id pub-id-type="pmid">35984413</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.202204-314OC</pub-id><pub-id pub-id-type="pmcid">PMC9819265</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul71659-cit-0018">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lepissier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Addy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hayes</surname>
+</string-name>, et al., “<article-title>Inflammation Biomarkers in Sputum for Clinical Trials in Cystic Fibrosis: Current Understanding and Gaps in Knowledge</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>21</volume>, no. <issue>4</issue> (<year>2022</year>): <fpage>691</fpage>–<lpage>706</lpage>.<pub-id pub-id-type="pmid">34772643</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcf.2021.10.009</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul71659-cit-0019">
+<string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Garside</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. P.</given-names>
+<surname>Kerrin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Brownlee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. C.</given-names>
+<surname>Gooi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Taylor</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>Conway</surname>
+</string-name>, “<article-title>Immunoglobulin and IgG Subclass Levels in a Regional Pediatric Cystic Fibrosis Clinic</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>39</volume>, no. <issue>2</issue> (<year>2005</year>): <fpage>135</fpage>–<lpage>140</lpage>.<pub-id pub-id-type="pmid">15633199</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.20050</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul71659-cit-0020">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Proesmans</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Els</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Vermeulen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>De Boeck</surname>
+</string-name>, “<article-title>Change in IgG and Evolution of Lung Function in Children with Cystic Fibrosis</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>10</volume>, no. <issue>2</issue> (<year>2011</year>): <fpage>128</fpage>–<lpage>131</lpage>.<pub-id pub-id-type="pmid">21220215</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcf.2010.12.004</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul71659-cit-0021">
+<string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Sagel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>Wagner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Anthony</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Emmett</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. T.</given-names>
+<surname>Zemanick</surname>
+</string-name>, “<article-title>Sputum Biomarkers of Inflammation and Lung Function Decline in Children with Cystic Fibrosis</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>186</volume>, no. <issue>9</issue> (<year>2012</year>): <fpage>857</fpage>–<lpage>865</lpage>.<pub-id pub-id-type="pmid">22904182</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201203-0507OC</pub-id><pub-id pub-id-type="pmcid">PMC3530222</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul71659-cit-0022">
+<string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Sly</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Gangell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, et al., “<article-title>Risk Factors for Bronchiectasis in Children with Cystic Fibrosis</article-title>,” <source>New England Journal of Medicine</source>
+<volume>368</volume>, no. <issue>21</issue> (<year>2013</year>): <fpage>1963</fpage>–<lpage>1970</lpage>.<pub-id pub-id-type="pmid">23692169</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMoa1301725</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul71659-cit-0023">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Horati</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Margaroli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Chandler</surname>
+</string-name>, et al., “<article-title>Key Inflammatory Markers in Bronchoalveolar Lavage Predict Bronchiectasis Progression in Young Children with CF</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>23</volume>, no. <issue>3</issue> (<year>2024</year>): <fpage>450</fpage>–<lpage>456</lpage>.<pub-id pub-id-type="pmid">38246828</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcf.2024.01.002</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul71659-cit-0024">
+<string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Peters</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. W.</given-names>
+<surname>McGrath</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. A.</given-names>
+<surname>Hawkins</surname>
+</string-name>, et al., “<article-title>Plasma Interleukin‐6 Concentrations, Metabolic Dysfunction, and Asthma Severity: A Cross‐Sectional Analysis of Two Cohorts</article-title>,” <source>Lancet Respiratory Medicine</source>
+<volume>4</volume>, no. <issue>7</issue> (<year>2016</year>): <fpage>574</fpage>–<lpage>584</lpage>.<pub-id pub-id-type="pmid">27283230</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2213-2600(16)30048-0</pub-id><pub-id pub-id-type="pmcid">PMC5007068</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul71659-cit-0025">
+<string-name name-style="western">
+<given-names>E. P.</given-names>
+<surname>McGreal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. L.</given-names>
+<surname>Davies</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Powell</surname>
+</string-name>, et al., “<article-title>Inactivation of IL‐6 and Soluble IL‐6 Receptor by Neutrophil Derived Serine Proteases in Cystic Fibrosis</article-title>,” <source>Biochimica et Biophysica Acta (BBA)—Molecular Basis of Disease</source>
+<volume>1802</volume>, no. <issue>7–8</issue> (<year>2010</year>): <fpage>649</fpage>–<lpage>658</lpage>.<pub-id pub-id-type="pmid">20438838</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bbadis.2010.04.005</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="ppul71659-cit-0026">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Scheller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Chalaris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Schmidt‐Arras</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rose‐John</surname>
+</string-name>, “<article-title>The Pro‐ and Anti‐Inflammatory Properties of the Cytokine Interleukin‐6</article-title>,” <source>Biochimica et Biophysica Acta (BBA)—Molecular Cell Research</source>
+<volume>1813</volume>, no. <issue>5</issue> (<year>2011</year>): <fpage>878</fpage>–<lpage>888</lpage>.<pub-id pub-id-type="pmid">21296109</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bbamcr.2011.01.034</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="ppul71659-cit-0027">
+<string-name name-style="western">
+<given-names>L. S.</given-names>
+<surname>Nixon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Yung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. C.</given-names>
+<surname>Bell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Stuart Elborn</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Shale</surname>
+</string-name>, “<article-title>Circulating Immunoreactive Interleukin‐6 in Cystic Fibrosis</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>157</volume>, no. <issue>6 Pt 1</issue> (<year>1998</year>): <fpage>1764</fpage>–<lpage>1769</lpage>.<pub-id pub-id-type="pmid">9620903</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/ajrccm.157.6.9704086</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="ppul71659-cit-0028">
+<string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Sagel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. S.</given-names>
+<surname>Poore</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>Wagner</surname>
+</string-name>, et al., “<article-title>Long‐Term Reductions in Inflammation in People with Cystic Fibrosis Treated with Elexacaftor/Tezacaftor/Ivacaftor</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>23</volume>, no. <issue>2</issue> (<year>2026</year>): <fpage>241</fpage>–<lpage>251</lpage>.<pub-id pub-id-type="pmid">40961158</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.202507-817OC</pub-id><pub-id pub-id-type="pmcid">PMC12505497</pub-id></mixed-citation></ref><ref id="ppul71659-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="ppul71659-cit-0029">
+<string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Tarique</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Tuladhar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Kelk</surname>
+</string-name>, et al., “<article-title>Azithromycin Augments Bacterial Uptake and Anti‐Inflammatory Macrophage Polarization in Cystic Fibrosis</article-title>,” <source>Cells</source>
+<volume>13</volume>, no. <issue>2</issue> (<year>2024</year>): <fpage>166</fpage>.<pub-id pub-id-type="pmid">38247856</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/cells13020166</pub-id><pub-id pub-id-type="pmcid">PMC10813867</pub-id></mixed-citation></ref></ref-list></back></article>

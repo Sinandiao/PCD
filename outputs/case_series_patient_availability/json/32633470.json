@@ -1,0 +1,140 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | A novel DNAH11 variant segregating in a sibship with heterotaxy and implications for genetic counseling |\n| PMID                       | 32633470 |\n| DOI                        | 10.1002/mgg3.1358 |\n| Publication year           | 2020 |\n| Country                    | Canada (Trillium Health Partners) |\n| Study design               | Case Report / Family Study |\n| Total study population     | 1 family (2 parents, 2 affected pregnancies/fetuses) |\n| PCD population             | 2 (Patient 1: live birth; Patient 2: terminated pregnancy) |\n| Non-PCD/control population | 2 (Parents) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed individual clinical phenotypes, diagnostic findings (ultrasound, echocardiogram), and genetic results for two specific patients (siblings). These data are explicitly linked to the individuals in both the text and Table 1. |\n| Main limitation               | One patient died shortly after birth, limiting long-term postnatal respiratory phenotype data. The second patient was a fetus/terminated pregnancy, so postnatal clinical features are not available. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Text, Table 1 |\n| Age                 | Yes          | Individual | 2                                       | Text, Table 1 |\n| Sex                 | Yes          | Individual | 2                                       | Text |\n| Birth history       | Partial      | Individual | 1                                       | Text (Patient 1 born at term; Patient 2 terminated) |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Text, Figure captions, Table 1 |\n| Neonatal history    | Partial      | Individual | 1                                       | Text (Patient 1 only) |\n| Situs abnormalities | Yes          | Individual | 2                                       | Text, Table 1 |\n| nNO                 | No           | Not reported | 0                                     | N/A |\n| TEM                 | No           | Not reported | 0                                     | N/A |\n| HSVM                | No           | Not reported | 0                                     | N/A |\n| IF                  | No           | Not reported | 0                                     | N/A |\n| Genetic variants    | Yes          | Individual | 2                                       | Text, Table 1 |\n| Final diagnosis     | Yes          | Individual | 2                                       | Text, Table 1 |\n| Symptom onset       | Yes          | Individual | 2                                       | Prenatal detection |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 2 affected siblings.\n2. Number of individually identifiable patients: 2.\n3. Number of patients with individual clinical phenotype information: 2.\n4. Number of patients with individual diagnostic information: 2.\n5. Number of patients with both individual clinical and diagnostic information: 2.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 2 (prenatal ultrasound/echo findings).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"The first affected pregnancy...\" / \"A male neonate was born...\" | Clinical Report | Patient 1 is clearly identified as the first child. |\n| Patient Identification | \"A year later, the couple presented with another pregnancy...\" | Clinical Report | Patient 2 is clearly identified as the second sibling. |\n| Genetic Linkage | \"Exome sequencing identified three variants in DNAH11... The baby received compassionate care and died on the third day of life.\" | Clinical Report | Genetic results are directly linked to Patient 1. |\n| Genetic Linkage | \"Genetic testing revealed the fetus carried the same three variants in DNAH11...\" | Clinical Report | Genetic results are directly linked to Patient 2. |\n| Phenotype Linkage | \"Table 1... Patient 1... Cardiac features... Extra-cardiac features...\" | Table 1 | Explicit table row links genotype, age, cardiac, and extra-cardiac features to Patient 1. |\n| Phenotype Linkage | \"Table 1... Patient 2... Cardiac features... Extra-cardiac features...\" | Table 1 | Explicit table row links genotype, age, cardiac, and extra-cardiac features to Patient 2. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** No explicit supplementary files mentioned in the provided markdown, though figures are referenced.\n- **Content included in Markdown:** Figures 1 and 2 descriptions are included in the text/captions. Table 1 is fully included.\n- **Additional patient-level information may be available:** Unlikely, as the case report is comprehensive regarding the two siblings.\n- **Current classification revision needed:** No.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides high-quality, linked patient-level data for two siblings with confirmed DNAH11 variants and heterotaxy. Although they are prenatal/neonatal cases, the clinical phenotypes (cardiac defects, situs abnormalities) and genetic diagnoses are explicitly attributed to each individual.",
+  "assessment": {
+    "publication_id": null,
+    "title": "A novel DNAH11 variant segregating in a sibship with heterotaxy and implications for genetic counseling",
+    "doi": "10.1002/mgg3.1358",
+    "pmid": "32633470",
+    "publication_year": 2020,
+    "country": "Canada",
+    "study_design": "Case Report",
+    "study_population": {
+      "total_population": 4,
+      "pcd_population": 2,
+      "non_pcd_population": 2,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Individual patients (two siblings) are clearly distinguished with specific clinical phenotypes, diagnostic findings, and genetic results that can be reliably linked to each other via text and Table 1.",
+      "main_limitation": "One patient died neonatally and one was a terminated pregnancy, limiting postnatal respiratory symptom data typical for older PCD cohorts.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Prenatal ultrasound and fetal echocardiogram findings are described for both pregnancies before birth/termination.",
+      "limitations": "Diagnosis was made prenatally based on structural anomalies and genetic testing; functional ciliary tests were not performed."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": true,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient 1 identification and genetics",
+        "original_text": "The first affected pregnancy presented with right atrial isomerism... Exome sequencing identified three variants in DNAH11... The baby received compassionate care and died on the third day of life.",
+        "section_or_table": "Clinical Report",
+        "interpretation": "Links specific genetic variants and clinical outcome to the first sibling."
+      },
+      {
+        "judgment": "Patient 2 identification and genetics",
+        "original_text": "A year later, the couple presented with another pregnancy... Genetic testing revealed the fetus carried the same three variants in DNAH11... the couple ended the pregnancy at 22 weeks of gestation",
+        "section_or_table": "Clinical Report",
+        "interpretation": "Links specific genetic variants and clinical outcome to the second sibling."
+      },
+      {
+        "judgment": "Table 1 Structure",
+        "original_text": "| Patient identifier from reference | Genotype | Age at test/diagnosis | Cardiac features | Extra‐cardiac features | Reference | ... | Patient 1 | ... | Current study | ... | Patient 2 | ... | Current study |",
+        "section_or_table": "Table 1",
+        "interpretation": "Explicitly separates data for Patient 1 and Patient 2, confirming individual-level extractability."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains two distinct patients with fully linked clinical, diagnostic, and genetic data suitable for patient-level database entry."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "32633470",
+    "model": "qwen3.8-flash",
+    "content_sha256": "de69346dfe9fa781bcd484dcec9dbf203df0dc6fcae691326f89f4884719f2e5",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:53:00.992268+00:00"
+  }
+}

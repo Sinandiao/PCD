@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Recessive DNAH9 Loss-of-Function Mutations Cause Laterality Defects and Subtle Respiratory Ciliary-Beating Defects |\n| PMID                       | 30471718 |\n| DOI                        | 10.1016/j.ajhg.2018.10.020 |\n| Publication year           | 2018 |\n| Country                    | Germany, Turkey, Serbia, USA (Multi-national cohort) |\n| Study design               | Genetic study / Case series of families with laterality defects |\n| Total study population     | 548 individuals screened |\n| PCD population             | 138 classified as PCD with ODA defects; 255 suspected PCD normal structure; 99 suspected PCD unknown structure; 12 mild respiratory/HSVM defects; 44 laterality defects/mild symptoms |\n| Non-PCD/control population | Not explicitly separated in summary, but healthy controls used for expression/IF |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides a detailed table (Table 1) listing individual patient identifiers (e.g., OP-2905 II1), specific clinical phenotypes (respiratory status, laterality defects), diagnostic results (nNO, HVSM, TEM, IF), and genetic variants for 5 distinct patients. The linkage between these data points is explicit and reliable. |\n| Main limitation               | Limited number of patients (n=5) with full data. Some diagnostic tests (TEM, nNO) are missing for some patients. Age at diagnosis/onset is not explicitly reported in the main text/table, though inferred from context (pediatric/neonatal). |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 5                                       | Table 1           |\n| Age                 | No           | Not reported | 0                                     | Text/Table 1      |\n| Sex                 | Unclear      | Mixed      | 0                                       | Text (implied male via 'individuals'/'he' in some contexts? No, text uses 'individuals'. Table does not list sex.) |\n| Birth history       | Partial      | Individual | 1 (Consanguinity)                       | Table 1           |\n| Clinical phenotypes | Yes          | Individual | 5                                       | Table 1           |\n| Neonatal history    | Partial      | Individual | 1 (Death at 8 days)                     | Table 1           |\n| Situs abnormalities | Yes          | Individual | 5                                       | Table 1           |\n| nNO                 | Partial      | Individual | 2                                       | Table 1           |\n| TEM                 | Partial      | Individual | 1                                       | Table 1           |\n| HSVM                | Partial      | Individual | 2                                       | Table 1           |\n| IF                  | Partial      | Individual | 3                                       | Table 1           |\n| Genetic variants    | Yes          | Individual | 5                                       | Table 1           |\n| Final diagnosis     | Yes          | Individual | 5                                       | Table 1           |\n| Symptom onset       | No           | Not reported | 0                                     | Text              |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 548 screened.\n2. Number of individually identifiable patients: 5 (detailed in Table 1).\n3. Number of patients with individual clinical phenotype information: 5.\n4. Number of patients with individual diagnostic information: 5 (all have genetic + laterality; subset have functional tests).\n5. Number of patients with both individual clinical and diagnostic information: 5.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 5 (Clinical presentation linked to genetic diagnosis).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"OP-2905 II1\", \"OP-1226 II1\", \"MS-SI46 II1\", \"AM II1\", \"MD II1\" | Table 1 | Explicit unique identifiers for 5 patients. |\n| Clinical Phenotype | \"Respiratory phenotype: mild\", \"none\", \"N/A\" | Table 1 | Individual respiratory status recorded. |\n| Laterality Defect | \"situs inversus totalis\", \"situs ambiguous...\", \"heterotaxy...\" | Table 1 | Specific laterality defect assigned to each patient. |\n| Diagnostic Data (nNO) | \"76 nL/min (230 ppb)\", \"106 nL/min...\" | Table 1 | Quantitative nNO values linked to specific patients. |\n| Diagnostic Data (Genetics) | \"c.1970+4A>G + c.3354−1G>T\", etc. | Table 1 | Specific genotypes linked to specific patients. |\n| Linkage | Table 1 columns correspond to rows of data for each identifier. | Table 1 | Clear row/column structure ensures data belongs to the correct patient. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Figures S1–S20, Tables S1–S6, Videos S1–S7).\n- **Content included in Markdown:** No, only references to them.\n- **Potential additional patient data:** Likely contains more detailed pedigree charts (Figure S2), sequencing methods, and potentially more patient details or control data.\n- **Requires further review:** No, the main text and Table 1 provide sufficient A1-level data for the 5 key cases. Supplementary material might add depth but is not strictly necessary for basic extraction of these 5 cases.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article presents a clear, structured table linking individual patient identifiers to comprehensive clinical, diagnostic, and genetic data. Although the sample size is small (n=5), the quality of the linkage is high, making it ideal for constructing a precise patient-level dataset for PCD/laterality defects.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Recessive DNAH9 Loss-of-Function Mutations Cause Laterality Defects and Subtle Respiratory Ciliary-Beating Defects",
+    "doi": "10.1016/j.ajhg.2018.10.020",
+    "pmid": "30471718",
+    "publication_year": 2018,
+    "country": "Germany, Turkey, Serbia, USA",
+    "study_design": "Genetic study / Case series",
+    "study_population": {
+      "total_population": 548,
+      "pcd_population": null,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Explicit patient-level data available in Table 1 for 5 individuals, including identifiers, clinical phenotypes, diagnostic test results (nNO, HVSM, TEM, IF), and genetic variants. Strong linkage between all data types.",
+      "main_limitation": "Small number of fully characterized patients (n=5). Missing demographic data (age, sex) in the main table.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 5,
+      "patients_with_individual_phenotypes": 5,
+      "patients_with_individual_diagnostic_data": 5,
+      "patients_with_linked_clinical_and_diagnostic_data": 5,
+      "patients_with_pre_diagnostic_information": 5
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "TEM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "HSVM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "IF": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "temporal_information": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 lists 'Respiratory phenotype' and 'Laterality defect' which are clinical presentations leading to diagnosis. Text mentions 'mild respiratory symptoms' and 'laterality defects' as presenting features.",
+      "limitations": "Specific age at symptom onset is not reported."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "OP-2905 II1, OP-1226 II1, MS-SI46 II1, AM II1, MD II1",
+        "section_or_table": "Table 1",
+        "interpretation": "Five distinct patients are identified by unique codes."
+      },
+      {
+        "judgment": "Clinical phenotype linkage",
+        "original_text": "Respiratory phenotype: mild, none, mild, N/A, mild",
+        "section_or_table": "Table 1",
+        "interpretation": "Individual respiratory phenotypes are assigned to each patient ID."
+      },
+      {
+        "judgment": "Diagnostic data linkage",
+        "original_text": "nNO: 76 nL/min... HVSM: reduced distal bending... TEM: partial absence of ODAs...",
+        "section_or_table": "Table 1",
+        "interpretation": "Functional diagnostic results are linked to specific patients where available."
+      },
+      {
+        "judgment": "Genetic data linkage",
+        "original_text": "DNAH9 alleles: c.1970+4A>G + c.3354−1G>T...",
+        "section_or_table": "Table 1",
+        "interpretation": "Specific biallelic variants are listed for each patient."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality, explicitly linked patient-level data for 5 individuals covering genetics, diagnostics, and clinical presentation."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "30471718",
+    "model": "qwen3.8-flash",
+    "content_sha256": "520cc81271cb4389bb30cc4c71315262bceee51e7d04b915b2184d0441da4632",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:37.633583+00:00"
+  }
+}

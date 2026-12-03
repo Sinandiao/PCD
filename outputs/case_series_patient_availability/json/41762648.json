@@ -1,0 +1,200 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Genetic strategies for negative or variant of uncertain significance findings in exome sequencing in hereditary bronchiectasis: a case series |\n| PMID                       | 41762648 |\n| DOI                        | 10.1177/17534666261422041 |\n| Publication year           | 2026 |\n| Country                    | China (Peking Union Medical College Hospital) |\n| Study design               | Case series |\n| Total study population     | 5 patients (plus family members mentioned in cases) |\n| PCD population             | 4 patients (Cases 1, 2, 4, 5) |\n| Non-PCD/control population | 1 patient (Case 3, diagnosed with CF) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article presents five distinct individual cases with detailed clinical phenotypes, diagnostic test results (nNO, CT, sweat chloride), and genetic findings explicitly linked to each specific patient. Patient identifiers (Case 1-5) are clear, and data is extractable at the individual level. |\n| Main limitation               | Images (Figure 1-5) are referenced but not included in the markdown text; however, the textual description of these figures provides sufficient clinical detail for extraction. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 5                                       | Case headings, Table 1 |\n| Age                 | Yes          | Individual | 5                                       | Case descriptions |\n| Sex                 | Yes          | Individual | 5                                       | Case descriptions |\n| Birth history       | Partial      | Individual | 1 (Case 3)                              | Case 3 description |\n| Clinical phenotypes | Yes          | Individual | 5                                       | Case descriptions, Table 1 |\n| Neonatal history    | Partial      | Individual | 2 (Case 3, Case 4 denial)               | Case 3, Case 4 descriptions |\n| Situs abnormalities | Yes          | Individual | 2 (Case 1, Case 2)                      | Case descriptions |\n| nNO                 | Yes          | Individual | 3 (Case 1, Case 4, Case 5)              | Case descriptions |\n| TEM                 | No           | Not reported | 0                                     | Not mentioned in text |\n| HSVM                | No           | Not reported | 0                                     | Not mentioned in text |\n| IF                  | No           | Not reported | 0                                     | Mentioned as potential future step, not performed |\n| Genetic variants    | Yes          | Individual | 5                                       | Case descriptions, Table 1 |\n| Final diagnosis     | Yes          | Individual | 5                                       | Case conclusions, Table 1 |\n| Symptom onset       | Yes          | Individual | 5                                       | Case descriptions |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 5.\n2. Number of individually identifiable patients: 5.\n3. Number of patients with individual clinical phenotype information: 5.\n4. Number of patients with individual diagnostic information: 5.\n5. Number of patients with both individual clinical and diagnostic information: 5.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 5.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"A 37-year-old male presented with...\" / \"A 19-year-old male presented with...\" | Case 1, Case 2 | Explicit age and sex provided for each case. |\n| Clinical Phenotype Linkage | \"His clinical presentation was consistent with Kartagener syndrome.\" | Case 1 | Specific symptoms (situs inversus, sinusitis) linked to Case 1. |\n| Diagnostic Test Linkage | \"Nasal nitric oxide (nNO) measurement showed normal values (314.8 nL/min).\" | Case 1 | Specific nNO value attributed to Case 1. |\n| Genetic Linkage | \"ES identified compound heterozygous variants in ODAD4...\" | Case 1 | Specific gene and variants attributed to Case 1. |\n| Diagnosis Linkage | \"the patient received a definitive diagnosis of PCD.\" | Case 1 | Final diagnosis explicitly stated for Case 1. |\n| Phenotype/Diagnosis Linkage | \"Chest CT revealed diffuse bronchiectasis... accompanied by dextrocardia and situs inversus... Semen analysis showed severe oligoasthenozoospermia...\" | Case 2 | Multiple specific clinical findings linked to Case 2. |\n| Genetic/Diagnosis Linkage | \"GS... revealed a paternally inherited intragenic duplication spanning exons 42–44... the patient received a definitive diagnosis of PCD.\" | Case 2 | Specific CNV finding linked to Case 2's PCD diagnosis. |\n| Phenotype/Diagnosis Linkage | \"He was born prematurely at gestation period of 28 weeks... Sweat chloride testing showed elevated bilateral results...\" | Case 3 | Birth history and sweat chloride linked to Case 3. |\n| Genetic/Diagnosis Linkage | \"identified a homozygous CFTR... variant... confirmed the CF diagnosis.\" | Case 3 | Specific CFTR variant linked to Case 3's CF diagnosis. |\n| Phenotype/Diagnosis Linkage | \"recurrent productive cough since 4 years of age... nNO measurement showed markedly reduced levels (10.5 nL/min)... complete absence of progressively motile sperm...\" | Case 4 | Onset age, nNO, and semen analysis linked to Case 4. |\n| Genetic/Diagnosis Linkage | \"GS revealed compound heterozygous variants in HYDIN... confirmed the diagnosis of PCD.\" | Case 4 | Specific HYDIN variants linked to Case 4's PCD diagnosis. |\n| Phenotype/Diagnosis Linkage | \"recurrent wet cough since childhood... chronic sinusitis and nasal polyps... nNO levels were markedly reduced (9.2 nL/min)...\" | Case 5 | Symptoms and nNO linked to Case 5. |\n| Genetic/Diagnosis Linkage | \"Trio-based ES detected compound heterozygous variants in RSPH4A... establishing a definitive genetic diagnosis of PCD.\" | Case 5 | Specific RSPH4A variants linked to Case 5's PCD diagnosis. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes, \"Supplemental material: sj-pdf-1-tar-10.1177_17534666261422041\".\n- **Content Included:** No, only the filename is listed.\n- **Potential Additional Data:** Likely contains CARE guidelines checklist and possibly more detailed pedigree charts or raw genetic data tables.\n- **Revision Needed:** No, the main text provides sufficient patient-level data for A1 classification.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides rich, structured, and explicitly linked individual patient data for 5 cases, including demographics, detailed respiratory and extra-respiratory phenotypes, specific diagnostic test values (nNO, sweat chloride), imaging findings, and precise genetic variants with ACMG classifications. This makes it highly valuable for constructing a patient-level PCD/CF screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Genetic strategies for negative or variant of uncertain significance findings in exome sequencing in hereditary bronchiectasis: a case series",
+    "doi": "10.1177/17534666261422041",
+    "pmid": "41762648",
+    "publication_year": 2026,
+    "country": "China",
+    "study_design": "Case series",
+    "study_population": {
+      "total_population": 5,
+      "pcd_population": 4,
+      "non_pcd_population": 1,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article presents five distinct individual cases with detailed clinical phenotypes, diagnostic test results, and genetic findings explicitly linked to each specific patient via unique case identifiers.",
+      "main_limitation": "Images are referenced but not included in the markdown; however, textual descriptions are sufficient.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 5,
+      "patients_with_individual_phenotypes": 5,
+      "patients_with_individual_diagnostic_data": 5,
+      "patients_with_linked_clinical_and_diagnostic_data": 5,
+      "patients_with_pre_diagnostic_information": 5
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Detailed symptom histories (cough, infections, sinusitis) and initial test results (CT, nNO) are described prior to the final genetic diagnosis in each case narrative.",
+      "limitations": "None significant for extraction purposes."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification and demographics",
+        "original_text": "A 37-year-old male presented with a recurrent productive cough.",
+        "section_or_table": "Case 1",
+        "interpretation": "Explicit age and sex provided for Case 1."
+      },
+      {
+        "judgment": "Clinical phenotype linkage",
+        "original_text": "He had been diagnosed with situs inversus in early childhood. Chest computed tomography (CT) revealed bronchiectasis predominantly involving the right middle and lower lobes...",
+        "section_or_table": "Case 1",
+        "interpretation": "Specific anatomical findings linked to Case 1."
+      },
+      {
+        "judgment": "Diagnostic test linkage",
+        "original_text": "Nasal nitric oxide (nNO) measurement showed normal values (314.8 nL/min).",
+        "section_or_table": "Case 1",
+        "interpretation": "Quantitative nNO result linked to Case 1."
+      },
+      {
+        "judgment": "Genetic and diagnosis linkage",
+        "original_text": "ES identified compound heterozygous variants in ODAD4... the patient received a definitive diagnosis of PCD.",
+        "section_or_table": "Case 1",
+        "interpretation": "Specific genetic variants and final diagnosis linked to Case 1."
+      },
+      {
+        "judgment": "Complex phenotype linkage",
+        "original_text": "A 19-year-old male... accompanied by dextrocardia and situs inversus of the liver and spleen... Semen analysis showed severe oligoasthenozoospermia...",
+        "section_or_table": "Case 2",
+        "interpretation": "Multiple organ system involvements linked to Case 2."
+      },
+      {
+        "judgment": "CNV detection linkage",
+        "original_text": "This analysis revealed a paternally inherited intragenic duplication spanning exons 42–44... the patient received a definitive diagnosis of PCD.",
+        "section_or_table": "Case 2",
+        "interpretation": "Specific structural variant and diagnosis linked to Case 2."
+      },
+      {
+        "judgment": "Neonatal history linkage",
+        "original_text": "He was born prematurely at gestation period of 28 weeks and required prolonged hospitalization until 3 years of age.",
+        "section_or_table": "Case 3",
+        "interpretation": "Birth history details linked to Case 3."
+      },
+      {
+        "judgment": "Sweat chloride linkage",
+        "original_text": "Sweat chloride testing showed elevated bilateral results (70 mmol/L and 84 mmol/L, respectively).",
+        "section_or_table": "Case 3",
+        "interpretation": "Quantitative sweat chloride results linked to Case 3."
+      },
+      {
+        "judgment": "Deep intronic variant linkage",
+        "original_text": "identified a homozygous CFTR (NM_000492.3):c.3718-2477C>T variant... confirmed the CF diagnosis.",
+        "section_or_table": "Case 3",
+        "interpretation": "Specific deep intronic variant and CF diagnosis linked to Case 3."
+      },
+      {
+        "judgment": "Onset age linkage",
+        "original_text": "A 20-year-old male presented with recurrent productive cough since 4 years of age.",
+        "section_or_table": "Case 4",
+        "interpretation": "Age of symptom onset linked to Case 4."
+      },
+      {
+        "judgment": "Low nNO linkage",
+        "original_text": "nNO measurement showed markedly reduced levels (10.5 nL/min).",
+        "section_or_table": "Case 4",
+        "interpretation": "Quantitative low nNO result linked to Case 4."
+      },
+      {
+        "judgment": "HYDIN variant linkage",
+        "original_text": "Subsequent GS revealed compound heterozygous variants in HYDIN... confirmed the diagnosis of PCD.",
+        "section_or_table": "Case 4",
+        "interpretation": "Specific HYDIN variants and PCD diagnosis linked to Case 4."
+      },
+      {
+        "judgment": "Functional assay linkage",
+        "original_text": "minigene plasmids were engineered... Sanger sequencing revealed two aberrant splice isoforms... thereby establishing a definitive genetic diagnosis of PCD.",
+        "section_or_table": "Case 5",
+        "interpretation": "Functional validation results and final diagnosis linked to Case 5."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article provides high-quality, explicitly linked patient-level data for 5 individuals, covering demographics, detailed clinical phenotypes, diagnostic tests, and genetic findings suitable for a PCD/CF screening dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "41762648",
+    "model": "qwen3.8-flash",
+    "content_sha256": "6868612fc8ea10b165c807baede7f0a29f86dd22c30e3a416aab4255a5dc3d37",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:55.074803+00:00"
+  }
+}

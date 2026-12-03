@@ -1,0 +1,152 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Kartagener's syndrome: A case series |\n| PMID                       | 23243352 |\n| DOI                        | 10.4103/0970-2113.102831 |\n| Publication year           | 2012 |\n| Country                    | India (implied by authors and journal 'Lung India') |\n| Study design               | Case Series |\n| Total study population     | 3 |\n| PCD population             | 3 |\n| Non-PCD/control population | 0 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article presents three distinct individual cases with detailed clinical histories, physical examination findings, radiological results, and specific diagnostic outcomes (including semen analysis). Individual patients are clearly identifiable as Case 1, Case 2, and Case 3, allowing for the extraction of linked patient-level data. |\n| Main limitation               | Genetic testing and advanced functional diagnostics (TEM, HSVM, nNO) were not performed or reported for these specific patients; diagnosis was clinico-radiological. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 3                                       | Case Reports section |\n| Age                 | Yes          | Individual | 3                                       | Case Reports section |\n| Sex                 | Yes          | Individual | 3                                       | Case Reports section |\n| Birth history       | Partial      | Individual | 3                                       | Case Reports section (consanguinity mentioned) |\n| Clinical phenotypes | Yes          | Individual | 3                                       | Case Reports section |\n| Neonatal history    | Unclear      | Not reported | 0                                     | Not explicitly detailed per patient |\n| Situs abnormalities | Yes          | Individual | 3                                       | Case Reports section |\n| nNO                 | No           | Not reported | 0                                     | Discussion states tests could not be performed |\n| TEM                 | No           | Not reported | 0                                     | Discussion states tests could not be performed |\n| HSVM                | No           | Not reported | 0                                     | Discussion states tests could not be performed |\n| IF                  | No           | Not reported | 0                                     | Not mentioned |\n| Genetic variants    | No           | Not reported | 0                                     | Not mentioned |\n| Final diagnosis     | Yes          | Individual | 3                                       | Case Reports / Abstract |\n| Symptom onset       | Yes          | Individual | 3                                       | Case Reports section |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 3.\n2. Number of individually identifiable patients: 3.\n3. Number of patients with individual clinical phenotype information: 3.\n4. Number of patients with individual diagnostic information: 3 (Radiology/Semen Analysis).\n5. Number of patients with both individual clinical and diagnostic information: 3.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 3.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"We hereby report three unusual cases...\" | Abstract | Confirms N=3 distinct individuals. |\n| Case 1 Demographics | \"This was a 34-year-old non-smoker male... born to non-consanguineous parents.\" | Case 1 | Individual age, sex, family history available. |\n| Case 1 Phenotype | \"recurrent episodes of common cold, sneezing, and cough with expectoration for past 10 years... exertional shortness of breath for last 5 years\" | Case 1 | Specific symptom timeline and types linked to Case 1. |\n| Case 1 Diagnosis | \"Chest X-ray... revealed cardiac apex and aortic arch on the right side... CECT chest... revealed dextrocardia... bronchiectasis... Semen analysis revealed azoospermia\" | Case 1 | Radiological and laboratory confirmation linked to Case 1. |\n| Case 2 Demographics | \"This was a 55-year-old non-smoker female... Her family history revealed no parental consanguinity.\" | Case 2 | Individual age, sex, family history available. |\n| Case 2 Phenotype | \"recurrent cold, cough with copious expectoration, anosmia, headache, and progressively increasing shortness of breath for last 30 years... married for the last 36 years, but had no children.\" | Case 2 | Specific symptom timeline and infertility status linked to Case 2. |\n| Case 2 Diagnosis | \"ultrasound of abdomen revealed situs inversus... HRCT thorax revealed bronchiectasis and situs inversus.\" | Case 2 | Radiological confirmation linked to Case 2. |\n| Case 3 Demographics | \"A 40-year-old male patient... born to non-consanguineous parents\" | Case 3 | Individual age, sex, family history available. |\n| Case 3 Phenotype | \"recurrent productive cough, rhinorrhea, and headache since last 20 years... similar complaints, off and on, during childhood.\" | Case 3 | Specific symptom timeline linked to Case 3. |\n| Case 3 Diagnosis | \"Chest X-ray... showed cystic bronchiectactic changes... with dextrocardia... Ultrasound... suggestive of complete situs inversus... semen analysis which showed oligospermia with immotile live sperms.\" | Case 3 | Radiological and laboratory confirmation linked to Case 3. |\n| Diagnostic Limitations | \"In our cases, however, we could not perform these tests [screening/diagnostic tests like nNO, TEM] and the diagnosis was essentially clinico-radiological\" | Discussion | Explains absence of genetic/functional test data for these specific patients. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** No explicit supplementary files are mentioned in the text provided.\n- **Content included in Markdown:** N/A.\n- **Potential additional patient data:** None expected based on the case series format.\n- **Requires further review:** No.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\nThe article provides clear, distinct narratives for three patients, linking their demographics, clinical symptoms, physical exam findings, and diagnostic results (radiology and semen analysis) directly to each individual. Although advanced PCD-specific diagnostics (genetics, TEM) are missing, the clinical phenotyping is robust enough for a patient-level screening dataset entry.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Kartagener's syndrome: A case series",
+    "doi": "10.4103/0970-2113.102831",
+    "pmid": "23243352",
+    "publication_year": 2012,
+    "country": "India",
+    "study_design": "Case Series",
+    "study_population": {
+      "total_population": 3,
+      "pcd_population": 3,
+      "non_pcd_population": 0,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Three distinct individual cases are presented with detailed clinical histories, physical examination findings, and diagnostic results (radiology, semen analysis) that can be reliably linked to each specific patient identifier (Case 1, 2, 3).",
+      "main_limitation": "Absence of genetic testing, TEM, HSVM, or nNO data; diagnosis was clinico-radiological.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 3,
+      "patients_with_individual_phenotypes": 3,
+      "patients_with_individual_diagnostic_data": 3,
+      "patients_with_linked_clinical_and_diagnostic_data": 3,
+      "patients_with_pre_diagnostic_information": 3
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "neonatal_history": {
+        "availability": "Unclear",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": false,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Detailed symptom histories including duration (e.g., 'past 10 years', 'last 30 years') and childhood symptoms are provided for each case before the final diagnosis description.",
+      "limitations": "Exact dates of first medical consultation vs. first symptom onset are sometimes conflated or described generally."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Count",
+        "original_text": "We hereby report three unusual cases of this rare entity",
+        "section_or_table": "Abstract",
+        "interpretation": "Establishes N=3."
+      },
+      {
+        "judgment": "Case 1 Linkage",
+        "original_text": "This was a 34-year-old non-smoker male... Chest X-ray... revealed cardiac apex and aortic arch on the right side... Semen analysis revealed azoospermia",
+        "section_or_table": "Case 1",
+        "interpretation": "Links demographics, radiology, and lab results to Case 1."
+      },
+      {
+        "judgment": "Case 2 Linkage",
+        "original_text": "This was a 55-year-old non-smoker female... ultrasound of abdomen revealed situs inversus... HRCT thorax revealed bronchiectasis",
+        "section_or_table": "Case 2",
+        "interpretation": "Links demographics and radiology to Case 2."
+      },
+      {
+        "judgment": "Case 3 Linkage",
+        "original_text": "A 40-year-old male patient... Chest X-ray... showed cystic bronchiectactic changes... with dextrocardia... semen analysis which showed oligospermia",
+        "section_or_table": "Case 3",
+        "interpretation": "Links demographics, radiology, and lab results to Case 3."
+      },
+      {
+        "judgment": "Diagnostic Method",
+        "original_text": "In our cases, however, we could not perform these tests and the diagnosis was essentially clinico-radiological",
+        "section_or_table": "Discussion",
+        "interpretation": "Confirms absence of genetic/functional test data for these patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality individual patient-level data with clear linkage between clinical phenotypes and diagnostic findings (radiology/semen analysis), suitable for building a clinical screening dataset despite the lack of genetic confirmation."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "23243352",
+    "model": "qwen3.8-flash",
+    "content_sha256": "48ffda239e5c0f4dc32eb12b81815c442104d9188aa9a198dd03118c63b71ca6",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:51:45.026221+00:00"
+  }
+}

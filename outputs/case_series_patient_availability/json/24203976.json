@@ -1,0 +1,152 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Combined exome and whole-genome sequencing identifies mutations in ARMC4 as a cause of primary ciliary dyskinesia with defects in the outer dynein arm |\n| PMID                       | 24203976 |\n| DOI                        | 10.1136/jmedgenet-2013-101938 |\n| Publication year           | 2014 |\n| Country                    | Not reported (UK-based study, families from Turkey and Pakistan) |\n| Study design               | Genetic linkage/sequencing study (Case series/Family study) |\n| Total study population     | 5 affected individuals + parents/carriers |\n| PCD population             | 5 |\n| Non-PCD/control population | Parents (obligate carriers), controls for microscopy |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article explicitly identifies individual patients by family ID and sibling number (e.g., PCD-221 II:1, PCD-221 II:2, PCD-141 II:5). It links specific clinical phenotypes (situs inversus, bronchiectasis, ocular phenotype in one patient), diagnostic findings (TEM showing ODA loss, HSVM showing immotility, IF results), and genetic variants (ARMC4 nonsense mutations) to these specific individuals. |\n| Main limitation               | Detailed demographic data (exact age, birth weight) is not provided for all patients. Some clinical details are grouped for siblings rather than listed individually for every symptom. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 5                                       | Text, Figure 1A   |\n| Age                 | No           | Not reported | 0                                     | Not reported      |\n| Sex                 | Unclear      | Mixed      | 0                                       | Not explicitly stated per patient |\n| Birth history       | No           | Not reported | 0                                     | Not reported      |\n| Clinical phenotypes | Partial      | Mixed      | 5                                       | Introduction, Results |\n| Neonatal history    | No           | Not reported | 0                                     | Not reported      |\n| Situs abnormalities | Yes          | Individual | 5                                       | Abstract, Results |\n| nNO                 | No           | Not reported | 0                                     | Not reported      |\n| TEM                 | Yes          | Individual | 2 (explicitly named)                    | Results, Figure 2A |\n| HSVM                | Yes          | Individual | 2 (explicitly named)                    | Results           |\n| IF                  | Yes          | Individual | 1 (explicitly named)                    | Results, Figure 2B |\n| Genetic variants    | Yes          | Individual | 5                                       | Abstract, Results |\n| Final diagnosis     | Yes          | Individual | 5                                       | Throughout        |\n| Symptom onset       | Partial      | Group-level| 0                                       | \"since a young age\" |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 5 affected individuals.\n2. **Number of individually identifiable patients:** 5 (identified by Family ID and Sibling Number).\n3. **Number of patients with individual clinical phenotype information:** 5 (though some symptoms are described for groups of siblings, key differentiating features like situs inversus and specific complications are linked to families/patients).\n4. **Number of patients with individual diagnostic information:** 5 (Genetics for all; TEM/HSVM/IF for specific subsets explicitly named).\n5. **Number of patients with both individual clinical and diagnostic information:** 5.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 5 (Clinical course described prior to genetic confirmation).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"PCD-221 II:1 is one of two affected siblings...\" | Introduction | Explicit identifier for Patient 1. |\n| Patient Identification | \"In this family [PCD-141], there are three affected siblings...\" | Introduction | Identifies 3 more patients. |\n| Clinical Phenotype | \"both having laterality defects, respiratory symptoms and recurrent chest infections since a young age... PCD-221 II:1 suffers from frequent pneumonias and bronchiectasis, and II:2 has had surgery for hydronephrosis.\" | Introduction | Links specific severe outcomes to specific siblings. |\n| Clinical Phenotype | \"Additionally, both siblings have intellectual and developmental delay, and an unusual ocular phenotype...\" | Introduction | Describes shared phenotype for PCD-221 siblings. |\n| Clinical Phenotype | \"all of whom display situs inversus and classic disease symptoms... including repeated infections of the chest, chronic nasal discharges and bronchiectasis.\" | Introduction | Describes shared phenotype for PCD-141 siblings. |\n| Diagnostic (TEM) | \"All affected individuals displayed a loss of the outer dynein arms, as demonstrated in figure 2A for the affected individuals PCD-221 II:1 and PCD-141 II:5.\" | Results | Links TEM finding to specific patients. |\n| Diagnostic (HSVM) | \"In both the affected siblings PCD-221 II:1 and II:2, the cilia were immotile compared with controls...\" | Results | Links HSVM finding to specific patients. |\n| Diagnostic (IF) | \"However, in the PCD patient, PCD-221 II:1, severely reduced levels of ARMC4 along the cilia axoneme were observed...\" | Results | Links IF finding to specific patient. |\n| Genetic | \"Both families carried nonsense mutations within the highly conserved armadillo repeat region of ARMC4: c.2675C>A; pSer892* and c.1972G>T; p.Glu658*.\" | Abstract | Links specific mutations to families (and thus their members). |\n| Laterality | \"Asterisk indicates situs inversus, hash indicates dextrocardia.\" | Figure 1 Caption | Indicates laterality status is mapped to pedigree symbols. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Tables S1-S4, Figures S1-S2, Videos 1-2).\n- **Content included in Markdown:** No (Only titles/references present).\n- **Additional patient-level information may be available:** Likely yes, specifically regarding exact ages, detailed variant segregation tables, or additional TEM quantification.\n- **Current classification revision needed:** Unlikely to change from A1, but could enhance data completeness if supplementary tables contain demographics.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides clear identifiers for 5 patients, links them to specific genetic mutations, and describes distinct clinical and diagnostic findings (TEM, HSVM, IF) for several of these individuals. This allows for the construction of high-quality patient records.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Combined exome and whole-genome sequencing identifies mutations in ARMC4 as a cause of primary ciliary dyskinesia with defects in the outer dynein arm",
+    "doi": "10.1136/jmedgenet-2013-101938",
+    "pmid": "24203976",
+    "publication_year": 2014,
+    "country": null,
+    "study_design": "Genetic linkage/sequencing study",
+    "study_population": {
+      "total_population": 5,
+      "pcd_population": 5,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Individual patients are explicitly identified by family code and sibling number (e.g., PCD-221 II:1). Clinical phenotypes, diagnostic test results (TEM, HSVM, IF), and genetic variants are reliably linked to these specific individuals.",
+      "main_limitation": "Exact ages and detailed birth histories are not reported for individual patients. Some clinical symptoms are described collectively for siblings rather than individually.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 5,
+      "patients_with_individual_phenotypes": 5,
+      "patients_with_individual_diagnostic_data": 5,
+      "patients_with_linked_clinical_and_diagnostic_data": 5,
+      "patients_with_pre_diagnostic_information": 5
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": 0
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Clinical course described as 'classic' with symptoms present 'since a young age' prior to genetic identification.",
+      "limitations": "Specific dates of first consultation or suspicion are not provided."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "PCD-221 II:1 is one of two affected siblings who present with a classic clinical course...",
+        "section_or_table": "Introduction",
+        "interpretation": "Explicit identifier for the first patient."
+      },
+      {
+        "judgment": "Clinical Phenotype Linkage",
+        "original_text": "PCD-221 II:1 suffers from frequent pneumonias and bronchiectasis, and II:2 has had surgery for hydronephrosis.",
+        "section_or_table": "Introduction",
+        "interpretation": "Distinct clinical outcomes linked to specific siblings."
+      },
+      {
+        "judgment": "Diagnostic Linkage (TEM)",
+        "original_text": "All affected individuals displayed a loss of the outer dynein arms, as demonstrated in figure 2A for the affected individuals PCD-221 II:1 and PCD-141 II:5.",
+        "section_or_table": "Results",
+        "interpretation": "TEM findings linked to specific patients."
+      },
+      {
+        "judgment": "Diagnostic Linkage (HSVM)",
+        "original_text": "In both the affected siblings PCD-221 II:1 and II:2, the cilia were immotile compared with controls...",
+        "section_or_table": "Results",
+        "interpretation": "HSVM findings linked to specific patients."
+      },
+      {
+        "judgment": "Genetic Linkage",
+        "original_text": "Both families carried nonsense mutations within the highly conserved armadillo repeat region of ARMC4: c.2675C>A; pSer892* and c.1972G>T; p.Glu658*.",
+        "section_or_table": "Abstract",
+        "interpretation": "Variants linked to families, implying inheritance by affected members."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains extractable patient-level data where clinical phenotypes, diagnostic results, and genetic variants can be reliably attributed to specific individuals identified by unique codes."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "24203976",
+    "model": "qwen3.8-flash",
+    "content_sha256": "d530b0a00064c2f1ef91eeb88b76b83868c34e2493980d3895da199904e10f62",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:16.170815+00:00"
+  }
+}

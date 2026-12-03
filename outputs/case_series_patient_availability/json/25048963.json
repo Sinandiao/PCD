@@ -1,0 +1,152 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | MCIDAS mutations result in a mucociliary clearance disorder with reduced generation of multiple motile cilia |\n| PMID                       | 25048963 |\n| DOI                        | 10.1038/ncomms5418 |\n| Publication year           | 2014 |\n| Country                    | Belgium, Germany, Israel, UK, USA (Multi-national collaboration) |\n| Study design               | Genetic study / Case series |\n| Total study population     | 9 individuals from 4 families (plus 59 families screened for CCNO-negative cases) |\n| PCD population             | 9 individuals with biallelic MCIDAS mutations (classified as RGMC/PCD variant) |\n| Non-PCD/control population | Healthy controls mentioned for comparison (TEM, IF), no individual data provided |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article explicitly identifies 9 individual patients by unique family/patient codes (e.g., BEL-1785II1, UCL-128II1). It provides specific clinical phenotypes (respiratory distress, bronchiectasis, hydrocephalus, infertility), diagnostic results (low nNO, TEM findings, genetic variants), and links these findings to the specific identified individuals. |\n| Main limitation               | Detailed demographic data (exact age at onset for all symptoms, birth weight) is not fully tabulated for every patient in the main text, though key events are described. Supplementary tables contain more detailed nNO and genetic data but are not included in the Markdown input. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 9                                       | Results section, Figure 1 captions |\n| Age                 | Partial      | Individual | 3 (ages at death or current status)     | Clinical phenotype section |\n| Sex                 | Partial      | Individual | 1 (female infertility noted for BEL-1785) | Clinical phenotype section |\n| Birth history       | No           | Not reported | 0                                     | Not reported in text |\n| Clinical phenotypes | Yes          | Individual | 9                                       | Clinical phenotype section |\n| Neonatal history    | Yes          | Group-level (applied to all) | 9 (all had postnatal respiratory distress) | Clinical phenotype section |\n| Situs abnormalities | Yes          | Individual | 9 (all normal situs)                    | Clinical phenotype section |\n| nNO                 | Yes          | Individual | 7                                       | Clinical phenotype section, Supplementary Table 2 (referenced) |\n| TEM                 | Yes          | Individual | 7                                       | TEM section, Figure 2 |\n| HSVM                | Unclear      | Unclear    | 0                                       | Mentioned in methods/abstract context but no individual results reported in text |\n| IF                  | Yes          | Individual | 4                                       | IF section, Figure 3, Figure 4 |\n| Genetic variants    | Yes          | Individual | 9                                       | Mutational analysis section |\n| Final diagnosis     | Yes          | Individual | 9                                       | Throughout text (RGMC/MCIDAS mutation) |\n| Symptom onset       | Partial      | Individual | 0 (specific ages not listed per patient except outcomes) | Clinical phenotype section |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 9 individuals from 4 families.\n2. **Number of individually identifiable patients:** 9 (identified by codes like BEL-1785II1, UCL-128II1, etc.).\n3. **Number of patients with individual clinical phenotype information:** 9 (general phenotypes applied to the group, specific outcomes like death/hydrocephalus linked to specific IDs).\n4. **Number of patients with individual diagnostic information:** 9 (Genetics for all; TEM for 7; nNO for 7; IF for 4).\n5. **Number of patients with both individual clinical and diagnostic information:** 9.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 9 (Chronic infections, neonatal distress, and low nNO are documented prior to/during diagnostic workup).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Whole-exome sequencing in the Belgian individual BEL-1785II1...\" | Results: Mutational analysis | Explicit patient identifier used. |\n| Patient Identification | \"In the two affected patients of the UCL-128 Pakistani family... In one large Israeli consanguineous pedigree OI-116/OP-34... four affected members... two brothers from the consanguineous Turkish family BEL 1790.\" | Results: Mutational analysis | Identifies 2+4+2=8 additional patients, totaling 9. |\n| Clinical Phenotype | \"The individuals with biallelic MCIDAS mutations displayed typical signs... Postnatal respiratory distress syndrome was present in all individuals.\" | Results: Clinical phenotype | Links specific severe phenotype to the identified cohort. |\n| Clinical Outcome | \"Two individuals died because of respiratory insufficiency: BEL-1785 at the age of 27 years; UCL-128II1 at the age of 19 years...\" | Results: Clinical phenotype | Specific outcome and age linked to specific patient ID. |\n| Diagnostic (nNO) | \"Nasal nitric oxide measurements were low in the individuals BEL-1785, UCL-128II1, UCL-128II2; OI-116II1, OI-116II2 and BEL-1790II1 and BEL-1790II3\" | Results: Clinical phenotype | Lists specific patients with abnormal diagnostic test. |\n| Diagnostic (Situs) | \"All nine individuals with biallelic MCIDAS mutations had normal situs composition\" | Results: Clinical phenotype | Applies finding to all 9 identified patients. |\n| Diagnostic (TEM) | \"we found either complete absence or severely reduced numbers of cilia in BEL-1785, UCL-128II1/II2, OI-116II1/II2 and BEL-1790II1/II3 by TEM\" | Results: TEM shows reduced cilia | Links TEM findings to specific patient IDs. |\n| Genetic | \"homozygous nonsense mutation c.441C4A... in exon 5 of MCIDAS... detected in... BEL-1785II1... UCL-128... OI-116/OP-34... BEL 1790\" | Results: Mutational analysis | Links specific variants to specific families/patients. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Table 1, Supplementary Table 2, Supplementary Fig. 1, Supplementary Fig. 2, Supplementary Table 3).\n- **Content included in Markdown:** No. Only references to them are present.\n- **Potential additional patient data:** Likely contains detailed nNO values (Table 2) and full exome variant lists (Table 1).\n- **Requires further review:** Yes, to extract exact numerical values for nNO and potentially more granular genetic data if needed for high-fidelity datasets, though the main text provides sufficient categorical data for A1 classification.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article clearly distinguishes 9 individual patients using unique identifiers. It provides robust linkage between these identifiers and their clinical course (including severe outcomes like death and hydrocephalus), diagnostic test results (nNO, TEM, Genetics), and phenotypic features. This allows for the construction of high-quality patient-level records suitable for a PCD/RGMC screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "MCIDAS mutations result in a mucociliary clearance disorder with reduced generation of multiple motile cilia",
+    "doi": "10.1038/ncomms5418",
+    "pmid": "25048963",
+    "publication_year": 2014,
+    "country": "Belgium, Germany, Israel, UK, USA",
+    "study_design": "Genetic study / Case series",
+    "study_population": {
+      "total_population": 9,
+      "pcd_population": 9,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Explicitly extractable patient-level clinical data. Nine individual patients are identified by unique codes (e.g., BEL-1785II1). Clinical phenotypes, diagnostic results (nNO, TEM, genetics), and outcomes are reliably linked to these specific individuals.",
+      "main_limitation": "Detailed demographics (birth weight, exact age of symptom onset for all patients) are not fully tabulated in the main text; supplementary tables containing detailed nNO values are not included in the input.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 9,
+      "patients_with_individual_phenotypes": 9,
+      "patients_with_individual_diagnostic_data": 9,
+      "patients_with_linked_clinical_and_diagnostic_data": 9,
+      "patients_with_pre_diagnostic_information": 9
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Group-level",
+        "patient_count": 9
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "HSVM": {
+        "availability": "Unclear",
+        "data_level": "Unclear",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 3
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Patients presented with chronic recurrent infections, neonatal respiratory distress, and low nNO prior to genetic confirmation.",
+      "limitations": "Exact timeline of first medical consultation vs. first PCD suspicion is not detailed for each patient."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": true
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Whole-exome sequencing in the Belgian individual BEL-1785II1...",
+        "section_or_table": "Results: Mutational analysis",
+        "interpretation": "Explicit patient identifier provided."
+      },
+      {
+        "judgment": "Clinical phenotype linkage",
+        "original_text": "Two individuals died because of respiratory insufficiency: BEL-1785 at the age of 27 years; UCL-128II1 at the age of 19 years...",
+        "section_or_table": "Results: Clinical phenotype",
+        "interpretation": "Specific clinical outcome linked to specific patient ID."
+      },
+      {
+        "judgment": "Diagnostic linkage (nNO)",
+        "original_text": "Nasal nitric oxide measurements were low in the individuals BEL-1785, UCL-128II1, UCL-128II2; OI-116II1, OI-116II2 and BEL-1790II1 and BEL-1790II3",
+        "section_or_table": "Results: Clinical phenotype",
+        "interpretation": "Diagnostic test result linked to specific patient IDs."
+      },
+      {
+        "judgment": "Diagnostic linkage (TEM)",
+        "original_text": "we found either complete absence or severely reduced numbers of cilia in BEL-1785, UCL-128II1/II2, OI-116II1/II2 and BEL-1790II1/II3 by TEM",
+        "section_or_table": "Results: TEM shows reduced cilia",
+        "interpretation": "Imaging finding linked to specific patient IDs."
+      },
+      {
+        "judgment": "Genetic linkage",
+        "original_text": "In the two affected patients of the UCL-128 Pakistani family, the same c.441C4A (p.Cys147*) was detected",
+        "section_or_table": "Results: Mutational analysis",
+        "interpretation": "Genetic variant linked to specific family/patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "Suitable for detailed patient-level clinical data extraction due to clear identification of 9 patients and reliable linkage of clinical, diagnostic, and genetic data."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "25048963",
+    "model": "qwen3.8-flash",
+    "content_sha256": "a368a170df4088d17941f32ed7e553ae6a9364546e21e5ec8ae9284037a0dd1b",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:15.166013+00:00"
+  }
+}

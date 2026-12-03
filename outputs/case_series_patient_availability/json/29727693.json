@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Mutations in C11ORF70 cause primary ciliary dyskinesia with randomization of left/right body asymmetry due to outer and inner dynein arm defects |\n| PMID                       | 29727693 |\n| DOI                        | 10.1101/218206 (bioRxiv preprint) |\n| Publication year           | 2017 (Preprint posted Nov 14, 2017) |\n| Country                    | Germany (Primary institution), Denmark, Italy, Canada, Netherlands |\n| Study design               | Genetic study / Case series |\n| Total study population     | 5 PCD individuals with C11ORF70 mutations (from a larger cohort of 15 screened) |\n| PCD population             | 5 |\n| Non-PCD/control population | Not explicitly numbered in text, but controls mentioned for comparison |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides Table 1 which lists individual patient identifiers (OI-87, OP-1416 II1, etc.) alongside specific clinical phenotypes (sex, situs inversus status, nNO values, neonatal RDS, respiratory symptoms, fertility issues). Additionally, genetic variants are explicitly linked to these specific patients in the text. Diagnostic findings (TEM, HSVM) are also attributed to specific patients or groups including them. This allows for reliable extraction of patient-level data. |\n| Main limitation               | Some fields in Table 1 are marked 'n.a.' (not available), limiting completeness for every single variable for every patient. Age is not reported in Table 1. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 5                                       | Table 1, Text     |\n| Age                 | No           | Not reported | 0                                     | Not found in Markdown |\n| Sex                 | Yes          | Individual | 5                                       | Table 1           |\n| Birth history       | Partial      | Individual | 4 (Neonatal RDS reported)               | Table 1           |\n| Clinical phenotypes | Yes          | Individual | 5                                       | Table 1           |\n| Neonatal history    | Yes          | Individual | 4 (RDS status)                          | Table 1           |\n| Situs abnormalities | Yes          | Individual | 5 (SI status)                           | Table 1           |\n| nNO                 | Yes          | Individual | 5                                       | Table 1           |\n| TEM                 | Yes          | Individual | 5                                       | Figure 2 caption, Text |\n| HSVM                | Yes          | Individual | 5 (Immobilility noted generally, specific videos for some) | Text, Supplemental Video list |\n| IF                  | Yes          | Individual | 5 (General findings), Specific images for OP-1416 II1 and OP-2334 II2 | Figures 3, 4, 5 |\n| Genetic variants    | Yes          | Individual | 5                                       | Text              |\n| Final diagnosis     | Yes          | Individual | 5                                       | Text, Table 1 context |\n| Symptom onset       | No           | Not reported | 0                                     | Not found in Markdown |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 5 (with C11ORF70 mutations).\n2. Number of individually identifiable patients: 5.\n3. Number of patients with individual clinical phenotype information: 5.\n4. Number of patients with individual diagnostic information: 5.\n5. Number of patients with both individual clinical and diagnostic information: 5.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 5 (Clinical symptoms like chronic cough, otitis media, and neonatal distress are listed per patient, though exact age of onset is missing).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Subject\" column in Table 1 lists OI-87, OP-1416 II1, OP-2190, OP-2249 II1, OP-2334 II2. | Table 1 | Five distinct patients are identified by unique codes. |\n| Genetic Linkage | \"In OP-1416 II1 and OI-87, we identified a homozygous deletion... In OP-2249 II1 and OP-2334 II2 we identified a transition... and in OP-2190 II1 a transversion...\" | Results Text | Specific genetic variants are explicitly assigned to specific patient IDs. |\n| Clinical Phenotype | Table 1 columns include Sex, SI, nNo, Neonatal RDS, Recurrent Pneumonia, Chronic Wet Cough, Otitis Media, Fertility Defect. | Table 1 | Detailed clinical features are provided for each identified patient. |\n| Diagnostic Findings | \"Transmission electron microscopy photographs... demonstrate absence of ODAs and IDAs in PCD individuals OI-87, OP-1416 II1, OP-2190, OP-2249 II1 and OP-2334 II2...\" | Figure 2 Caption | TEM results are confirmed for all five patients. |\n| Diagnostic Findings | \"The nasal nitric oxide production rate... was low in all affected individuals (Table 1).\" | Results Text | nNO values are provided individually in Table 1. |\n| Missing Data | \"Age\" is not a column in Table 1. | Table 1 | Demographic age data is absent for these patients in the provided markdown. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplemental Material and Methods, Tables S1-S2, Figures S1-S12, Videos 1-7).\n- **Content included in Markdown:** Only descriptions/captions are present. Actual supplementary tables/figures/videos are not embedded as data rows/images in the markdown text provided.\n- **Potential additional patient data:** Table S1 contains spermiograms for OP-2334 II2. Figure S1 contains pedigrees. These might provide family structure info but likely no new individual clinical data beyond what is summarized in the main text/table.\n- **Requires further review:** No, the main text and Table 1 provide sufficient patient-level data for A1 classification. Supplementary files would add detail but are not strictly necessary for basic patient-level extraction of the core variables listed in Table 1.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article clearly identifies 5 individual patients with unique IDs. It links specific genetic mutations, diagnostic test results (nNO, TEM, HSVM), and clinical phenotypes (symptoms, situs status, sex) directly to these individuals via Table 1 and the text. This meets the criteria for high-quality patient-level data extraction.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Mutations in C11ORF70 cause primary ciliary dyskinesia with randomization of left/right body asymmetry due to outer and inner dynein arm defects",
+    "doi": "10.1101/218206",
+    "pmid": "29727693",
+    "publication_year": 2017,
+    "country": "Germany",
+    "study_design": "Genetic study / Case series",
+    "study_population": {
+      "total_population": 5,
+      "pcd_population": 5,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Individual patients are identified by unique codes (e.g., OI-87, OP-1416 II1). Table 1 provides individual-level clinical data (sex, situs inversus, nNO, symptoms). The text explicitly links specific genetic variants to these individual patient codes. Diagnostic findings (TEM, HSVM) are also attributed to these specific patients.",
+      "main_limitation": "Patient age is not reported in the provided markdown. Some clinical fields in Table 1 are marked 'n.a.' (not available).",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 5,
+      "patients_with_individual_phenotypes": 5,
+      "patients_with_individual_diagnostic_data": 5,
+      "patients_with_linked_clinical_and_diagnostic_data": 5,
+      "patients_with_pre_diagnostic_information": 5
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "temporal_information": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 lists symptoms such as 'Chronic Wet Cough', 'Recurrent Respiratory Infections', 'Otitis Media', and 'Neonatal RDS' for each patient ID.",
+      "limitations": "Exact age at symptom onset is not provided."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Subject ... OI-87 ... OP-1416 II1 ... OP-2190 ... OP-2249 II1 ... OP-2334 II2",
+        "section_or_table": "Table 1",
+        "interpretation": "Five distinct patients are identified by unique alphanumeric codes."
+      },
+      {
+        "judgment": "Genetic linkage",
+        "original_text": "In OP-1416 II1 and OI-87, we identified a homozygous deletion... In OP-2249 II1 and OP-2334 II2 we identified a transition... and in OP-2190 II1 a transversion...",
+        "section_or_table": "Results",
+        "interpretation": "Specific genetic variants are explicitly assigned to specific patient identifiers."
+      },
+      {
+        "judgment": "Clinical phenotype linkage",
+        "original_text": "All individuals with loss-of-function mutations in C11ORF70 show classical PCD symptoms (Table 1)... Four of the five affected individuals had neonatal respiratory distress syndrome.",
+        "section_or_table": "Results",
+        "interpretation": "Clinical symptoms are described for the group and detailed in Table 1 for individuals."
+      },
+      {
+        "judgment": "Diagnostic linkage",
+        "original_text": "Transmission electron microscopy photographs... demonstrate absence of ODAs and IDAs in PCD individuals OI-87, OP-1416 II1, OP-2190, OP-2249 II1 and OP-2334 II2...",
+        "section_or_table": "Figure 2 Caption",
+        "interpretation": "TEM diagnostic results are confirmed for all five identified patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains explicit patient-level data linking identifiers to demographics, clinical phenotypes, diagnostic results, and genetic variants. This supports the creation of a robust patient-level PCD dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "29727693",
+    "model": "qwen3.8-flash",
+    "content_sha256": "df21cc31312e236cf58451c0230aa0e387608387febaae1d8fe7e8a856d9da6c",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:38.148447+00:00"
+  }
+}

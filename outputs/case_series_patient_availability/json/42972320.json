@@ -1,0 +1,152 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Application of bronchoscopy in children with primary ciliary dyskinesia |\n| PMID                       | 42972320 |\n| DOI                        | 10.1186/s12887-026-07462-6 |\n| Publication year           | 2026 |\n| Country                    | China (Jinan Children’s Hospital) |\n| Study design               | Retrospective analysis |\n| Total study population     | 6 |\n| PCD population             | 6 |\n| Non-PCD/control population | 0 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed individual patient data for 6 genetically confirmed PCD patients, including demographics, clinical history, imaging findings, genetic variants, and bronchoscopic/BAL results. Tables 1, 2, 3, and 4 allow for reliable linkage of these data points to specific patient identifiers (Case 1-6). |\n| Main limitation               | TEM results were inconclusive/not reported as diagnostic. nNO and HSVM data are not available. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 6                                       | Table 1, Table 2, Table 3, Table 4 |\n| Age                 | Yes          | Individual | 6                                       | Table 1 |\n| Sex                 | Yes          | Individual | 6                                       | Table 1 |\n| Birth history       | Partial      | Individual | 1 (explicit mention of meconium aspiration/HIE) | Table 1 (Case 5) |\n| Clinical phenotypes | Yes          | Individual | 6                                       | Table 1 (Chief Complaint, Past Medical History) |\n| Neonatal history    | Partial      | Individual | 1 (explicit mention)                    | Table 1 (Case 5) |\n| Situs abnormalities | Yes          | Individual | 6 (all stated as no situs inversus)     | Methods section |\n| nNO                 | No           | Not reported | 0                                     | N/A |\n| TEM                 | Unclear      | Group-level/Not reported | 0 (attempted in 3, inconclusive) | Methods, Results |\n| HSVM                | No           | Not reported | 0                                     | N/A |\n| IF                  | No           | Not reported | 0                                     | N/A |\n| Genetic variants    | Yes          | Individual | 6                                       | Table 2 |\n| Final diagnosis     | Yes          | Individual | 6                                       | Abstract, Methods |\n| Symptom onset       | Partial      | Individual | 6 (Age at Sinusitis Diagnosis provided; duration of cough in Chief Complaint) | Table 1 |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 6.\n2. Number of individually identifiable patients: 6.\n3. Number of patients with individual clinical phenotype information: 6.\n4. Number of patients with individual diagnostic information: 6 (Genetics, CT, Bronchoscopy, BAL).\n5. Number of patients with both individual clinical and diagnostic information: 6.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 6.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Table 1 Clinical Characteristics of the Patients... No. 1... No. 6\" | Table 1 | Explicit numbering allows linkage across tables. |\n| Demographics | \"The enrolled children, aged 5 to 11 years, included 1 male and 5 females.\" | Methods - Study subjects | Confirms cohort size and basic demographics. |\n| Clinical Phenotype | \"All patients presented with clinical manifestations of recurrent cough, expectoration, and recurrent respiratory infections.\" | Methods - Study subjects | General phenotype description. |\n| Specific Symptoms | Case 1: \"Chronic productive cough for 7 years\"; Case 5: \"Fever and chronic productive cough for > 20 days\" | Table 1 | Individual symptom details. |\n| Imaging | \"Computed tomography (CT) scans revealed varying degrees of bronchiectasis and mucus plug formation in all cases, with no situs inversus identified.\" | Methods - Study subjects | Individual imaging findings summarized in Table 1. |\n| Genetics | \"Pathogenic gene variants associated with PCD were identified in all six patients... Case 1, DNAH11; Case 2, DNAH5...\" | Results - Genetic sequencing results | Links specific genes to case numbers. |\n| Diagnostic Linkage | Table 2 lists \"No. 1\" with \"DNAH11\" variants. Table 1 lists \"No. 1\" with \"F, 8 y\". | Table 1 & Table 2 | Reliable linkage between demographic/clinical and genetic data. |\n| Bronchoscopy | \"Bronchoscopy revealed copious secretions and a characteristic fish-bone appearance... in the airways of all six PCD patients.\" | Abstract / Results | Confirms procedure performed on all. |\n| BAL Data | Table 3 lists \"Case 1\" through \"Case 6\" with specific cell counts. | Table 3 | Individual cytological data linked to cases. |\n\n### Section 6. Supplementary materials\n\n- Whether supplementary materials are mentioned: No explicit supplementary file list is provided in the markdown, though figures are referenced.\n- Whether their actual contents are included in the Markdown: Figures are described but images are not included. Tables are fully included.\n- Whether additional patient-level information may be available: Unlikely beyond what is in the tables, as this is a small retrospective series.\n- Whether the current classification may need revision after supplementary material review: No, the core patient-level data is present in the main text tables.\n\n### Section 7. Final recommendation\n\nPriority 1: Suitable for detailed patient-level clinical data extraction.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Application of bronchoscopy in children with primary ciliary dyskinesia",
+    "doi": "10.1186/s12887-026-07462-6",
+    "pmid": "42972320",
+    "publication_year": 2026,
+    "country": "China",
+    "study_design": "Retrospective analysis",
+    "study_population": {
+      "total_population": 6,
+      "pcd_population": 6,
+      "non_pcd_population": 0,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article contains explicitly extractable patient-level clinical data for 6 individuals. Individual patients are distinguished by case numbers (1-6) across multiple tables (Clinical characteristics, Genetics, BAL cytology, Bronchoscopy findings). At least one clinical phenotype (e.g., chronic cough, bronchiectasis) and diagnostic findings (genetic variants, CT, bronchoscopy) can be reliably attributed to each specific patient.",
+      "main_limitation": "TEM results were attempted but deemed inconclusive and not reported as diagnostic. nNO and HSVM data are absent.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 6,
+      "patients_with_individual_phenotypes": 6,
+      "patients_with_individual_diagnostic_data": 6,
+      "patients_with_linked_clinical_and_diagnostic_data": 6,
+      "patients_with_pre_diagnostic_information": 6
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 6
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 6
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 6
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Unclear",
+        "data_level": "Group-level",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 6
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 6
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 6
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 provides 'Age at Sinusitis Diagnosis' and 'Past Medical History' including duration of symptoms prior to admission. Table 2 provides genetic confirmation which was part of the diagnostic workup.",
+      "limitations": "Exact age at first PCD-specific test or final diagnosis date is not explicitly tabulated, though inferred from admission dates and history."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Table 1 Clinical Characteristics of the Patients ... No. 1 ... No. 6",
+        "section_or_table": "Table 1",
+        "interpretation": "Explicit case numbers allow for tracking individual patients across different data domains."
+      },
+      {
+        "judgment": "Clinical Phenotype",
+        "original_text": "Case 1: Chronic productive cough for 7 years ... Case 5: Fever and chronic productive cough for > 20 days",
+        "section_or_table": "Table 1",
+        "interpretation": "Individual respiratory symptoms are recorded for each patient."
+      },
+      {
+        "judgment": "Genetic Data",
+        "original_text": "Case 1, DNAH11; Case 2, DNAH5; Case 3, DNAH5; Case 4, DNAH11; Case 5, CCNO; and Case 6, HYDIN.",
+        "section_or_table": "Results - Genetic sequencing results",
+        "interpretation": "Specific causative genes are linked to specific case numbers."
+      },
+      {
+        "judgment": "Diagnostic Linkage",
+        "original_text": "Table 2 Pathogenic Gene Variants ... No. 1 ... DNAH11 ... c.6620 C > T",
+        "section_or_table": "Table 2",
+        "interpretation": "Detailed variant information is linked to the same patient identifiers used in Table 1."
+      },
+      {
+        "judgment": "BAL Data",
+        "original_text": "Table 3 Bronchoalveolar lavage fluid cellular profiles ... Case 1 ... Neutrophils (%) 62",
+        "section_or_table": "Table 3",
+        "interpretation": "Cytological results are linked to specific cases."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The study provides high-quality, linked patient-level data for 6 PCD patients, covering demographics, clinical history, genetics, and bronchoscopic findings. This is suitable for constructing a detailed patient-level dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "42972320",
+    "model": "qwen3.8-flash",
+    "content_sha256": "3c34dc7eec1d1ea1cda05c2c571d5ee21726983d64a7fc0b0a46a972ca5db511",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:56:18.678921+00:00"
+  }
+}

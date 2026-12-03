@@ -1,0 +1,140 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | The Usefulness of a Transbronchial Lung Cryobiopsy for Diffuse Bronchiolitis |\n| PMID                       | 33281160 |\n| DOI                        | 10.2169/internalmedicine.6028-20 |\n| Publication year           | 2020 |\n| Country                    | Japan (Inferred from author affiliations and journal 'Internal Medicine', though not explicitly stated in text) |\n| Study design               | Case Report / Case Series |\n| Total study population     | 4 |\n| PCD population             | 2 |\n| Non-PCD/control population | 2 (Diagnosed with DPB) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article presents four distinct case reports (Patient 1-4). Individual clinical phenotypes, demographic data, diagnostic test results (TEM, PFTs, CT), and final diagnoses are clearly attributed to specific patients via a structured table and narrative descriptions. Two patients are definitively diagnosed with Primary Ciliary Dyskinesia (PCD). |\n| Main limitation               | Genetic testing is not reported; diagnosis relies on TEM and clinical criteria. Age at onset of symptoms is described qualitatively ('long time', 'from his 30s') rather than as precise numerical ages for all patients. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 4                                       | Table, Case Reports headers |\n| Age                 | Yes          | Individual | 4                                       | Table, Case Reports |\n| Sex                 | Yes          | Individual | 4                                       | Table, Case Reports |\n| Birth history       | No           | Not reported | 0                                     | - |\n| Clinical phenotypes | Yes          | Individual | 4                                       | Table, Case Reports |\n| Neonatal history    | Unclear      | Mixed      | 0                                       | Table lists 'Childhood episodes' but no specific neonatal details |\n| Situs abnormalities | Yes          | Individual | 1 (Patient 3)                           | Table, Case Report 3 |\n| nNO                 | No           | Not reported | 0                                     | - |\n| TEM                 | Yes          | Individual | 4                                       | Table, Case Reports |\n| HSVM                | No           | Not reported | 0                                     | - |\n| IF                  | No           | Not reported | 0                                     | - |\n| Genetic variants    | No           | Not reported | 0                                     | - |\n| Final diagnosis     | Yes          | Individual | 4                                       | Table, Abstract, Case Reports |\n| Symptom onset       | Partial      | Individual | 4                                       | Narrative text (qualitative) |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 4\n2. Number of individually identifiable patients: 4\n3. Number of patients with individual clinical phenotype information: 4\n4. Number of patients with individual diagnostic information: 4\n5. Number of patients with both individual clinical and diagnostic information: 4\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 2 (Patients 3 and 4, who have PCD)\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"We herein report four cases...\" | Abstract | Confirms 4 distinct individuals. |\n| PCD Diagnosis Linkage | \"Diagnosis ... PCD\" for Patient 3 and 4 columns | Table | Links final diagnosis to specific patient columns. |\n| Clinical Phenotype (P3) | \"repeated episodes of pneumonia and chronic sputum production... chronic sinusitis... male infertility\" | Case Report: Patient 3 | Detailed individual clinical history for PCD patient. |\n| Diagnostic Finding (P3) | \"Electron microscopy... showed complete defects of inner dynein arms.\" | Case Report: Patient 3 | Specific TEM result linked to Patient 3. |\n| Clinical Phenotype (P4) | \"chronic sputum... chronic sinusitis... history of infertility\" | Case Report: Patient 4 | Detailed individual clinical history for PCD patient. |\n| Diagnostic Finding (P4) | \"Electron microscopy... showed partial defects of the outer and inner dynein arms.\" | Case Report: Patient 4 | Specific TEM result linked to Patient 4. |\n| Situs Inversus | \"HRCT showed visceral inversion.\" | Case Report: Patient 3 | Identifies situs abnormality in one PCD patient. |\n| Smoking Status | \"Ex-smoker (SI 50)\" for P3, \"Never\" for P4 | Table | Individual risk factor data available. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** No explicit mention of supplementary files containing additional patient data.\n- **Content included in Markdown:** N/A\n- **Potential additional patient data:** Unlikely, as the main text and table appear comprehensive for the reported cases.\n- **Requires further review:** No\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides clear, individualized data for two patients diagnosed with PCD. Key variables such as age, sex, smoking status, specific respiratory symptoms (cough, sputum, infections), upper airway symptoms (sinusitis), fertility issues, situs abnormalities, pulmonary function tests, and definitive TEM diagnostic results are all linked to specific patient identifiers (Patient 3 and Patient 4). This allows for the construction of high-quality patient-level records for the PCD dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "The Usefulness of a Transbronchial Lung Cryobiopsy for Diffuse Bronchiolitis",
+    "doi": "10.2169/internalmedicine.6028-20",
+    "pmid": "33281160",
+    "publication_year": 2020,
+    "country": "Japan",
+    "study_design": "Case Report",
+    "study_population": {
+      "total_population": 4,
+      "pcd_population": 2,
+      "non_pcd_population": 2,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Individual patients are clearly distinguished (Patient 1-4). For the two PCD patients, extensive clinical phenotypes, demographic data, and diagnostic results (TEM, PFTs, CT) are explicitly linked to each individual via a structured table and narrative case descriptions.",
+      "main_limitation": "No genetic data or nNO values reported. Onset ages are qualitative.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 4,
+      "patients_with_individual_phenotypes": 4,
+      "patients_with_individual_diagnostic_data": 4,
+      "patients_with_linked_clinical_and_diagnostic_data": 4,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "neonatal_history": {
+        "availability": "Unclear",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 4
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": null,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Narrative sections describe symptoms present prior to TBLC and final diagnosis (e.g., 'wet cough for a long time', 'chronic sinusitis', 'infertility').",
+      "limitations": "Exact age at symptom onset is not numerically specified for all patients, only duration or approximate start decade."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient 3 has PCD with specific clinical features",
+        "original_text": "A 52-year-old man... repeated episodes of pneumonia and chronic sputum production... chronic sinusitis and an obvious history of male infertility... HRCT showed visceral inversion... Electron microscopy... showed complete defects of inner dynein arms... we diagnosed the patient with PCD.",
+        "section_or_table": "Case Reports: Patient 3",
+        "interpretation": "Links demographics, respiratory/upper airway symptoms, fertility, situs inversus, and TEM findings to a single PCD patient."
+      },
+      {
+        "judgment": "Patient 4 has PCD with specific clinical features",
+        "original_text": "A 40-year-old man... chronic sputum... chronic sinusitis and a history of infertility... Electron microscopy... showed partial defects of the outer and inner dynein arms... we diagnosed the patient with PCD with constrictive bronchiolitis.",
+        "section_or_table": "Case Reports: Patient 4",
+        "interpretation": "Links demographics, respiratory/upper airway symptoms, fertility, and TEM findings to a single PCD patient."
+      },
+      {
+        "judgment": "Table provides structured individual data",
+        "original_text": "| Diagnosis | DPB | DPB | PCD | PCD |\\n| Age, years/sex | 70/man | 71/man | 52/man | 40/man |...",
+        "section_or_table": "Table. Clinical Characteristics.",
+        "interpretation": "Confirms that data points like age, sex, smoking, sinusitis, and TEM results are column-specific to each patient."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality, linkable patient-level data for two PCD cases including clinical phenotypes, demographics, and definitive diagnostic evidence (TEM)."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "33281160",
+    "model": "qwen3.8-flash",
+    "content_sha256": "f054bc270519e28d3024ce13effe24136afc41425c9c2509699a8737147d5163",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:53:19.456267+00:00"
+  }
+}

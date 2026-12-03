@@ -1,0 +1,463 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="oto270084" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">OTO Open</journal-id><journal-id journal-id-type="iso-abbrev">OTO Open</journal-id><journal-id journal-id-type="pmc-domain-id">3581</journal-id><journal-id journal-id-type="pmc-domain">opn</journal-id><journal-id journal-id-type="nlm-id">101717942</journal-id><journal-id journal-id-type="publisher-id">OTO2</journal-id><journal-title-group><journal-title>OTO Open</journal-title></journal-title-group><issn pub-type="epub">2473-974X</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11783683</article-id><article-id pub-id-type="pmcid-ver">PMC11783683.1</article-id><article-id pub-id-type="pmcaid">11783683</article-id><article-id pub-id-type="pmcaiid">11783683</article-id><article-id pub-id-type="pmid">39896853</article-id><article-id pub-id-type="doi">10.1002/oto2.70084</article-id><article-id pub-id-type="publisher-id">OTO270084</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Research</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Research</subject></subj-group></article-categories><title-group><article-title>Olfactory Dysfunction in Primary Ciliary Dyskinesia</article-title><alt-title alt-title-type="left-running-head">Farzal et al.</alt-title></title-group><contrib-group><contrib id="oto270084-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Farzal</surname><given-names initials="Z">Zainab</given-names></name><degrees>MD, MPH</degrees><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0003-2357-7294</contrib-id><xref rid="oto270084-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>ZFarzal1@gmail.com</email></address></contrib><contrib id="oto270084-cr-0002" contrib-type="author"><name name-style="western"><surname>Sullivan</surname><given-names initials="KM">Kelli M.</given-names></name><degrees>MPH</degrees><xref rid="oto270084-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="oto270084-cr-0003" contrib-type="author"><name name-style="western"><surname>Zariwala</surname><given-names initials="MA">Maimoona A.</given-names></name><degrees>PhD</degrees><xref rid="oto270084-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="oto270084-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="oto270084-cr-0004" contrib-type="author"><name name-style="western"><surname>Thorp</surname><given-names initials="BD">Brian D.</given-names></name><degrees>MD</degrees><xref rid="oto270084-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="oto270084-cr-0005" contrib-type="author"><name name-style="western"><surname>Senior</surname><given-names initials="BA">Brent A.</given-names></name><degrees>MD</degrees><xref rid="oto270084-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="oto270084-cr-0006" contrib-type="author"><name name-style="western"><surname>Ebert</surname><given-names initials="CS">Charles S.</given-names><suffix>Jr</suffix></name><degrees>MD, MPH</degrees><xref rid="oto270084-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="oto270084-cr-0007" contrib-type="author"><name name-style="western"><surname>Davis</surname><given-names initials="S">Stephanie</given-names></name><degrees>MD</degrees><xref rid="oto270084-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="oto270084-cr-0008" contrib-type="author"><name name-style="western"><surname>Leigh</surname><given-names initials="MW">Margaret W.</given-names></name><degrees>MD</degrees><xref rid="oto270084-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="oto270084-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="oto270084-cr-0009" contrib-type="author"><name name-style="western"><surname>Knowles</surname><given-names initials="MR">Michael R.</given-names></name><degrees>MD</degrees><xref rid="oto270084-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="oto270084-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="oto270084-cr-0010" contrib-type="author"><name name-style="western"><surname>Kimple</surname><given-names initials="AJ">Adam J.</given-names></name><degrees>MD, PhD</degrees><xref rid="oto270084-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="oto270084-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib></contrib-group><aff id="oto270084-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Otolaryngology–Head and Neck Surgery</named-content>
+<institution>University of Texas Southwestern Medical Center</institution>
+<city>Dallas</city>
+<named-content content-type="country-part">Texas</named-content>
+<country country="US">USA</country>
+</aff><aff id="oto270084-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Marsico Lung Institute/Cystic Fibrosis Center</named-content>
+<institution>University of North Carolina at Chapel Hill</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><aff id="oto270084-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics, Division of Pediatric Pulmonology</named-content>
+<institution>University of North Carolina at Chapel Hill</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><aff id="oto270084-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Otolaryngology–Head and Neck Surgery</named-content>
+<institution>University of North Carolina at Chapel Hill</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><aff id="oto270084-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine, Division of Pulmonary Diseases and Critical Care Medicine</named-content>
+<institution>University of North Carolina at Chapel Hill</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Corresponding Author:</bold> Zainab Farzal, MD, MPH, Department of Otolaryngology–Head and Neck Surgery, University of Texas Southwestern Medical Center, 22001 Inwood Rd, Dallas, TX 75390, USA.<break/>
+Email: <email>ZFarzal1@gmail.com</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>31</day><month>1</month><year>2025</year></pub-date><pub-date pub-type="collection"><season>Jan-Mar</season><year>2025</year></pub-date><volume>9</volume><issue seq="20">1</issue><issue-id pub-id-type="pmc-issue-id">478301</issue-id><issue-id pub-id-type="doi">10.1002/oto2.v9.1</issue-id><elocation-id>e70084</elocation-id><history><date date-type="rev-recd"><day>23</day><month>12</month><year>2024</year></date><date date-type="received"><day>01</day><month>10</month><year>2024</year></date><date date-type="accepted"><day>14</day><month>1</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>31</day><month>01</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>31</day><month>01</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-06-07 03:25:18.560"><day>07</day><month>06</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). OTO Open published by Wiley Periodicals LLC on behalf of American Academy of Otolaryngology–Head and Neck Surgery Foundation.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="OTO2-9-e70084.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:OTO2-9-e70084.pdf"/><abstract><title>Abstract</title><sec id="oto270084-sec-0010"><title>Objective</title><p>Individuals with primary ciliary dyskinesia (PCD) frequently report olfactory dysfunction, yet this deficit is poorly documented. The purpose of this study was to characterize the presence and degree of olfactory dysfunction in PCD compared to controls and determine whether certain PCD genes are associated with worse olfaction.</p></sec><sec id="oto270084-sec-0020"><title>Study Design</title><p>A prospective cohort study.</p></sec><sec id="oto270084-sec-0030"><title>Setting</title><p>Tertiary referral center.</p></sec><sec id="oto270084-sec-0040"><title>Methods</title><p>We administered the University of Pennsylvania Smell Identification Test (UPSIT) to individuals with PCD. Participants were divided into 3 age groups (15‐29 years, 30‐44 years, and 45+ years) and compared to age‐ and sex‐matched normal controls (n = 2170).</p></sec><sec id="oto270084-sec-0050"><title>Results</title><p>Twenty‐nine individuals with PCD (8 males and 21 females) met the criteria (median age: 38 years; interquartile range: 22‐47). Only 27.6% of patients with PCD had UPSIT scores within the normosmia range. The UPSIT median scores of each PCD age group were significantly lower than the median scores of the controls (<italic toggle="yes">P</italic> &lt; .0001 for each age group). UPSIT scores generally worsened with age: mean 33 (mild hyposmia) for 15 to 29 years, 26.8 (moderate hyposmia) for 30 to 44 years, and 20.9 (severe hyposmia) for 45+ years. The most common genes coded were absent inner dynein arm/microtubule disorientation (IDA/MTD) defect (11/24, 45.8%), followed by absent outer dynein arm defect (8/24, 33.3%). The <italic toggle="yes">CCDC39</italic> gene (IDA/MTD) was associated with worse olfactory dysfunction.</p></sec><sec id="oto270084-sec-0060"><title>Conclusion</title><p>Individuals with PCD have a substantially higher prevalence and degree of olfactory dysfunction compared to age‐matched controls. Our study is the first to report greater olfactory dysfunction with age in PCD patients, highlighting an important area for research.</p></sec></abstract><kwd-group><kwd id="oto270084-kwd-0001">chronic rhinosinusitis</kwd><kwd id="oto270084-kwd-0002">motility disorder</kwd><kwd id="oto270084-kwd-0003">primary ciliary dyskinesia</kwd></kwd-group><counts><fig-count count="2"/><table-count count="3"/><page-count count="6"/><word-count count="4014"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>January-March 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.3 mode:remove_FC converted:31.01.2025</meta-value></custom-meta></custom-meta-group></article-meta></front><body><p>First described in 1933, primary ciliary dyskinesia (PCD) is characterized by bronchiectasis, sinusitis, and otologic disease, with approximately half of patients having an organ laterality defect.<xref rid="oto270084-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="oto270084-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> PCD is a rare genetic disorder of mucociliary clearance (estimated prevalence of 1 in 10,000 to 1 in 20,000)<xref rid="oto270084-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="oto270084-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> that is predominantly autosomal recessive, although other modes of inheritance have also been described.</p><p>The cytoskeletal structure (axoneme) of motile cilia consists of 9 outer doublets of microtubules encircling a central pair of microtubules: the classically described “9 + 2” ciliary ultrastructural configuration.<xref rid="oto270084-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Mutations implicated in PCD can occur in genes related to the structure or function of motile cilia, genes involved in ciliary beat coordination, or genes involved in ciliogenesis.<xref rid="oto270084-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Genetic heterogeneity is common in PCD, and over 50 PCD‐causing genes have been identified.</p><p>Chronic rhinosinusitis (CRS) is observed in the vast majority of adult patients with PCD.<xref rid="oto270084-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="oto270084-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="oto270084-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Over half of pre‐school‐aged children with PCD have pansinusitis by pre‐school,<xref rid="oto270084-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> with an increase in prevalence to over 80% during the school‐age years.<xref rid="oto270084-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="oto270084-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> Sinonasal polyps have been reported in PCD patients with CRS<xref rid="oto270084-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>; however, most studies suggest infrequent occurrence in this population.<xref rid="oto270084-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="oto270084-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> From clinical observation, olfactory dysfunction is common in PCD; however, few studies have highlighted the prevalence or degree of clinical impairment.<xref rid="oto270084-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="oto270084-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+</p><p>Olfaction is critical in detecting potentially harmful substances such as gas, smoke, or spoiled food while modulating social and emotional behavior.<xref rid="oto270084-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> Prior research has demonstrated greater safety concerns, decreased quality of life, and increased disability in activities of daily living in individuals with olfactory dysfunction.<xref rid="oto270084-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="oto270084-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Olfaction occurs in the olfactory cleft of the nasal cavity, and mucociliary clearance has a critical role in maintaining the health of the sinonasal mucosa. Given the importance of the sense of smell and the minimal research evaluating olfactory dysfunction in individuals with PCD, the objective of this study was to characterize the presence and degree of olfactory dysfunction in patients with PCD compared to controls.</p><sec sec-type="methods" id="oto270084-sec-0080"><title>Methods</title><p>We performed an institutional review board (IRB)‐approved (IRB# 98‐1015, The University of North Carolina at Chapel Hill) prospective cohort study of patients with PCD presenting to the Clinical and Translational Research Center, Adult Pulmonology Clinic, or the Children's Hospital Specialty Clinic at the University of North Carolina at Chapel Hill, a nationally recognized Primary Ciliary Dyskinesia Foundation (PCDF) center in 2015. All patients were screened by expert clinicians and met diagnostic criteria for PCD based on clinical phenotype and additional lab tests (nasal nitric oxide [nNO] measurements, ciliary ultrastructure, and/or genetics).<xref rid="oto270084-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Patients without the aforementioned diagnostic criteria and those who had a clinical phenotype of cystic fibrosis were excluded from the study. Electron microscopy (EM) was employed to identify ciliary ultrastructural defects. However, while it has been considered the “gold standard” for diagnosis in the past, at least 30% of PCD patients have normal ultrastructure on EM; thus, nNO measurements and genetic testing were simultaneously used.<xref rid="oto270084-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> The following PCD defects on EM and their associated genes were tested for:
+<list list-type="bullet"><list-item><p>Outer dynein arm (ODA) defect: <italic toggle="yes">DNAH5, DNAI1, DNAI2, DNAL1, NME8, CCDC114, CCDC151, ARMC4</italic>
+</p></list-item><list-item><p>ODA + inner dynein arm (IDA) defect: <italic toggle="yes">DNAAF1, DNAAF2, DNAAF3, LRRC6, C21orf59, DNAAF5</italic> (HEATR2), <italic toggle="yes">ZMYND10, DNAAF5</italic> (DYX1C1), <italic toggle="yes">SPAG1, CCDC103</italic>
+</p></list-item><list-item><p>IDA defect + microtubule disorganization (MTD) defect: <italic toggle="yes">CCDC39, CCDC40</italic>
+</p></list-item><list-item><p>Radial spoke/central pair defect: <italic toggle="yes">RSPH1, RSPH3, RSPH4A, RSPH9, HYDIN</italic>
+</p></list-item><list-item><p>Normal EM: <italic toggle="yes">DNAH11, CFAP57</italic>
+</p></list-item><list-item><p>EM not available: <italic toggle="yes">DNAH1, DNAH8</italic>
+</p></list-item></list>
+</p><p>Informed consent was obtained, and the University of Pennsylvania Smell Identification Test (UPSIT)<xref rid="oto270084-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> was administered to adolescents and adults (N = 29). UPSIT is a validated, 40‐odorant forced‐choice odor identification test with scores ranging from 0 to 40. It was chosen due to its ease of administration, high reliability (test–retest Pearson's <italic toggle="yes">r</italic> = 0.94), and ability to classify the extent of olfactory function ranging from mild hyposmia to anosmia.<xref rid="oto270084-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="oto270084-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="oto270084-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> The degree of olfactory dysfunction on UPSIT accounts for sex‐based differences in olfaction with slight variation in score ranges based on sex and age.<xref rid="oto270084-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> These UPSIT score ranges include the following: normosmia—males 34 to 40, females 35 to 40; mild hyposmia—males 30 to 33, females 31 to 34; moderate hyposmia—males 26 to 29, females 26 to 30; severe hyposmia—19 to 25 for both; total anosmia—6 to 18 for both; and probable malingering—0 to 5 for both.<xref rid="oto270084-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+</p><p>Our “control” group was derived from the UPSIT male and female olfactory dysfunction normograms that include 25th, 50th, and 75th percentile UPSIT scores for over 4000 individuals between the ages of 4 and 99 years.<xref rid="oto270084-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> The “control” group consisted of sex‐ and age‐matched groups derived from these normograms. Since the normograms were more reliable for determining olfactory dysfunction for ages 15 and older,<xref rid="oto270084-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> we included 29 individuals with PCD over the age of 15 years for the comparison analysis.</p><p>UPSIT scores were divided into 3 age‐based groups—15 to 29 years, 30 to 44 years, and 45+ years—and compared to age‐ and sex‐matched normative olfaction data. Because the normograms provided UPSIT scores by percentile over 5‐year age bins, we computed weighted medians over three 5‐year ranges for comparison to the PCD cohort, adjusting for the total number of subjects in the normogram for each of the included age ranges. For example, the median UPSIT score was calculated based on the weighted average of the median UPSIT scores for 15 to 19, 20 to 24, and 25 to 29‐year‐old male and female controls when comparing the 15 to 29‐year‐old PCD cohort.</p><p>Statistical analysis was performed utilizing STATA<sup>TM</sup> 15 software (Stata Corporation). Data were extrapolated from the normograms for the control group as described. Due to significant differences in sample size and non‐normal UPSIT distributions in the 2 analyzed groups, nonparametric Wilcoxon rank‐sum tests were used to compare the differences in UPSIT scores between the 2 groups within each age range. UPSIT scores and age in the PCD cohort were also correlated using Spearman's rank correlation coefficient. Spearman's rank correlation was chosen because the data did not meet the assumptions of linearity or have a normal distribution. Sex‐stratified correlation coefficients were not calculated between UPSIT and age in the PCD cohort due to low fidelity resulting from the small total number of male subjects in the study. A <italic toggle="yes">P</italic> value of &lt;.05 was considered statistically significant. Due to high variability in the PCD genes and EM findings, descriptive statistics were performed to assess the correlation with the extent of hyposmia.</p></sec><sec sec-type="results" id="oto270084-sec-0090"><title>Results</title><p>Twenty‐nine individuals with PCD completed UPSITs, including 8 males and 21 females, with a median age of 38 years (interquartile range: 22‐47 years). Twenty patients (68.9%) had previously undergone functional endoscopic sinus surgery. Additional demographic and baseline characteristics are described in Table <xref rid="oto270084-tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="oto270084-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>PCD Patient Characteristics</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="char" char="(" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">PCD patient characteristics</th><th align="center" valign="bottom" rowspan="1" colspan="1">N (%)</th></tr></thead><tbody valign="top"><tr><td colspan="2" align="left" valign="top" rowspan="1">Sex</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Male</td><td align="char" valign="top" rowspan="1" colspan="1">8 (27.6%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Female</td><td align="char" valign="top" rowspan="1" colspan="1">21 (72.4%)</td></tr><tr><td colspan="2" align="left" valign="top" rowspan="1">Age</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">15‐29 y</td><td align="char" valign="top" rowspan="1" colspan="1">12 (41.4%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">30‐44 y</td><td align="char" valign="top" rowspan="1" colspan="1">9 (31.0%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">45+ y</td><td align="char" valign="top" rowspan="1" colspan="1">8 (27.6%)</td></tr><tr><td colspan="2" align="left" valign="top" rowspan="1">Race</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Caucasian</td><td align="char" valign="top" rowspan="1" colspan="1">29 (100%)</td></tr><tr><td colspan="2" align="left" valign="top" rowspan="1">Ethnicity</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Hispanic</td><td align="char" valign="top" rowspan="1" colspan="1">1 (3.4%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Non‐Hispanic</td><td align="char" valign="top" rowspan="1" colspan="1">28 (96.6%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">History of prior FESS</td><td align="char" valign="top" rowspan="1" colspan="1">20 (68.9%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">History of polyps<xref rid="oto270084-tbl1-note-0002" ref-type="table-fn">*</xref>
+</td><td align="char" valign="top" rowspan="1" colspan="1">8 (27.6%)</td></tr><tr><td colspan="2" align="left" valign="top" rowspan="1">Overall classification of olfactory dysfunction<xref rid="oto270084-tbl1-note-0003" ref-type="table-fn">**</xref>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Normosmia</td><td align="char" valign="top" rowspan="1" colspan="1">8 (27.6%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Mild hyposmia</td><td align="char" valign="top" rowspan="1" colspan="1">9 (31.0%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Moderate hyposmia</td><td align="char" valign="top" rowspan="1" colspan="1">4 (13.8%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Severe hyposmia</td><td align="char" valign="top" rowspan="1" colspan="1">2 (6.9%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Anosmia</td><td align="char" valign="top" rowspan="1" colspan="1">6 (20.7%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Malingering</td><td align="char" valign="top" rowspan="1" colspan="1">0 (0%)</td></tr></tbody></table><table-wrap-foot><fn id="oto270084-tbl1-note-0001"><p>Abbreviations: FESS, functional endoscopic sinus surgery; PCD, primary ciliary dyskinesia.</p></fn><fn id="oto270084-tbl1-note-0002"><label>*</label><p>Patient‐reported history of polyps.</p></fn><fn id="oto270084-tbl1-note-0003"><label>**</label><p>Based on UPSIT score ranges.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>The PCD UPSIT score distribution is shown in <bold>Figure</bold> <xref rid="oto270084-fig-0001" ref-type="fig">1</xref>. About 27.6% of patients (8 individuals) with PCD had no olfactory dysfunction (<bold>Table</bold> <xref rid="oto270084-tbl-0001" ref-type="table">1</xref>). PCD median scores were significantly lower (worse) compared to controls (<italic toggle="yes">P</italic> &lt; .0001 for each age group; <bold>Table</bold> <xref rid="oto270084-tbl-0002" ref-type="table">2</xref>). Additionally, even 75th percentile PCD UPSIT scores were below the 25th percentile of normative data for each range (<bold>Table</bold> <xref rid="oto270084-tbl-0002" ref-type="table">2</xref>
+<bold>)</bold>. UPSIT scores generally decreased (worsened) with increasing age: median 33 (mild hyposmia) for 15 to 29 years, 27 (moderate hyposmia) for 20 to 44 years, and 17.5 (severe hyposmia) for 45+ years in the PCD group. Although the control group UPSIT scores also decreased as participant age increased, they were relatively stable (<bold>Table</bold> <xref rid="oto270084-tbl-0002" ref-type="table">2</xref> and <bold>Figure</bold> <xref rid="oto270084-fig-0002" ref-type="fig">2</xref>). The Spearman's rank correlation coefficient for age and UPSIT score was −0.47 (<italic toggle="yes">P</italic> = .010).</p><fig position="float" fig-type="Figure" id="oto270084-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>UPSIT score distribution among subjects with PCD. PCD, primary ciliary dyskinesia; UPSIT, University of Pennsylvania Smell Identification Test.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="OTO2-9-e70084-g001.jpg"/></fig><table-wrap position="float" id="oto270084-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>PCD Versus Control Group 25th Percentile, Median, and 75th Percentile UPSIT Scores</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th colspan="2" style="border-bottom:solid 1px #000000" align="center" valign="bottom" rowspan="1">25th percentile UPSIT score</th><th colspan="2" style="border-bottom:solid 1px #000000" align="center" valign="bottom" rowspan="1">Median (50th percentile) UPSIT score</th><th colspan="2" style="border-bottom:solid 1px #000000" align="center" valign="bottom" rowspan="1">75th percentile UPSIT score</th><th align="center" valign="bottom" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">PCD</th><th align="center" valign="bottom" rowspan="1" colspan="1">Control</th><th align="center" valign="bottom" rowspan="1" colspan="1">PCD</th><th align="center" valign="bottom" rowspan="1" colspan="1">Control</th><th align="center" valign="bottom" rowspan="1" colspan="1">PCD</th><th align="center" valign="bottom" rowspan="1" colspan="1">Control</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">P</italic> value<xref rid="oto270084-tbl2-note-0002" ref-type="table-fn">*</xref>
+</th></tr></thead><tbody valign="top"><tr><td align="left" colspan="8" valign="top" rowspan="1">Age range</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">15‐29 y</td><td align="center" valign="top" rowspan="1" colspan="1">30.5</td><td align="center" valign="top" rowspan="1" colspan="1">35</td><td align="center" valign="top" rowspan="1" colspan="1">33</td><td align="center" valign="top" rowspan="1" colspan="1">36.8</td><td align="center" valign="top" rowspan="1" colspan="1">30.5</td><td align="center" valign="top" rowspan="1" colspan="1">38</td><td align="center" valign="top" rowspan="1" colspan="1">&lt;.0001</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">30‐44 y</td><td align="center" valign="top" rowspan="1" colspan="1">21</td><td align="center" valign="top" rowspan="1" colspan="1">34.8</td><td align="center" valign="top" rowspan="1" colspan="1">27</td><td align="center" valign="top" rowspan="1" colspan="1">36.7</td><td align="center" valign="top" rowspan="1" colspan="1">32.5</td><td align="center" valign="top" rowspan="1" colspan="1">37.9</td><td align="center" valign="top" rowspan="1" colspan="1">&lt;.0001</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">45+ y</td><td align="center" valign="top" rowspan="1" colspan="1">11.5</td><td align="center" valign="top" rowspan="1" colspan="1">32.4</td><td align="center" valign="top" rowspan="1" colspan="1">17.5</td><td align="center" valign="top" rowspan="1" colspan="1">35.2</td><td align="center" valign="top" rowspan="1" colspan="1">32.8</td><td align="center" valign="top" rowspan="1" colspan="1">37</td><td align="center" valign="top" rowspan="1" colspan="1">&lt;.0001</td></tr></tbody></table><table-wrap-foot><fn id="oto270084-tbl2-note-0001"><p>Abbreviations: PCD, primary ciliary dyskinesia; UPSIT, University of Pennsylvania Smell Identification Test.</p></fn><fn id="oto270084-tbl2-note-0002"><label>*</label><p>
+<italic toggle="yes">P</italic> values compare the median scores between the 2 groups using a Wilcoxon rank‐sum test.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="Figure" id="oto270084-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>UPSIT scores and age among the PCD cohort. The Spearman's rank correlation coefficient was −0.47 (<italic toggle="yes">P</italic> = .010). UPSIT, University of Pennsylvania Smell Identification Test.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="OTO2-9-e70084-g002.jpg"/></fig><p>The genetic and ultrastructural defects in this population were heterogeneous. The combination of inner dynein arm/microtubule disorientation (IDA/MTD) abnormalities corresponding to <italic toggle="yes">CCDC39</italic> and <italic toggle="yes">CCDC40</italic> mutations were most common (11/24, 45.8%). The mean UPSIT score for the CCDC39 group (22.2 ± 11.7) was lower (worse) than that for the <italic toggle="yes">CCDC40</italic> group (31.2 ± 3.4) without a significant age‐ or sex‐related difference in the 2 groups (<bold>Table</bold> <xref rid="oto270084-tbl-0003" ref-type="table">3</xref>). Overall, patients with ODA mutations had higher UPSIT scores compared to patients with IDA/MTD and ODA/IDA mutations (<bold>Table</bold> <xref rid="oto270084-tbl-0003" ref-type="table">3</xref>). The historically most common ODA mutations noted in PCD accounted for 8/24 patients with PCD. One patient had an abnormality of the central apparatus on EM. Finally, 3/24 patients had normal EM findings in the setting of known genetic mutations. A history of sinus surgery (as a surrogate for greater severity of CRS) had no correlation with any particular gene (<bold>Table</bold> <xref rid="oto270084-tbl-0003" ref-type="table">3</xref>). Patient‐specific data are listed in Supplemental Table <xref rid="oto270084-suppl-0001" ref-type="supplementary-material">S1</xref>, available online.</p><table-wrap position="float" id="oto270084-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>UPSIT Scores by PCD Genes/Electron Microscopy Findings and History of FESS</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Electron microscopy (gene correlate)</th><th align="center" valign="bottom" rowspan="1" colspan="1">N</th><th align="center" valign="bottom" rowspan="1" colspan="1">% Female</th><th align="center" valign="bottom" rowspan="1" colspan="1">Mean age (St. Dev)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Mean UPSIT (St. Dev)</th><th align="center" valign="bottom" rowspan="1" colspan="1">% sinus surgery</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">IDA/MTD mutations</td><td align="center" valign="top" rowspan="1" colspan="1">11</td><td align="center" valign="top" rowspan="1" colspan="1">64%</td><td align="center" valign="top" rowspan="1" colspan="1">39 (9.8)</td><td align="center" valign="top" rowspan="1" colspan="1">26.3 (9.8)</td><td align="center" valign="top" rowspan="1" colspan="1">64%</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">CCDC39</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">6</td><td align="center" valign="top" rowspan="1" colspan="1">67%</td><td align="center" valign="top" rowspan="1" colspan="1">39.7 (19.1)</td><td align="center" valign="top" rowspan="1" colspan="1">22.2 (11.7)</td><td align="center" valign="top" rowspan="1" colspan="1">67%</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">CCDC40</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">5</td><td align="center" valign="top" rowspan="1" colspan="1">60%</td><td align="center" valign="top" rowspan="1" colspan="1">38.2 (18.8)</td><td align="center" valign="top" rowspan="1" colspan="1">31.2 (3.4)</td><td align="center" valign="top" rowspan="1" colspan="1">60%</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">ODA/IDA mutations</td><td align="center" valign="top" rowspan="1" colspan="1">4</td><td align="center" valign="top" rowspan="1" colspan="1">100%</td><td align="center" valign="top" rowspan="1" colspan="1">43.75 (0.5)</td><td align="center" valign="top" rowspan="1" colspan="1">22.3 (8.4)</td><td align="center" valign="top" rowspan="1" colspan="1">75%</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF3</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">100%</td><td align="center" valign="top" rowspan="1" colspan="1">43.5 (0.7)</td><td align="center" valign="top" rowspan="1" colspan="1">29 (4.2)</td><td align="center" valign="top" rowspan="1" colspan="1">50%</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF4</italic> (DYX1C1)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">100%</td><td align="center" valign="top" rowspan="1" colspan="1">44</td><td align="center" valign="top" rowspan="1" colspan="1">13</td><td align="center" valign="top" rowspan="1" colspan="1">100%</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Unsolved ODA/IDA</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">100%</td><td align="center" valign="top" rowspan="1" colspan="1">44</td><td align="center" valign="top" rowspan="1" colspan="1">18</td><td align="center" valign="top" rowspan="1" colspan="1">100%</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">ODA mutations</td><td align="center" valign="top" rowspan="1" colspan="1">8</td><td align="center" valign="top" rowspan="1" colspan="1">75%</td><td align="center" valign="top" rowspan="1" colspan="1">31.1 (12.4)</td><td align="center" valign="top" rowspan="1" colspan="1">32.5 (5.6)</td><td align="center" valign="top" rowspan="1" colspan="1">62.5%</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH5</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">5</td><td align="center" valign="top" rowspan="1" colspan="1">80%</td><td align="center" valign="top" rowspan="1" colspan="1">33 (15.6)</td><td align="center" valign="top" rowspan="1" colspan="1">31.6 (7.2)</td><td align="center" valign="top" rowspan="1" colspan="1">60%</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAI1</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">0%</td><td align="center" valign="top" rowspan="1" colspan="1">21</td><td align="center" valign="top" rowspan="1" colspan="1">34</td><td align="center" valign="top" rowspan="1" colspan="1">0%</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Unsolved ODA</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">100%</td><td align="center" valign="top" rowspan="1" colspan="1">31.5 (12.0)</td><td align="center" valign="top" rowspan="1" colspan="1">34 (1.4)</td><td align="center" valign="top" rowspan="1" colspan="1">100%</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">ODA mutation with normal ultrastructure</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">50%</td><td align="center" valign="top" rowspan="1" colspan="1">20 (2.8)</td><td align="center" valign="top" rowspan="1" colspan="1">34 (1.4)</td><td align="center" valign="top" rowspan="1" colspan="1">0%</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH11</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">50%</td><td align="center" valign="top" rowspan="1" colspan="1">20 (2.8)</td><td align="center" valign="top" rowspan="1" colspan="1">34 (1.4)</td><td align="center" valign="top" rowspan="1" colspan="1">0%</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Normal/near‐normal</td><td align="center" valign="top" rowspan="1" colspan="1">4</td><td align="center" valign="top" rowspan="1" colspan="1">75%</td><td align="center" valign="top" rowspan="1" colspan="1">41.2 (18.0)</td><td align="center" valign="top" rowspan="1" colspan="1">24.5 (10.3)</td><td align="center" valign="top" rowspan="1" colspan="1">100%</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">RSPH4</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">100%</td><td align="center" valign="top" rowspan="1" colspan="1">37</td><td align="center" valign="top" rowspan="1" colspan="1">27</td><td align="center" valign="top" rowspan="1" colspan="1">100%</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">CFAP57</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">0%</td><td align="center" valign="top" rowspan="1" colspan="1">39</td><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">100%</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Unsolved</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">100%</td><td align="center" valign="top" rowspan="1" colspan="1">44.5 (30.4)</td><td align="center" valign="top" rowspan="1" colspan="1">23.5 (17.7)</td><td align="center" valign="top" rowspan="1" colspan="1">100%</td></tr></tbody></table><table-wrap-foot><fn id="oto270084-tbl3-note-0002"><p>There were 5 patients who did not test positive for the known genes above but otherwise met the phenotype of PCD. Of these, 3 patients had defects noted on electron microscopy. One patient had 4 siblings with diagnosed PCD, so further testing was not initiated. One patient had low nasal nitric oxide levels but tested negative for all known PCD genes with negative electron microscopy.</p></fn><fn id="oto270084-tbl3-note-0001"><p>Abbreviations: CA, central apparatus; EM, electron microscopy; IDA, inner dynein arm; MTD, microtubule disorganization; ODA, outer dynein arm.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec sec-type="discussion" id="oto270084-sec-0100"><title>Discussion</title><p>Our findings suggest that individuals with PCD have a much higher prevalence and degree of olfactory dysfunction compared to age‐matched controls. This difference in olfaction is particularly more profound in older age groups. Although we demonstrate a weak negative correlation (<italic toggle="yes">ρ</italic> = −0.47) between age and UPSIT scores, we had relatively few patients in the 45+ age category (N = 8). Therefore, a sample size with a large older population with PCD may demonstrate a stronger correlation.</p><p>One other group has studied olfaction in individuals with PCD. Pifferi et al<xref rid="oto270084-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> analyzed olfactory dysfunction in a mixed group of children and adults with PCD using the Sniffin' Sticks Extended Test with CRS patients as the primary comparison group. They demonstrated greater prevalence of anosmia and hyposmia in the PCD group compared to CRS (29% anosmia and 45% hyposmia in PCD compared to 24% hyposmia and no anosmia in CRS).<xref rid="oto270084-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> However, they did not report CRS‐related characteristics of the CRS cohort except for Lund‐Mackay scores, which were comparable between the 2 groups.<xref rid="oto270084-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> Notably, the study observed a similar prevalence of olfactory dysfunction to CRS in a subset of PCD patients with the DNAH11 mutation, highlighting that mutations in different genes may differentially affect olfaction.<xref rid="oto270084-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> A 2018 editorial by Rimmer discussed preliminary findings of their study demonstrating a 74% prevalence of anosmia and hyposmia compared to 24% in non‐PCD sinusitis.<xref rid="oto270084-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> Although comparisons of olfactory dysfunction in PCD and CRS are useful, a comparison to healthy controls best contextualizes olfaction in PCD, particularly given the scarce clinical literature.</p><p>Prior studies have not elucidated an association between certain PCD genes and worse olfaction. In this study, the <italic toggle="yes">CCDC39</italic> gene group (N = 6) had a much lower or worse UPSIT score compared to the <italic toggle="yes">CCDC40</italic> gene group, which has the same ultrastructural defect, as well as compared to all other genes studied. It is unclear why this would be the case, and further studies should assess the degree of CRS and olfactory dysfunction based on the genetic defect in a larger cohort. Overall, ODA defects are the first identified and thought to be the most common ultrastructural defects in PCD.<xref rid="oto270084-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> In this study, genes associated with the IDA/MTD ultrastructural defect group were the most common, followed by genes associated with ODA defects alone (<bold>Table</bold> <xref rid="oto270084-tbl-0003" ref-type="table">3</xref>). New genes implicated in PCD have been discovered in recent years, while some remain unknown and are active subjects of scientific investigation. Three individuals in this study who had dynein defects on EM tested negative for the known genes.</p><p>Olfactory dysfunction in CRS patients can occur because of a sensorineural or conductive loss. In patients with severe sinonasal edema or nasal polyposis, odorants can be physically blocked from delivery to the olfactory cleft.<xref rid="oto270084-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="oto270084-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> Additionally, after years of recurrent infections and inflammation, it is thought that olfactory dysfunction can progress to a sensorineural loss whereby damage to olfactory epithelium and/or olfactory sensory neurons results in olfactory dysfunction.<xref rid="oto270084-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="oto270084-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> It remains unknown if the olfactory impairment in PCD patients is simply because of chronic inflammation and mucosal disease or if a subset of PCD genes are also expressed in the olfactory epithelium and may alter olfactory function in a unique manner. Longitudinal olfaction data and larger studies that can be stratified by gene mutations are needed to better define the mechanisms underlying olfactory dysfunction in patients with PCD. This information will help optimize treatment and counsel patients.</p><p>This study had several limitations. First, we extrapolated our control data from normograms instead of using community controls. Although extrapolation is associated with some level of estimation or predictive error, it allowed us to have a much larger control group to better define olfactory dysfunction stratified by sex and age. We combined our male and female PCD data due to the low number of males in the PCD cohort (N = 8). We acknowledge the significance of sex‐based analysis, particularly given slight differences in olfaction between males and females, and hope to expand our cohort to be able to analyze and account for this variation in the future. Control group UPSIT scores were weighted based on both age and sex for comparison to the combined male and female PCD cohort to account for sex‐based differences. The <italic toggle="yes">CCDC39</italic> gene group that had greater hyposmia was small (only 6 participants); therefore, a larger sample size is needed to confirm this finding. Additionally, the data included Caucasian patients only; however, the data set was closely representative of the predominantly Caucasian race distribution of PCD in the literature. Because this study was conducted predominantly in a pulmonary clinic environment, some CRS‐related details including Lund‐McKay and Lund‐Kennedy scores were not captured to highlight the degree of CRS severity on imaging and endoscopy, respectively. However, this study demonstrates the presence of olfactory dysfunction and CRS in a typical PCD follow‐up clinic. Finally, the available data in this study are cross‐sectional, and future longitudinal studies that also include CRS severity measures are needed to more closely analyze the relationship between age and UPSIT score in PCD patients.</p><p>Individuals with PCD have a substantially higher prevalence and degree of olfactory dysfunction compared to age‐matched controls. Our study is the first to suggest an accelerated deterioration in olfaction with age among PCD patients, highlighting an important area for further study in a larger PCD cohort. Future studies should also assess the degree of olfactory dysfunction by PCD gene mutation to better define treatment targets.</p></sec><sec id="oto270084-sec-0120"><title>Author Contributions</title><p>
+<bold>Zainab Farzal</bold>, concept, data analysis, draft of manuscript, final approval; <bold>Kelli M. Sullivan</bold>, design, data acquisition, review/approval of manuscript; <bold>Maimoona A. Zariwala</bold>, design, acquisition and interpretation, review/approval of manuscript; <bold>Brian D. Thorp</bold>, interpretation, review/approval of manuscript; <bold>Brent A. Senior</bold>, interpretation, review/approval of manuscript; <bold>Charles S. Ebert Jr</bold>, interpretation, review/approval of manuscript; <bold>Stephanie Davis</bold>: design, data acquisition/interpretation, review/approval of manuscript; <bold>Margaret W. Leigh</bold>, design, concept, data analysis/interpretation, design, data acquisition, review/approval of manuscript; <bold>Michael R. Knowles</bold>, design, concept, data analysis/interpretation, design, data acquisition, review/approval of manuscript; <bold>Adam J. Kimple</bold>, design, concept, data analysis/interpretation, design, data acquisition, review/approval of manuscript.</p></sec><sec id="oto270084-sec-0130"><title>Disclosures</title><sec sec-type="COI-statement" id="oto270084-sec-0140"><title>Competing interests</title><p>None.</p></sec><sec id="oto270084-sec-0150"><title>Funding source</title><p>This work was supported by R01HL071798 on the study of Primary Ciliary Dyskinesia by the National Heart, Lung, and Blood Institute and the Genetic Disorders of Mucociliary Clearance (U54HL096458) grant. The U54HL096458 grant is a part of the NCATS Rare Diseases Clinical Research Network (RDCRN). RDCRN is an initiative of the Office of Rare Diseases Research (ORDR), NCATS, funded through a collaboration between NCATS and NHLBI. It was also supported by the National Center for Advancing Translational Sciences, National Institutes of Health, through grant KL2TR002490. Dr. Farzal gratefully acknowledges support from the NIH National Institute on Deafness and Other Communication Disorders (NIDCD) Training Grant 5T32DC005360 to the University of North Carolina at the time this research was conducted. The content is solely the responsibility of the authors and does not necessarily represent the official views of the NIH.</p></sec></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="oto270084-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting information.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="OTO2-9-e70084-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ref-list content-type="cited-references" id="oto270084-bibl-0001"><title>References</title><ref id="oto270084-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="oto270084-cit-0001">
+<string-name name-style="western">
+<surname>Kartagener</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Zur Pathogenese der Bronchiektasien. I. Mitteilung</article-title>. <source>Bronchiektasien bei situs viscerum inversus Beitr Klin Tuberk</source>. <year>1933</year>; <volume>83</volume>:<fpage>498</fpage>‐<lpage>501</lpage>.</mixed-citation></ref><ref id="oto270084-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="oto270084-cit-0002">
+<string-name name-style="western">
+<surname>Afzelius</surname>
+<given-names>BA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Srurgess</surname>
+<given-names>JM</given-names>
+</string-name>. <article-title>The immotile‐cilia syndrome: a microtubule‐associated defect</article-title>. <source>Crit Rev Biochem</source>. <year>1985</year>;<volume>19</volume>:<fpage>63</fpage>‐<lpage>87</lpage>.<pub-id pub-id-type="pmid">3907978</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3109/10409238509086788</pub-id></mixed-citation></ref><ref id="oto270084-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="oto270084-cit-0003">
+<string-name name-style="western">
+<surname>Katsuhara</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kawamoto</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wakabayashi</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Belsky</surname>
+<given-names>JL</given-names>
+</string-name>. <article-title>Situs inversus totalis and Kartagener's syndrome in a Japanese population</article-title>. <source>Chest</source>. <year>1972</year>;<volume>61</volume>:<fpage>56</fpage>‐<lpage>61</lpage>.<pub-id pub-id-type="pmid">4538074</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1378/chest.61.1.56</pub-id></mixed-citation></ref><ref id="oto270084-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="oto270084-cit-0004">
+<string-name name-style="western">
+<surname>Torgersen</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Transposition of viscera—bronchiectasis and nasal polyps</article-title>. <source>Acta Radiol</source>. <year>1947</year>;<volume>28</volume>:<fpage>17</fpage>‐<lpage>24</lpage>.<pub-id pub-id-type="pmid">20295650</pub-id>
+</mixed-citation></ref><ref id="oto270084-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="oto270084-cit-0005">
+<string-name name-style="western">
+<surname>Escudier</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Duquesnoy</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Papon</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amselem</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Ciliary defects and genetics of primary ciliary dyskinesia</article-title>. <source>Paediatr Respir Rev</source>. <year>2009</year>;<volume>10</volume>:<fpage>51</fpage>‐<lpage>54</lpage>.<pub-id pub-id-type="pmid">19410201</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.prrv.2009.02.001</pub-id></mixed-citation></ref><ref id="oto270084-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="oto270084-cit-0006">
+<string-name name-style="western">
+<surname>Barbato</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frischer</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuehni</surname>
+<given-names>CE</given-names>
+</string-name>, et al. <article-title>Primary ciliary dyskinesia: a consensus statement on diagnostic and treatment approaches in children</article-title>. <source>Eur Respir J</source>. <year>2009</year>;<volume>34</volume>:<fpage>1264</fpage>‐<lpage>1276</lpage>.<pub-id pub-id-type="pmid">19948909</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00176608</pub-id></mixed-citation></ref><ref id="oto270084-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="oto270084-cit-0007">
+<string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Diagnosis, monitoring, and treatment of primary ciliary dyskinesia: PCD foundation consensus recommendations based on state of the art review</article-title>. <source>Pediatr Pulmonol</source>. <year>2016</year>;<volume>51</volume>:<fpage>115</fpage>‐<lpage>132</lpage>.<pub-id pub-id-type="pmid">26418604</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.23304</pub-id><pub-id pub-id-type="pmcid">PMC4912005</pub-id></mixed-citation></ref><ref id="oto270084-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="oto270084-cit-0008">
+<string-name name-style="western">
+<surname>Knowles</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daniels</surname>
+<given-names>LA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>
+<given-names>MW</given-names>
+</string-name>. <article-title>Primary ciliary dyskinesia. Recent advances in diagnostics, genetics, and characterization of clinical disease</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2013</year>;<volume>188</volume>:<fpage>913</fpage>‐<lpage>922</lpage>.<pub-id pub-id-type="pmid">23796196</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201301-0059CI</pub-id><pub-id pub-id-type="pmcid">PMC3826280</pub-id></mixed-citation></ref><ref id="oto270084-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="oto270084-cit-0009">
+<string-name name-style="western">
+<surname>Marthin</surname>
+<given-names>JK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petersen</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Skovgaard</surname>
+<given-names>LT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>KG</given-names>
+</string-name>. <article-title>Lung function in patients with primary ciliary dyskinesia: a cross‐sectional and 3‐decade longitudinal study</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2010</year>;<volume>181</volume>:<fpage>1262</fpage>‐<lpage>1268</lpage>.<pub-id pub-id-type="pmid">20167855</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.200811-1731OC</pub-id></mixed-citation></ref><ref id="oto270084-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="oto270084-cit-0010">
+<string-name name-style="western">
+<surname>Davis</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>
+<given-names>TW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenfeld</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Clinical features of childhood primary ciliary dyskinesia by genotype and ultrastructural phenotype</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2015</year>;<volume>191</volume>:<fpage>316</fpage>‐<lpage>324</lpage>.<pub-id pub-id-type="pmid">25493340</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201409-1672OC</pub-id><pub-id pub-id-type="pmcid">PMC4351577</pub-id></mixed-citation></ref><ref id="oto270084-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="oto270084-cit-0011">
+<string-name name-style="western">
+<surname>Campbell</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Managing upper respiratory tract complications of primary ciliary dyskinesia in children</article-title>. <source>Curr Opin Allergy Clin Immunol</source>. <year>2012</year>;<volume>12</volume>:<fpage>32</fpage>‐<lpage>38</lpage>.<pub-id pub-id-type="pmid">22157161</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/ACI.0b013e32834eccc6</pub-id></mixed-citation></ref><ref id="oto270084-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="oto270084-cit-0012">
+<string-name name-style="western">
+<surname>Min</surname>
+<given-names>YG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shin</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Choi</surname>
+<given-names>SH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chi</surname>
+<given-names>JG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yoon</surname>
+<given-names>CJ</given-names>
+</string-name>. <article-title>Primary ciliary dyskinesia: ultrastructural defects and clinical features</article-title>. <source>Rhinology</source>. <year>1995</year>;<volume>33</volume>:<fpage>189</fpage>‐<lpage>193</lpage>.<pub-id pub-id-type="pmid">8919209</pub-id>
+</mixed-citation></ref><ref id="oto270084-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="oto270084-cit-0013">
+<string-name name-style="western">
+<surname>Rollin</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seymour</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hariri</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harcourt</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Rhinosinusitis, symptomatology &amp; absence of polyposis in children with primary ciliary dyskinesia</article-title>. <source>Rhinology</source>. <year>2009</year>;<volume>47</volume>:<fpage>75</fpage>‐<lpage>78</lpage>.<pub-id pub-id-type="pmid">19382500</pub-id>
+</mixed-citation></ref><ref id="oto270084-bib-0014"><label>14</label><mixed-citation publication-type="book" id="oto270084-cit-0014">
+<string-name name-style="western">
+<surname>Rimmer</surname>
+<given-names>J</given-names>
+</string-name>. <source>The Sense of Smell in Primary Ciliary Dyskinesia</source>. <publisher-name>BMJ Publishing Group Ltd</publisher-name>; <year>2018</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2018-211620</pub-id><pub-id pub-id-type="pmid">29627801</pub-id></mixed-citation></ref><ref id="oto270084-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="oto270084-cit-0015">
+<string-name name-style="western">
+<surname>Pifferi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bush</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rizzo</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Olfactory dysfunction is worse in primary ciliary dyskinesia compared with other causes of chronic sinusitis in children</article-title>. <source>Thorax</source>. <year>2018</year>;<volume>73</volume>:<fpage>980</fpage>‐<lpage>982</lpage>.<pub-id pub-id-type="pmid">29490941</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2017-210661</pub-id></mixed-citation></ref><ref id="oto270084-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="oto270084-cit-0016">
+<string-name name-style="western">
+<surname>Miwa</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Furukawa</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsukatani</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Costanzo</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>DiNardo</surname>
+<given-names>LJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reiter</surname>
+<given-names>ER</given-names>
+</string-name>. <article-title>Impact of olfactory impairment on quality of life and disability</article-title>. <source>Arch Otolaryngol Head Neck Surg</source>. <year>2001</year>;<volume>127</volume>:<fpage>497</fpage>‐<lpage>503</lpage>.<pub-id pub-id-type="pmid">11346423</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/archotol.127.5.497</pub-id></mixed-citation></ref><ref id="oto270084-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="oto270084-cit-0017">
+<string-name name-style="western">
+<surname>Temmel</surname>
+<given-names>AFP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Quint</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schickinger‐Fischer</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klimek</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stoller</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hummel</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Characteristics of olfactory disorders in relation to major causes of olfactory loss</article-title>. <source>Arch Otolaryngol Head Neck Surg</source>. <year>2002</year>;<volume>128</volume>:<fpage>635</fpage>‐<lpage>641</lpage>.<pub-id pub-id-type="pmid">12049556</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/archotol.128.6.635</pub-id></mixed-citation></ref><ref id="oto270084-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="oto270084-cit-0018">
+<string-name name-style="western">
+<surname>Doty</surname>
+<given-names>RL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaman</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kimmelman</surname>
+<given-names>CP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dann</surname>
+<given-names>MS</given-names>
+</string-name>. <article-title>University of Pennsylvania Smell Identification Test: a rapid quantitative olfactory function test for the clinic</article-title>. <source>Laryngoscope</source>. <year>1984</year>;<volume>94</volume>:<fpage>176</fpage>‐<lpage>178</lpage>.<pub-id pub-id-type="pmid">6694486</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1288/00005537-198402000-00004</pub-id></mixed-citation></ref><ref id="oto270084-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="oto270084-cit-0019">
+<string-name name-style="western">
+<surname>Doty</surname>
+<given-names>RL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frye</surname>
+<given-names>RE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Agrawal</surname>
+<given-names>U</given-names>
+</string-name>. <article-title>Internal consistency reliability of the fractionated and whole University of Pennsylvania Smell Identification Test</article-title>. <source>Percept Psychophys</source>. <year>1989</year>;<volume>45</volume>:<fpage>381</fpage>‐<lpage>384</lpage>.<pub-id pub-id-type="pmid">2726398</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3758/bf03210709</pub-id></mixed-citation></ref><ref id="oto270084-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="oto270084-cit-0020">
+<string-name name-style="western">
+<surname>Doty</surname>
+<given-names>RL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaman</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dann</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Development of the University of Pennsylvania Smell Identification Test: a standardized microencapsulated test of olfactory function</article-title>. <source>Physiol Behav</source>. <year>1984</year>;<volume>32</volume>:<fpage>489</fpage>‐<lpage>502</lpage>.<pub-id pub-id-type="pmid">6463130</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0031-9384(84)90269-5</pub-id></mixed-citation></ref><ref id="oto270084-bib-0021"><label>21</label><mixed-citation publication-type="book" id="oto270084-cit-0021">
+<string-name name-style="western">
+<surname>Doty</surname>
+<given-names>RL</given-names>
+</string-name>. <source>The Smell Identification Test Administration Manual</source>. <publisher-name>Sensonics International</publisher-name>; <year>2013</year>.</mixed-citation></ref><ref id="oto270084-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="oto270084-cit-0022">
+<string-name name-style="western">
+<surname>Zariwala</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>
+<given-names>TW</given-names>
+</string-name>. <article-title>The emerging genetics of primary ciliary dyskinesia</article-title>. <source>Proc Am Thorac Soc</source>. <year>2011</year>;<volume>8</volume>(<issue>5</issue>):<fpage>430</fpage>‐<lpage>433</lpage>.<pub-id pub-id-type="pmid">21926394</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/pats.201103-023SD</pub-id><pub-id pub-id-type="pmcid">PMC3209577</pub-id></mixed-citation></ref><ref id="oto270084-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="oto270084-cit-0023">
+<string-name name-style="western">
+<surname>Doty</surname>
+<given-names>RL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frye</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Influence of nasal obstruction on smell function</article-title>. <source>Otolaryngol Clin North Am</source>. <year>1989</year>;<volume>22</volume>:<fpage>397</fpage>‐<lpage>411</lpage>.<pub-id pub-id-type="pmid">2664659</pub-id>
+</mixed-citation></ref><ref id="oto270084-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="oto270084-cit-0024">
+<string-name name-style="western">
+<surname>Wrobel</surname>
+<given-names>BB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leopold</surname>
+<given-names>DA</given-names>
+</string-name>. <article-title>Clinical assessment of patients with smell and taste disorders</article-title>. <source>Otolaryngol Clin North Am</source>. <year>2004</year>;<volume>37</volume>:<fpage>1127</fpage>‐<lpage>1142</lpage>.<pub-id pub-id-type="pmid">15563906</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.otc.2004.06.010</pub-id><pub-id pub-id-type="pmcid">PMC7118991</pub-id></mixed-citation></ref></ref-list></back></article>

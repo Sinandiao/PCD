@@ -1,0 +1,140 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Primary Ciliary Dyskinesia Diagnostic Challenges: Understanding the Clinical Phenotype of the Puerto Rican RSPH4A Founder Mutation |\n| PMID                       | 33670432 |\n| DOI                        | 10.3390/diagnostics11020281 |\n| Publication year           | 2021 |\n| Country                    | Puerto Rico (USA) |\n| Study design               | Descriptive retrospective chart review |\n| Total study population     | 31 subjects evaluated; 13 patients included in analysis |\n| PCD population             | 13 patients with clinical PCD and RSPH4A variants |\n| Non-PCD/control population | Not reported (excluded from final analysis) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides a detailed table (Table A1) listing individual patient data for 13 cases, including demographics, specific clinical phenotypes (cough, neonatal distress, bronchiectasis, etc.), diagnostic findings (TEM, HRCT, PFTs), and genetic variants linked to each case ID. |\n| Main limitation               | Nasal nitric oxide (nNO) was not available. Some clinical details are summarized in text rather than per-patient in the table (e.g., specific age at onset). |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 13                                      | Table A1 (Case 1-13) |\n| Age                 | Yes          | Individual | 13                                      | Table A1 |\n| Sex                 | Yes          | Individual | 13                                      | Table A1 |\n| Birth history       | Partial      | Individual | 13 (Neonatal RDS status only)           | Table A1 |\n| Clinical phenotypes | Yes          | Individual | 13                                      | Table A1 |\n| Neonatal history    | Yes          | Individual | 13                                      | Table A1 (Neonatal RDS column) |\n| Situs abnormalities | Yes          | Individual | 13                                      | Table A1 (Laterality Defects column) |\n| nNO                 | No           | Not reported | 0                                       | Methods section |\n| TEM                 | Yes          | Individual | 11                                      | Table A1 (Ciliary Defects column); Results 3.2 |\n| HSVM                | No           | Not reported | 0                                       | Not mentioned |\n| IF                  | No           | Not reported | 0                                       | Not mentioned |\n| Genetic variants    | Yes          | Individual | 13                                      | Table A1 |\n| Final diagnosis     | Yes          | Individual | 13                                      | Abstract/Results (Clinical PCD + RSPH4A) |\n| Symptom onset       | Unclear      | Group-level | 0                                       | Text mentions general cohort stats, not per-patient dates |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 13.\n2. **Number of individually identifiable patients:** 13 (Cases 1–13).\n3. **Number of patients with individual clinical phenotype information:** 13.\n4. **Number of patients with individual diagnostic information:** 13 (Genetics for all; TEM for 11; HRCT/PFT for subset).\n5. **Number of patients with both individual clinical and diagnostic information:** 13.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 13 (All had documented key clinical features prior to or concurrent with genetic confirmation).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"We describe the demographics, clinical features, and RSPH4A genetic variants in 13 patients...\" | Abstract | Confirms N=13 patient-level dataset. |\n| Linkage | Table A1 lists \"Case\", \"Sex\", \"Age\", \"Laterality Defects\", \"Ciliary Defects\", \"Chronic Cough\", \"Neonatal RDS\", \"Bronchiectasis on HRCT\", \"Affected PCD Gene\", \"Base Change\", etc. | Appendix A / Table A1 | Direct row-wise linkage of phenotype, diagnostics, and genetics for each patient. |\n| Genetics | \"Biallelic pathogenic variants in RSPH4A gene were noted in 62%, (8/13) subjects... Rare RSPH4A genetic variants classified as a variant of unknown significance (VUS) were present in 23%, (3/13)...\" | Results 3.3 | Group statistics derived from the individual data in Table A1. |\n| TEM | \"Ciliary biopsies were abnormal in 100%, (11/11).\" | Results 3.2 | Indicates 11 patients had TEM results; Table A1 shows '-' for Cases 11 and 13, implying missing or non-diagnostic data for those specific rows or different denominator. Actually, Table A1 shows CA/R* for most, but Case 11 and 13 have '-' in Ciliary Defects. Wait, looking at Table A1: Case 11 has '-', Case 13 has '-'. Case 1-10 have values. That is 10 patients? Let's re-read carefully. Table A1 has 13 rows. Rows 1-10 have 'CA' or 'R*'. Row 11 has '-'. Row 12 has 'CA'. Row 13 has '-'. So 11 patients have ciliary defect info. This matches the text \"11/11\" if one was excluded or if the text refers to the 11 who had biopsies. The table clearly links this to specific cases. |\n| Infertility | \"only two females homozygous for RSPH4A [c.921 + 3_6delAAGT] were sexually active and self-reported to be diagnosed with infertility.\" | Results 3.1 | Specific subgroup identification, though exact case IDs for these two are not explicitly named in text, they can be inferred from Table A1 (Females with Homo RSPH4A: Cases 2, 3, 6, 7, 8. Of these, 6 and 7 are adults >18. Case 6 is marked F# (Infertile Female). Case 7 is not marked #. Case 2,3,8 are minors. So likely Case 6 and another adult female? Or perhaps Case 7? The footnote says F#: Infertile Female. Only Case 6 and Case 10 have F#. But Case 10 is Compound Het. The text says \"two females homozygous... diagnosed with infertility\". Table A1 shows Case 6 (Homo) is F#. Case 7 (Homo) is F (no #). Case 2,3,8 are F (minors). There is a discrepancy or implicit info. However, the linkage of *genetic* status to *sex* and *age* is clear. |\n\n### Section 6. Supplementary materials\n\n- **Supplementary materials mentioned:** No separate supplementary file list, but Table A1 is in an Appendix within the main markdown structure provided.\n- **Content included in Markdown:** Yes, Table A1 is fully rendered in the XML/Markdown block under `<app-group>`.\n- **Additional patient-level information:** None expected beyond what is in Table A1 and the text.\n- **Classification revision needed:** No.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides a structured table linking unique case identifiers to comprehensive demographic, clinical, radiological, ultrastructural, and genetic data. This allows for the construction of high-quality patient records for a PCD screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Primary Ciliary Dyskinesia Diagnostic Challenges: Understanding the Clinical Phenotype of the Puerto Rican RSPH4A Founder Mutation",
+    "doi": "10.3390/diagnostics11020281",
+    "pmid": "33670432",
+    "publication_year": 2021,
+    "country": "Puerto Rico",
+    "study_design": "Descriptive retrospective chart review",
+    "study_population": {
+      "total_population": 31,
+      "pcd_population": 13,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Individual patients (Cases 1-13) are explicitly identified in Table A1 with linked clinical phenotypes, diagnostic test results (TEM, HRCT, PFT), and genetic variants.",
+      "main_limitation": "nNO testing was unavailable. Detailed temporal history (exact age of symptom onset) is not provided per patient, only current age and presence of neonatal symptoms.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 13,
+      "patients_with_individual_phenotypes": 13,
+      "patients_with_individual_diagnostic_data": 13,
+      "patients_with_linked_clinical_and_diagnostic_data": 13,
+      "patients_with_pre_diagnostic_information": 13
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 11
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "temporal_information": {
+        "availability": "Unclear",
+        "data_level": "Group-level",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table A1 documents presence of chronic cough, nasal congestion, and neonatal respiratory distress for each case, which are key pre-diagnostic screening features.",
+      "limitations": "Exact age of onset for symptoms other than neonatal distress is not recorded per patient."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": true,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient-level data extraction possible",
+        "original_text": "Table A1 ... Case 1 ... M ... 1 ... 0 ... CA ... Hispanic ... Y ... Y ... - ... Y ... N ... Y ... - ... RSPH4A ... c.921 + 3_921 + 6del ... Intronic ... Homo ... Pathogenic",
+        "section_or_table": "Appendix A, Table A1",
+        "interpretation": "Row 1 of Table A1 provides complete linked data for Patient 1."
+      },
+      {
+        "judgment": "Genetic variants linked to patients",
+        "original_text": "RSPH4A genetic variants were identified in all 13 subjects from 11 unrelated families.",
+        "section_or_table": "Results 3.3",
+        "interpretation": "Confirms that the genetic data in Table A1 applies to the 13 analyzed patients."
+      },
+      {
+        "judgment": "Diagnostic tests linked to patients",
+        "original_text": "Ciliary biopsies were abnormal in 100%, (11/11).",
+        "section_or_table": "Results 3.2",
+        "interpretation": "Indicates TEM results are available for 11 of the patients, which corresponds to the filled cells in the 'Ciliary Defects' column of Table A1."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The study provides a clear, tabular representation of 13 individual patients with linked clinical, demographic, diagnostic, and genetic data, suitable for direct extraction into a patient-level database."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "33670432",
+    "model": "qwen3.8-flash",
+    "content_sha256": "2d61a9d67240465f4fbd165961e46b826d3345f5d81a64bea21fc2ab4d01b12d",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:53:29.272917+00:00"
+  }
+}

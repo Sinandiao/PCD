@@ -1,0 +1,140 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Clinical and Genetic Study of a Pseudo‐Dominant Primary Ciliary Dyskinesia Pedigree: The First DNAAF1‐Associated Family Reported in Chinese Population |\n| PMID                       | 42482351 |\n| DOI                        | 10.1002/mgg3.70264 |\n| Publication year           | 2026 |\n| Country                    | China |\n| Study design               | Case report / Family study (Pedigree analysis) |\n| Total study population     | 7 family members (4 affected, 3 unaffected/carriers) |\n| PCD population             | 4 |\n| Non-PCD/control population | 3 (Parents I:1, I:2; Husband II:1) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides explicit individual patient-level data for 4 PCD patients (II:2, II:3, III:1, III:2) in Table 1. This includes demographics, detailed clinical phenotypes (respiratory, ENT, situs), diagnostic test results (nNO, TEM, HSVA, PFTs), and genetic variants. All findings are clearly linked to specific patient identifiers within the table structure. |\n| Main limitation               | None significant for extraction purposes. Supplementary videos are mentioned but not included in Markdown, though their content is summarized in text. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 4                                       | Table 1, Figure 1A |\n| Age                 | Yes          | Individual | 4                                       | Table 1 |\n| Sex                 | Yes          | Individual | 4                                       | Table 1 |\n| Birth history       | Partial      | Individual | 4                                       | Table 1 (Gestational age/birth status reported) |\n| Clinical phenotypes | Yes          | Individual | 4                                       | Table 1, Results 3.1 |\n| Neonatal history    | Yes          | Individual | 4                                       | Table 1 |\n| Situs abnormalities | Yes          | Individual | 4                                       | Table 1, Results 3.1 |\n| nNO                 | Yes          | Individual | 4                                       | Table 1 |\n| TEM                 | Yes          | Individual | 4                                       | Table 1, Figure 1B |\n| HSVM                | Yes          | Individual | 4                                       | Table 1, Results 3.1 |\n| IF                  | No           | Not reported | 0                                     | N/A |\n| Genetic variants    | Yes          | Individual | 4                                       | Table 1, Table 2 |\n| Final diagnosis     | Yes          | Individual | 4                                       | Abstract, Results 3.1 |\n| Symptom onset       | Partial      | Individual | 4                                       | Table 1 (Age at current exam given, onset inferred from 'yearround' or case description) |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 4 PCD patients.\n2. **Number of individually identifiable patients:** 4 (II:2, II:3, III:1, III:2).\n3. **Number of patients with individual clinical phenotype information:** 4.\n4. **Number of patients with individual diagnostic information:** 4.\n5. **Number of patients with both individual clinical and diagnostic information:** 4.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 4. (Note: While exact age at first symptom is not always explicitly separated from current age, the presence of neonatal distress data and chronic symptoms allows for robust retrospective characterization).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"The proband... her brother... two naturally conceived sons... pedigree is presented in Figure 1A... summarized in Table 1.\" | Results 3.1 | Four distinct individuals are identified by pedigree codes (II:2, II:3, III:1, III:2). |\n| Clinical Phenotype Linkage | Table 1 columns II:2, II:3, III:1, III:2 contain rows for \"Respiratory symptom\", \"Situs status\", \"Otitis media\", etc. | Table 1 | Specific clinical features are directly attributed to each patient ID. |\n| Diagnostic Linkage | Table 1 contains rows for \"Nasal nitric oxide\", \"TEM\", \"HSVA\" with values for each column. | Table 1 | Diagnostic test results are linked to specific patients. |\n| Genetic Linkage | Table 1 contains rows for \"Allele 1\" and \"Allele 2\" with HGVS notation for each column. | Table 1 | Genetic variants are linked to specific patients. |\n| Intrafamilial Variability | \"Intrafamilial phenotypic variability was notable, including distinct laterality defects (situs inversus, heterotaxy, and situs solitus)...\" | Abstract | Confirms that different patients have different situs statuses, which is captured in Table 1. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Table S1, Videos S1-S5).\n- **Content included in Markdown:** No (only captions/descriptions provided).\n- **Potential additional patient data:** Low impact on core extraction. Video descriptions confirm HSVA findings already present in Table 1. Table S1 lists genes screened, not patient-specific data.\n- **Requires further review:** No. The main text and tables provide sufficient detail for A1 classification.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides a comprehensive, structured table (Table 1) containing demographic, clinical, diagnostic, and genetic data for four individual PCD patients. The linkage between patient identifiers and all data points is explicit and unambiguous. This represents high-quality source material for building a patient-level PCD dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Clinical and Genetic Study of a Pseudo‐Dominant Primary Ciliary Dyskinesia Pedigree: The First DNAAF1‐Associated Family Reported in Chinese Population",
+    "doi": "10.1002/mgg3.70264",
+    "pmid": "42482351",
+    "publication_year": 2026,
+    "country": "China",
+    "study_design": "Case report / Family study",
+    "study_population": {
+      "total_population": 7,
+      "pcd_population": 4,
+      "non_pcd_population": 3,
+      "control_population": 3
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Explicit individual patient-level data for 4 PCD patients is available in Table 1, covering demographics, clinical phenotypes, diagnostic tests (nNO, TEM, HSVA), and genetics. Clear linkage exists between patient IDs and all data fields.",
+      "main_limitation": "None significant for extraction.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 4,
+      "patients_with_individual_phenotypes": 4,
+      "patients_with_individual_diagnostic_data": 4,
+      "patients_with_linked_clinical_and_diagnostic_data": 4,
+      "patients_with_pre_diagnostic_information": 4
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 4
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 reports neonatal respiratory distress status and birth history for each patient. Case descriptions mention chronic symptoms present since childhood/infancy.",
+      "limitations": "Exact age at first symptom onset is not explicitly listed as a separate column, but inferred from 'yearround wet cough' and neonatal data."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "The proband, her brother, and her two naturally conceived sons were all affected... The detailed clinical manifestations and latest medical examination of each patient are summarized in Table 1.",
+        "section_or_table": "Results 3.1",
+        "interpretation": "Four patients are individually identified and described."
+      },
+      {
+        "judgment": "Clinical and Diagnostic Linkage",
+        "original_text": "Table 1 Clinical and genetic features of the patients. Columns: II:2, II:3, III:1, III:2. Rows include Gender, Age, Situs status, Respiratory symptom, nNO, TEM, HSVA, Allele 1, Allele 2.",
+        "section_or_table": "Table 1",
+        "interpretation": "All key data points are mapped to specific patient IDs."
+      },
+      {
+        "judgment": "Genetic Data",
+        "original_text": "Two variants in DNAAF1, c.1930A>T (p.Arg644Ter) and c.1022_1023del (p.Gln341ArgfsTer10), were identified... shown to co-segregate with the disease",
+        "section_or_table": "Abstract / Results 3.1",
+        "interpretation": "Specific variants are linked to the family and individual genotypes are in Table 1."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality, structured patient-level data with clear linkage across clinical, diagnostic, and genetic domains."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "42482351",
+    "model": "qwen3.8-flash",
+    "content_sha256": "f4fa902e2fb1d17feafec5d484994ab1dcb6a86ff0fac48715af7bf04ab1ee2c",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:56:03.035755+00:00"
+  }
+}

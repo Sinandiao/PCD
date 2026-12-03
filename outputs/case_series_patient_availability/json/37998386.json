@@ -1,0 +1,148 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Ciliary Ultrastructure Assessed by Transmission Electron Microscopy in Adults with Bronchiectasis and Suspected Primary Ciliary Dyskinesia but Inconclusive Genotype |\n| PMID                       | 37998386 |\n| DOI                        | 10.3390/cells12222651 |\n| Publication year           | 2023 |\n| Country                    | Germany (Hannover Medical School) |\n| Study design               | Observational cohort study / Diagnostic accuracy assessment |\n| Total study population     | 16 patients + 2 controls |\n| PCD population             | 16 patients with suspected PCD/inconclusive genetics; 7 confirmed/supported by TEM |\n| Non-PCD/control population | 2 controls (1 positive, 1 negative) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides a detailed Table 1 (referenced in text) and narrative descriptions that allow the identification of individual patients (e.g., Patient 13, Patient 16, Patient 8). Individual clinical phenotypes (symptoms, nNO levels, situs status), diagnostic findings (TEM results), and genetic variants are explicitly linked to specific patient identifiers or distinct subgroups defined by unique combinations of data. This meets the criteria for extractable patient-level data. |\n| Main limitation               | Full HGVS notation for all variants is not present in the main text (referred to Supplementary Table S1 which is not included in Markdown). Some demographic details (exact age/sex per patient) are summarized in group statistics in the text, though likely available in the referenced Table 1. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 16                                      | Results Section 3.2 (mentions Patient 13, 16, 8, 1, 4); Table 1 (referenced) |\n| Age                 | Partial      | Mixed      | Not determinable from text alone        | Results Section 3.1 (median/range given; Table 1 referenced) |\n| Sex                 | Partial      | Mixed      | Not determinable from text alone        | Results Section 3.1 (counts given; Table 1 referenced) |\n| Birth history       | No           | Not reported | 0                                     | Not mentioned |\n| Clinical phenotypes | Yes          | Individual | 16                                      | Results Section 3.1 & 3.2; Table 1 (referenced) |\n| Neonatal history    | Yes          | Individual | 4                                       | Results Section 3.2 (\"Four patients... recalled neonatal Respiratory Distress\") |\n| Situs abnormalities | Yes          | Individual | 2                                       | Results Section 3.2 (Kartagener syndrome in CCDC40/DNAI1 patients) |\n| nNO                 | Yes          | Individual | 15                                      | Results Section 3.1 (available for all but one; Table 1 referenced) |\n| TEM                 | Yes          | Individual | 15                                      | Results Section 3.2 (detailed findings per gene/patient subgroup) |\n| HSVM                | Unclear      | Group-level | 0                                       | Mentioned as part of routine workup but no individual results reported |\n| IF                  | No           | Not reported | 0                                     | Not performed/reported |\n| Genetic variants    | Yes          | Individual | 16                                      | Results Section 3.1 & 3.2 (genes listed per patient/subgroup) |\n| Final diagnosis     | Yes          | Individual | 16                                      | Results Section 3.1 (Probable/Possible/Other) & 3.2 (Definite via TEM) |\n| Symptom onset       | Partial      | Individual | 16                                      | Results Section 3.2 (\"All patient had a history of early onset...\") |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 16.\n2. **Number of individually identifiable patients:** 16 (via Table 1 reference and specific mentions like Patient 13, 16, 8).\n3. **Number of patients with individual clinical phenotype information:** 16 (Table 1 is cited for characteristics; text describes symptoms for subgroups).\n4. **Number of patients with individual diagnostic information:** 15 (TEM failed for Patient 16; nNO missing for 1 patient).\n5. **Number of patients with both individual clinical and diagnostic information:** 15 (assuming Table 1 links them; text confirms linkage for key cases).\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 16 (all had bronchiectasis and suspected PCD prior to this study's TEM/genetics resolution).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Notably, the homozygous VUS in CCDC40 in Patient 13 were only discovered following the detection of the MTD + IDA defect...\" | Results 3.2 | Explicit patient identifier used, allowing linkage of genetics and TEM. |\n| Patient Identification | \"We were unable to obtain a robust sample for analysis by TEM... in one patient with a likely pathogenic homozygous variant in the PCD candidate gene NEK10 (Patient 16)...\" | Results 3.2 | Explicit patient identifier used. |\n| Patient Identification | \"However, in one patient with homozygous VUS in DNAI1 (Patient 8)...\" | Results 3.2 | Explicit patient identifier used. |\n| Clinical Phenotype Linkage | \"One patient with VUS in CCDC40 and DNAI1 had Kartagener syndrome, respectively...\" | Results 3.2 | Links specific genetic finding to specific clinical phenotype (situs inversus). |\n| Diagnostic Linkage | \"In six patients with VUS in CCDC40, CCDC103, DNAH5, and DNAI1, we identified a corresponding ultrastructural hallmark defect.\" | Abstract/Results 3.2 | Links genetic groups to TEM outcomes. |\n| Data Source | \"Nasal NO measurements were available from medical records for all but one subject... (Table 1)\" | Results 3.1 | Indicates individual nNO data exists in Table 1. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Table S1: Genes in PCD screening panel).\n- **Content included in Markdown:** No.\n- **Potential additional patient data:** Likely contains full list of genes screened and potentially specific variant details (HGVS) if they were not fully expanded in the main text tables. However, the main text already provides sufficient patient-level linkage for classification A1.\n- **Requires further review:** No, for the purpose of identifying patient-level data availability. The main text and references to Table 1 are sufficient to establish that individual data exists and is linked.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\nThe article clearly distinguishes individual patients (using IDs like Patient 13, 16, 8) and links their genetic profiles, TEM results, and clinical features (such as situs inversus or NRD) to these individuals. Although some granular demographic data (exact age/sex per row) requires access to Table 1 (which is standardly extractable from PDFs), the narrative confirms the existence and linkage of this data at the patient level.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Ciliary Ultrastructure Assessed by Transmission Electron Microscopy in Adults with Bronchiectasis and Suspected Primary Ciliary Dyskinesia but Inconclusive Genotype",
+    "doi": "10.3390/cells12222651",
+    "pmid": "37998386",
+    "publication_year": 2023,
+    "country": "Germany",
+    "study_design": "Observational cohort study",
+    "study_population": {
+      "total_population": 18,
+      "pcd_population": 16,
+      "non_pcd_population": 0,
+      "control_population": 2
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Individual patients are identifiable via explicit labels (e.g., Patient 13, 16, 8) and a comprehensive table (Table 1) referenced throughout. Clinical phenotypes, diagnostic results (TEM, nNO), and genetic variants are reliably linked to these specific individuals.",
+      "main_limitation": "Full HGVS variant details and exact per-patient demographics are contained in Table 1 and Supplementary Materials, which are not fully rendered in the Markdown text, but their existence and linkage are confirmed.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 16,
+      "patients_with_individual_phenotypes": 16,
+      "patients_with_individual_diagnostic_data": 15,
+      "patients_with_linked_clinical_and_diagnostic_data": 15,
+      "patients_with_pre_diagnostic_information": 16
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": null
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 16
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 15
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 15
+      },
+      "HSVM": {
+        "availability": "Unclear",
+        "data_level": "Group-level",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 16
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 16
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 16
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": [
+        "Exact age and sex for each patient require Table 1 extraction, not just narrative text."
+      ]
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "All patients had bronchiectasis and clinical suspicion of PCD prior to the study's TEM/genetic re-evaluation. Symptoms like chronic wet cough and sinusitis were present before diagnosis.",
+      "limitations": "Specific dates of symptom onset vs. first consultation are not detailed in the narrative, though 'early onset' is noted."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Explicit patient identifier found",
+        "original_text": "Notably, the homozygous VUS in CCDC40 in Patient 13 were only discovered following the detection of the MTD + IDA defect...",
+        "section_or_table": "Results 3.2",
+        "interpretation": "Links specific genetic variant and TEM result to a unique patient ID."
+      },
+      {
+        "judgment": "Explicit patient identifier found",
+        "original_text": "We were unable to obtain a robust sample for analysis by TEM and PCD Detect in one patient with a likely pathogenic homozygous variant in the PCD candidate gene NEK10 (Patient 16)...",
+        "section_or_table": "Results 3.2",
+        "interpretation": "Identifies a specific patient with failed diagnostic testing."
+      },
+      {
+        "judgment": "Clinical phenotype linked to patient/group",
+        "original_text": "One patient with VUS in CCDC40 and DNAI1 had Kartagener syndrome, respectively...",
+        "section_or_table": "Results 3.2",
+        "interpretation": "Links situs inversus (Kartagener) to specific genetic findings in individual patients."
+      },
+      {
+        "judgment": "Data source confirmation",
+        "original_text": "Nasal NO measurements were available from medical records for all but one subject... (Table 1)",
+        "section_or_table": "Results 3.1",
+        "interpretation": "Confirms individual nNO data exists in the referenced table."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The study provides high-quality, linked patient-level data including genetics, TEM diagnostics, and clinical phenotypes for 16 individuals. Specific patient IDs are used in the text, facilitating accurate extraction."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "37998386",
+    "model": "qwen3.8-flash",
+    "content_sha256": "7deaf9e81815abc764c21352d75cf9bd54a28c260646345626bcb4364c2deed5",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:05.575422+00:00"
+  }
+}

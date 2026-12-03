@@ -1,0 +1,684 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul71605" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13047411</article-id><article-id pub-id-type="pmcid-ver">PMC13047411.1</article-id><article-id pub-id-type="pmcaid">13047411</article-id><article-id pub-id-type="pmcaiid">13047411</article-id><article-id pub-id-type="pmid">41928622</article-id><article-id pub-id-type="doi">10.1002/ppul.71605</article-id><article-id pub-id-type="publisher-id">PPUL71605</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Balance Impairment, Muscle Oxygenation, and Functional Exercise Capacity in Patients With Primary Ciliary Dyskinesia</article-title></title-group><contrib-group><contrib id="ppul71605-cr-0001" contrib-type="author"><name name-style="western"><surname>Mutlu Kayaarslan</surname><given-names initials="Ş">Şeyma</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1745-2631</contrib-id><xref rid="ppul71605-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul71605-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul71605-cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Boşnak Güçlü</surname><given-names initials="M">Meral</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3861-9912</contrib-id><xref rid="ppul71605-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>meralbosnak@gazi.edu.tr</email></address></contrib><contrib id="ppul71605-cr-0003" contrib-type="author"><name name-style="western"><surname>Şişmanlar Eyüboğlu</surname><given-names initials="T">Tuğba</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7284-4999</contrib-id><xref rid="ppul71605-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="ppul71605-cr-0004" contrib-type="author"><name name-style="western"><surname>Aslan</surname><given-names initials="AT">Ayşe Tana</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5360-8517</contrib-id><xref rid="ppul71605-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib></contrib-group><aff id="ppul71605-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Physical Therapy and Rehabilitation, Faculty of Health Sciences</named-content>
+<institution>Başkent University</institution>
+<city>Ankara</city>
+<country country="TR">Türkiye</country>
+</aff><aff id="ppul71605-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Physical Therapy and Rehabilitation, Graduate School of Health Sciences</named-content>
+<institution>Gazi University</institution>
+<city>Ankara</city>
+<country country="TR">Türkiye</country>
+</aff><aff id="ppul71605-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Physical Therapy and Rehabilitation, Faculty of Health Sciences</named-content>
+<institution>Gazi University</institution>
+<city>Ankara</city>
+<country country="TR">Türkiye</country>
+</aff><aff id="ppul71605-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatric Chest Diseases, Faculty of Medicine</named-content>
+<institution>Gazi University</institution>
+<city>Ankara</city>
+<country country="TR">Türkiye</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Meral Boşnak Güçlü (<email>meralbosnak@gazi.edu.tr</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>03</day><month>4</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>4</month><year>2026</year></pub-date><volume>61</volume><issue seq="20">4</issue><issue-id pub-id-type="pmc-issue-id">510865</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v61.4</issue-id><elocation-id>e71605</elocation-id><history><date date-type="rev-recd"><day>24</day><month>11</month><year>2025</year></date><date date-type="received"><day>11</day><month>7</month><year>2025</year></date><date date-type="accepted"><day>25</day><month>3</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>03</day><month>04</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>04</day><month>04</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-04-04 00:25:13.100"><day>04</day><month>04</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-61-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-61-0.pdf"/><abstract><title>ABSTRACT</title><sec id="ppul71605-sec-0010"><title>Background and Objectives</title><p>Extrapulmonary effects are observed in patients with primary ciliary dyskinesia (PCD), however, few studies have examined these manifestations, particularly regarding balance and muscle oxygenation during exercise. This study aimed to compare balance, functional exercise capacity, muscle oxygenation, respiratory and peripheral muscle strength, and inspiratory muscle endurance in patients with PCD and healthy peers.</p></sec><sec id="ppul71605-sec-0020"><title>Methods</title><p>Twenty‐seven patients with PCD and 26 healthy peers were included. Balance (Biodex Balance System and Y Balance Test), exercise capacity (6‐min walk test [6MWT]), muscle oxygenation (Moxy device), respiratory muscle strength (maximal inspiratory [MIP] and maximal expiratory [MEP]), inspiratory muscle endurance (incremental threshold loading test), and muscle strength (quadriceps femoris) were evaluated.</p></sec><sec id="ppul71605-sec-0030"><title>Results</title><p>The Y balance test right and left lower extremity posteromedial and posterolateral scores and left lower extremity posteromedial and posterolateral reach distances, the 6MWT distance, and lower extremity muscle strength (%), were statistically lower in patients with PCD compared with healthy peers (<italic toggle="yes">p</italic> &lt; 0.05). The change in average quadriceps femoris muscle oxygenation (ΔSmO<sub>2averaged</sub>) during the 6MWT was higher in patients with PCD (<italic toggle="yes">p</italic> &lt; 0.05). MIP, MEP, inspiratory muscle endurance, postural stability indices, and other parameters of the Y balance test were similar between groups (<italic toggle="yes">p</italic> &gt; 0.05).</p></sec><sec id="ppul71605-sec-0040"><title>Discussion</title><p>In patients with PCD, dynamic balance, functional exercise capacity, and lower extremity muscle strength are impaired, whereas respiratory muscle strength and static balance are preserved. Inspiratory muscle endurance was similarly decreased in both groups. A greater decrease in muscle oxygen saturation was observed during submaximal lower extremity activity in the patients. These findings indicate that, beyond traditional respiratory evaluations, balance and muscle oxygenation should be assessed in patients with PCD, and early assessment may guide rehabilitation strategies and future clinical research.</p><p>
+<bold>Trial Registration:</bold> ClinicalTrials.gov identifier: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:clinical-trial" xlink:href="NCT04895150">NCT04895150</ext-link></p></sec></abstract><kwd-group><kwd id="ppul71605-kwd-0001">balance</kwd><kwd id="ppul71605-kwd-0002">functional exercise capacity</kwd><kwd id="ppul71605-kwd-0003">muscle oxygenation</kwd><kwd id="ppul71605-kwd-0004">primary ciliary dyskinesia</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Gazi University Projects of Scientific Investigation</institution></institution-wrap>
+</funding-source><award-id>TYL‐2021‐7253</award-id></award-group></funding-group><counts><fig-count count="2"/><table-count count="4"/><page-count count="12"/><word-count count="7246"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>April 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.3 mode:remove_FC converted:03.04.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="ppul71605-sec-0050"><label>1</label><title>Introduction</title><p>Recent studies have increasingly examined balance, postural control, and reaction time in individuals with respiratory diseases, highlighting that impairments in these domains are associated with decreased functional exercise capacity and peripheral muscle weakness [<xref rid="ppul71605-bib-0001" ref-type="bibr">1</xref>, <xref rid="ppul71605-bib-0002" ref-type="bibr">2</xref>, <xref rid="ppul71605-bib-0003" ref-type="bibr">3</xref>]. The maintenance of balance control is essential for the proper execution of all daily living activities, and one of the most critical consequences of impaired body stability is the increased risk of falls [<xref rid="ppul71605-bib-0004" ref-type="bibr">4</xref>]. Postural control is impaired in individuals with chronic obstructive pulmonary disease, and muscle weakness, physical inactivity, advanced age, and the need for supplemental oxygen contribute to this impairment [<xref rid="ppul71605-bib-0002" ref-type="bibr">2</xref>]. Similarly, in individuals with primary ciliary dyskinesia (PCD), balance may potentially be affected due to these underlying factors. A single study investigating balance in patients with PCD has shown that these patients experience balance and vestibular dysfunction, which is often not recognized by clinicians, families, or patients [<xref rid="ppul71605-bib-0005" ref-type="bibr">5</xref>]. Evaluating balance in children using valid and reliable measurement methods is crucial to ensure safe mobility and the development of independence in functional activities [<xref rid="ppul71605-bib-0006" ref-type="bibr">6</xref>].</p><p>The assessment of functional status and capacity is a crucial element in evaluating treatment efficacy and determining prognosis in individuals with cardiorespiratory disease [<xref rid="ppul71605-bib-0007" ref-type="bibr">7</xref>]. The assessment of exercise capacity in patients with PCD has been addressed in a limited number of studies. These included the 6MWT, modified Shuttle Walk test, and cardiopulmonary exercise tests [<xref rid="ppul71605-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71605-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71605-bib-0010" ref-type="bibr">10</xref>]. As the majority of activities of daily living are undertaken at submaximal effort levels, this test may better reflect the functional exercise level for daily physical activities [<xref rid="ppul71605-bib-0011" ref-type="bibr">11</xref>].</p><p>The effects of inflammation on muscle function, blood gas abnormalities, poor oxygen delivery, electrolyte imbalances, medications, malnutrition, and comorbid conditions result in skeletal muscle abnormalities, which in turn lead to decreased functional capacity [<xref rid="ppul71605-bib-0012" ref-type="bibr">12</xref>]. It remains unclear whether the observed reduction in functional capacity in patients with PCD is attributable to the effects on oxygen delivery and consumption during exercise. In one study on muscle oxygenation in patients with PCD, changes in muscle oxygenation were recorded during exercise tests before and after the rehabilitation program [<xref rid="ppul71605-bib-0013" ref-type="bibr">13</xref>]. Evaluating muscle oxygenation during exercise may help to clarify the mechanisms underlying exercise limitation and guide rehabilitation strategies in this population.</p><p>The effects of chronic lung inflammation, systemic inflammatory mediators, decreased oxygen delivery, chronic respiratory acidosis, malnutrition, and various comorbidities may result in reduced respiratory muscle strength and endurance [<xref rid="ppul71605-bib-0012" ref-type="bibr">12</xref>]. There has been limited research on respiratory muscle strength and endurance in children with PCD [<xref rid="ppul71605-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71605-bib-0014" ref-type="bibr">14</xref>, <xref rid="ppul71605-bib-0015" ref-type="bibr">15</xref>]. Respiratory muscle weakness is a significant contributor to the decline in lung function observed in children with chronic lung disease [<xref rid="ppul71605-bib-0016" ref-type="bibr">16</xref>]. The inspiratory muscles require a submaximal contraction throughout life [<xref rid="ppul71605-bib-0017" ref-type="bibr">17</xref>]. Respiratory muscle strength and endurance should be distinguished from respiratory function abnormalities and should be evaluated separately [<xref rid="ppul71605-bib-0018" ref-type="bibr">18</xref>]. A limited number of studies have demonstrated that the peripheral muscles are weakened in patients with PCD [<xref rid="ppul71605-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71605-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71605-bib-0014" ref-type="bibr">14</xref>]. In our previous study, children with PCD demonstrated impaired lung function, reduced upper extremity muscle strength, and lower levels of physical activity. Although upper extremity exercise capacity was preserved, resting muscle oxygen saturation in the upper extremities was lower compared with that of healthy children [<xref rid="ppul71605-bib-0019" ref-type="bibr">19</xref>]. Although previous studies have examined respiratory and peripheral muscle strength and exercise capacity in patients with PCD, information on balance and on muscle oxygenation during exercise remains limited. It is still unclear whether the reduction in functional capacity observed in PCD is related to impaired oxygen delivery and utilization during exercise. Therefore, this study aimed to compare balance, functional exercise capacity, muscle oxygenation, respiratory and peripheral muscle strength, and inspiratory muscle endurance between patients with PCD and healthy peers.</p></sec><sec sec-type="materials-and-methods" id="ppul71605-sec-0060"><label>2</label><title>Materials and Methods</title><sec id="ppul71605-sec-0070"><label>2.1</label><title>Study Design</title><p>The cross‐sectional study was approved by the Gazi University Clinical Research Ethics Committee (No. 408, 19.04.2021) and performed according to the Declaration of Helsinki. Patients diagnosed with PCD at the Gazi University Department of Pediatric Chest Diseases between May 2021 and 2022, who were referred to the Gazi University Department of Cardiopulmonary Physiotherapy and Rehabilitation, were included in the study. During the COVID‐19 pandemic, volunteers involved in the study were incorporated within the framework of the COVID‐19 safety protocols. Each child and their family were fully informed about the study's purpose and scope before their involvement, and they signed the necessary forms to give their informed consent. Sample size analysis (G*Power 3.0.10 system) was performed using 6MWT distance literature data [<xref rid="ppul71605-bib-0014" ref-type="bibr">14</xref>] with an effect size of 1.24, 95% power, and a 5% type 1 error, calculated to include at least 18 patients with PCD and 18 healthy peers.</p></sec><sec id="ppul71605-sec-0080"><label>2.2</label><title>Participants</title><p>According to the American Thoracic Society (ATS) and European Respiratory Society (ERS), diagnosing PCD in patients with typical clinical symptoms requires excluding other diseases, such as cystic fibrosis (CF) and immunodeficiency, and demonstrating results that are consistent with a PCD diagnosis through genetic testing or high‐speed video microscopy [<xref rid="ppul71605-bib-0020" ref-type="bibr">20</xref>, <xref rid="ppul71605-bib-0021" ref-type="bibr">21</xref>, <xref rid="ppul71605-bib-0022" ref-type="bibr">22</xref>]. Patients with PCD aged 6–18 years whose clinical state was stable and who volunteered to participate were included in the PCD group. Patients who were uncooperative or had a history of exacerbations in the previous month, a decrease in FEV₁ of more than 10% in the last 6 months, neurological or orthopedic problems that would interfere with the assessments, pneumonia, any acute infection, or a history of smoking were excluded. Healthy, non‐smoking peers within the same age range as the patients were included in the study. Those who were uncooperative, had neurological or orthopedic disorders, acute pneumonia, or any acute infection during the assessments, or declined to participate were excluded.</p></sec><sec id="ppul71605-sec-0090"><label>2.3</label><title>Assessments</title><p>The pertinent data and pulmonary function test results were extracted from the patient's medical records. Static and dynamic balance, functional exercise capacity, muscle oxygenation, respiratory muscle strength, inspiratory muscle endurance, and peripheral muscle strength were evaluated.</p></sec><sec id="ppul71605-sec-0100"><label>2.4</label><title>Static Balance</title><p>Static balance was evaluated using the Biosway Portable Balance System (Biodex Medical Systems Incorporated, Shirley, New York). The test was repeated three times with a 20‐s test duration, and a 10‐s inter‐evaluation period was permitted. The medial/lateral stability index (MLSI), anterior/posterior stability index (APSI), general stability index, and standard deviations obtained from the device were recorded for analysis. Lower values indicate better balance, whereas higher values reflect poorer balance performance.</p></sec><sec id="ppul71605-sec-0110"><label>2.5</label><title>Dynamic Balance</title><p>Dynamic balance was assessed using the Y‐balance test, repeated three times for both lower extremities in the anterior, posteromedial, and posterolateral directions. During the test, participants maintained a single‐leg stance while reaching maximally in each direction with the contralateral extremity. To normalize for differences in lower extremity length, reach distances were divided by leg length and multiplied by 100. The test was deemed unsuccessful and was repeated if participants could not maintain their balance, could not keep their reaching foot in contact with the indicator, or changed their stance foot [<xref rid="ppul71605-bib-0023" ref-type="bibr">23</xref>]. In the Y Balance Test, greater reach distances indicate better dynamic balance.</p></sec><sec id="ppul71605-sec-0120"><label>2.6</label><title>Functional Exercise Capacity</title><p>Functional exercise capacity was assessed using the 6MWT according to ATS criteria [<xref rid="ppul71605-bib-0011" ref-type="bibr">11</xref>]. The test was performed twice, with individuals resting for 30 min between tests. Before the tests, the participants' heart rate (HR), oxygen saturation (SpO₂), blood pressure (BP), breathing frequency, leg fatigue, overall fatigue, and dyspnea (Modified Borg scale) were recorded. These evaluations were repeated after the test and following a 1‐min recovery. The longest distance was recorded in meters (m) for analysis and calculated as a percentage of the expected [<xref rid="ppul71605-bib-0024" ref-type="bibr">24</xref>].</p></sec><sec id="ppul71605-sec-0130"><label>2.7</label><title>Muscle Oxygenation</title><p>Muscle oxygenation (SmO<sub>2</sub>) was assessed using the near‐infrared spectroscopy device (Moxy, Fortiori Design LLC, Minnesota, USA) [<xref rid="ppul71605-bib-0025" ref-type="bibr">25</xref>]. During the 6MWT, the device was placed on the QF muscle of the dominant leg, and measurements were recorded during the resting and recovery periods. Resting muscle oxygenation (SmO<sub>2rest</sub>) and total hemoglobin (THb) were recorded. Following a 1‐min recovery, total hemoglobin (THb) and the average of SmO₂ (SmO₂<sub>averaged</sub>) were recorded. Throughout the tests, the minimum and maximum values of SmO₂, SmO₂<sub>averaged</sub>, and THb (SmO<sub>2min</sub>, SmO<sub>2max</sub>, SmO<sub>2</sub>, SmO<sub>2averaged‐min</sub>, SmO<sub>2averaged‐max</sub>, SmO<sub>2averaged,</sub> THb<sub>min</sub>, THb<sub>max</sub>, THb) were recorded and analyzed.</p></sec><sec id="ppul71605-sec-0140"><label>2.8</label><title>Respiratory Muscle Strength</title><p>Respiratory muscle strength was assessed according to ATS/ERS criteria [<xref rid="ppul71605-bib-0026" ref-type="bibr">26</xref>]. Maximum inspiratory (MIP) and maximum expiratory pressure (MEP) were measured using a mouth pressure device (Micro Medical MicroRM, England), and the results were recorded as cmH<sub>2</sub>O. The highest value of at least seven acceptable measurements was selected for the analysis. The measurements were expressed as a percentage; values below 80% of the predicted value were considered indicative of muscle weakness [<xref rid="ppul71605-bib-0027" ref-type="bibr">27</xref>].</p></sec><sec id="ppul71605-sec-0150"><label>2.9</label><title>Inspiratory Muscle Endurance</title><p>Inspiratory muscle endurance was assessed using an inspiratory muscle training device (POWERbreathe, IMT Technologies Ltd., Birmingham, UK) in an incremental threshold‐loading test. The threshold loading began at 20% of the measured MIP and increased by 20% every 2 min. The test was terminated when participants felt fatigued, experienced breathlessness, or were unable to continue. HR and SpO₂ were measured before and after the test. The final result was the level achieved as a percentage of MIP maintained for at least 1 min [<xref rid="ppul71605-bib-0028" ref-type="bibr">28</xref>].</p></sec><sec id="ppul71605-sec-0160"><label>2.10</label><title>Peripheral Muscle Strength</title><p>Quadriceps femoris (QF) muscle strength was assessed using a hand dynamometer (JTECH Power Track Commander, Baltimore, USA). Measurements were performed in a seated position with the knee fully extended, and each assessment was repeated three times on both the right and left sides. The highest value was selected for analysis and expressed as a percentage of the expected value based on age and sex [<xref rid="ppul71605-bib-0029" ref-type="bibr">29</xref>].</p></sec><sec id="ppul71605-sec-0170"><label>2.11</label><title>Statistical Analysis</title><p>Statistical analysis was performed using the Windows‐based SPSS 22 statistical analysis program. Visual and analytical methods (Shapiro‐Wilk test) were employed to assess the normal distribution of the variables. The Student t‐test, Mann‐Whitney U test, and Chi‐square test were utilized to compare normally distributed variables, non‐normally distributed variables, and nominal data, respectively. Descriptive statistics were used to express variables, including mean, standard deviation (SD), mean difference, lower and upper limits of the 95% confidence interval (95% CI), median, interquartile range (IQR 25%–75%), U value, frequency (n), and percentage (%). A post hoc power analysis was performed using the 6MWT and dynamic balance values. The relationship between dynamic balance outcomes and respiratory muscle strength, inspiratory muscle endurance, quadriceps muscle strength, and functional exercise capacity was assessed using Spearman's and Pearson's correlation coefficients, depending on data distribution. The significance level was set at <italic toggle="yes">p</italic> ≤ 0.05.</p></sec></sec><sec sec-type="results" id="ppul71605-sec-0180"><label>3</label><title>Results</title><p>In this study, 36 patients with PCD were included, and 27 healthy peers were matched. Seven patients refused to participate in the study, one had a history of COVID‐19, and one was unable to complete their evaluation due to exacerbation (Figure <xref rid="ppul71605-fig-0001" ref-type="fig">1</xref>). As a result, 27 patients (14.11 ± 3.24 y, 13 F) and 26 healthy children (13.19 ± 3.84 y, 10 F) were included in the analyses. Patients with PCD had lower height, weight, and body mass index (BMI) z scores (<italic toggle="yes">p</italic> &lt; 0.05, Table <xref rid="ppul71605-tbl-0001" ref-type="table">1</xref>); prenatal exposure to cigarette smoke was significantly higher (<italic toggle="yes">p</italic> &lt; 0.05), while passive smoking exposure and aerobic exercise habit rates were similar (<italic toggle="yes">p</italic> &gt; 0.05). Activity‐related dyspnea was significantly greater in patients with PCD than in healthy peers (<italic toggle="yes">p</italic> &lt; 0.05).</p><fig position="float" fig-type="Figure" id="ppul71605-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>STROBE flow diagram of participants.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PPUL-61-0-g001.jpg"/></fig><table-wrap position="float" id="ppul71605-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Comparison of demographic characteristics in patients with PCD and healthy peers.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom"><th rowspan="2" align="left" valign="bottom" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">PCD Group (<italic toggle="yes">n</italic> = 27)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Healthy Peers Group (<italic toggle="yes">n</italic> = 26)</th><th valign="middle" rowspan="2" align="center" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">X ± SS/Median (IQR)</th><th align="center" valign="bottom" rowspan="1" colspan="1">X ± SS/Median (IQR)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Age (years)</td><td align="center" valign="top" rowspan="1" colspan="1">14.11 ± 3.24</td><td align="center" valign="top" rowspan="1" colspan="1">13.19 ± 3.84</td><td align="center" valign="top" rowspan="1" colspan="1">0.351</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Male; female (<italic toggle="yes">n</italic>/%)</td><td align="center" valign="top" rowspan="1" colspan="1">14/51.9%; 13/48.1%</td><td align="center" valign="top" rowspan="1" colspan="1">16/61.5%; 10/38.5%</td><td align="center" valign="top" rowspan="1" colspan="1">0.477</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Diagnostic age (years)</td><td align="center" valign="top" rowspan="1" colspan="1">8.23 ± 3.67</td><td colspan="2" align="center" valign="top" rowspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Height z scores (SD)</td><td align="center" valign="top" rowspan="1" colspan="1">−0.40 ± 1.37</td><td align="center" valign="top" rowspan="1" colspan="1">0.36 ± 1.08</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.028*</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Weight z scores (SD)</td><td align="center" valign="top" rowspan="1" colspan="1">−0.64 ± 1.6</td><td align="center" valign="top" rowspan="1" colspan="1">0.51 ± 1.02</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.003*</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Body Mass Index (BMI) z scores (SD)</td><td align="center" valign="top" rowspan="1" colspan="1">−0.28 (−1.44 to 0.77)</td><td align="center" valign="top" rowspan="1" colspan="1">0.46 (−0.25 to 1.37)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.022*</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Malnutrition, <italic toggle="yes">n</italic>/%</td><td align="center" valign="top" rowspan="1" colspan="1">3 (11.1%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (7.7%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.610</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Aerobic exercise habit, yes/no, <italic toggle="yes">n</italic> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (22.2%)/21(77.8%)</td><td align="center" valign="top" rowspan="1" colspan="1">3(11.5%)/23(88.5%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.467</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Activity‐related dyspnea (MBS) (0‐10)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (0–3)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0–0)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001*</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">FVC (%)</td><td align="center" valign="top" rowspan="1" colspan="1">89.40 ± 14.04</td><td align="center" valign="top" rowspan="1" colspan="1">99.58 ± 12.64</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.008*</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">FEV<sub>1</sub> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">81.37 ± 15.57</td><td align="center" valign="top" rowspan="1" colspan="1">102.69 ± 13.84</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001*</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">FEV<sub>1</sub>/FVC</td><td align="center" valign="top" rowspan="1" colspan="1">79.04 ± 10.08</td><td align="center" valign="top" rowspan="1" colspan="1">89.19 ± 7.02</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001*</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">PEF (%)</td><td align="center" valign="top" rowspan="1" colspan="1">75.96 ± 18.60</td><td align="center" valign="top" rowspan="1" colspan="1">91.12 ± 15.11</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.002*</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">FEF<sub>25%–75%</sub> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">70.59 ± 27.40</td><td align="center" valign="top" rowspan="1" colspan="1">108.77 ± 21.89</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001*</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Lobectomy, <italic toggle="yes">n</italic>/%</td><td align="center" valign="top" rowspan="1" colspan="1">2/7.4%</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Culture of sputum</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Haemophilus influenza, n</italic>/%</td><td align="center" valign="top" rowspan="1" colspan="1">2/7.4%</td><td colspan="2" align="center" valign="top" rowspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus aureus, n</italic>/%</td><td align="center" valign="top" rowspan="1" colspan="1">1/3.7%</td><td colspan="2" align="center" valign="top" rowspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Situs inversus totalis, n/%</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">10/37%</td><td colspan="2" align="center" valign="top" rowspan="1"/></tr></tbody></table><table-wrap-foot><fn id="ppul71605-tbl1-note-0001"><p>
+<italic toggle="yes">Note:</italic> Descriptive analyses were presented using (X ± SD) and median (IQR) for normally and non‐normally distributed variables. <bold>*<italic toggle="yes">p</italic>
+</bold> &lt; <bold>0.05:</bold> PCD versus healthy peers.</p></fn><fn id="ppul71605-tbl1-note-0002"><p>Abbreviations: BMI, body mass index; MBS, modified Borg scale; FEV<sub>1</sub>, forced expiratory volume in 1 s; FVC, forced vital capacity; PEF, peak expiratory flow; FEF<sub>25%–75%</sub>, forced expiratory flow 25%–75%; %, percentage.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Because the Biodex Balance System cannot measure individuals weighing less than 27 kg, data from 26 patients with PCD and 23 healthy peers were included in the analysis. In balance measurements, the general stability index, anterior‐posterior stability index, and medial‐lateral stability index for both groups on hard and soft ground with eyes open and closed were similar (<italic toggle="yes">p</italic> &gt; 0.05). The patients' right and left lower extremity posteromedial and posterolateral measurements, and left lower extremity posteromedial and posterolateral reach distance were significantly decreased (1‐β: 0.68 L, 1‐β: 0.63 R; <italic toggle="yes">p</italic> &lt; 0.05, Table <xref rid="ppul71605-tbl-0002" ref-type="table">2</xref>, Figure <xref rid="ppul71605-fig-0002" ref-type="fig">2</xref>). Resting SpO₂, ΔSpO₂, and 6MWT distance (1‐β: 0.59) were lower in patients with PCD (<italic toggle="yes">p</italic> &lt; 0.05, Table <xref rid="ppul71605-tbl-0003" ref-type="table">3</xref>). The 6MWT distance (%), heart rate, heart rate (peak) (%), Δsystolic‐diastolic blood pressure, Δbreathing frequency, dyspnea (resting), Δdyspnea, fatigue, QF fatigue (resting), and QF fatigue were similar in groups (<italic toggle="yes">p</italic> &gt; 0.05). A total of 74.1% of patients with PCD and 65.4% of the healthy peers walked less than 80% of the expected 6MWT distance.</p><table-wrap position="float" id="ppul71605-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Comparison of dynamic postural stability scores and static postural stability indices, eyes opened and closed, on hard and soft ground of patients with primary ciliary dyskinesia and healthy peers.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><thead valign="bottom"><tr valign="bottom"><th rowspan="2" valign="bottom" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">PCD Group (<italic toggle="yes">n</italic> = 26)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Healthy Peers Group (<italic toggle="yes">n</italic> = 23)</th><th valign="middle" rowspan="2" align="center" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">X ± SS/Median (IQR)</th><th align="center" valign="bottom" rowspan="1" colspan="1">X ± SS/Median (IQR)</th></tr></thead><tbody valign="top"><tr><td align="left" colspan="4" valign="top" rowspan="1">
+<bold>Static postural stability</bold>
+</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Hard ground with eyes open</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">General stability index</td><td align="center" valign="top" rowspan="1" colspan="1">0.85 (0.70–1.00)</td><td align="center" valign="top" rowspan="1" colspan="1">1.00 (0.60–1.10)</td><td align="center" valign="top" rowspan="1" colspan="1">0.724</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">AP stability index</td><td align="center" valign="top" rowspan="1" colspan="1">0.60 (0.50–0.90)</td><td align="center" valign="top" rowspan="1" colspan="1">0.70 (0.40–0.90)</td><td align="center" valign="top" rowspan="1" colspan="1">0.724</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">ML stability index</td><td align="center" valign="top" rowspan="1" colspan="1">0.30 (0.30–0.40)</td><td align="center" valign="top" rowspan="1" colspan="1">0.40 (0.20–0.70)</td><td align="center" valign="top" rowspan="1" colspan="1">0.863</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">General stability index SD</td><td align="center" valign="top" rowspan="1" colspan="1">0.54 (0.45–0.64)</td><td align="center" valign="top" rowspan="1" colspan="1">0.56 (0.38–0.82)</td><td align="center" valign="top" rowspan="1" colspan="1">0.976</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">AP stability index SD</td><td align="center" valign="top" rowspan="1" colspan="1">0.52 (0.40–0.64)</td><td align="center" valign="top" rowspan="1" colspan="1">0.50 (0.38–0.75)</td><td align="center" valign="top" rowspan="1" colspan="1">0.833</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">ML stability index SD</td><td align="center" valign="top" rowspan="1" colspan="1">0.31 (0.27–0.39)</td><td align="center" valign="top" rowspan="1" colspan="1">0.28 (0.21–0.51)</td><td align="center" valign="top" rowspan="1" colspan="1">0.378</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Hard ground with eyes closed</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">General stability index</td><td align="center" valign="top" rowspan="1" colspan="1">1.30 (1.00–1.80)</td><td align="center" valign="top" rowspan="1" colspan="1">1.30 (0.90–1.90)</td><td align="center" valign="top" rowspan="1" colspan="1">0.825</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">AP stability index</td><td align="center" valign="top" rowspan="1" colspan="1">1.00 (0.70–1.20)</td><td align="center" valign="top" rowspan="1" colspan="1">1.10 (0.70–1.50)</td><td align="center" valign="top" rowspan="1" colspan="1">0.616</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">ML stability index</td><td align="center" valign="top" rowspan="1" colspan="1">0.70 (0.50–0.90)</td><td align="center" valign="top" rowspan="1" colspan="1">0.50 (0.30–0.60)</td><td align="center" valign="top" rowspan="1" colspan="1">0.067</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">General stability index SD</td><td align="center" valign="top" rowspan="1" colspan="1">0.73 (0.56–0.89)</td><td align="center" valign="top" rowspan="1" colspan="1">0.75 (0.52–1.06)</td><td align="center" valign="top" rowspan="1" colspan="1">0.718</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">AP stability index SD</td><td align="center" valign="top" rowspan="1" colspan="1">0.67 (0.55–0.88)</td><td align="center" valign="top" rowspan="1" colspan="1">0.83 (0.49–1.13)</td><td align="center" valign="top" rowspan="1" colspan="1">0.411</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">ML stability index SD</td><td align="center" valign="top" rowspan="1" colspan="1">0.58 (0.40–0.76)</td><td align="center" valign="top" rowspan="1" colspan="1">0.41 (0.27–0.45)</td><td align="center" valign="top" rowspan="1" colspan="1">0.054</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Soft ground with eyes open</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">General stability index</td><td align="center" valign="top" rowspan="1" colspan="1">1.35 (1.10–1.70)</td><td align="center" valign="top" rowspan="1" colspan="1">1.40 (0.90–2.10)</td><td align="center" valign="top" rowspan="1" colspan="1">0.952</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">AP stability index</td><td align="center" valign="top" rowspan="1" colspan="1">1.00 (0.80–1.20)</td><td align="center" valign="top" rowspan="1" colspan="1">1.00 (0.70–1.80)</td><td align="center" valign="top" rowspan="1" colspan="1">0.912</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">ML stability index</td><td align="center" valign="top" rowspan="1" colspan="1">0.60 (0.50–0.80)</td><td align="center" valign="top" rowspan="1" colspan="1">0.70 (0.50–1.00)</td><td align="center" valign="top" rowspan="1" colspan="1">0.968</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">General stability index SD</td><td align="center" valign="top" rowspan="1" colspan="1">0.84 (0.68–1.06)</td><td align="center" valign="top" rowspan="1" colspan="1">0.78 (0.66–1.29)</td><td align="center" valign="top" rowspan="1" colspan="1">0.674</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">AP stability index SD</td><td align="center" valign="top" rowspan="1" colspan="1">0.84 (0.66–1.09)</td><td align="center" valign="top" rowspan="1" colspan="1">0.76 (0.58–1.21)</td><td align="center" valign="top" rowspan="1" colspan="1">0.609</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">ML stability index SD</td><td align="center" valign="top" rowspan="1" colspan="1">0.56 (0.45–0.69)</td><td align="center" valign="top" rowspan="1" colspan="1">0.53 (0.42–0.75)</td><td align="center" valign="top" rowspan="1" colspan="1">0.696</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Soft ground with eyes closed</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">General stability index</td><td align="center" valign="top" rowspan="1" colspan="1">2.35 (2.20–2.90)</td><td align="center" valign="top" rowspan="1" colspan="1">2.20 (1.80–3.10)</td><td align="center" valign="top" rowspan="1" colspan="1">0.301</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">AP stability index</td><td align="center" valign="top" rowspan="1" colspan="1">1.99 ± 0.60</td><td align="center" valign="top" rowspan="1" colspan="1">1.85 ± 0.73</td><td align="center" valign="top" rowspan="1" colspan="1">0.451</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">ML stability index</td><td align="center" valign="top" rowspan="1" colspan="1">1.20 (1.10–1.30)</td><td align="center" valign="top" rowspan="1" colspan="1">1.00 (0.90–1.50)</td><td align="center" valign="top" rowspan="1" colspan="1">0.174</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">General stability index SD</td><td align="center" valign="top" rowspan="1" colspan="1">1.50 (1.31–1.79)</td><td align="center" valign="top" rowspan="1" colspan="1">1.42 (1.02–1.77)</td><td align="center" valign="top" rowspan="1" colspan="1">0.196</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">AP stability index SD</td><td align="center" valign="top" rowspan="1" colspan="1">1.50 (1.28–1.79)</td><td align="center" valign="top" rowspan="1" colspan="1">1.55 (1.06–1.72)</td><td align="center" valign="top" rowspan="1" colspan="1">0.630</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">ML stability index SD</td><td align="center" valign="top" rowspan="1" colspan="1">1.01 (0.87–1.14)</td><td align="center" valign="top" rowspan="1" colspan="1">0.83 (0.72–1.12)</td><td align="center" valign="top" rowspan="1" colspan="1">0.064</td></tr><tr><td valign="top" rowspan="1" colspan="1">Dynamic postural stability</td><td align="center" valign="top" rowspan="1" colspan="1">PCD Group (<italic toggle="yes">n</italic> = 27)</td><td align="center" valign="top" rowspan="1" colspan="1">Healthy Peers Group (<italic toggle="yes">n</italic> = 26)</td><td valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Right lower extremity</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">Anterior (cm)</td><td align="center" valign="top" rowspan="1" colspan="1">73.48 ± 11.34</td><td align="center" valign="top" rowspan="1" colspan="1">80.40 ± 18.02</td><td align="center" valign="top" rowspan="1" colspan="1">0.103</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">Posteromedial (cm)</td><td align="center" valign="top" rowspan="1" colspan="1">59.15 ± 16.86</td><td align="center" valign="top" rowspan="1" colspan="1">67.78 ± 16.68</td><td align="center" valign="top" rowspan="1" colspan="1">0.067</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">Posterolateral (cm)</td><td align="center" valign="top" rowspan="1" colspan="1">74.51 ± 14.87</td><td align="center" valign="top" rowspan="1" colspan="1">83.11 ± 18.94</td><td align="center" valign="top" rowspan="1" colspan="1">0.071</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">Anterior measurement (%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.90 ± 0.11</td><td align="center" valign="top" rowspan="1" colspan="1">0.97 ± 0.12</td><td align="center" valign="top" rowspan="1" colspan="1">0.071</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">Posteromedial measurement (%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.72 ± 0.17</td><td align="center" valign="top" rowspan="1" colspan="1">0.83 ± 0.14</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.020*</bold>
+</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">Posterolateral measurement (%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.92 ± 0.16</td><td align="center" valign="top" rowspan="1" colspan="1">1.02 ± 0.15</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.024*</bold>
+</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Left lower extremity</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">Anterior (cm)</td><td align="center" valign="top" rowspan="1" colspan="1">71.84 ± 11.04</td><td align="center" valign="top" rowspan="1" colspan="1">77.13 ± 18.41</td><td align="center" valign="top" rowspan="1" colspan="1">0.214</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">Posteromedial (cm)</td><td align="center" valign="top" rowspan="1" colspan="1">60.67 ± 15.16</td><td align="center" valign="top" rowspan="1" colspan="1">69.13 ± 15.43</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.049*</bold>
+</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">Posterolateral (cm)</td><td align="center" valign="top" rowspan="1" colspan="1">70.27 ± 16.52</td><td align="center" valign="top" rowspan="1" colspan="1">79.79 ± 18.20</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.051*</bold>
+</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">Anterior measurement (%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.89 ± 0.10</td><td align="center" valign="top" rowspan="1" colspan="1">0.94 ± 0.14</td><td align="center" valign="top" rowspan="1" colspan="1">0.110</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">Posteromedial measurement (%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.75 ± 0.17</td><td align="center" valign="top" rowspan="1" colspan="1">0.85 ± 0.15</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.022*</bold>
+</td></tr><tr><td style="padding-left:10%" valign="top" rowspan="1" colspan="1">Posterolateral measurement (%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.87 ± 0.17</td><td align="center" valign="top" rowspan="1" colspan="1">0.98 ± 0.15</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.016*</bold>
+</td></tr></tbody></table><table-wrap-foot><fn id="ppul71605-tbl2-note-0001"><p>
+<italic toggle="yes">Note:</italic> Descriptive analyses were presented using (X ± SD) and median (IQR) for normally and non‐normally distributed variables. <bold>*<italic toggle="yes">p</italic>
+</bold> &lt; <bold>0.05</bold>: PCD versus healthy peers.</p></fn><fn id="ppul71605-tbl2-note-0002"><p>Abbreviations: %, percentage; AP, Anterior‐posterior; ML, Medial‐lateral; SD, Standard deviation; cm, centimeter.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="Figure" id="ppul71605-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Comparison of dynamic postural stability scores and Δ SmO<sub>2averaged</sub> (%) in patients with primary ciliary dyskinesia and healthy peers.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PPUL-61-0-g002.jpg"/></fig><table-wrap position="float" id="ppul71605-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Comparison of functional exercise capacity and QF muscle oxygenation level in patients with PCD and healthy peers.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom"><th rowspan="2" align="left" valign="bottom" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">PCD Group (<italic toggle="yes">n</italic> = 27)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Healthy Peers Group (<italic toggle="yes">n</italic> = 26)</th><th valign="middle" rowspan="2" align="center" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">X ± SS/Median (IQR)</th><th align="center" valign="bottom" rowspan="1" colspan="1">X ± SS/Median (IQR)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">6MWT (m)</td><td align="center" valign="top" rowspan="1" colspan="1">572.64 ± 61.78</td><td align="center" valign="top" rowspan="1" colspan="1">605.22 ± 47.54</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.037*</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">6MWT (%)</td><td align="center" valign="top" rowspan="1" colspan="1">75.10 (67.64–80.01)</td><td align="center" valign="top" rowspan="1" colspan="1">75.79 (72.68–81.85)</td><td align="center" valign="top" rowspan="1" colspan="1">0.423</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Δ HR (beat/min)</td><td align="center" valign="top" rowspan="1" colspan="1">46.41 ± 17.61</td><td align="center" valign="top" rowspan="1" colspan="1">54.04 ± 21.94</td><td align="center" valign="top" rowspan="1" colspan="1">0.168</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">HR (peak) (%)</td><td align="center" valign="top" rowspan="1" colspan="1">105.33 ± 15.37</td><td align="center" valign="top" rowspan="1" colspan="1">105.54 ± 15.65</td><td align="center" valign="top" rowspan="1" colspan="1">0.962</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">SpO<sub>2</sub> (rest) (%)</td><td align="center" valign="top" rowspan="1" colspan="1">97 (96–98)</td><td align="center" valign="top" rowspan="1" colspan="1">98 (98–99)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.009*</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Δ SpO<sub>2</sub> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">−1 (−2 to 0)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (−1 to 0)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.032*</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Δ SBP (mmHg)</td><td align="center" valign="top" rowspan="1" colspan="1">15 (10–20)</td><td align="center" valign="top" rowspan="1" colspan="1">10 (10–20)</td><td align="center" valign="top" rowspan="1" colspan="1">0.445</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Δ DBP (mmHg)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (0–10)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (0–10)</td><td align="center" valign="top" rowspan="1" colspan="1">0.688</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Δ Breathing frequency (breath/min)</td><td align="center" valign="top" rowspan="1" colspan="1">10 (8–12)</td><td align="center" valign="top" rowspan="1" colspan="1">12 (8–12)</td><td align="center" valign="top" rowspan="1" colspan="1">0.424</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Dyspnea (rest) (M. Borg scale) (0–10)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0–0)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0–0)</td><td align="center" valign="top" rowspan="1" colspan="1">0.161</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Δ Dyspnea (M. Borg scale) (0–10)</td><td align="center" valign="top" rowspan="1" colspan="1">0.50 (0–2)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (0–3)</td><td align="center" valign="top" rowspan="1" colspan="1">0.740</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Fatigue (rest) (M. Borg scale) (0–10)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0–0)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0–0)</td><td align="center" valign="top" rowspan="1" colspan="1">0.870</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Δ Fatigue (M. Borg scale) (0–10)</td><td align="center" valign="top" rowspan="1" colspan="1">0.50 (0–1)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (0.50–3)</td><td align="center" valign="top" rowspan="1" colspan="1">0.069</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">QF fatigue (rest) (M. Borg scale) (0–10)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0–0)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0–0)</td><td align="center" valign="top" rowspan="1" colspan="1">0.977</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Δ QF fatigue (M. Borg scale) (0–10)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (0–3)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (0.50–3)</td><td align="center" valign="top" rowspan="1" colspan="1">0.942</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">SmO<sub>2rest</sub> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">41 (33–48)</td><td align="center" valign="top" rowspan="1" colspan="1">49 (37–81)</td><td align="center" valign="top" rowspan="1" colspan="1">0.107</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">SmO<sub>2min</sub> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">32.07 ± 14.76</td><td align="center" valign="top" rowspan="1" colspan="1">32.35 ± 17.60</td><td align="center" valign="top" rowspan="1" colspan="1">0.952</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">SmO<sub>2max</sub> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">51.81 ± 12.53</td><td align="center" valign="top" rowspan="1" colspan="1">48.85 ± 18.28</td><td align="center" valign="top" rowspan="1" colspan="1">0.492</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Δ SmO<sub>2</sub> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">17 (12–23)</td><td align="center" valign="top" rowspan="1" colspan="1">14.50 (9–20)</td><td align="center" valign="top" rowspan="1" colspan="1">0.089</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">SmO<sub>2averaged‐min</sub> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">33.59 ± 13.53</td><td align="center" valign="top" rowspan="1" colspan="1">33.58 ± 16.82</td><td align="center" valign="top" rowspan="1" colspan="1">0.997</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">SmO<sub>2averaged‐max</sub> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">50.74 ± 12.45</td><td align="center" valign="top" rowspan="1" colspan="1">47.54 ± 15.92</td><td align="center" valign="top" rowspan="1" colspan="1">0.418</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Δ SmO<sub>2averaged</sub> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">16 (12–22)</td><td align="center" valign="top" rowspan="1" colspan="1">10.50 (8–16)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.021*</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">SmO<sub>2recovery</sub> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">52.52 ± 12.46</td><td align="center" valign="top" rowspan="1" colspan="1">49.46 ± 15.92</td><td align="center" valign="top" rowspan="1" colspan="1">0.439</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">SmO<sub>2recovery‐averaged</sub> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">52.70 ± 12.15</td><td align="center" valign="top" rowspan="1" colspan="1">48.42 ± 15.16</td><td align="center" valign="top" rowspan="1" colspan="1">0.261</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">THb<sub>rest</sub> (g/dL)</td><td align="center" valign="top" rowspan="1" colspan="1">12.40 ± 0.37</td><td align="center" valign="top" rowspan="1" colspan="1">12.24 ± 0.33</td><td align="center" valign="top" rowspan="1" colspan="1">0.977</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">THb<sub>min</sub> (g/dL)</td><td align="center" valign="top" rowspan="1" colspan="1">11.94 (11.66–12.27)</td><td align="center" valign="top" rowspan="1" colspan="1">11.99 (11.86–12.20)</td><td align="center" valign="top" rowspan="1" colspan="1">0.831</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Thb<sub>max</sub> (g/dL)</td><td align="center" valign="top" rowspan="1" colspan="1">12.37 ± 0.32</td><td align="center" valign="top" rowspan="1" colspan="1">12.33 ± 0.29</td><td align="center" valign="top" rowspan="1" colspan="1">0.645</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Δ THb (g/dL)</td><td align="center" valign="top" rowspan="1" colspan="1">0.36 (0.23–0.45)</td><td align="center" valign="top" rowspan="1" colspan="1">0.26 (0.18–0.42)</td><td align="center" valign="top" rowspan="1" colspan="1">0.251</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">THb<sub>recovery</sub> (g/dL)</td><td align="center" valign="top" rowspan="1" colspan="1">12.20 ± 0.42</td><td align="center" valign="top" rowspan="1" colspan="1">12.18 ± 0.33</td><td align="center" valign="top" rowspan="1" colspan="1">0.888</td></tr></tbody></table><table-wrap-foot><fn id="ppul71605-tbl3-note-0001"><p>
+<italic toggle="yes">Note:</italic> Descriptive analyses were presented using (X ± SD) and median (IQR) for normally and non‐normally distributed variables. <bold>*<italic toggle="yes">p</italic>
+</bold> &lt; <bold>0.05</bold>: PCD versus healthy peers.</p></fn><fn id="ppul71605-tbl3-note-0002"><p>Abbreviations: BMI, body mass index; %, percentage; Δ, difference between post and pretest; HR, heart rate; SpO<sub>2</sub>, oxygen saturation; SBP, systolic blood pressure; DBP, diastolic blood pressure; M. Borg scale, Modified Borg scale; 6MWT, 6‐min walk test; QF, quadriceps femoris; SmO<sub>2rest</sub>, muscle oxygen saturation at rest; SmO<sub>2min</sub>, minimum muscle oxygen saturation during the test; SmO<sub>2max</sub>, maximum muscle oxygen saturation during the test; Δ SmO<sub>2</sub>, difference between SmO<sub>2max</sub> and SmO<sub>2min</sub>; SmO<sub>2averaged‐min</sub>, minimum average muscle oxygen saturation during the test; SmO<sub>2averaged‐max</sub>, maximum average muscle oxygen saturation during the test; Δ SmO<sub>2averaged</sub>, difference between SmO<sub>2averaged‐max</sub> and SmO<sub>2averaged‐min</sub>; SmO<sub>2recovery</sub>, muscle oxygen saturation at recovery; SmO<sub>2recovery‐averaged</sub>, average muscle oxygen saturation at recovery; THb, total hemoglobin level; THb<sub>rest</sub>, total hemoglobin level at rest; THb<sub>min</sub>, minimum total hemoglobin level during the test; Thb<sub>max</sub>, maximum total hemoglobin level during the test; Δ THb, difference between Thb<sub>max</sub> and THb<sub>min</sub>; THb<sub>recovery</sub>, total hemoglobin level at recovery.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>As shown in Table <xref rid="ppul71605-tbl-0002" ref-type="table">2</xref>, the other parameters of muscle oxygenation, except ΔSmO<sub>2averaged</sub> (%), were similar in both groups (<italic toggle="yes">p</italic> &gt; 0.05). Patients with PCD had significantly higher ΔSmO<sub>2averaged</sub> (%) values than healthy peers (<italic toggle="yes">p</italic> &lt; 0.05, Table <xref rid="ppul71605-tbl-0003" ref-type="table">3</xref>, Figure <xref rid="ppul71605-fig-0002" ref-type="fig">2</xref>).</p><p>The MIP, MIP%, MEP, and MEP% of patients with PCD and healthy peers were statistically similar (<italic toggle="yes">p</italic> &gt; 0.05). Among patients with PCD, inspiratory and expiratory muscle weakness were observed in 14.8% and 48.1% of the participants, respectively. Inspiratory muscle endurance, resting HR, resting dyspnea, ΔSpO<sub>2</sub>, and dyspnea of patients with PCD and healthy peers were statistically similar (<italic toggle="yes">p</italic> &gt; 0.05, Table <xref rid="ppul71605-tbl-0004" ref-type="table">4</xref>). The SpO<sub>2</sub> (resting) of patients was statistically significantly lower than that of healthy children, and the ΔHR of healthy children was higher than that of patients (<italic toggle="yes">p</italic> &lt; 0.05). Quadriceps muscle strength (%) was significantly lower in patients with PCD (<italic toggle="yes">p</italic> &lt; 0.05, Table <xref rid="ppul71605-tbl-0004" ref-type="table">4</xref>). A significant relationship was prevalent between dynamic balance outcomes and inspiratory muscle endurance, quadriceps muscle strength, and functional exercise capacity in patients with PCD. Posteromedial and posterolateral reach distances were positively correlated with inspiratory muscle endurance (%) and 6MWT distance (<italic toggle="yes">p</italic> &lt; 0.05). In addition, several dynamic balance parameters showed significant positive correlations with quadriceps strength on both sides (<italic toggle="yes">p</italic> &lt; 0.05, Supporting <xref rid="ppul71605-suppl-0001" ref-type="supplementary-material">1</xref>).</p><table-wrap position="float" id="ppul71605-tbl-0004" content-type="Table" orientation="portrait"><label>Table 4</label><caption><p>Comparison of respiratory muscle strength, inspiratory muscle endurance and quadriceps muscle strength in patients with PCD and healthy peers.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th rowspan="2" align="left" valign="bottom" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">PCD Group (<italic toggle="yes">n</italic> = 27)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Healthy Peers Group (<italic toggle="yes">n</italic> = 26)</th><th valign="middle" rowspan="2" align="center" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">X ± SS/Median (IQR)</th><th align="center" valign="bottom" rowspan="1" colspan="1">X ± SS/Median (IQR)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">MIP (cmH<sub>2</sub>O)</td><td align="center" valign="top" rowspan="1" colspan="1">89 (76–112)</td><td align="center" valign="top" rowspan="1" colspan="1">100 (78–108)</td><td align="center" valign="top" rowspan="1" colspan="1">0.729</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">MIP (%)</td><td align="center" valign="top" rowspan="1" colspan="1">94.51 (83.56‐114.11)</td><td align="center" valign="top" rowspan="1" colspan="1">88.46 (77.36‐123.20)</td><td align="center" valign="top" rowspan="1" colspan="1">0.735</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">MEP (cmH<sub>2</sub>O)</td><td align="center" valign="top" rowspan="1" colspan="1">110.074 ± 33.02</td><td align="center" valign="top" rowspan="1" colspan="1">107.15 ± 35.09</td><td align="center" valign="top" rowspan="1" colspan="1">0.756</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">MEP (%)</td><td align="center" valign="top" rowspan="1" colspan="1">82.71 (67.71–108.61)</td><td align="center" valign="top" rowspan="1" colspan="1">74.35 (61.48–93.17)</td><td align="center" valign="top" rowspan="1" colspan="1">0.644</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Inspiratory muscle endurance (cmH<sub>2</sub>O)</td><td align="center" valign="top" rowspan="1" colspan="1">38.8 (21.40–67.20)</td><td align="center" valign="top" rowspan="1" colspan="1">41.60 (21.60–61.20)</td><td align="center" valign="top" rowspan="1" colspan="1">0.769</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Inspiratory muscle endurance (%)</td><td align="center" valign="top" rowspan="1" colspan="1">69.58 (37.88–116.30)</td><td align="center" valign="top" rowspan="1" colspan="1">70.47 (37.56–108.74)</td><td align="center" valign="top" rowspan="1" colspan="1">0.845</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">SpO<sub>2</sub> (rest) (%)</td><td align="center" valign="top" rowspan="1" colspan="1">97 (96–98)</td><td align="center" valign="top" rowspan="1" colspan="1">98 (97–99)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.004*</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">ΔSpO<sub>2</sub> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (‐3 to 1)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (−2 to 1)</td><td align="center" valign="top" rowspan="1" colspan="1">0.517</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">HR (rest) (beat/min)</td><td align="center" valign="top" rowspan="1" colspan="1">88.52 ± 16.01</td><td align="center" valign="top" rowspan="1" colspan="1">89.12 ± 12.43</td><td align="center" valign="top" rowspan="1" colspan="1">0.880</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">ΔHR (beat/min)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (0–3)</td><td align="center" valign="top" rowspan="1" colspan="1">7 (5−15)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001*</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Muscle strength</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">QF muscle (Right) (N)</td><td align="center" valign="top" rowspan="1" colspan="1">268 (210–338)</td><td align="center" valign="top" rowspan="1" colspan="1">371.5 (224–488)</td><td align="center" valign="top" rowspan="1" colspan="1">0.102</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">QF muscle (Right) (%)</td><td align="center" valign="top" rowspan="1" colspan="1">89.85 (66.79–99.64)</td><td align="center" valign="top" rowspan="1" colspan="1">113.66 (89.78−137.63)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.003*</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">QF muscle (Left) (N)</td><td align="center" valign="top" rowspan="1" colspan="1">275 (220–330)</td><td align="center" valign="top" rowspan="1" colspan="1">376 (206–448)</td><td align="center" valign="top" rowspan="1" colspan="1">0.135</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">QF muscle (Left) (%)</td><td align="center" valign="top" rowspan="1" colspan="1">89.35 ± 27.76</td><td align="center" valign="top" rowspan="1" colspan="1">112.74 ± 30.0</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.005*</bold>
+</td></tr></tbody></table><table-wrap-foot><fn id="ppul71605-tbl4-note-0001"><p>
+<italic toggle="yes">Note:</italic> Descriptive analyses were presented using (X ± SD) and median (IQR) for normally and non‐normally distributed variables. <sup>
+<bold>*</bold>
+</sup>
+<bold>
+<italic toggle="yes">p</italic>
+</bold> &lt; <bold>0.05:</bold> PCD versus healthy peers.</p></fn><fn id="ppul71605-tbl4-note-0002"><p>Abbreviations: M. Borg scale, Modified Borg scale; mH<sub>2</sub>O, centimeter water; %, percentage; MIP, maximal inspiratory pressure; MEP, maximal expiratory pressure; HR, heart rate; SpO<sub>2</sub>, oxygen saturation; N, newton; QF, quadriceps femoris.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec sec-type="discussion" id="ppul71605-sec-0190"><label>4</label><title>Discussion</title><p>The main results of our study indicated impaired dynamic balance, reduced functional exercise capacity, and decreased lower extremity muscle strength in patients with PCD. Respiratory muscle strength and static balance were preserved in patients with PCD. The patients with PCD and healthy peers exhibited similarly decreased inspiratory muscle endurance. A greater decrease in muscle oxygen saturation was observed during submaximal lower extremity activity in the patient group. These findings suggest that, beyond the known reductions in exercise capacity and respiratory and peripheral muscle strength, patients with PCD also have impaired dynamic balance and altered muscle oxygenation during activity. The inclusion of muscle oxygenation assessment contributes to a more comprehensive evaluation of peripheral muscle function in this population.</p><p>A few studies have investigated balance in patients with PCD. Zawawi et al. [<xref rid="ppul71605-bib-0005" ref-type="bibr">5</xref>] evaluated the balance of patients with PCD using a one‐legged stance test with eyes open and closed. It has been reported that patients showed low performance in the one‐leg stand test, and as a result, the prevalence of vestibular and balance dysfunction may be high in children with PCD. A study of peripheral vestibular dysfunction in adult patients with PCD found that 60% exhibited reduced otolytic function at both the saccular and utricular levels [<xref rid="ppul71605-bib-0030" ref-type="bibr">30</xref>]. Notably, despite these abnormalities, none reported issues with basic postural stability.</p><p>Postural control relies on the coordinated activity of the somatosensory, vestibular, and visual systems to maintain balance in daily activities [<xref rid="ppul71605-bib-0031" ref-type="bibr">31</xref>]. Postural control is known to be reduced in individuals with chronic obstructive pulmonary disease, and the factors causing this are muscle weakness, physical inactivity, advanced age, and the need for additional oxygen [<xref rid="ppul71605-bib-0002" ref-type="bibr">2</xref>]. Our study demonstrated that static balance was preserved in patients with PCD. This preserved balance may decline with age; therefore, they require regular monitoring. In contrast to static balance, patients' dynamic balance was affected. Dik et al. [<xref rid="ppul71605-bib-0003" ref-type="bibr">3</xref>] evaluated reaction times and dynamic balance in children with CF and non‐CF bronchiectasis. Results indicated that patients exhibited longer reaction times and poorer dynamic balance compared to their peers. Lima et al. [<xref rid="ppul71605-bib-0001" ref-type="bibr">1</xref>] demonstrated that weakened QF muscles in adults with CF lead to balance disorders. In our study, the reduced QF muscle in patients may have affected their dynamic balance. Respiratory muscles contribute not only to respiratory function but also to postural control [<xref rid="ppul71605-bib-0032" ref-type="bibr">32</xref>]. In addition to group comparisons, correlation analyses provided further insights into the factors associated with balance performance in children with PCD. Similar to previous studies reporting that peripheral muscle weakness contributes to impaired balance in CF and non‐CF bronchiectasis [<xref rid="ppul71605-bib-0001" ref-type="bibr">1</xref>, <xref rid="ppul71605-bib-0003" ref-type="bibr">3</xref>], our findings showed that dynamic balance was positively associated with quadriceps strength, underscoring the importance of lower extremity muscle strength in maintaining balance during movement. The moderate correlations between inspiratory muscle endurance and dynamic balance further support the idea that inspiratory muscle endurance may influence dynamic postural control, consistent with previous literature on the role of respiratory mechanics in balance [<xref rid="ppul71605-bib-0032" ref-type="bibr">32</xref>]. Furthermore, the link between functional exercise capacity and dynamic balance aligns with studies showing that reduced aerobic performance is connected to poorer balance outcomes in chronic respiratory diseases [<xref rid="ppul71605-bib-0002" ref-type="bibr">2</xref>]. The weak correlations between respiratory muscle strength and balance outcomes suggest that endurance‐related respiratory features, rather than maximal force, may more strongly influence dynamic postural control. These results emphasize the importance of focusing on inspiratory muscle endurance and lower‐extremity strength in rehabilitation to enhance balance and mobility in children with PCD.</p><p>The results of our study indicated that patients with PCD exhibited a decrease in their functional exercise capacity. Additionally, 74.1% of patients and 65.4% of healthy peers walked less than 80% of the predicted 6MWT distance. In the literature, results of studies evaluating functional exercise capacity in patients with PCD using the 6MWT vary. Denizoglu‐Kulli et al. [<xref rid="ppul71605-bib-0008" ref-type="bibr">8</xref>] reported that the functional exercise capacity of patients with PCD was similar to that of controls, whereas Firat et al. [<xref rid="ppul71605-bib-0014" ref-type="bibr">14</xref>] reported significantly decreased functional exercise capacity, consistent with our findings. Simsek et al. [<xref rid="ppul71605-bib-0009" ref-type="bibr">9</xref>] and Sonbahar‐Ulu et al. [<xref rid="ppul71605-bib-0033" ref-type="bibr">33</xref>] demonstrated a reduction in maximal aerobic exercise capacity using the modified shuttle walk test. Valerio et al. [<xref rid="ppul71605-bib-0010" ref-type="bibr">10</xref>] showed a decrease in peak VO₂ during cardiopulmonary exercise testing. Oxygen consumption in patients with impaired lung function is significantly reduced, while oxygen consumption in patients with preserved lung function is reported to be normal. In our study, the patients exhibited lower resting SpO₂ values, and the decrease during the test was more pronounced; however, only two patients desaturated. In contrast, Firat et al. [<xref rid="ppul71605-bib-0014" ref-type="bibr">14</xref>] reported that the SpO<sub>2</sub> change was similar to that of healthy peers. Functional exercise capacity may deteriorate as a result of declining respiratory function. Wells et al. [<xref rid="ppul71605-bib-0034" ref-type="bibr">34</xref>] showed that although the exercise capacities of PCD, CF, and healthy groups were similar, patients with PCD had the lowest results. Additionally, reduced muscle strength in patients with PCD has been associated with lower exercise capacity. It has been shown that adolescent and adult CF patients with decreased lower extremity muscle strength have a shorter 6MWT walking distance [<xref rid="ppul71605-bib-0035" ref-type="bibr">35</xref>]. Body weight within the normal range has been demonstrated to be associated with better aerobic performance in healthy [<xref rid="ppul71605-bib-0036" ref-type="bibr">36</xref>]. Reduced QF muscle strength, along with poor height, body weight, and BMI z scores, may have contributed to the decreased functional capacity in our patients. In addition, developmental factors such as gender, puberty‐related changes in lean body mass and body fat, hemoglobin concentration, and hormonal status may also influence decreased aerobic performance in patients with PCD [<xref rid="ppul71605-bib-0009" ref-type="bibr">9</xref>]. Given that PCD is a chronic disease, it is essential to assess patients' exercise capacity regularly.</p><p>Peripheral muscle tissue oxygenation is associated with functional capacity in patients with chronic lung disease [<xref rid="ppul71605-bib-0037" ref-type="bibr">37</xref>]. In our study, the oxygen saturation of the QF muscle and total hemoglobin levels were measured in PCD and healthy children at rest, during the 6MWT, and during recovery. During the test, SmO<sub>2averaged</sub> change values were higher in children with PCD. In the literature, a study examining the effects of active video games on patients with PCD evaluated muscle oxygenation during the Modified Shuttle Walk test and the Glittre Daily Living Activities Test [<xref rid="ppul71605-bib-0013" ref-type="bibr">13</xref>]. The muscle oxygen saturations were shown to increase after treatment. Another study used magnetic resonance spectroscopy to assess muscle metabolism in patients with PCD, demonstrating delayed phosphocreatine recovery in skeletal muscle, indicating oxidative dysfunction [<xref rid="ppul71605-bib-0034" ref-type="bibr">34</xref>]. There may be many reasons why patients show greater changes in muscle oxygen saturation during the test. Coelho et al. [<xref rid="ppul71605-bib-0037" ref-type="bibr">37</xref>] evaluated the exercise capacity of CF using the Modified Shuttle Walk test. They observed that patients had lower functional capacity to produce energy during the exercise test, and that oxygen consumption could increase due to decreased metabolic efficiency. The elevated SmO<sub>₂averaged</sub> change observed in patients may be attributed to reduced functional exercise capacity and metabolic efficiency. This could lead to increased muscle oxygen consumption and, consequently, greater fluctuations in muscle oxygenation during activity.</p><p>Patients with chronic obstructive pulmonary disease and respiratory muscle weakness demonstrate a heightened perception of dyspnea and reduced exercise capacity [<xref rid="ppul71605-bib-0038" ref-type="bibr">38</xref>]. The results of studies investigating respiratory muscle strength in patients with PCD are contradictory in the literature. Denizoglu‐Kulli et al. [<xref rid="ppul71605-bib-0008" ref-type="bibr">8</xref>] reported that inspiratory muscle strength was similar to that of healthy individuals, whereas expiratory muscle strength had decreased. In contrast to the findings of our study, Sonbahar‐Ulu et al. [<xref rid="ppul71605-bib-0033" ref-type="bibr">33</xref>], demonstrated that patients had decreased inspiratory and expiratory muscle strength. Firat et al. [<xref rid="ppul71605-bib-0014" ref-type="bibr">14</xref>] showed that although inspiratory muscle strength was within normal values, it was lower than in controls, while expiratory muscle strength was within normal limits. Although our results indicated that inspiratory and expiratory muscle strength in children with PCD were within the normal range, 14.8% of patients had inspiratory and 48.1% had expiratory muscle weakness. Even in patients with preserved respiratory muscle strength and endurance, respiratory muscle weakness may still occur due to increased respiratory workload, chronic inflammation, or airway obstruction.</p><p>There is limited research in the literature assessing inspiratory muscle endurance in patients with PCD, with one study reporting decreased endurance [<xref rid="ppul71605-bib-0014" ref-type="bibr">14</xref>] and another indicating that it was preserved [<xref rid="ppul71605-bib-0015" ref-type="bibr">15</xref>]. The inspiratory muscles are required to perform submaximal contractions throughout life. Therefore, endurance assessment may provide a more functional indicator of respiratory performance than maximal strength alone [<xref rid="ppul71605-bib-0017" ref-type="bibr">17</xref>]. In the present study, inspiratory muscle endurance was reduced in patients with PCD; however, no significant difference was observed between groups. Our patients also reported a higher perception of exertional dyspnea. Previous research in CF has shown that inspiratory muscle endurance may be a relevant parameter for evaluating exertional dyspnea and respiratory muscle efficiency [<xref rid="ppul71605-bib-0039" ref-type="bibr">39</xref>]. Nevertheless, an increased respiratory workload may lead to the development of inspiratory muscle endurance over time through endurance training [<xref rid="ppul71605-bib-0040" ref-type="bibr">40</xref>]. Evaluating inspiratory muscle endurance is crucial to gain insight into respiratory muscle function [<xref rid="ppul71605-bib-0018" ref-type="bibr">18</xref>]. The relationship between inspiratory muscle endurance and respiratory functions, respiratory force, exercise capacity, airway obstruction, and nutrition in patients with PCD remains to be elucidated.</p><p>Skeletal muscle abnormalities, including inflammation, blood gas abnormalities, low oxygen delivery, electrolyte imbalances, and the effects of medications, malnutrition, and comorbidities, lead to functional loss in chronic lung disease [<xref rid="ppul71605-bib-0012" ref-type="bibr">12</xref>]. Few studies in the literature have explored muscle strength in patients with PCD [<xref rid="ppul71605-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71605-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71605-bib-0014" ref-type="bibr">14</xref>, <xref rid="ppul71605-bib-0015" ref-type="bibr">15</xref>]. The findings of our study are consistent with the existing literature and demonstrate a reduction in knee extensor muscle strength in patients. Specifically, right knee extensor strength was below 80% of the predicted value in 37% of the children, and left knee extensor strength was below this threshold in 33.3% of the children. It has been shown that, in adolescent and adult CF patients, as lower extremity muscle strength increases, respiratory function improves, and as QF strength increases, BMI is higher [<xref rid="ppul71605-bib-0035" ref-type="bibr">35</xref>]. Reduced peripheral muscle strength in children with PCD may be related to reduced respiratory function and lower BMI z‐scores.</p></sec><sec sec-type="conclusions" id="ppul71605-sec-0200"><label>5</label><title>Conclusions</title><p>The primary findings of our study were that patients with PCD had impaired dynamic balance, decreased lower‐extremity muscle strength, and reduced functional exercise capacity. A greater decrease in muscle oxygen saturation was observed during submaximal lower extremity activity in patients with PCD. In contrast, respiratory muscle strength and static balance were preserved. Patients with PCD and healthy peers exhibited similar decreases in inspiratory muscle endurance. Incorporating balance evaluations into pulmonary rehabilitation programs is crucial to ensure safe mobilization and the development of independence in functional activities for patients with PCD. Future research should further explore the mechanisms of balance and muscle oxygenation in this population and their role in pulmonary rehabilitation.</p></sec><sec id="ppul71605-sec-0210"><label>6</label><title>Limitations</title><p>During the COVID‐19 pandemic, our study was conducted. Due to the pandemic and the start of the school year, some healthy children were reluctant to participate in our research. Additionally, restrictions during the pandemic led to a decrease in physical activity levels among children, which may have resulted in greater impairments in outcomes. Although the PCD is a rare disease, the sample size was calculated to include a larger number of patients. However, the power for the primary outcome was 59%, and for dynamic balance, it ranged from 63% to 68%. Therefore, the sample size may not be sufficient for some study outcomes.</p></sec><sec id="ppul71605-sec-0220"><title>Author Contributions</title><p>Guarantor statement: Corresponding author ŞMK, study director MBG, and authors TŞE, ATA are responsible for all manuscript content, including the data and analysis, and declare the study is original research. Author contributions: All authors had full access to the study's data. ŞMK, MB, conception and design; ŞMK, TŞE, ATA data acquisition; ŞMK, MBG, data analysis and interpretation; ŞMK, MBG, TŞB, ATA manuscript draft, critical revision, and final approval.</p></sec><sec id="ppul71605-sec-0240"><title>Ethics Statement</title><p>The institution at which the work was performed at Gazi University, Faculty of Health Sciences, Department of Physiotherapy and Rehabilitation, Ankara, Türkiye. The study was approved by the Gazi University Clinical Ethics Committee (No: 408, Date: 19.04.2021).</p></sec><sec sec-type="COI-statement" id="ppul71605-sec-0250"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="ppul71605-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supplementary Information</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-61-0-s001.docx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="ppul71605-suppl-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>Supplementary Information</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-61-0-s002.doc" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="ppul71605-sec-0230"><title>Acknowledgments</title><p>The authors acknowledge the Gazi University Academic Writing Application and Research Center for providing access to the Grammarly software. During the revision of this study, the authors utilized Grammarly's artificial intelligence writing assistance to enhance the language and readability. After using this tool, the writers took full responsibility for the publication's content and reviewed and revised the text as necessary. The authors would like to thank the Gazi University Scientific Research Unit for the support received (Project Number: TYL‐2021‐7253).</p></ack><sec sec-type="data-availability" id="ppul71605-sec-0270"><title>Data Availability Statement</title><p>The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.</p></sec><ref-list content-type="cited-references" id="ppul71605-bibl-0001"><title>References</title><ref id="ppul71605-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul71605-cit-0001">
+<string-name name-style="western">
+<given-names>T. R. L.</given-names>
+<surname>Lima</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Guimarães</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sá Ferreira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. T.</given-names>
+<surname>Silva Penafortes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. P.</given-names>
+<surname>Almeida</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Lopes</surname>
+</string-name>, “<article-title>Correlation Between Posture, Balance Control, and Peripheral Muscle Function in Adults With Cystic Fibrosis</article-title>,” <source>Physiotherapy Theory and Practice</source>
+<volume>30</volume> (<year>2014</year>): <fpage>79</fpage>–<lpage>84</lpage>.<pub-id pub-id-type="pmid">24405398</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3109/09593985.2013.820246</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul71605-cit-0002">
+<string-name name-style="western">
+<given-names>E. F.</given-names>
+<surname>Porto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. A. M.</given-names>
+<surname>Castro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. G. S.</given-names>
+<surname>Schmidt</surname>
+</string-name>, et al., “<article-title>Postural Control in Chronic Obstructive Pulmonary Disease: A Systematic Review</article-title>,” <source>International Journal of Chronic Obstructive Pulmonary Disease</source>
+<volume>10</volume> (<year>2015</year>): <fpage>1233</fpage>–<lpage>1239</lpage>.<pub-id pub-id-type="pmid">26170652</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2147/COPD.S63955</pub-id><pub-id pub-id-type="pmcid">PMC4493971</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul71605-cit-0003">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Dik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Saglam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Tekerlek</surname>
+</string-name>, et al., “<article-title>Visuomotor Reaction Time and Dynamic Balance in Children With Cystic Fibrosis and Non‐Cystic Fibrosis Bronchiectasis: A Case‐Control Study</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>55</volume>, no. <issue>9</issue> (<year>2020</year>): <fpage>2341</fpage>–<lpage>2347</lpage>.<pub-id pub-id-type="pmid">32533804</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.24903</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul71605-cit-0004">
+<string-name name-style="western">
+<given-names>J. T. S.</given-names>
+<surname>Penafortes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Guimaraes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. J. R.</given-names>
+<surname>Moco</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. P.</given-names>
+<surname>Almeida</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. L. S.</given-names>
+<surname>Menezes</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Lopes</surname>
+</string-name>, “<article-title>Relationship Between Body Balance, Lung Function, Nutritional Status and Functional Capacity in Adults With Cystic Fibrosis</article-title>,” <source>Brazilian Journal of Physical Therapy</source>
+<volume>17</volume>, no. <issue>5</issue> (<year>2013</year>): <fpage>450</fpage>–<lpage>457</lpage>.<pub-id pub-id-type="pmid">24037240</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1590/S1413-35552012005000111</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul71605-cit-0005">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Zawawi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. C.</given-names>
+<surname>Papsin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dell</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Cushing</surname>
+</string-name>, “<article-title>Vestibular and Balance Impairment Is Common in Children With Primary Ciliary Dyskinesia</article-title>,” <source>Otology &amp; Neurotology</source>
+<volume>43</volume>, no. <issue>3</issue> (<year>2022</year>): <fpage>e355</fpage>–<lpage>e360</lpage>.<pub-id pub-id-type="pmid">35061636</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/MAO.0000000000003455</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul71605-cit-0006">
+<string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Sibley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. K.</given-names>
+<surname>Beauchamp</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Van Ooteghem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Paterson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. D.</given-names>
+<surname>Wittmeier</surname>
+</string-name>, “<article-title>Components of Standing Postural Control Evaluated in Pediatric Balance Measures: A Scoping Review</article-title>,” <source>Archives of Physical Medicine and Rehabilitation</source>
+<volume>98</volume>, no. <issue>10</issue> (<year>2017</year>): <fpage>2066</fpage>–<lpage>2078.e4</lpage>.<pub-id pub-id-type="pmid">28438514</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.apmr.2017.02.032</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul71605-cit-0007">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Solway</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Brooks</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Lacasse</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Thomas</surname>
+</string-name>, “<article-title>A Qualitative Systematic Overview of the Measurement Properties of Functional Walk Tests Used in the Cardiorespiratory Domain</article-title>,” <source>Chest</source>
+<volume>119</volume>, no. <issue>1</issue> (<year>2001</year>): <fpage>256</fpage>–<lpage>270</lpage>.<pub-id pub-id-type="pmid">11157613</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1378/chest.119.1.256</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul71605-cit-0008">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Denizoglu Kulli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. N.</given-names>
+<surname>Gurses</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zeren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ucgun</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Cakir</surname>
+</string-name>, “<article-title>Do Pulmonary and Extrapulmonary Features Differ Among Cystic Fibrosis, Primary Ciliary Dyskinesia, and Healthy Children?</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>55</volume>, no. <issue>11</issue> (<year>2020</year>): <fpage>3067</fpage>–<lpage>3073</lpage>.<pub-id pub-id-type="pmid">32877003</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.25052</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul71605-cit-0009">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Simsek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Inal‐Ince</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cakmak</surname>
+</string-name>, et al., “<article-title>Reduced Anaerobic and Aerobic Performance in Children With Primary Ciliary Dyskinesia</article-title>,” <source>European Journal of Pediatrics</source>
+<volume>177</volume>, no. <issue>5</issue> (<year>2018</year>): <fpage>765</fpage>–<lpage>773</lpage>.<pub-id pub-id-type="pmid">29487997</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00431-018-3121-2</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul71605-cit-0010">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Valerio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Giallauria</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Montella</surname>
+</string-name>, et al., “<article-title>Cardiopulmonary Assessment in Primary Ciliary Dyskinesia</article-title>,” <source>European Journal of Clinical Investigation</source>
+<volume>42</volume>, no. <issue>6</issue> (<year>2012</year>): <fpage>617</fpage>–<lpage>622</lpage>.<pub-id pub-id-type="pmid">22121832</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-2362.2011.02626.x</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul71605-cit-0011">“<article-title>ATS Statement: Guidelines for the Six‐Minute Walk Test</article-title>,” <italic toggle="yes">American Journal of Respiratory and Critical Care Medicine</italic>
+<volume>166</volume>, no. <issue>1</issue> (<year>2002</year>): <fpage>111</fpage>–<lpage>117</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/ajrccm.166.1.at1102</pub-id><pub-id pub-id-type="pmid">12091180</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul71605-cit-0012">
+<string-name name-style="western">
+<given-names>N. R.</given-names>
+<surname>MacIntyre</surname>
+</string-name>, “<article-title>Mechanisms of Functional Loss in Patients With Chronic Lung Disease</article-title>,” <source>Respiratory Care</source>
+<volume>53</volume>, no. <issue>9</issue> (<year>2008</year>): <fpage>1177</fpage>–<lpage>1184</lpage>.<pub-id pub-id-type="pmid">18718036</pub-id>
+</mixed-citation></ref><ref id="ppul71605-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul71605-cit-0013">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Sonbahar‐Ulu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Inal‐Ince</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Saglam</surname>
+</string-name>, et al., “<article-title>Active Video Gaming in Primary Ciliary Dyskinesia: A Randomized Controlled Trial</article-title>,” <source>European Journal of Pediatrics</source>
+<volume>181</volume>, no. <issue>8</issue> (<year>2022</year>): <fpage>2891</fpage>–<lpage>2900</lpage>.<pub-id pub-id-type="pmid">35536410</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00431-022-04490-z</pub-id><pub-id pub-id-type="pmcid">PMC9086154</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul71605-cit-0014">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Firat</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bosnak‐Guclu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Sismanlar‐Eyuboglu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tana‐Aslan</surname>
+</string-name>, “<article-title>Respiratory Muscle Strength, Exercise Capacity and Physical Activity in Patients With Primary Ciliary Dyskinesia: A Cross‐Sectional Study</article-title>,” <source>Respiratory Medicine</source>
+<volume>191</volume> (<year>2022</year>): <elocation-id>106719</elocation-id>.<pub-id pub-id-type="pmid">34952415</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rmed.2021.106719</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul71605-cit-0015">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Fırat</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Ş.</given-names>
+<surname>Mutlu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Yoleri</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boşnak Güçlü</surname>
+</string-name>, “<article-title>Comparison of Respiratory Functions, Muscle Strength, and Physical Activity Among Children With Primary Ciliary Dyskinesia With and Without Kartagener's Syndrome and Healthy Controls</article-title>,” <source>Physiotherapy Theory and Practice</source>
+<volume>40</volume>, no. <issue>12</issue> (<year>2024</year>): <fpage>2745</fpage>–<lpage>2753</lpage>.<pub-id pub-id-type="pmid">38018157</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/09593985.2023.2286526</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul71605-cit-0016">
+<string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Rodríguez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Zenteno</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Manterola</surname>
+</string-name>, “<article-title>Effects of Home‐Based Respiratory Muscle Training in Children and Adolescents With Chronic Lung Disease</article-title>,” <source>Jornal Brasileiro de Pneumologia</source>
+<volume>40</volume>, no. <issue>6</issue> (<year>2014</year>): <fpage>626</fpage>–<lpage>633</lpage>.<pub-id pub-id-type="pmid">25610503</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1590/S1806-37132014000600006</pub-id><pub-id pub-id-type="pmcid">PMC4301247</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul71605-cit-0017">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hill</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. C.</given-names>
+<surname>Jenkins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Philippe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Shepherd</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Hillman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. R.</given-names>
+<surname>Eastwood</surname>
+</string-name>, “<article-title>Comparison of Incremental and Constant Load Tests of Inspiratory Muscle Endurance in COPD</article-title>,” <source>European Respiratory Journal</source>
+<volume>30</volume>, no. <issue>3</issue> (<year>2007</year>): <fpage>479</fpage>–<lpage>486</lpage>.<pub-id pub-id-type="pmid">17504795</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00095406</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul71605-cit-0018">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Troosters</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Gosselink</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Decramer</surname>
+</string-name>, “<article-title>Respiratory Muscle Assessment</article-title>,” <source>European Respiratory Monograph</source>
+<volume>31</volume> (<year>2005</year>): <fpage>57</fpage>.</mixed-citation></ref><ref id="ppul71605-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul71605-cit-0019">
+<string-name name-style="western">
+<given-names>Ş.</given-names>
+<surname>Mutlu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boşnak Güçlü</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Şişmanlar Eyüboğlu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Aslan</surname>
+</string-name>, “<article-title>Upper Extremity Exercise Capacity and Muscle Oxygenation in Patients With Primary Ciliary Dyskinesia</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>60</volume>, no. <issue>1</issue> (<year>2025</year>): <elocation-id>e27470</elocation-id>.<pub-id pub-id-type="pmid">39785198</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.27470</pub-id><pub-id pub-id-type="pmcid">PMC11715149</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul71605-cit-0020">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Polineni</surname>
+</string-name>, et al., “<article-title>Diagnosis of Primary Ciliary Dyskinesia. An Official American Thoracic Society Clinical Practice Guideline</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>197</volume>, no. <issue>12</issue> (<year>2018</year>): <fpage>e24</fpage>–<lpage>e39</lpage>.<pub-id pub-id-type="pmid">29905515</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201805-0819ST</pub-id><pub-id pub-id-type="pmcid">PMC6006411</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul71605-cit-0021">
+<string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Dalrymple</surname>
+</string-name> and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Kenia</surname>
+</string-name>, “<article-title>European Respiratory Society Guidelines for the Diagnosis of Primary Ciliary Dyskinesia: A Guideline Review</article-title>,” <source>Archives of Disease in Childhood ‐ Education &amp; Practice Edition</source>
+<volume>104</volume>, no. <issue>5</issue> (<year>2019</year>): <fpage>265</fpage>–<lpage>269</lpage>.<pub-id pub-id-type="pmid">30076157</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/archdischild-2017-312902</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul71605-cit-0022">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Barbato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Collins</surname>
+</string-name>, et al., “<article-title>European Respiratory Society Guidelines for the Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>49</volume>, no. <issue>1</issue> (<year>2017</year>): <elocation-id>1601090</elocation-id>.<pub-id pub-id-type="pmid">27836958</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01090-2016</pub-id><pub-id pub-id-type="pmcid">PMC6054534</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul71605-cit-0023">
+<string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Shaffer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Teyhen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Lorenson</surname>
+</string-name>, et al., “<article-title>Y‐Balance Test: A Reliability Study Involving Multiple Raters</article-title>,” <source>Military Medicine</source>
+<volume>178</volume>, no. <issue>11</issue> (<year>2013</year>): <fpage>1264</fpage>–<lpage>1270</lpage>.<pub-id pub-id-type="pmid">24183777</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.7205/MILMED-D-13-00222</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul71605-cit-0024">
+<string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. T.</given-names>
+<surname>Au</surname>
+</string-name>, et al., “<article-title>Standard Reference for the Six‐Minute‐Walk Test in Healthy Children Aged 7 to 16 Years</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>176</volume>, no. <issue>2</issue> (<year>2007</year>): <fpage>174</fpage>–<lpage>180</lpage>.<pub-id pub-id-type="pmid">17463419</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.200607-883OC</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul71605-cit-0025">
+<string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>McManus</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Collison</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. E.</given-names>
+<surname>Cooper</surname>
+</string-name>, “<article-title>Performance Comparison of the MOXY and Portamon Near‐Infrared Spectroscopy Muscle Oximeters at Rest and During Exercise</article-title>,” <source>Journal of Biomedical Optics</source>
+<volume>23</volume>, no. <issue>1</issue> (<year>2018</year>): <fpage>1</fpage>–<lpage>14</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1117/1.JBO.23.1.015007</pub-id><pub-id pub-id-type="pmid">29368457</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="ppul71605-cit-0026">
+<collab collab-type="authors">American Thoracic Society/European Respiratory Society</collab>
+. <article-title>ATS/ERS Statement on Respiratory Muscle Testing</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>166</volume> (<year>2002</year>): <fpage>518</fpage>–<lpage>624</lpage>.<pub-id pub-id-type="pmid">12186831</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.166.4.518</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="ppul71605-cit-0027">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Domènech‐Clar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>López‐Andreu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Compte‐Torrero</surname>
+</string-name>, et al., “<article-title>Maximal Static Respiratory Pressures in Children and Adolescents</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>35</volume>, no. <issue>2</issue> (<year>2003</year>): <fpage>126</fpage>–<lpage>132</lpage>.<pub-id pub-id-type="pmid">12526074</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.10217</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="ppul71605-cit-0028">
+<string-name name-style="western">
+<given-names>C. T.</given-names>
+<surname>Woszezenki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Heinzmann‐Filho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. M.</given-names>
+<surname>Vendrusculo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. C.</given-names>
+<surname>Piva</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Levices</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. V. F.</given-names>
+<surname>Donadio</surname>
+</string-name>, “<article-title>Reference Values for Inspiratory Muscle Endurance in Healthy Children and Adolescents</article-title>,” <source>PLoS One</source>
+<volume>12</volume>, no. <issue>1</issue> (<year>2017</year>): <elocation-id>e0170696</elocation-id>.<pub-id pub-id-type="pmid">28122012</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0170696</pub-id><pub-id pub-id-type="pmcid">PMC5266249</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="ppul71605-cit-0029">
+<string-name name-style="western">
+<given-names>E. A. C.</given-names>
+<surname>Beenakker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>van der Hoeven</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Fock</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N. M.</given-names>
+<surname>Maurits</surname>
+</string-name>, “<article-title>Reference Values of Maximum Isometric Muscle Force Obtained in 270 Children Aged 4‐16 Years by Hand‐Held Dynamometry</article-title>,” <source>Neuromuscular Disorders</source>
+<volume>11</volume>, no. <issue>5</issue> (<year>2001</year>): <fpage>441</fpage>–<lpage>446</lpage>.<pub-id pub-id-type="pmid">11404114</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0960-8966(01)00193-6</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="ppul71605-cit-0030">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Rimmer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Patel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Agarwal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Hogg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Arshad</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Harcourt</surname>
+</string-name>, “<article-title>Peripheral Vestibular Dysfunction in Patients With Primary Ciliary Dyskinesia: Abnormal Otoconial Development?</article-title>,” <source>Otology &amp; Neurotology</source>
+<volume>36</volume>, no. <issue>4</issue> (<year>2015</year>): <fpage>662</fpage>–<lpage>669</lpage>.<pub-id pub-id-type="pmid">25226371</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/MAO.0000000000000592</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="ppul71605-cit-0031">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Grace Gaerlan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. T.</given-names>
+<surname>Alpert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Cross</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Louis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kowalski</surname>
+</string-name>, “<article-title>Postural Balance in Young Adults: The Role of Visual, Vestibular and Somatosensory Systems</article-title>,” <source>Journal of the American Academy of Nurse Practitioners</source>
+<volume>24</volume>, no. <issue>6</issue> (<year>2012</year>): <fpage>375</fpage>–<lpage>381</lpage>.<pub-id pub-id-type="pmid">22672489</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1745-7599.2012.00699.x</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="ppul71605-cit-0032">
+<string-name name-style="western">
+<given-names>P. W.</given-names>
+<surname>Hodges</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Heijnen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. C.</given-names>
+<surname>Gandevia</surname>
+</string-name>, “<article-title>Postural Activity of the Diaphragm Is Reduced in Humans When Respiratory Demand Increases</article-title>,” <source>Journal of Physiology</source>
+<volume>537</volume>, no. <issue>Pt 3</issue> (<year>2001</year>): <fpage>999</fpage>–<lpage>1008</lpage>.<pub-id pub-id-type="pmid">11744772</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1469-7793.2001.00999.x</pub-id><pub-id pub-id-type="pmcid">PMC2278995</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="ppul71605-cit-0033">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Sonbahar‐Ulu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cakmak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Inal‐Ince</surname>
+</string-name>, et al., “<article-title>Physical Fitness and Activities of Daily Living in Primary Ciliary Dyskinesia: A Retrospective Study</article-title>,” <source>Pediatria Internazionale</source>
+<volume>64</volume>, no. <issue>1</issue> (<year>2022</year>): <elocation-id>e14979</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/ped.14979</pub-id><pub-id pub-id-type="pmid">34459071</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="ppul71605-cit-0034">
+<string-name name-style="western">
+<given-names>G. D.</given-names>
+<surname>Wells</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Wilkes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Schneiderman</surname>
+</string-name>, et al., “<article-title>Skeletal Muscle Metabolism in Cystic Fibrosis and Primary Ciliary Dyskinesia</article-title>,” <source>Pediatric Research</source>
+<volume>69</volume>, no. <issue>1</issue> (<year>2011</year>): <fpage>40</fpage>–<lpage>45</lpage>.<pub-id pub-id-type="pmid">20938370</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1203/PDR.0b013e3181fff35f</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="ppul71605-cit-0035">
+<string-name name-style="western">
+<given-names>P. M. E.</given-names>
+<surname>Rovedder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. C.</given-names>
+<surname>Borba</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Anderle</surname>
+</string-name>, et al., “<article-title>Peripheral Muscle Strength Is Associated With Lung Function and Functional Capacity in Patients With Cystic Fibrosis</article-title>,” <source>Physiotherapy Research International</source>
+<volume>24</volume>, no. <issue>3</issue> (<year>2019</year>): <elocation-id>e1771</elocation-id>.<pub-id pub-id-type="pmid">30776177</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/pri.1771</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="ppul71605-cit-0036">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Castro‐Piñeiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. B.</given-names>
+<surname>Ortega</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. D.</given-names>
+<surname>Keating</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>González‐Montesinos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Sjöstrom</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Ruiz</surname>
+</string-name>, “<article-title>Percentile Values for Aerobic Performance Running/Walking Field Tests in Children Aged 6 to 17 Years: Influence of Weight Status</article-title>,” <source>Nutricion Hospitalaria</source>
+<volume>26</volume>, no. <issue>3</issue> (<year>2011</year>): <fpage>572</fpage>–<lpage>578</lpage>.<pub-id pub-id-type="pmid">21892577</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1590/S0212-16112011000300021</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="ppul71605-cit-0037">
+<string-name name-style="western">
+<given-names>C. C.</given-names>
+<surname>Coelho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Aquino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L. R.</given-names>
+<surname>Diniz</surname>
+</string-name>, et al., “<article-title>Tissue Oxygenation in Peripheral Muscles and Functional Capacity in Cystic Fibrosis: A Cross‐Sectional Study</article-title>,” <source>Experimental Physiology</source>
+<volume>105</volume>, no. <issue>9</issue> (<year>2020</year>): <fpage>1571</fpage>–<lpage>1578</lpage>.<pub-id pub-id-type="pmid">32770583</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/EP088764</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="ppul71605-cit-0038">
+<string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Chiu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. C.</given-names>
+<surname>Hsieh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. W.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. S.</given-names>
+<surname>Tzeng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. K.</given-names>
+<surname>Wu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. C.</given-names>
+<surname>Lan</surname>
+</string-name>, “<article-title>Exercise Training Increases Respiratory Muscle Strength and Exercise Capacity in Patients With Chronic Obstructive Pulmonary Disease and Respiratory Muscle Weakness</article-title>,” <source>Heart &amp; Lung</source>
+<volume>49</volume>, no. <issue>5</issue> (<year>2020</year>): <fpage>556</fpage>–<lpage>563</lpage>.<pub-id pub-id-type="pmid">32199677</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.hrtlng.2020.03.005</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="ppul71605-cit-0039">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Leroy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Perez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Neviere</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Aguilaniu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Wallaert</surname>
+</string-name>, “<article-title>Determinants of Dyspnea and Alveolar Hypoventilation During Exercise in Cystic Fibrosis: Impact of Inspiratory Muscle Endurance</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>10</volume>, no. <issue>3</issue> (<year>2011</year>): <fpage>159</fpage>–<lpage>165</lpage>.<pub-id pub-id-type="pmid">21345745</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcf.2010.12.006</pub-id></mixed-citation></ref><ref id="ppul71605-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="ppul71605-cit-0040">
+<string-name name-style="western">
+<given-names>F. M.</given-names>
+<surname>Vendrusculo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Heinzmann‐Filho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. C.</given-names>
+<surname>Piva</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Marostica</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. V.</given-names>
+<surname>Donadio</surname>
+</string-name>, “<article-title>Inspiratory Muscle Strength and Endurance in Children and Adolescents With Cystic Fibrosis</article-title>,” <source>Respiratory Care</source>
+<volume>61</volume>, no. <issue>2</issue> (<year>2016</year>): <fpage>184</fpage>–<lpage>191</lpage>.<pub-id pub-id-type="pmid">26604327</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.4187/respcare.04231</pub-id></mixed-citation></ref></ref-list></back></article>

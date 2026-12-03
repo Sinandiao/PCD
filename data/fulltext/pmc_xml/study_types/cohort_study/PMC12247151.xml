@@ -1,0 +1,541 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul71107" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12247151</article-id><article-id pub-id-type="pmcid-ver">PMC12247151.1</article-id><article-id pub-id-type="pmcaid">12247151</article-id><article-id pub-id-type="pmcaiid">12247151</article-id><article-id pub-id-type="pmid">40642924</article-id><article-id pub-id-type="doi">10.1002/ppul.71107</article-id><article-id pub-id-type="publisher-id">PPUL71107</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Repeatability of Multiple Breath Washout in Pediatric Primary Ciliary Dyskinesia</article-title></title-group><contrib-group><contrib id="ppul71107-cr-0001" contrib-type="author"><name name-style="western"><surname>Wee</surname><given-names initials="WB">Wallace B.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0003-4291-3513</contrib-id><xref rid="ppul71107-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul71107-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="ppul71107-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="ppul71107-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="ppul71107-cr-0002" contrib-type="author"><name name-style="western"><surname>Bashi</surname><given-names initials="LM">Layan M.</given-names></name><xref rid="ppul71107-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="ppul71107-cr-0003" contrib-type="author"><name name-style="western"><surname>Jensen</surname><given-names initials="R">Renee</given-names></name><xref rid="ppul71107-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="ppul71107-cr-0004" contrib-type="author"><name name-style="western"><surname>Rayment</surname><given-names initials="JH">Jonathan H.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0003-4955-8876</contrib-id><xref rid="ppul71107-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="ppul71107-cr-0005" contrib-type="author"><name name-style="western"><surname>To</surname><given-names initials="T">Teresa</given-names></name><xref rid="ppul71107-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul71107-cr-0006" contrib-type="author"><name name-style="western"><surname>Ratjen</surname><given-names initials="F">Felix</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0003-4057-6592</contrib-id><xref rid="ppul71107-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul71107-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="ppul71107-cr-0007" contrib-type="author"><name name-style="western"><surname>Santyr</surname><given-names initials="G">Giles</given-names></name><xref rid="ppul71107-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><xref rid="ppul71107-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="ppul71107-cr-0008" contrib-type="author" corresp="yes"><name name-style="western"><surname>Dell</surname><given-names initials="SD">Sharon D.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2169-9407</contrib-id><xref rid="ppul71107-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="ppul71107-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="ppul71107-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><address><email>Sharon.dell@bcchr.ca</email></address></contrib></contrib-group><aff id="ppul71107-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Respiratory Medicine</named-content>
+<institution>Hospital for Sick Children</institution>
+<city>Toronto</city>
+<named-content content-type="country-part">Ontario</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="ppul71107-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Child Health Evaluative Sciences</named-content>
+<institution>Hospital for Sick Children</institution>
+<city>Toronto</city>
+<named-content content-type="country-part">Ontario</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="ppul71107-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Institute of Health Policy, Management and Evaluation</named-content>
+<institution>University of Toronto</institution>
+<city>Toronto</city>
+<named-content content-type="country-part">Ontario</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="ppul71107-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Respiratory Medicine, Department of Pediatrics</named-content>
+<institution>BC Children's Hospital</institution>
+<institution>University of British Columbia</institution>
+<city>Vancouver</city>
+<named-content content-type="country-part">British Columbia</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="ppul71107-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Translational Medicine</named-content>
+<institution>Hospital for Sick Children</institution>
+<city>Toronto</city>
+<named-content content-type="country-part">Ontario</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="ppul71107-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Medical Biophysics</named-content>
+<institution>University of Toronto</institution>
+<city>Toronto</city>
+<named-content content-type="country-part">Ontario</named-content>
+<country country="CA">Canada</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Sharon D. Dell (<email>Sharon.dell@bcchr.ca</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>11</day><month>7</month><year>2025</year></pub-date><pub-date pub-type="ppub"><month>7</month><year>2025</year></pub-date><volume>60</volume><issue seq="20">7</issue><issue-id pub-id-type="pmc-issue-id">492698</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v60.7</issue-id><elocation-id>e71107</elocation-id><history><date date-type="rev-recd"><day>28</day><month>3</month><year>2025</year></date><date date-type="received"><day>16</day><month>8</month><year>2024</year></date><date date-type="accepted"><day>14</day><month>4</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>11</day><month>07</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>12</day><month>07</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-07-12 10:25:32.810"><day>12</day><month>07</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-60-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-60-0.pdf"/><abstract><title>ABSTRACT</title><sec id="ppul71107-sec-0010"><title>Background</title><p>Primary ciliary dyskinesia (PCD) is a motile ciliopathy characterized by abnormal mucociliary clearance and progressive lung disease. Spirometry is commonly used to monitor lung health and response to treatment, but it is known to be insensitive to early subclinical lung disease in PCD. Multiple breath washout is more sensitive than spirometry, but its repeatability in PCD has not been assessed.</p></sec><sec id="ppul71107-sec-0020"><title>Objectives</title><p>To evaluate the (i) same‐day and (ii) 28‐day repeatability of lung clearance index 2.5% (LCI) in PCD.</p></sec><sec id="ppul71107-sec-0030"><title>Methods</title><p>Participants &gt; 6 years old with a confirmed PCD diagnosis were recruited from two Canadian PCD centers. Participants completed baseline lung function tests to measure their forced expiratory volume in 1‐second, <italic toggle="yes">z</italic>‐score (FEV1z), and LCI. Tests were repeated either on the same day or after 28 days. No clinical interventions were performed during the same‐day repeat testing. Outpatient therapies were unchanged during 28‐day repeat testing. Repeatability was assessed using intraclass correlation (ICC), and Bland−Altman plots (B&amp;A).</p></sec><sec id="ppul71107-sec-0040"><title>Results</title><p>Twenty‐three participants were enrolled (same‐day: 16; 28‐day: 13). The same‐day and 28‐day repeat testing ICC for FEV1z were 0.9 and 0.92, and LCI were 0.95 and 0.71, respectively. Baseline testing showed that most participants had abnormal LCI (18 of 29 tests), even in those with FEV1z in the normal range. FEV1z and LCI exhibited a weak inverse correlation.</p></sec><sec id="ppul71107-sec-0050"><title>Conclusions</title><p>LCI is a repeatable and sensitive lung function measure in PCD patients, and may be a suitable outcome metric for clinical trials, particularly in patients with early subclinical lung disease.</p></sec></abstract><kwd-group><kwd id="ppul71107-kwd-0001">measurement theory</kwd><kwd id="ppul71107-kwd-0002">multiple breath washout</kwd><kwd id="ppul71107-kwd-0003">pediatric</kwd><kwd id="ppul71107-kwd-0004">primary ciliary dyskinesia</kwd><kwd id="ppul71107-kwd-0005">spirometry</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>The Genetic Disorders of Mucociliary Clearance Consortium (U54HL096458) is part of the National Center for Advancing Translational Sciences (NCATS) Rare Diseases Clinical Research Network (RDCRN) and supported by the RDCRN Data Management and Coordinating Center (DMCC) (U2CTR002818). RDCRN is an initiative of the Office of Rare Diseases Research (ORDR) funded through a collaboration between NCATS and the National Heart, Lung, and Blood Institute (NHLBI).</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="2"/><table-count count="2"/><page-count count="9"/><word-count count="5593"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>July 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.8 mode:remove_FC converted:11.07.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><fn-group><fn id="ppul71107-note-0001"><p>Wallace B. Wee and Layan M. Bashi are co‐first authors.</p></fn></fn-group></notes></front><body><def-list list-content="abbreviations"><title>Abbreviations</title><def-item><term>BCCH</term><def><p>BC Children's Hospital</p></def></def-item><def-item><term>B&amp;A</term><def><p>Bland−Altman limit of agreement plots</p></def></def-item><def-item><term>CR</term><def><p>coefficient of reproducibility</p></def></def-item><def-item><term>CT</term><def><p>computed tomography</p></def></def-item><def-item><term>CV%</term><def><p>within‐subject coefficient of variation percentage</p></def></def-item><def-item><term>CXR</term><def><p>chest X‐ray</p></def></def-item><def-item><term>EM defect</term><def><p>ciliary ultrastructural transmission electron microscopy defect</p></def></def-item><def-item><term>FEV1</term><def><p>forced expiratory volume in 1‐second</p></def></def-item><def-item><term>FEV1z</term><def><p>forced expiratory volume in 1‐second, z‐score</p></def></def-item><def-item><term>ICC</term><def><p>intraclass correlation</p></def></def-item><def-item><term>IQR</term><def><p>interquartile range</p></def></def-item><def-item><term>LCI</term><def><p>lung clearance index 2.5%</p></def></def-item><def-item><term>LOA</term><def><p>limits of agreements (1.96 × standard deviation)</p></def></def-item><def-item><term>MBW</term><def><p>multiple breath washout</p></def></def-item><def-item><term>PCD</term><def><p>primary ciliary dyskinesia</p></def></def-item><def-item><term>r</term><def><p>Pearson's correlation coefficient</p></def></def-item><def-item><term>SD</term><def><p>standard deviation</p></def></def-item><def-item><term>SickKids</term><def><p>hospital for sick children</p></def></def-item></def-list><sec id="ppul71107-sec-0060"><label>1</label><title>Introduction</title><p>Primary ciliary dyskinesia (PCD) is a genetic disease with dysfunctional motile cilia and abnormal mucociliary clearance. Patients with PCD will often have chronic, suppurative, sino‐oto‐pulmonary disease [<xref rid="ppul71107-bib-0001" ref-type="bibr">1</xref>] and recurrent pulmonary exacerbations, leading to progressive lung damage, pulmonary function decline, and early‐onset bronchiectasis [<xref rid="ppul71107-bib-0002" ref-type="bibr">2</xref>]. Therefore, routine health assessments and pulmonary function testing are critical in PCD management to monitor the progression of lung disease [<xref rid="ppul71107-bib-0003" ref-type="bibr">3</xref>].</p><p>Spirometry is the most available pulmonary function test and is used to measure the forced expiratory volume in 1‐second (FEV1) [<xref rid="ppul71107-bib-0003" ref-type="bibr">3</xref>]. Despite its widespread use, FEV1 is known to be insensitive to early lung disease, especially in the small airways [<xref rid="ppul71107-bib-0004" ref-type="bibr">4</xref>]. Consequently, this has made FEV1 a poor metric in PCD for early disease monitoring and as an endpoint in clinical trials [<xref rid="ppul71107-bib-0004" ref-type="bibr">4</xref>, <xref rid="ppul71107-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71107-bib-0006" ref-type="bibr">6</xref>]. An alternative pulmonary function test is multiple breath washout (MBW), which measures the kinetics of a tracer gas (e.g., nitrogen) as the patient performs tidal breathing. The primary reported metric is the lung clearance index 2.5% (LCI), which is the cumulative amount of expired volume required to reduce the tracer gas concentration below a pre‐defined threshold level of 2.5% or 1/40th of the initial normalized concentration [<xref rid="ppul71107-bib-0007" ref-type="bibr">7</xref>]. While LCI is a sensitive measure for detecting early manifestations of peripheral airway pathology [<xref rid="ppul71107-bib-0007" ref-type="bibr">7</xref>], the literature on its clinimetric properties in PCD is limited.</p><p>Cross‐sectional MBW studies have found LCI to be more sensitive than FEV1, with PCD patients demonstrating abnormal LCI despite having a FEV1 in the normal range [<xref rid="ppul71107-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71107-bib-0006" ref-type="bibr">6</xref>, <xref rid="ppul71107-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71107-bib-0009" ref-type="bibr">9</xref>]. However, there are conflicting reports about the relationship between LCI and FEV1, with some studies showing no correlation [<xref rid="ppul71107-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71107-bib-0006" ref-type="bibr">6</xref>, <xref rid="ppul71107-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71107-bib-0009" ref-type="bibr">9</xref>] and others finding an inverse linear relationship [<xref rid="ppul71107-bib-0010" ref-type="bibr">10</xref>, <xref rid="ppul71107-bib-0011" ref-type="bibr">11</xref>]. Longitudinal studies assessing how LCI changes over different time periods (1‐ or 5‐year) also have seemingly differing results, with one study finding an increase in LCI and the others reporting no change [<xref rid="ppul71107-bib-0011" ref-type="bibr">11</xref>, <xref rid="ppul71107-bib-0012" ref-type="bibr">12</xref>, <xref rid="ppul71107-bib-0013" ref-type="bibr">13</xref>]. There are also a couple of studies that have reported on the responsiveness of LCI to clinical status change. One article found LCI to be responsive during a pulmonary exacerbation and another reporting no change after a single session of chest physiotherapy [<xref rid="ppul71107-bib-0013" ref-type="bibr">13</xref>, <xref rid="ppul71107-bib-0014" ref-type="bibr">14</xref>]. Overall, the current MBW studies have discordant results but no studies have assessed the repeatability of MBW in PCD, which may explain some of the reported findings.</p><p>Repeatability is an important measurement property that is specific to a disease‐test combination and assesses how consistent the results are when the test is repeated under identical conditions. Moreover, establishing repeatability is necessary before assessing the responsiveness of a test, otherwise it is unknown whether differences in the results are reflective of clinical status change or test variation [<xref rid="ppul71107-bib-0015" ref-type="bibr">15</xref>].</p><p>Therefore, the objectives of our study were to evaluate the (i) same‐day and (ii) 28‐day within‐subject repeatability of LCI in a PCD cohort. The secondary objectives were to assess the (i) same‐day and (ii) 28‐day within‐subject repeatability of FEV1z. We hypothesize that LCI and FEV1z are repeatable outcome metrics in PCD.</p></sec><sec sec-type="methods" id="ppul71107-sec-0070"><label>2</label><title>Methods</title><sec id="ppul71107-sec-0080"><label>2.1</label><title>Study Design</title><p>We performed a multicenter prospective observational cohort study assessing the repeatability of FEV1z and LCI in PCD.</p></sec><sec id="ppul71107-sec-0090"><label>2.2</label><title>Study Procedure</title><p>Patients were recruited from the SickKids and BC Children's Hospital (BCCH) PCD clinics. Written informed consents and, when applicable, assents were obtained from the participants and parents. The inclusion criteria were (i) &gt; 6 years old, (ii) ability to perform reproducible spirometry, and (iii) with a confirmed PCD diagnosis (i.e., biallelic pathogenic/likely pathogenic variants in one known PCD gene, or a classic ciliary ultrastructural transmission electron microscopy defect) [<xref rid="ppul71107-bib-0016" ref-type="bibr">16</xref>, <xref rid="ppul71107-bib-0017" ref-type="bibr">17</xref>]. The exclusion criteria were (i) intercurrent pulmonary exacerbation (based on the treating PCD physician using published criteria [<xref rid="ppul71107-bib-0018" ref-type="bibr">18</xref>]), (ii) any other cardiac or respiratory disease, leading to cardiopulmonary compromise, and (iii) medical instability that would preclude the ability to undergo the required investigations. Only participants from BCCH were offered the opportunity to partake in the same‐day and/or 28‐day repeat testing.</p><p>All participants underwent baseline lung function testing with spirometry and MBW. Lung function tests were repeated in the same order, either within the same‐day (after at least 2 h had elapsed) or after 28‐days (±7 days). For same‐day repeat testing, no pulmonary interventions were conducted in between tests. For the 28‐day repeat testing, participants continued their daily routines without any modification to their therapies.</p><p>Spirometry and MBW were performed by qualified research team members according to ATS/ERS standards [<xref rid="ppul71107-bib-0019" ref-type="bibr">19</xref>, <xref rid="ppul71107-bib-0020" ref-type="bibr">20</xref>]. Spirometry results were based on the Global Lung Function Initiative reference equations [<xref rid="ppul71107-bib-0021" ref-type="bibr">21</xref>, <xref rid="ppul71107-bib-0022" ref-type="bibr">22</xref>]. Nitrogen MBW was performed using the Exhalyzer D (Eco Medics AG, Dürnten, Switzerland) and Spiroware Version 3.3.2, and required a minimum of two acceptable trials. MBW quality control was completed [<xref rid="ppul71107-bib-0023" ref-type="bibr">23</xref>].</p></sec><sec id="ppul71107-sec-0100"><label>2.3</label><title>Statistical Analysis</title><p>Descriptive statistics were calculated for the entire cohort including sex, age (at time of diagnosis and at time of testing), ciliary defect, genetics, bronchiectasis (based on the most recent clinical chest X‐rays [CXR] or computed tomography [CT] scans of the chest), and situs inversus, and reported as number (<italic toggle="yes">n</italic>) and proportion (%) or median and interquartile range (IQR), as appropriate.</p><p>Repeatability was assessed using the intraclass correlation coefficient (ICC) and Bland−Altman limit of agreement plots (B&amp;A) [<xref rid="ppul71107-bib-0024" ref-type="bibr">24</xref>, <xref rid="ppul71107-bib-0025" ref-type="bibr">25</xref>]. ICC values of &lt; 0.5, 0.5–0.75, 0.75–0.9, and &gt; 0.90 indicated poor, moderate, good, and excellent repeatability, respectively [<xref rid="ppul71107-bib-0024" ref-type="bibr">24</xref>]. The B&amp;A were plotted with the limits of agreement (LOA) defined as the mean difference ±1.96 times the standard deviation (mean ± 1.96 × SD) [<xref rid="ppul71107-bib-0025" ref-type="bibr">25</xref>]. The B&amp;A were assessed for any biases or trends across the range of test results. Differences in the repeat test results were tested for normality using the Shapiro−Wilks test.</p><p>Repeat test results were compared using the Wilcoxon signed‐rank test to determine if they were statistically different. Correlations between repeat test results were visualized using linear regressions. The coefficient of reproducibility (CR) and within‐subject coefficient of variation percentage (CV%) for FEV1z and LCI were calculated (Supporting Information S1: Table <xref rid="ppul71107-suppl-0001" ref-type="supplementary-material">1</xref>). A CV% of 10% or less, more than 10% and up to 20%, more than 20% and up to 30%, and greater than 30%, were considered excellent, good, acceptable, and poor, respectively.</p><p>The calculated sample size was 15 participants to achieve an ICC of at least 0.9, with 95% confidence and a confidence interval (CI) width of 0.2 [<xref rid="ppul71107-bib-0026" ref-type="bibr">26</xref>].</p><p>A <italic toggle="yes">p</italic> &lt; 0.05 was considered statistically significant. Analyses were completed using RStudio [<xref rid="ppul71107-bib-0027" ref-type="bibr">27</xref>] and GraphPad [<xref rid="ppul71107-bib-0028" ref-type="bibr">28</xref>].</p></sec><sec id="ppul71107-sec-0110"><label>2.4</label><title>Research Ethics and Clinical Trials</title><p>This study was part of a multi‐center clinical study that was approved by the research ethics boards at the Hospital for Sick Children (SickKids; REB# 1000068639) and BC Children's Hospital (BCCH; REB# H21‐00142 and REB# H22‐03529). The study was registered with <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.clinicaltrials.gov" ext-link-type="uri">www.clinicaltrials.gov</ext-link> (NCT# 04858191).</p></sec></sec><sec sec-type="results" id="ppul71107-sec-0120"><label>3</label><title>Results</title><sec id="ppul71107-sec-0130"><label>3.1</label><title>Demographics</title><p>A total of 23 participants (10 from SickKids and 13 from BCCH) were recruited for the study. The whole cohort had 12 (52.2%) male participants, and the median age was 13 years (IQR: 10.5 to 14). The participants from SickKids were on average younger (median age: 10.5, IQR: 8.5 to 13.75) compared to BCCH (median age: 13 years, IQR: 12 to 16). There were 17 (73.9%) participants with documented bronchiectasis (based on the most recent available chest CT or CXR) and 11 (47.8%) with situs inversus totalis or situs ambiguous. The ultrastructural ciliary transmission electron microscopy defects (EM defect), genotype, and lung function test results for the entire cohort are summarized in Table <xref rid="ppul71107-tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="ppul71107-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Participant baseline demographics.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Parameter</th><th align="center" valign="bottom" rowspan="1" colspan="1">Total (<italic toggle="yes">n</italic> = 23)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Hospital for sick children (<italic toggle="yes">n</italic> = 10)</th><th align="center" valign="bottom" rowspan="1" colspan="1">BC children's (<italic toggle="yes">n</italic> = 13)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Male (<italic toggle="yes">n</italic>, %)</td><td align="center" valign="top" rowspan="1" colspan="1">12 (52.2%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (50%)</td><td align="center" valign="top" rowspan="1" colspan="1">7 (53.8%)</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Age (years; median [IQR])</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">During study</td><td align="center" valign="top" rowspan="1" colspan="1">13 [10.5, 14]</td><td align="center" valign="top" rowspan="1" colspan="1">10.5 [8.5, 13.8]</td><td align="center" valign="top" rowspan="1" colspan="1">13 [12, 16]</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">At diagnosis</td><td align="center" valign="top" rowspan="1" colspan="1">6 [2, 9.5]</td><td align="center" valign="top" rowspan="1" colspan="1">4.3 [0.8, 6.8]</td><td align="center" valign="top" rowspan="1" colspan="1">7 [4, 11]</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Bronchiectasis (<italic toggle="yes">n</italic>, %)<xref rid="ppul71107-tbl1-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">17 (73.9%)</td><td align="center" valign="top" rowspan="1" colspan="1">7 (70%)</td><td align="center" valign="top" rowspan="1" colspan="1">10 (76.9%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Situs inversus (<italic toggle="yes">n</italic>, %)</td><td align="center" valign="top" rowspan="1" colspan="1">11 (47.8%)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (40%)</td><td align="center" valign="top" rowspan="1" colspan="1">7 (53.8%)<xref rid="ppul71107-tbl1-note-0003" ref-type="table-fn">b</xref>
+</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">EM ciliary defect (<italic toggle="yes">n</italic>, %)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">ODA</td><td align="center" valign="top" rowspan="1" colspan="1">8 (34.9%)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (30%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (38.5%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">ODA/IDA</td><td align="center" valign="top" rowspan="1" colspan="1">4 (17.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (20%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (15.4%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">IDA/MTD</td><td align="center" valign="top" rowspan="1" colspan="1">1 (4.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (10%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Normal</td><td align="center" valign="top" rowspan="1" colspan="1">3 (13%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (20%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (7.7%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Non‐diagnostic</td><td align="center" valign="top" rowspan="1" colspan="1">7 (30.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (20%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (38.5%)</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Genotype (<italic toggle="yes">n</italic>, %)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">CCDC103</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1 (4.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (10%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">CCDC40</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1 (4.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (10%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF5</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1 (4.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (7.7%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH11</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2 (8.7%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (10%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (7.7%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH5</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">5 (21.8%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (10%)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (30.8%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAI1</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">3 (13%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (10%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (15.4%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">DNAI2</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1 (4.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (7.7%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Hydin</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1 (4.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (10%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">LRRC6</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2 (8.7%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (15.4%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">RPGR</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2 (8.7%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (15.4%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">RSPH9</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1 (4.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (10%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">ZMYD19</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1 (4.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (10%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Unknown</td><td align="center" valign="top" rowspan="1" colspan="1">2 (8.7%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (20%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Same‐day repeat testing</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Participants (<italic toggle="yes">n</italic>, %)</td><td align="center" valign="top" rowspan="1" colspan="1">16 (100%)</td><td align="center" valign="top" rowspan="1" colspan="1">10 (62.5%)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (37.5%)</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Test 1 (baseline)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">FEV1z</td><td align="center" valign="top" rowspan="1" colspan="1">−0.64 [−1.38, −0.05]</td><td align="center" valign="top" rowspan="1" colspan="1">−0.21 [−0.94, 0.16]</td><td align="center" valign="top" rowspan="1" colspan="1">−1.16 [−1.79, −0.92]</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">LCI</td><td align="center" valign="top" rowspan="1" colspan="1">7.2 [6.36, 7.94]</td><td align="center" valign="top" rowspan="1" colspan="1">6.5 [6.3, 7.81]</td><td align="center" valign="top" rowspan="1" colspan="1">7.21 [6.62, 7.86]</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Test 2 (same‐day repeat)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">FEV1z</td><td align="center" valign="top" rowspan="1" colspan="1">−0.5 [−1.27, −0.26]</td><td align="center" valign="top" rowspan="1" colspan="1">−0.47 [−1.05, −0.26]</td><td align="center" valign="top" rowspan="1" colspan="1">−1.12 [−1.75, −0.34]</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">LCI</td><td align="center" valign="top" rowspan="1" colspan="1">7.35 [6.4, 9.03]</td><td align="center" valign="top" rowspan="1" colspan="1">6.86 [6.18, 8.66]</td><td align="center" valign="top" rowspan="1" colspan="1">7.56 [7.4, 8.96]</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">28‐day repeat testing</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Participants (<italic toggle="yes">n</italic>, %)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (100%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (100%)</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Test 1 (baseline)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">FEV1z (<italic toggle="yes">n</italic> = 13, 100%)</td><td align="center" valign="top" rowspan="1" colspan="1">−0.75 [−1.24, 0.11]</td><td align="center" valign="top" rowspan="1" colspan="1">N/A</td><td align="center" valign="top" rowspan="1" colspan="1">−0.75 [−1.24, 0.11]</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">LCI (<italic toggle="yes">n</italic> = 13, 100%)</td><td align="center" valign="top" rowspan="1" colspan="1">8.04 [7.33, 8.81]</td><td align="center" valign="top" rowspan="1" colspan="1">N/A</td><td align="center" valign="top" rowspan="1" colspan="1">8.04 [7.33, 8.81]</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Test 2 (28‐day repeat)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">FEV1z (<italic toggle="yes">n</italic> = 10, 77%)</td><td align="center" valign="top" rowspan="1" colspan="1">−1.47 [−1.66, −0.73]</td><td align="center" valign="top" rowspan="1" colspan="1">N/A</td><td align="center" valign="top" rowspan="1" colspan="1">−1.47 [−1.66, −0.73]</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">LCI (<italic toggle="yes">n</italic> = 10, 77%)</td><td align="center" valign="top" rowspan="1" colspan="1">7.84 [7.12, 8.72]</td><td align="center" valign="top" rowspan="1" colspan="1">N/A</td><td align="center" valign="top" rowspan="1" colspan="1">7.84 [7.12, 8.72]</td></tr></tbody></table><table-wrap-foot><fn id="ppul71107-tbl1-note-0001"><p>Abbreviations: CC = central complex, FEV1z = forced expiratory volume in 1‐second <italic toggle="yes">z</italic>‐score, IDA = inner dynein arm, IQR = interquartile range, LCI = lung clearance index 2.5, N/A = not applicable, ODA = outer dynein arm, VDP = ventilatory defect percentage.</p></fn><fn id="ppul71107-tbl1-note-0002"><label>a</label><p>Diagnosis of bronchiectasis was based on the most recent chest CT/CXR available at the time of study, with some studies being &gt; 5 years old.</p></fn><fn id="ppul71107-tbl1-note-0003"><label>
+<sup>b</sup>
+</label><p>1 participant had situs ambiguous (dextrocardia).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="ppul71107-sec-0140"><label>3.2</label><title>Same‐Day Repeat Testing</title><p>Sixteen participants (10 from SickKids and 6 from BCCH) completed same‐day repeat testing. Two participants did not satisfactorily complete repeat spirometry. Two participants were unable to complete one of the MBW tests to acceptable standards (Supporting Information S1: Table <xref rid="ppul71107-suppl-0001" ref-type="supplementary-material">2</xref>). The median baseline lung function results were FEV1z of −0.64 (IQR: −1.38 to −0.05) and LCI of 7.2 (IQR: 6.36 to 7.94), and better at SickKids (FEV1z: −0.21, LCI: 6.5) than BCCH (FEV1z: −1.16, LCI: 7.21), as shown in Table <xref rid="ppul71107-tbl-0001" ref-type="table">1</xref>.</p><p>The repeat test results for FEV1z and LCI are plotted in Figure <xref rid="ppul71107-fig-0001" ref-type="fig">1</xref> and listed in Table <xref rid="ppul71107-tbl-0002" ref-type="table">2</xref>. No statistical difference was found between the repeat test groups for both FEV1z and LCI, as indicated by the Wilcoxon signed‐rank test (<italic toggle="yes">p </italic>= 0.36 and 0.32, respectively). The Pearson's correlation coefficients were excellent for FEV1z and LCI (<italic toggle="yes">r</italic> = 0.91 and 0.95, respectively; Figure <xref rid="ppul71107-fig-0001" ref-type="fig">1C,D</xref> and Table <xref rid="ppul71107-tbl-0002" ref-type="table">2</xref>). The ICC for FEV1z and LCI were excellent (ICC = 0.9 and 0.95, respectively; Table <xref rid="ppul71107-tbl-0002" ref-type="table">2</xref>). The B&amp;A for FEV1z (Figure <xref rid="ppul71107-fig-0001" ref-type="fig">1A</xref>) demonstrated agreement, with a small positive bias (0.15), and no notable trend. The B&amp;A for LCI (Figure <xref rid="ppul71107-fig-0001" ref-type="fig">1B</xref>) also demonstrated agreement, with a small negative bias (−0.19), and no notable trend. B&amp;A using the relative difference in LCI had similar results (Supporting Information S1: Figure <xref rid="ppul71107-suppl-0001" ref-type="supplementary-material">1A</xref>). The differences in the same‐day test results of FEV1z and LCI were also found to be normal (Shapiro−Wilk test <italic toggle="yes">p</italic>= 0.24 and 0.99, respectively). For FEV1z, the CR was 0.36 and the CV% was 54.8%. For LCI, the CR was 0.38 and the CV% was 3.1%.</p><fig position="float" fig-type="Figure" id="ppul71107-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Same‐day testing results visualized using Bland and Altman plots (A: FEV1z and B: LCI) and linear regressions (C: FEV1z and D: LCI). Participants from SickKids and BCCH are represented by filled circles and open squares, respectively. In (A) and (B), the mean difference and limits of agreement (mean ± 1.96 x SD) are shown by the solid and dashed lines, respectively. In (C) and (D), the linear regression line is represented by the dashed line and the 95% confidence interval by the shaded area. BCCH = BC Children's Hospital, FEV1z = forced expiratory volume in 1‐second <italic toggle="yes">z</italic>‐score, LCI = lung clearance index 2.5%, <italic toggle="yes">r</italic> = Pearson's correlation coefficient, SD = standard deviation, SickKids = hospital for sick children.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PPUL-60-0-g001.jpg"/></fig><table-wrap position="float" id="ppul71107-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Lung function within‐subject repeatability test results.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom"><th rowspan="2" align="left" valign="bottom" colspan="1">Site</th><th rowspan="2" align="center" valign="bottom" colspan="1">
+<italic toggle="yes">n</italic>
+</th><th colspan="3" style="border-bottom:solid 1px #000000" align="center" valign="bottom" rowspan="1">FEV1z</th><th align="center" colspan="3" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">LCI</th></tr><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">ICC</th><th align="center" valign="bottom" rowspan="1" colspan="1">CR</th><th align="center" valign="bottom" rowspan="1" colspan="1">CV%</th><th align="center" valign="bottom" rowspan="1" colspan="1">ICC</th><th align="center" valign="bottom" rowspan="1" colspan="1">CR</th><th align="center" valign="bottom" rowspan="1" colspan="1">CV%</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Same‐day repeat testing</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">SickKids</td><td align="center" valign="top" rowspan="1" colspan="1">10</td><td align="center" valign="top" rowspan="1" colspan="1">0.93</td><td rowspan="3" align="center" valign="top" colspan="1">0.36</td><td rowspan="3" align="center" valign="top" colspan="1">54.8</td><td align="center" valign="top" rowspan="1" colspan="1">0.95</td><td rowspan="3" align="center" valign="top" colspan="1">0.38</td><td rowspan="3" align="center" valign="top" colspan="1">3.1</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">BCCH</td><td align="center" valign="top" rowspan="1" colspan="1">6</td><td align="center" valign="top" rowspan="1" colspan="1">0.81</td><td align="center" valign="top" rowspan="1" colspan="1">0.96</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Both</td><td align="center" valign="top" rowspan="1" colspan="1">16</td><td align="center" valign="top" rowspan="1" colspan="1">0.90</td><td align="center" valign="top" rowspan="1" colspan="1">0.95</td></tr><tr><td align="left" colspan="8" valign="top" rowspan="1">28‐day repeat testing</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">BCCH</td><td align="center" valign="top" rowspan="1" colspan="1">10</td><td align="center" valign="top" rowspan="1" colspan="1">0.92</td><td align="center" valign="top" rowspan="1" colspan="1">0.35</td><td align="center" valign="top" rowspan="1" colspan="1">14.11</td><td align="center" valign="top" rowspan="1" colspan="1">0.71</td><td align="center" valign="top" rowspan="1" colspan="1">1.64</td><td align="center" valign="top" rowspan="1" colspan="1">4.52</td></tr></tbody></table><table-wrap-foot><fn id="ppul71107-tbl2-note-0001"><p>
+<italic toggle="yes">Note:</italic> One participant was unable to complete the MBW. Two participants were unable to complete spirometry.</p></fn><fn id="ppul71107-tbl2-note-0002"><p>Abbreviations: BCCH = BC Children's Hospital, CR = coefficient of reproducibility, CV% = within‐subject coefficient of variation percentage, FEV1z = forced expiratory volume in 1‐second <italic toggle="yes">z</italic>‐score, ICC = intraclass correlation, LCI = lung clearance index 2.5%, SickKids = hospital for sick children.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>During baseline testing (Test 1), three participants had abnormal FEV1z (&lt; 1.65) [<xref rid="ppul71107-bib-0022" ref-type="bibr">22</xref>] and eight participants had abnormal LCI (&gt; 7.1) [<xref rid="ppul71107-bib-0029" ref-type="bibr">29</xref>], as shown in (Supporting Information S1: Table <xref rid="ppul71107-suppl-0001" ref-type="supplementary-material">2</xref>). After repeated lung function testing (Test 2), three participants had abnormal FEV1z with two participants being the same, and the LCI was persistently abnormal for the same eight participants. Comparison of spirometry and MBW results, for the baseline and repeat testing are shown in Supporting Information S1: Figure <xref rid="ppul71107-suppl-0001" ref-type="supplementary-material">2A,B</xref>. Baseline testing showed a weak inverse correlation that was statistically significant (<italic toggle="yes">n</italic> = 15, <italic toggle="yes">r</italic> = 0.56, <italic toggle="yes">p</italic> = 0.03), but the same‐day repeat testing demonstrated a weak inverse but statistically insignificant correlation (<italic toggle="yes">n</italic> = 14, <italic toggle="yes">r</italic> = 0.53, <italic toggle="yes">p</italic> = 0.051).</p></sec><sec id="ppul71107-sec-0150"><label>3.3</label><title>28‐Day Repeat Testing</title><p>Thirteen participants were recruited for the 28‐day repeat testing with 11 participants completing both study visits and two participants only completing the baseline visit. Two participants were unable to complete spirometry at their baseline visit, therefore their clinical spirometries (completed within 2 weeks before the study visit) were used. Three participants were unable to complete the repeat spirometry, and one participant was unable to complete the repeat MBW to acceptable standards (Supporting Information S1: Table <xref rid="ppul71107-suppl-0001" ref-type="supplementary-material">3</xref>).</p><p>The median time interval between study visits was 33 days (range: 29 to 39). The median lung function for the baseline visit were a FEV1z of −0.75 (IQR: −1.24 to 0.11) and LCI of 8.04 (IQR: 7.33 to 8.81). The 28‐day repeat visit results were a FEV1z of −1.47 (IQR: −1.66 to −0.73) and LCI of 7.84 (IQR: 7.12 to 8.72).</p><p>The 28‐day repeat test results for FEV1z and LCI are plotted in Figure <xref rid="ppul71107-fig-0002" ref-type="fig">2</xref> and listed in Table <xref rid="ppul71107-tbl-0002" ref-type="table">2</xref>. No statistical difference was found between the repeat test groups for both FEV1z and LCI, as indicated by the Wilcoxon signed‐rank test (<italic toggle="yes">p </italic>= 0.28 and 0.82, respectively). The Pearson's correlation coefficient for FEV1z and LCI were <italic toggle="yes">r</italic> = 0.94 and 0.72, respectively (Figure <xref rid="ppul71107-fig-0002" ref-type="fig">2C,D</xref> and Table <xref rid="ppul71107-tbl-0002" ref-type="table">2</xref>). The ICC for FEV1z was 0.92, and LCI was 0.71. The B&amp;A for FEV1z (Figure <xref rid="ppul71107-fig-0002" ref-type="fig">2A</xref>) demonstrated agreement, with a small positive bias (0.1), no notable trend, and with only one data point outside the LOA (−0.8, 1). Similarly, the B&amp;A for LCI (Figure <xref rid="ppul71107-fig-0002" ref-type="fig">2B</xref>) demonstrated agreement, with a positive bias (0.26), no notable trend, and with only one data point outside the LOA (−1.94, 2.45). B&amp;A using the relative difference in LCI had similar results (Supporting Information S1: Figure <xref rid="ppul71107-suppl-0001" ref-type="supplementary-material">1B</xref>). The differences in the 28‐day test results of FEV1z and LCI did not satisfy normality (Shapiro−Wilk test <italic toggle="yes">p‐</italic>value of 0.01 and 0.02, respectively). For FEV1z, the CR was 0.35 and the CV% was 14.11%. For LCI, the CR was 1.64, and the CV% was 4.52%.</p><fig position="float" fig-type="Figure" id="ppul71107-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>28‐day testing results visualized using Bland and Altman plots (A: FEV1z and B: LCI) and linear regressions (C: FEV1z and D: LCI). Participants from BCCH are represented by open squares. In (A) and (B), the mean difference and limits of agreement (mean ± 1.96 x SD) are shown by the solid and dashed lines, respectively. In (C) and (D), the linear regression line is represented by the dashed line and the 95% confidence interval by the shaded area. BCCH = BC Children's Hospital, FEV1z = forced expiratory volume in 1‐second <italic toggle="yes">z</italic>‐score, LCI = lung clearance index 2.5%, <italic toggle="yes">r</italic> = Pearson's correlation coefficient.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PPUL-60-0-g002.jpg"/></fig><p>During baseline testing, two participants had abnormal FEV1z (less than the lower limit of normal) [<xref rid="ppul71107-bib-0022" ref-type="bibr">22</xref>] and 10 participants had abnormal LCI (&gt; 7.1) [<xref rid="ppul71107-bib-0029" ref-type="bibr">29</xref>] (Supporting Information S1: Table <xref rid="ppul71107-suppl-0001" ref-type="supplementary-material">3</xref>). During the 28‐day repeat testing, three participants had abnormal FEV1z, including the two identified during the baseline visit. The LCI was persistently abnormal for 7 participants, and one participant had improvement in LCI. Two other participants did not complete the repeat MBW. Comparison of spirometry and MBW results, for the baseline and 28‐day repeat testing are shown in Supporting Information S1: Figure <xref rid="ppul71107-suppl-0001" ref-type="supplementary-material">2C,D</xref>. Baseline testing showed a statistically significant and moderate negative correlation (<italic toggle="yes">n</italic> = 13; <italic toggle="yes">r</italic> = 0.62, <italic toggle="yes">p</italic> = 0.03) but the 28‐day repeat testing demonstrated a weakly positive and statistically insignificant correlation (<italic toggle="yes">n</italic> = 10; <italic toggle="yes">r</italic> = 0.47, <italic toggle="yes">p</italic> = 0.43).</p></sec></sec><sec sec-type="discussion" id="ppul71107-sec-0160"><label>4</label><title>Discussion</title><p>This study is the first to evaluate and establish the repeatability of FEV1z and LCI in pediatric patients with PCD. FEV1z exhibited excellent repeatability for both same‐day and 28‐day repeat testing, with ICC of 0.9 and 0.92, respectively (Table <xref rid="ppul71107-tbl-0002" ref-type="table">2</xref>). Similarly, LCI demonstrated excellent same‐day repeatability (ICC: 0.95) and good 28‐day repeatability (ICC: 0.71; Table <xref rid="ppul71107-tbl-0002" ref-type="table">2</xref>). We hypothesize that the lower ICC for 28‐day repeatability in LCI reflects the increased sensitivity of LCI as a lung function measure and its ability to detect unmeasured patient factors, such as subclinical pulmonary exacerbations. Notably, an outlier was identified during the 28‐day repeat testing of LCI and represented a participant who experienced a pulmonary exacerbation shortly after their first study visit. Excluding this outlier markedly improved the 28‐day ICC from 0.71 to 0.91.</p><p>In addition to the objectives, there were other notable findings. First, LCI was found to be abnormal in most participants, even in those with normal range FEV1z. This suggests that LCI is a more sensitive lung function marker at detecting lung disease, compared to FEV1z. This is consistent with other studies [<xref rid="ppul71107-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71107-bib-0006" ref-type="bibr">6</xref>, <xref rid="ppul71107-bib-0013" ref-type="bibr">13</xref>, <xref rid="ppul71107-bib-0030" ref-type="bibr">30</xref>]. Second, the correlation between FEV1z and LCI (Supporting Information S1: Figure <xref rid="ppul71107-suppl-0001" ref-type="supplementary-material">2</xref>) demonstrated a weak inverse correlation (similar to previous studies [<xref rid="ppul71107-bib-0010" ref-type="bibr">10</xref>, <xref rid="ppul71107-bib-0011" ref-type="bibr">11</xref>, <xref rid="ppul71107-bib-0013" ref-type="bibr">13</xref>]) that was not statistically significant for all tests. We hypothesize that this could be, in part, due to our small study cohort and the inability of spirometry and MBW to differentiate regional lung function abnormalities and peripheral airway obstructions, like mucus plugging [<xref rid="ppul71107-bib-0031" ref-type="bibr">31</xref>]. Ideally, the incorporation of structural and/or functional imaging would have been helpful to understand the impact of regional lung abnormalities on the lung function results. Third, the CR (based on the same‐day and 28‐day repeat testing) for FEV1z was calculated to be between 0.35 and 0.36, and for LCI, 0.38 and 1.64. These are some of the first estimates of the minimal detectable difference (MDD) for FEV1z and LCI in PCD patients [<xref rid="ppul71107-bib-0032" ref-type="bibr">32</xref>]. However, it is important to remember that our CR was calculated using a distribution‐based approach and in a relatively small PCD cohort with generally mild lung disease. Interestingly, our findings fall within the 95% CI reported in a PCD study that assessed the change in FEV1z and LCI during a pulmonary exacerbation [<xref rid="ppul71107-bib-0013" ref-type="bibr">13</xref>]. In that study, a change in FEV1z of −0.85 (95% CI: −1.29 to −0.41) and LCI of 0.89 (95% CI: 0.11 to 1.67) were considered statistically significant. Further studies assessing the responsiveness of FEV1z and LCI to clinical status change are still needed. Lastly, our study cohort had similar demographics and baseline FEV1z as the iPCD cohort [<xref rid="ppul71107-bib-0033" ref-type="bibr">33</xref>] (<italic toggle="yes">n</italic> = 207, age range: 10−13, FEV1z = −1.00 (95% CI: −1.21 to −0.79), suggesting that our cohort may be representative of the larger pediatric PCD population.</p><p>There were study limitations. First, the overall sample size was relatively small, despite recruitment efforts at two Canadian PCD centers. Additionally, the 28‐day repeatability study was conducted at only one center. This may introduce sampling bias, as participants who completed both the same‐day and the 28‐day repeatability studies may represent a subset of patients with milder disease and less ventilation inhomogeneity, making them more willing to participate in multiple follow‐up MBW studies. However, we did not observe any statistical difference in baseline lung function between any of the participant groups, as shown in Supporting Information S1: Table <xref rid="ppul71107-suppl-0001" ref-type="supplementary-material">4</xref>. Second, the 28‐day repeat testing study arm was underpowered. For an ICC of 0.9, the calculated sample size should be at least 15 participants, but of the 13 participants recruited, only 10 participants completed the 28‐day repeat testing to acceptable levels. Interestingly, but not unexpected, the ICC improved from 0.72 to 0.95 when the participant with the pulmonary exacerbation was removed and this change underscores the sensitivity of the ICC to clinical variability, as it represents the proportion of variances attributable to the participants relative to the summed variances from the participants, test and other confounders (such as the change in clinical status from a pulmonary exacerbation). Third, most study participants had generally mild disease, based on their FEV1z and LCI, which may limit the generalizability of the study findings to patients with more severe disease. Future studies with larger sample sizes and participants with ranging disease severities are needed to better account for the variability across clinical states. Fourth, the completion of chest physiotherapy before the study visits was not standardized. It is possible that participants who completed airway clearance therapies before the study visit may have decreased mucus plugging and have more repeatable results. However, the contribution may be minimal as a recent study found that a single airway clearance therapy session did not significantly impact FEV1 or LCI in PCD patients [<xref rid="ppul71107-bib-0014" ref-type="bibr">14</xref>]. Lastly, the protocoled order of lung function testing was spirometry followed by MBW, however this was not strictly enforced due to the timing of equipment and technical expertise. It is possible that the forced expiratory maneuvers during spirometry could have shifted mucus in the lungs, changing the location of mucus plugs and the LCI on MBW.</p><p>Overall, our study establishes the within‐subject repeatability of MBW over same‐day and 28‐day intervals, highlighting its reliability as a lung function measure in PCD. Importantly, the findings during same‐day repeat testing were most indicative of the repeatability of MBW, as they were impacted less by patient variability. In contrast, the 28‐day repeat testing results were influenced more by patient‐specific factors due to the longer interval between testing sessions, but nonetheless provided valuable insight into the sensitivity and responsiveness of MBW to clinical status changes. Our findings also confirmed that LCI is more sensitive than FEV1z at detecting early lung disease, further supporting the integration of MBW into clinical trials, longitudinal surveillance studies, and routine medical practice for PCD management. Future studies are needed to evaluate the responsiveness of MBW to clinical changes in PCD and to better understand the mechanisms driving the differences between FEV1z and LCI. Incorporating structural or functional chest imaging into these studies could shed light on how regional structural lung abnormalities and peripheral airway obstructions impact lung function outcomes.</p></sec><sec id="ppul71107-sec-0170"><title>Author Contributions</title><p>
+<bold>Wallace B. Wee:</bold> conceptualization, investigation, funding acquisition, writing – original draft, methodology, validation, visualization, writing – review and editing, software, formal analysis, data curation. <bold>Layan M. Bashi:</bold> writing – original draft, methodology, validation, visualization, writing – review and editing, formal analysis, data curation. <bold>Renee Jensen:</bold> methodology, data curation. <bold>Jonathan H. Rayment:</bold> methodology, data curation, writing – review and editing. <bold>Teresa To:</bold> writing – review and editing, conceptualization, methodology. <bold>Felix Ratjen:</bold> writing – review and editing, methodology, resources. <bold>Giles Santyr:</bold> conceptualization, writing – review and editing, methodology. <bold>Sharon D. Dell:</bold> supervision, resources, writing – review and editing, conceptualization.</p></sec><sec sec-type="COI-statement" id="ppul71107-sec-0190"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="ppul71107-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>PCD MBW Supplement v2025‐03‐26.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-60-0-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="ppul71107-sec-0180"><title>Acknowledgments</title><p>The authors thank the following individuals for their help in the data collection process: Sharon Braganza, Daniel Li, Sheryl Hewko, Renee Jensen, Fatima Adil, Aviva West, Yonni Friedlander, Elaine Stirrat, Laura Seed, David Wilson, Jennifer Welsh, Dr. Fiona Kritzinger, Dr. Mark Chilvers, and Dan Eddy. The Genetic Disorders of Mucociliary Clearance Consortium (U54HL096458) is part of the National Center for Advancing Translational Sciences (NCATS) Rare Diseases Clinical Research Network (RDCRN) and supported by the RDCRN Data Management and Coordinating Center (DMCC) (U2CTR002818). RDCRN is an initiative of the Office of Rare Diseases Research (ORDR) funded through a collaboration between NCATS and the National Heart, Lung, and Blood Institute (NHLBI).</p></ack><sec sec-type="data-availability" id="ppul71107-sec-0210"><title>Data Availability Statement</title><p>The data that supports the findings of this study are available in the supporting material of this article.</p></sec><ref-list content-type="cited-references" id="ppul71107-bibl-0001"><title>References</title><p>Note: Reference 34 is cited in supplementary file.</p><ref id="ppul71107-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul71107-cit-0001">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Omran</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, “<article-title>Primary Ciliary Dyskinesia in the Genomics Age</article-title>,” <source>Lancet Respiratory Medicine</source>
+<volume>8</volume>, no. <issue>2</issue> (<year>2020</year>): <fpage>202</fpage>–<lpage>216</lpage>.<pub-id pub-id-type="pmid">31624012</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2213-2600(19)30374-1</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul71107-cit-0002">
+<string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Mirra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Werner</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Santamaria</surname>
+</string-name>, “<article-title>Primary Ciliary Dyskinesia: An Update on Clinical Aspects, Genetics, Diagnosis, and Future Treatment Strategies</article-title>,” <source>Frontiers in Pediatrics</source>
+<volume>5</volume> (<year>2017</year>): <fpage>135</fpage>.<pub-id pub-id-type="pmid">28649564</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fped.2017.00135</pub-id><pub-id pub-id-type="pmcid">PMC5465251</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul71107-cit-0003">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Zariwala</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ferkol</surname>
+</string-name>, et al., “<article-title>Diagnosis, Monitoring, and Treatment of Primary Ciliary Dyskinesia: PCD Foundation Consensus Recommendations Based on State of the Art Review</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>51</volume>, no. <issue>2</issue> (<year>2016</year>): <fpage>115</fpage>–<lpage>132</lpage>.<pub-id pub-id-type="pmid">26418604</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.23304</pub-id><pub-id pub-id-type="pmcid">PMC4912005</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul71107-cit-0004">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Montella</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Santamaria</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Salvatore</surname>
+</string-name>, et al., “<article-title>Lung Disease Assessment in Primary Ciliary Dyskinesia: A Comparison Between Chest High‐Field Magnetic Resonance Imaging and High‐Resolution Computed Tomography Findings</article-title>,” <source>Italian Journal of Pediatrics</source>
+<volume>35</volume>, no. <issue>1</issue> (<year>2009</year>): <fpage>24</fpage>.<pub-id pub-id-type="pmid">19660117</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1824-7288-35-24</pub-id><pub-id pub-id-type="pmcid">PMC2737542</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul71107-cit-0005">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Green</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. F.</given-names>
+<surname>Buchvald</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Marthin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Hanel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Gustafsson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Nielsen</surname>
+</string-name>, “<article-title>Ventilation Inhomogeneity in Children With Primary Ciliary Dyskinesia</article-title>,” <source>Thorax</source>
+<volume>67</volume>, no. <issue>1</issue> (<year>2012</year>): <fpage>49</fpage>–<lpage>53</lpage>.<pub-id pub-id-type="pmid">21953064</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2011-200726</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul71107-cit-0006">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kinghorn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>McNamara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Genatossio</surname>
+</string-name>, et al., “<article-title>Comparison of Multiple Breath Washout and Spirometry in Children With Primary Ciliary Dyskinesia and Cystic Fibrosis and Healthy Controls</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>17</volume>, no. <issue>9</issue> (<year>2020</year>): <fpage>1085</fpage>–<lpage>1093</lpage>.<pub-id pub-id-type="pmid">32603187</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.201905-375OC</pub-id><pub-id pub-id-type="pmcid">PMC7462330</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul71107-cit-0007">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Stanojevic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Bowerman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Robinson</surname>
+</string-name>, “<article-title>Multiple Breath Washout: Measuring Early Manifestations of Lung Pathology</article-title>,” <source>Breathe</source>
+<volume>17</volume>, no. <issue>3</issue> (<year>2021</year>): <elocation-id>210016</elocation-id>.<pub-id pub-id-type="pmid">35035543</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/20734735.0016-2021</pub-id><pub-id pub-id-type="pmcid">PMC8753656</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul71107-cit-0008">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Irving</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Carr</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Hogg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Loebinger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, “<article-title>Lung Clearance Index (LCI) Is Stable in Most Primary Ciliary Dyskinesia (PCD) Patients Managed in a Specialist Centre: A Pilot Study</article-title>,” <source>Lung</source>
+<volume>195</volume>, no. <issue>4</issue> (<year>2017</year>): <fpage>441</fpage>–<lpage>443</lpage>.<pub-id pub-id-type="pmid">28634892</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00408-017-0022-5</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul71107-cit-0009">
+<string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Irving</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ives</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Davies</surname>
+</string-name>, et al., “<article-title>Lung Clearance Index and High‐Resolution Computed Tomography Scores in Primary Ciliary Dyskinesia</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>188</volume>, no. <issue>5</issue> (<year>2013</year>): <fpage>545</fpage>–<lpage>549</lpage>.<pub-id pub-id-type="pmid">23815669</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201304-0800OC</pub-id><pub-id pub-id-type="pmcid">PMC3827705</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul71107-cit-0010">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. L.</given-names>
+<surname>Vermeulen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Gysemans</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Proesmans</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Jorissen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>De Boeck</surname>
+</string-name>, “<article-title>Lung Structure: Function Correlation in Patients With Primary Ciliary Dyskinesia</article-title>,” <source>Thorax</source>
+<volume>70</volume>, no. <issue>4</issue> (<year>2015</year>): <fpage>339</fpage>–<lpage>345</lpage>.<pub-id pub-id-type="pmid">25673230</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2014-206578</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul71107-cit-0011">
+<string-name name-style="western">
+<given-names>H. E.</given-names>
+<surname>Kobbernagel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Green</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Ring</surname>
+</string-name>, et al., “<article-title>One‐Year Evolution and Variability in Multiple‐Breath Washout Indices in Children and Young Adults With Primary Ciliary Dyskinesia</article-title>,” <source>European Clinical Respiratory Journal</source>
+<volume>6</volume>, no. <issue>1</issue> (<year>2019</year>): <elocation-id>1591841</elocation-id>.<pub-id pub-id-type="pmid">30949311</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/20018525.2019.1591841</pub-id><pub-id pub-id-type="pmcid">PMC6442098</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul71107-cit-0012">
+<string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Irving</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Davies</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. W.</given-names>
+<surname>Alton</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, “<article-title>Lung Clearance Index in Primary Ciliary Dyskinesia and Bronchiectasis</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>189</volume>, no. <issue>9</issue> (<year>2014</year>): <fpage>1147</fpage>–<lpage>1148</lpage>.<pub-id pub-id-type="pmid">24787071</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201402-0206LE</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul71107-cit-0013">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Singer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Schlegtendal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Nyilas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Vermeulen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boon</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Koerner‐Rettberg</surname>
+</string-name>, “<article-title>Lung Clearance Index Predicts Pulmonary Exacerbations in Individuals With Primary Ciliary Dyskinesia: A Multicentre Cohort Study</article-title>,” <source>Thorax</source>
+<volume>76</volume>, no. <issue>7</issue> (<year>2021</year>): <fpage>681</fpage>–<lpage>688</lpage>.<pub-id pub-id-type="pmid">33504569</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2020-215504</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul71107-cit-0014">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Vandervoort</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>De Beuckeleer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Huenaerts</surname>
+</string-name>, et al., “<article-title>The Short Term Influence of Chest Physiotherapy on Lung Function Parameters in Children With Cystic Fibrosis and Primary Ciliary Dyskinesia</article-title>,” <source>Frontiers in Pediatrics</source>
+<volume>10</volume> (<year>2022</year>): <elocation-id>858410</elocation-id>.<pub-id pub-id-type="pmid">35676908</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fped.2022.858410</pub-id><pub-id pub-id-type="pmcid">PMC9167999</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul71107-cit-0015">
+<string-name name-style="western">
+<given-names>L. B.</given-names>
+<surname>Mokkink</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. B.</given-names>
+<surname>Terwee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Patrick</surname>
+</string-name>, et al., “<article-title>The COSMIN Checklist for Assessing the Methodological Quality of Studies on Measurement Properties of Health Status Measurement Instruments: An International Delphi Study</article-title>,” <source>Quality of Life Research</source>
+<volume>19</volume>, no. <issue>4</issue> (<year>2010</year>): <fpage>539</fpage>–<lpage>549</lpage>.<pub-id pub-id-type="pmid">20169472</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11136-010-9606-8</pub-id><pub-id pub-id-type="pmcid">PMC2852520</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul71107-cit-0016">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Polineni</surname>
+</string-name>, et al., “<article-title>Diagnosis of Primary Ciliary Dyskinesia. An Official American Thoracic Society Clinical Practice Guideline</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>197</volume>, no. <issue>12</issue> (<year>2018</year>): <fpage>24</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201805-0819ST</pub-id><pub-id pub-id-type="pmcid">PMC6006411</pub-id><pub-id pub-id-type="pmid">29905515</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul71107-cit-0017">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Brochhausen</surname>
+</string-name>, et al., “<article-title>International Consensus Guideline for Reporting Transmission Electron Microscopy Results in the Diagnosis of Primary Ciliary Dyskinesia (BEAT PCD TEM Criteria)</article-title>,” <source>European Respiratory Journal</source>
+<volume>55</volume> (<year>2020</year>): <elocation-id>1900725</elocation-id>.<pub-id pub-id-type="pmid">32060067</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00725-2019</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul71107-cit-0018">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Gahleitner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Amorim</surname>
+</string-name>, et al., “<article-title>Pulmonary Exacerbations in Patients With Primary Ciliary Dyskinesia: An Expert Consensus Definition for Use in Clinical Trials</article-title>,” <source>ERJ Open Research</source>
+<volume>5</volume>, no. <issue>1</issue> (<year>2019</year>): <elocation-id>00147‐2018</elocation-id>.<pub-id pub-id-type="pmid">30723730</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/23120541.00147-2018</pub-id><pub-id pub-id-type="pmcid">PMC6355979</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul71107-cit-0019">
+<string-name name-style="western">
+<given-names>B. L.</given-names>
+<surname>Graham</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Steenbruggen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Miller</surname>
+</string-name>, et al., “<article-title>Standardization of Spirometry 2019 Update. An Official American Thoracic Society and European Respiratory Society Technical Statement</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>200</volume>, no. <issue>8</issue> (<year>2019</year>): <fpage>e70</fpage>–<lpage>e88</lpage>.<pub-id pub-id-type="pmid">31613151</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201908-1590ST</pub-id><pub-id pub-id-type="pmcid">PMC6794117</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul71107-cit-0020">
+<string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Robinson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Latzin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Verbanck</surname>
+</string-name>, et al., “<article-title>Consensus Statement for Inert Gas Washout Measurement Using Multiple‐ and Single‐Breath Tests</article-title>,” <source>European Respiratory Journal</source>
+<volume>41</volume>, no. <issue>3</issue> (<year>2013</year>): <fpage>507</fpage>–<lpage>522</lpage>.<pub-id pub-id-type="pmid">23397305</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00069712</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul71107-cit-0021">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Stanojevic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Kaminsky</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Miller</surname>
+</string-name>, et al., “<article-title>ERS/ATS Technical Standard on Interpretive Strategies for Routine Lung Function Tests</article-title>,” <source>European Respiratory Journal</source>
+<volume>60</volume>, no. <issue>1</issue> (<year>2022</year>): <elocation-id>2101499</elocation-id>.<pub-id pub-id-type="pmid">34949706</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01499-2021</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul71107-cit-0022">
+<string-name name-style="western">
+<given-names>B. G.</given-names>
+<surname>Cooper</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Stocks</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. L.</given-names>
+<surname>Hall</surname>
+</string-name>, et al., “<article-title>The Global Lung Function Initiative (GLI) Network: Bringing the World's Respiratory Reference Values Together</article-title>,” <source>Breathe</source>
+<volume>13</volume>, no. <issue>3</issue> (<year>2017</year>): <fpage>e56</fpage>–<lpage>e64</lpage>.<pub-id pub-id-type="pmid">28955406</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/20734735.012717</pub-id><pub-id pub-id-type="pmcid">PMC5607614</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul71107-cit-0023">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Jensen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Stanojevic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Klingel</surname>
+</string-name>, et al., “<article-title>A Systematic Approach to Multiple Breath Nitrogen Washout Test Quality</article-title>,” <source>PLoS One</source>
+<volume>11</volume>, no. <issue>6</issue> (<year>2016</year>): <elocation-id>e0157523</elocation-id>.<pub-id pub-id-type="pmid">27304432</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0157523</pub-id><pub-id pub-id-type="pmcid">PMC4909265</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul71107-cit-0024">
+<string-name name-style="western">
+<given-names>T. K.</given-names>
+<surname>Koo</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M. Y.</given-names>
+<surname>Li</surname>
+</string-name>, “<article-title>A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research</article-title>,” <source>Journal of Chiropractic Medicine</source>
+<volume>15</volume>, no. <issue>2</issue> (<year>2016</year>): <fpage>155</fpage>–<lpage>163</lpage>.<pub-id pub-id-type="pmid">27330520</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcm.2016.02.012</pub-id><pub-id pub-id-type="pmcid">PMC4913118</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul71107-cit-0025">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Giavarina</surname>
+</string-name>, “<article-title>Understanding Bland Altman Analysis</article-title>,” <source>Biochemia Medica</source>
+<volume>25</volume>, no. <issue>2</issue> (<year>2015</year>): <fpage>141</fpage>–<lpage>151</lpage>.<pub-id pub-id-type="pmid">26110027</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.11613/BM.2015.015</pub-id><pub-id pub-id-type="pmcid">PMC4470095</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="ppul71107-cit-0026">
+<string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Walter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Eliasziw</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Donner</surname>
+</string-name>, “<article-title>Sample Size and Optimal Designs for Reliability Studies</article-title>,” <source>Statistics in Medicine</source>
+<volume>17</volume>, no. <issue>1</issue> (<year>1998</year>): <fpage>101</fpage>–<lpage>110</lpage>.<pub-id pub-id-type="pmid">9463853</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/(sici)1097-0258(19980115)17:1&lt;101::aid-sim727&gt;3.0.co;2-e</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0027"><label>27</label><mixed-citation publication-type="book" id="ppul71107-cit-0027">
+<collab collab-type="authors">RStudio Team</collab>
+, <source>RStudio: Integrated Development for R</source> (<publisher-name>RStudio, PBC</publisher-name>, <year>2020</year>), <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.rstudio.com/" ext-link-type="uri">http://www.rstudio.com/</ext-link>.</mixed-citation></ref><ref id="ppul71107-bib-0028"><label>28</label><mixed-citation publication-type="book" id="ppul71107-cit-0028">
+<source>GraphPad Prism Version 10.0.0 for Windows</source> (<publisher-name>GraphPad Software</publisher-name>, <year>2024</year>), <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.graphpad.com" ext-link-type="uri">www.graphpad.com</ext-link>.</mixed-citation></ref><ref id="ppul71107-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="ppul71107-cit-0029">
+<string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Kentgens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Latzin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Anagnostopoulou</surname>
+</string-name>, et al., “<article-title>Normative Multiple‐Breath Washout Data in School‐Aged Children Corrected for Sensor Error</article-title>,” <source>European Respiratory Journal</source>
+<volume>60</volume>, no. <issue>2</issue> (<year>2022</year>): <elocation-id>2102398</elocation-id>.<pub-id pub-id-type="pmid">35710262</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.02398-2021</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="ppul71107-cit-0030">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Zafar</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hall</surname>
+</string-name>, “<article-title>In Children With Primary Ciliary Dyskinesia, Which Type of Lung Function Test Is the Earliest Determinant of Decline in Lung Health: A Systematic Review</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>58</volume>, no. <issue>2</issue> (<year>2023</year>): <fpage>475</fpage>–<lpage>483</lpage>.<pub-id pub-id-type="pmid">36268989</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.26213</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="ppul71107-cit-0031">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kinghorn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rosenfeld</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Sullivan</surname>
+</string-name>, et al., “<article-title>Airway Disease in Children With Primary Ciliary Dyskinesia: Impact of Ciliary Ultrastructure Defect and Genotype</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>20</volume>, no. <issue>4</issue> (<year>2022</year>): <fpage>539</fpage>–<lpage>547</lpage>, <pub-id pub-id-type="doi">10.1513/AnnalsATS.202206-524OC</pub-id>.<pub-id pub-id-type="pmcid">PMC10112400</pub-id><pub-id pub-id-type="pmid">36442147</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="ppul71107-cit-0032">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Wright</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hannon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. J.</given-names>
+<surname>Hegedus</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. E.</given-names>
+<surname>Kavchak</surname>
+</string-name>, “<article-title>Clinimetrics Corner: A Closer Look at the Minimal Clinically Important Difference (MCID)</article-title>,” <source>Journal of Manual &amp; Manipulative Therapy</source>
+<volume>20</volume>, no. <issue>3</issue> (<year>2012</year>): <fpage>160</fpage>–<lpage>166</lpage>.<pub-id pub-id-type="pmid">23904756</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1179/2042618612Y.0000000001</pub-id><pub-id pub-id-type="pmcid">PMC3419574</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="ppul71107-cit-0033">
+<string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Halbeisen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>Spycher</surname>
+</string-name>, et al., “<article-title>Lung Function in Patients With Primary Ciliary Dyskinesia: An IPCD Cohort Study</article-title>,” <source>European Respiratory Journal</source>
+<volume>52</volume>, no. <issue>2</issue> (<year>2018</year>): <elocation-id>1801040</elocation-id>.<pub-id pub-id-type="pmid">30049738</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01040-2018</pub-id></mixed-citation></ref><ref id="ppul71107-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="ppul71107-cit-0034">
+<string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Lexell</surname>
+</string-name> and <string-name name-style="western">
+<given-names>D. Y.</given-names>
+<surname>Downham</surname>
+</string-name>, “<article-title>How to Assess the Reliability of Measurements in Rehabilitation</article-title>,” <source>American Journal of Physical Medicine &amp; Rehabilitation</source>
+<volume>84</volume>, no. <issue>9</issue> (<year>2005</year>): <fpage>719</fpage>–<lpage>723</lpage>.<pub-id pub-id-type="pmid">16141752</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/01.phm.0000176452.17771.20</pub-id></mixed-citation></ref></ref-list></back></article>

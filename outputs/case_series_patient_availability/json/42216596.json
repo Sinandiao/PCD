@@ -1,0 +1,140 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Primary Ciliary Dyskinesia With Situs Inversus in Twin Premature Infants: Two Case Reports |\n| PMID                       | 42216596 |\n| DOI                        | Not reported (inferred from Supplementary link: 10.31083/BJHM54134) |\n| Publication year           | 2026 |\n| Country                    | China |\n| Study design               | Case Report |\n| Total study population     | 2 |\n| PCD population             | 2 |\n| Non-PCD/control population | 0 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article presents two distinct case reports (Case 1 and Case 2). Individual patient identifiers are clear. Detailed clinical phenotypes (respiratory distress, cyanosis, atelectasis), demographic data (age, sex, birth weight, gestational age), diagnostic findings (imaging, ultrasound), and genetic results (specific DNAH5 variants) are explicitly attributed to each individual patient. The linkage between patient identity and all data points is unambiguous. |\n| Main limitation               | Follow-up period is short; long-term outcomes not available. Some diagnostic tests (TEM, HSVM, nNO) were not performed or feasible for neonates. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Section 2.1       |\n| Age                 | Yes          | Individual | 2                                       | Section 2.1       |\n| Sex                 | Yes          | Individual | 2                                       | Section 2.1       |\n| Birth history       | Yes          | Individual | 2                                       | Section 2.1       |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Section 2.1, 2.2  |\n| Neonatal history    | Yes          | Individual | 2                                       | Section 2.1       |\n| Situs abnormalities | Yes          | Individual | 2                                       | Section 2.1       |\n| nNO                 | No           | Not reported | 0                                     | Section 3         |\n| TEM                 | No           | Not reported | 0                                     | Section 3         |\n| HSVM                | No           | Not reported | 0                                     | Section 3         |\n| IF                  | No           | Not reported | 0                                     | Not mentioned     |\n| Genetic variants    | Yes          | Individual | 2                                       | Section 2.1, Fig 2|\n| Final diagnosis     | Yes          | Individual | 2                                       | Section 2.1, 3    |\n| Symptom onset       | Yes          | Individual | 2                                       | Section 2.1       |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 2\n2. Number of individually identifiable patients: 2\n3. Number of patients with individual clinical phenotype information: 2\n4. Number of patients with individual diagnostic information: 2\n5. Number of patients with both individual clinical and diagnostic information: 2\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 2\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Case 1: The patient was a female infant...\" / \"Case 2: The patient was a female infant...\" | Section 2.1 | Two distinct patients are clearly identified as Case 1 and Case 2. |\n| Demographics | \"aged 13 minutes at presentation... birth weight was 1.96 kg\" / \"aged 12 minutes at presentation... birth weight was 2220 g\" | Section 2.1 | Individual age, sex, and birth weight are reported for each patient. |\n| Clinical Phenotype | \"cyanosis and shortness of breath... alternating atelectasis in both lungs... difficulty weaning from the ventilator\" | Section 2.1, 2.2 | Specific respiratory symptoms and complications are described for the twins collectively but linked to their shared admission and treatment course, with specific weights/vitals distinguishing them. |\n| Diagnostic Imaging | \"Bedside chest radiography revealed hyaline membrane disease, dextrocardia, and abdominal situs inversus.\" | Abstract, Section 2.1 | Radiological findings are reported for the patients. |\n| Genetic Data | \"peripheral blood genetic testing... revealed two mutation sites in the DNAH5 gene: c.11761G > A... and c.7579_7590del... Parental Sanger sequencing confirmed that the two mutations were located on opposite alleles.\" | Section 2.1 | Specific genetic variants and inheritance pattern (compound heterozygous) are identified for the patients. |\n| Linkage | \"Consistent with case 1, peripheral blood genetic testing by KingMed Diagnostics... identified two mutation sites...\" | Section 2.1 | Explicit statement links the genetic findings of Case 2 to those of Case 1, confirming they share the same genotype. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes.\n- **Content included in Markdown:** No. The text states \"The Care Checklist has been attached as Supplementary Material associated with this article\" and provides a DOI link, but the content is not present in the input.\n- **Potential additional patient data:** Possibly detailed care logs or consent forms, but unlikely to change the core clinical/genetic extraction which is already comprehensive in the main text.\n- **Requires further review:** No, the main text contains sufficient patient-level data for classification A1.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides high-quality, individually attributable data for two patients, including demographics, detailed clinical phenotypes, imaging results, and definitive genetic diagnoses. The linkage between patients and their data is explicit and reliable.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Primary Ciliary Dyskinesia With Situs Inversus in Twin Premature Infants: Two Case Reports",
+    "doi": "10.31083/BJHM54134",
+    "pmid": "42216596",
+    "publication_year": 2026,
+    "country": "China",
+    "study_design": "Case Report",
+    "study_population": {
+      "total_population": 2,
+      "pcd_population": 2,
+      "non_pcd_population": 0,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Two distinct patients are presented with individually identifiable clinical, demographic, and genetic data. All key findings can be reliably linked to specific patients.",
+      "main_limitation": "Short follow-up period; absence of TEM/HSVM/nNO data due to patient age and hospital capabilities.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Symptoms such as cyanosis, shortness of breath, and respiratory distress were present at birth and during the initial hospital stay before genetic confirmation.",
+      "limitations": "None significant for the purpose of identifying pre-diagnostic clinical features."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Case 1: The patient was a female infant... Case 2: The patient was a female infant...",
+        "section_or_table": "Section 2.1",
+        "interpretation": "Two patients are explicitly distinguished as Case 1 and Case 2."
+      },
+      {
+        "judgment": "Genetic linkage",
+        "original_text": "Consistent with case 1, peripheral blood genetic testing by KingMed Diagnostics on 25 October 2024, identified two mutation sites in the DNAH5 gene...",
+        "section_or_table": "Section 2.1",
+        "interpretation": "Confirms that Case 2 shares the same genetic profile as Case 1, allowing precise attribution of variants to both individuals."
+      },
+      {
+        "judgment": "Clinical Phenotype",
+        "original_text": "After birth, she presented with respiratory distress symptoms, including cyanosis and shortness of breath... Her birth weight was 1.96 kg",
+        "section_or_table": "Section 2.1",
+        "interpretation": "Specific clinical symptoms and anthropometric data are provided for Case 1."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains complete, individually attributable patient-level data suitable for direct extraction into a clinical dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "42216596",
+    "model": "qwen3.8-flash",
+    "content_sha256": "9b1d11212e7e0dd725f497e727c2ee38b84473a605bc6af3e5974c301afbd4c8",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:59.117989+00:00"
+  }
+}

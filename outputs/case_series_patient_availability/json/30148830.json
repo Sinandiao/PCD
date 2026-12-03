@@ -1,0 +1,140 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Homozygous loss-of-function mutations in MNS1 cause laterality defects and likely male infertility |\n| PMID                       | 30148830 |\n| DOI                        | 10.1371/journal.pgen.1007602 |\n| Publication year           | 2018 |\n| Country                    | Israel, Germany, Netherlands (Multi-center) |\n| Study design               | Genetic study / Case series with functional analysis |\n| Total study population     | 85 individuals with laterality defects (WES cohort); 134 PCD-affected individuals (screening cohort); plus specific families described |\n| PCD population             | Mixed: Some individuals had classical PCD symptoms (e.g., OI-11 II6), others had laterality defects without respiratory symptoms (e.g., AL-III-9). The study focuses on MNS1 mutations causing laterality/infertility, distinct from classic PCD in some cases. |\n| Non-PCD/control population | Healthy controls mentioned for genetic frequency data; unaffected family members. |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed individual-level clinical phenotypes (respiratory, neonatal, cardiac, fertility), diagnostic results (TEM, nNO, IF), and genetic variants for specific patients identified by unique IDs (e.g., AL-III-9, OI-11 II6). Table 2 explicitly links these domains for multiple patients. |\n| Main limitation               | Supplementary tables (S1-S5) containing detailed variant lists and spermiograms are referenced but not included in the Markdown text, limiting full extraction of all genetic/sperm details. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 14                                      | Table 2, Fig 1, Text |\n| Age                 | Yes          | Individual | 13                                      | Table 2, Text |\n| Sex                 | Yes          | Individual | 14                                      | Table 2 |\n| Birth history       | Partial      | Individual | 1                                       | Text (AL-IV-3) |\n| Clinical phenotypes | Yes          | Individual | 14                                      | Table 2, Text |\n| Neonatal history    | Partial      | Individual | 1                                       | Text (AL-IV-3) |\n| Situs abnormalities | Yes          | Individual | 14                                      | Table 2 |\n| nNO                 | Partial      | Individual | 2                                       | Text (AL-III-9, OI-11 II6) |\n| TEM                 | Yes          | Individual | 4                                       | Table 2, Text |\n| HSVM                | No           | Not reported | 0                                     | - |\n| IF                  | Yes          | Individual | 4                                       | Fig 2, Fig 3, Fig 4, Text |\n| Genetic variants    | Yes          | Individual | 14                                      | Table 2, Text |\n| Final diagnosis     | Yes          | Individual | 14                                      | Table 2, Text |\n| Symptom onset       | Partial      | Individual | 1                                       | Text (AL-III-9 diagnosed at 15y) |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 85 (WES cohort) + 134 (PCD screening) + additional family members. However, only a subset is individually characterized.\n2. **Number of individually identifiable patients:** 14 patients are explicitly named and characterized in Table 2 and the text (AL-II-6, AL-II-7, AL-II-10, AL-II-11, AL-III-9, AL-IV-3, BG-II-1, BG-II-2, MS-II-1, OI-11 II1, OI-11 II6, OI-14 II1, OI-24 II1, OI-24 II2).\n3. **Number of patients with individual clinical phenotype information:** 14 (Table 2 lists situs, infertility, respiratory symptoms for each).\n4. **Number of patients with individual diagnostic information:** 14 (Genetics for all; TEM/IF/nNO for subsets as indicated in Table 2 and text).\n5. **Number of patients with both individual clinical and diagnostic information:** 14 (All have genetics; several have TEM/IF/nNO linked to their ID).\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 14 (Clinical features like situs inversus and respiratory symptoms are reported alongside diagnoses).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Table 2 Clinical features of the affected individuals.\" | Table 2 | Explicit patient IDs provided for 14 individuals. |\n| Clinical Phenotype Linkage | \"AL-III-9... suffered from infertility... In AL-III-9, the sperm count was reported at 22 X 10^6 per ml...\" | Results, Text | Infertility and sperm parameters linked to specific patient ID. |\n| Diagnostic Linkage (TEM) | \"The ciliary ultrastructure of individual AL-III-9 displayed a slight reduction of ODAs...\" | Results, Text | TEM findings linked to specific patient ID. |\n| Diagnostic Linkage (nNO) | \"Nasal nitric oxide measurement was normal (1,231 nl / min)... [for AL-III-9]\" | Methods, Subjects | nNO value linked to specific patient ID. |\n| Genetic Linkage | \"OI-11 II6 carries bi-allelic homozygous LOF mutations in both MNS1 and DNAH5.\" | Results, Text | Specific mutations linked to specific patient ID. |\n| Respiratory Symptoms | \"OI-11 II6 exhibited classical PCD symptoms (Table 2)... bronchiectasis, recurrent pneumonia...\" | Results, Text | Detailed respiratory phenotype linked to patient ID. |\n| Situs Abnormalities | \"AL-IV-3 had dextrocardia associated with congenitally corrected transposition...\" | Results, Text | Cardiac/Situs phenotype linked to patient ID. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (S1-S5 Tables, S1-S4 Figs).\n- **Content included in Markdown:** No. Only titles/descriptions are present.\n- **Potential additional patient data:** S5 Table contains detailed spermiogram data for AL-III-9 and BG-II-1. S1-S4 Tables contain filtered variant lists for WES patients. These could provide more granular genetic or fertility data if accessed.\n- **Requires further review:** No, current classification is robust based on main text and Table 2. Accessing supplements would enhance detail but not change the A1 status.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides high-quality, linked patient-level data including demographics, detailed clinical phenotypes (respiratory, cardiac, fertility), diagnostic test results (TEM, nNO, IF), and genetic variants for 14 specific individuals. This makes it highly valuable for constructing a PCD/laterality defect screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Homozygous loss-of-function mutations in MNS1 cause laterality defects and likely male infertility",
+    "doi": "10.1371/journal.pgen.1007602",
+    "pmid": "30148830",
+    "publication_year": 2018,
+    "country": "Israel, Germany, Netherlands",
+    "study_design": "Genetic study / Case series",
+    "study_population": {
+      "total_population": 85,
+      "pcd_population": null,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Explicit patient-level data available for 14 individuals, linking clinical phenotypes, diagnostic results (TEM, nNO, IF), and genetic variants via unique identifiers in Table 2 and text.",
+      "main_limitation": "Supplementary tables with detailed variant lists and spermiograms are not included in the markdown.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 14,
+      "patients_with_individual_phenotypes": 14,
+      "patients_with_individual_diagnostic_data": 14,
+      "patients_with_linked_clinical_and_diagnostic_data": 14,
+      "patients_with_pre_diagnostic_information": 14
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 14
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 14
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 14
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 14
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 14
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 2 and text describe symptoms (situs inversus, infertility, respiratory issues) present before or leading to diagnosis.",
+      "limitations": "Exact age of symptom onset is rarely specified except for incidental findings."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Table 2 Clinical features of the affected individuals.",
+        "section_or_table": "Table 2",
+        "interpretation": "Provides unique IDs for 14 patients."
+      },
+      {
+        "judgment": "Clinical-Diagnostic Linkage",
+        "original_text": "AL-III-9... Nasal nitric oxide measurement was normal (1,231 nl / min)... suffers additionally from infertility.",
+        "section_or_table": "Methods, Subjects",
+        "interpretation": "Links nNO result and clinical phenotype to specific patient ID."
+      },
+      {
+        "judgment": "Genetic-Clinical Linkage",
+        "original_text": "OI-11 II6 carries bi-allelic homozygous LOF mutations in both MNS1 and DNAH5.",
+        "section_or_table": "Results",
+        "interpretation": "Links specific genetic variants to patient with PCD symptoms."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality, linked patient-level data suitable for direct extraction into a clinical screening dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "30148830",
+    "model": "qwen3.8-flash",
+    "content_sha256": "efd149719d363b2389805ce741559a2e0be49de7f37ecb8b49a802244510f00b",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:40.897500+00:00"
+  }
+}

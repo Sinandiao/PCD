@@ -1,0 +1,140 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | RNA sequencing significantly improves HYDIN diagnosis and defines the effects of common deletions in primary ciliary dyskinesia |\n| PMID                       | 42888219 |\n| DOI                        | 10.1038/s41431-026-02243-2 |\n| Publication year           | 2026 |\n| Country                    | UK (Southampton, Wessex Genomics Laboratory) |\n| Study design               | Cohort study / Diagnostic validation |\n| Total study population     | 13 |\n| PCD population             | 13 (suspected/highly likely PCD) |\n| Non-PCD/control population | Not explicitly defined as a separate clinical cohort in text, but controls used for RNA-seq comparison |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides Table 1 which lists individual patient identifiers (P1-P13), age at presentation, specific clinical findings (cough, situs, nNO values, otologic disease), functional assay results (HSVA, TEM, IF), and molecular findings. This allows for reliable extraction of linked patient-level data. |\n| Main limitation               | Sex is not reported for individual patients. Detailed birth history (gestational age, prematurity) is not reported individually. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 13                                      | Table 1           |\n| Age                 | Yes          | Individual | 13                                      | Table 1           |\n| Sex                 | No           | Not reported | 0                                       | -                 |\n| Birth history       | Partial      | Mixed      | 13 (NRDS status only)                   | Table 1           |\n| Clinical phenotypes | Yes          | Individual | 13                                      | Table 1           |\n| Neonatal history    | Yes          | Individual | 13                                      | Table 1 (NRDS column) |\n| Situs abnormalities | Yes          | Individual | 13                                      | Table 1           |\n| nNO                 | Yes          | Individual | 12 (P11 'nd')                           | Table 1           |\n| TEM                 | Yes          | Individual | 13                                      | Table 1           |\n| HSVM                | Yes          | Individual | 13                                      | Table 1           |\n| IF                  | Yes          | Individual | 13                                      | Table 1           |\n| Genetic variants    | Yes          | Individual | 13                                      | Table 1           |\n| Final diagnosis     | Yes          | Individual | 13                                      | Results/Text      |\n| Symptom onset       | Partial      | Individual | 13 (Age at presentation)                | Table 1           |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 13.\n2. Number of individually identifiable patients: 13.\n3. Number of patients with individual clinical phenotype information: 13.\n4. Number of patients with individual diagnostic information: 13.\n5. Number of patients with both individual clinical and diagnostic information: 13.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 13.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"The study cohort comprises thirteen ‘highly likely’ or ‘suspected’ PCD patients...\" | Methods | Confirms N=13. |\n| Individual Data Linkage | Table 1 lists \"Individual\", \"Age at presentation\", \"Clinical findings\", \"Functional assays\", \"Molecular findings\" for P1 through P13. | Table 1 | Direct linkage of all domains to specific patient IDs. |\n| Clinical Phenotype | \"Cough: daily wet\", \"Rhino-sinus disease: yes\", \"Otologic disease: glue ear\" | Table 1 | Specific respiratory and ENT symptoms attributed to individuals. |\n| Diagnostic Test | \"nNO: 10 nL/min\", \"TEM: normal\", \"IF SPEF2: absent\" | Table 1 | Quantitative and qualitative diagnostic results linked to individuals. |\n| Genetic Data | \"Heterozygous variant NM_001270974.2:c.8973delT p.(Glu2992ArgfsTer27)\" | Table 1 | Specific HGVS variants linked to individuals. |\n| Resolution | \"RNAseq resolved 11/13 (85%) of cases.\" | Abstract | Indicates final diagnostic status for most patients. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Fig. 1 mentioned in Results).\n- **Content included in Markdown:** No.\n- **Potential additional patient data:** Likely contains images of TEM/IF results, but core tabular data is present in main text.\n- **Requires further review:** No, main table is sufficient for A1 classification.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides a comprehensive table linking individual patient IDs to demographics (age), clinical symptoms, multiple diagnostic test results (nNO, TEM, HSVA, IF), and genetic findings. This is ideal for constructing a patient-level PCD dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "RNA sequencing significantly improves HYDIN diagnosis and defines the effects of common deletions in primary ciliary dyskinesia",
+    "doi": "10.1038/s41431-026-02243-2",
+    "pmid": "42888219",
+    "publication_year": 2026,
+    "country": "UK",
+    "study_design": "Cohort study",
+    "study_population": {
+      "total_population": 13,
+      "pcd_population": 13,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Table 1 provides explicit individual patient identifiers (P1-P13) linked to age, clinical findings (cough, situs, nNO, otologic disease), functional assays (HSVA, TEM, IF), and molecular findings. This meets criteria for explicitly extractable patient-level clinical data.",
+      "main_limitation": "Sex and detailed birth history (gestational age, prematurity) are not reported for individual patients.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 13,
+      "patients_with_individual_phenotypes": 13,
+      "patients_with_individual_diagnostic_data": 13,
+      "patients_with_linked_clinical_and_diagnostic_data": 13,
+      "patients_with_pre_diagnostic_information": 13
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 12
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 13
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 reports 'Age at presentation' and clinical findings such as 'Cough: daily wet', 'NRDS: yes/nil', and 'Situs: normal' prior to the RNA-seq resolution described in the results.",
+      "limitations": "Exact age at symptom onset is not distinguished from age at presentation; sex is missing."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "The study cohort comprises thirteen ‘highly likely’ or ‘suspected’ PCD patients, including one pair of affected siblings (P2 and P3)...",
+        "section_or_table": "Methods",
+        "interpretation": "Confirms total N=13 and identifies sibling relationship."
+      },
+      {
+        "judgment": "Individual clinical data",
+        "original_text": "Table 1. Cohort description. ... P1* ... Age at presentation 10 ... Cough: daily wet ... nNO: 10 nL/min ... Heterozygous variant...",
+        "section_or_table": "Table 1",
+        "interpretation": "Demonstrates row-wise linkage of ID, age, symptoms, tests, and genetics."
+      },
+      {
+        "judgment": "Diagnostic resolution",
+        "original_text": "RNAseq resolved 11/13 (85%) of cases.",
+        "section_or_table": "Abstract",
+        "interpretation": "Indicates that for 11 patients, a definitive molecular diagnosis was reached via the study's method."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality, structured patient-level data is available in Table 1, allowing for direct extraction of linked clinical, diagnostic, and genetic records for 13 individuals."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "42888219",
+    "model": "qwen3.8-flash",
+    "content_sha256": "3a5c696d921071c7555059f5d2fc2593c2da8f2d6878b9bf6e013c5c0660aef8",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:56:16.811629+00:00"
+  }
+}

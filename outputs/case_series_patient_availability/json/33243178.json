@@ -1,0 +1,152 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Two novel mutations in the DNAH11 gene in primary ciliary dyskinesia (CILD7) with considerable variety in the clinical and beating cilia phenotype |\n| PMID                       | 33243178 |\n| DOI                        | 10.1186/s12881-020-01171-2 |\n| Publication year           | 2020 |\n| Country                    | Finland |\n| Study design               | Case series / Family study |\n| Total study population     | 5 patients (children) from 2 families |\n| PCD population             | 5 patients |\n| Non-PCD/control population | Not reported (parents/siblings mentioned as carriers but not detailed as controls) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides a structured table (Table 1) listing 5 individual patients with unique identifiers (No 1-5). For each patient, specific demographic data (age, sex), clinical phenotypes (symptoms, situs status), diagnostic results (nNO values, HSVMA patterns), and genetic variants are explicitly linked to that individual. This allows for direct extraction of patient-level records suitable for a screening dataset. |\n| Main limitation               | Detailed temporal history (e.g., exact age at first symptom vs diagnosis) is partially inferred from text descriptions rather than explicit columns in the table. Some nNO measurements were not possible for younger children. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 5                                       | Table 1 (Column 'No') |\n| Age                 | Yes          | Individual | 5                                       | Table 1 (Column 'Gender/Age/Family') |\n| Sex                 | Yes          | Individual | 5                                       | Table 1 (Column 'Gender/Age/Family') |\n| Birth history       | Partial      | Individual | 1 (Patient 5 described in text)         | Results section; Table 1 implies onset |\n| Clinical phenotypes | Yes          | Individual | 5                                       | Table 1 (Column 'Clinical Picture'); Results section |\n| Neonatal history    | Partial      | Individual | 2 (Patients 1 & 5 have perinatal/neonatal onset noted) | Table 1; Results section |\n| Situs abnormalities | Yes          | Individual | 2 (Patients 1 & 4 have situs inversus)  | Table 1; Results section |\n| nNO                 | Partial      | Individual | 3 (Patients 1, 2, 3 have values; 4, 5 did not perform) | Table 1 (Column 'nNO') |\n| TEM                 | No           | Not reported | 0                                     | Methods/Results state TEM not applicable for DNAH11 |\n| HSVM                | Yes          | Individual | 5                                       | Table 1 (Column 'HSVMA') |\n| IF                  | No           | Not reported | 0                                     | Not mentioned |\n| Genetic variants    | Yes          | Individual | 5                                       | Table 1 (Column 'Genetics'); Results section |\n| Final diagnosis     | Yes          | Individual | 5                                       | Abstract/Results confirm PCD diagnosis for all 5 |\n| Symptom onset       | Partial      | Individual | 5 (Described qualitatively in Table 1/Text) | Table 1 (Column 'Clinical Picture') |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 5\n2. **Number of individually identifiable patients:** 5\n3. **Number of patients with individual clinical phenotype information:** 5\n4. **Number of patients with individual diagnostic information:** 5 (All have HSVMA and Genetics; 3 have nNO)\n5. **Number of patients with both individual clinical and diagnostic information:** 5\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 5\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Table 1 gives a summary of clinical and diagnostic findings of our five index patients.\" | Methods | Confirms 5 distinct individuals are analyzed. |\n| Linkage of Phenotype to ID | Row 1: \"Female/ 10 years... perinatal onset of rhinorrhea... situs inversus\" | Table 1 | Links specific symptoms and situs status to Patient 1. |\n| Linkage of Diagnosis to ID | Row 1: \"DNAH11:HET c.2341G > A p. (Glu781Lys) and HET c.7645 + 5G > A\" | Table 1 | Links specific compound heterozygous variants to Patient 1. |\n| Diagnostic Test Linkage | Row 2: \"301 ppb\" (nNO) | Table 1 | Links normal/high nNO value specifically to Patient 2. |\n| Diagnostic Test Linkage | Row 4: \"Hyperkinetic, ineffective movement\" (HSVMA) | Table 1 | Links hyperkinetic cilia pattern specifically to Patient 4. |\n| Genetic Homogeneity | \"In the second family, all three children were homozygotes for the c.2341G > A p.(Glu781Lys) mutation\" | Abstract | Confirms genotype for Patients 3, 4, and 5. |\n| Clinical Variability | \"patient 2 had a much milder pathogeny... his younger sister (patient 1) demonstrated typical early onset symptoms\" | Results | Distinguishes clinical severity between siblings in Family 1. |\n\n### Section 6. Supplementary materials\n\n- **Supplementary materials mentioned:** Yes (Additional file 1: PICADAR Questionnaire).\n- **Content included in Markdown:** No (The questionnaire itself is referenced but not reproduced in full detail in the provided text, though scores are given in Table 1).\n- **Potential additional patient data:** The supplementary file might contain itemized PICADAR scores, but the total score is already available in Table 1.\n- **Classification revision needed:** No. The main text and Table 1 provide sufficient patient-level data for A1 classification.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article presents a clear, tabulated dataset of 5 individual patients with linked demographics, clinical phenotypes, diagnostic test results (nNO, HSVMA), and genetic findings. The linkage between these domains is explicit via patient numbers (1-5). This structure directly supports the creation of high-quality patient-level records for PCD screening datasets.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Two novel mutations in the DNAH11 gene in primary ciliary dyskinesia (CILD7) with considerable variety in the clinical and beating cilia phenotype",
+    "doi": "10.1186/s12881-020-01171-2",
+    "pmid": "33243178",
+    "publication_year": 2020,
+    "country": "Finland",
+    "study_design": "Case series / Family study",
+    "study_population": {
+      "total_population": 5,
+      "pcd_population": 5,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Explicit patient-level data for 5 individuals including demographics, clinical phenotypes, diagnostic results (nNO, HSVMA), and genetics, all linked by unique identifiers in Table 1.",
+      "main_limitation": "Temporal details (exact ages at specific milestones) are qualitative or inferred from text rather than precise numerical fields in the table.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 5,
+      "patients_with_individual_phenotypes": 5,
+      "patients_with_individual_diagnostic_data": 5,
+      "patients_with_linked_clinical_and_diagnostic_data": 5,
+      "patients_with_pre_diagnostic_information": 5
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 5
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 lists 'Clinical Picture' including onset timing (perinatal, school-age, early onset) and specific symptoms prior to diagnosis confirmation.",
+      "limitations": "Exact dates or ages at first medical consultation are not explicitly listed as separate columns, requiring interpretation of narrative text."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": "Itemized PICADAR scores (though totals are in Table 1).",
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Table 1 gives a summary of clinical and diagnostic findings of our five index patients.",
+        "section_or_table": "Methods",
+        "interpretation": "Confirms the existence of 5 distinct, identifiable patients."
+      },
+      {
+        "judgment": "Linkage of clinical phenotype to patient ID",
+        "original_text": "Row 1: Female/ 10 years... perinatal onset of rhinorrhea, recurrent otitis media, wet cough, blocked nose, rhinosinusitis, asthma bronchiale, situs inversus",
+        "section_or_table": "Table 1",
+        "interpretation": "Specific clinical features are attributed to Patient 1."
+      },
+      {
+        "judgment": "Linkage of genetic data to patient ID",
+        "original_text": "Row 1: DNAH11:HET c.2341G > A p. (Glu781Lys) and HET c.7645 + 5G > A",
+        "section_or_table": "Table 1",
+        "interpretation": "Specific genetic variants are attributed to Patient 1."
+      },
+      {
+        "judgment": "Linkage of diagnostic test (nNO) to patient ID",
+        "original_text": "Row 2: 301 ppb",
+        "section_or_table": "Table 1",
+        "interpretation": "Normal nNO value is attributed to Patient 2, distinguishing them from others."
+      },
+      {
+        "judgment": "Linkage of diagnostic test (HSVMA) to patient ID",
+        "original_text": "Row 4: Hyperkinetic, ineffective movement",
+        "section_or_table": "Table 1",
+        "interpretation": "Hyperkinetic cilia pattern is attributed to Patient 4."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality, explicitly linked patient-level data across demographics, phenotypes, diagnostics, and genetics for 5 individuals."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "33243178",
+    "model": "qwen3.8-flash",
+    "content_sha256": "a685970422eb76a456031c331ba6f10ac1cde8137a758c43229a427b7865c220",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:53:18.317797+00:00"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Necrotizing pneumonia‐a rare but complex complication in bronchiectasis patients |\n| PMID                       | 39629255 |\n| DOI                        | 10.1002/rcr2.70080 |\n| Publication year           | 2024 |\n| Country                    | Not reported (Authors' affiliations not explicitly listed in text, though conference was in Korea) |\n| Study design               | Case Report |\n| Total study population     | 2 |\n| PCD population             | 1 |\n| Non-PCD/control population | 1 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article presents two distinct case reports. Case 1 is a female patient with Primary Ciliary Dyskinesia (PCD). Individual clinical phenotypes (chronic sinusitis, otitis media, bronchiectasis, neonatal respiratory distress), demographic data (age, sex), and diagnostic findings (nNO level, CT results) are explicitly attributed to this specific patient. This meets the criteria for A1: explicitly extractable patient-level clinical data where identity, phenotype, and diagnosis are linked. |\n| Main limitation               | Genetic testing results are not reported for the PCD patient; diagnosis relies on nNO and clinical history. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Case 1, Case 2 headings |\n| Age                 | Yes          | Individual | 2                                       | Abstract, Case 1, Case 2 |\n| Sex                 | Yes          | Individual | 2                                       | Abstract, Case 1, Case 2 |\n| Birth history       | Partial      | Individual | 1                                       | Case 1 (neonatal respiratory failure mentioned) |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Case 1, Case 2 narratives |\n| Neonatal history    | Partial      | Individual | 1                                       | Case 1 |\n| Situs abnormalities | No           | Not reported | 0                                     | Not mentioned |\n| nNO                 | Yes          | Individual | 1                                       | Case 1 |\n| TEM                 | No           | Not reported | 0                                     | Not mentioned |\n| HSVM                | No           | Not reported | 0                                     | Not mentioned |\n| IF                  | No           | Not reported | 0                                     | Not mentioned |\n| Genetic variants    | No           | Not reported | 0                                     | Not mentioned |\n| Final diagnosis     | Yes          | Individual | 2                                       | Case 1, Case 2 |\n| Symptom onset       | Yes          | Individual | 2                                       | Case 1, Case 2 |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 2.\n2. Number of individually identifiable patients: 2.\n3. Number of patients with individual clinical phenotype information: 2.\n4. Number of patients with individual diagnostic information: 2 (Case 1 has nNO/CT; Case 2 has CT/Culture).\n5. Number of patients with both individual clinical and diagnostic information: 2.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 1 (Case 1, PCD patient).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| PCD Diagnosis | \"The first case involves a 39‐year‐old female with bronchiectasis due to primary ciliary dyskinesia.\" | Abstract | Confirms one patient has PCD. |\n| Clinical Phenotype (Sinusitis/Otitis) | \"Her medical history included chronic sinusitis, otitis media with complications of a perforated eardrum and partial hearing loss...\" | Case 1 | Links upper airway/ear symptoms to the PCD patient. |\n| Neonatal History | \"She lacked official birth records but recalled being told she experienced respiratory failure at birth... requiring neonatal care.\" | Case 1 | Provides neonatal respiratory distress info for the PCD patient. |\n| Diagnostic Test (nNO) | \"Due to her medical history and symptoms, nasal nitric oxide (nNO) was indicated, and the result was 67 nL/min, supporting primary ciliary dyskinesia as the cause of her bronchiectasis.\" | Case 1 | Links low nNO to the specific PCD patient. |\n| Bronchiectasis Severity | \"Baseline chest computed tomography (CT) scan revealed cylindrical bronchiectasis in the middle lobe, lingula, and left lower lobe... FACED score of 1 and a bronchiectasis severity index (BSI) of 4.\" | Case 1 | Individual radiological and severity data for PCD patient. |\n| Blood Tests | Table 1 lists WBC, NEU, LYM, etc., for Case 1 and Case 2 separately. | Table 1 | Individual laboratory data available. |\n\n### Section 6. Supplementary materials\n\n- Whether supplementary materials are mentioned: No explicit mention of separate supplementary files containing additional patient data. Figures are referenced in the main text.\n- Whether their actual contents are included in the Markdown: Images are referenced but not included in the markdown text provided.\n- Whether additional patient-level information may be available: Unlikely, as it is a short case report.\n- Whether the current classification may need revision after supplementary material review: No.\n\n### Section 7. Final recommendation\n\nPriority 1: Suitable for detailed patient-level clinical data extraction.\n\nReason: The article provides clear, individualized clinical histories, demographics, and diagnostic test results (specifically nNO) for a patient diagnosed with Primary Ciliary Dyskinesia. The linkage between the patient's identity (Case 1) and their specific clinical features (sinusitis, otitis, neonatal distress, bronchiectasis) and diagnostic confirmation (nNO) is explicit and reliable.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Necrotizing pneumonia‐a rare but complex complication in bronchiectasis patients",
+    "doi": "10.1002/rcr2.70080",
+    "pmid": "39629255",
+    "publication_year": 2024,
+    "country": null,
+    "study_design": "Case Report",
+    "study_population": {
+      "total_population": 2,
+      "pcd_population": 1,
+      "non_pcd_population": 1,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Explicitly extractable patient-level clinical data for a PCD patient (Case 1) including demographics, detailed clinical phenotype (sinusitis, otitis, neonatal history), and diagnostic confirmation via nNO.",
+      "main_limitation": "No genetic data or TEM/HSVM results reported for the PCD patient.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 1
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "situs_abnormalities": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": null,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Case 1 describes chronic sinusitis, otitis media, and daily productive cough prior to the acute necrotizing pneumonia episode. nNO was performed to determine etiology of existing bronchiectasis.",
+      "limitations": "Exact age of symptom onset for some features (like sinusitis) is not specified, only that they were part of medical history."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "PCD Patient Identification",
+        "original_text": "The first case involves a 39‐year‐old female with bronchiectasis due to primary ciliary dyskinesia.",
+        "section_or_table": "Abstract",
+        "interpretation": "Identifies Case 1 as a PCD patient."
+      },
+      {
+        "judgment": "Clinical Phenotype Linkage",
+        "original_text": "Her medical history included chronic sinusitis, otitis media with complications of a perforated eardrum and partial hearing loss, and bronchiectasis diagnosed at age 17...",
+        "section_or_table": "Case 1",
+        "interpretation": "Links specific upper airway and ear manifestations to the PCD patient."
+      },
+      {
+        "judgment": "Diagnostic Test Linkage",
+        "original_text": "...nasal nitric oxide (nNO) was indicated, and the result was 67 nL/min, supporting primary ciliary dyskinesia as the cause of her bronchiectasis.",
+        "section_or_table": "Case 1",
+        "interpretation": "Links the nNO result directly to the PCD patient's diagnosis."
+      },
+      {
+        "judgment": "Neonatal History",
+        "original_text": "She lacked official birth records but recalled being told she experienced respiratory failure at birth, nearly resulting in cardiac arrest and requiring neonatal care.",
+        "section_or_table": "Case 1",
+        "interpretation": "Provides neonatal respiratory distress data for the PCD patient."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "Contains high-quality, linked patient-level data for a PCD case, including demographics, comprehensive clinical history, and confirmatory diagnostic test (nNO)."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "39629255",
+    "model": "qwen3.8-flash",
+    "content_sha256": "3388d0cf3e6117ca2b9bcc68ff34f83b9be7be49c3751e7402ef3cefc8212c6f",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:07.236489+00:00"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Mislocalization of DNAH5 and DNAH9 in Respiratory Cells from Patients with Primary Ciliary Dyskinesia |\n| PMID                       | 15750039 |\n| DOI                        | Not reported |\n| Publication year           | 2005 (Inferred from reference dates, but not explicitly stated in header; typically cited as 2005) |\n| Country                    | Germany / Switzerland / USA (Multi-center) |\n| Study design               | Observational study / Case series with diagnostic validation |\n| Total study population     | ~48 individuals (based on Table 1 rows: 25 PCD patients listed individually + 15 controls mentioned in text/Table 1 footnotes + others implied by 'large cohort' description but only specific IDs shown) |\n| PCD population             | 25 patients explicitly identified in Table 1 |\n| Non-PCD/control population | 15 individuals (2 CF, 3 recurrent infections, 10 healthy volunteers) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1                    |\n| Classification confidence     | High                  |\n| Manual review required        | No                    |\n| Main classification rationale | The article provides a detailed table (Table 1) listing individual patient identifiers (e.g., F373II3, UNC7), their clinical status (including situs inversus), ciliary beat frequency/pattern, EM findings, mutational status, and immunofluorescence results. This allows for the extraction of linked patient-level data including demographics (origin/sex inferred from context or names where applicable, though sex is not explicitly columned, some are brothers/sisters), phenotypes, diagnostics, and genetics. |\n| Main limitation               | Sex is not explicitly listed as a column in Table 1, though it can be inferred for some patients (e.g., F373-II3 and II4 are brothers). Detailed respiratory symptom history (cough, otitis) is summarized generally rather than per-patient in the table. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 25                                      | Table 1           |\n| Age                 | No           | Not reported | 0                                       | Not present       |\n| Sex                 | Partial      | Mixed      | ~2 (inferred from 'brothers')           | Text/Figures      |\n| Birth history       | No           | Not reported | 0                                       | Not present       |\n| Clinical phenotypes | Partial      | Individual | 25 (Situs Inversus, Sperm status)       | Table 1           |\n| Neonatal history    | No           | Not reported | 0                                       | Not present       |\n| Situs abnormalities | Yes          | Individual | 10                                      | Table 1 ('SI')    |\n| nNO                 | No           | Not reported | 0                                       | Not present       |\n| TEM                 | Yes          | Individual | 16                                      | Table 1 ('EM ODA Defect') |\n| HSVM                | Yes          | Individual | 23                                      | Table 1 ('Cilia Beat Frequency') |\n| IF                  | Yes          | Individual | 25                                      | Table 1 ('Immunofluorescence Staining') |\n| Genetic variants    | Yes          | Individual | 5                                       | Table 1 ('Mutational Status') |\n| Final diagnosis     | Yes          | Individual | 25                                      | Table 1 ('Clinical Status') |\n| Symptom onset       | No           | Not reported | 0                                       | Not present       |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 25 PCD patients explicitly listed in Table 1.\n2. Number of individually identifiable patients: 25.\n3. Number of patients with individual clinical phenotype information: 25 (Clinical Status column includes PCD diagnosis, SI, sperm issues).\n4. Number of patients with individual diagnostic information: 25 (HSVM, IF, and/or EM data provided for each row).\n5. Number of patients with both individual clinical and diagnostic information: 25.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: Low. While diagnosis and situs inversus are known, detailed respiratory symptoms (cough, infections) are not recorded per patient in the table, limiting utility for *screening* datasets which require symptom profiles. However, for *diagnostic* datasets, these are high quality.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"F373II3\", \"UNC7\", etc. | Table 1 | Unique identifiers assigned to each patient row. |\n| Clinical Phenotype | \"PCD, SI, azoospermia\" | Table 1 | Specific clinical features attributed to patient F373II4. |\n| Diagnostic Linkage | \"DNAH5 homozygous 5563insA\" linked to \"F373II3\" | Table 1 | Genetic variant is directly linked to the patient identifier. |\n| Functional Data | \"Immotile\" linked to \"F373II3\" | Table 1 | Ciliary beat pattern is linked to the patient. |\n| Cohort Description | \"All of the 16 patients with PCD previously diagnosed by electron microscopy... showed complete or distal absence of DNAH5 staining\" | Results | Confirms that the table represents a subset of a larger blinded investigation, but the table itself contains the extractable data. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (\"see the online supplement for supplementary video\").\n- **Content Included:** No (Videos are not included in the markdown text).\n- **Potential Additional Data:** Videos might show ciliary motion patterns more clearly, but the static data in Table 1 is sufficient for structured extraction. No additional tabular data is indicated.\n- **Revision Needed:** No, the main text and Table 1 provide sufficient patient-level data for classification A1.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides a comprehensive table linking unique patient identifiers to multiple diagnostic modalities (Genetics, EM, HSVM, IF) and key clinical features (Situs Inversus, Sperm motility). Although detailed respiratory symptom histories are missing, the diagnostic and genetic linkage is robust and explicit.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Mislocalization of DNAH5 and DNAH9 in Respiratory Cells from Patients with Primary Ciliary Dyskinesia",
+    "doi": null,
+    "pmid": "15750039",
+    "publication_year": null,
+    "country": "Germany/Switzerland/USA",
+    "study_design": "Observational study / Case series",
+    "study_population": {
+      "total_population": 40,
+      "pcd_population": 25,
+      "non_pcd_population": 15,
+      "control_population": 15
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Table 1 provides explicit patient-level data linking unique identifiers to clinical status, diagnostic test results (EM, HSVM, IF), and genetic mutations. Individual patients are distinguishable and their data is internally consistent within the table.",
+      "main_limitation": "Detailed respiratory symptom history (e.g., cough frequency, infection count) is not available at the individual patient level, only general 'PCD' status and situs inversus. Sex is not explicitly listed for all patients.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 25,
+      "patients_with_individual_phenotypes": 25,
+      "patients_with_individual_diagnostic_data": 25,
+      "patients_with_linked_clinical_and_diagnostic_data": 25,
+      "patients_with_pre_diagnostic_information": 0
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": 25
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 25
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 10
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 16
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 23
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 25
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 25
+      },
+      "temporal_information": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": false,
+      "evidence": "The table lists 'Clinical Status' as 'PCD', implying post-diagnosis or confirmed diagnosis. No age of onset or symptom duration is recorded per patient.",
+      "limitations": "Cannot reconstruct natural history or screening criteria application."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification and linkage",
+        "original_text": "TABLE 1. CLINICAL, FUNCTIONAL, ULTRASTRUCTURAL, IMMUNOFLUORESCENCE, AND MUTATIONAL DATA OF PATIENTS WITH PCD AND CONTROL INDIVIDUALS ... Identity: F373II3 ... Clinical Status: PCD, immotile sperm, oligozoospermia ... Mutational Status: DNAH5 homozygous 5563insA",
+        "section_or_table": "Table 1",
+        "interpretation": "Explicit mapping of unique ID to clinical, genetic, and diagnostic data."
+      },
+      {
+        "judgment": "Situs Inversus data",
+        "original_text": "Identity: F373II4 ... Clinical Status: PCD, SI, azoospermia",
+        "section_or_table": "Table 1",
+        "interpretation": "Situs inversus is recorded as an individual patient attribute."
+      },
+      {
+        "judgment": "Diagnostic testing",
+        "original_text": "Identity: UNC7 ... Cilia Beat Frequency and Pattern: < 1 Hz, limited range, uncoordinated ... EM ODA Defect: Yes",
+        "section_or_table": "Table 1",
+        "interpretation": "Functional and ultrastructural diagnostic results are linked to specific patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality patient-level data with clear linkage between identifiers, genetics, and diagnostic tests suitable for building a PCD diagnostic dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "15750039",
+    "model": "qwen3.8-flash",
+    "content_sha256": "b8d1bd241bf4c76e720bacf98e6ecde0c902fbafff0417f10c6a11f1787d05de",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:51:49.032530+00:00"
+  }
+}

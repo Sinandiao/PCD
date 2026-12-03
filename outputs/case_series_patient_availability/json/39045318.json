@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Novel pathogenic variants of DNAH5 associated with clinical and genetic spectra of primary ciliary dyskinesia in an Arab population |\n| PMID                       | 39045318 |\n| DOI                        | 10.3389/fgene.2024.1396797 |\n| Publication year           | 2024 |\n| Country                    | Kuwait |\n| Study design               | Case series / Genetic study (subset of a cohort) |\n| Total study population     | 105 PCD individuals (cohort); 5 PCD individuals detailed in this report |\n| PCD population             | 5 |\n| Non-PCD/control population | Not explicitly numbered, but healthy controls mentioned for IF/TEM |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed individual case descriptions for 5 specific patients (KU-2.II.1, KU-5.IV.1, KU-5.IV.3, KU-9.II.1, KU-9.II.2). It links specific clinical phenotypes (symptoms, radiology, spirometry), diagnostic results (TEM, IF), and genetic variants to these identified individuals. |\n| Main limitation               | Some clinical details (e.g., exact age at symptom onset vs diagnosis distinction) are narrative rather than tabular; nNO values are not reported individually. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 5                                       | Results section, Table 4 |\n| Age                 | Partial      | Individual | 5 (Age at diagnosis or current age)     | Results section |\n| Sex                 | Yes          | Individual | 5                                       | Results section |\n| Birth history       | Partial      | Individual | 5 (Neonatal distress mentioned generally)| Summary section |\n| Clinical phenotypes | Yes          | Individual | 5                                       | Results section |\n| Neonatal history    | Yes          | Individual | 5                                       | Summary section |\n| Situs abnormalities | Yes          | Individual | 5                                       | Results section |\n| nNO                 | No           | Not reported | 0                                     | Not found in text |\n| TEM                 | Yes          | Individual | 5                                       | Methods/Results |\n| HSVM                | No           | Not reported | 0                                     | Not found in text |\n| IF                  | Yes          | Individual | 5                                       | Methods/Results |\n| Genetic variants    | Yes          | Individual | 5                                       | Table 4, Figures |\n| Final diagnosis     | Yes          | Individual | 5                                       | Results section |\n| Symptom onset       | Partial      | Individual | 5 (General 'neonatal' or 'infancy')     | Results/Summary |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 5 (detailed cases from a cohort of 105).\n2. **Number of individually identifiable patients:** 5.\n3. **Number of patients with individual clinical phenotype information:** 5.\n4. **Number of patients with individual diagnostic information:** 5 (Genetic, TEM, IF).\n5. **Number of patients with both individual clinical and diagnostic information:** 5.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 5.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient ID & Phenotype | \"The KU-2 family had one affected male child KU-2.II.1 who met the inclusion criteria for PCD symptoms with situs solitus...\" | Results: Clinical and genetic findings for the KU-2.II.1 patient | Identifies patient KU-2.II.1 as male with situs solitus. |\n| Radiology Linkage | \"Selected axial sections of the computed tomography (CT) chest study for this patient... show subsegmental right lower lobe collapse in addition to the left lower lobe collapse\" | Results: Clinical and genetic findings for the KU-2.II.1 patient | Links CT findings specifically to KU-2.II.1. |\n| Genetics Linkage | \"The first heterozygous variant was a heterozygous non-sense mutation NM_001369.2(DNAH5):c.5503C>T... inherited in the compound heterozygous fashion.\" | Results: Exome data reveals novel deleterious heterozygous variant of DNAH5 in family KU-2 | Links specific DNAH5 variants to KU-2.II.1. |\n| Multiple Patients | \"The KU-5 family was a multiplex family with two affected females, KU-5.IV.1 and KU-5.IV.3, both of whom presented with the following symptoms: chronic productive cough, recurrent pneumonias... with situs inverses totalis\" | Results: Clinical and genetic findings in the two PCD siblings of family KU-5 | Identifies two distinct patients with shared phenotype and laterality. |\n| Specific Radiology | \"In addition, KU-5.IV.1 had mild diffuse bronchiectatic changes that were visible in the medial aspects of both lower zones...\" | Results: Clinical and genetic findings in the two PCD siblings of family KU-5 | Distinguishes radiological finding for KU-5.IV.1 specifically. |\n| Late Diagnosis | \"The confirmed diagnoses of PCD were made through genetic and ciliary functional analyses of the two affected siblings KU-9.II.1 and KU-9.II.2 at the ages of 32 and 27 years, respectively.\" | Results: Clinical and genetic findings in the two PCD siblings of family KU-9 | Provides age at diagnosis for KU-9.II.1 and KU-9.II.2. |\n| Functional Tests | \"IF and TEM analyses were performed in this study on the nasal biopsies derived from five PCD individuals...\" | Results: Detection of ultrastructural defects... | Confirms TEM and IF data exists for all 5 patients. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Figure S1, S2 referenced in text regarding allelic discrimination).\n- **Content included in Markdown:** No (Only references to them are present).\n- **Potential additional patient data:** Likely contains raw chromatograms or allele frequency plots, but unlikely to contain new clinical phenotypes not described in the main text.\n- **Requires further review:** No, the main text is sufficient for A1 classification.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article clearly distinguishes 5 individual patients, providing their sex, age (at diagnosis/current), specific clinical symptoms (cough, otitis, etc.), laterality status, radiological findings, and specific genetic variants. This allows for the construction of high-quality patient-level records.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Novel pathogenic variants of DNAH5 associated with clinical and genetic spectra of primary ciliary dyskinesia in an Arab population",
+    "doi": "10.3389/fgene.2024.1396797",
+    "pmid": "39045318",
+    "publication_year": 2024,
+    "country": "Kuwait",
+    "study_design": "Case series / Genetic study",
+    "study_population": {
+      "total_population": 105,
+      "pcd_population": 5,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Individual patients are explicitly identified (e.g., KU-2.II.1, KU-5.IV.1) and linked to specific clinical phenotypes, diagnostic results (TEM, IF), and genetic variants.",
+      "main_limitation": "nNO and HSVM data are not reported. Exact dates of symptom onset are narrative rather than structured.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 5,
+      "patients_with_individual_phenotypes": 5,
+      "patients_with_individual_diagnostic_data": 5,
+      "patients_with_linked_clinical_and_diagnostic_data": 5,
+      "patients_with_pre_diagnostic_information": 5
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 5
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Patients presented with neonatal respiratory distress, chronic wet cough, rhinosinusitis, and otitis media prior to genetic confirmation.",
+      "limitations": "Exact age at first symptom is often described as 'neonatal' or 'infancy' without precise month/year markers for all patients."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "The KU-2 family had one affected male child KU-2.II.1...",
+        "section_or_table": "Results: Clinical and genetic findings for the KU-2.II.1 patient",
+        "interpretation": "Explicit identifier used for patient."
+      },
+      {
+        "judgment": "Clinical Phenotype Linkage",
+        "original_text": "The KU-5 family was a multiplex family with two affected females, KU-5.IV.1 and KU-5.IV.3, both of whom presented with the following symptoms: chronic productive cough, recurrent pneumonias, wheezing dyspnea, and constant nasal mucopurulent secretions with situs inverses totalis",
+        "section_or_table": "Results: Clinical and genetic findings in the two PCD siblings of family KU-5",
+        "interpretation": "Symptoms and laterality linked to specific patient IDs."
+      },
+      {
+        "judgment": "Genetic Variant Linkage",
+        "original_text": "Table 4 Summary of the DNAH5 variants reported in this study in the three Arabic families in Kuwait. | Family | Patient | Gene variant ... | KU-2 | KU-2.II.1 | c.5503C>T ...",
+        "section_or_table": "Table 4",
+        "interpretation": "Variants mapped directly to patient identifiers."
+      },
+      {
+        "judgment": "Diagnostic Test Linkage",
+        "original_text": "IF and TEM analyses were performed in this study on the nasal biopsies derived from five PCD individuals...",
+        "section_or_table": "Results: Detection of ultrastructural defects...",
+        "interpretation": "Confirms diagnostic tests were done on the specific 5 patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High quality patient-level data with clear linkage between clinical presentation, imaging, genetics, and functional diagnostics for 5 individuals."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "39045318",
+    "model": "qwen3.8-flash",
+    "content_sha256": "031ff94f767cd3599ef4f2432adbf7d598a12061bb8cd733792f532291186e3c",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:54:52.738626+00:00"
+  }
+}

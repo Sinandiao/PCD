@@ -1,0 +1,134 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Whole-Exome Capture and Sequencing Identifies HEATR2 Mutation as a Cause of Primary Ciliary Dyskinesia |\n| PMID                       | 23040496 |\n| DOI                        | Not reported in Markdown |\n| Publication year           | 2012 (Received June 30, 2012; Published online October 4, 2012) |\n| Country                    | USA (Washington University in St. Louis, Amish communities in midwestern US) |\n| Study design               | Genetic study / Case series with functional validation |\n| Total study population     | 33 individuals genotyped (9 affected, 13 unaffected family members mentioned for SNP array, plus others in segregation analysis) |\n| PCD population             | 9 related subjects |\n| Non-PCD/control population | Unaffected parents and other family members (exact number not fully specified in text summary, but 13 unaffected used for SNP array) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides Table 1 which lists individual patient identifiers (e.g., VII-12, VIII-5), age, gender, specific clinical manifestations (NRD, RS, CB, IN, OM, CHD), laterality status, ultrastructural defects, and nasal NO values for each of the 9 PCD patients. This allows direct extraction of linked patient-level data. |\n| Main limitation               | Detailed temporal history (age at onset vs diagnosis) is limited to current age or neonatal status. Some diagnostic details (like HSVM results) are described generally for the cohort rather than per-patient in the table, though TEM/nNO are per-patient. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 9                                       | Table 1, Figure 1A |\n| Age                 | Yes          | Individual | 9                                       | Table 1 |\n| Sex                 | Yes          | Individual | 9                                       | Table 1 |\n| Birth history       | Partial      | Individual | 9 (Neonatal Respiratory Distress noted) | Table 1 (NRD abbreviation) |\n| Clinical phenotypes | Yes          | Individual | 9                                       | Table 1 |\n| Neonatal history    | Yes          | Individual | 9 (NRD status)                          | Table 1 |\n| Situs abnormalities | Yes          | Individual | 9                                       | Table 1 (Laterality column) |\n| nNO                 | Yes          | Individual | 9                                       | Table 1 |\n| TEM                 | Yes          | Individual | 9                                       | Table 1 (Ultrastructural Defect) |\n| HSVM                | Unclear      | Group-level| 0 (General statement for cohort)        | Text: \"most outer doublets lacked inner dynein arms...\" |\n| IF                  | Partial      | Individual | 1 (VIII-5 specifically analyzed)        | Text/Figure 3 |\n| Genetic variants    | Yes          | Individual | 9                                       | Text/Table S1 reference |\n| Final diagnosis     | Yes          | Individual | 9                                       | Text/Abstract |\n| Symptom onset       | Partial      | Individual | 9 (NRD implies birth/neonatal onset)    | Table 1 |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 9 PCD subjects.\n2. Number of individually identifiable patients: 9.\n3. Number of patients with individual clinical phenotype information: 9.\n4. Number of patients with individual diagnostic information: 9 (TEM and nNO provided per patient).\n5. Number of patients with both individual clinical and diagnostic information: 9.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 9 (Clinical features like NRD, RS, etc., are listed alongside diagnostic confirmation).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Subject ... VII-12 ... VII-13 ... VIII-5\" | Table 1 | Explicit unique identifiers for each patient are provided. |\n| Clinical Phenotype Linkage | \"VII-12 ... NRD, RS, CB, IN ... SS ... ODA-IDA ... 1.2\" | Table 1 | Clinical symptoms (Neonatal Respiratory Distress, Rhinosinusitis, Chronic Bronchitis, Infertility), Laterality (Situs Solitus), Ultrastructure (ODA-IDA defect), and nNO are linked to specific subject IDs. |\n| Genetic Linkage | \"The HEATR2 variant allele ... was homozygous mutant in all nine affected individuals.\" | Text | Confirms that the genetic finding applies to the 9 patients identified in Table 1. |\n| Diagnostic Specificity | \"Each subject had reduced nasal nitric oxide measurements and electron microscopy... showed absent outer dynein arms.\" | Text | Confirms diagnostic tests were performed on the specific subjects listed. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Table S1, Figures S1-S6, Movies S1-S6).\n- **Content included in Markdown:** No, only references to them are present.\n- **Potential additional patient data:** Table S1 likely contains detailed genotype confirmation for the 27 related individuals, including the 7 additional PCD cases not in Table 1? Wait, text says \"nine related subjects... Exome sequencing... confirmed in... group of 27 related individuals that included seven additional PCD cases\". Actually, the text says \"identified nine related subjects... Exome sequencing... confirmed in... group of 27 related individuals that included seven additional PCD cases\". This phrasing is slightly ambiguous. It likely means the initial 9 were sequenced/confirmed, and there were more in the extended pedigree. However, Table 1 explicitly lists 9 subjects. If there are 7 *additional* PCD cases, they might be in Table S1. But based strictly on the provided Markdown, we have clear data for 9. The text says \"identified nine related subjects... Exome sequencing... confirmed in... group of 27 related individuals that included seven additional PCD cases\". This suggests the total PCD cohort might be larger (9 + 7 = 16?), but Table 1 only lists 9. Given the instruction to use *only* provided Markdown, we stick to the 9 clearly tabulated. The mention of \"seven additional PCD cases\" implies they exist but their data is not in the main tables provided here. Thus, supplementary review is recommended to capture those extra patients if possible.\n- **Requires further review:** Yes, to check Table S1 for the \"seven additional PCD cases\" mentioned in the text.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides a high-quality table linking individual patient IDs to demographics, specific clinical phenotypes, laterality, and key diagnostic test results (nNO, TEM). This is ideal for constructing a patient-level dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Whole-Exome Capture and Sequencing Identifies HEATR2 Mutation as a Cause of Primary Ciliary Dyskinesia",
+    "doi": null,
+    "pmid": "23040496",
+    "publication_year": 2012,
+    "country": "USA",
+    "study_design": "Genetic study / Case series",
+    "study_population": {
+      "total_population": 33,
+      "pcd_population": 9,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Table 1 provides explicit patient-level data for 9 subjects, including ID, age, sex, clinical manifestations, laterality, ultrastructural defects, and nNO values. These can be reliably linked to the genetic findings described in the text.",
+      "main_limitation": "Supplementary materials containing data for potentially 7 additional PCD cases are not included in the markdown. Temporal data (age at onset) is inferred from 'NRD' rather than explicit dates.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 9,
+      "patients_with_individual_phenotypes": 9,
+      "patients_with_individual_diagnostic_data": 9,
+      "patients_with_linked_clinical_and_diagnostic_data": 9,
+      "patients_with_pre_diagnostic_information": 9
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "HSVM": {
+        "availability": "Unclear",
+        "data_level": "Group-level",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 9
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 lists clinical manifestations such as NRD (Neonatal Respiratory Distress), RS (Rhinosinusitis), and CB (Chronic Bronchitis) for each subject prior to or leading up to the diagnostic workup implied by the study context.",
+      "limitations": "Exact age at symptom onset is not provided, only current age and presence of neonatal distress."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": true
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification and clinical/diagnostic linkage",
+        "original_text": "Table 1. Clinical Characteristics of Amish PCD-Affected Subjects with HEATR2 Mutant Alleles ... Subject VII-12 ... Age 36 ... Gender M ... Clinical Manifestations NRD, RS, CB, IN ... Laterality SS ... Ultrastructural Defect ODA-IDA ... Nasal NO (nl/min) 1.2",
+        "section_or_table": "Table 1",
+        "interpretation": "Explicit row-by-row data for individual patients links demographics, symptoms, and diagnostic test results."
+      },
+      {
+        "judgment": "Genetic confirmation for the cohort",
+        "original_text": "The HEATR2 variant allele ... was homozygous mutant in all nine affected individuals.",
+        "section_or_table": "Text",
+        "interpretation": "Confirms that the genetic finding applies to the 9 patients listed in Table 1."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains a structured table with individual patient identifiers, demographic data, specific clinical phenotypes, and quantitative diagnostic results (nNO, TEM findings) that can be directly extracted into a patient-level dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "23040496",
+    "model": "qwen3.8-flash",
+    "content_sha256": "834620000061c8bdbdb2ca0a63f8d8411d10ecff30f08676e5f749e83442e8b0",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:51:46.831769+00:00"
+  }
+}

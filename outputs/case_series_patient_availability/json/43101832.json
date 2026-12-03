@@ -1,0 +1,164 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Two Cases of Azoospermia Owing to Primary Ciliary Dyskinesia: Importance of the Electron Microscopy Examination of Sperm Tails |\n| PMID                       | 43101832 |\n| DOI                        | 10.1002/iju5.70321 |\n| Publication year           | 2026 |\n| Country                    | Japan (inferred from Japanese Ministry of Health criteria and author affiliations) |\n| Study design               | Case Report / Case Series |\n| Total study population     | 2 |\n| PCD population             | 2 |\n| Non-PCD/control population | 0 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article presents two distinct case reports (Case 1 and Case 2). Individual patient demographics, clinical history (sinusitis, pneumonia), and specific diagnostic findings (TEM of sperm tails showing dynein arm defects) are explicitly linked to each patient via text and Table 1. This allows for reliable extraction of patient-level data. |\n| Main limitation               | Genetic testing was not performed; diagnosis is based on TEM and clinical history only. Respiratory phenotypes are described generally (history of sinusitis/pneumonia) without detailed severity scores or nNO values. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Case 1, Case 2 headings |\n| Age                 | Yes          | Individual | 2                                       | Text in Case sections, Table 1 |\n| Sex                 | Yes          | Individual | 2                                       | Text (\"man\"), Table 1 (46,XY) |\n| Birth history       | Partial      | Individual | 2                                       | Case 2 mentions \"pneumonia as a baby\"; Case 1 does not specify neonatal history explicitly beyond general health |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Text in Case sections (sinusitis, azoospermia) |\n| Neonatal history    | Partial      | Individual | 1                                       | Case 2: \"history of pneumonia as a baby\" |\n| Situs abnormalities | Yes          | Individual | 2                                       | Discussion: \"normal visceral anatomy\" for both |\n| nNO                 | No           | Not reported | 0                                       | Not mentioned |\n| TEM                 | Yes          | Individual | 2                                       | Figure 1a/b, Text in Case sections |\n| HSVM                | No           | Not reported | 0                                       | Not mentioned |\n| IF                  | No           | Not reported | 0                                       | Not mentioned |\n| Genetic variants    | No           | Not reported | 0                                       | Discussion: \"Genetic testing was not performed\" |\n| Final diagnosis     | Yes          | Individual | 2                                       | Text: \"diagnosis of PCD was confirmed... probable PCD\" |\n| Symptom onset       | Partial      | Individual | 2                                       | Case 1: chronic sinusitis history; Case 2: sinusitis during adolescence |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 2.\n2. Number of individually identifiable patients: 2.\n3. Number of patients with individual clinical phenotype information: 2.\n4. Number of patients with individual diagnostic information: 2.\n5. Number of patients with both individual clinical and diagnostic information: 2.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 2 (History of sinusitis/pneumonia and azoospermia are clear).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"A 28‐year‐old Japanese man presented at our clinic...\" | Case Presentation > Case 1 | Identifies Patient 1 with age and sex. |\n| Patient Identification | \"A 34‐year‐old Japanese man was referred to our department...\" | Case Presentation > Case 2 | Identifies Patient 2 with age and sex. |\n| Clinical Phenotype | \"He had a history of Crohn's disease and chronic sinusitis.\" | Case Presentation > Case 1 | Links chronic sinusitis to Patient 1. |\n| Clinical Phenotype | \"He had a history of pneumonia as a baby and sinusitis during adolescence.\" | Case Presentation > Case 2 | Links respiratory history to Patient 2. |\n| Diagnostic Finding | \"identified loss of outer dynein arms in the flagellae (Figure 1a).\" | Case Presentation > Case 1 | Confirms TEM finding for Patient 1. |\n| Diagnostic Finding | \"identification of loss of outer dynein arms in the flagellae of the sperm through electron microscopy (Figure 1b).\" | Case Presentation > Case 2 | Confirms TEM finding for Patient 2. |\n| Genetic Info Absence | \"Genetic testing was not performed because of laboratory limitations...\" | Discussion | Explains lack of genetic data for both patients. |\n| Situs Status | \"We have described two patients who had normal visceral anatomy...\" | Discussion | Indicates situs solitus for both patients. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes, Data Availability Statement points to Dryad Digital Repository.\n- **Content included in Markdown:** No, the actual supplementary files are not present in the provided text.\n- **Potential additional patient data:** Possibly raw EM images or additional clinical details, but unlikely to change the core classification given the explicit case descriptions.\n- **Requires further review:** No, the main text provides sufficient patient-level detail for A1 classification.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article clearly distinguishes two patients, providing their ages, sex, specific clinical histories (sinusitis, pneumonia, azoospermia), and definitive diagnostic results (TEM findings) linked directly to each case. Although genetic data is missing, the clinical and diagnostic linkage is strong.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Two Cases of Azoospermia Owing to Primary Ciliary Dyskinesia: Importance of the Electron Microscopy Examination of Sperm Tails",
+    "doi": "10.1002/iju5.70321",
+    "pmid": "43101832",
+    "publication_year": 2026,
+    "country": "Japan",
+    "study_design": "Case Report",
+    "study_population": {
+      "total_population": 2,
+      "pcd_population": 2,
+      "non_pcd_population": 0,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article contains two distinct case reports where individual patient demographics, clinical phenotypes (sinusitis, pneumonia, azoospermia), and diagnostic findings (TEM of sperm tails) are explicitly linked to specific patients.",
+      "main_limitation": "No genetic testing was performed; respiratory diagnostics like nNO or HSVM were not reported.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": false,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Case 1: History of chronic sinusitis. Case 2: History of pneumonia as a baby and sinusitis during adolescence.",
+      "limitations": "Detailed symptom frequency or severity prior to diagnosis is not quantified."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient 1 Identification",
+        "original_text": "A 28‐year‐old Japanese man presented at our clinic for further assessment and treatment for azoospermia.",
+        "section_or_table": "Case Presentation > Case 1",
+        "interpretation": "Explicitly identifies the first patient with age and sex."
+      },
+      {
+        "judgment": "Patient 1 Clinical Phenotype",
+        "original_text": "He had a history of Crohn's disease and chronic sinusitis.",
+        "section_or_table": "Case Presentation > Case 1",
+        "interpretation": "Links chronic sinusitis specifically to Patient 1."
+      },
+      {
+        "judgment": "Patient 1 Diagnostic Finding",
+        "original_text": "we examined the sperm tails using electron microscopy and identified loss of outer dynein arms in the flagellae (Figure 1a).",
+        "section_or_table": "Case Presentation > Case 1",
+        "interpretation": "Confirms TEM diagnosis for Patient 1."
+      },
+      {
+        "judgment": "Patient 2 Identification",
+        "original_text": "A 34‐year‐old Japanese man was referred to our department with the diagnosis of azoospermia.",
+        "section_or_table": "Case Presentation > Case 2",
+        "interpretation": "Explicitly identifies the second patient with age and sex."
+      },
+      {
+        "judgment": "Patient 2 Clinical Phenotype",
+        "original_text": "He had a history of pneumonia as a baby and sinusitis during adolescence.",
+        "section_or_table": "Case Presentation > Case 2",
+        "interpretation": "Links respiratory history specifically to Patient 2."
+      },
+      {
+        "judgment": "Patient 2 Diagnostic Finding",
+        "original_text": "A diagnosis of PCD was confirmed by the identification of loss of outer dynein arms in the flagellae of the sperm through electron microscopy (Figure 1b).",
+        "section_or_table": "Case Presentation > Case 2",
+        "interpretation": "Confirms TEM diagnosis for Patient 2."
+      },
+      {
+        "judgment": "Absence of Genetic Data",
+        "original_text": "Genetic testing was not performed because of laboratory limitations and a lack of financial support.",
+        "section_or_table": "Discussion",
+        "interpretation": "Explains why genetic variants are not available for these patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article provides clear, individually attributable clinical and diagnostic data for two patients, making it highly suitable for constructing a patient-level PCD dataset despite the absence of genetic confirmation."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "43101832",
+    "model": "qwen3.8-flash",
+    "content_sha256": "ef01022b6cbe5bd5f75229b0960c4b981bd012280190640f3eb5a8df3138ad29",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:56:26.861734+00:00"
+  }
+}

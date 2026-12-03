@@ -1,0 +1,154 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Homozygous missense mutation L673P in adenylate kinase 7 (AK7) leads to primary male infertility and multiple morphological anomalies of the flagella but not to primary ciliary dyskinesia |\n| PMID                       | 29365104 |\n| DOI                        | 10.1093/hmg/ddy034 |\n| Publication year           | 2018 |\n| Country                    | France (Primary affiliations), USA, UK |\n| Study design               | Case report / Family study / Genetic analysis |\n| Total study population     | 5 family members (II.1, II.2, II.3, I.1, I.2) + controls |\n| PCD population             | 0 (Explicitly stated: \"not to primary ciliary dyskinesia\") |\n| Non-PCD/control population | 2 affected siblings with MMAF (Male Infertility), healthy sister, parents |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | B                     |\n| Classification confidence     | High                  |\n| Manual review required        | No                    |\n| Main classification rationale | The article reports individual patient-level genetic data (AK7 mutation) and diagnostic findings (TEM, HSVM, nNO) for two siblings. However, the core clinical phenotype is **isolated male infertility** due to Multiple Morphological Abnormalities of the Sperm Flagella (MMAF). The authors explicitly state that these patients do **not** have Primary Ciliary Dyskinesia (PCD) respiratory features. Therefore, while it contains valuable differential diagnosis data and genetic evidence for a cilia-related gene, it does not provide patient-level data for a *PCD* clinical screening dataset (which requires PCD diagnoses/phenotypes). It fits Category B: Individual diagnostic/genetic data without sufficient individual *PCD* clinical phenotypes. |\n| Main limitation               | Patients are diagnosed with MMAF/Male Infertility, not PCD. Respiratory PCD symptoms are absent. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Table 1, Fig 1, Text |\n| Age                 | Yes          | Individual | 2                                       | Table 1 |\n| Sex                 | Yes          | Individual | 2                                       | Table 1, Text (siblings) |\n| Birth history       | No           | Not reported | 0                                     | - |\n| Clinical phenotypes | Partial      | Individual | 2                                       | Text (Respiratory: mild rhinosinusitis; Reproductive: MMAF) |\n| Neonatal history    | No           | Not reported | 0                                     | - |\n| Situs abnormalities | Yes          | Individual | 2                                       | Text (Normal karyotype, no situs inversus mentioned as present, implied normal by lack of PCD dx) |\n| nNO                 | Yes          | Individual | 1                                       | Text (Individual II.1: 2406 ppb) |\n| TEM                 | Yes          | Individual | 1                                       | Fig 1B, Fig 5A (Sperm and Nasal Cilia for II.1) |\n| HSVM                | Yes          | Individual | 1                                       | Fig 5B (Nasal Cilia for II.1) |\n| IF                  | Yes          | Individual | 1                                       | Fig 4C, Fig 8 (Sperm proteins for II.1) |\n| Genetic variants    | Yes          | Individual | 2                                       | Fig 2A, Text (AK7 c.2018T>G homozygous in II.1 and II.2) |\n| Final diagnosis     | Yes          | Individual | 2                                       | Text (MMAF / Male Infertility, NOT PCD) |\n| Symptom onset       | Unclear      | Mixed      | 0                                       | Text mentions childhood rhinosinusitis, adult infertility consultation |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 2 affected siblings (II.1, II.2).\n2. Number of individually identifiable patients: 2.\n3. Number of patients with individual clinical phenotype information: 2 (Reproductive phenotype detailed; Respiratory phenotype negative/mild).\n4. Number of patients with individual diagnostic information: 2 (Genetics); 1 (TEM/HSVM/nNO detailed for II.1 only).\n5. Number of patients with both individual clinical and diagnostic information: 2 (Clinical = Infertility/MMAF; Diagnostic = Genetics/Semen analysis). Note: Full PCD workup (TEM/HSVM) only for II.1.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 0 (For PCD specifically, as they are non-PCD controls/differential cases).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"we analysed two siblings, individuals II.1 and II.2\" | Results | Two distinct patients identified. |\n| Diagnosis | \"leads to primary male infertility... but not to primary ciliary dyskinesia\" | Title | Explicit exclusion of PCD diagnosis. |\n| Clinical Phenotype | \"None of the siblings reported systemic disease... did not exhibit classical PCD symptoms\" | Results | Absence of PCD respiratory symptoms. |\n| Genetic Data | \"homozygous transversion c.2018T > G (p.Leu673Pro)... carried by both affected sibling (II.1 and II.2)\" | Results/Fig 2 | Specific variant linked to specific patients. |\n| Diagnostic Tests | \"nasal nitric oxide (NO) levels of individual II.1 were normal (2406 ppb)\" | Results | Individual diagnostic result for II.1. |\n| Diagnostic Tests | \"Ultrastructure analysis of the sperm cells from individual II.1 was performed by transmission electron microscopy (TEM)\" | Results | Individual diagnostic result for II.1. |\n| Linkage | \"Table 1. Semen parameters of individuals II.1 and II.2\" | Table 1 | Individual semen analysis data linked to IDs. |\n\n### Section 6. Supplementary materials\n\n- Whether supplementary materials are mentioned: Yes.\n- Whether their actual contents are included in the Markdown: No (Only references to Tables S1-S4 and Figures S1-S8).\n- Whether additional patient-level information may be available: Possibly more WES filtering details or control data, but unlikely to change the PCD status of the main subjects.\n- Whether the current classification may need revision after supplementary material review: Unlikely to change from B, as the main text explicitly defines the cohort as non-PCD.\n\n### Section 7. Final recommendation\n\nPriority 3: Suitable only for supplementary diagnostic or genetic evidence.\n\nReason: The article provides high-quality individual-level genetic and phenotypic data for AK7 mutations causing MMAF. While AK7 is a cilia-related gene, the patients do not have PCD. This paper is crucial for understanding the genotype-phenotype boundary between PCD and isolated male infertility (differential diagnosis) but does not contribute positive cases to a PCD clinical screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Homozygous missense mutation L673P in adenylate kinase 7 (AK7) leads to primary male infertility and multiple morphological anomalies of the flagella but not to primary ciliary dyskinesia",
+    "doi": "10.1093/hmg/ddy034",
+    "pmid": "29365104",
+    "publication_year": 2018,
+    "country": "France",
+    "study_design": "Case report / Family study",
+    "study_population": {
+      "total_population": 5,
+      "pcd_population": 0,
+      "non_pcd_population": 2,
+      "control_population": 3
+    },
+    "classification": {
+      "category": "B",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article contains extractable patient-level data for two siblings with AK7 mutations. However, the patients are explicitly diagnosed with Male Infertility/MMAF and NOT Primary Ciliary Dyskinesia (PCD). They serve as differential diagnosis cases. Thus, they fit Category B (Individual diagnostic/genetic data without sufficient individual PCD clinical phenotypes).",
+      "main_limitation": "Patients do not have PCD; they have isolated male infertility.",
+      "priority": 3
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 0
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Unclear",
+        "data_level": "Mixed",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": [
+        "Full respiratory diagnostic workup (TEM, HSVM, nNO) is detailed primarily for Individual II.1, while II.2 has genetic and semen data."
+      ]
+    },
+    "pre_diagnostic_information": {
+      "available": false,
+      "evidence": "Patients presented with primary male infertility in adulthood. Mild rhinosinusitis in childhood noted but not linked to PCD diagnosis.",
+      "limitations": "No PCD diagnosis made; therefore, no PCD-specific pre-diagnostic timeline relevant for PCD screening dataset construction."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "we analysed two siblings, individuals II.1 and II.2",
+        "section_or_table": "Results",
+        "interpretation": "Two distinct patients are identified."
+      },
+      {
+        "judgment": "Diagnosis Exclusion",
+        "original_text": "but not to primary ciliary dyskinesia",
+        "section_or_table": "Title",
+        "interpretation": "Explicit statement that patients do not have PCD."
+      },
+      {
+        "judgment": "Clinical Phenotype",
+        "original_text": "did not exhibit classical PCD symptoms, which associate bronchitis, bronchiectasis and otitis media with effusion",
+        "section_or_table": "Results",
+        "interpretation": "Absence of key PCD respiratory symptoms."
+      },
+      {
+        "judgment": "Genetic Linkage",
+        "original_text": "confirmed that the homozygous transversion c.2018T > G was carried by both affected sibling (II.1 and II.2)",
+        "section_or_table": "Results",
+        "interpretation": "Specific genetic variant linked to specific patients."
+      },
+      {
+        "judgment": "Diagnostic Data",
+        "original_text": "nasal nitric oxide (NO) levels of individual II.1 were normal (2406 ppb)",
+        "section_or_table": "Results",
+        "interpretation": "Individual diagnostic test result for patient II.1."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 3",
+      "reason": "Suitable for supplementary diagnostic or genetic evidence regarding AK7 and the distinction between MMAF and PCD, but not suitable for extracting PCD patient records."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "29365104",
+    "model": "qwen3.8-flash",
+    "content_sha256": "8566854ae9b653c867d3ad03ab351a81246e2fa079aa41d4f82a2b28e1f2ee23",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:53:06.956493+00:00"
+  }
+}

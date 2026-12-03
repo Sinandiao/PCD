@@ -1,0 +1,176 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Which side are they on? Diagnosing primary ciliary dyskinesias in low- or middle-income countries: A review and case series |\n| PMID                       | 38028243 |\n| DOI                        | 10.7196/AJTCCM.2023.v29i3.425 |\n| Publication year           | 2023 |\n| Country                    | South Africa (inferred from context of 'African Journal', 'South African population', 'SA') |\n| Study design               | Case series / Review |\n| Total study population     | 4 patients (2 families) |\n| PCD population             | 4 patients |\n| Non-PCD/control population | Not reported |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article presents four distinct individual cases (Patients 1-4) with detailed clinical histories, demographic data, radiological findings, and confirmed genetic diagnoses. Individual patient identifiers are used consistently, allowing for reliable linkage of phenotype to genotype and diagnosis. |\n| Main limitation               | Limited sample size (n=4). Some diagnostic modalities (TEM, HSVM, nNO) were not performed or reported for these specific patients due to resource constraints, relying primarily on NGS and clinical/radiological features. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 4                                       | Case vignettes section |\n| Age                 | Yes          | Individual | 4                                       | Case vignettes section |\n| Sex                 | Yes          | Individual | 4                                       | Case vignettes section |\n| Birth history       | Partial      | Individual | 2 (Patients 3 & 4)                      | Family B section |\n| Clinical phenotypes | Yes          | Individual | 4                                       | Case vignettes section |\n| Neonatal history    | Partial      | Individual | 2 (Patients 3 & 4)                      | Family B section |\n| Situs abnormalities | Yes          | Individual | 4                                       | Case vignettes & Fig 2/3 |\n| nNO                 | No           | Not reported | 0                                     | Discussion (general) |\n| TEM                 | No           | Not reported | 0                                     | Discussion (general) |\n| HSVM                | No           | Not reported | 0                                     | Discussion (general) |\n| IF                  | No           | Not reported | 0                                     | Discussion (general) |\n| Genetic variants    | Yes          | Individual | 4                                       | Table 1 |\n| Final diagnosis     | Yes          | Individual | 4                                       | Case vignettes section |\n| Symptom onset       | Yes          | Individual | 4                                       | Case vignettes section |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 4.\n2. Number of individually identifiable patients: 4.\n3. Number of patients with individual clinical phenotype information: 4.\n4. Number of patients with individual diagnostic information: 4 (Genetic confirmation + Radiological/Clinical).\n5. Number of patients with both individual clinical and diagnostic information: 4.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 4.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"We describe two unrelated sibling pairs... We present four cases of PCD from two families\" | Abstract / Background | Confirms 4 distinct individuals. |\n| Patient 1 Phenotype | \"A man in his late 20s (patient 1)... cough and respiratory problems since childhood... chronic upper respiratory tract problems... bronchiectasis... heterotaxy with left isomerism\" | Family A | Detailed clinical history and situs abnormality linked to Patient 1. |\n| Patient 1 Genetics | \"Patient 1 | DNAAF3 | c.1396del... Pathogenic | Homozygous\" | Table 1 | Specific variant linked to Patient 1. |\n| Patient 2 Phenotype | \"his 34-year-old sister (patient 2)... upper respiratory problems and a chronic productive cough... dextrocardia and SIT... bilateral bronchiectasis, and primary infertility\" | Family A | Detailed clinical history and situs abnormality linked to Patient 2. |\n| Patient 2 Genetics | \"Patient 2 | DNAAF3 | c.1396del... Pathogenic | Homozygous\" | Table 1 | Specific variant linked to Patient 2. |\n| Patient 3 Phenotype | \"A term male infant (patient 3)... birth weight of 3 060 g... Respiratory distress was noted later on day 1... tetralogy of Fallot... normal position of the heart and abdominal organs... died at 48 days of age\" | Family B | Detailed neonatal history, cardiac defect, and outcome linked to Patient 3. |\n| Patient 3 Genetics | \"Patient 3 | DNAAF1 | c.811C>T... Heterozygous; DNAAF1 | c.1018_1019delAG... Heterozygous\" | Table 1 | Compound heterozygous variants linked to Patient 3. |\n| Patient 4 Phenotype | \"A female infant (patient 4)... born at 39 weeks’ gestation... mirror-image dextrocardia and situs inversus... atrial septal defect... growing and developing well\" | Family B | Detailed neonatal history, situs abnormality, and outcome linked to Patient 4. |\n| Patient 4 Genetics | \"Patient 4 | DNAAF1 | c.811C>T... Heterozygous; DNAAF1 | c.1018_1019delAG... Heterozygous\" | Table 1 | Same compound heterozygous variants as Patient 3 (siblings), linked to Patient 4. |\n\n### Section 6. Supplementary materials\n\n- **Supplementary materials mentioned:** No explicit supplementary files are referenced in the text provided.\n- **Content included in Markdown:** The main text includes Figures 1-3 descriptions and Tables 1-2.\n- **Additional patient-level information:** Unlikely to be available beyond what is presented, as this is a short case series/review.\n- **Classification revision needed:** No.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides high-quality, linked individual patient data including demographics, detailed clinical phenotypes (respiratory, cardiac, situs), and definitive genetic diagnoses. Although advanced functional tests (TEM/HSVM/nNO) are missing, the genetic and clinical data are sufficient for constructing robust patient records for a PCD dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Which side are they on? Diagnosing primary ciliary dyskinesias in low- or middle-income countries: A review and case series",
+    "doi": "10.7196/AJTCCM.2023.v29i3.425",
+    "pmid": "38028243",
+    "publication_year": 2023,
+    "country": "South Africa",
+    "study_design": "Case series / Review",
+    "study_population": {
+      "total_population": 4,
+      "pcd_population": 4,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article presents four distinct individual cases (Patients 1-4) with detailed clinical histories, demographic data, radiological findings, and confirmed genetic diagnoses. Individual patient identifiers are used consistently, allowing for reliable linkage of phenotype to genotype and diagnosis.",
+      "main_limitation": "Limited sample size (n=4). Some diagnostic modalities (TEM, HSVM, nNO) were not performed or reported for these specific patients due to resource constraints, relying primarily on NGS and clinical/radiological features.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 4,
+      "patients_with_individual_phenotypes": 4,
+      "patients_with_individual_diagnostic_data": 4,
+      "patients_with_linked_clinical_and_diagnostic_data": 4,
+      "patients_with_pre_diagnostic_information": 4
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Detailed histories of symptom onset (childhood for adults, day 1 for infants) and progression prior to genetic confirmation are provided for all 4 patients.",
+      "limitations": "None significant for the purpose of identifying pre-diagnostic clues."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "We describe two unrelated sibling pairs with PCD... We present four cases of PCD from two families",
+        "section_or_table": "Abstract / Background",
+        "interpretation": "Confirms 4 distinct individuals."
+      },
+      {
+        "judgment": "Patient 1 Phenotype",
+        "original_text": "A man in his late 20s (patient 1)... cough and respiratory problems since childhood... chronic upper respiratory tract problems... bronchiectasis... heterotaxy with left isomerism",
+        "section_or_table": "Family A",
+        "interpretation": "Detailed clinical history and situs abnormality linked to Patient 1."
+      },
+      {
+        "judgment": "Patient 1 Genetics",
+        "original_text": "Patient 1 | DNAAF3 | c.1396del... Pathogenic | Homozygous",
+        "section_or_table": "Table 1",
+        "interpretation": "Specific variant linked to Patient 1."
+      },
+      {
+        "judgment": "Patient 2 Phenotype",
+        "original_text": "his 34-year-old sister (patient 2)... upper respiratory problems and a chronic productive cough... dextrocardia and SIT... bilateral bronchiectasis, and primary infertility",
+        "section_or_table": "Family A",
+        "interpretation": "Detailed clinical history and situs abnormality linked to Patient 2."
+      },
+      {
+        "judgment": "Patient 2 Genetics",
+        "original_text": "Patient 2 | DNAAF3 | c.1396del... Pathogenic | Homozygous",
+        "section_or_table": "Table 1",
+        "interpretation": "Specific variant linked to Patient 2."
+      },
+      {
+        "judgment": "Patient 3 Phenotype",
+        "original_text": "A term male infant (patient 3)... birth weight of 3 060 g... Respiratory distress was noted later on day 1... tetralogy of Fallot... normal position of the heart and abdominal organs... died at 48 days of age",
+        "section_or_table": "Family B",
+        "interpretation": "Detailed neonatal history, cardiac defect, and outcome linked to Patient 3."
+      },
+      {
+        "judgment": "Patient 3 Genetics",
+        "original_text": "Patient 3 | DNAAF1 | c.811C>T... Heterozygous; DNAAF1 | c.1018_1019delAG... Heterozygous",
+        "section_or_table": "Table 1",
+        "interpretation": "Compound heterozygous variants linked to Patient 3."
+      },
+      {
+        "judgment": "Patient 4 Phenotype",
+        "original_text": "A female infant (patient 4)... born at 39 weeks’ gestation... mirror-image dextrocardia and situs inversus... atrial septal defect... growing and developing well",
+        "section_or_table": "Family B",
+        "interpretation": "Detailed neonatal history, situs abnormality, and outcome linked to Patient 4."
+      },
+      {
+        "judgment": "Patient 4 Genetics",
+        "original_text": "Patient 4 | DNAAF1 | c.811C>T... Heterozygous; DNAAF1 | c.1018_1019delAG... Heterozygous",
+        "section_or_table": "Table 1",
+        "interpretation": "Same compound heterozygous variants as Patient 3 (siblings), linked to Patient 4."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article provides high-quality, linked individual patient data including demographics, detailed clinical phenotypes (respiratory, cardiac, situs), and definitive genetic diagnoses. Although advanced functional tests (TEM/HSVM/nNO) are missing, the genetic and clinical data are sufficient for constructing robust patient records for a PCD dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "38028243",
+    "model": "qwen3.8-flash",
+    "content_sha256": "832488ea4b4bef2db2982a7e240a489b7dc569f15251f9439f8c93bc6f946e48",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:54:40.489128+00:00"
+  }
+}

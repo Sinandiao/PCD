@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | CFAP300 Loss-of-Function Mutations with Primary Ciliary Dyskinesia: Evidence from Ex Vivo and ALI Cultures |\n| PMID                       | 40806783 |\n| DOI                        | 10.3390/ijms26157655 |\n| Publication year           | 2025 |\n| Country                    | Russia (Moscow) |\n| Study design               | Case series / Diagnostic study |\n| Total study population     | 6 (3 PCD patients, 3 healthy controls) |\n| PCD population             | 3 |\n| Non-PCD/control population | 3 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article explicitly identifies three individual PCD patients (PCD1, PCD2, PCD3). It provides linked patient-level data including demographics (age, sex), clinical phenotypes (bronchiectasis, situs inversus status, infertility), diagnostic results (TEM showing ODA/IDA absence, HSVM showing immotility, Genetic testing confirming CFAP300 mutation), and specific findings for each patient. The linkage between the patient identifier and their multi-modal diagnostic data is clear and explicit in the text and tables. |\n| Main limitation               | Detailed neonatal history and specific symptom onset ages are referenced via PICADAR scores but not fully itemized per patient in the main text; however, sufficient clinical phenotype data exists for screening purposes. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 3                                       | Table 1, Section 2.1, 2.2 |\n| Age                 | Yes          | Individual | 3                                       | Table 1, Section 2.1 |\n| Sex                 | Yes          | Individual | 3                                       | Table 1, Section 2.1 |\n| Birth history       | Partial      | Individual | 3                                       | Table 1 (PICADAR components) |\n| Clinical phenotypes | Yes          | Individual | 3                                       | Table 1, Section 2.1, 3 |\n| Neonatal history    | Partial      | Individual | 3                                       | Table 1 (PICADAR components) |\n| Situs abnormalities | Yes          | Individual | 3                                       | Table 1, Section 3 |\n| nNO                 | No           | Not reported | 0                                     | Not mentioned |\n| TEM                 | Yes          | Individual | 3                                       | Figure 1B, Section 2.2 |\n| HSVM                | Yes          | Individual | 3                                       | Table 2, Section 2.2 |\n| IF                  | Yes          | Individual | 3                                       | Figure 3, Section 2.3 |\n| Genetic variants    | Yes          | Individual | 3                                       | Section 2.2, Figure 1A |\n| Final diagnosis     | Yes          | Individual | 3                                       | Section 2.1, 3 |\n| Symptom onset       | Unclear      | Group-level | 0                                      | Referenced generally in Discussion |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 3 PCD patients.\n2. Number of individually identifiable patients: 3 (PCD1, PCD2, PCD3).\n3. Number of patients with individual clinical phenotype information: 3.\n4. Number of patients with individual diagnostic information: 3.\n5. Number of patients with both individual clinical and diagnostic information: 3.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 3.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"The male patient (PCD2)... the 35-year-old female patient (PCD3)...\" | Section 2.1 | Explicit identifiers PCD1, PCD2, PCD3 are used to distinguish individuals. |\n| Clinical Phenotype - Respiratory | \"All three cases exhibited severe pulmonary involvement, including progressive bronchiectasis...\" | Section 3 | Confirms chronic respiratory symptoms for all patients. |\n| Clinical Phenotype - Laterality | \"...with two fulfilling the diagnostic criteria for Kartagener syndrome.\" | Section 3 | Indicates presence of situs inversus in 2 out of 3 patients. |\n| Diagnostic - Genetics | \"...revealed the pathogenic variant c.198_200delinsCC (p.Phe67ProfsTer10) at chr11:102058886-102058888 of the CFAP300 gene in the homo/hemizygous...\" | Section 2.2 | Specific genetic variant identified for the cohort/patients. |\n| Diagnostic - TEM | \"The TEM of cilia results revealed the absence of ODA and IDA in all PCD patients (Figure 1B).\" | Section 2.2 | Ultrastructural defect confirmed for all 3 patients. |\n| Diagnostic - HSVM | \"The ex vivo video microscopy of native nasal epithelium samples from PCD1 and PCD3 revealed immotile cilia with residual CBF values of 1.25 Hz... and 0.9 Hz... respectively\" | Section 2.2 | Specific functional metrics provided for individual patients. |\n| Linkage | \"Table 1 presents the main characteristics of PCD patients...\" | Section 4.1 | Table 1 links demographics and clinical features to patient IDs. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (`https://www.mdpi.com/article/10.3390/ijms26157655/s1`).\n- **Content included in Markdown:** No.\n- **Potential additional patient data:** Likely contains full Table 1, Table 2, Table 3, and Table 4 raw data which may provide more granular PICADAR score breakdowns or detailed spirometry values.\n- **Requires further review:** No, current classification is robust based on main text evidence.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The study provides a small but highly detailed cohort of 3 patients where every major diagnostic modality (Genetics, TEM, HSVM, IF) and key clinical features (Situs, Bronchiectasis, Infertility) can be reliably attributed to specific patient identifiers (PCD1-3). This allows for the construction of complete patient records suitable for training or validating PCD screening algorithms.",
+  "assessment": {
+    "publication_id": null,
+    "title": "CFAP300 Loss-of-Function Mutations with Primary Ciliary Dyskinesia: Evidence from Ex Vivo and ALI Cultures",
+    "doi": "10.3390/ijms26157655",
+    "pmid": "40806783",
+    "publication_year": 2025,
+    "country": "Russia",
+    "study_design": "Case series",
+    "study_population": {
+      "total_population": 6,
+      "pcd_population": 3,
+      "non_pcd_population": 0,
+      "control_population": 3
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Explicitly extractable patient-level clinical data. Three individual patients (PCD1, PCD2, PCD3) are distinguished with linked demographic, clinical, genetic, and diagnostic (TEM, HSVM, IF) data.",
+      "main_limitation": "Detailed itemized neonatal history and exact age of symptom onset are summarized via PICADAR scores rather than listed as discrete variables per patient in the main text.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 3,
+      "patients_with_individual_phenotypes": 3,
+      "patients_with_individual_diagnostic_data": 3,
+      "patients_with_linked_clinical_and_diagnostic_data": 3,
+      "patients_with_pre_diagnostic_information": 3
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "temporal_information": {
+        "availability": "Unclear",
+        "data_level": "Group-level",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Section 2.1 mentions structured interviews using PICADAR tool. Section 3 notes 'chronic wet cough beginning in infancy' as part of PICADAR criteria applied to these patients. Table 1 (referenced but content inferred from text descriptions) likely holds this data.",
+      "limitations": "Specific dates of first consultation vs diagnosis are not explicitly tabulated in the provided markdown text, though implied by the retrospective nature of the case series."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "The male patient (PCD2) was diagnosed with infertility, while the 35-year-old female patient (PCD3)...",
+        "section_or_table": "Section 2.1",
+        "interpretation": "Explicit use of unique identifiers PCD2 and PCD3 allows for individual tracking."
+      },
+      {
+        "judgment": "Clinical Phenotype - Situs",
+        "original_text": "...with two fulfilling the diagnostic criteria for Kartagener syndrome.",
+        "section_or_table": "Section 3",
+        "interpretation": "Indicates that 2 of the 3 patients have situs inversus, linking laterality defects to the cohort."
+      },
+      {
+        "judgment": "Diagnostic - HSVM",
+        "original_text": "The ex vivo video microscopy of native nasal epithelium samples from PCD1 and PCD3 revealed immotile cilia with residual CBF values of 1.25 Hz (0.3–1.9) and 0.9 Hz (0.5–1.0), respectively",
+        "section_or_table": "Section 2.2",
+        "interpretation": "Provides specific quantitative diagnostic results linked directly to patient IDs PCD1 and PCD3."
+      },
+      {
+        "judgment": "Diagnostic - Genetics",
+        "original_text": "The whole-exome sequencing and Sanger sequencing results from all patients revealed the pathogenic variant c.198_200delinsCC (p.Phe67ProfsTer10)...",
+        "section_or_table": "Section 2.2",
+        "interpretation": "Confirms the genetic basis for the PCD diagnosis in the identified patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality, linked patient-level data across multiple domains (clinical, genetic, ultrastructural, functional) for a defined set of individuals."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "40806783",
+    "model": "qwen3.8-flash",
+    "content_sha256": "628287d6150b251ff468c6f17d9e52a45581871940e3c57edabdcb25ccf898f1",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:42.815314+00:00"
+  }
+}

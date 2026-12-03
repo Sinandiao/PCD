@@ -1,0 +1,152 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Defective airway intraflagellar transport underlies a combined motile and primary ciliopathy syndrome caused by IFT74 mutations |\n| PMID                       | 37555648 |\n| DOI                        | 10.1093/hmg/ddad132 |\n| Publication year           | 2023 |\n| Country                    | Palestine (Study population origin); UK/Egypt (Institutions) |\n| Study design               | Case report / Family study with functional analysis |\n| Total study population     | Not explicitly stated as a single number, but includes the index family (2 affected, 2 unaffected siblings, 2 parents) and mentions screening of 180 other unrelated PCD/control samples in the broader project context. |\n| PCD population             | 2 individuals (II.1 and II.4) identified with PCD features and IFT74 mutation. |\n| Non-PCD/control population | Healthy controls mentioned for comparison; carrier mother (I.2); unaffected siblings (II.2, II.3). |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed individual-level clinical phenotypes, diagnostic results (TEM, nNO, genetic testing), and demographic data for two specific patients (II.1 and II.4). These findings are explicitly linked to these patient identifiers throughout the text and figures. |\n| Main limitation               | HSVM (High-Speed Video Microscopy) results are not reported individually, though TEM and IF are. Some temporal details (exact age at first symptom vs diagnosis) are inferred from history descriptions rather than tabulated dates. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Results section, Figure 1B, Figure 2 captions |\n| Age                 | Yes          | Individual | 2                                       | Results section: \"elder girl’s height... at the age of 8 years\", \"younger boy’s height... at the age of 3 years\" |\n| Sex                 | Yes          | Individual | 2                                       | Results section: \"affected girl\" (II.1), \"affected boy\" (II.4) |\n| Birth history       | Partial      | Individual | 2                                       | Results section: \"history of neonatal respiratory distress\" |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Results section, Figure 2 description |\n| Neonatal history    | Yes          | Individual | 2                                       | Results section: \"Both II.1 and II.4 had a history of neonatal respiratory distress\" |\n| Situs abnormalities | Yes          | Individual | 2                                       | Results section: \"No situs inversus or cardiac abnormality was noted in either of them.\" |\n| nNO                 | Partial      | Individual | 1                                       | Results section: \"The older affected girl showed a very low nasal NO level... could not be measured in the affected boy owing to his young age.\" |\n| TEM                 | Yes          | Individual | 2                                       | Results section, Figure 3 |\n| HSVM                | No           | Not reported | 0                                     | Not mentioned in text |\n| IF                  | Yes          | Individual | 2                                       | Results section, Figure 4 |\n| Genetic variants    | Yes          | Individual | 2                                       | Results section, Figure 1 |\n| Final diagnosis     | Yes          | Individual | 2                                       | Abstract, Results section |\n| Symptom onset       | Partial      | Individual | 2                                       | Results section: \"neonatal respiratory distress\", \"chronic productive cough\" |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 2 affected siblings (plus family members used for segregation/controls).\n2. **Number of individually identifiable patients:** 2 (II.1 and II.4).\n3. **Number of patients with individual clinical phenotype information:** 2.\n4. **Number of patients with individual diagnostic information:** 2 (Genetic, TEM, IF; nNO for one).\n5. **Number of patients with both individual clinical and diagnostic information:** 2.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 2.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"revealed a homozygous genomic deletion spanning the whole of exon 2 of IFT74, in one child (II.1)... The second (younger) affected child (II.4) also carried the deletion\" | Results | Explicit IDs II.1 and II.4 allow distinct patient tracking. |\n| Demographics | \"The elder girl’s height was at −5.8 SD... at the age of 8 years, and the younger boy’s height was at −6.8 SD at the age of 3 years\" | Results | Age and sex are provided for each patient. |\n| Clinical Phenotype | \"Both II.1 and II.4 had a history of neonatal respiratory distress, chronic productive cough, rhinosinusitis, otitis media, recurrent pneumonia...\" | Results | Specific symptoms attributed to both patients. |\n| Diagnostic - nNO | \"The older affected girl showed a very low nasal NO level dyskinesia of 4.5 nl/min... this could not be measured in the affected boy owing to his young age.\" | Results | Individual nNO value for II.1; absence of data for II.4 is explained. |\n| Diagnostic - TEM | \"Transmission electron microscopy (TEM) analysis was performed on three brushings... from the individual II.1 and two brushings from II.4.\" | Results | TEM findings are linked to specific patients. |\n| Genetic | \"homozygous intragenic deletion breakpoints... were the cause of exon 2 deletion in both the affected patients in our family\" | Results | Genetic variant confirmed for both patients. |\n| Laterality | \"No situs inversus or cardiac abnormality was noted in either of them.\" | Results | Negative finding explicitly stated for both patients. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Material Tables S1-S5, Figures S1-S6).\n- **Content included in Markdown:** No, only references to their existence and some figure legends are present in the main text. The actual supplementary tables/figures are not rendered in the input markdown.\n- **Potential additional patient data:** Supplementary Table S1 lists the gene panel. Supplementary Figure S1 shows PCR primers/breakpoints. Supplementary Table S5 summarizes previous IFT74 cases. It is unlikely that *new* individual patient data for II.1/II.4 exists in supplements beyond what is in the main text, but the supplements provide methodological context.\n- **Requires further review:** No, the main text contains sufficient patient-level data for classification A1.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article clearly distinguishes two patients (II.1 and II.4) and provides rich, linked data including demographics, specific clinical symptoms (respiratory, skeletal, retinal), diagnostic test results (TEM, IF, nNO for one), and genetic confirmation. This meets all criteria for high-quality patient-level extraction for a PCD dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Defective airway intraflagellar transport underlies a combined motile and primary ciliopathy syndrome caused by IFT74 mutations",
+    "doi": "10.1093/hmg/ddad132",
+    "pmid": "37555648",
+    "publication_year": 2023,
+    "country": "Palestine",
+    "study_design": "Case report / Family study",
+    "study_population": {
+      "total_population": null,
+      "pcd_population": 2,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Individual patients (II.1 and II.4) are explicitly identified with linked clinical phenotypes, diagnostic findings (TEM, IF, genetics), and demographics.",
+      "main_limitation": "HSVM data not reported; nNO missing for one patient due to age.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "History of neonatal respiratory distress, chronic cough, etc., described for both patients prior to genetic/diagnostic confirmation.",
+      "limitations": "Exact dates of symptom onset vs diagnosis are not tabulated, but narrative confirms pre-diagnostic presence."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "revealed a homozygous genomic deletion spanning the whole of exon 2 of IFT74, in one child (II.1)... The second (younger) affected child (II.4) also carried the deletion",
+        "section_or_table": "Results",
+        "interpretation": "Two distinct patients are identified by pedigree labels II.1 and II.4."
+      },
+      {
+        "judgment": "Clinical Phenotype Linkage",
+        "original_text": "Both II.1 and II.4 had a history of neonatal respiratory distress, chronic productive cough, rhinosinusitis, otitis media, recurrent pneumonia...",
+        "section_or_table": "Results",
+        "interpretation": "Specific clinical symptoms are attributed to both identified patients."
+      },
+      {
+        "judgment": "Diagnostic Linkage (nNO)",
+        "original_text": "The older affected girl showed a very low nasal NO level dyskinesia of 4.5 nl/min... this could not be measured in the affected boy owing to his young age.",
+        "section_or_table": "Results",
+        "interpretation": "Individual diagnostic result provided for II.1; reason for absence in II.4 is stated."
+      },
+      {
+        "judgment": "Diagnostic Linkage (TEM)",
+        "original_text": "Transmission electron microscopy (TEM) analysis was performed on three brushings... from the individual II.1 and two brushings from II.4.",
+        "section_or_table": "Results",
+        "interpretation": "TEM findings are explicitly linked to the two patients."
+      },
+      {
+        "judgment": "Situs/Laterality",
+        "original_text": "No situs inversus or cardiac abnormality was noted in either of them.",
+        "section_or_table": "Results",
+        "interpretation": "Negative laterality findings confirmed for both patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality, linked patient-level data available for two individuals, covering demographics, clinical history, multiple diagnostic modalities, and genetics."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "37555648",
+    "model": "qwen3.8-flash",
+    "content_sha256": "ed85f84475340a3b24212c81fd77d743336e4be2f3af1b886ac5284decf5feda",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:54:27.404092+00:00"
+  }
+}

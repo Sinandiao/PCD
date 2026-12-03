@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | The genetics of situs inversus without primary ciliary dyskinesia |\n| PMID                       | 32111882 |\n| DOI                        | 10.1038/s41598-020-60589-z |\n| Publication year           | 2020 |\n| Country                    | Belgium (Recruited from Ghent University Hospital and Middelheim Hospital Antwerp) |\n| Study design               | Whole genome sequencing study / Case-control genetic analysis |\n| Total study population     | 30 (15 SI subjects + 15 controls) |\n| PCD population             | 6 (SI subjects with PCD diagnosis) |\n| Non-PCD/control population | 24 (9 non-PCD SI subjects + 15 healthy controls) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides a detailed table (Table 1) listing individual patient identifiers (e.g., SI02, SI03), demographics (sex, age), clinical phenotypes (handedness, congenital heart disease, daily wet cough status), and specific genetic variants (gene, mutation type, rs ID). Individual patients can be reliably distinguished, and their clinical and genetic data are linked within the same row or grouped by subject ID. |\n| Main limitation               | Clinical phenotype data is limited to specific variables (wet cough, CHD, handedness) rather than a comprehensive respiratory symptom profile. Diagnostic confirmation methods (TEM, HSVM, nNO) are not reported for these individuals; diagnosis relies on medical records and genetic findings. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 15                                      | Table 1 (Subj column) |\n| Age                 | Yes          | Individual | 15                                      | Table 1 (Sex/Age column) |\n| Sex                 | Yes          | Individual | 15                                      | Table 1 (Sex/Age column) |\n| Birth history       | No           | Not reported | 0                                     | Not mentioned in text/tables |\n| Clinical phenotypes | Partial      | Individual | 15                                      | Table 1 (Daily wet cough, CHD, Handedness columns) |\n| Neonatal history    | No           | Not reported | 0                                     | Not mentioned in text/tables |\n| Situs abnormalities | Yes          | Individual | 15                                      | Text: \"Fifteen people with radiologically documented SI\"; Table 1 implies all are SI |\n| nNO                 | No           | Not reported | 0                                     | Not mentioned |\n| TEM                 | No           | Not reported | 0                                     | Not mentioned |\n| HSVM                | No           | Not reported | 0                                     | Not mentioned |\n| IF                  | No           | Not reported | 0                                     | Not mentioned |\n| Genetic variants    | Yes          | Individual | 15                                      | Table 1 (Gene, Type, Clinvar, rs ID, etc.) |\n| Final diagnosis     | Yes          | Individual | 15                                      | Table 1 (SI group column: PCD vs non-PCD); Methods section details diagnostic criteria |\n| Symptom onset       | No           | Not reported | 0                                     | Not mentioned |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 30 (15 cases, 15 controls).\n2. Number of individually identifiable patients: 15 (the SI subjects listed in Table 1).\n3. Number of patients with individual clinical phenotype information: 15 (Age, Sex, Handedness, CHD status, Wet cough status provided for each).\n4. Number of patients with individual diagnostic information: 15 (Genetic variants and PCD/non-PCD classification provided for each).\n5. Number of patients with both individual clinical and diagnostic information: 15.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 15 (Clinical features like wet cough and CHD are reported alongside genetic/diagnostic status, allowing correlation, though temporal sequence relative to diagnosis is not explicitly detailed beyond current status).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Table 1 gives an overview of the participants... Subj [column] SI02, SI03...\" | Table 1 | Explicit unique identifiers are assigned to each of the 15 situs inversus subjects. |\n| Demographics | \"M/50\", \"F/26\", \"M/23\" | Table 1 (Sex/Age) | Individual sex and age are reported for each subject. |\n| Clinical Phenotype (Cough) | \"Daily wet cough ... yes ... no ... ?\" | Table 1 | Individual status of chronic wet cough is reported for each subject. |\n| Clinical Phenotype (CHD) | \"CHD ... 0 ... 1\" | Table 1 | Congenital Heart Disease status is reported as binary (0/1) for each subject. |\n| Genetic Data | \"Gene ... PKD1L1 ... DNAH5 ... CFAP52/WDR16\" | Table 1 | Specific genes and mutations (rs IDs, positions) are linked to individual subject IDs. |\n| Diagnosis Linkage | \"SI group ... non-PCD ... PCD\" | Table 1 | Each subject is classified into PCD or non-PCD groups, linking clinical/genetic data to this diagnostic status. |\n| Missing Standard Diagnostics | \"In the present study we focused on rare, protein-coding mutations... we did not, for example, sequence the mutations in the PCD subjects by another technique for validation...\" | Discussion | Confirms that standard PCD diagnostics like TEM/HSVM were not performed/reported for these specific subjects in this paper. |\n\n### Section 6. Supplementary materials\n\n- **Supplementary materials mentioned:** Yes (Supplementary Table S1, S2, S3, Figure S1).\n- **Content included in Markdown:** No. Only references to them exist in the text.\n- **Additional patient-level information may be available:** Possibly in Supplementary Table S3 regarding other variants, but likely not additional clinical phenotypes given the focus on genetics.\n- **Current classification revision needed:** Unlikely to change from A1, as the core patient-level genetic and basic clinical data is already present in the main text/table.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides high-quality, individual-level data for 15 patients with Situs Inversus. It links specific demographic data (age, sex), key clinical phenotypes relevant to PCD screening (chronic wet cough, congenital heart disease, laterality/handedness), and definitive genetic diagnoses (specific mutations in known PCD/laterality genes) to unique patient identifiers. Although advanced functional diagnostics (TEM, HSVM) are missing, the genetic and clinical correlation is strong and extractable for building a genotype-phenotype dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "The genetics of situs inversus without primary ciliary dyskinesia",
+    "doi": "10.1038/s41598-020-60589-z",
+    "pmid": "32111882",
+    "publication_year": 2020,
+    "country": "Belgium",
+    "study_design": "Whole genome sequencing study",
+    "study_population": {
+      "total_population": 30,
+      "pcd_population": 6,
+      "non_pcd_population": 9,
+      "control_population": 15
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Individual patients are identified by unique codes (SI02-SI17) in Table 1. For each patient, demographic data (age, sex), clinical phenotypes (daily wet cough, congenital heart disease, handedness), and genetic diagnostic results (gene, variant, zygosity) are explicitly linked. This allows for reliable extraction of patient-level records.",
+      "main_limitation": "Standard PCD diagnostic tests (TEM, HSVM, nNO) are not reported for these individuals. Clinical data is limited to specific variables (cough, CHD, handedness) rather than a full respiratory symptom inventory.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 15,
+      "patients_with_individual_phenotypes": 15,
+      "patients_with_individual_diagnostic_data": 15,
+      "patients_with_linked_clinical_and_diagnostic_data": 15,
+      "patients_with_pre_diagnostic_information": 15
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 15
+      },
+      "clinical_phenotypes": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 15
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 15
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 15
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 15
+      },
+      "temporal_information": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 reports 'Daily wet cough' and 'CHD' status for each subject alongside their genetic diagnosis. The methods state that PCD status was determined based on medical records and symptoms prior to or concurrent with the genetic analysis context.",
+      "limitations": "Exact dates of symptom onset versus diagnosis are not provided. The distinction between pre-diagnostic symptoms and post-diagnostic management is not temporally resolved."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Table 1 gives an overview of the participants and their characteristics. Fifteen people with radiologically documented SI...",
+        "section_or_table": "Methods - Participants",
+        "interpretation": "Confirms 15 individual patients are described."
+      },
+      {
+        "judgment": "Linkage of clinical and genetic data",
+        "original_text": "| SI02 | non-PCD | M/50 | 0.9 | R | 0 | ? | hom | PKD1L1 | SA \\| SI | rs528302390 | ... |",
+        "section_or_table": "Table 1",
+        "interpretation": "Row SI02 contains identifier, group, sex/age, handedness, CHD, cough, and genetic mutation details, demonstrating direct linkage."
+      },
+      {
+        "judgment": "Diagnostic criteria",
+        "original_text": "In five participants with SI, a formal diagnosis of PCD or Kartagener syndrome was found in their medical records... A sixth SI-participant was identified on account of a radiological consultation regarding infertility... Consequently, we included the participant within the PCD group.",
+        "section_or_table": "Methods - Participants",
+        "interpretation": "Explains how the 'SI group' label in Table 1 was derived for individual patients."
+      },
+      {
+        "judgment": "Absence of functional diagnostics",
+        "original_text": "In the present study we focused on rare, protein-coding mutations... we did not, for example, sequence the mutations in the PCD subjects by another technique for validation...",
+        "section_or_table": "Discussion",
+        "interpretation": "Indicates that confirmatory functional tests like TEM/HSVM were not part of this specific study's data collection for these patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The study provides a clear, tabulated dataset of 15 individual patients with linked demographic, clinical (wet cough, CHD, laterality), and genetic diagnostic information. This is highly suitable for constructing a patient-level PCD/Situs Inversus genotype-phenotype database."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "32111882",
+    "model": "qwen3.8-flash",
+    "content_sha256": "c320a2a3267f82a8de738e00271e7ad63a4ec1a97bf8230c791e05444c7d17a4",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:53:35.495234+00:00"
+  }
+}

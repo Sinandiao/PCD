@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Kartagener Syndrome in Two Siblings: A Familial Case Report With Phenotypic Variability and Destroyed Lung Syndrome as a Rare Complication |\n| PMID                       | 40837906 |\n| DOI                        | 10.7759/cureus.88375 |\n| Publication year           | 2025 |\n| Country                    | Morocco (inferred from patient nationality) |\n| Study design               | Case report |\n| Total study population     | 2 |\n| PCD population             | 2 |\n| Non-PCD/control population | 0 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article presents two distinct case reports (Case 1 and Case 2) with individual identifiers (initials), demographics, detailed clinical phenotypes, radiological findings, and final diagnoses explicitly attributed to each specific patient. This allows for reliable extraction of patient-level data suitable for a screening dataset. |\n| Main limitation               | Genetic testing was not performed due to financial constraints, so no genetic variants are available. Diagnostic confirmation relies on clinical/radiological criteria rather than functional tests like nNO or TEM/HSVM. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Case presentation headers (S.S., I.S.) |\n| Age                 | Yes          | Individual | 2                                       | Abstract, Case presentation |\n| Sex                 | Yes          | Individual | 2                                       | Abstract, Case presentation |\n| Birth history       | Partial      | Individual | 2                                       | Case presentation (consanguinity, neonatal hospitalization) |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Case presentation (symptoms, exam findings) |\n| Neonatal history    | Yes          | Individual | 2                                       | Case presentation (hospitalization at day 15/day 7) |\n| Situs abnormalities | Yes          | Individual | 2                                       | Case presentation (Chest X-ray, CT findings) |\n| nNO                 | No           | Not reported | 0                                     | Discussion (not mentioned as performed) |\n| TEM                 | No           | Not reported | 0                                     | Discussion (not mentioned as performed) |\n| HSVM                | No           | Not reported | 0                                     | Discussion (not mentioned as performed) |\n| IF                  | No           | Not reported | 0                                     | Discussion (not mentioned as performed) |\n| Genetic variants    | No           | Not reported | 0                                     | Discussion (\"genetic testing could not be performed\") |\n| Final diagnosis     | Yes          | Individual | 2                                       | Case presentation, Discussion |\n| Symptom onset       | Yes          | Individual | 2                                       | Case presentation (chronic cough since infancy/childhood) |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 2.\n2. Number of individually identifiable patients: 2.\n3. Number of patients with individual clinical phenotype information: 2.\n4. Number of patients with individual diagnostic information: 2 (Radiological/Clinical).\n5. Number of patients with both individual clinical and diagnostic information: 2.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 2.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Case 1 S.S., a 20-year-old Moroccan female...\" / \"Case 2 I.S., a 26-year-old female...\" | Case presentation | Distinct patients identified by initials and age. |\n| Consanguinity | \"born from a first-degree consanguineous marriage\" | Abstract, Case presentation | Family history risk factor present for both patients. |\n| Neonatal History (P1) | \"She was hospitalized at day 15 of life in the neonatal unit for respiratory distress.\" | Case presentation (Case 1) | Specific neonatal event linked to Patient 1. |\n| Neonatal History (P2) | \"She was hospitalized at seven days of life for neonatal management of a maternal-fetal infection.\" | Case presentation (Case 2) | Specific neonatal event linked to Patient 2. |\n| Clinical Phenotype (P1) | \"productive cough with purulent sputum... diffuse rhonchi over the right hemithorax... chronic rhinosinusitis with nasal polyposis\" | Case presentation (Case 1) | Detailed symptoms and signs for Patient 1. |\n| Clinical Phenotype (P2) | \"chronic daytime and nocturnal cough since infancy... anosmia... bilateral rhonchi\" | Case presentation (Case 2) | Detailed symptoms and signs for Patient 2. |\n| Radiological Findings (P1) | \"Thoracic CT confirmed complete situs inversus... cystic bronchiectasis occupying the right lung... destroyed lung\" | Case presentation (Case 1) | Imaging results linked to Patient 1. |\n| Radiological Findings (P2) | \"Thoracoabdominal CT revealed cystic bronchiectasis... in the setting of complete situs inversus\" | Case presentation (Case 2) | Imaging results linked to Patient 2. |\n| Diagnosis Method | \"Diagnosis relies on clinical and radiological criteria... genetic testing could not be performed\" | Abstract, Discussion | Confirms lack of genetic/functional test data but presence of clinical/radiological diagnosis. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** No explicit supplementary files are listed in the provided markdown structure, though figures are referenced.\n- **Content included in Markdown:** Figures are described in captions, but images themselves are not included. Table 1 contains biological test results for Case 1 only.\n- **Potential additional patient data:** None expected beyond what is in the main text, as it is a short case report.\n- **Classification revision needed:** No.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\nReason: The article provides clear, distinct case descriptions for two patients with Kartagener syndrome. It includes demographic data, detailed clinical histories (including neonatal events), physical examination findings, and specific radiological evidence (CT/X-ray) that can be reliably linked to each individual patient. Although genetic and functional diagnostic tests (nNO, TEM) are missing, the clinical and radiological data are sufficient for constructing a patient-level record for a PCD screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Kartagener Syndrome in Two Siblings: A Familial Case Report With Phenotypic Variability and Destroyed Lung Syndrome as a Rare Complication",
+    "doi": "10.7759/cureus.88375",
+    "pmid": "40837906",
+    "publication_year": 2025,
+    "country": "Morocco",
+    "study_design": "Case report",
+    "study_population": {
+      "total_population": 2,
+      "pcd_population": 2,
+      "non_pcd_population": 0,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article presents two distinct case reports with individual identifiers, demographics, detailed clinical phenotypes, radiological findings, and final diagnoses explicitly attributed to each specific patient.",
+      "main_limitation": "Genetic testing was not performed; diagnosis relies on clinical and radiological criteria without functional tests like nNO or TEM.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": null,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Detailed history of chronic cough, recurrent infections, and neonatal hospitalization provided for both patients prior to adult diagnosis.",
+      "limitations": "None significant for clinical screening purposes."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "Case 1 S.S., a 20-year-old Moroccan female... Case 2 I.S., a 26-year-old female...",
+        "section_or_table": "Case presentation",
+        "interpretation": "Two distinct patients are identified by initials and age."
+      },
+      {
+        "judgment": "Neonatal History Linkage",
+        "original_text": "She was hospitalized at day 15 of life in the neonatal unit for respiratory distress.",
+        "section_or_table": "Case presentation (Case 1)",
+        "interpretation": "Specific neonatal event is linked to Patient 1."
+      },
+      {
+        "judgment": "Clinical Phenotype Linkage",
+        "original_text": "The patient had been suffering from a chronic daytime and nocturnal cough since infancy, with expectoration during the daytime for one year.",
+        "section_or_table": "Case presentation (Case 2)",
+        "interpretation": "Chronic cough symptom is linked to Patient 2."
+      },
+      {
+        "judgment": "Diagnostic Limitation",
+        "original_text": "However, in our case, genetic testing could not be performed due to financial constraints.",
+        "section_or_table": "Discussion",
+        "interpretation": "Confirms absence of genetic data for these patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "Suitable for detailed patient-level clinical data extraction due to clear linkage of demographics, clinical history, and radiological findings to individual patients."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "40837906",
+    "model": "qwen3.8-flash",
+    "content_sha256": "58f73a94ee7544093050b0963a02f2e7742897a0a8aa0ef90dd17198e11ea2dd",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:40.814748+00:00"
+  }
+}

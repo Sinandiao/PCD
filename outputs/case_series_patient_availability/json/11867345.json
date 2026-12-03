@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Isolation and Expression of the Human hPF20 Gene Orthologous to Chlamydomonas pf20: Evaluation as a Candidate for Axonemal Defects of Respiratory Cilia and Sperm Flagella |\n| PMID                       | 11867345 |\n| DOI                        | 10.1165/ajrcmb.26.3.4738 |\n| Publication year           | 2002 |\n| Country                    | France |\n| Study design               | Case series / Genetic association study |\n| Total study population     | 5 patients (plus control DNA samples) |\n| PCD population             | 4 patients diagnosed with PCD; 1 patient with infertility only |\n| Non-PCD/control population | Not explicitly quantified in text, but \"control individuals\" used for polymorphism exclusion |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides explicit individual patient identifiers (Patients 1-5), detailed clinical phenotypes (symptoms, situs, fertility status), diagnostic results (TEM ultrastructure, ciliary beat frequency), and genetic data (polymorphisms/mutations) linked directly to these specific patients via Table 1 and Table 3. |\n| Main limitation               | The primary focus is on excluding hPF20 as a cause; no pathogenic mutations were found in these specific patients. Clinical history details (e.g., age at onset) are limited compared to comprehensive cohort studies. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 5                                       | Table 1, Methods  |\n| Age                 | Yes          | Individual | 5                                       | Table 1           |\n| Sex                 | Yes          | Individual | 5                                       | Table 1           |\n| Birth history       | Partial      | Individual | 2 (Consanguinity noted)                 | Table 1           |\n| Clinical phenotypes | Yes          | Individual | 5                                       | Table 1, Methods  |\n| Neonatal history    | No           | Not reported | 0                                     | -                 |\n| Situs abnormalities | Yes          | Individual | 5                                       | Methods, Table 1  |\n| nNO                 | No           | Not reported | 0                                     | -                 |\n| TEM                 | Yes          | Individual | 5                                       | Table 1, Methods  |\n| HSVM                | No           | Not reported | 0                                     | -                 |\n| IF                  | No           | Not reported | 0                                     | -                 |\n| Genetic variants    | Yes          | Individual | 5                                       | Table 3           |\n| Final diagnosis     | Yes          | Individual | 5                                       | Methods           |\n| Symptom onset       | No           | Not reported | 0                                     | -                 |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 5.\n2. **Number of individually identifiable patients:** 5 (labeled Patient 1 through Patient 5).\n3. **Number of patients with individual clinical phenotype information:** 5 (Table 1 lists sex, age, consanguinity, bronchiectasis, sinusitis, sterility, CBF, abnormal cilia %, and EM defect for each).\n4. **Number of patients with individual diagnostic information:** 5 (TEM results and CBF are provided for all; genetic screening results are provided for all).\n5. **Number of patients with both individual clinical and diagnostic information:** 5.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 5 (Clinical features like bronchiectasis and sinusitis are present prior to the diagnostic workup described). Note: Specific ages of symptom onset are not reported, but presence of chronic conditions implies long-standing history.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Five patients (Patients 1 to 5)... were investigated (Table 1).\" | Materials and Methods > Subjects | Explicit numbering allows individual tracking. |\n| Clinical Phenotype | Table 1 columns: \"Bronchiectasis\", \"Chronic Sinusitis\", \"Sterility\", \"CBF (Hz)\", \"Abnormal Cilia (%)\" | Table 1 | Individual clinical and functional data available for each patient. |\n| Diagnostic Findings (TEM) | \"Electron microscopic examination... showed an abnormal central complex... in numerous cilia of Patients 1 to 4.\" | Materials and Methods > Subjects | Confirms specific ultrastructural defects per patient group. |\n| Diagnostic Findings (Situs) | \"Chest radiography showed normal cardiac and visceral situs in all investigated patients.\" | Materials and Methods > Subjects | Situs inversus is absent in this specific cohort. |\n| Genetic Linkage | Table 3 rows list genotypes for \"Patient 1\", \"Patient 2\", etc., for specific nucleotide variations. | Table 3 | Direct link between genetic polymorphism status and individual patient ID. |\n| Diagnosis Criteria | \"Four patients (Patients 1–4) were classified as affected by PCD... The fifth patient did not suffer from any respiratory disease...\" | Materials and Methods > Subjects | Clear distinction between PCD cases and non-PCD (infertility only) case. |\n\n### Section 6. Supplementary materials\n\n- **Whether supplementary materials are mentioned:** No explicit mention of separate supplementary files containing additional patient data. Figures and Tables are included in the main text.\n- **Whether their actual contents are included in the Markdown:** The Markdown contains the full text, tables, and figure captions. Images themselves are referenced but not transcribed into data, though the table data is fully extracted.\n- **Whether additional patient-level information may be available:** Unlikely to contain more granular clinical history than what is presented in Table 1 and the methods section.\n- **Whether the current classification may need revision after supplementary material review:** No, the core patient-level data is already present in the main text tables.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides a small but highly structured dataset where every key variable (demographics, clinical symptoms, ultrastructural diagnosis, and genetic screening results) can be reliably attributed to specific, numbered patients. This makes it ideal for constructing high-quality patient-level records, even if the sample size is small.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Isolation and Expression of the Human hPF20 Gene Orthologous to Chlamydomonas pf20: Evaluation as a Candidate for Axonemal Defects of Respiratory Cilia and Sperm Flagella",
+    "doi": "10.1165/ajrcmb.26.3.4738",
+    "pmid": "11867345",
+    "publication_year": 2002,
+    "country": "France",
+    "study_design": "Case series / Genetic association study",
+    "study_population": {
+      "total_population": 5,
+      "pcd_population": 4,
+      "non_pcd_population": 1,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Explicit individual patient identifiers (1-5) are used throughout the text and tables. Clinical phenotypes (bronchiectasis, sinusitis, sterility), diagnostic findings (TEM ultrastructure, CBF), and genetic data (polymorphisms) are clearly linked to these specific individuals.",
+      "main_limitation": "Small sample size (n=5); no pathogenic mutations identified in hPF20 for these patients; lack of detailed temporal history (age at onset).",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 5,
+      "patients_with_individual_phenotypes": 5,
+      "patients_with_individual_diagnostic_data": 5,
+      "patients_with_linked_clinical_and_diagnostic_data": 5,
+      "patients_with_pre_diagnostic_information": 5
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 5
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 reports presence of Bronchiectasis and Chronic Sinusitis, which are chronic conditions preceding diagnosis. Methods state patients were investigated based on these symptoms.",
+      "limitations": "Exact age at symptom onset is not reported."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": true,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Five patients (Patients 1 to 5) with an abnormal central complex identified by ultrastructural analysis of either their respiratory cilia (Patients 1 to 4), or of their sperm flagella (Patient 5) were investigated (Table 1).",
+        "section_or_table": "Materials and Methods > Subjects",
+        "interpretation": "Clear labeling of individual patients."
+      },
+      {
+        "judgment": "Clinical phenotype linkage",
+        "original_text": "Table 1: Patients 1-5 listed with Sex, Age, Csg, Bronchiectasis, Chronic Sinusitis, Sterility, CBF, Abnormal Cilia (%), Ultrastructural Defect.",
+        "section_or_table": "Table 1",
+        "interpretation": "Comprehensive individual-level clinical and diagnostic data."
+      },
+      {
+        "judgment": "Genetic data linkage",
+        "original_text": "Table 3: Genotype in Patients 1, 2, 3, 4, 5 for various nucleotide variations.",
+        "section_or_table": "Table 3",
+        "interpretation": "Genetic screening results are explicitly mapped to the same patient IDs."
+      },
+      {
+        "judgment": "Diagnosis criteria",
+        "original_text": "Four patients (Patients 1–4) were classified as affected by PCD... The fifth patient did not suffer from any respiratory disease...",
+        "section_or_table": "Materials and Methods > Subjects",
+        "interpretation": "Differentiates PCD cases from non-PCD infertility case at individual level."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains fully linked patient-level data including demographics, clinical symptoms, ultrastructural diagnosis, and genetic results for 5 distinct individuals."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "11867345",
+    "model": "qwen3.8-flash",
+    "content_sha256": "1c2ae704e3a4f68716acd1cef4c29c0542a9b77b287fc0adbeba2736d1ef2d20",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:50:54.994255+00:00"
+  }
+}

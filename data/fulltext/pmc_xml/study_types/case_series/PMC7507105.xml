@@ -1,0 +1,785 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">Mol Genet Genomic Med</journal-id><journal-id journal-id-type="iso-abbrev">Mol Genet Genomic Med</journal-id><journal-id journal-id-type="pmc-domain-id">2232</journal-id><journal-id journal-id-type="pmc-domain">mggmopen</journal-id><journal-id journal-id-type="nlm-id">101603758</journal-id><journal-id journal-id-type="publisher-id">MGG3</journal-id><journal-title-group><journal-title>Molecular Genetics &amp; Genomic Medicine</journal-title></journal-title-group><issn pub-type="epub">2324-9269</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC7507105</article-id><article-id pub-id-type="pmcid-ver">PMC7507105.1</article-id><article-id pub-id-type="pmcaid">7507105</article-id><article-id pub-id-type="pmcaiid">7507105</article-id><article-id pub-id-type="pmid">32633470</article-id><article-id pub-id-type="doi">10.1002/mgg3.1358</article-id><article-id pub-id-type="publisher-id">MGG31358</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Clinical Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Clinical Reports</subject></subj-group></article-categories><title-group><article-title>A novel <italic toggle="yes">DNAH11</italic> variant segregating in a sibship with heterotaxy and implications for genetic counseling</article-title><alt-title alt-title-type="left-running-head">NAMAVARIAN et al.</alt-title></title-group><contrib-group><contrib id="mgg31358-cr-0001" contrib-type="author"><name name-style="western"><surname>Namavarian</surname><given-names initials="A">Amirpouyan</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6719-4589</contrib-id><xref ref-type="aff" rid="mgg31358-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="mgg31358-cr-0002" contrib-type="author"><name name-style="western"><surname>Eid</surname><given-names initials="A">Anas</given-names></name><xref ref-type="aff" rid="mgg31358-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="mgg31358-cr-0003" contrib-type="author"><name name-style="western"><surname>Goh</surname><given-names initials="ESY">Elaine Suk‐Ying</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2477-1665</contrib-id><xref ref-type="aff" rid="mgg31358-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="mgg31358-cr-0004" contrib-type="author" corresp="yes"><name name-style="western"><surname>Thakur</surname><given-names initials="V">Varsha</given-names></name><xref ref-type="aff" rid="mgg31358-aff-0003">
+<sup>3</sup>
+</xref><address><email>varsha.thakur@sickkids.ca</email></address></contrib></contrib-group><aff id="mgg31358-aff-0001">
+<label><sup>1</sup></label>
+<named-content content-type="organisation-division">Faculty of Medicine</named-content>
+<institution>University of Toronto</institution>
+<city>Toronto</city>
+<named-content content-type="country-part">ON</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="mgg31358-aff-0002">
+<label><sup>2</sup></label>
+<named-content content-type="organisation-division">Laboratory Medicine and Genetics</named-content>
+<institution>Trillium Health Partners</institution>
+<city>Mississauga</city>
+<named-content content-type="country-part">ON</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="mgg31358-aff-0003">
+<label><sup>3</sup></label>
+<named-content content-type="organisation-division">Division of Cardiology</named-content>
+<institution>Hospital for Sick Children</institution>
+<city>Toronto</city>
+<named-content content-type="country-part">ON</named-content>
+<country country="CA">Canada</country>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label><bold>Correspondence</bold><break/>
+Varsha Thakur, Division of Cardiology, The Hospital for Sick Children, 555 University Avenue, Toronto, ON M5G 1X8, Canada.<break/>
+Email: <email>varsha.thakur@sickkids.ca</email><break/></corresp></author-notes><pub-date pub-type="epub"><day>07</day><month>7</month><year>2020</year></pub-date><pub-date pub-type="collection"><month>9</month><year>2020</year></pub-date><volume>8</volume><issue>9</issue><issue-id pub-id-type="pmc-issue-id">365481</issue-id><issue-id pub-id-type="doi">10.1002/mgg3.v8.9</issue-id><elocation-id>e1358</elocation-id><history><date date-type="received"><day>12</day><month>2</month><year>2020</year></date><date date-type="rev-recd"><day>19</day><month>5</month><year>2020</year></date><date date-type="accepted"><day>21</day><month>5</month><year>2020</year></date></history><pub-history><event event-type="pmc-release"><date><day>07</day><month>07</month><year>2020</year></date></event><event event-type="pmc-live"><date><day>28</day><month>09</month><year>2020</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-04-28 02:25:19.933"><day>28</day><month>04</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2020 The Authors. <italic toggle="yes">Molecular Genetics &amp; Genomic Medicine</italic> published by Wiley Periodicals LLC.</copyright-statement><license license-type="creativeCommonsBy-nc-nd"><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="MGG3-8-e1358.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:MGG3-8-e1358.pdf"/><abstract id="mgg31358-abs-0001"><title>Abstract</title><sec id="mgg31358-sec-0001"><title>Background</title><p>Isomerism or heterotaxy syndrome is the loss of normal asymmetry of the internal thoraco‐abdominal organs in the left‐right axis and is associated with cardiovascular malformations. Mutations within <italic toggle="yes">DNAH11</italic> can be associated with primary ciliary dyskinesia and heterotaxy syndromes.</p></sec><sec id="mgg31358-sec-0002"><title>Methods</title><p>We report a family of healthy, nonconsanguinous parents with subsequent pregnancies demonstrating a novel likely pathogenic variant in <italic toggle="yes">DNAH11</italic> segregating in a sibship with varied presentations.</p></sec><sec id="mgg31358-sec-0003"><title>Result</title><p>The first affected pregnancy presented with right atrial isomerism. Further DNA testing identified three variants in <italic toggle="yes">DNAH11</italic> related to primary ciliary dyskinesia: a maternally inherited heterozygous variant of unknown significance (VUS) c.2772G&gt;A (p.Met924Ile), a maternally inherited novel likely pathogenic variant c.11662C&gt;T (p.Arg3888Cys) as well as a paternally inherited pathogenic c.1648delA variant (p.Arg550GlyfsX16). The second pregnancy inherited the same variants including the pathogenic and likely pathogenic <italic toggle="yes">DNAH11</italic> variants and presented with left isomerism and extracardiac abnormalities.</p></sec><sec id="mgg31358-sec-0004"><title>Conclusion</title><p>We present a novel likely pathogenic variant (c.11662C&gt;T) in <italic toggle="yes">DNAH11</italic> that has manifested in heterotaxy with variability in phenotypes for subsequent pregnancies of common parents. This report demonstrates that sibship illustrates potential variability in phenotypes associated with the same pathogenic variants within a family and highlights the difficulty in genetic counseling due to the variation in clinical presentation.</p></sec></abstract><abstract abstract-type="graphical" id="mgg31358-abs-0002"><p>Isomerism or heterotaxy syndrome is the loss of normal asymmetry of the internal thoracoabdominal organs in the left‐right axis and is associated with cardiovascular malformations. We present a novel likely pathogenic variant (c.11662C&gt;T) in DNAH11 that has manifested in heterotaxy with variability in phenotypes for subsequent pregnancies of common parents. This report demonstrates that sibship illustrates potential variability in phenotypes associated with the same pathogenic variants within a family and highlights the difficulty in genetic counseling due to the variation in clinical presentation. <boxed-text position="anchor" content-type="graphic" id="mgg31358-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="nlm-graphic-1" orientation="portrait" xlink:href="MGG3-8-e1358-g003.jpg"/></boxed-text>
+</p></abstract><kwd-group><kwd id="mgg31358-kwd-0001">ciliary dyskinesia</kwd><kwd id="mgg31358-kwd-0002">genetic testing</kwd><kwd id="mgg31358-kwd-0003">heterotaxy</kwd><kwd id="mgg31358-kwd-0004">isomerism</kwd><kwd id="mgg31358-kwd-0005">prenatal</kwd></kwd-group><counts><fig-count count="2"/><table-count count="1"/><page-count count="14"/><word-count count="11812"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2020</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:5.9.1 mode:remove_FC converted:22.09.2020</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="mgg31358-cit-1001">
+<string-name name-style="western">
+<surname>Namavarian</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eid</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goh</surname>
+<given-names>ES-Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thakur</surname>
+<given-names>V</given-names>
+</string-name>. <article-title>A novel <italic toggle="yes">DNAH11</italic> variant segregating in a sibship with heterotaxy and implications for genetic counseling</article-title>. <source xml:lang="en">Mol Genet Genomic Med</source>. <year>2020</year>;<volume>8</volume>:<elocation-id>e1358</elocation-id>
+<pub-id pub-id-type="doi">10.1002/mgg3.1358</pub-id>
+<pub-id pub-id-type="pmid">32633470</pub-id><pub-id pub-id-type="pmcid">PMC7507105</pub-id></mixed-citation>
+</p></notes></front><body id="mgg31358-body-0001"><sec id="mgg31358-sec-0005"><label>1</label><title>INTRODUCTION</title><p>“Situs solitus” is defined as the normal asymmetrical arrangement of internal organs in the body. Heterotaxy syndrome is the loss of normal asymmetry of the internal thoraco‐abdominal organs in the left‐right axis and is associated with cardiac malformations (Jacobs et al., <xref rid="mgg31358-bib-0008" ref-type="ref">2007</xref>). Heterotaxy syndromes can be associated with increased morbidity and mortality (Bhaskar et al., <xref rid="mgg31358-bib-0003" ref-type="ref">2015</xref>). Right and left isomerism can cause complex congenital heart disease (CHD) with 5‐year survival rates ranging from 30% to 74% and 65% to 84%, respectively (Shiraishi &amp; Ichikawa, <xref rid="mgg31358-bib-0023" ref-type="ref">2012</xref>). Both survival rates are substantially lower than other forms of CHD (Shiraishi &amp; Ichikawa, <xref rid="mgg31358-bib-0023" ref-type="ref">2012</xref>). Cilia function plays a critical role in organ laterality and pathogenic variants of functional proteins in cilia results in primary ciliary dyskinesia (PCD) (Sutherland &amp; Ware, <xref rid="mgg31358-bib-0024" ref-type="ref">2009</xref>). Many genes have been reported to be associated with heterotaxy. <italic toggle="yes">DNAH11</italic> (OMIM *603339) is one such gene, which codes for a dynein protein required for cilia motility. Pathogenic variants in <italic toggle="yes">DNAH11</italic> have been found to cause PCD and heterotaxy (Sutherland &amp; Ware, <xref rid="mgg31358-bib-0024" ref-type="ref">2009</xref>). The inheritance pattern of <italic toggle="yes">DNAH11</italic>‐related Primary Ciliary Dyskinesia‐7 (OMIM #611884) is autosomal recessive, whereas the forms of inheritance for other genes that cause PCD and heterotaxy are X‐linked and autosomal dominant (Sutherland &amp; Ware, <xref rid="mgg31358-bib-0024" ref-type="ref">2009</xref>). A novel combination of a known <italic toggle="yes">DNAH11</italic> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001277115.1">NM_001277115.1</ext-link>) pathogenic c.1648delA variant with a likely pathogenic <italic toggle="yes">DNAH11</italic> c.11662C&gt;T variant on the other allele in siblings presenting prenatally is described in this case report. This case reviews the phenotypic variability associated with the same gene mutations and highlights the challenges of genetic counseling. Informed consent was obtained from the patient and the hospital Research Ethics Board of Trillium Health Partners approved submission of this case for publication.</p></sec><sec id="mgg31358-sec-0006"><label>2</label><title>CLINICAL REPORT</title><p>A 31‐year‐old G2P1 healthy female and 36‐year‐old healthy nonconsanguineous partner, both of Polish background with no family history of congenital heart defects, presented to Clinical Genetics with increased nuchal translucency of 4.6 mm in their pregnancy. First trimester screening was positive with a one in 45 risk for trisomy 21. Noninvasive prenatal testing showed low risk for trisomies 21, 18, and 13. Amniocentesis was completed, and QF‐PCR revealed a male fetus without evidence of aneuploidy. Microarray showed a de novo 15q11.2 deletion of unknown significance (arr[GRCh37] 15q11.2(22652330_23226254)x1dn). It included <italic toggle="yes">TUBGCP5, NIPA1, NIPA2</italic> and <italic toggle="yes">CYFIP1</italic>. Detailed ultrasound at 18 weeks showed bilateral choroid plexus cysts, small collapsed stomach, midline liver, asplenia, possible branchial cleft cysts, and was concerning for cardiac anomalies (Figure <xref rid="mgg31358-fig-0001" ref-type="fig">1</xref>). Fetal echocardiogram at 20 weeks confirmed the unbalanced atrioventricular septal defect (AVSD) and hypoplastic left ventricle. In addition, right atrial isomerism, pulmonary atresia and obstructed total anomalous pulmonary venous drainage were diagnosed. Due to the initial increased nuchal translucency measurement, Noonan syndrome panel was completed and the 13 genes (<italic toggle="yes">BRAF, CBL, HRAS, KRAS, MAP2K1, MAP2K2, NRAS, PTPN11, RAF1, RIT1, SHOC2, SOS1,</italic> and <italic toggle="yes">SPRED1</italic>) tested were negative for pathogenic changes. Due to the initial question of branchial abnormalities, <italic toggle="yes">EYA</italic> and <italic toggle="yes">SIX1</italic> sequencing were completed and there were no disease‐causing changes. Finally, due to the nature of congenital heart defects, a 15 gene congenital heart disease panel was completed. This identified a <italic toggle="yes">NOTCH2</italic> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_024498">NM_024498</ext-link>): exon 34 c.6858C&gt;T p.Ser2286Ser variant of unknown significance (VUS) that was inherited from one unaffected parent. This variant was inherited from one unaffected parent and reported with a total allele frequency of approximately 0.0015% (out of 66,590 chromosomes) (Lek et al., <xref rid="mgg31358-bib-0015" ref-type="ref">2016</xref>). While this is a synonymous amino acid change, it could create a new donor splice site based on the Alamut software that includes splicing predictions from SpliceSiteFinder‐like, MaxEntScan, NNSPLICE, GeneSplicer and Human Splicing Finder. The family was counseled about the poor postnatal prognosis associated with hypoplastic left heart in conjunction with right atrial isomerism and obstructed pulmonary veins.</p><fig fig-type="Figure" xml:lang="en" id="mgg31358-fig-0001" orientation="portrait" position="float"><label>Figure 1</label><caption><p>Still frame ultrasound images are shown diagnosing heterotaxy/right atrial isomerism. (a) A view of the fetal abdomen is shown with a midline liver and a small, collapsed stomach which is located more centrally than usual. (b) Cardiac imaging is shown with a normal size right ventricle and a hypoplastic left ventricle. The apex of the heart is towards the left. (c) The 3‐vessel view is shown which shows the great vessels in transverse imaging in the chest. The aortic arch is seen and there are bilateral superior caval veins. A main pulmonary artery and ductal arch are not seen in keeping with pulmonary atresia. A: anterior, Ao: Aortic arch, L: left, Li: Liver, LV: left ventricle, LSVC: left superior vena cava, P: Posterior, R: right, RSVC: right superior vena cava, RV: right ventricle, S: stomach</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-3" position="float" orientation="portrait" xlink:href="MGG3-8-e1358-g001.jpg"/></fig><p>A male neonate was born at term and physical examination displayed a head circumference that measured 36 cm (at greater than the 50th percentile for 41 weeks and 1 day). There was note of periorbital fullness, mild micrognathia and overlapping second and third toes. Cardiac anomalies were confirmed. Overall findings were not typical of a single distinct common genetic syndrome. Due to the complexity of the heterotaxy, there was suspicion of an underlying etiology beyond the inherited VUS in <italic toggle="yes">NOTCH2</italic> and proband only exome sequencing with mitochondrial DNA testing from the cord blood was completed. Exome sequencing identified three variants in <italic toggle="yes">DNAH11</italic>: c.2772G&gt;A (M924I) variant, c.11662C&gt;T (R3888C) variant and a pathogenic c.1648delA variant. The c.2772G&gt;A variant has been observed in 0.0586% (18/30712) of South Asian background alleles and 40/275992 total alleles in large population cohorts, with no individuals reported in a homozygous state (Lek et al., <xref rid="mgg31358-bib-0015" ref-type="ref">2016</xref>). This variant results in a conservative amino acid substitution and is likely tolerated from in‐silico analysis. Thus, it is not likely to impact secondary protein structure and is interpreted as a VUS. Neither c.11662C&gt;T nor c.1648delA have been reported in large population database. The c.11662C&gt;T variant causes a nonconservative amino acid substitution, is predicted to have a deleterious effect on in‐silico analysis and the same residue with a different amino acid change has been described in an affected patient with PCD and situs inversus (Knowles et al., <xref rid="mgg31358-bib-0010" ref-type="ref">2012</xref>). Thus, it is interpreted as a likely pathogenic variant. The c.1648delA variant causes a frameshift with a subsequent protein truncation due to a premature stop codon at position 16 of the new reading frame (p.Arg550GlyfsX16). This variant is likely to create a loss of normal protein function and is interpreted as a pathogenic variant. Since <italic toggle="yes">DNAH11</italic> is known to be associated with PCD in homozygous or compound heterozygous disease‐causing state, parental testing was performed to understand if these changes were on the same or opposite alleles. The results of the parental testing showed that the pathogenic c.1648delA <italic toggle="yes">DNAH11</italic> variant was paternally inherited. The mother had the c.2772G&gt;A variant of unknown significance and possessed the heterozygous likely pathogenic c.11662C&gt;T change, prompting the laboratory to conclude the diagnosis of PCD being inherited in an autosomal recessive fashion with subsequent pregnancies having 25% chance risk of recurrence. The baby received compassionate care and died on the third day of life.</p><p>A year later, the couple presented with another pregnancy. Nuchal translucency at 12 weeks was increased at 8 mm. Chorionic villus sampling (CVS) testing was consequently performed, which showed normal quantitative fluorescence‐polymerase chain reaction (QF‐PCR), microarray and negative Noonan panel. Genetic testing revealed the fetus carried the same three variants in <italic toggle="yes">DNAH11</italic> including c.2772G&gt;A and c.11662C&gt;T as seen in their previous child. At 19 weeks, fetal anatomic survey revealed a normal nuchal fold, midline liver, left‐sided stomach, dextrocardia, echogenic foci in the heart and an AVSD (Figure <xref rid="mgg31358-fig-0002" ref-type="fig">2</xref>). No evidence of fetal hydrops was found, and the remainder of the fetal anatomy appeared normal.</p><fig fig-type="Figure" xml:lang="en" id="mgg31358-fig-0002" orientation="portrait" position="float"><label>Figure 2</label><caption><p>Still frame ultrasound images are shown diagnosing heterotaxy/left atrial isomerism. (a) A view of the fetal abdomen is shown with a midline liver; stomach is not shown in this still image but was found to be in normal position on the left side. (b) Cardiac imaging is shown with normal size right and left ventricles. A common atrium is seen. In addition, an azygous vein is seen left and posterior to the descending aorta which is usually seen in left atrial isomerism. The apex of the heart is towards the right in keeping with dextrocardia. (c) The 3‐vessel view is shown which shows the great vessels in transverse imaging in the chest. The aortic, pulmonary artery and bilateral SVCs are seen. A: anterior, Ao: Aortic arch, Az: azygous veins, CA: common atrium, DA: descending aorta, L: left, Li: Liver, LV: left ventricle, LSVC: left superior vena cava, P: Posterior, PA: pulmonary artery, R: right, RPa: right pulmonary artery, RSVC: right superior vena cava, RV: right ventricle</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-5" position="float" orientation="portrait" xlink:href="MGG3-8-e1358-g002.jpg"/></fig><p>At 20 weeks, a fetal echocardiogram was performed showing left atrial isomerism with dextrocardia, an AVSD variant with a common atrium, separate atrioventricular valves, an interrupted inferior vena cava with a hemiazygos continuation to the left superior vena cava and a right aortic arch. Fetal heart rate was at 110 beats per minute. The couple were counseled that the cardiac lesion was less severe and reviewed the possibility of biliary atresia, bowel malrotation, functional asplenia and potential lung and sinus problems associated with the gene mutations found. Given the congenital anomalies and gene mutations found, the couple ended the pregnancy at 22 weeks of gestation without an autopsy.</p></sec><sec sec-type="discussion" id="mgg31358-sec-0007"><label>3</label><title>DISCUSSION</title><p>Genetic counseling is difficult when there is heterogeneity in clinical presentation as highlighted by this case which presents two affected pregnancies with the same novel likely pathogenic c.11662C&gt;T (p.Arg3888Cys) <italic toggle="yes">DNAH11</italic> variant segregating with a known pathogenic variant in the other allele. The pathogenic potential of this variant can be described in the manifestation of isomerism and CHD. To date, no literature has described the phenotype of the c.11662C&gt;T likely pathogenic variant (Table <xref rid="mgg31358-tbl-0001" ref-type="table">1</xref>). Previous studies have shown gene mutations causing primary ciliary dyskinesia (Table <xref rid="mgg31358-tbl-0001" ref-type="table">1</xref>) associated with situs solitus (reference from table), situs inversus (reference from table) and heterotaxy (reference from table). Our cases are the first reported with <italic toggle="yes">in utero</italic> presentation of heterotaxy syndromes with gene mutations linked to primary ciliary dyskinesia. Both pregnancies were affected by the same two variants in <italic toggle="yes">DNAH11</italic> but presented with different forms of isomerism and significant variability in the complexity of the associated cardiac malformations, illustrating the variability in phenotypes associated with the same pathogenic variants within a family. One neonate had significant cardiac anomalies with high probability of poor outcome, while the second pregnancy was affected with milder cardiac anomalies. However, there was potential for an increase in severe extracardiac anomalies such as biliary atresia in the second pregnancy. In both pregnancies, there was the possibility of phenotypic presentation of PCD with variable severity. <italic toggle="yes">DNAH11</italic> variants were found previously to be associated with CHD and heterotaxy syndrome (Liu et al., <xref rid="mgg31358-bib-0017" ref-type="ref">2019</xref>) and it is known that there is a substantial genetic component to isomerism (Bamford et al., <xref rid="mgg31358-bib-0001" ref-type="ref">2000</xref>; Kaasinen et al., <xref rid="mgg31358-bib-0009" ref-type="ref">2010</xref>; Kosaki, Kosaki, et al., <xref rid="mgg31358-bib-0011" ref-type="ref">1999</xref>; Kosaki, Gebbia, et al., <xref rid="mgg31358-bib-0012" ref-type="ref">1999</xref>; Mohapatra et al., <xref rid="mgg31358-bib-0019" ref-type="ref">2008</xref>; Zhu et al., <xref rid="mgg31358-bib-0027" ref-type="ref">2007</xref>). In addition, microdeletions in 15q11.2 have also been observed to be significantly associated with CHD (Vanlerberghe et al., <xref rid="mgg31358-bib-0025" ref-type="ref">2015</xref>). This report of a novel gene mutation linked to both PCD and heterotaxy syndromes highlights the importance of discussing this association during prenatal counseling as PCD may increase risk of poor outcome in individuals with heterotaxy syndrome.</p><table-wrap id="mgg31358-tbl-0001" xml:lang="en" content-type="Table" orientation="portrait" position="float"><label>Table 1</label><caption><p>Literature review of patients with DNAH11 variants associated with primary ciliary dyskinesia‐7 (CILD7)</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Patient identifier from reference</th><th align="left" valign="top" rowspan="1" colspan="1">Genotype</th><th align="left" valign="top" rowspan="1" colspan="1">Age at test/diagnosis</th><th align="left" valign="top" rowspan="1" colspan="1">Cardiac features</th><th align="left" valign="top" rowspan="1" colspan="1">Extra‐cardiac features</th><th align="left" valign="top" rowspan="1" colspan="1">Reference</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Patient 1</td><td align="left" rowspan="1" colspan="1">
+<p>Compound Heterozygote:</p>
+<p>Heterozygous DNAH11 c.2772G&gt;A;</p>
+<p>p.Met924Ile</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.11662C&gt;T;</p>
+<p>p.Arg3888Cys</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic> c.1648delA;</p>
+<p>p.Arg550Glyfs*16</p>
+</td><td align="left" rowspan="1" colspan="1">18 weeks (prenatal)</td><td align="left" rowspan="1" colspan="1">
+<p>At 20 weeks:</p>
+<list list-type="bullet" id="mgg31358-list-0001"><list-item><p>Unbalanced atrioventricular septal defect</p></list-item><list-item><p>Hypoplastic left ventricle</p></list-item><list-item><p>Right atrial isomerism</p></list-item><list-item><p>Pulmonary atresia</p></list-item><list-item><p>Obstructed total anomalous pulmonary venous drainage</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<p>At 18 weeks</p>
+<list list-type="bullet" id="mgg31358-list-0002"><list-item><p>Bilateral choroid plexus cysts</p></list-item><list-item><p>Small collapsed stomach</p></list-item><list-item><p>Midline liver</p></list-item><list-item><p>Asplenia</p></list-item><list-item><p>Possible branchial cleft cysts</p></list-item></list>
+<p>At 41 weeks: (postnatal)</p>
+<list list-type="bullet" id="mgg31358-list-0003"><list-item><p>Primary ciliary dyskinesia</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">Current study</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient 2</td><td align="left" rowspan="1" colspan="1">
+<p>Compound Heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.11662C&gt;T;</p>
+<p>p.Arg3888Cys</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic> c.1648delA;</p>
+<p>p.Arg550Glyfs*16</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic> c.1648delA;</p>
+<p>p.Arg550Glyfs*16</p>
+</td><td align="left" rowspan="1" colspan="1">19 weeks (prenatal)</td><td align="left" rowspan="1" colspan="1">
+<p>At 19 weeks</p>
+<list list-type="bullet" id="mgg31358-list-0004"><list-item><p>Echogenic foci</p></list-item><list-item><p>Dextrocardia</p></list-item></list>
+<p>At 20 weeks</p>
+<list list-type="bullet" id="mgg31358-list-0005"><list-item><p>Atrioventricular septal defect</p></list-item><list-item><p>Dextrocardia</p></list-item><list-item><p>Left atrial isomerism</p></list-item><list-item><p>Atrioventricular septal defect variant with a common atrium</p></list-item><list-item><p>110 bpm fetal heart rate</p></list-item><list-item><p>Separate atrioventricular valves</p></list-item><list-item><p>Interrupted inferior vena cava with a hemiazygos continuation to the left superior vena cava and a right aortic arch</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<p>At 19 weeks</p>
+<list list-type="bullet" id="mgg31358-list-0006"><list-item><p>Primary ciliary dyskinesia</p></list-item><list-item><p>Normal nuchal fold</p></list-item><list-item><p>Midline liver</p></list-item><list-item><p>Left‐sided stomach</p></list-item></list>
+<p>At 20 weeks</p>
+<list list-type="bullet" id="mgg31358-list-0007"><list-item><p>Polysplenia</p></list-item><list-item><p>Bowel malrotation</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">Current study</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient C.C</td><td align="left" rowspan="1" colspan="1">
+<p>Homozygous <italic toggle="yes">DNAH11</italic> c.8554C&gt;T;</p>
+<p>p.Arg2852*</p>
+<p>(603339.0001)</p>
+</td><td align="left" rowspan="1" colspan="1">10 days old</td><td align="left" rowspan="1" colspan="1">
+<p>At 10 days</p>
+<list list-type="bullet" id="mgg31358-list-0008"><list-item><p>Situs inversus</p></list-item><list-item><p>Dextrocardia</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<p>At 10 days</p>
+<list list-type="bullet" id="mgg31358-list-0009"><list-item><p>Visceral situs inversus with structurally normal spleen</p></list-item><list-item><p>Respiratory distress</p></list-item></list>
+<p>At 6 months</p>
+<list list-type="bullet" id="mgg31358-list-0010"><list-item><p>Cystic fibrosis</p></list-item><list-item><p>Primary ciliary dyskinesia with abnormal ciliary motion</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<p>Pan et al. (<xref rid="mgg31358-bib-0020" ref-type="ref">1998</xref>), Bartoloni et al. (<xref rid="mgg31358-bib-0002" ref-type="ref">2002</xref>)</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient II‐2</td><td align="left" rowspan="6" colspan="1">
+<p>Compound Heterozygotes:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.12384C&gt;G;</p>
+<p>p.Tyr4128*</p>
+<p>(603339.0002)</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.13552_13608del;</p>
+<p>57‐BP DEL, NT13552</p>
+<p>(603339.0003)</p>
+</td><td align="left" rowspan="1" colspan="1">27 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0011"><list-item><p>Situs inversus</p></list-item><list-item><p>Dextrocardia</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0012"><list-item><p>Primary ciliary dyskinesia with inflexible ciliary beating pattern and normal axonemal ultrastructure</p></list-item><list-item><p>Chronic respiratory infections (sinusitis, bronchitis)</p></list-item></list>
+</td><td align="left" rowspan="6" colspan="1">Schwabe et al. (<xref rid="mgg31358-bib-0022" ref-type="ref">2008</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient II‐3</td><td align="left" rowspan="1" colspan="1">25 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0013"><list-item><p>Situs solitus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0014"><list-item><p>Primary ciliary dyskinesia with inflexible ciliary beating pattern and normal axonemal ultrastructure</p></list-item><list-item><p>Chronic respiratory infections (sinusitis, bronchitis, pneumonia)</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient II‐4</td><td align="left" rowspan="1" colspan="1">24 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0015"><list-item><p>Situs solitus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0016"><list-item><p>Primary ciliary dyskinesia with inflexible ciliary beating pattern and normal axonemal ultrastructure</p></list-item><list-item><p>Chronic respiratory infections (sinusitis, bronchitis, pneumonia)</p></list-item><list-item><p>Bronchiectasis</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient II‐6</td><td align="left" rowspan="1" colspan="1">20 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0017"><list-item><p>Situs solitus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0018"><list-item><p>Chronic respiratory infections (sinusitis, bronchitis, pneumonia)</p></list-item><list-item><p>Bronchiectasis</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient II‐9</td><td align="left" rowspan="1" colspan="1">16 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0019"><list-item><p>Situs solitus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0020"><list-item><p>Primary ciliary dyskinesia with inflexible ciliary beating pattern and normal axonemal ultrastructure</p></list-item><list-item><p>Chronic respiratory infections (sinusitis, bronchitis, pneumonia)</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient II‐11</td><td align="left" rowspan="1" colspan="1">12 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0021"><list-item><p>Situs solitus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0022"><list-item><p>Primary ciliary dyskinesia with inflexible ciliary beating pattern and normal axonemal ultrastructure</p></list-item><list-item><p>Chronic respiratory infections (sinusitis, bronchitis, pneumonia)</p></list-item><list-item><p>Bronchiectasis</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient #730</td><td align="left" rowspan="1" colspan="1">
+<p>Compound Heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic> c.8719C&gt;T;</p>
+<p>p.Arg2907* (603,339.0004)</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic> c.7793C&gt;T; p.Pro2598Leu (603339.0005)</p>
+</td><td align="left" rowspan="1" colspan="1">4 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0023"><list-item><p>Situs solitus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0024"><list-item><p>Primary ciliary dyskinesia with rapid, erratic dyskinetic ciliary beating but normal ciliary ultrastructure</p></list-item><list-item><p>Neonatal respiratory symptoms</p></list-item><list-item><p>Chronic cough</p></list-item><list-item><p>Rhinitis</p></list-item><list-item><p>Otitis</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">Lucas et al. (<xref rid="mgg31358-bib-0018" ref-type="ref">2012</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient 1</td><td align="left" rowspan="1" colspan="1">
+<p>Compound Heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.2406G&gt;A; p.Trp802*</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.846G&gt;C; p.Met282Ile</p>
+</td><td align="left" rowspan="1" colspan="1">3.8 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0025"><list-item><p>Isolated right heart</p></list-item><list-item><p>Complete atrioventricular canal</p></list-item><list-item><p>Double outlet right ventricle</p></list-item><list-item><p>Atrial septal defect</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0026"><list-item><p>Heterotaxy</p></list-item><list-item><p>Abnormal ciliary function: immotile, discordant, and restricted</p></list-item></list>
+</td><td align="left" rowspan="6" colspan="1">Liu et al. (<xref rid="mgg31358-bib-0017" ref-type="ref">2019</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient 2</td><td align="left" rowspan="1" colspan="1">
+<p>Compound Heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.10379C&gt;A; p.Thr3460Lys</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.13273G&gt;A; p.Gly4425Ser</p>
+</td><td align="left" rowspan="1" colspan="1">4.4 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0027"><list-item><p>Congenital heart disease</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0028"><list-item><p>Heterotaxy</p></list-item><list-item><p>Abnormal ciliary movement: discordant and restricted</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient 3</td><td align="left" rowspan="1" colspan="1">
+<p>Compound Heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.1339G&gt;A; p.Gly447Arg</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.3470T&gt;G; p.Leu1157Arg</p>
+</td><td align="left" rowspan="1" colspan="1">5.4 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0029"><list-item><p>Congenital heart disease</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0030"><list-item><p>Heterotaxy</p></list-item><list-item><p>Abnormal ciliary movement: immotile and restricted</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient 4</td><td align="left" rowspan="1" colspan="1">
+<p>Compound Heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.6785T&gt;C; p.Ile2262Thr</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.11398G&gt;C; p.Asp3800His</p>
+</td><td align="left" rowspan="1" colspan="1">3.6 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0031"><list-item><p>Congenital heart disease</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0032"><list-item><p>Heterotaxy</p></list-item><list-item><p>Ciliary dysfunction: discordant and restricted</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient 5</td><td align="left" rowspan="1" colspan="1">
+<p>Compound Heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.8275T&gt;C; p.Phe2759Leu</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.13183C&gt;T; p.Arg4395*</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.5470dupC; p.Ser1823fs</p>
+</td><td align="left" rowspan="1" colspan="1">0.5 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0033"><list-item><p>Congenital heart disease</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0034"><list-item><p>Heterotaxy</p></list-item><list-item><p>Ciliary dysfunction: immotile and restricted</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient 6</td><td align="left" rowspan="1" colspan="1">
+<p>Compound Heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.10829A&gt;T; p.Asp3610Val</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.727A&gt;G; p.Ile243Val</p>
+</td><td align="left" rowspan="1" colspan="1">8.6 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0035"><list-item><p>Isolated right heart</p></list-item><list-item><p>Pulmonary atresia</p></list-item><list-item><p>Levo‐transposition of the great arteries</p></list-item><list-item><p>Atrial septal defect</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0036"><list-item><p>Heterotaxy</p></list-item><list-item><p>Abnormal ciliary function: immotile and restricted</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient 11057</td><td align="left" rowspan="1" colspan="1">
+<p>Homozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.13183C&gt;T; p.Arg4395Ter</p>
+</td><td align="left" rowspan="1" colspan="1">3 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0037"><list-item><p>Situs inversus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0038"><list-item><p>Probable primary ciliary dyskinesia: immotile cilia, complete absence of outer dynein arms</p></list-item><list-item><p>Neonatal respiratory distress syndrome</p></list-item><list-item><p>Rhinitis</p></list-item><list-item><p>Sinusitis</p></list-item><list-item><p>Otitis</p></list-item><list-item><p>Bronchitis without wheezing</p></list-item></list>
+</td><td align="left" rowspan="3" colspan="1">Boaretto et al. (<xref rid="mgg31358-bib-0004" ref-type="ref">2016</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient 11174</td><td align="left" rowspan="1" colspan="1">
+<p>Compound Heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.2753G&gt;T; p.Gly918Val</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.12796_12801delinsATA; p.Phe4266_Asn4267delinsIle</p>
+</td><td align="left" rowspan="1" colspan="1">10 years old</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0039"><list-item><p>Probable primary ciliary dyskinesia: normal ciliary ultrastructure, immotile and stiff cilia</p></list-item><list-item><p>Rhinitis</p></list-item><list-item><p>Sinusitis</p></list-item><list-item><p>Otitis</p></list-item><list-item><p>Bronchitis with wheezing</p></list-item><list-item><p>Cough</p></list-item><list-item><p>Asthma</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient 11228</td><td align="left" rowspan="1" colspan="1">
+<p>Compound Heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.9304G&gt;A; p.Gly3102Ser</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.4922C&gt;G; p.Ser1641*</p>
+</td><td align="left" rowspan="1" colspan="1">1 year old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0040"><list-item><p>Situs inversus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0041"><list-item><p>Probable primary ciliary dyskinesia: normal ciliary ultrastructure with atypical beating pattern</p></list-item><list-item><p>Rhinitis</p></list-item><list-item><p>Bronchitis without wheezing</p></list-item><list-item><p>Cough</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Patients A</td><td align="left" rowspan="1" colspan="1">
+<p>Compound heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.883‐1G&gt;A</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.4145G&gt;A; p.Trp1382*</p>
+</td><td align="left" rowspan="1" colspan="1">15 years and 5 months old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0042"><list-item><p>Situs inversus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0043"><list-item><p>Primary ciliary dyskinesia: swollen and compound cilia, abnormal nonflexible ciliary beating pattern with reduced cilium bending capacity, hyperkinetic beat of cilia, and immotile cilia</p></list-item><list-item><p>Chronic respiratory symptoms</p></list-item><list-item><p>Neonatal purulent rhinitis with frequent relapses</p></list-item><list-item><p>Chronic rhinosinusitis</p></list-item><list-item><p>Otitis</p></list-item><list-item><p>Bronchiectasis</p></list-item><list-item><p>Bronchiectasis and atelectasis of the left middle lobe associated with fibrotic areas and pan‐sinusitis</p></list-item></list>
+</td><td align="left" rowspan="3" colspan="1">Pifferi et al. (<xref rid="mgg31358-bib-0021" ref-type="ref">2010</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient B</td><td align="left" rowspan="1" colspan="1">
+<p>Compound heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.883‐1G&gt;A</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.4145G&gt;A; p.Trp1382*</p>
+</td><td align="left" rowspan="1" colspan="1">9 years and 4 months old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0044"><list-item><p>Situs inversus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0045"><list-item><p>Primary ciliary dyskinesia: swollen and compound cilia, abnormal nonflexible ciliary beating pattern with reduced cilium bending capacity, hyperkinetic beat of cilia, and immotile cilia</p></list-item><list-item><p>Chronic respiratory symptoms</p></list-item><list-item><p>Recurrent wheezy bronchitis</p></list-item><list-item><p>Pneumonia</p></list-item><list-item><p>Pan‐sinusitis and bronchioloectasis of the left middle lobe associated with fibrotic areas</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient C</td><td align="left" rowspan="1" colspan="1">
+<p>Compound heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.8135A&gt;G; p.His2712Arg</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.10284G&gt;A; p.Gly3429Arg</p>
+</td><td align="left" rowspan="1" colspan="1">8 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0046"><list-item><p>Situs inversus</p></list-item><list-item><p>Partial interatrial defect</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0047"><list-item><p>Primary ciliary dyskinesia: swollen and compound cilia, abnormal nonflexible ciliary beating pattern with reduced cilium bending capacity, hyperkinetic beat of cilia, and immotile cilia</p></list-item><list-item><p>Neonatal respiratory distress</p></list-item><list-item><p>Recurrent otitis</p></list-item><list-item><p>Pneumonia</p></list-item><list-item><p>Fibrotic area in the left middle lobe, maxillary and sphenoid sinusitis with agenesis of frontal sinuses</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">PCD623</td><td align="left" rowspan="1" colspan="1">
+<p>Homozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.4438C&gt;T; p. Arg1480*</p>
+</td><td align="left" rowspan="1" colspan="1">24 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0048"><list-item><p>Situs solitus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0049"><list-item><p>Primary ciliary dyskinesia: normal ultrastructure, dyskinetic and hyperkinetic beating pattern</p></list-item><list-item><p>Neonatal respiratory distress syndrome</p></list-item><list-item><p>Otitis</p></list-item><list-item><p>Bronchiectasis</p></list-item><list-item><p>Sinusitis</p></list-item></list>
+</td><td align="left" rowspan="14" colspan="1">Knowles et al. (<xref rid="mgg31358-bib-0010" ref-type="ref">2012</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">PCD1022</td><td align="left" rowspan="1" colspan="1">
+<p>Homozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.4333C&gt;T; Arg1445*</p>
+</td><td align="left" rowspan="1" colspan="1">4 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0050"><list-item><p>Situs solitus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0051"><list-item><p>Primary ciliary dyskinesia: normal ultrastructure</p></list-item><list-item><p>Neonatal respiratory distress syndrome</p></list-item><list-item><p>Otitis</p></list-item><list-item><p>Sinusitis</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">OP20‐II:1</td><td align="left" rowspan="1" colspan="1">
+<p>Homozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.11663G&gt;A; Arg3888His</p>
+</td><td align="left" rowspan="1" colspan="1">12 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0052"><list-item><p>Situs inversus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0053"><list-item><p>Primary ciliary dyskinesia</p></list-item><list-item><p>Otitis</p></list-item><list-item><p>Bronchiectasis</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">PCD108</td><td align="left" rowspan="1" colspan="1">
+<p>Compound heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.4516_4517delCT; p.Leu1506Serfs*10</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.7266+1G&gt;A; p.Thr2379_Gln2422del</p>
+</td><td align="left" rowspan="1" colspan="1">24 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0054"><list-item><p>Situs inversus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0055"><list-item><p>Primary ciliary dyskinesia: normal ultrastructure, dyskinetic and hyperkinetic cilia</p></list-item><list-item><p>Neonatal respiratory distress syndrome</p></list-item><list-item><p>Otitis</p></list-item><list-item><p>Sinusitis</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">PCD157</td><td align="left" rowspan="1" colspan="1">
+<p>Compound heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.6244C&gt;T; p.Arg2082*</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.11929G&gt;T; p.Glu3977*</p>
+</td><td align="left" rowspan="1" colspan="1">12 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0056"><list-item><p>Situs inversus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0057"><list-item><p>Primary ciliary dyskinesia: normal ultrastructure, dyskinetic and hyperkinetic beating pattern</p></list-item><list-item><p>Neonatal respiratory distress syndrome</p></list-item><list-item><p>Otitis</p></list-item><list-item><p>Bronchiectasis</p></list-item><list-item><p>Sinusitis</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">PCD761</td><td align="left" rowspan="1" colspan="1">
+<p>Compound heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.2275‐1G&gt;C; p.Tyr759_Glu889del</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.13213dC; p.Arg4405Alafs*1</p>
+</td><td align="left" rowspan="1" colspan="1">30 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0058"><list-item><p>Situs inversus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0059"><list-item><p>Primary ciliary dyskinesia: normal ultrastructure, dyskinetic and hyperkinetic beating pattern</p></list-item><list-item><p>Neonatal respiratory distress syndrome</p></list-item><list-item><p>Otitis</p></list-item><list-item><p>Bronchiectasis</p></list-item><list-item><p>Sinusitis</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">PCD919</td><td align="left" rowspan="1" colspan="1">
+<p>Compound heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.13065_67delCCT; p.4356delLeu</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.13075C&gt;T; p.Arg4359*</p>
+</td><td align="left" rowspan="1" colspan="1">8 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0060"><list-item><p>Situs ambiguous</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0061"><list-item><p>Primary ciliary dyskinesia: normal ultrastructure, dyskinetic and hyperkinetic beating pattern</p></list-item><list-item><p>Neonatal respiratory distress syndrome</p></list-item><list-item><p>Otitis</p></list-item><list-item><p>Bronchiectasis</p></list-item><list-item><p>Sinusitis</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">OP98‐II:1</td><td align="left" rowspan="1" colspan="1">
+<p>Compound heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.7914G&gt;C; p.Trp2604*</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.13333_34insACCA; p.Ile4445Asnfs*3</p>
+</td><td align="left" rowspan="1" colspan="1">20 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0062"><list-item><p>Situs inversus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0063"><list-item><p>Primary ciliary dyskinesia: normal ultrastructure, dyskinetic and hyperkinetic beating pattern</p></list-item><list-item><p>Otitis</p></list-item><list-item><p>Bronchiectasis</p></list-item><list-item><p>Sinusitis</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">PCD565</td><td align="left" rowspan="1" colspan="1">
+<p>Compound heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.5778+1G&gt;A; p.Val1821Thrfs*7</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.13061T&gt;A; p.Leu4354His</p>
+</td><td align="left" rowspan="1" colspan="1">7 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0064"><list-item><p>Situs inversus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0065"><list-item><p>Primary ciliary dyskinesia: normal ultrastructure, dyskinetic and hyperkinetic beating pattern</p></list-item><list-item><p>Neonatal respiratory distress syndrome</p></list-item><list-item><p>Otitis</p></list-item><list-item><p>Bronchiectasis</p></list-item><list-item><p>Sinusitis</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">PCD1077</td><td align="left" rowspan="1" colspan="1">
+<p>Compound heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.3901G&gt;T; p.Glu1301*</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.11804C&gt;T; p.Pro3935Leu</p>
+</td><td align="left" rowspan="1" colspan="1">2 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0066"><list-item><p>Situs inversus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0067"><list-item><p>Primary ciliary dyskinesia: normal ultrastructure</p></list-item><list-item><p>Neonatal respiratory distress syndrome</p></list-item><list-item><p>Otitis</p></list-item><list-item><p>Sinusitis</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">PCD1126</td><td align="left" rowspan="1" colspan="1">
+<p>Compound heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.12064G&gt;C; p.Ala4022Pro</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.13504_05insGAAGA; p.Thr4502Argfs*14</p>
+</td><td align="left" rowspan="1" colspan="1">42 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0068"><list-item><p>Situs solitus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0069"><list-item><p>Primary ciliary dyskinesia: normal ultrastructure, dyskinetic and hyperkinetic beating pattern</p></list-item><list-item><p>Bronchiectasis</p></list-item><list-item><p>Sinusitis</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">OP235‐II:2</td><td align="left" rowspan="1" colspan="1">
+<p>Compound heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.12697C&gt;T; p.Gln4233*</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.12980T&gt;C; p.Leu4327Ser</p>
+</td><td align="left" rowspan="1" colspan="1">21 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0070"><list-item><p>Situs inversus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0071"><list-item><p>Primary ciliary dyskinesia: normal ultrastructure, dyskinetic and hyperkinetic beating pattern</p></list-item><list-item><p>Neonatal respiratory distress syndrome</p></list-item><list-item><p>Otitis</p></list-item><list-item><p>Bronchiectasis</p></list-item><list-item><p>Sinusitis</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">OP41‐II:1</td><td align="left" rowspan="1" colspan="1">
+<p>Compound heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.350A&gt;T; p.Glu117Val</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.7148T&gt;C; p.Leu2383Pro</p>
+</td><td align="left" rowspan="1" colspan="1">13 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0072"><list-item><p>Situs inversus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0073"><list-item><p>Primary ciliary dyskinesia: normal ultrastructure, dyskinetic and hyperkinetic beating pattern</p></list-item><list-item><p>Neonatal respiratory distress syndrome</p></list-item><list-item><p>Otitis</p></list-item><list-item><p>Sinusitis</p></list-item></list>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">PCD812</td><td align="left" rowspan="1" colspan="1">
+<p>Compound heterozygote:</p>
+<p>Heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.5815G&gt;A; p.Gly1939Arg</p>
+<p>and heterozygous <italic toggle="yes">DNAH11</italic>
+</p>
+<p>c.13373C&gt;T; p.Pro4458Leu</p>
+</td><td align="left" rowspan="1" colspan="1">8 years old</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0074"><list-item><p>Situs inversus</p></list-item></list>
+</td><td align="left" rowspan="1" colspan="1">
+<list list-type="bullet" id="mgg31358-list-0075"><list-item><p>Primary ciliary dyskinesia</p></list-item><list-item><p>Neonatal respiratory distress syndrome</p></list-item><list-item><p>Otitis</p></list-item><list-item><p>Sinusitis</p></list-item></list>
+</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap><p>Prenatal genetic counseling must consider the phenotypic variations associated with gene mutations when reviewing possible outcomes with families. Specifically, isomerism demonstrates phenotypic variation, as in our case presentation, that may induce a greater negative emotional impact in the caregivers due to uncertainty. This necessitates genetic counseling that factors the psychological social and financial when reviewing a genetic diagnosis (Werner, Latal, Valsangiacomo Buechel, Beck, &amp; Landolt, <xref rid="mgg31358-bib-0026" ref-type="ref">2014</xref>). Werner et al. (<xref rid="mgg31358-bib-0026" ref-type="ref">2014</xref>) showed that the presence of a genetic disorder in a child with CHD significantly increased the perceived impact on the family (Werner et al., <xref rid="mgg31358-bib-0026" ref-type="ref">2014</xref>). Parents of children with CHD report a lower quality of life than parents of healthy children (Lawoko &amp; Soares, <xref rid="mgg31358-bib-0014" ref-type="ref">2003</xref>). This reduction in the quality of life has been determined by factors such as care‐giving time, sick‐leave, financial difficulties, psychological problems (distress and hopelessness), and social isolation (Lawoko &amp; Soares, <xref rid="mgg31358-bib-0013" ref-type="ref">2002</xref>, <xref rid="mgg31358-bib-0014" ref-type="ref">2003</xref>). The stress that a family endures when a child is born with a genetic disorder can be better managed through appropriate prenatal genetic counseling and expectation setting.</p><p>Prenatal detection rates of isomerism syndrome have improved drastically, and most cardiovascular anomalies can be defined with substantial accuracy by experienced fetal echocardiographers (Lim et al., <xref rid="mgg31358-bib-0016" ref-type="ref">2005</xref>). It is crucial to identify extracardiac findings during prenatal screening as these extracardiac anomalies have been found to contribute significantly to morbidity and mortality (Gottschalk et al., <xref rid="mgg31358-bib-0007" ref-type="ref">2016</xref>). Although the major contributing causes to mortality in fetuses with isomerism are cardiovascular malformations, extracardiac anomalies also have a significant impact on the outcome of newborns (Gottschalk et al., <xref rid="mgg31358-bib-0007" ref-type="ref">2016</xref>). In conjunction with complex cardiac defects and heterotaxy, both siblings presented with extracardiac anomalies. The first affected pregnancy presented with asplenia, a small midline stomach with a central liver, while the second child was stillborn and presented with polysplenia and bowel malrotation. Another important and common extracardiac anomaly in heterotaxy syndrome patients is biliary atresia, which has been found to be the most important extracardiac contributor to postnatal outcome with a high mortality and morbidity (Gottschalk et al., <xref rid="mgg31358-bib-0007" ref-type="ref">2016</xref>). Intestinal malformation, which has been seen in 70% of heterotaxy syndrome cases, was also suspected to cause midgut volvulus with potentially catastrophic consequences (Gottschalk et al., <xref rid="mgg31358-bib-0007" ref-type="ref">2016</xref>).</p><p>Some challenges exist with prenatal screening including the failed detection of extracardiac anomalies such as bowel obstruction, biliary atresia, immune dysfunction and anomalous pulmonary venous return, despite thorough inspection (Lim et al., <xref rid="mgg31358-bib-0016" ref-type="ref">2005</xref>) (Gottschalk et al., <xref rid="mgg31358-bib-0007" ref-type="ref">2016</xref>). Prenatal diagnosis of biliary atresia is also very difficult because the morphology of the gallbladder is highly variable, and the usefulness of enzyme analysis in the amniotic fluid is not clear (Gottschalk et al., <xref rid="mgg31358-bib-0007" ref-type="ref">2016</xref>). Finally, prenatal diagnosis of left isomerism has been reported to exist with a morphologically normal heart (De Paola et al., <xref rid="mgg31358-bib-0006" ref-type="ref">2009</xref>), further strengthening the value of extracardiac findings. Genetic counseling in families with heterotaxy should emphasize the degree of uncertainty that exists with postnatal presentation. The summary and strengths of the cases presented are: 1) the significant association between isomerism and underlying genetics with the novel likely pathogenic c.11662C&gt;T variant in <italic toggle="yes">DNAH11</italic> associated with disease, and 2) the importance of prenatal screening and genetic counseling once an abnormality indicating isomerism is detected during screening in order to ensure timely identification of genetic disease, as well as to allow for informative genetic counseling to aid in management decisions for the family.</p></sec><sec sec-type="COI-statement" id="mgg31358-sec-0009"><title>CONFLICT OF INTEREST</title><p>All authors declare that that there is no conflict of interest in connection with the work submitted.</p></sec><sec id="mgg31358-sec-0010"><title>AUTHOR CONTRIBUTION</title><p>VT, EG, and AN designed the work. VT provided the Figures 1 and 2. VT and EG provided the clinical information of the patient. AN compiled the summary of clinical information of the cases. AN and AE performed detailed literature review and developed the literature summary on Table 1. All authors offered a major contribution in the writing of the manuscript. VT and EG provided critical feedback on the manuscript. All authors approved the final version.</p></sec></body><back><ack id="mgg31358-sec-0008"><title>ACKNOWLEDGEMENTS</title><p>We thank the family that was involved in this study for their valuable cooperation.</p></ack><sec sec-type="data-availability" id="mgg31358-sec-0012"><title>DATA AVAILABILITY STATEMENT</title><p>All available clinical data are shared in the article.</p></sec><ref-list content-type="cited-references" id="mgg31358-bibl-0001"><title>REFERENCES</title><ref id="mgg31358-bib-0001"><mixed-citation publication-type="journal" id="mgg31358-cit-0001">
+<string-name name-style="western">
+<surname>Bamford</surname>, <given-names>R. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roessler</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burdine</surname>, <given-names>R. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Şaplakoğlu</surname>, <given-names>U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>dela Cruz</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Splitt</surname>, <given-names>M.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Shen</surname>, <given-names>M. M.</given-names>
+</string-name>(<year>2000</year>). <article-title>Loss‐of‐function mutations in the EGF‐CFC gene CFC1 are associated with human left‐right laterality defects</article-title>. <source xml:lang="en">Nature Genetics</source>, <volume>26</volume>, <fpage>365</fpage>–<lpage>369</lpage>.<pub-id pub-id-type="pmid">11062482</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/81695</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0002"><mixed-citation publication-type="journal" id="mgg31358-cit-0002">
+<string-name name-style="western">
+<surname>Bartoloni</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blouin</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pan</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gehrig</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maiti</surname>, <given-names>A. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scamuffa</surname>, <given-names>N.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Antonarakis</surname>, <given-names>S. E.</given-names>
+</string-name> (<year>2002</year>). <article-title>Mutations in the <italic toggle="yes">DNAH11</italic> (axonemal heavy chain dynein type 11) gene cause one form of situs inversus totalis and most likely primary ciliary dyskinesia</article-title>. <source xml:lang="en">Proceedings of the National Academy of Sciences</source>, <volume>99</volume>, <fpage>10282</fpage>–<lpage>10286</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.152337699</pub-id><pub-id pub-id-type="pmcid">PMC124905</pub-id><pub-id pub-id-type="pmid">12142464</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0003"><mixed-citation publication-type="journal" id="mgg31358-cit-0003">
+<string-name name-style="western">
+<surname>Bhaskar</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Galati</surname>, <given-names>J. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brooks</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oppido</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Konstantinov</surname>, <given-names>I. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brizard</surname>, <given-names>C. P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>d'Udekem</surname>, <given-names>Y.</given-names>
+</string-name> (<year>2015</year>). <article-title>Survival into adulthood of patients with atrial isomerism undergoing cardiac surgery</article-title>. <source xml:lang="en">The Journal of Thoracic and Cardiovascular Surgery</source>, <volume>149</volume>, <fpage>1509</fpage>–<lpage>1514</lpage>.<pub-id pub-id-type="pmid">25752370</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jtcvs.2015.01.038</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0004"><mixed-citation publication-type="journal" id="mgg31358-cit-0004">
+<string-name name-style="western">
+<surname>Boaretto</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Snijders</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Salvoro</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spalletta</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mostacciuolo</surname>, <given-names>M. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collura</surname>, <given-names>M.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Vazza</surname>, <given-names>G.</given-names>
+</string-name> (<year>2016</year>). <article-title>Diagnosis of primary ciliary dyskinesia by a targeted next‐generation sequencing panel</article-title>. <source xml:lang="en">The Journal of Molecular Diagnostics</source>, <volume>18</volume>, <fpage>912</fpage>–<lpage>922</lpage>.<pub-id pub-id-type="pmid">27637300</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jmoldx.2016.07.002</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0006"><mixed-citation publication-type="journal" id="mgg31358-cit-0006">
+<string-name name-style="western">
+<surname>De Paola</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ermito</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nahom</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dinatale</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pappalardo</surname>, <given-names>E. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carrara</surname>, <given-names>S.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Brizzi</surname>, <given-names>C.</given-names>
+</string-name> (<year>2009</year>). <article-title>Prenatal diagnosis of left isomerism with normal heart: A case report</article-title>. <source xml:lang="en">Journal of Prenatal Medicine</source>, <volume>3</volume>, <fpage>37</fpage>–<lpage>38</lpage>.<pub-id pub-id-type="pmid">22439041</pub-id><pub-id pub-id-type="pmcid">PMC3279108</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0007"><mixed-citation publication-type="journal" id="mgg31358-cit-0007">
+<string-name name-style="western">
+<surname>Gottschalk</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stressig</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ritgen</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Herberg</surname>, <given-names>U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Breuer</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vorndamme</surname>, <given-names>A.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Berg</surname>, <given-names>C.</given-names>
+</string-name> (<year>2016</year>). <article-title>Extracardiac anomalies in prenatally diagnosed heterotaxy syndrome</article-title>. <source xml:lang="en">Ultrasound in Obstetrics &amp; Gynecology</source>, <volume>47</volume>, <fpage>443</fpage>–<lpage>449</lpage>.<pub-id pub-id-type="pmid">25847110</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/uog.14871</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0008"><mixed-citation publication-type="journal" id="mgg31358-cit-0008">
+<string-name name-style="western">
+<surname>Jacobs</surname>, <given-names>J. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anderson</surname>, <given-names>R. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weinberg</surname>, <given-names>P. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walters</surname>, <given-names>H. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tchervenkov</surname>, <given-names>C. I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Del Duca</surname>, <given-names>D.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Gaynor</surname>, <given-names>J. W.</given-names>
+</string-name> (<year>2007</year>). <article-title>The nomenclature, definition and classification of cardiac structures in the setting of heterotaxy</article-title>. <source xml:lang="en">Cardiology in the Young</source>, <volume>17</volume>, <fpage>1</fpage>–<lpage>28</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S1047951107001138</pub-id><pub-id pub-id-type="pmid">18039396</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0009"><mixed-citation publication-type="journal" id="mgg31358-cit-0009">
+<string-name name-style="western">
+<surname>Kaasinen</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aittomäki</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eronen</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vahteristo</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karhu</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mecklin</surname>, <given-names>J. P.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Lehtonen</surname>, <given-names>R.</given-names>
+</string-name> (<year>2010</year>). <article-title>Recessively inherited right atrial isomerism caused by mutations in growth/differentiation factor 1 (GDF1)</article-title>. <source xml:lang="en">Human Molecular Genetics</source>, <volume>19</volume>, <fpage>2747</fpage>–<lpage>2753</lpage>.<pub-id pub-id-type="pmid">20413652</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/hmg/ddq164</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0010"><mixed-citation publication-type="journal" id="mgg31358-cit-0010">
+<string-name name-style="western">
+<surname>Knowles</surname>, <given-names>M. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carson</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>, <given-names>T. W.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>A. M.</given-names>
+</string-name> (<year>2012</year>). <article-title>Mutations of DNAH11 in primary ciliary dyskinesia patients with normal ciliary ultrastructure</article-title>. <source xml:lang="en">Thorax</source>, <volume>67</volume>, <fpage>433</fpage>–<lpage>441</lpage>.<pub-id pub-id-type="pmid">22184204</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2011-200301</pub-id><pub-id pub-id-type="pmcid">PMC3739700</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0011"><mixed-citation publication-type="journal" id="mgg31358-cit-0011">
+<string-name name-style="western">
+<surname>Kosaki</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kosaki</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bassi</surname>, <given-names>M. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lewin</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Belmont</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schauer</surname>, <given-names>G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Casey</surname>, <given-names>B.</given-names>
+</string-name> (<year>1999</year>). <article-title>Characterization and mutation analysis of human LEFTY A and LEFTY B, homologues of murine genes implicated in left‐right axis development</article-title>. <source xml:lang="en">The American Journal of Human Genetics</source>, <volume>64</volume>, <fpage>712</fpage>–<lpage>721</lpage>.<pub-id pub-id-type="pmid">10053005</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1086/302289</pub-id><pub-id pub-id-type="pmcid">PMC1377788</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0012"><mixed-citation publication-type="journal" id="mgg31358-cit-0012">
+<string-name name-style="western">
+<surname>Kosaki</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gebbia</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kosaki</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lewin</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bowers</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Towbin</surname>, <given-names>J. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Casey</surname>, <given-names>B.</given-names>
+</string-name> (<year>1999</year>). <article-title>Left–right axis malformations associated with mutations in ACVR2B, the gene for human activin receptor type IIB</article-title>. <source xml:lang="en">American Journal of Medical Genetics</source>, <volume>82</volume>, <fpage>70</fpage>–<lpage>76</lpage>.<pub-id pub-id-type="pmid">9916847</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/(sici)1096-8628(19990101)82:1&lt;70::aid-ajmg14&gt;3.0.co;2-y</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0013"><mixed-citation publication-type="journal" id="mgg31358-cit-0013">
+<string-name name-style="western">
+<surname>Lawoko</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Soares</surname>, <given-names>J. J.</given-names>
+</string-name> (<year>2002</year>). <article-title>Distress and hopelessness among parents of children with congenital heart disease, parents of children with other diseases, and parents of healthy children</article-title>. <source xml:lang="en">Journal of Psychosomatic Research</source>, <volume>52</volume>, <fpage>193</fpage>–<lpage>208</lpage>.<pub-id pub-id-type="pmid">11943238</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0022-3999(02)00301-x</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0014"><mixed-citation publication-type="journal" id="mgg31358-cit-0014">
+<string-name name-style="western">
+<surname>Lawoko</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Soares</surname>, <given-names>J. J.</given-names>
+</string-name> (<year>2003</year>). <article-title>Quality of life among parents of children with congenital heart disease, parents of children with other diseases and parents of healthy children</article-title>. <source xml:lang="en">Quality of Life Research</source>, <volume>12</volume>, <fpage>655</fpage>–<lpage>666</lpage>.<pub-id pub-id-type="pmid">14516175</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1023/a:1025114331419</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0015"><mixed-citation publication-type="journal" id="mgg31358-cit-0015">
+<string-name name-style="western">
+<surname>Lek</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karczewski</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Minikel</surname>, <given-names>E.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>MacArthur</surname>, <given-names>D. G.</given-names>
+</string-name> (<year>2016</year>). <article-title>Analysis of protein‐coding genetic variation in 60,706 humans</article-title>. <source xml:lang="en">Nature</source>, <volume>536</volume>, <fpage>285</fpage>–<lpage>291</lpage>.<pub-id pub-id-type="pmid">27535533</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature19057</pub-id><pub-id pub-id-type="pmcid">PMC5018207</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0016"><mixed-citation publication-type="journal" id="mgg31358-cit-0016">
+<string-name name-style="western">
+<surname>Lim</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCrindle</surname>, <given-names>B. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smallhorn</surname>, <given-names>J. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Golding</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caldarone</surname>, <given-names>C. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taketazu</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Jaeggi</surname>, <given-names>E. T.</given-names>
+</string-name> (<year>2005</year>). <article-title>Clinical features, management, and outcome of children with fetal and postnatal diagnoses of isomerism syndromes</article-title>. <source xml:lang="en">Circulation</source>, <volume>112</volume>, <fpage>2454</fpage>–<lpage>2461</lpage>.<pub-id pub-id-type="pmid">16216960</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/CIRCULATIONAHA.105.552364</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0017"><mixed-citation publication-type="journal" id="mgg31358-cit-0017">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhan</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ma</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ma</surname>, <given-names>D.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Huang</surname>, <given-names>G.</given-names>
+</string-name> (<year>2019</year>). <article-title>DNAH11 variants and its association with congenital heart disease and heterotaxy syndrome</article-title>. <source xml:lang="en">Scientific Reports</source>, <volume>9</volume>, <fpage>6683</fpage>.<pub-id pub-id-type="pmid">31040315</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-019-43109-6</pub-id><pub-id pub-id-type="pmcid">PMC6491566</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0018"><mixed-citation publication-type="journal" id="mgg31358-cit-0018">
+<string-name name-style="western">
+<surname>Lucas</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adam</surname>, <given-names>E. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goggin</surname>, <given-names>P. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jackson</surname>, <given-names>C. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Powles‐Glover</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patel</surname>, <given-names>S. H.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Lackie</surname>, <given-names>P. M.</given-names>
+</string-name> (<year>2012</year>). <article-title>Static respiratory cilia associated with mutations in <italic toggle="yes">Dnahc11</italic>/<italic toggle="yes">DNAH11</italic>: A mouse model of PCD</article-title>. <source xml:lang="en">Human Mutation</source>, <volume>33</volume>, <fpage>495</fpage>–<lpage>503</lpage>.<pub-id pub-id-type="pmid">22102620</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/humu.22001</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0019"><mixed-citation publication-type="journal" id="mgg31358-cit-0019">
+<string-name name-style="western">
+<surname>Mohapatra</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Casey</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ho‐Dawson</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fernbach</surname>, <given-names>S. D.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Towbin</surname>, <given-names>J. A.</given-names>
+</string-name> (<year>2008</year>). <article-title>Identification and functional characterization of NODAL rare variants in heterotaxy and isolated cardiovascular malformations</article-title>. <source xml:lang="en">Human Molecular Genetics</source>, <volume>18</volume>, <fpage>861</fpage>–<lpage>871</lpage>.<pub-id pub-id-type="pmid">19064609</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/hmg/ddn411</pub-id><pub-id pub-id-type="pmcid">PMC2722226</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0020"><mixed-citation publication-type="journal" id="mgg31358-cit-0020">
+<string-name name-style="western">
+<surname>Pan</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCaskill</surname>, <given-names>C. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>, <given-names>K. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hicks</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Casey</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaffer</surname>, <given-names>L. G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Craigen</surname>, <given-names>W. J.</given-names>
+</string-name> (<year>1998</year>). <article-title>Paternal isodisomy of chromosome 7 associated with complete situs inversus and immotile cilia</article-title>. <source xml:lang="en">American Journal of Human Genetics</source>, <volume>62</volume>, <fpage>1551</fpage>–<lpage>1555</lpage>.<pub-id pub-id-type="pmid">9585585</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1086/301857</pub-id><pub-id pub-id-type="pmcid">PMC1377136</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0021"><mixed-citation publication-type="journal" id="mgg31358-cit-0021">
+<string-name name-style="western">
+<surname>Pifferi</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Michelucci</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Conidi</surname>, <given-names>M. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cangiotti</surname>, <given-names>A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simi</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Macchia</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Boner</surname>, <given-names>A. L.</given-names>
+</string-name> (<year>2010</year>). <article-title>New DNAH11 mutations in primary ciliary dyskinesia with normal axonemal ultrastructure</article-title>. <source xml:lang="en">European Respiratory Journal</source>, <volume>35</volume>, <fpage>1413</fpage>–<lpage>1416</lpage>.<pub-id pub-id-type="pmid">20513915</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00186209</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0022"><mixed-citation publication-type="journal" id="mgg31358-cit-0022">
+<string-name name-style="western">
+<surname>Schwabe</surname>, <given-names>G. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoffmann</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loges</surname>, <given-names>N. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Birker</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rossier</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Santi</surname>, <given-names>M. M.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Bartoloni</surname>, <given-names>L.</given-names>
+</string-name> (<year>2008</year>). <article-title>Primary ciliary dyskinesia associated with normal axoneme ultrastructure is caused by <italic toggle="yes">DNAH11</italic> mutations</article-title>. <source xml:lang="en">Human Mutation</source>, <volume>29</volume>, <fpage>289</fpage>–<lpage>298</lpage>.<pub-id pub-id-type="pmid">18022865</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/humu.20656</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0023"><mixed-citation publication-type="journal" id="mgg31358-cit-0023">
+<string-name name-style="western">
+<surname>Shiraishi</surname>, <given-names>I.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ichikawa</surname>, <given-names>H.</given-names>
+</string-name> (<year>2012</year>). <article-title>Human heterotaxy syndrome</article-title>. <source xml:lang="en">Circulation Journal</source>, <volume>76</volume>, <fpage>2066</fpage>–<lpage>2075</lpage>.<pub-id pub-id-type="pmid">22864291</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1253/circj.cj-12-0957</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0024"><mixed-citation publication-type="journal" id="mgg31358-cit-0024">
+<string-name name-style="western">
+<surname>Sutherland</surname>, <given-names>M. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ware</surname>, <given-names>S. M.</given-names>
+</string-name> (<year>2009</year>). <article-title>Disorders of left–right asymmetry: Heterotaxy and situs inversus</article-title>. <source xml:lang="en">American Journal of Medical Genetics Part C: Seminars in Medical Genetics</source>, <volume>151</volume>, <fpage>307</fpage>–<lpage>317</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ajmg.c.30228</pub-id><pub-id pub-id-type="pmid">19876930</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0025"><mixed-citation publication-type="journal" id="mgg31358-cit-0025">
+<string-name name-style="western">
+<surname>Vanlerberghe</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petit</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Malan</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vincent‐Delorme</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bouquillon</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boute</surname>, <given-names>O.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Cuisset</surname>, <given-names>J. M.</given-names>
+</string-name> (<year>2015</year>). <article-title>15q11. 2 microdeletion (BP1–BP2) and developmental delay, behaviour issues, epilepsy and congenital heart disease: A series of 52 patients</article-title>. <source xml:lang="en">European Journal of Medical Genetics</source>, <volume>58</volume>, <fpage>140</fpage>–<lpage>147</lpage>.<pub-id pub-id-type="pmid">25596525</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ejmg.2015.01.002</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0026"><mixed-citation publication-type="journal" id="mgg31358-cit-0026">
+<string-name name-style="western">
+<surname>Werner</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Latal</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valsangiacomo Buechel</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beck</surname>, <given-names>I.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Landolt</surname>, <given-names>M. A.</given-names>
+</string-name> (<year>2014</year>). <article-title>The impact of an infant's severe congenital heart disease on the family: A prospective cohort study</article-title>. <source xml:lang="en">Congenital Heart Disease</source>, <volume>9</volume>, <fpage>203</fpage>–<lpage>210</lpage>.<pub-id pub-id-type="pmid">23870136</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/chd.12123</pub-id></mixed-citation></ref><ref id="mgg31358-bib-0027"><mixed-citation publication-type="journal" id="mgg31358-cit-0027">
+<string-name name-style="western">
+<surname>Zhu</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harutyunyan</surname>, <given-names>K. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peng</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schwartz</surname>, <given-names>R. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Belmont</surname>, <given-names>J. W.</given-names>
+</string-name> (<year>2007</year>). <article-title>Identification of a novel role of ZIC3 in regulating cardiac development</article-title>. <source xml:lang="en">Human Molecular Genetics</source>, <volume>16</volume>, <fpage>1649</fpage>–<lpage>1660</lpage>.<pub-id pub-id-type="pmid">17468179</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/hmg/ddm106</pub-id></mixed-citation></ref></ref-list></back></article>

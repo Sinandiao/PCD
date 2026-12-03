@@ -1,0 +1,152 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | FOXJ1 transcriptional targets in human airway cells and impaired multiciliogenesis in FOXJ1-associated primary ciliary dyskinesia |\n| PMID                       | 42089308 |\n| DOI                        | 10.1093/ajrcmb/aanag071 |\n| Publication year           | 2026 |\n| Country                    | France (implied by patient origins and institutional affiliations) |\n| Study design               | Case series / Molecular characterization study |\n| Total study population     | 3 PCD patients + controls (not fully enumerated, but RNA-seq used 3 controls) |\n| PCD population             | 3 |\n| Non-PCD/control population | Not explicitly totalled, but at least 3 for RNA-seq; others mentioned as 'non-PCD-affected individuals' |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed individual-level clinical data (Table 1), diagnostic test results (Table 2), and genetic variants for 3 distinct patients with explicit identifiers (DCP521, 17GM00680, 8821GM000400). Clinical phenotypes and diagnostic findings are clearly linked to these specific individuals. |\n| Main limitation               | Limited number of patients (N=3). Some temporal data (age at first symptom vs diagnosis) is aggregated or inferred from 'age at PCD diagnosis'. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 3                                       | Table 1, Table 2, Text |\n| Age                 | Yes          | Individual | 3                                       | Table 1 (Age at PCD diagnosis) |\n| Sex                 | Yes          | Individual | 3                                       | Table 1 |\n| Birth history       | Partial      | Individual | 3                                       | Table 1 (Consanguinity), Text (De novo status) |\n| Clinical phenotypes | Yes          | Individual | 3                                       | Table 1 (Airway disease, Laterality, Fertility, Hydrocephalus) |\n| Neonatal history    | Yes          | Individual | 2                                       | Table 1 (NNRD listed for DCP521 and 17GM00680) |\n| Situs abnormalities | Yes          | Individual | 3                                       | Table 1 (Laterality defect) |\n| nNO                 | Yes          | Individual | 2                                       | Table 2 (Values for DCP521, 17GM00680; NP for 8821GM000400) |\n| TEM                 | Yes          | Individual | 3                                       | Table 2 (Results for all 3) |\n| HSVM                | Yes          | Individual | 2                                       | Table 2 (CBF/HSVM for DCP521, 17GM00680; NP for 8821GM000400) |\n| IF                  | Partial      | Individual | 2                                       | Text/Figure 2 (DCP521 and 17GM00680 analyzed; 8821GM000400 not explicitly detailed in IF section text provided) |\n| Genetic variants    | Yes          | Individual | 3                                       | Table 1, Text |\n| Final diagnosis     | Yes          | Individual | 3                                       | Table 1, Text (PCD + Hydrocephalus) |\n| Symptom onset       | Partial      | Individual | 3                                       | Table 1 (Hydrocephalus age at diagnosis given; Airway symptoms described generally) |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 3.\n2. Number of individually identifiable patients: 3.\n3. Number of patients with individual clinical phenotype information: 3.\n4. Number of patients with individual diagnostic information: 3 (TEM for all; nNO/HSVM for 2).\n5. Number of patients with both individual clinical and diagnostic information: 3.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 3 (Clinical features like NNRD, chronic bronchitis, etc., are listed per patient).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"identified the same novel heterozygous pathogenic variant... in 2 unrelated patients... 1 male (DCP521) and 1 female (17GM00680)... A third unrelated female patient (8821GM000400)...\" | Results | Explicit unique IDs assigned to each patient. |\n| Clinical Phenotype Linkage | Table 1 lists \"Lower Airway Disease\" (e.g., NNRD, Chronic bronchitis) specifically for DCP521, 17GM00680, and 8821GM000400. | Table 1 | Individual clinical symptoms are attributed to specific patient rows. |\n| Diagnostic Linkage | Table 2 lists Nasal NO, CBF, HSVM, and TEM results for DCP521, 17GM00680, and 8821GM000400. | Table 2 | Diagnostic test results are linked to specific patient IDs. |\n| Genetic Linkage | \"c.[867dup];[=]p.[(Ser290Glnfs*12)];[=]\" listed for DCP521 and 17GM00680 in Table 1. | Table 1 | Genotypes are linked to specific patients. |\n| Temporal Info | \"Sex (age at PCD diagnosis)\" column in Table 1 shows ages 6, 31, 27. \"Hydrocephalus (age at diagnosis)\" shows 11 years, 3 months, childhood. | Table 1 | Age at diagnosis is available for specific patients. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplemental methods, Figure S1-S7, Tables S3-S5, Movies S1-S3).\n- **Content included in Markdown:** No, only references to them are present.\n- **Potential additional patient data:** Likely contains raw sequencing data, additional control comparisons, and possibly more detailed segregation analysis or extended clinical notes.\n- **Requires further review:** No, the main text and tables provide sufficient patient-level data for A1 classification. Supplementary materials would enhance depth but are not strictly necessary for basic extraction.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides a clear, tabulated set of individual patient records including demographics, specific clinical phenotypes (respiratory, laterality, hydrocephalus), diagnostic test results (nNO, TEM, HSVM), and genetic variants. The linkage between these data points is explicit via patient identifiers.",
+  "assessment": {
+    "publication_id": null,
+    "title": "FOXJ1 transcriptional targets in human airway cells and impaired multiciliogenesis in FOXJ1-associated primary ciliary dyskinesia",
+    "doi": "10.1093/ajrcmb/aanag071",
+    "pmid": "42089308",
+    "publication_year": 2026,
+    "country": "France",
+    "study_design": "Case series / Molecular characterization study",
+    "study_population": {
+      "total_population": null,
+      "pcd_population": 3,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article provides detailed individual-level clinical data (Table 1), diagnostic test results (Table 2), and genetic variants for 3 distinct patients with explicit identifiers (DCP521, 17GM00680, 8821GM000400). Clinical phenotypes and diagnostic findings are clearly linked to these specific individuals.",
+      "main_limitation": "Limited number of patients (N=3). Some temporal data (age at first symptom vs diagnosis) is aggregated or inferred from 'age at PCD diagnosis'.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 3,
+      "patients_with_individual_phenotypes": 3,
+      "patients_with_individual_diagnostic_data": 3,
+      "patients_with_linked_clinical_and_diagnostic_data": 3,
+      "patients_with_pre_diagnostic_information": 3
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "HSVM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "IF": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 3
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 lists specific airway diseases (e.g., NNRD, Chronic bronchitis) and laterality defects for each patient prior to or leading up to diagnosis. Age at diagnosis is provided.",
+      "limitations": "Exact age at first symptom onset is not always distinguished from age at diagnosis, though neonatal respiratory distress implies early onset."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "identified the same novel heterozygous pathogenic variant... in 2 unrelated patients... 1 male (DCP521) and 1 female (17GM00680)... A third unrelated female patient (8821GM000400)...",
+        "section_or_table": "Results",
+        "interpretation": "Explicit unique IDs assigned to each patient."
+      },
+      {
+        "judgment": "Clinical Phenotype Linkage",
+        "original_text": "Table 1 lists \"Lower Airway Disease\" (e.g., NNRD, Chronic bronchitis) specifically for DCP521, 17GM00680, and 8821GM000400.",
+        "section_or_table": "Table 1",
+        "interpretation": "Individual clinical symptoms are attributed to specific patient rows."
+      },
+      {
+        "judgment": "Diagnostic Linkage",
+        "original_text": "Table 2 lists Nasal NO, CBF, HSVM, and TEM results for DCP521, 17GM00680, and 8821GM000400.",
+        "section_or_table": "Table 2",
+        "interpretation": "Diagnostic test results are linked to specific patient IDs."
+      },
+      {
+        "judgment": "Genetic Linkage",
+        "original_text": "\"c.[867dup];[=]p.[(Ser290Glnfs*12)];[=]\" listed for DCP521 and 17GM00680 in Table 1.",
+        "section_or_table": "Table 1",
+        "interpretation": "Genotypes are linked to specific patients."
+      },
+      {
+        "judgment": "Temporal Info",
+        "original_text": "\"Sex (age at PCD diagnosis)\" column in Table 1 shows ages 6, 31, 27. \"Hydrocephalus (age at diagnosis)\" shows 11 years, 3 months, childhood.",
+        "section_or_table": "Table 1",
+        "interpretation": "Age at diagnosis is available for specific patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article provides a clear, tabulated set of individual patient records including demographics, specific clinical phenotypes (respiratory, laterality, hydrocephalus), diagnostic test results (nNO, TEM, HSVM), and genetic variants. The linkage between these data points is explicit via patient identifiers."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "42089308",
+    "model": "qwen3.8-flash",
+    "content_sha256": "7b6b346658ec1e0174ac079fcddfea6ae26603e92a60acd1eac064fd72c3c4df",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:58.444574+00:00"
+  }
+}

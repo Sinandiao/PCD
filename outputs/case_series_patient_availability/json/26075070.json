@@ -1,0 +1,170 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Kartagener’s syndrome: review of a case series |\n| PMID                       | 26075070 |\n| DOI                        | 10.1186/s40248-015-0015-2 |\n| Publication year           | 2015 |\n| Country                    | Italy (Inferred from author affiliations/PMC, though not explicitly stated in text) |\n| Study design               | Case series / Retrospective review |\n| Total study population     | 8 patients |\n| PCD population             | 8 patients (Kartagener Syndrome is a subset of PCD) |\n| Non-PCD/control population | Not reported |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article presents 8 distinct case reports (Case 1 through Case 8). Each case contains individual demographic data, detailed clinical history, specific diagnostic findings (TEM results), and follow-up outcomes. The linkage between the patient identifier (e.g., \"Case 1\") and their specific clinical/genetic/diagnostic data is explicit and unambiguous. |\n| Main limitation               | Genetic testing (sequencing) was not performed; diagnosis relies on TEM ultrastructure. Some temporal details (exact age at onset vs current age) require inference but are generally clear. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 8                                       | Case Reports section headers |\n| Age                 | Yes          | Individual | 8                                       | First sentence of each case report |\n| Sex                 | Yes          | Individual | 8                                       | First sentence of each case report |\n| Birth history       | Partial      | Individual | 8 (Consanguinity status)                | First sentence of each case report |\n| Clinical phenotypes | Yes          | Individual | 8                                       | Body of each case report |\n| Neonatal history    | Unclear      | Individual | 0                                       | Not explicitly reported for most cases |\n| Situs abnormalities | Yes          | Individual | 6                                       | ECG/Chest CT findings in cases 1, 2, 3, 4, 6, 7 |\n| nNO                 | No           | Not reported | 0                                       | Mentioned in intro/discussion as a test, but no values reported for these patients |\n| TEM                 | Yes          | Individual | 8                                       | Nasal brushing results in each case report |\n| HSVM                | No           | Not reported | 0                                       | Not performed/reported |\n| IF                  | No           | Not reported | 0                                       | Not performed/reported |\n| Genetic variants    | No           | Not reported | 0                                       | Only TEM defects reported; no gene sequencing |\n| Final diagnosis     | Yes          | Individual | 8                                       | Conclusions/Discussion imply KS diagnosis based on triad + TEM |\n| Symptom onset       | Partial      | Individual | 8                                       | Descriptions like \"since childhood\" or \"past X years\" |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 8.\n2. Number of individually identifiable patients: 8.\n3. Number of patients with individual clinical phenotype information: 8.\n4. Number of patients with individual diagnostic information: 8 (TEM).\n5. Number of patients with both individual clinical and diagnostic information: 8.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 8.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"We studied 8 consecutive KS patients... Case 1... Case 2...\" | Patients and methods / Case reports | Explicit numbering allows individual tracking. |\n| Demographics (Case 1) | \"This was a 30-year-old non-smoker male, born by non-consanguineous parents.\" | Case 1 | Individual age, sex, and family history available. |\n| Clinical Phenotype (Case 1) | \"recurrent episodes of common cold, sneezing, and cough with expectoration for the past 10 years... grade 2 digital clubbing... bilateral wheeze\" | Case 1 | Specific respiratory symptoms and signs linked to Patient 1. |\n| Diagnostic Finding (Case 1) | \"Electrocardiogram showed evidence of dextrocardia... Chest CT scan... revealed dextrocardia, and diffuse bronchiectasis.\" | Case 1 | Imaging and ECG results linked to Patient 1. |\n| TEM Finding (Case 1) | \"In 2007 the nasal brushing was performed, with demonstration of 100% cilia lacking of inner dynein arm associated with axonemal disorganization in 60% of the cilia\" | Case 1 | Specific ultrastructural defect linked to Patient 1. |\n| Outcome (Case 1) | \"The patient died in 2010.\" | Case 1 | Mortality outcome linked to Patient 1. |\n| Clinical Phenotype (Case 6) | \"mental retardation due to perinatal hypoxemia... Acinetobacter Iwoffii infection... dextrocardia, diffuse bronchiectasis\" | Case 6 | Complex phenotype including comorbidities and specific pathogen linked to Patient 6. |\n| TEM Finding (Case 6) | \"showing all cilia with both dynein arms. About 60% of cilia displayed aberrant number and/or localization of central or peripheral microtubules\" | Case 6 | Distinct TEM defect (ODA/IDA present, transposition defect) linked to Patient 6. |\n| Group Level Limitation | \"The incidence of abnormal cilia was expressed as a percentage.\" | Methods | While percentages are given, they are applied to specific patients in the case reports (e.g., \"100% cilia lacking...\" for Case 1), preserving individual linkage. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** No supplementary files are mentioned in the provided markdown.\n- **Content included:** N/A.\n- **Potential additional data:** None expected beyond what is in the main text.\n- **Revision needed:** No.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides high-quality, individualized case reports for 8 patients. It links demographics, detailed clinical history (symptoms, physical exam, imaging), and definitive diagnostic results (TEM ultrastructure) to specific patient identifiers. This structure is ideal for constructing a patient-level dataset where clinical phenotypes can be correlated with diagnostic findings.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Kartagener’s syndrome: review of a case series",
+    "doi": "10.1186/s40248-015-0015-2",
+    "pmid": "26075070",
+    "publication_year": 2015,
+    "country": null,
+    "study_design": "Case series",
+    "study_population": {
+      "total_population": 8,
+      "pcd_population": 8,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Explicitly extractable patient-level clinical data. 8 distinct cases with individual demographics, clinical phenotypes, and diagnostic (TEM) findings clearly linked to patient identifiers.",
+      "main_limitation": "No genetic sequencing data; reliance on TEM for diagnosis.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 8,
+      "patients_with_individual_phenotypes": 8,
+      "patients_with_individual_diagnostic_data": 8,
+      "patients_with_linked_clinical_and_diagnostic_data": 8,
+      "patients_with_pre_diagnostic_information": 8
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "neonatal_history": {
+        "availability": "Unclear",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 6
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 8
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": null,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Each case report details symptoms prior to the 2006-2008 diagnostic workup (e.g., 'cough with expectoration for the past 10 years', 'recurrent episodes... since childhood').",
+      "limitations": "Exact dates of symptom onset are often relative ('past X years') rather than absolute calendar dates."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "We studied 8 consecutive KS patients... Case 1... Case 2...",
+        "section_or_table": "Patients and methods / Case reports",
+        "interpretation": "Explicit numbering allows individual tracking."
+      },
+      {
+        "judgment": "Demographics (Case 1)",
+        "original_text": "This was a 30-year-old non-smoker male, born by non-consanguineous parents.",
+        "section_or_table": "Case 1",
+        "interpretation": "Individual age, sex, and family history available."
+      },
+      {
+        "judgment": "Clinical Phenotype (Case 1)",
+        "original_text": "recurrent episodes of common cold, sneezing, and cough with expectoration for the past 10 years... grade 2 digital clubbing... bilateral wheeze",
+        "section_or_table": "Case 1",
+        "interpretation": "Specific respiratory symptoms and signs linked to Patient 1."
+      },
+      {
+        "judgment": "Diagnostic Finding (Case 1)",
+        "original_text": "Electrocardiogram showed evidence of dextrocardia... Chest CT scan... revealed dextrocardia, and diffuse bronchiectasis.",
+        "section_or_table": "Case 1",
+        "interpretation": "Imaging and ECG results linked to Patient 1."
+      },
+      {
+        "judgment": "TEM Finding (Case 1)",
+        "original_text": "In 2007 the nasal brushing was performed, with demonstration of 100% cilia lacking of inner dynein arm associated with axonemal disorganization in 60% of the cilia",
+        "section_or_table": "Case 1",
+        "interpretation": "Specific ultrastructural defect linked to Patient 1."
+      },
+      {
+        "judgment": "Outcome (Case 1)",
+        "original_text": "The patient died in 2010.",
+        "section_or_table": "Case 1",
+        "interpretation": "Mortality outcome linked to Patient 1."
+      },
+      {
+        "judgment": "Clinical Phenotype (Case 6)",
+        "original_text": "mental retardation due to perinatal hypoxemia... Acinetobacter Iwoffii infection... dextrocardia, diffuse bronchiectasis",
+        "section_or_table": "Case 6",
+        "interpretation": "Complex phenotype including comorbidities and specific pathogen linked to Patient 6."
+      },
+      {
+        "judgment": "TEM Finding (Case 6)",
+        "original_text": "showing all cilia with both dynein arms. About 60% of cilia displayed aberrant number and/or localization of central or peripheral microtubules",
+        "section_or_table": "Case 6",
+        "interpretation": "Distinct TEM defect (ODA/IDA present, transposition defect) linked to Patient 6."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "Suitable for detailed patient-level clinical data extraction due to clear linkage of individual demographics, clinical history, and diagnostic TEM results for 8 distinct patients."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "26075070",
+    "model": "qwen3.8-flash",
+    "content_sha256": "155972c83d8f2c861d964518fc68ecdae296e97abe5bd7d9587f7de1a4ad7492",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:14.715555+00:00"
+  }
+}

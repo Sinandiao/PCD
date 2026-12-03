@@ -1,0 +1,1057 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul27177" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11601015</article-id><article-id pub-id-type="pmcid-ver">PMC11601015.1</article-id><article-id pub-id-type="pmcaid">11601015</article-id><article-id pub-id-type="pmcaiid">11601015</article-id><article-id pub-id-type="pmid">39031489</article-id><article-id pub-id-type="doi">10.1002/ppul.27177</article-id><article-id pub-id-type="publisher-id">PPUL27177</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review</subject></subj-group><subj-group subj-group-type="heading"><subject>Review</subject></subj-group></article-categories><title-group><article-title>Looking beyond LCI: Multiple breath washout phase III slope derived indices and their application in chronic respiratory disease in children</article-title><alt-title alt-title-type="left-running-head">RILEY <sc>et al.</sc>
+</alt-title></title-group><contrib-group><contrib id="ppul27177-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Riley</surname><given-names initials="M">Mollie</given-names></name><degrees>BSc</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6191-598X</contrib-id><xref rid="ppul27177-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul27177-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>mollie.riley@ucl.ac.uk</email></address></contrib><contrib id="ppul27177-cr-0002" contrib-type="author"><name name-style="western"><surname>Arigliani</surname><given-names initials="M">Michele</given-names></name><degrees>MD</degrees><xref rid="ppul27177-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul27177-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul27177-cr-0003" contrib-type="author"><name name-style="western"><surname>Davies</surname><given-names initials="G">Gwyneth</given-names></name><degrees>MBChB, PhD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7937-2728</contrib-id><xref rid="ppul27177-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="ppul27177-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="ppul27177-cr-0004" contrib-type="author"><name name-style="western"><surname>Aurora</surname><given-names initials="P">Paul</given-names></name><degrees>MBBS, PhD</degrees><xref rid="ppul27177-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul27177-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib></contrib-group><aff id="ppul27177-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Infection, Immunity and Inflammation Research and Teaching Department</named-content>
+<institution>UCL Great Ormond Street Institute of Child Health (UCL GOS ICH)</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><aff id="ppul27177-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Heart and Lung Directorate</named-content>
+<institution>Great Ormond Street Hospital for Children NHS Foundation Trust</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><aff id="ppul27177-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Respiratory Paediatrics</named-content>
+<institution>Royal Brompton Hospital</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><aff id="ppul27177-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Population, Policy and Practice Research and Teaching Department</named-content>
+<institution>UCL GOS ICH</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold> Mollie Riley, BSc, Infection, Immunity and Inflammation Research and Teaching Department, UCL Great Ormond Street Institute of Child Health, 30 Guilford St, London WC1N 1EH, UK.<break/>
+Email: <email>mollie.riley@ucl.ac.uk</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>19</day><month>7</month><year>2024</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2024</year></pub-date><volume>59</volume><issue seq="70">12</issue><issue-id pub-id-type="pmc-issue-id">475873</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v59.12</issue-id><fpage>3085</fpage><lpage>3094</lpage><history><date date-type="rev-recd"><day>17</day><month>6</month><year>2024</year></date><date date-type="received"><day>22</day><month>2</month><year>2024</year></date><date date-type="accepted"><day>06</day><month>7</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>27</day><month>11</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>28</day><month>11</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-11-29 13:25:15.083"><day>29</day><month>11</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2024 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-59-3085.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-59-3085.pdf"/><abstract><title>Abstract</title><p>The multiple breath washout (MBW) test is widely reported in the context of Lung Clearance Index (LCI). LCI reflects global ventilation inhomogeneity but does not provide information regarding the localization of disease along the respiratory tree. The MBW‐derived normalized phase III slope (S<sub>nIII</sub>) indices (S<sub>cond</sub> and S<sub>acin</sub>), instead, can distinguish between convective‐dependent and diffusion‐convection‐dependent ventilation inhomogeneity considered to occur within the conductive and acinar airways, respectively. In cystic fibrosis, S<sub>cond</sub> tends to become abnormal even earlier than LCI and spirometry. The value of S<sub>cond</sub> and S<sub>acin</sub> in clinical practice has been recently explored in other respiratory conditions, including asthma, primary ciliary dyskinesia, bronchopulmonary dysplasia, bronchiolitis obliterans, and sickle cell disease. In this narrative review we offer an overview on the theoretical background, potentialities, and limitations of S<sub>nIII</sub> analysis in children, including challenges and feasibility aspects. Moreover, we summarize current evidence on the use of S<sub>nIII</sub>‐derived indices across different groups of pediatric chronic respiratory disease and we highlight the gaps in knowledge that need to be addressed in future studies.</p></abstract><kwd-group><kwd id="ppul27177-kwd-0001">children</kwd><kwd id="ppul27177-kwd-0002">cystic fibrosis</kwd><kwd id="ppul27177-kwd-0003">multiple breath washout</kwd><kwd id="ppul27177-kwd-0004">phase III slope analysis</kwd><kwd id="ppul27177-kwd-0005">ventilation inhomogeneity</kwd></kwd-group><counts><fig-count count="3"/><table-count count="1"/><page-count count="10"/><word-count count="6827"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2024</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.1 mode:remove_FC converted:27.11.2024</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ppul27177-cit-0052">
+<string-name name-style="western">
+<surname>Riley</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arigliani</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davies</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aurora</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Looking beyond LCI: multiple breath washout phase III slope derived indices and their application in chronic respiratory disease in children</article-title>. <source>Pediatr Pulmonol</source>. <year>2024</year>;<volume>59</volume>:<fpage>3085</fpage>‐<lpage>3094</lpage>. <pub-id pub-id-type="doi">10.1002/ppul.27177</pub-id>
+<pub-id pub-id-type="pmcid">PMC11601015</pub-id><pub-id pub-id-type="pmid">39031489</pub-id></mixed-citation>
+</p></notes></front><body><sec id="ppul27177-sec-0010"><label>1</label><title>INTRODUCTION</title><p>Multiple breath washout (MBW) is a type of inert gas washout test that measures ventilation distribution, the efficiency of gas mixing, dead space, and resting lung volume. Inert marker gases used include sulfur hexafluoride (SF<sub>6</sub>), helium, or resident nitrogen (N<sub>2</sub>) displaced by breathing 100% oxygen (O<sub>2</sub>). Simultaneous washout of two marker gases with differing molecular diffusivities (SF<sub>6</sub> and helium) may offer more specific information on peripheral ventilation distribution.<xref rid="ppul27177-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>
+</p><p>Most of the research and clinical application of MBW is in pediatric cystic fibrosis (CF); however, its use is being increasingly extended to other respiratory conditions like primary ciliary dyskinesia (PCD) and asthma. The test is particularly attractive in pediatrics due to its superior sensitivity at identifying early CF lung disease and greater feasibility across a wider age range compared to spirometry.<xref rid="ppul27177-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="ppul27177-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> The lung clearance index (LCI) is the most commonly reported MBW outcome, representing the degree of ventilation inhomogeneity (VI) in the lungs. An abnormal LCI can result from diverse pathologies, including patchy airway disease, patchy changes in lung compliance, or disruptions of peripheral lung architecture.</p><p>However, the LCI determines the global VI but does not provide additional information on localization of disease or gas transport processes that generate VI.</p><p>The analysis of the progression of the normalized phase III slope (S<sub>nIII</sub>) of every breath through the course of the MBW can identify and separate the physiological mechanisms of VI, which in turn may reflect structural changes within the lung. This is achieved by calculating two separate indices. S<sub>cond</sub> is predicted to reflect convection‐dependent ventilation inhomogeneity (CDI) arising within the conductive airways (Figure <xref rid="ppul27177-fig-0001" ref-type="fig">1</xref>), while S<sub>acin</sub> is predicted to reflect diffusion–convection interaction‐dependent ventilation inhomogeneity (DCDI), arising in the healthy lung, at the entry of the acinar region (generations 17–23, Figure <xref rid="ppul27177-fig-0001" ref-type="fig">1</xref>).<xref rid="ppul27177-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="ppul27177-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+</p><fig position="float" fig-type="Figure" id="ppul27177-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>A schematic model of the branching airway tree with the conducting and acinar airways labeled (created with <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://BioRender.com" ext-link-type="uri">BioRender.com</ext-link>).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PPUL-59-3085-g002.jpg"/></fig><p>S<sub>nIII</sub> indices have the potential to identify and track early abnormalities in the conductive airways or in the lung periphery, and as such could have multiple clinical applications. Indeed, assessment of S<sub>cond</sub>/S<sub>acin</sub> may facilitate clustering into distinct phenotypes, potentially paving the way for guiding and monitoring personalized treatment therapies in the future. This approach has already been demonstrated in adult asthma.<xref rid="ppul27177-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> However, the use of S<sub>cond</sub> and S<sub>acin</sub> to date has been mostly limited to research and there is the need for wider validation in clinical settings, especially in children.</p><p>In this narrative review, we outline the use of S<sub>nIII</sub> analysis (S<sub>cond</sub> and S<sub>acin</sub>) in pediatrics including theoretical considerations and limitations. We also provide an overview on the existing literature that incorporates S<sub>cond</sub> and S<sub>acin</sub> in the assessment of conductive and acinar airway impairment in chronic respiratory diseases in children. This review examines the clinimetric properties of S<sub>cond</sub> and S<sub>acin</sub> concerning pediatric patients and highlights the existing areas where further research is needed.</p><p>A literature search was conducted in Ovid MEDLINE using search terms related to S<sub>nIII</sub> analysis, including “S<sub>cond</sub>,” “phase III slope,” “regional ventilation inhomogeneity,” “S<sub>nIII</sub>,” and “conductive ventilation inhomogeneity.” These terms were combined with terms such as “child*,” “preschool,” and “paediatric*.mp.” Papers published from 2007 until September 2023 were included.</p></sec><sec id="ppul27177-sec-0020"><label>2</label><title>THE PHYSIOLOGICAL BASIS OF PHASE III SLOPE ANALYSIS</title><p>As an introductory overview, a graphic explanation of S<sub>nIII</sub> indices is given in Figure <xref rid="ppul27177-fig-0002" ref-type="fig">2</xref>. The lungs have evolved into a branching network of airways that extend out to a huge periphery, facilitating effective gas mixing and exchange. Gas is transported within the lung mainly by convection (i.e., driven by differences in pressure gradients) in the conductive airways (generations 0–16) and by diffusion (i.e., driven by differences in gas concentration) in the intra‐acinar zone (generations 17–23).</p><fig position="float" fig-type="Figure" id="ppul27177-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Graphic representation of S<sub>cond</sub> from one multiple breath washout (MBW) trial. Three breaths at different stages of an SF<sub>6</sub> MBW are displayed. Figure <xref rid="ppul27177-fig-0002" ref-type="fig">2A</xref> displays the expirogram of each breath (SF<sub>6</sub> concentration against volume [L]). As the SF<sub>6</sub> concentration decreases and expiratory volume changes over the course of the washout, the scaling of the <italic toggle="yes">x</italic> and <italic toggle="yes">y</italic>‐axes are not uniform. The phase III slope is numerically the coefficient of the linear regression (red line) of the tracer gas concentration (<italic toggle="yes">y</italic>‐axis) versus expired volume (<italic toggle="yes">x</italic>‐axis) in the alveolar phase III (50%–95% of the expired volume, delimited by vertical blue lines). The alveolar slope is divided by mean expired SF<sub>6</sub> concentration over the phase III interval and multiplied by the expiratory tidal volume of the breath in liters, to give a final number which represents the normalized alveolar slope (S<sub>nIII</sub>).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PPUL-59-3085-g001.jpg"/></fig><p>Differences in the specific ventilation between lung units sharing a branch point in the conducting airways and flow asynchrony between these units during exhalation may occur due to heterogeneous reduction of the lumen (e.g., mucus plugging) or differences in the compliance of these units subtended to the branching point.</p><p>In these circumstances, the inert gas from poorer ventilated lung units reaches the mouth later in the expiration than the gas from better ventilated units and thus contributes later to the alveolar phase III of the expirogram. As the tracer gas is cleared, the discrepancy in tracer gas concentration between well‐ventilated and poorly ventilated units becomes greater resulting in an increasing steepness of S<sub>nIII</sub> over the consecutive breaths (Figure <xref rid="ppul27177-fig-0002" ref-type="fig">2A</xref>). This is the CDI measured by S<sub>cond</sub>
+<xref rid="ppul27177-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> and is predicted to increase linearly throughout the course of the MBW.<xref rid="ppul27177-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="ppul27177-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> In the presence of lung disease leading to differences in specific ventilation, this pattern can be easily seen through the course of the MBW. In healthy lungs, however, the phase III slope of each breath is almost flat (although is still positive) and changes very little throughout a washout.</p><p>Further into the lung periphery, the contribution of convection to gas transport decreases, and the contribution of molecular diffusion greater. The region where both mechanisms provide similar contributions is termed the “diffusion‐convection front.” Generally, molecular diffusion will tend to counter the inhomogeneity created by convection. However, additionally, if there are differences in the cross‐sectional areas or subtended lung volumes of the intra‐acinar airways sharing branching points at this level, this will result in an increased phase III slope in the first expiratory breath. Diffusion–convection interaction will then contribute progressively less to the positive slope of subsequent breaths, and eventually reach asymptote, as differences in gas concentration between the intra‐acinar lung units are eliminated by molecular diffusion.<xref rid="ppul27177-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="ppul27177-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> This is the DCDI measured by S<sub>acin</sub>.<xref rid="ppul27177-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> In adult humans this asymptote is predicted to occur by the fifth breath of the washout. This point can also be expressed as 1.5 lung volume turnovers (TO), where TO is calculated as the cumulative expired volume (CEV)/functional residual capacity (FRC). It is important to note that the diffusion‐convection front is a physiological rather than anatomical location. In the healthy adult human lung, this front is predicted to be located at the acinus entrance, hence the use of the index S<sub>acin</sub> to quantify DCDI.</p><p>In Figure <xref rid="ppul27177-fig-0002" ref-type="fig">2B</xref> the S<sub>nIII</sub> values of the washout breaths are plotted against their corresponding lung volume turnover (TO; 1 TO = CEV that equals the FRC). The specific breaths in Figure <xref rid="ppul27177-fig-0002" ref-type="fig">2A</xref> are circled in red in Figure <xref rid="ppul27177-fig-0002" ref-type="fig">2B</xref>. S<sub>cond</sub> reflects convection‐dependent inhomogeneity (CDI) arising within the conductive airways proximal to acinar zones. It is obtained by the calculated S<sub>nIII</sub> increase between 1.5 and 6.0 TO of the washout. The choice of 1.5 TO is to ensure no further contribution of DCDI is present and the upper limit of 6 TOs has been shown to be most appropriate recently.<xref rid="ppul27177-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> S<sub>acin</sub>, instead, is intended to reflect DCDI at the entry of the acinus. Approximately 80% of the slope of the first breath is generated by DCDI. S<sub>acin</sub> is calculated by computing the S<sub>nIII</sub> of the first breath of the washout minus the S<sub>cond</sub> contribution to its S<sub>nIII</sub> value.<xref rid="ppul27177-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+</p></sec><sec id="ppul27177-sec-0030"><label>3</label><title>CHALLENGES WITH CLINICAL IMPLEMENTATION OF S<sub>NIII</sub> ANALYSIS</title><p>Although a wider application of S<sub>nIII</sub> analysis may appeal, there are several challenges. Some apply to all subjects; others are specific to children. These can be considered as issues around standardization and quality control (QC), invalidity of these indices in the presence of severe inhomogeneity, equipment issues, lack of reference data, and interpretation of S<sub>nIII</sub> indices in children.</p><sec id="ppul27177-sec-0040"><label>3.1</label><title>Acceptability criteria for S<sub>nIII</sub> analysis</title><p>When S<sub>cond</sub>/S<sub>acin</sub> were originally proposed by Verbanck et al.,<xref rid="ppul27177-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> a fixed 1‐L breathing protocol was used to perform MBW to allow for clear identification of the alveolar plateau of each breath, from which the S<sub>nIII</sub> is derived. However, this method is not possible in children as it falsely elevates LCI and S<sub>cond</sub>.<xref rid="ppul27177-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> Instead, the test is carried out during spontaneous tidal breathing (usually with distraction, e.g., cartoon videos).<xref rid="ppul27177-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>
+</p><p>To account for the higher breath‐by‐breath variability in tidal volume (vT), in children the S<sub>nIII</sub> is multiplied by the expiratory tidal volume of the breath (vT × S<sub>nIII</sub>). However, pediatric washouts often have several breaths with relatively small vT (generally &lt;10 mL/kg) and no clear phase III portion (phase III volume &lt;50% of the entire vT) or, conversely, with large vT breaths (generally &gt;15 mL/kg) where the phase III volume represents &gt;75% of the vT, which also may not be suitable for S<sub>nIII</sub> analysis (Figure <xref rid="ppul27177-fig-0003" ref-type="fig">3</xref>).</p><fig position="float" fig-type="Figure" id="ppul27177-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Two expirograms (SF<sub>6</sub> concentration against volume [L]) representing two individual breaths of a washout from adolescents with CF. Breath (A) has an adequate expired vT with a sufficient phase III portion of the breath regressed. Breath (B) has a small expired vT with no clear phase III portion of the breath and is not suitable for S<sub>nIII</sub> analysis.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="PPUL-59-3085-g003.jpg"/></fig><p>Breaths with irregular expiration (e.g., swallows) or noise (e.g., electronic or oscillations) should also be excluded from S<sub>nIII</sub> analysis.</p><p>Based on the current ERS/ATS consensus statement recommendations, S<sub>cond</sub> and S<sub>acin</sub> should then be calculated, respectively, only for trials with a first breath of adequate quality and with at least two‐ thirds of S<sub>nIII</sub> values left after analysis.<xref rid="ppul27177-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> S<sub>nIII</sub> indices should be preferably reported for MBW tests with three trials acceptable for S<sub>nIII</sub> analysis. However, considering the technical challenges and the higher failure rate in children, S<sub>acin</sub> and S<sub>cond</sub> have been also reported as the average of at least two acceptable trials rather than 3.<xref rid="ppul27177-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="ppul27177-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+</p></sec><sec id="ppul27177-sec-0050"><label>3.2</label><title>Variability</title><p>S<sub>cond</sub>/S<sub>acin</sub> have large intra‐test<xref rid="ppul27177-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="ppul27177-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="ppul27177-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> and inter‐test variability<xref rid="ppul27177-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> compared to LCI, likely due to their susceptibility to changes in vT. Moreover, variability appears to be more pronounced in health than in disease.<xref rid="ppul27177-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="ppul27177-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="ppul27177-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> Supporting Information S1: E‐Table <xref rid="ppul27177-suppl-0001" ref-type="supplementary-material">1</xref> provides more information on S<sub>cond</sub>/S<sub>acin</sub> variability reported in studies. Investigation into reproducibility within and between children is complicated by the feasibility of testing times that would be required. Current guidelines lack criteria on reproducibility of S<sub>nIII</sub> outcomes.<xref rid="ppul27177-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> Defining what constitutes a “clinically meaningful change” of S<sub>nIII</sub> outcomes presents significant challenges but it is arguably desirable before these outcomes can be implemented in clinical practice.</p></sec><sec id="ppul27177-sec-0060"><label>3.3</label><title>Manual versus automated quality control</title><p>The traditional approach to S<sub>nIII</sub> analysis involves a manual breath‐by‐breath QC performed by the operator. The EasyOne Pro, MBW Module (ndd Medical Technologies) and the Exhalyzer D® (Eco Medics AG) are two commercially available MBW devices. The device most used for N<sub>2</sub>MBW, Exhalyzer D® running Spiroware® software, offers an automated, software‐based QC for derivation of S<sub>acin</sub> and S<sub>cond</sub>, based on the exclusion of S<sub>nIII</sub> values from breaths with vT deviating &gt;25% from the median vT of the trial. This algorithm aims to exclude irregular breaths to ensure robust fitting quality, similar to the traditional approach, and is quicker and less subjective than manual QC. Moreover, a study comparing manual and automated QC methods for S<sub>nIII</sub> analysis showed comparable outcomes for S<sub>cond</sub> in 35 school‐age children with CF.<xref rid="ppul27177-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> However, the criterion of eliminating breaths deviating &gt;25% from the median vT applied by the latter does not have a firm physiological basis and does not consider other important parameters that can affect S<sub>nIII</sub> (especially in younger children), like the phase III volume/vT ratio and the presence of irregular expiration and/or oscillations.</p></sec><sec id="ppul27177-sec-0070"><label>3.4</label><title>S<sub>nIII</sub> indices are not valid in the presence of high ventilation inhomogeneity</title><p>Modeling studies predict that S<sub>cond</sub> reaches an asymptote during the course of a washout. In the majority of subjects this will happen very late in the washout—beyond the point where recording is normally terminated—and therefore will not affect calculations. However, this asymptote occurs early in the presence of high VI, with underestimation of S<sub>cond</sub>.<xref rid="ppul27177-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> Studies have shown that S<sub>cond</sub> is not reliable in people with advanced CF lung disease<xref rid="ppul27177-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="ppul27177-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> and suggested that the asymptote is reached at around 0.150.<xref rid="ppul27177-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="ppul27177-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="ppul27177-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> This is intuitive as S<sub>cond</sub> measures the progressive increase of S<sub>nIII</sub> steepness, which occurs because the less well‐ventilated lung units are washed out later over the course of the trial. However, in the presence of high VI, like in advanced CF lung disease, the S<sub>nIII</sub> will be steep from the first few breaths of the washout, with little room for further progression of the S<sub>nIII</sub> between 1.5 and 6 TO (when S<sub>cond</sub> is measured). Verbanck et al.<xref rid="ppul27177-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> proposed the alternative indices S<sub>cond*</sub> and S<sub>acin*</sub> to capture regional VI in more advanced disease. S<sub>cond</sub>* is measured between the second breath and third lung TO, assuming that also in patients with high VI, there will be some progression of S<sub>nIII</sub> early during the washout. Observational studies in adults and children have effectively shown that S<sub>cond*</sub> and S<sub>acin*</sub> perform better than S<sub>cond</sub> and S<sub>acin</sub> in people with advanced CF lung disease as assessed by LCI <xref rid="ppul27177-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="ppul27177-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> and by advanced chest imaging.<xref rid="ppul27177-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> The use of S<sub>cond*</sub> and S<sub>acin*</sub> is generally recommended in the presence of LCI ≥ 9.<xref rid="ppul27177-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</p></sec><sec id="ppul27177-sec-0080"><label>3.5</label><title>Reference values</title><p>While some reference values exist in adults,<xref rid="ppul27177-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="ppul27177-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> currently, there are no published reference values for S<sub>cond</sub> and S<sub>acin</sub> in children, further limiting their use in clinical practice. This highlights the need of enrolling a control group of healthy subjects matched by age and sex when using S<sub>nIII</sub> analysis for research purposes. Like LCI, reported S<sub>nIII</sub> indices may vary between devices, software (and settings), inert marker gases, and methodology used for their calculation. These may limit comparisons between sites. The Global Lung Initiative (GLI) taskforce plan to soon publish normative values for MBW (LCI and FRC); however, these will not include S<sub>cond</sub> and S<sub>acin</sub>.</p></sec><sec id="ppul27177-sec-0090"><label>3.6</label><title>Equipment issues</title><p>S<sub>nIII</sub> analysis is often performed “offline” by running recordings on custom‐designed software such as LabView® (National Instruments), WBreath© (ndd Medical Technologies), or TestPoint™ (Capital Equipment Corp.). However, custom‐designed software is not easily accessible and requires specialist training. The Exhalyzer D® software Spiroware® reports results for S<sub>cond</sub> and S<sub>acin</sub> in real‐time, immediately on completion of a washout trial. This potentially could lead to inexperienced operators reporting erroneous results before QC. Additionally, Spiroware® reports end‐results for S<sub>cond</sub>/S<sub>acin</sub> as the mean of three trials, instead of from all data pooled from the three trials, as advised in consensus statements.<xref rid="ppul27177-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> Manufacturers of commercial software should prioritize developing algorithms that adhere to international consensus standards and have the capability to exclude breaths/slopes that would otherwise be visually excluded by expert observers on manual review. Until this is addressed, caution should be exercised when interpreting S<sub>cond</sub>/S<sub>acin</sub> automatically generated by software.</p><p>Researchers using the Exhalyzer D® (Eco Medics AG) for N<sub>2</sub>MBW should be aware that the crosstalk error between the carbon dioxide and O<sub>2</sub> analyzer reported in 2021<xref rid="ppul27177-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> resulted in a reduction in the S<sub>nIII</sub> at later TOs and thus under‐estimation of S<sub>cond</sub>
+<xref rid="ppul27177-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> in the Spiroware® software predating version 3.3.1, which incorporates a correction algorithm. Most of the Exhalyzer D® studies cited in this review will have been conducted before the correction.</p></sec><sec id="ppul27177-sec-0100"><label>3.7</label><title>Interpretation of results</title><p>The underlying theoretical background of S<sub>nIII</sub> analysis is based on experimental and lung modeling studies in adults.<xref rid="ppul27177-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="ppul27177-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="ppul27177-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> Although the CDI and DCDI mechanisms will be identical in children, it cannot be automatically assumed either that the DCDI asymptote will occur at 1.5 TO, or that the location of the diffusion–convection front will be the same. For this reason, what S<sub>nIII</sub> indices truly reflect anatomically in children with lung disease and abnormal airway structure is not fully understood.</p></sec></sec><sec id="ppul27177-sec-0110"><label>4</label><title>S<sub>NIII</sub> DATA IN CHILDREN WITH RESPIRATORY PATHOLOGY</title><p>In this section we summarize published S<sub>acin</sub> and S<sub>cond</sub> data, including their clinimetric properties in children with CF and other lung pathologies.</p><sec id="ppul27177-sec-0120"><label>4.1</label><title>Cystic fibrosis</title><sec id="ppul27177-sec-0130"><label>4.1.1</label><title>Feasibility</title><p>Verger et al.<xref rid="ppul27177-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> applied consensus criteria and included only breaths with a volume of at least 3× fowler dead space volume for S<sub>nIII</sub> analysis. The success rate was 68% (64/94) in healthy children and 63% (80/127) in children with CF (3–18 years of age). This study required at least three MBW runs meeting acceptability criteria for S<sub>nIII</sub> analysis. Bigler et al.<xref rid="ppul27177-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> reported higher success (76%) when applying the automated algorithm in school‐age children with CF.</p></sec><sec id="ppul27177-sec-0140"><label>4.1.2</label><title>Sensitivity</title><p>Children with CF have raised S<sub>cond</sub> compared to healthy children <xref rid="ppul27177-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="ppul27177-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="ppul27177-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="ppul27177-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> with over 50% of them showing an abnormal S<sub>cond</sub>.<xref rid="ppul27177-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="ppul27177-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="ppul27177-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> Values of S<sub>cond</sub>, S<sub>acin</sub>, S<sub>cond*</sub>, and S<sub>acin*</sub> reported from publications are displayed in Table <xref rid="ppul27177-tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="ppul27177-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Summary of studies reporting MBW indices in children and adults with cystic fibrosis.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="char" char="." span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="char" char="." span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="char" char="." span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="char" char="." span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Article</th><th align="left" valign="bottom" rowspan="1" colspan="1">Year</th><th align="left" valign="bottom" rowspan="1" colspan="1">Gas</th><th align="left" valign="bottom" rowspan="1" colspan="1">Age</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</th><th align="left" valign="bottom" rowspan="1" colspan="1">LCI</th><th align="left" valign="bottom" rowspan="1" colspan="1">S<sub>cond</sub>
+</th><th align="left" valign="bottom" rowspan="1" colspan="1">S<sub>cond*</sub>
+</th><th align="left" valign="bottom" rowspan="1" colspan="1">S<sub>acin</sub>
+</th><th align="left" valign="bottom" rowspan="1" colspan="1">S<sub>acin*</sub>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Gustafsson et al.<xref rid="ppul27177-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2007</td><td align="left" valign="top" rowspan="1" colspan="1">N<sub>2</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">16.4</td><td align="left" valign="top" rowspan="1" colspan="1">11</td><td align="char" valign="top" rowspan="1" colspan="1">11.5</td><td align="char" valign="top" rowspan="1" colspan="1">0.151</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">0.310</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Horsley et al.<xref rid="ppul27177-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2008</td><td align="left" valign="top" rowspan="1" colspan="1">SF<sub>6</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">12.5</td><td align="left" valign="top" rowspan="1" colspan="1">18</td><td align="char" valign="top" rowspan="1" colspan="1">7.3</td><td align="char" valign="top" rowspan="1" colspan="1">0.068</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">0.192</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Singer et al.<xref rid="ppul27177-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2013</td><td align="left" valign="top" rowspan="1" colspan="1">N<sub>2</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">11.1</td><td align="left" valign="top" rowspan="1" colspan="1">54</td><td align="char" valign="top" rowspan="1" colspan="1">12.1</td><td align="char" valign="top" rowspan="1" colspan="1">0.070</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">0.230</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Gustafsson et al.<xref rid="ppul27177-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2014</td><td align="left" valign="top" rowspan="1" colspan="1">N<sub>2</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">23</td><td align="left" valign="top" rowspan="1" colspan="1">37</td><td align="char" valign="top" rowspan="1" colspan="1">12.16</td><td align="char" valign="top" rowspan="1" colspan="1">0.061</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">0.176</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Bigler et al.<xref rid="ppul27177-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2015</td><td align="left" valign="top" rowspan="1" colspan="1">N<sub>2</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">12.1<sup>a</sup>
+</td><td align="left" valign="top" rowspan="1" colspan="1">35</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">0.060</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Nyilas et al.<xref rid="ppul27177-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2016</td><td align="left" valign="top" rowspan="1" colspan="1">N<sub>2</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">11.4</td><td align="left" valign="top" rowspan="1" colspan="1">20</td><td align="char" valign="top" rowspan="1" colspan="1">10.8</td><td align="char" valign="top" rowspan="1" colspan="1">0.070</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">0.100</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Smith et al.<xref rid="ppul27177-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2017</td><td align="left" valign="top" rowspan="1" colspan="1">SF<sub>6</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">10.07</td><td align="left" valign="top" rowspan="1" colspan="1">35</td><td align="char" valign="top" rowspan="1" colspan="1">7.72</td><td align="char" valign="top" rowspan="1" colspan="1">0.050</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">0.150</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Smith et al.<xref rid="ppul27177-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2018</td><td align="left" valign="top" rowspan="1" colspan="1">SF<sub>6</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">16.7<sup>b</sup>
+</td><td align="left" valign="top" rowspan="1" colspan="1">32</td><td align="char" valign="top" rowspan="1" colspan="1">10.00<sup>b</sup>
+</td><td align="char" valign="top" rowspan="1" colspan="1">0.070</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">0.140<sup>b</sup>
+</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Nyilas et al.<xref rid="ppul27177-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2018</td><td align="left" valign="top" rowspan="1" colspan="1">N<sub>2</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">11.7</td><td align="left" valign="top" rowspan="1" colspan="1">92</td><td align="char" valign="top" rowspan="1" colspan="1">9.84</td><td align="char" valign="top" rowspan="1" colspan="1">0.080</td><td align="char" valign="top" rowspan="1" colspan="1">0.100</td><td align="char" valign="top" rowspan="1" colspan="1">0.130</td><td align="left" valign="top" rowspan="1" colspan="1">0.110</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Colombo et al.<xref rid="ppul27177-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+<sup>b</sup>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2019</td><td align="left" valign="top" rowspan="1" colspan="1">N<sub>2</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">17</td><td align="left" valign="top" rowspan="1" colspan="1">80</td><td align="char" valign="top" rowspan="1" colspan="1">13.4</td><td align="char" valign="top" rowspan="1" colspan="1">0.078</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">0.189</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Yammine et al<xref rid="ppul27177-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2019</td><td align="left" valign="top" rowspan="1" colspan="1">N<sub>2</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">9.46<sup>a</sup>
+</td><td align="left" valign="top" rowspan="1" colspan="1">27</td><td align="char" valign="top" rowspan="1" colspan="1">8.19<sup>b</sup>
+</td><td align="char" valign="top" rowspan="1" colspan="1">0.048<sup>b</sup>
+</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">0.055<sup>b</sup>
+</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Skov et al.<xref rid="ppul27177-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>
+<sup>b</sup>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2020</td><td align="left" valign="top" rowspan="1" colspan="1">N<sub>2</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">11.6</td><td align="left" valign="top" rowspan="1" colspan="1">125</td><td align="char" valign="top" rowspan="1" colspan="1">10.1</td><td align="char" valign="top" rowspan="1" colspan="1">0.061</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">0.126</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Verger et al.—preschool<xref rid="ppul27177-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2020</td><td align="left" valign="top" rowspan="1" colspan="1">SF<sub>6</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">4.3</td><td align="left" valign="top" rowspan="1" colspan="1">86</td><td align="char" valign="top" rowspan="1" colspan="1">8.6</td><td align="char" valign="top" rowspan="1" colspan="1">0.058</td><td align="char" valign="top" rowspan="1" colspan="1">0.067</td><td align="char" valign="top" rowspan="1" colspan="1">0.110</td><td align="left" valign="top" rowspan="1" colspan="1">0.110</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Verger et al.—school age<xref rid="ppul27177-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2020</td><td align="left" valign="top" rowspan="1" colspan="1">SF<sub>6</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">13.9</td><td align="left" valign="top" rowspan="1" colspan="1">41</td><td align="char" valign="top" rowspan="1" colspan="1">10.6</td><td align="char" valign="top" rowspan="1" colspan="1">0.072</td><td align="char" valign="top" rowspan="1" colspan="1">0.100</td><td align="char" valign="top" rowspan="1" colspan="1">0.19</td><td align="left" valign="top" rowspan="1" colspan="1">0.18</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Postek et al.<xref rid="ppul27177-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2022</td><td align="left" valign="top" rowspan="1" colspan="1">N<sub>2</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">12.1</td><td align="left" valign="top" rowspan="1" colspan="1">20</td><td align="char" valign="top" rowspan="1" colspan="1">10.16</td><td align="char" valign="top" rowspan="1" colspan="1">0.060</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">0.120</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pleskova et al. (intervention group)<xref rid="ppul27177-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2021</td><td align="left" valign="top" rowspan="1" colspan="1">N<sub>2</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">12.5</td><td align="left" valign="top" rowspan="1" colspan="1">17</td><td align="char" valign="top" rowspan="1" colspan="1">12.1</td><td align="char" valign="top" rowspan="1" colspan="1">0.062</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">0.108</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot><fn id="ppul27177-tbl1-note-0001"><p>
+<italic toggle="yes">Note</italic>: All measures are expressed in mean (or median if labelled with a small/superscript ‘b’). A small superscript ‘a’ means that age refers to all participants, including those who did not achieve S<sub>nIII</sub> analysis.</p></fn><fn id="ppul27177-tbl1-note-0002"><p>Abbreviations: Gas, inert tracer gas; N, number of participants included in the study.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Studies that measured both LCI and S<sub>cond</sub> in children with CF were unable to demonstrate consistently which of these two indices is more sensitive to detect early CF lung disease.<xref rid="ppul27177-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="ppul27177-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="ppul27177-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> Preschool children can have abnormal S<sub>cond</sub> and S<sub>acin</sub> and the indices tend to worsen with increasing age.<xref rid="ppul27177-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> Most commonly, abnormality is first demonstrated in S<sub>cond,</sub> suggesting CF lung disease may originate in the conducting airways with convection as the primary mechanism of VI. As disease progresses, S<sub>acin</sub> usually also rises,<xref rid="ppul27177-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> indicating patchy involvement of the peripheral lung, with elevation in S<sub>acin</sub> being a later event; values are generally higher in adults than children.<xref rid="ppul27177-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+</p></sec><sec id="ppul27177-sec-0150"><label>4.1.3</label><title>Relationship with other outcomes</title><p>Only a few studies have investigated the relationship between S<sub>nIII</sub> indices and structural/functional abnormality in the lung. Smith et al. assessed the association between LCI, S<sub>cond</sub>, and S<sub>acin</sub> with hyperpolarized Helium‐3 ventilation magnetic resonance imaging (<sup>3</sup>He‐MRI) at end‐inspiratory tidal volume in 32 children and adults with CF.<xref rid="ppul27177-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> Ventilation defect percentage from <sup>3</sup>He‐MRI showed a strong correlation with LCI (<italic toggle="yes">r</italic> = .89) and S<sub>acin</sub> (<italic toggle="yes">r</italic> = .84) but not S<sub>cond</sub> (<italic toggle="yes">r</italic> = .32), likely due to the “ceiling” effect S<sub>cond</sub> observed in the presence of high ventilation inhomogeneity described earlier.</p><p>The Australian Respiratory Early Surveillance Team for CF (AREST‐CF) group studied the relationship between S<sub>cond,</sub> S<sub>acin</sub>, phase III slope (S<sub>III</sub>) from single breath washout and structural changes at spirometry‐assisted volumetric chest computed‐tomography (CT), assessed using both the PRAGMA‐CF and Brody scores.<xref rid="ppul27177-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> Limited details were provided regarding S<sub>nIII</sub> analysis QC (Supporting Information S1: E‐Table <xref rid="ppul27177-suppl-0001" ref-type="supplementary-material">1</xref>). While S<sub>cond</sub> and LCI exhibited a significant correlation with the degree of bronchiectasis and the extent of disease, S<sub>acin</sub> and S<sub>III</sub> were not associated with structural damage, including air trapping extent. The CT protocol used, able to depict approximately the first six airway generations, may have missed more subtle abnormalities in the peripheral lung, which would affect DCDI and S<sub>acin</sub>.<xref rid="ppul27177-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>
+</p></sec><sec id="ppul27177-sec-0160"><label>4.1.4</label><title>Response to treatment</title><p>Gustafsson et al. performed MBW before and after nebulization of a short‐acting beta2‐agonist (salbutamol) in a small sample size of 11 children with CF.<xref rid="ppul27177-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> The LCI and S<sub>cond</sub> did not change while S<sub>acin</sub> improved (<italic toggle="yes">p</italic> &lt; .01); however, all indices remained abnormal post‐bronchodilation.</p></sec><sec id="ppul27177-sec-0170"><label>4.1.5</label><title>Sensitivity of S<sub>cond*</sub> and S<sub>acin*</sub>
+</title><p>Two studies have reported on the use of S<sub>cond*</sub> and S<sub>acin*</sub> in children with CF.<xref rid="ppul27177-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="ppul27177-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> In both studies, researchers used in‐house software to conduct visual breath‐by‐breath QC and determine values based on consensus criteria.<xref rid="ppul27177-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> Nyilas et al. found that, using N<sub>2</sub>MBW, S<sub>cond</sub> was less sensitive than LCI to detect CF lung disease in a cohort of 92 Swiss patients with CF (mean ± SD 11.7 ± 3.9 years), with 87% (80/92) of them having an abnormal LCI but only 60% (55/92) showing an abnormal S<sub>cond</sub>. Since most patients had mild to moderate CF lung disease (mean ± SD LCI = 9.84 ± 1.85), it is not surprising that the alternative indices S<sub>cond*</sub> and S<sub>acin*</sub> demonstrated even lower sensitivity, being abnormal in 19% (17/92) and 12% (11/92) of the cohort, respectively.<xref rid="ppul27177-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+</p><p>The London CF Collaboration (LCFC) assessed S<sub>cond*</sub> and S<sub>acin*</sub> in a large cohort of 127 children ranging from 3 to 18 years, who performed SF<sub>6</sub> MBW.<xref rid="ppul27177-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> Compared to Nyilas et al.,<xref rid="ppul27177-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> they found a higher frequency of S<sub>cond</sub> abnormality (69% vs. 60%). The proportion of patients with an abnormal S<sub>cond*</sub> was greater in the LCFC than in the Swiss study (52% vs. 19%), most likely because the former included sicker patients (mean ± SD LCI = 8.62 ± 1.93 at preschool and 10.62 ± 3.07 at school age). In patients with moderate to severe VI (LCI ≥ 9), there was a greater correlation of LCI with S<sub>cond*</sub> rather than with S<sub>cond</sub>.</p><p>In summary, current evidence suggests that S<sub>nIII</sub> could integrate LCI in the early tracking of CF lung disease, although feasibility is limited at school age; moreover, more data from longitudinal studies and a better definition of minimal clinically meaningful changes in S<sub>nIII</sub> outcomes are needed. It is also evident that S<sub>cond</sub> has very limited value in CF patients with moderate to high ventilation inhomogeneity (i.e., LCI ≥ 9).</p></sec></sec><sec id="ppul27177-sec-0180"><label>4.2</label><title>Primary ciliary dyskinesia</title><p>A few studies have investigated S<sub>nIII</sub> indices in children with primary ciliary dyskinesia (PCD).<xref rid="ppul27177-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="ppul27177-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="ppul27177-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref> Abnormalities in S<sub>cond</sub> and S<sub>acin</sub> were highly prevalent in this group even in children with normal spirometry.<xref rid="ppul27177-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="ppul27177-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> Green et al.<xref rid="ppul27177-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> reported S<sub>cond</sub> reached a plateau at LCI values around +10 <italic toggle="yes">z</italic>‐scores. It is possible that this finding is related to the known limitation of S<sub>cond</sub> in severe VI. Consistent with this, Nyilas et al.<xref rid="ppul27177-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> showed improved agreement between S<sub>cond*</sub> and LCI and FEV<sub>1</sub> over standard S<sub>cond</sub>, in their cohort of 49 children with PCD and moderate to severe VI (mean ± SD LCI 11 ± 3.6, range 7.0–23).</p><p>Kobbernagel et al.<xref rid="ppul27177-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref> report the only published longitudinal study of S<sub>cond</sub> and S<sub>acin</sub> in pediatric PCD. MBW data were collected at three different data points in 42 children and young adults over 1 year (median age 15.4 years, age 6–29). S<sub>cond</sub>/S<sub>acin</sub> were derived using commercial software, however with breath‐by‐breath quality control before calculations (Supporting Information S1: E‐Table <xref rid="ppul27177-suppl-0001" ref-type="supplementary-material">1</xref>). Overall, both mean S<sub>cond</sub> and S<sub>acin</sub> remained stable over the course of the study while the average LCI had a mild but significant increase by 0.5 points (95% CI: 0.12, 0.91; <italic toggle="yes">p</italic> = .01). The study was not powered to assess longitudinal changes of LCI or S<sub>nIII</sub> indices; therefore, findings should be interpreted with caution. However, there was a quite high variability in either LCI, S<sub>acin</sub>, and S<sub>cond</sub>, suggesting that MBW is not an ideal measure to track closely the evolution of chronic lung disease over the time in PCD, because it would be difficult to define a minimal clinically meaningful change in these outcomes.</p></sec><sec id="ppul27177-sec-0190"><label>4.3</label><title>Asthma</title><p>Conductive and acinar VI is present in adults with asthma.<xref rid="ppul27177-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>
+</p><p>Conductive VI is also a feature of childhood asthma<xref rid="ppul27177-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="ppul27177-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>, <xref rid="ppul27177-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> and it has been occasionally reported in preschool children with multi‐trigger wheezing.<xref rid="ppul27177-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>, <xref rid="ppul27177-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="ppul27177-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>
+</p><p>Gustafsson et al. using custom‐made N<sub>2</sub>MBW, found similarly elevated S<sub>cond</sub> values in 15 school‐age children with moderate to severe asthma (mean ± SD FEV<sub>1</sub> 77 ± 14% predicted) and 11 children with CF.<xref rid="ppul27177-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> In the asthma group, S<sub>cond</sub> improved but remained abnormal with bronchodilator response (BDR), suggesting chronic airways impairment and remodeling. Lack of response in S<sub>cond</sub> was also reported in children with severe therapy‐resistant asthma after bronchoscopy and intramuscular injection of triamcinolone.<xref rid="ppul27177-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref> In a cohort of 31 children with milder asthma (mean ± SD FEV<sub>1</sub> −1.09 ± 1.28 <italic toggle="yes">z</italic>‐scores), Macleod et al.<xref rid="ppul27177-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> detected only a trend toward higher S<sub>cond</sub> values compared to healthy controls (mean ± SD S<sub>cond</sub> 0.026 ± 0.02 vs. 0.017 ± 0.02; <italic toggle="yes">p</italic> = .06), while LCI was significantly higher in the asthma group (6.67 ± 0.91 vs. 6.24 ± 0.47).</p><p>Steinbacher et al.<xref rid="ppul27177-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref> compared lung function outcomes pre‐ and post‐indirect airway challenge (cold dry air) in 43 children (range 6.5–18.6 years) with a previous history of asthma. LCI and S<sub>cond</sub> significantly increased post‐challenge in children with airway hyper‐responsiveness (AHR), as assessed through spirometry. In 47 children with active allergic asthma, instead, Keen et al.<xref rid="ppul27177-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref> showed that AHR by spirometry was associated with higher baseline S<sub>cond</sub> and bronchial nitric oxide (NO) (a marker of eosinophilic airway inflammation). They also found 38% of the asthmatic children had abnormal S<sub>acin;</sub> however, it is not clear whether breath‐by‐breath QC before S<sub>nIII</sub> analysis was performed. Abnormal S<sub>acin</sub> was also reported in a later study of 42 children with asthma (6–17 years). Higher prevalence for abnormality was found in the “asthma exacerbation” group (76% [15/20]) compared to stable children (27% [6/22]).<xref rid="ppul27177-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref> Prospective longitudinal studies are needed to assess whether S<sub>acin</sub> or S<sub>cond</sub> can be a useful marker to assess response to asthma treatment and/or predict future exacerbations.</p><p>Specific measures of VI have been reported in studies of preschool children with recurrent wheezing. S<sub>cond</sub> was the lung function parameter more frequently abnormal (43% of the cohort) in 34 children with severe multi‐trigger wheezing aged 4–6 years, who also underwent FeNO and specific airways resistance<xref rid="ppul27177-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref> and was not fully reversible with bronchodilator therapy suggesting the possibility of structural changes with airway remodeling.</p></sec><sec id="ppul27177-sec-0200"><label>4.4</label><title>Chronic lung disease of prematurity</title><p>In 77 preterm children (mean gestational age [GA] 28 weeks, range 23–34 weeks) who underwent N<sub>2</sub>MBW at school age, S<sub>cond</sub> was significantly higher than in healthy controls born at term (0.031 ± 0.012 vs. 0.017 ± 0.011; <italic toggle="yes">p</italic> &lt; .001) and, among those born before 28 weeks of gestation, there was a negative association between GA and S<sub>cond</sub> values.<xref rid="ppul27177-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> There were no statistically significant differences between preterm and term‐born children in mean LCI and S<sub>acin</sub> values.<xref rid="ppul27177-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Using the same approach to S<sub>nIII</sub> analysis with breath‐by‐breath QC, Arigliani et al.<xref rid="ppul27177-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> reported outcomes in preterm children via commercial software. S<sub>cond</sub> abnormalities were found in 29% (13/44) of preterm children born &lt;28 weeks GA, while only 14% (6/44) of them had abnormal FEV<sub>1</sub> (<italic toggle="yes">p</italic> = .06) and 16% (7/44) had abnormal S<sub>acin</sub>. A history of BPD was not associated with higher S<sub>cond</sub>, as also reported by Yammine et al.<xref rid="ppul27177-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Sørensen et al.<xref rid="ppul27177-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref> reported S<sub>cond</sub> values similar to these two studies in a cohort of 70 school‐age children born &lt;28 weeks GA but did not detect a significant difference in S<sub>cond</sub> between controls and preterm.</p><p>Overall, these findings suggest the presence of conductive VI associated with prematurity, particularly in those born &lt;28 weeks GA. This could be related to an impaired lung parenchymal elastic network development, affecting the tethering of the airways and their mechanics with a patchy distribution.<xref rid="ppul27177-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref> Encouragingly, in recent cohorts of extreme preterm children, S<sub>acin</sub> is frequently normal, suggesting postnatal catch‐up alveolarization with a limited functional impact on the more peripheral lung.<xref rid="ppul27177-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+</p></sec><sec id="ppul27177-sec-0210"><label>4.5</label><title>Other chronic respiratory disorders</title><p>A single‐center cross‐sectional study reported regional VI indices in children and young adults with allogeneic hematopoietic stem cell transplantation (HSCT).<xref rid="ppul27177-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref> Although measurements were undertaken with Exhalyzer D®, S<sub>nIII</sub> analysis was performed using an in‐house software (Supporting Information S1: E‐Table <xref rid="ppul27177-suppl-0001" ref-type="supplementary-material">1</xref> for more details). Sixty‐four patients (mean age 14.9 years, range 7.9–24), including one with known bronchiolitis obliterans syndrome, and 64 healthy controls, underwent MBW 3–10 years post HSCT. Over half of the subjects (52%) had abnormal S<sub>cond</sub> while only 9% had abnormal FEV<sub>1</sub>. In particular, 9 out of 11 subjects with extra‐pulmonary graft‐versus‐host disease (GvHD) had S<sub>cond</sub> &gt; 97.5th percentile of the control population, with three of them also having abnormal FEV<sub>1</sub>. S<sub>acin</sub> was abnormal in 25% of patients. High LCI and S<sub>cond</sub> values were associated with more frequent respiratory symptoms. Further longitudinal studies are needed to assess whether S<sub>cond</sub> abnormalities in post‐HSCT children could be an early marker of lung GvHD.</p><p>A cross‐sectional study on an unselected cohort of 35 children and adolescents with sickle cell anemia (mean ± SD age 16.4 ± 3.5 years) found normal S<sub>cond</sub> values but significantly higher LCI and S<sub>acin</sub> compared to healthy controls, suggesting peripheral lung impairment.<xref rid="ppul27177-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref> Further longitudinal studies are necessary to determine whether LCI and S<sub>acin</sub> can be early markers of chronic sickle‐cell‐related lung disease, anticipating the onset of restrictive lung function defects, more commonly seen in adults with this condition.</p></sec></sec><sec id="ppul27177-sec-0220"><label>5</label><title>LIMITATIONS</title><p>This narrative review highlights the poor standardization when S<sub>cond</sub>/S<sub>acin</sub> is applied as outcomes measures in studies. While some research groups reported S<sub>cond</sub>/S<sub>acin</sub> values after rigorous breath‐by‐breath QC measures, others appear to rely on automated software (see Supporting Information S1: E‐Table <xref rid="ppul27177-suppl-0001" ref-type="supplementary-material">1</xref> for details), hindering interpretation of results.</p><p>The lack of standardization along with the high variability and numerous gaps for research indicate that, currently, S<sub>cond</sub> and S<sub>acin</sub> do not possess the same robust clinimetric properties observed with LCI. Moreover, since S<sub>nIII</sub> outcomes and LCI correlate to some extent <xref rid="ppul27177-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="ppul27177-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> they may provide in part overlapping information. However, only S<sub>cond</sub> and S<sub>acin</sub>, but not LCI, give insight into the source of ventilation inhomogeneity along the respiratory tract, which can represent very useful data from a clinical perspective. Since this was a narrative review, we did not analyze systemically biases of the study included but we have critically analyzed findings, including study limitations. Some of the studies discussed in the review had small sample sizes and were not adequately powered, limiting the value of their results (Supporting Information S1: E‐Table <xref rid="ppul27177-suppl-0001" ref-type="supplementary-material">1</xref>).</p></sec><sec sec-type="conclusions" id="ppul27177-sec-0230"><label>6</label><title>CONCLUSION</title><p>S<sub>nIII</sub> indices have the potential to reveal regional VI, which can help to localize the site of impairment along the respiratory tree in people with gas mixing deficits. If used in early childhood, S<sub>nIII</sub> indices may provide an indication of the origin or pathological patterns of respiratory disease. In children with CF, S<sub>cond</sub> alteration can even precede LCI abnormalities and can help to track early CF lung disease over the time. In other conditions, like PCD, asthma, or chronic lung disease of prematurity where S<sub>nIII</sub> indices have been reported to be often abnormal in cross‐sectional studies, it remains to be established if they have value in tracking progress longitudinally or in assessing response to treatment.</p><p>Further work is required to improve standardization and QC, and to establish reference values and minimal clinically important differences. Unless these issues are addressed, it is likely the use of S<sub>nIII</sub> indices in pediatrics will remain largely within the research setting.</p></sec><sec id="ppul27177-sec-0240"><title>AUTHOR CONTRIBUTIONS</title><p>
+<bold>Mollie Riley</bold>: Conceptualization; data curation; formal analysis; writing—original draft; writing—review &amp; editing. <bold>Michele Arigliani</bold>: Conceptualization; formal analysis; writing—original draft; writing—review and editing. <bold>Gwyneth Davies</bold>: Conceptualization; formal analysis; writing—review and editing. <bold>Paul Aurora</bold>: Conceptualization; formal analysis; writing—review and editing.</p></sec><sec sec-type="COI-statement" id="ppul27177-sec-0260"><title>CONFLICTS OF INTEREST STATEMENT</title><p>Mollie Riley reports speaker honoraria from Vertex Pharmaceuticals outside of this submitted work. Gwyneth Davies reports speaker honoraria from Chiesi Ltd and Vertex Pharmaceuticals, and advisory board and clinical trial leadership roles with Vertex Pharmaceuticals, outside of this submitted work. The remaining authors declare no conflict of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="ppul27177-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting information.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-59-3085-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="ppul27177-sec-0250"><title>ACKNOWLEDGMENTS</title><p>There was no specific funding for this manuscript. GD is supported by a personal fellowship from UKRI (MR/T041285/1), unrelated to the current work. Figures 2 and 3 were generated using data from custom‐built MBW software, with thanks to Per Gustafsson and Eddie Bergsten.</p></ack><sec sec-type="data-availability" id="ppul27177-sec-0280"><title>DATA AVAILABILITY STATEMENT</title><p>Data sharing is not applicable to this article as no datasets were generated or analyzed during the current study.</p></sec><ref-list content-type="cited-references" id="ppul27177-bibl-0001"><title>REFERENCES</title><ref id="ppul27177-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul27177-cit-0001">
+<string-name name-style="western">
+<surname>Prisk</surname>
+<given-names>GK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lauzon</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Verbanck</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Anomalous behavior of helium and sulfur hexafluoride during single‐breath tests in sustained microgravity</article-title>. <source>J Appl Physiol</source>. <year>1996</year>;<volume>80</volume>(<issue>4</issue>):<fpage>1126</fpage>‐<lpage>1132</lpage>.<pub-id pub-id-type="pmid">8926236</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/jappl.1996.80.4.1126</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul27177-cit-0002">
+<string-name name-style="western">
+<surname>Aurora</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Multiple breath inert gas washout as a measure of ventilation distribution in children with cystic fibrosis</article-title>. <source>Thorax</source>. <year>2004</year>;<volume>59</volume>(<issue>12</issue>):<fpage>1068</fpage>‐<lpage>1073</lpage>.<pub-id pub-id-type="pmid">15563707</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thx.2004.022590</pub-id><pub-id pub-id-type="pmcid">PMC1746917</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul27177-cit-0003">
+<string-name name-style="western">
+<surname>Aurora</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bush</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gustafsson</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>Multiple‐breath washout as a marker of lung disease in preschool children with cystic fibrosis</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2005</year>;<volume>171</volume>(<issue>3</issue>):<fpage>249</fpage>‐<lpage>256</lpage>.<pub-id pub-id-type="pmid">15516530</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.200407-895OC</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul27177-cit-0004">
+<string-name name-style="western">
+<surname>Crawford</surname>
+<given-names>AB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Makowska</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paiva</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Engel</surname>
+<given-names>LA</given-names>
+</string-name>. <article-title>Convection‐ and diffusion‐dependent ventilation maldistribution in normal subjects</article-title>. <source>J Appl Physiol</source>. <year>1985</year>;<volume>59</volume>(<issue>3</issue>):<fpage>838</fpage>‐<lpage>846</lpage>.<pub-id pub-id-type="pmid">4055573</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/jappl.1985.59.3.838</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul27177-cit-0005">
+<string-name name-style="western">
+<surname>Verbanck</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schuermans</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Muylem</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paiva</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noppen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vincken</surname>
+<given-names>W</given-names>
+</string-name>. <article-title>Ventilation distribution during histamine provocation</article-title>. <source>J Appl Physiol</source>. <year>1997</year>;<volume>83</volume>(<issue>6</issue>):<fpage>1907</fpage>‐<lpage>1916</lpage>.<pub-id pub-id-type="pmid">9390962</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/jappl.1997.83.6.1907</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul27177-cit-0006">
+<string-name name-style="western">
+<surname>Verbanck</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schuermans</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paiva</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vincken</surname>
+<given-names>W</given-names>
+</string-name>. <article-title>The functional benefit of anti‐inflammatory aerosols in the lung periphery</article-title>. <source>J Allergy Clin Immunol</source>. <year>2006</year>;<volume>118</volume>(<issue>2</issue>):<fpage>340</fpage>‐<lpage>346</lpage>.<pub-id pub-id-type="pmid">16890756</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jaci.2006.04.056</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul27177-cit-0007">
+<string-name name-style="western">
+<surname>Verbanck</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paiva</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Model simulations of gas mixing and ventilation distribution in the human lung</article-title>. <source>J Appl Physiol</source>. <year>1990</year>;<volume>69</volume>(<issue>6</issue>):<fpage>2269</fpage>‐<lpage>2279</lpage>.<pub-id pub-id-type="pmid">2077025</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/jappl.1990.69.6.2269</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul27177-cit-0008">
+<string-name name-style="western">
+<surname>Prisk</surname>
+<given-names>GK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rutting</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bozier</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thamrin</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robinson</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>
+<given-names>BR</given-names>
+</string-name>. <article-title>Assessing the calculation of conductive and acinar ventilatory heterogeneity indices <italic toggle="yes">S</italic>
+<sub>cond</sub> and <italic toggle="yes">S</italic>
+<sub>acin</sub> from multiple‐breath washout data</article-title>. <source>J Appl Physiol</source>. <year>2023</year>;<volume>134</volume>(<issue>4</issue>):<fpage>879</fpage>‐<lpage>886</lpage>.<pub-id pub-id-type="pmid">36825644</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/japplphysiol.00423.2022</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul27177-cit-0009">
+<string-name name-style="western">
+<surname>Yammine</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singer</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gustafsson</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Latzin</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Impact of different breathing protocols on multiple‐breath washout outcomes in children</article-title>. <source>J Cystic Fibros</source>. <year>2014</year>;<volume>13</volume>(<issue>2</issue>):<fpage>190</fpage>‐<lpage>197</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcf.2013.08.010</pub-id><pub-id pub-id-type="pmid">24075581</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul27177-cit-0010">
+<string-name name-style="western">
+<surname>Robinson</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Latzin</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Verbanck</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Consensus statement for inert gas washout measurement using multiple‐ and single‐ breath tests</article-title>. <source>Eur Respir J</source>. <year>2013</year>;<volume>41</volume>(<issue>3</issue>):<fpage>507</fpage>‐<lpage>522</lpage>.<pub-id pub-id-type="pmid">23397305</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00069712</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul27177-cit-0011">
+<string-name name-style="western">
+<surname>Arigliani</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valentini</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stocco</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Regional ventilation inhomogeneity in survivors of extremely preterm birth</article-title>. <source>Pediatr Pulmonol</source>. <year>2020</year>;<volume>55</volume>(<issue>6</issue>):<fpage>1366</fpage>‐<lpage>1374</lpage>.<pub-id pub-id-type="pmid">32212328</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.24742</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul27177-cit-0012">
+<string-name name-style="western">
+<surname>Yammine</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmidt</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sutter</surname>
+<given-names>O</given-names>
+</string-name>, et al. <article-title>Functional evidence for continued alveolarisation in former preterms at school age?</article-title>
+<source>Eur Respir J</source>. <year>2016</year>;<volume>47</volume>(<issue>1</issue>):<fpage>147</fpage>‐<lpage>155</lpage>.<pub-id pub-id-type="pmid">26493788</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00478-2015</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul27177-cit-0013">
+<string-name name-style="western">
+<surname>Horsley</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Macleod</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robson</surname>
+<given-names>AG</given-names>
+</string-name>, et al. <article-title>Effects of cystic fibrosis lung disease on gas mixing indices derived from alveolar slope analysis</article-title>. <source>Respir Physiol Neurobiol</source>. <year>2008</year>;<volume>162</volume>(<issue>3</issue>):<fpage>197</fpage>‐<lpage>203</lpage>.<pub-id pub-id-type="pmid">18625345</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.resp.2008.06.014</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul27177-cit-0014">
+<string-name name-style="western">
+<surname>Nyilas</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bigler</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yammine</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Alternate gas washout indices: assessment of ventilation inhomogeneity in mild to moderate pediatric cystic fibrosis lung disease</article-title>. <source>Pediatr Pulmonol</source>. <year>2018</year>;<volume>53</volume>(<issue>11</issue>):<fpage>1485</fpage>‐<lpage>1491</lpage>.<pub-id pub-id-type="pmid">30168294</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.24149</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul27177-cit-0015">
+<string-name name-style="western">
+<surname>Nyilas</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schlegtendal</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singer</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Alternative inert gas washout outcomes in patients with primary ciliary dyskinesia</article-title>. <source>Eur Respir J</source>. <year>2017</year>;<volume>49</volume>(<issue>1</issue>):<elocation-id>1600466</elocation-id>.<pub-id pub-id-type="pmid">28122863</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00466-2016</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul27177-cit-0016">
+<string-name name-style="western">
+<surname>Verbanck</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schuermans</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paiva</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robinson</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vanderhelst</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Mitigating increased variability of multiple breath washout indices due to tidal breathing</article-title>. <source>Eur Respir J</source>. <year>2021</year>;<volume>57</volume>(<issue>2</issue>):<elocation-id>2002765</elocation-id>.<pub-id pub-id-type="pmid">32994196</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.02765-2020</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul27177-cit-0017">
+<string-name name-style="western">
+<surname>Bigler</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yammine</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singer</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Riedel</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Latzin</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Feasibility of automated slope III and Scond analysis in children</article-title>. <source>Pediatr Pulmonol</source>. <year>2015</year>;<volume>50</volume>(<issue>8</issue>):<fpage>805</fpage>‐<lpage>813</lpage>.<pub-id pub-id-type="pmid">25056098</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.23080</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul27177-cit-0018">
+<string-name name-style="western">
+<surname>Paiva</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Two new pulmonary functional indexes suggested by a simple mathematical model</article-title>. <source>Respiration</source>. <year>1975</year>;<volume>32</volume>(<issue>5</issue>):<fpage>389</fpage>‐<lpage>403</lpage>.<pub-id pub-id-type="pmid">1166142</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1159/000193668</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul27177-cit-0019">
+<string-name name-style="western">
+<surname>Verbanck</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paiva</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schuermans</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Malfroot</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vincken</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vanderhelst</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Acinar and conductive ventilation heterogeneity in severe CF lung disease: back to the model</article-title>. <source>Respir Physiol Neurobiol</source>. <year>2013</year>;<volume>188</volume>(<issue>2</issue>):<fpage>124</fpage>‐<lpage>132</lpage>.<pub-id pub-id-type="pmid">23692927</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.resp.2013.05.011</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul27177-cit-0020">
+<string-name name-style="western">
+<surname>Verger</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arigliani</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raywood</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Limitations of regional ventilation inhomogeneity indices in children with cystic fibrosis</article-title>. <source>Pediatr Pulmonol</source>. <year>2020</year>;<volume>55</volume>(<issue>9</issue>):<fpage>2315</fpage>‐<lpage>2322</lpage>.<pub-id pub-id-type="pmid">32441886</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.24863</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul27177-cit-0021">
+<string-name name-style="western">
+<surname>Theilmann</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Darquenne</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elliott</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bailey</surname>
+<given-names>BA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Conrad</surname>
+<given-names>DJ</given-names>
+</string-name>. <article-title>Characterizing lung disease in cystic fibrosis with magnetic resonance imaging and airway physiology</article-title>. <source>Plos One</source>. <year>2016</year>;<volume>11</volume>(<issue>6</issue>):<elocation-id>e0157177</elocation-id>.<pub-id pub-id-type="pmid">27337056</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0157177</pub-id><pub-id pub-id-type="pmcid">PMC4919047</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul27177-cit-0022">
+<string-name name-style="western">
+<surname>Verbanck</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>
+<given-names>BR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schuermans</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Ventilation heterogeneity in the acinar and conductive zones of the normal ageing lung</article-title>. <source>Thorax</source>. <year>2012</year>;<volume>67</volume>(<issue>9</issue>):<fpage>789</fpage>‐<lpage>795</lpage>.<pub-id pub-id-type="pmid">22544894</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2011-201484</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul27177-cit-0023">
+<string-name name-style="western">
+<surname>Kjellberg</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Houltz</surname>
+<given-names>BK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zetterström</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robinson</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gustafsson</surname>
+<given-names>PM</given-names>
+</string-name>. <article-title>Clinical characteristics of adult asthma associated with small airway dysfunction</article-title>. <source>Respir Med</source>. <year>2016</year>;<volume>117</volume>:<fpage>92</fpage>‐<lpage>102</lpage>.<pub-id pub-id-type="pmid">27492518</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rmed.2016.05.028</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul27177-cit-0024">
+<string-name name-style="western">
+<surname>Wyler</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oestreich</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frauchiger</surname>
+<given-names>BS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramsey</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Latzin</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Correction of sensor crosstalk error in Exhalyzer D multiple‐breath washout device significantly impacts outcomes in children with cystic fibrosis</article-title>. <source>J Appl Physiol</source>. <year>2021</year>;<volume>131</volume>(<issue>3</issue>):<fpage>1148</fpage>‐<lpage>1156</lpage>.<pub-id pub-id-type="pmid">34351818</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/japplphysiol.00338.2021</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul27177-cit-0025">
+<string-name name-style="western">
+<surname>Verbanck</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paiva</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Gas mixing in the airways and airspaces</article-title>. <source>Compr Physiol</source>. <year>2011</year>;<volume>1</volume>(<issue>2</issue>):<fpage>809</fpage>‐<lpage>834</lpage>.<pub-id pub-id-type="pmid">23737204</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/cphy.c100018</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="ppul27177-cit-0026">
+<string-name name-style="western">
+<surname>Nyilas</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singer</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>Physiological phenotyping of pediatric chronic obstructive airway diseases</article-title>. <source>J Appl Physiol</source>. <year>2016</year>;<volume>121</volume>(<issue>1</issue>):<fpage>324</fpage>‐<lpage>332</lpage>.<pub-id pub-id-type="pmid">27231309</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/japplphysiol.00086.2016</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="ppul27177-cit-0027">
+<string-name name-style="western">
+<surname>Gustafsson</surname>
+<given-names>PM</given-names>
+</string-name>. <article-title>Peripheral airway involvement in CF and asthma compared by inert gas washout</article-title>. <source>Pediatr Pulmonol</source>. <year>2007</year>;<volume>42</volume>(<issue>2</issue>):<fpage>168</fpage>‐<lpage>176</lpage>.<pub-id pub-id-type="pmid">17186546</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.20554</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="ppul27177-cit-0028">
+<string-name name-style="western">
+<surname>Singer</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stern</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thamrin</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>A new double‐tracer gas single‐breath washout to assess early cystic fibrosis lung disease</article-title>. <source>Eur Respir J</source>. <year>2013</year>;<volume>41</volume>(<issue>2</issue>):<fpage>339</fpage>‐<lpage>345</lpage>.<pub-id pub-id-type="pmid">22599360</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00044312</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="ppul27177-cit-0029">
+<string-name name-style="western">
+<surname>Gustafsson</surname>
+<given-names>PM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robinson</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gilljam</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lindblad</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Houltz</surname>
+<given-names>BK</given-names>
+</string-name>. <article-title>Slow and fast lung compartments in cystic fibrosis measured by nitrogen multiple‐breath washout</article-title>. <source>J Appl Physiol</source>. <year>2014</year>;<volume>117</volume>(<issue>7</issue>):<fpage>720</fpage>‐<lpage>729</lpage>.<pub-id pub-id-type="pmid">25038106</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/japplphysiol.01274.2013</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="ppul27177-cit-0030">
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>LJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Macleod</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collier</surname>
+<given-names>GJ</given-names>
+</string-name>, et al. <article-title>Supine posture changes lung volumes and increases ventilation heterogeneity in cystic fibrosis</article-title>. <source>Plos One</source>. <year>2017</year>;<volume>12</volume>(<issue>11</issue>):<elocation-id>e0188275</elocation-id>.<pub-id pub-id-type="pmid">29176899</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0188275</pub-id><pub-id pub-id-type="pmcid">PMC5703538</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="ppul27177-cit-0031">
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>LJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collier</surname>
+<given-names>GJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marshall</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Patterns of regional lung physiology in cystic fibrosis using ventilation magnetic resonance imaging and multiple‐breath washout</article-title>. <source>Eur Respir J</source>. <year>2018</year>;<volume>52</volume>(<issue>5</issue>):<elocation-id>1800821</elocation-id>.<pub-id pub-id-type="pmid">30361245</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00821-2018</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="ppul27177-cit-0032">
+<string-name name-style="western">
+<surname>Colombo</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alicandro</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gambazza</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Ventilation inhomogeneity is associated with OGTT‐derived insulin secretory defects in cystic fibrosis</article-title>. <source>Pediatr Pulmonol</source>. <year>2019</year>;<volume>54</volume>(<issue>2</issue>):<fpage>141</fpage>‐<lpage>149</lpage>.<pub-id pub-id-type="pmid">30575293</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.24212</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="ppul27177-cit-0033">
+<string-name name-style="western">
+<surname>Yammine</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramsey</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Skoric</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>Single‐breath washout and association with structural lung disease in children with cystic fibrosis</article-title>. <source>Pediatr Pulmonol</source>. <year>2019</year>;<volume>54</volume>(<issue>5</issue>):<fpage>587</fpage>‐<lpage>594</lpage>.<pub-id pub-id-type="pmid">30758143</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.24271</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="ppul27177-cit-0034">
+<string-name name-style="western">
+<surname>Skov</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Green</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stanojevic</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Lung compartment analysis assessed from N <sub>2</sub> multiple‐breath washout in children with cystic fibrosis</article-title>. <source>Pediatr Pulmonol</source>. <year>2020</year>;<volume>55</volume>(<issue>7</issue>):<fpage>1671</fpage>‐<lpage>1680</lpage>.<pub-id pub-id-type="pmid">32297698</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.24773</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="ppul27177-cit-0035">
+<string-name name-style="western">
+<surname>Postek</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walicka‐Serzysko</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Milczewska</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sands</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>What is most suitable for children with cystic fibrosis—the relationship between spirometry, oscillometry, and multiple breath nitrogen washout</article-title>. <source>Front Pediatr</source>. <year>2022</year>;<volume>9</volume>:<elocation-id>692949</elocation-id>.<pub-id pub-id-type="pmid">35096700</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fped.2021.692949</pub-id><pub-id pub-id-type="pmcid">PMC8795905</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="ppul27177-cit-0036">
+<string-name name-style="western">
+<surname>Pleskova</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koucky</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Medunova</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vlckova</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smolikova</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pohunek</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Reflex zone stimulation reduces ventilation inhomogeneity in cystic fibrosis: a randomised controlled cross‐over study</article-title>. <source>Pediatr Pulmonol</source>. <year>2021</year>;<volume>56</volume>(<issue>6</issue>):<fpage>1558</fpage>‐<lpage>1565</lpage>.<pub-id pub-id-type="pmid">33656249</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.25350</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="ppul27177-cit-0037">
+<string-name name-style="western">
+<surname>Green</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buchvald</surname>
+<given-names>FF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marthin</surname>
+<given-names>JK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hanel</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gustafsson</surname>
+<given-names>PM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>KG</given-names>
+</string-name>. <article-title>Ventilation inhomogeneity in children with primary ciliary dyskinesia</article-title>. <source>Thorax</source>. <year>2012</year>;<volume>67</volume>(<issue>1</issue>):<fpage>49</fpage>‐<lpage>53</lpage>.<pub-id pub-id-type="pmid">21953064</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2011-200726</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="ppul27177-cit-0038">
+<string-name name-style="western">
+<surname>Kobbernagel</surname>
+<given-names>HE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Green</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ring</surname>
+<given-names>AM</given-names>
+</string-name>, et al. <article-title>One‐year evolution and variability in multiple‐breath washout indices in children and young adults with primary ciliary dyskinesia</article-title>. <source>Eur Clin Respir J</source>. <year>2019</year>;<volume>6</volume>(<issue>1</issue>):<elocation-id>1591841</elocation-id>.<pub-id pub-id-type="pmid">30949311</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/20018525.2019.1591841</pub-id><pub-id pub-id-type="pmcid">PMC6442098</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="ppul27177-cit-0039">
+<string-name name-style="western">
+<surname>Verbanck</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schuermans</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noppen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Muylem</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paiva</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vincken</surname>
+<given-names>W</given-names>
+</string-name>. <article-title>Evidence of acinar airway involvement in asthma</article-title>. <source>Am J Respir Crit Care Med</source>. <year>1999</year>;<volume>159</volume>(<issue>5</issue>):<fpage>1545</fpage>‐<lpage>1550</lpage>.<pub-id pub-id-type="pmid">10228124</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/ajrccm.159.5.9809017</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="ppul27177-cit-0040">
+<string-name name-style="western">
+<surname>Keen</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olin</surname>
+<given-names>AC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wennergren</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gustafsson</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Small airway function, exhaled NO and airway hyper‐responsiveness in paediatric asthma</article-title>. <source>Respir Med</source>. <year>2011</year>;<volume>105</volume>(<issue>10</issue>):<fpage>1476</fpage>‐<lpage>1484</lpage>.<pub-id pub-id-type="pmid">21570274</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rmed.2011.04.004</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="ppul27177-cit-0041">
+<string-name name-style="western">
+<surname>Macleod</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Horsley</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bell</surname>
+<given-names>NJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Greening</surname>
+<given-names>AP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Innes</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cunningham</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Ventilation heterogeneity in children with well controlled asthma with normal spirometry indicates residual airways disease</article-title>. <source>Thorax</source>. <year>2008</year>;<volume>64</volume>(<issue>1</issue>):<fpage>33</fpage>‐<lpage>37</lpage>.<pub-id pub-id-type="pmid">18678703</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thx.2007.095018</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="ppul27177-cit-0042">
+<string-name name-style="western">
+<surname>Racette</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kowalik</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Lung clearance index is elevated in young children with symptom‐controlled asthma</article-title>. <source>Health Sci Rep</source>. <year>2018</year>;<volume>1</volume>(<issue>8</issue>):<fpage>e58</fpage>.<pub-id pub-id-type="pmid">30623093</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/hsr2.58</pub-id><pub-id pub-id-type="pmcid">PMC6266588</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="ppul27177-cit-0043">
+<string-name name-style="western">
+<surname>Vilmann</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buchvald</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Green</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>KG</given-names>
+</string-name>. <article-title>Fractional exhaled nitric oxide and multiple breath nitrogen washout in preschool healthy and asthmatic children</article-title>. <source>Respir Med</source>. <year>2017</year>;<volume>133</volume>:<fpage>42</fpage>‐<lpage>47</lpage>.<pub-id pub-id-type="pmid">29173448</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rmed.2017.10.027</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="ppul27177-cit-0044">
+<string-name name-style="western">
+<surname>Sonnappa</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bastardo</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wade</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Symptom‐pattern phenotype and pulmonary function in preschool wheezers</article-title>. <source>J Allergy Clin Immunol</source>. <year>2010</year>;<volume>126</volume>(<issue>3</issue>):<fpage>519</fpage>‐<lpage>526.e7</lpage>.<pub-id pub-id-type="pmid">20579717</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jaci.2010.04.018</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="ppul27177-cit-0045">
+<string-name name-style="western">
+<surname>Irving</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fleming</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ahmad</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Lung clearance index and steroid response in pediatric severe asthma</article-title>. <source>Pediatr Pulmonol</source>. <year>2020</year>;<volume>55</volume>(<issue>4</issue>):<fpage>890</fpage>‐<lpage>898</lpage>.<pub-id pub-id-type="pmid">32027471</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.24675</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="ppul27177-cit-0046">
+<string-name name-style="western">
+<surname>Steinbacher</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pfleger</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schwantzer</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jauk</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weinhandl</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eber</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Small airway function before and after cold dry air challenge in pediatric asthma patients during remission</article-title>. <source>Pediatr Pulmonol</source>. <year>2017</year>;<volume>52</volume>(<issue>7</issue>):<fpage>873</fpage>‐<lpage>879</lpage>.<pub-id pub-id-type="pmid">28486753</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.23724</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="ppul27177-cit-0047">
+<string-name name-style="western">
+<surname>Wawszczak</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kulus</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peradzyńska</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Peripheral airways involvement in children with asthma exacerbation</article-title>. <source>Clin Respir J</source>. <year>2022</year>;<volume>16</volume>(<issue>2</issue>):<fpage>97</fpage>‐<lpage>104</lpage>.<pub-id pub-id-type="pmid">34676678</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/crj.13456</pub-id><pub-id pub-id-type="pmcid">PMC9060097</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="ppul27177-cit-0048">
+<string-name name-style="western">
+<surname>Sørensen</surname>
+<given-names>JK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buchvald</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berg</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robinson</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>KG</given-names>
+</string-name>. <article-title>Ventilation inhomogeneity and NO and CO diffusing capacity in ex‐premature school children</article-title>. <source>Respir Med</source>. <year>2018</year>;<volume>140</volume>:<fpage>94</fpage>‐<lpage>100</lpage>.<pub-id pub-id-type="pmid">29957288</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rmed.2018.06.006</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="ppul27177-cit-0049">
+<string-name name-style="western">
+<surname>Henschen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stocks</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brookes</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frey</surname>
+<given-names>U</given-names>
+</string-name>. <article-title>New aspects of airway mechanics in pre‐term infants</article-title>. <source>Eur Respir J</source>. <year>2006</year>;<volume>27</volume>(<issue>5</issue>):<fpage>913</fpage>‐<lpage>920</lpage>.<pub-id pub-id-type="pmid">16455837</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.06.00036305</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="ppul27177-cit-0050">
+<string-name name-style="western">
+<surname>Uhlving</surname>
+<given-names>HH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mathiesen</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buchvald</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Small airways dysfunction in long‐term survivors of pediatric stem cell transplantation</article-title>. <source>Pediatr Pulmonol</source>. <year>2015</year>;<volume>50</volume>(<issue>7</issue>):<fpage>704</fpage>‐<lpage>712</lpage>.<pub-id pub-id-type="pmid">24846684</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.23058</pub-id></mixed-citation></ref><ref id="ppul27177-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="ppul27177-cit-0051">
+<string-name name-style="western">
+<surname>Arigliani</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kirkham</surname>
+<given-names>FJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sahota</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Lung clearance index may detect early peripheral lung disease in sickle cell anemia</article-title>. <source>Ann Am Thorac Soc</source>. <year>2022</year>;<volume>19</volume>(<issue>9</issue>):<fpage>1507</fpage>‐<lpage>1515</lpage>.<pub-id pub-id-type="pmid">35104199</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.202102-168OC</pub-id></mixed-citation></ref></ref-list></back></article>

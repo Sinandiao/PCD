@@ -1,0 +1,493 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Afr J Thorac Crit Care Med</journal-id><journal-id journal-id-type="iso-abbrev">Afr J Thorac Crit Care Med</journal-id><journal-id journal-id-type="pmc-domain-id">4036</journal-id><journal-id journal-id-type="pmc-domain">ajtccm</journal-id><journal-id journal-id-type="nlm-id">101751995</journal-id><journal-id journal-id-type="publisher-id">AJTCCM</journal-id><journal-id journal-id-type="publisher-id">PMCID</journal-id><journal-title-group><journal-title>African Journal of Thoracic and Critical Care Medicine</journal-title></journal-title-group><issn pub-type="ppub">2617-0191</issn><issn pub-type="epub">2617-0205</issn><publisher><publisher-name>South African Medical Association</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11874181</article-id><article-id pub-id-type="pmcid-ver">PMC11874181.1</article-id><article-id pub-id-type="pmcaid">11874181</article-id><article-id pub-id-type="pmcaiid">11874181</article-id><article-id pub-id-type="pmid">40041419</article-id><article-id pub-id-type="doi">10.7196/AJTCCM.2024.v30i4.1899</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Research</subject></subj-group></article-categories><title-group><article-title>Bronchiectasis in children in a high HIV and tuberculosis 
+prevalence setting</article-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Juggernath</surname><given-names initials="P">P</given-names></name><xref rid="A1" ref-type="aff">1</xref><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0005-3926-0808</contrib-id></contrib><contrib contrib-type="author"><name name-style="western"><surname>Mopeli</surname><given-names initials="K">K</given-names></name><xref rid="A1" ref-type="aff">1</xref><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9256-6578</contrib-id></contrib><contrib contrib-type="author"><name name-style="western"><surname>Masekela</surname><given-names initials="R">R</given-names></name><xref rid="A2" ref-type="aff">2</xref><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2006-1201</contrib-id></contrib><contrib contrib-type="author"><name name-style="western"><surname>Dangor</surname><given-names initials="Z">Z</given-names></name><xref rid="A1" ref-type="aff">1</xref><xref rid="A3" ref-type="aff">3</xref><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4089-147X</contrib-id></contrib><contrib contrib-type="author"><name name-style="western"><surname>Goga</surname><given-names initials="A">A</given-names></name><xref rid="A4" ref-type="aff">4</xref><xref rid="A5" ref-type="aff">5</xref><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2394-6486</contrib-id></contrib><contrib contrib-type="author"><name name-style="western"><surname>Gray</surname><given-names initials="DM">D M</given-names></name><xref rid="A4" ref-type="aff">6</xref><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7712-6774</contrib-id></contrib><contrib contrib-type="author"><name name-style="western"><surname>Verwey</surname><given-names initials="C">C</given-names></name><xref rid="A1" ref-type="aff">1</xref><xref rid="A3" ref-type="aff">3</xref><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1756-7068</contrib-id></contrib></contrib-group><aff id="A1">
+<label>1</label> Department of Paediatrics and Child Health, Faculty of Health Sciences, University of the Witwatersrand, Johannesburg, South Africa
+</aff><aff id="A2">
+<label>2</label> Department of Paediatrics and Child Health, School of Clinical Medicine, College of Health Sciences, University of KwaZulu-Natal, Durban, South Africa
+</aff><aff id="A3">
+<label>3</label> South African Medical Research Council Vaccines and Infectious Diseases Analytics Research Unit, University of the Witwatersrand, Johannesburg, South Africa
+</aff><aff id="A4">
+<label>4</label> South African Medical Research Council HIV and other Infectious Diseases Research Unit, Johannesburg, South Africa
+</aff><aff id="A5">
+<label>5</label> Department of Paediatrics and Child Health, Faculty of Heath Sciences, University of Pretoria, South Africa
+</aff><aff id="A6">
+<label>6</label> Department of Paediatrics and Child Health, Faculty of Health Sciences, University of Cape Town, South Africa
+</aff><author-notes><corresp id="COR1">
+<bold>Correspondence: </bold>C Verwey - <email> charl.verwey@wits.ac.za</email>
+</corresp></author-notes><pub-date pub-type="epub"><day>11</day><month>12</month><year>2024</year></pub-date><pub-date pub-type="collection"><year>2024</year></pub-date><volume>30</volume><issue>4</issue><issue-id pub-id-type="pmc-issue-id">483297</issue-id><elocation-id>e1899</elocation-id><history><date date-type="received"><day>30</day><month>1</month><year>2024</year></date><date date-type="accepted"><day>18</day><month>10</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>11</day><month>12</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>04</day><month>03</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-01-20 14:25:14.053"><day>20</day><month>01</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>Copyright © 2024, Author(s).</copyright-statement><copyright-year>2024</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This work is licensed under a <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:show="new" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/"><italic toggle="yes">Creative Commons Attribution-NonCommercial 4.0 International License.</italic></ext-link>.</license-p><license-p>Authors retain copyright and grant the journal right of first publication with the work simultaneously licensed under Attribution-Non Commercial International Creative Commons Attribution (CC-BY-NC 4.0) License. Under this license, authors agree to make articles available to users, without permission or fees, for any lawful, non-commercial purpose. Users may read, copy, or re-use published content as long as the author and original place of publication are properly cited.</license-p><license-p>Exceptions to this license model is allowed for UKRI and research funded by organisations requiring that research be published open-access without embargo, under a CC-BY licence. As per the journals archiving policy, authors are permitted to self-archive the author-accepted manuscript (AAM) in a repository.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="AJTCCM-30-4-1899.pdf"/><abstract><sec id="s1"><title>Background</title><p>
+Bronchiectasis, a chronic suppurative lung condition, is a largely neglected disease, especially in low- to middle-income 
+countries (LMICs), from which there is a paucity of data. Post-infectious causes are more common in LMICs, while in high-income 
+countries, inborn errors of immunity (IEIs), recurrent aspiration, primary ciliary dyskinesia (PCD) and cystic fibrosis are more common. 
+Children living with HIV (CLWH), especially those who are untreated, are at increased risk of bronchiectasis. Data on risk factors, diagnosis 
+and follow-up of children with bronchiectasis are required to inform clinical practice and policy.
+</p></sec><sec id="s2"><title>Objectives</title><p>
+To describe the demographics, medical history, aetiology, clinical characteristics and results of special investigations in children 
+with bronchiectasis.
+</p></sec><sec id="s3"><title>Methods</title><p>
+We undertook a retrospective descriptive study of children aged &lt;16 years with chest computed tomography (CT) scan-confirmed 
+bronchiectasis in Johannesburg, South Africa, over a 10-year period. Demographics, medical history, aetiology, clinical characteristics and 
+results of special investigations were described and compared according to HIV status.
+</p></sec><sec id="s4"><title>Results</title><p>
+A total of 91 participants (51% male, 98% black African) with a median (interquartile range) age of 7 (3 - 12) years were included in 
+the study. Compared with HIV-uninfected children, CLWH were older at presentation (median 10 (6 - 13) years v. 4 (3 - 9) years; p&lt;0.01), 
+and more likely to be stunted (p&lt;.01), to have clubbing (p&lt;0.01) and hepatosplenomegaly (p=0.03), and to have multilobar involvement 
+on the chest CT scan (p&lt;0.01). All children had a cause identified, and the majority (86%) of these were presumed to be post-infectious, 
+based on a previous history of a severe lower respiratory tract infection. This group included all 38 CLWH. Only a small proportion of the 
+participants had IEIs, secondary immune deficiencies or PCD.
+</p></sec><sec id="s5"><title>Conclusion</title><p>
+A post-infectious cause for bronchiectasis was the most common aetiology described in children from an LMIC in Africa, 
+especially CLWH. With improved access to diagnostic techniques, the aetiology of bronchiectasis in LMICs is likely to change.
+</p></sec><sec id="s6"><title>Study synopsis</title><p><bold>What the study adds.</bold> In this retrospective descriptive study of children aged &lt;16 years with chest computed tomography scan-confirmed 
+bronchiectasis in Johannesburg, South Africa (SA), over a 10-year period, we report that a post-infectious cause for bronchiectasis was the 
+most commonly described, and that HIV was an important contributor. A large proportion of children with bronchiectasis in low- and 
+middle-income countries such as SA do not benefit from an extensive work-up for the non-infectious causes of bronchiectasis.</p><p><bold>Implications of the findings.</bold> With improved access to diagnostic techniques, including improvements in early diagnosis and access to 
+treatment for children living with HIV, the aetiology of bronchiectasis is likely to change in the coming years.</p></sec></abstract><kwd-group><kwd>Bronchiectasis</kwd><kwd>chronic suppurative lung disease</kwd><kwd>paediatrics</kwd><kwd>children living with HIV</kwd></kwd-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec sec-type="Background" id="s7"><title>Background</title><p>
+Bronchiectasis, a chronic suppurative lung condition, is characterised 
+by irreversible bronchial dilation and excessive airway mucus 
+production.<sup><xref rid="R1" ref-type="bibr">[1]</xref></sup> Clinically, children with bronchiectasis may have a 
+chronic wet or productive cough, exertional dyspnoea, respiratory 
+exacerbations, poor growth, digital clubbing and chest deformity.<sup><xref rid="R2" ref-type="bibr">[2</xref>,<xref rid="R3" ref-type="bibr">3]</xref></sup> 
+The diagnosis is confirmed radiologically by identifying bronchial 
+dilation on a chest computed tomography (CT) scan.<sup><xref rid="R2" ref-type="bibr">[2</xref>–<xref rid="R4" ref-type="bibr">4]</xref></sup>
+</p><p>
+Largely a neglected disease, bronchiectasis has a prevalence ranging 
+from 67 to 566 per 100 000 globally, with variability between and within 
+countries (including indigenous populations in high-income countries 
+(HICs)).<sup><xref rid="R5" ref-type="bibr">[5</xref>–<xref rid="R7" ref-type="bibr">7]</xref></sup> Post-infectious causes are more common in low- and middle
+income countries (LMICs), while in HICs, inborn errors of immunity 
+(IEIs), recurrent aspiration, primary ciliary dyskinesia (PCD) and cystic 
+fibrosis (CF) feature more commonly.<sup><xref rid="R2" ref-type="bibr">[2</xref>,<xref rid="R8" ref-type="bibr">8]</xref></sup> Access to improved diagnostics and consequent earlier recognition of underlying susceptibility to 
+recurrent respiratory infections may contribute to the differing aetiology 
+between settings.<sup><xref rid="R9" ref-type="bibr">[9]</xref></sup>
+</p><p>
+In LMICs, recurrent lower respiratory tract infection (LRTI) in early 
+childhood, especially cases requiring hospitalisation, is a risk factor for 
+developing bronchiectasis.<sup><xref rid="R10" ref-type="bibr">[10]</xref></sup> Inadequate vaccination against common 
+respiratory pathogens, inhaled environmental pollutants, and poverty, 
+associated with overcrowding, poor water supply, macro- and micro
+malnutrition, and limited access to healthcare and antibiotics, are further risk 
+factors for developing bronchiectasis.<sup><xref rid="R3" ref-type="bibr">[3</xref>,<xref rid="R11" ref-type="bibr">11]</xref></sup> Children living with HIV (CLWH), 
+especially those who are untreated, are at increased risk of recurrent and 
+severe LRTIs, including pulmonary tuberculosis (PTB),<sup><xref rid="R12" ref-type="bibr">[12]</xref></sup> which increase 
+the likelihood of airway damage and eventual bronchiectasis.<sup><xref rid="R13" ref-type="bibr">[13</xref>–<xref rid="R16" ref-type="bibr">16]</xref></sup>
+</p><p>
+Data on risk factors, diagnosis and follow-up of children with 
+bronchiectasis are required to inform local clinical practice and policy. 
+There are very limited data in South Africa (SA), or in LMICs generally, 
+on the prevalence, investigational pathways, management and outcomes 
+of children with bronchiectasis, despite a high prevalence of known risk 
+factors for chronic respiratory disease. Available data are predominantly 
+from high-risk populations, such as cohorts of CLWH, with 43% of 
+adolescents with perinatally acquired HIV in Malawi and Zimbabwe 
+being reported to have high-resolution chest CT scan-confirmed 
+bronchiectasis, but data are limited on all causes of bronchiectasis.<sup><xref rid="R14" ref-type="bibr">[14</xref>,<xref rid="R17" ref-type="bibr">17]</xref></sup>
+</p><p>
+We therefore aimed to describe the clinical characteristics, aetiology 
+and risk factors for disease severity in children with CT-confirmed 
+bronchiectasis attending the paediatric pulmonology service at Chris 
+Hani Baragwanath Academic Hospital (CHBAH) in Johannesburg, 
+SA, over a 10-year period.
+</p></sec><sec sec-type="Methods" id="s8"><title>Methods</title><sec id="s8a"><title>Study design</title><p>
+We undertook a retrospective descriptive study of children aged &lt;16 
+years with chest CT scan-confirmed bronchiectasis, attending the 
+paediatric pulmonology specialist clinic at CHBAH over a 10-year 
+period from February 2011 to December 2020.
+</p><p>
+This study forms part of the Bronchiectasis in African Children: 
+Prevalence, Aetiology, and Clinical outcome (BACPAC) study, a 
+multisite, observational clinical cohort study with the aim of establishing 
+a national SA paediatric bronchiectasis registry. Study participating sites 
+are CHBAH (Johannesburg), Inkosi Albert Luthuli Central Hospital 
+(Durban), Red Cross War Memorial Children’s Hospital (Cape Town), 
+and Steve Biko Academic Hospital (Pretoria).
+</p></sec><sec id="s8b"><title>Study setting</title><p>
+CHBAH is a tertiary referral hospital for southern Johannesburg, 
+Gauteng Province. The paediatric pulmonology clinic is set in the 
+paediatric outpatient department and receives referrals from the 
+paediatric in-house services and primary and secondary hospitals in 
+the drainage area, as well as from neighbouring provinces. In-house 
+referrals are received from one of four acute general paediatric wards 
+or other subspecialty services, for example the haematology-oncology 
+unit and the infectious diseases unit, which also runs the hospital’s 
+paediatric HIV clinic.
+</p><p>
+In children with CT-confirmed bronchiectasis, investigations to 
+determine the aetiology of the bronchiectasis are undertaken but are dependent on the availability of resources. Over the course of the 
+study, diagnostic capabilities improved with the addition of more 
+specialised tests, for example nasociliary brushings and transmission 
+electron microscopy (TEM) for the diagnosis of PCD since May 
+2019, and improved ability to investigate for IEIs, as experience and 
+knowledge of the condition have improved. Sweat tests for CF are 
+conducted off-site at another Johannesburg hospital.
+</p></sec><sec id="s8c"><title>Study definitions</title><p>
+For the purpose of this study, children were enrolled if they had 
+characteristic radiographic features of bronchiectasis on a chest CT 
+scan.<sup><xref rid="R1" ref-type="bibr">[1</xref>,<xref rid="R4" ref-type="bibr">4</xref>,<xref rid="R18" ref-type="bibr">18</xref>,<xref rid="R19" ref-type="bibr">19]</xref></sup> The diagnosis of CT-confirmed bronchiectasis was made 
+after a paediatric pulmonologist or a radiologist who provided a CT scan 
+report reviewed the CT scans. Radiographic features of bronchiectasis 
+on the chest CT scan include an increased bronchoarterial ratio (the 
+diameter of the bronchi divided by the diameter of the accompanying 
+airway) of &gt;1 - 1.5 in adults, with a proposed cut-off value of 0.8 
+in children.<sup><xref rid="R1" ref-type="bibr">[1</xref>,<xref rid="R4" ref-type="bibr">4</xref>,<xref rid="R5" ref-type="bibr">5</xref>,<xref rid="R20" ref-type="bibr">20]</xref></sup> Corroborating features include one or more dilated 
+bronchi, the signet ring sign, non-tapering of the bronchi as they 
+branch towards the periphery, presence of visible bronchi adjacent to 
+the mediastinal pleura or within the outer 1 - 2 cm of the lung fields, 
+bronchial wall thickening, and mucus plugging or impaction.
+</p><p>
+Underweight was defined as a weight for age less than the –2 z-score 
+and stunting as a height for age less than the –2 z-score. Confirmed 
+tuberculosis (TB) was defined as either microscopically or culture
+positive TB, or a positive Xpert MTB/RIF assay.
+</p></sec><sec id="s8e"><title>Clinical and risk factor information</title><p>
+Data were collected from the paediatric pulmonology database and 
+patient records and entered into a RedCAP (Research Electronic 
+Data Capture, Vanderbilt University, 2022) database developed 
+by BACPAC investigators and hosted by the University of the 
+Witwatersrand. The following variables were captured: demographic 
+data, past medical history, current clinical features, and findings 
+on radiological investigations, sputum microbiology, blood 
+investigations and pulmonary function tests. Data reported were 
+from the initial time of presentation to the paediatric pulmonology 
+specialist clinic.
+</p></sec><sec id="s8f"><title>Statistical analysis</title><p>
+Demographics, medical history, aetiology, clinical characteristics and 
+results of special investigations were described using standard summary 
+statistics, and data were presented as means and standard deviations 
+(SDs) for normally distributed and medians and interquartile ranges 
+(IQRs) for non-normally distributed continuous variables, and as 
+proportions and percentages for categorical variables. Data were 
+compared based on sex, HIV status and nutritional status. Comparisons 
+between these groups were made using Student’s t-test for continuous 
+variables with normal distribution and the Mann-Whitney U-test for 
+those without normal distribution, and the χ² or Fisher’s exact test for 
+categorical variables. Differences were considered statistically significant 
+when the p-value was &lt;0.05.
+</p></sec><sec id="s8g"><title>Ethical considerations</title><p>
+Ethical clearance was obtained from the University of the Witwatersrand 
+Human Research Ethics Committee (ref. no. M190529).
+</p></sec></sec><sec sec-type="Results" id="s9"><title>Results</title><sec id="s9a"><title>Characteristics of cohort</title><p>
+A total of 91 children (51% male, 98% black African) with a median 
+(IQR) age of 7 (3 - 12) years were included in the study <xref rid="T1" ref-type="table">(Table 1)</xref>. 
+Thirty-eight (42%) were HIV positive, of whom 90% were on 
+antiretroviral therapy at the time of bronchiectasis diagnosis.
+</p><table-wrap position="anchor" id="T1" orientation="portrait"><label>Table 1</label><caption><title>Characteristics of children with bronchiectasis, subdivided by HIV status</title></caption><table frame="hsides" rules="groups" width="100%"><thead><tr><td align="left" valign="bottom" rowspan="1" colspan="1">
+<bold>Variable</bold>
+</td><td align="left" valign="bottom" rowspan="1" colspan="1">
+<bold>Total (N=91),* n (%)<sup>†</sup></bold>
+</td><td align="left" valign="bottom" rowspan="1" colspan="1">
+<bold>HIV infected (n=38), n (%)<sup>†</sup></bold>
+</td><td align="left" valign="bottom" rowspan="1" colspan="1">
+<bold>HIV uninfected (n=50), n (%)<sup>†</sup></bold>
+</td><td align="left" valign="bottom" rowspan="1" colspan="1">
+<bold>p-value</bold>
+</td></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<bold>Female</bold>
+</td><td align="left" rowspan="1" colspan="1">45/91 (49.5)</td><td align="left" rowspan="1" colspan="1">23/38 (60.5)</td><td align="left" rowspan="1" colspan="1">21/50 (42.0)</td><td align="left" rowspan="1" colspan="1">0.09</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Black African</bold>
+</td><td align="left" rowspan="1" colspan="1">89/91 (97.8)</td><td align="left" rowspan="1" colspan="1">37/38 (97.4)</td><td align="left" rowspan="1" colspan="1">49/50 (98.0)</td><td align="left" rowspan="1" colspan="1">0.85</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Age (years), median (IQR); range</bold>
+</td><td align="left" rowspan="1" colspan="1">7 (3 - 12); 0 - 16</td><td align="left" rowspan="1" colspan="1">10 (6 - 13); 1 - 16</td><td align="left" rowspan="1" colspan="1">4 (3 - 9); 0.2 - 14</td><td align="left" rowspan="1" colspan="1">0.01</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Relevant history</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">  HIV positive</td><td align="left" rowspan="1" colspan="1">38/91 (41.8)</td><td align="left" rowspan="1" colspan="1">38/38 (100)</td><td align="left" rowspan="1" colspan="1">0/50 (0)</td><td align="left" rowspan="1" colspan="1">n/a</td></tr><tr><td align="left" rowspan="1" colspan="1">  On ART</td><td align="left" rowspan="1" colspan="1">34/38 (89.5)</td><td align="left" rowspan="1" colspan="1">34/38 (89.5)</td><td align="left" rowspan="1" colspan="1">n/a</td><td align="left" rowspan="1" colspan="1">n/a</td></tr><tr><td align="left" rowspan="1" colspan="1">  Home oxygen</td><td align="left" rowspan="1" colspan="1">10/91 (11.0)</td><td align="left" rowspan="1" colspan="1">5/38 (13.2)</td><td align="left" rowspan="1" colspan="1">5/50 (10.0)</td><td align="left" rowspan="1" colspan="1">0.64</td></tr><tr><td align="left" rowspan="1" colspan="1">  Cough</td><td align="left" rowspan="1" colspan="1">83/91 (91.2)</td><td align="left" rowspan="1" colspan="1">35/38 (92.1)</td><td align="left" rowspan="1" colspan="1">45/50 (90.0)</td><td align="left" rowspan="1" colspan="1">0.73</td></tr><tr><td align="left" rowspan="1" colspan="1">  Wet cough</td><td align="left" rowspan="1" colspan="1">65/69 (71.4)</td><td align="left" rowspan="1" colspan="1">26/27 (96.3)</td><td align="left" rowspan="1" colspan="1">39/39 (100)</td><td align="left" rowspan="1" colspan="1">0.50</td></tr><tr><td align="left" rowspan="1" colspan="1">  Exertional dyspnoea</td><td align="left" rowspan="1" colspan="1">16/89 (17.6)</td><td align="left" rowspan="1" colspan="1">10/36 (27.8)</td><td align="left" rowspan="1" colspan="1">6/05 (12.0)</td><td align="left" rowspan="1" colspan="1">0.06</td></tr><tr><td align="left" rowspan="1" colspan="1">  Previous chest infections</td><td align="left" rowspan="1" colspan="1">78/91 (85.7)</td><td align="left" rowspan="1" colspan="1">38/38 (100)</td><td align="left" rowspan="1" colspan="1">40/50 (80)</td><td align="left" rowspan="1" colspan="1">&lt;0.01</td></tr><tr><td align="left" rowspan="1" colspan="1">  Previously treated TB</td><td align="left" rowspan="1" colspan="1">67/89 (73.6)</td><td align="left" rowspan="1" colspan="1">31/38 (81.6)</td><td align="left" rowspan="1" colspan="1">35/49 (71.4)</td><td align="left" rowspan="1" colspan="1">0.27</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Anthropometry</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">  Weight (kg), median (IQR); range</td><td align="left" rowspan="1" colspan="1">16 (11.5 - 23.5); 3 - 69</td><td align="left" rowspan="1" colspan="1">20 (15 - 28); 5 - 40</td><td align="left" rowspan="1" colspan="1">14 (10 - 18.5); 3 - 69</td><td align="left" rowspan="1" colspan="1">&lt;0.01</td></tr><tr><td align="left" rowspan="1" colspan="1">  Height (cm), mean (SD); range</td><td align="left" rowspan="1" colspan="1">109.7 (24.09); 53 - 156</td><td align="left" rowspan="1" colspan="1">117.4 (21.5); 64 - 149</td><td align="left" rowspan="1" colspan="1">101.8 (23.8); 53 - 156</td><td align="left" rowspan="1" colspan="1">&lt;0.01</td></tr><tr><td align="left" rowspan="1" colspan="1">  Underweight</td><td align="left" rowspan="1" colspan="1">56/82 (61.5)</td><td align="left" rowspan="1" colspan="1">21/37 (67.6)</td><td align="left" rowspan="1" colspan="1">34/49 (69.4)</td><td align="left" rowspan="1" colspan="1">0.92</td></tr><tr><td align="left" rowspan="1" colspan="1">  Stunted</td><td align="left" rowspan="1" colspan="1">49/82 (53.9)</td><td align="left" rowspan="1" colspan="1">30/35 (85.7)</td><td align="left" rowspan="1" colspan="1">17/42 (40.5)</td><td align="left" rowspan="1" colspan="1">&lt;0.01</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>General examination</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">  Room air oxygen saturation (%), median (IQR); range</td><td align="left" rowspan="1" colspan="1">93 (88 - 96); 60 - 100</td><td align="left" rowspan="1" colspan="1">93 (87 - 96); 60 - 99</td><td align="left" rowspan="1" colspan="1">93.5 (89 - 96); 76 - 100</td><td align="left" rowspan="1" colspan="1">0.60</td></tr><tr><td align="left" rowspan="1" colspan="1">  Digital clubbing</td><td align="left" rowspan="1" colspan="1">67/91 (73.6)</td><td align="left" rowspan="1" colspan="1">34/38 (89.5)</td><td align="left" rowspan="1" colspan="1">31/50 (62.0)</td><td align="left" rowspan="1" colspan="1">&lt;0.01</td></tr><tr><td align="left" rowspan="1" colspan="1">  Oedema</td><td align="left" rowspan="1" colspan="1">5/90 (5.5)</td><td align="left" rowspan="1" colspan="1">3/38 (7.9)</td><td align="left" rowspan="1" colspan="1">1/49 (2.0)</td><td align="left" rowspan="1" colspan="1">0.20</td></tr><tr><td align="left" rowspan="1" colspan="1">  Otitis media</td><td align="left" rowspan="1" colspan="1">1/91 (1.1)</td><td align="left" rowspan="1" colspan="1">1/37 (2.7)</td><td align="left" rowspan="1" colspan="1">0/50 (0)</td><td align="left" rowspan="1" colspan="1">0.24</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Respiratory</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">  Hyperinflation</td><td align="left" rowspan="1" colspan="1">27/91 (29.6)</td><td align="left" rowspan="1" colspan="1">13/38 (34.2)</td><td align="left" rowspan="1" colspan="1">14/50 (28.0)</td><td align="left" rowspan="1" colspan="1">0.53</td></tr><tr><td align="left" rowspan="1" colspan="1">  Crackles</td><td align="left" rowspan="1" colspan="1">81/89 (89.0)</td><td align="left" rowspan="1" colspan="1">35/38 (92.1)</td><td align="left" rowspan="1" colspan="1">44/48 (91.7)</td><td align="left" rowspan="1" colspan="1">0.94</td></tr><tr><td align="left" rowspan="1" colspan="1">  Bronchial breathing</td><td align="left" rowspan="1" colspan="1">20/88 (22.7)</td><td align="left" rowspan="1" colspan="1">11/38 (28.9)</td><td align="left" rowspan="1" colspan="1">9/50 (18.0)</td><td align="left" rowspan="1" colspan="1">0.17</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Cardiovascular</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">  Displaced apex beat</td><td align="left" rowspan="1" colspan="1">4/91 (4.4)</td><td align="left" rowspan="1" colspan="1">1/38 (2.6)</td><td align="left" rowspan="1" colspan="1">2/50 (4.0)</td><td align="left" rowspan="1" colspan="1">0.73</td></tr><tr><td align="left" rowspan="1" colspan="1">  Right ventricular hypertrophy</td><td align="left" rowspan="1" colspan="1">14/90 (15.3)</td><td align="left" rowspan="1" colspan="1">8/38 (21.1)</td><td align="left" rowspan="1" colspan="1">6/49 (12.2)</td><td align="left" rowspan="1" colspan="1">0.28</td></tr><tr><td align="left" rowspan="1" colspan="1">  Abnormal heart sounds</td><td align="left" rowspan="1" colspan="1">27/91 (29.7)</td><td align="left" rowspan="1" colspan="1">14/38 (36.8)</td><td align="left" rowspan="1" colspan="1">13/50 (26.0)</td><td align="left" rowspan="1" colspan="1">0.45</td></tr><tr><td align="left" rowspan="1" colspan="1">  Audible murmur</td><td align="left" rowspan="1" colspan="1">4/91 (4.4)</td><td align="left" rowspan="1" colspan="1">1/38 (2.6)</td><td align="left" rowspan="1" colspan="1">3/50 (6.0)</td><td align="left" rowspan="1" colspan="1">0.27</td></tr><tr><td align="left" rowspan="1" colspan="1">  Pulmonary hypertension – clinical</td><td align="left" rowspan="1" colspan="1">19/91 (20.9)</td><td align="left" rowspan="1" colspan="1">12/38 (31.6)</td><td align="left" rowspan="1" colspan="1">7/50 (14.0)</td><td align="left" rowspan="1" colspan="1">0.05</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Abdominal</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">  Hepatomegaly</td><td align="left" rowspan="1" colspan="1">23/90 (25.3)</td><td align="left" rowspan="1" colspan="1">14/38 (36.8)</td><td align="left" rowspan="1" colspan="1">8/49 (16.3)</td><td align="left" rowspan="1" colspan="1">0.03</td></tr></tbody></table><table-wrap-foot><p>IQR = interquartile range</p><p>n/a = not applicable</p><p>ART = antiretroviral therapy</p><p>TB = tuberculosis</p><p>SD = standard deviation</p><p>* Three patients did not have known HIV status. Denominators vary owing to the variation in available data for specific data captured.
+</p><p><sup>†</sup> Except where otherwise indicated</p></table-wrap-foot></table-wrap><p>
+The majority (86%) of the participants had a history of previous 
+chest infections, and 67/89 (74%) had previously been treated for PTB; 
+5 (7%) of these had confirmed PTB.
+</p><p>
+At first presentation, 83 children (91%) were coughing; 65/69 (71%) 
+reported a productive cough. Sixteen of 89 (18%) reported exertional 
+dyspnoea and 5/91 (6%) wheezing. On clinical examination, 56/82 
+(62%) were underweight for age and 49/82 (54%) were stunted. The 
+majority, 67/91 (74%), had digital clubbing and almost a third, 27/91 
+(30%), had features of hyperinflation. Predominant auscultatory 
+findings were crackles in 81/89 (89%) and bronchial breathing in 
+20/88 (23%). The median (IQR) room air oxygen saturation was 93% 
+(88 - 96%). Almost a quarter of the participants, 19/91 (21%), had 
+clinical evidence of pulmonary hypertension.
+</p><p>
+CLWH tended to be older at first presentation than those who were 
+uninfected (median (IQR) 10 (6 - 13) years v. 4 (3 - 9) years; p&lt;0.01) 
+and were more likely to be stunted (p&lt;0.01) and to have clubbing 
+(p&lt;0.01) and hepatosplenomegaly (p=0.03) <xref rid="T1" ref-type="table">(Table 1)</xref>. There were no 
+differences between male and female children with bronchiectasis 
+(data not shown). Children who were underweight for age were more 
+likely than those of normal weight to have clinical right ventricular 
+hypertrophy and hepatomegaly (data not shown).
+</p></sec><sec id="s9b"><title>Investigations</title><p>
+The majority of the children (96%) had chest radiographs available 
+for review, of which 51% had changes suggestive of multilobar 
+bronchiectasis, 27% had changes predominantly in the right 
+hemithorax, and 21% had changes predominantly in the left 
+hemithorax <xref rid="T2" ref-type="table">(Table 2)</xref>. Chest CT revealed that 38% of children had 
+bilateral changes suggestive of bronchiectasis, and in those with 
+unilateral disease, 37% had right hemithorax and 26% left hemithorax 
+involvement. CLWH had more multilobar involvement on chest CT 
+than those who were HIV uninfected (p&lt;0.01) <xref rid="T2" ref-type="table">(Table 2)</xref>. There were 
+no differences between male and female children with bronchiectasis 
+(data not shown).
+</p><table-wrap position="anchor" id="T2" orientation="portrait"><label>Table 2</label><caption><title>Investigations in children with bronchiectasis, subdivided by HIV status</title></caption><table frame="hsides" rules="groups" width="100%"><thead><tr><td align="left" valign="bottom" rowspan="2" colspan="1">
+<bold>Variable</bold>
+</td><td align="left" valign="bottom" rowspan="2" colspan="1">
+<bold>Total (N=91),* n(%)<sup>†</sup></bold>
+</td><td align="left" valign="bottom" rowspan="2" colspan="1">
+<bold>HIV infected (n=38), n(%)<sup>†</sup></bold>
+</td><td align="left" valign="bottom" rowspan="2" colspan="1">
+<bold>HIV uninfected (n=50), n(%)<sup>†</sup></bold>
+</td><td align="left" valign="bottom" rowspan="2" colspan="1">
+<bold>p-value</bold>
+</td></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<bold>Imaging</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">  Chest X-ray done</td><td align="left" rowspan="1" colspan="1">87/91 (95.6)</td><td align="left" rowspan="1" colspan="1">37/38 (97.4)</td><td align="left" rowspan="1" colspan="1">47/50 (94.0)</td><td align="left" rowspan="1" colspan="1">0.45</td></tr><tr><td align="left" rowspan="1" colspan="1">  Multilobar involvement</td><td align="left" rowspan="1" colspan="1">42/83 (50.6)</td><td align="left" rowspan="1" colspan="1">19/34 (55.9)</td><td align="left" rowspan="1" colspan="1">23/47 (48.9)</td><td align="left" rowspan="1" colspan="1">0.38</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Location of findings of bronchiectasis on CT chest</bold>
+</td><td align="left" rowspan="1" colspan="1">91/91 (100)</td><td align="left" rowspan="1" colspan="1">38/38 (100)</td><td align="left" rowspan="1" colspan="1">50/50 (100)</td><td align="left" rowspan="1" colspan="1">n/a</td></tr><tr><td align="left" rowspan="1" colspan="1">  Multilobar involvement</td><td align="left" rowspan="1" colspan="1">63/91 (69.2)</td><td align="left" rowspan="1" colspan="1">32/38 (84.2)</td><td align="left" rowspan="1" colspan="1">29/50 (58.0)</td><td align="left" rowspan="1" colspan="1">&lt;0.01</td></tr><tr><td align="left" rowspan="1" colspan="1">  Mainly left lung involvement</td><td align="left" rowspan="1" colspan="1">23/91 (26.1)</td><td align="left" rowspan="1" colspan="1">9/36 (25.0)</td><td align="left" rowspan="1" colspan="1">14/47 (2.6)</td><td align="left" rowspan="1" colspan="1">0.40</td></tr><tr><td align="left" rowspan="1" colspan="1">  Mainly right lung involvement</td><td align="left" rowspan="1" colspan="1">32/91 (36.6)</td><td align="left" rowspan="1" colspan="1">11/36 (30.5)</td><td align="left" rowspan="1" colspan="1">18/47 (36.7)</td><td align="left" rowspan="1" colspan="1">0.31</td></tr><tr><td align="left" rowspan="1" colspan="1">  Bilateral lung involvement</td><td align="left" rowspan="1" colspan="1">33/91 (37.5)</td><td align="left" rowspan="1" colspan="1">16/36 (44.4)</td><td align="left" rowspan="1" colspan="1">17/47 (34.7)</td><td align="left" rowspan="1" colspan="1">0.30</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Contrast studies</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">  Upper gastrointestinal study done</td><td align="left" rowspan="1" colspan="1">21/89 (23.1)</td><td align="left" rowspan="1" colspan="1">5/36 (13.9)</td><td align="left" rowspan="1" colspan="1">16/50 (32.0)</td><td align="left" rowspan="1" colspan="1">0.05</td></tr><tr><td align="left" rowspan="1" colspan="1">  Abnormal anatomy</td><td align="left" rowspan="1" colspan="1">1/21 (4.8)</td><td align="left" rowspan="1" colspan="1">1/5 (20.0)</td><td align="left" rowspan="1" colspan="1">0/16 (0)</td><td align="left" rowspan="1" colspan="1">0.07</td></tr><tr><td align="left" rowspan="1" colspan="1">  Aspiration</td><td align="left" rowspan="1" colspan="1">1/21 (4.8)</td><td align="left" rowspan="1" colspan="1">1/5 (20.0)</td><td align="left" rowspan="1" colspan="1">0/16 (0)</td><td align="left" rowspan="1" colspan="1">0.07</td></tr><tr><td align="left" rowspan="1" colspan="1">  Reflux</td><td align="left" rowspan="1" colspan="1">12/21 (57.1)</td><td align="left" rowspan="1" colspan="1">2/5 (40.0)</td><td align="left" rowspan="1" colspan="1">10/16 (62.5)</td><td align="left" rowspan="1" colspan="1">0.38</td></tr><tr><td align="left" rowspan="1" colspan="1">  Milk scan/videofluoroscopy done</td><td align="left" rowspan="1" colspan="1">14/89 (15.4)</td><td align="left" rowspan="1" colspan="1">0/37 (0)</td><td align="left" rowspan="1" colspan="1">14/49 (28.6)</td><td align="left" rowspan="1" colspan="1">n/a</td></tr><tr><td align="left" rowspan="1" colspan="1">  Aspiration</td><td align="left" rowspan="1" colspan="1">1/14 (7.1)</td><td align="left" rowspan="1" colspan="1">0/38 (0)</td><td align="left" rowspan="1" colspan="1">1/14 (7.1)</td><td align="left" rowspan="1" colspan="1">n/a</td></tr><tr><td align="left" rowspan="1" colspan="1">  Reflux</td><td align="left" rowspan="1" colspan="1">4/14 (28.6)</td><td align="left" rowspan="1" colspan="1">0/38 (0)</td><td align="left" rowspan="1" colspan="1">4/14 (28.6)</td><td align="left" rowspan="1" colspan="1">n/a</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Sputum</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">  Sputum/BAL sent</td><td align="left" rowspan="1" colspan="1">74/91 (81.3)</td><td align="left" rowspan="1" colspan="1">30/37 (79.0)</td><td align="left" rowspan="1" colspan="1">43/50 (86.0)</td><td align="left" rowspan="1" colspan="1">0.38</td></tr><tr><td align="left" rowspan="1" colspan="1">  Microscopy sent</td><td align="left" rowspan="1" colspan="1">74/91 (81.3)</td><td align="left" rowspan="1" colspan="1">29/37 (78.4)</td><td align="left" rowspan="1" colspan="1">44/49 (89.8)</td><td align="left" rowspan="1" colspan="1">0.14</td></tr><tr><td align="left" rowspan="1" colspan="1">  Culture sent</td><td align="left" rowspan="1" colspan="1">75/91 (82.4)</td><td align="left" rowspan="1" colspan="1">29/37 (78.4)</td><td align="left" rowspan="1" colspan="1">45/50 (90.0)</td><td align="left" rowspan="1" colspan="1">0.13</td></tr><tr><td align="left" rowspan="1" colspan="1">  Positive culture</td><td align="left" rowspan="1" colspan="1">52/75 (69.3)</td><td align="left" rowspan="1" colspan="1">20/29 (69)</td><td align="left" rowspan="1" colspan="1">32/45 (71.1)</td><td align="left" rowspan="1" colspan="1">0.84</td></tr><tr><td align="left" rowspan="1" colspan="1">  Multiple organisms</td><td align="left" rowspan="1" colspan="1">29/52 (55.7)</td><td align="left" rowspan="1" colspan="1">12/20 (60.0)</td><td align="left" rowspan="1" colspan="1">17/32 (53.1)</td><td align="left" rowspan="1" colspan="1">0.90</td></tr><tr><td align="left" rowspan="1" colspan="1">  Fungal culture sent</td><td align="left" rowspan="1" colspan="1">13/88 (13.2)</td><td align="left" rowspan="1" colspan="1">6/36 (16.7)</td><td align="left" rowspan="1" colspan="1">7/49 (14.3)</td><td align="left" rowspan="1" colspan="1">0.76</td></tr><tr><td align="left" rowspan="1" colspan="1">  Positive fungal culture</td><td align="left" rowspan="1" colspan="1">5/13 (38.5)</td><td align="left" rowspan="1" colspan="1">1/6 (16.7)</td><td align="left" rowspan="1" colspan="1">4/7 (57.1)</td><td align="left" rowspan="1" colspan="1">0.39</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>TB work-up</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">  TB microscopy positive</td><td align="left" rowspan="1" colspan="1">3/75 (3.3)</td><td align="left" rowspan="1" colspan="1">1/28 (3.6)</td><td align="left" rowspan="1" colspan="1">2/45 (4.4)</td><td align="left" rowspan="1" colspan="1">0.86</td></tr><tr><td align="left" rowspan="1" colspan="1">  TB culture positive</td><td align="left" rowspan="1" colspan="1">4/75 (4.4)</td><td align="left" rowspan="1" colspan="1">1/28 (3.6)</td><td align="left" rowspan="1" colspan="1">3/45 (6.7)</td><td align="left" rowspan="1" colspan="1">0.57</td></tr><tr><td align="left" rowspan="1" colspan="1">  Xpert MTB/RIF assay positive</td><td align="left" rowspan="1" colspan="1">2/76 (2.6)</td><td align="left" rowspan="1" colspan="1">0/28 (0)</td><td align="left" rowspan="1" colspan="1">2/45 (4.4)</td><td align="left" rowspan="1" colspan="1">0.26</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>CF work-up</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">  Faecal elastase done</td><td align="left" rowspan="1" colspan="1">22/91 (24.2)</td><td align="left" rowspan="1" colspan="1">1/38 (2.6)</td><td align="left" rowspan="1" colspan="1">20/50 (40.0)</td><td align="left" rowspan="1" colspan="1">n/a</td></tr><tr><td align="left" rowspan="1" colspan="1">  Faecal elastase &lt;100 µg/g</td><td align="left" rowspan="1" colspan="1">0/22 (0)</td><td align="left" rowspan="1" colspan="1">0/1 (0)</td><td align="left" rowspan="1" colspan="1">0/20 (0)</td><td align="left" rowspan="1" colspan="1">n/a</td></tr><tr><td align="left" rowspan="1" colspan="1">  Sweat test (conductivity) done</td><td align="left" rowspan="1" colspan="1">27/91 (29.7)</td><td align="left" rowspan="1" colspan="1">1/38 (2.6)</td><td align="left" rowspan="1" colspan="1">27/50 (54.0)</td><td align="left" rowspan="1" colspan="1">n/a</td></tr><tr><td align="left" rowspan="1" colspan="1">  Sweat conductivity &gt;80 mmol/L</td><td align="left" rowspan="1" colspan="1">0/27 (0)</td><td align="left" rowspan="1" colspan="1">0/1 (0)</td><td align="left" rowspan="1" colspan="1">0/27 (0)</td><td align="left" rowspan="1" colspan="1">n/a</td></tr><tr><td align="left" rowspan="1" colspan="1">  CF gene done</td><td align="left" rowspan="1" colspan="1">16/91 (17.6)</td><td align="left" rowspan="1" colspan="1">0/38 (0)</td><td align="left" rowspan="1" colspan="1">15/50 (30.0)</td><td align="left" rowspan="1" colspan="1">n/a</td></tr><tr><td align="left" rowspan="1" colspan="1">  CF gene positive</td><td align="left" rowspan="1" colspan="1">0/16 (0)</td><td align="left" rowspan="1" colspan="1">0 (0)</td><td align="left" rowspan="1" colspan="1">0/17 (0)</td><td align="left" rowspan="1" colspan="1">n/a</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Lung function</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">  Spirometry done</td><td align="left" rowspan="1" colspan="1">18/91 (19.8)</td><td align="left" rowspan="1" colspan="1">8/38 (21.1)</td><td align="left" rowspan="1" colspan="1">10/50 (20.0)</td><td align="left" rowspan="1" colspan="1">0.90</td></tr><tr><td align="left" rowspan="1" colspan="1">  FVC z-score, mean (SD); range</td><td align="left" rowspan="1" colspan="1">–2.46 (2.33); –5.23 - 2.19</td><td align="left" rowspan="1" colspan="1">–2.44 (2.87); –5.23 - 2.19</td><td align="left" rowspan="1" colspan="1">–2.48 (1.99); –5.21 - 0.43</td><td align="left" rowspan="1" colspan="1">0.98</td></tr><tr><td align="left" rowspan="1" colspan="1">  FEV<sub>1</sub> z-score, mean (SD); range</td><td align="left" rowspan="1" colspan="1">–2.93 (2.14); –5.73 - 1.79</td><td align="left" rowspan="1" colspan="1">–2.62 (2.62); –5.73 - 1.79</td><td align="left" rowspan="1" colspan="1">–3.19 (1.80); 4.85 - 0.16</td><td align="left" rowspan="1" colspan="1">0.65</td></tr><tr><td align="left" rowspan="1" colspan="1">  FEV<sub>1</sub>/FVC, mean (SD); range</td><td align="left" rowspan="1" colspan="1">0.78 (017); 0.44 - 0.98</td><td align="left" rowspan="1" colspan="1">0.81 (0.16); 0.51 - 0.93</td><td align="left" rowspan="1" colspan="1">0.76 (0.18); 0.44 - 0.98</td><td align="left" rowspan="1" colspan="1">0.61</td></tr><tr><td align="left" rowspan="1" colspan="1">  FEF<sub>25-75</sub> z-score, mean (SD); range</td><td align="left" rowspan="1" colspan="1">–3.09 (1.60); –6.12 - 0.31</td><td align="left" rowspan="1" colspan="1">–2.94 (1.53); –5.18 - 1.55</td><td align="left" rowspan="1" colspan="1">–3.21 (1.78); –6.12 - 0.31</td><td align="left" rowspan="1" colspan="1">0.77</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Other tests</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">  Nasal brushing done</td><td align="left" rowspan="1" colspan="1">13/90 (14.4)</td><td align="left" rowspan="1" colspan="1">0/37 (0)</td><td align="left" rowspan="1" colspan="1">9/50 (18.0)</td><td align="left" rowspan="1" colspan="1">&lt;0.01</td></tr><tr><td align="left" rowspan="1" colspan="1">  PCD confirmed</td><td align="left" rowspan="1" colspan="1">5/13 (38.5)</td><td align="left" rowspan="1" colspan="1">0/5 (0)</td><td align="left" rowspan="1" colspan="1">5/5 (100)</td><td align="left" rowspan="1" colspan="1">n/a</td></tr><tr><td align="left" rowspan="1" colspan="1">  Lung biopsy done</td><td align="left" rowspan="1" colspan="1">2/87 (2.2)</td><td align="left" rowspan="1" colspan="1">1/36 (2.8)</td><td align="left" rowspan="1" colspan="1">1/48 (2.1)</td><td align="left" rowspan="1" colspan="1">0.84</td></tr><tr><td align="left" rowspan="1" colspan="1">  Bronchoscopy done</td><td align="left" rowspan="1" colspan="1">48/89 (52.8)</td><td align="left" rowspan="1" colspan="1">15/36 (41.7)</td><td align="left" rowspan="1" colspan="1">30/50 (60.0)</td><td align="left" rowspan="1" colspan="1">0.09</td></tr><tr><td align="left" rowspan="1" colspan="1">  Abnormal anatomy</td><td align="left" rowspan="1" colspan="1">2/48 (4.2)</td><td align="left" rowspan="1" colspan="1">1/15 (6.7)</td><td align="left" rowspan="1" colspan="1">1/30 (3.3)</td><td align="left" rowspan="1" colspan="1">0.61</td></tr></tbody></table><table-wrap-foot><p> CT = computed tomography; n/a = not applicable</p><p>BAL = bronchoalveolar lavage; TB = tuberculosis</p><p>CF = cystic fibrosis; FVC = forced vital capacity</p><p>FEV<sub>1</sub> = forced expiratory volume in 1 second; 
+FEF<sub>25-75</sub> = forced expiratory flow between 25% and 75% of FVC</p><p>SD = standard deviation; PCD = primary ciliary dyskinesia</p><p>* Three patients did not have known HIV status. Denominators vary owing to the variation in available data for specific data captured.</p><p><sup>†</sup> Except where otherwise indicated.</p></table-wrap-foot></table-wrap><p>
+Only 21/89 children (23%) had upper gastrointestinal contrast 
+studies performed, with abnormal anatomy reported in one case and 
+aspiration in one. Fourteen children had radionucleotide-milk scans 
+or videofluoroscopy performed, with reflux reported in four cases and 
+aspiration in one.
+</p><p>
+Sputum or bronchoalveolar lavage specimens were sent for analysis 
+at the time of diagnosis in the majority of cases (81%), with 69% 
+(n=52/75) having a positive culture; just over half of these (56%) 
+cultured multiple organisms. <italic toggle="yes">Haemophilus influenzae</italic> (34%) was 
+the most commonly cultured organism. There were no differences 
+between CLWH and those who were HIV uninfected.
+</p><p>
+Investigations for CF, including faecal elastase, sweat conductivity 
+testing and CF gene analysis, were performed in 30% of the 
+participants, with no results being suggestive of CF, while nasociliary 
+brushings with TEM were done in 13/90 children (14%), of whom five 
+(38%) were confirmed with PCD, all class 1 defects.
+</p><p>
+Lung function tests (spirometry) were only performed on 20% of 
+patients at the time of diagnosis; almost a quarter (22%) displayed 
+normal pulmonary function, while 44% displayed mixed obstructive/
+restrictive pulmonary function, 28% restrictive lung disease, and 
+only one obstructive lung disease alone. The mean (SD) forced 
+vital capacity (FVC) z-score was –2.46 (2.32) and the mean forced 
+expiratory volume in 1 second (FEV<sub>1</sub>
+) z-score –2.9 (2.14), with an 
+FEV<sub>1</sub>
+/FVC ratio of 0.79 (0.17), an FEV<sub>1</sub>
+/FVC z-score of –1.46 (1.85), 
+and a forced expiratory flow between 25% and 75% of FVC (FEF<sub>25-75</sub>
+) 
+z-score of –3.09 (1.60). These findings were similar for the CLWH and 
+those who were HIV uninfected.
+</p><p>
+Bronchoscopy was performed on just over half (53%) of the 
+children, of whom two showed abnormal anatomy, one a right upper 
+lobe tracheal bronchus and one narrowing of the left main bronchus.
+</p></sec><sec id="s9c"><title>Aetiology of bronchiectasis</title><p>
+Discernible causes of bronchiectasis are summarised in <xref rid="T3" ref-type="table">Table 3</xref>. All 
+the children had a cause identified. The majority (86%) of these were 
+presumed to be post-infectious based on a history of a severe LRTI. 
+This was the most likely cause in all 38 CLWH. Only a small proportion 
+(4%) had IEIs, which included two cases of common variable 
+immune deficiency and one case each of agammaglobulinaemia 
+and hypergammaglobulinaemia. Secondary immune deficiencies, 
+excluding HIV, accounted for bronchiectasis in a further four children, 
+including two with malignancies, receiving immunosuppressive 
+therapy, one with nephrotic syndrome, and one with microdeletion 
+of <italic toggle="yes">22q11</italic> (CATCH-22) and tetralogy of Fallot. Five children (6%) were 
+diagnosed with PCD.
+</p><table-wrap position="anchor" id="T3" orientation="portrait"><label>Table 3</label><caption><title>Aetiology of bronchiectasis in children</title></caption><table frame="hsides" rules="groups" width="100%"><thead><tr><td align="left" valign="bottom" rowspan="2" colspan="1">
+<bold>Underlying aetiology</bold>
+</td><td align="left" valign="bottom" rowspan="2" colspan="1">
+<bold>Total (N=91), n (%)</bold>
+</td><td align="left" valign="bottom" rowspan="2" colspan="1">
+<bold>HIV infected</bold>
+<break/>
+<bold>(n=38, n (%)</bold>
+</td><td align="left" valign="bottom" rowspan="2" colspan="1">
+<bold>HIV uninfected</bold>
+<break/>
+<bold>(n=50), n (%)</bold>
+</td><td align="left" valign="bottom" rowspan="2" colspan="1">
+<bold>p-value</bold>
+</td></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<bold>Post-infectious (presumed)</bold>
+</td><td align="left" rowspan="1" colspan="1">78 (85.7)</td><td align="left" rowspan="1" colspan="1">38 (100)</td><td align="left" rowspan="1" colspan="1">40 (80)</td><td align="left" rowspan="1" colspan="1">&lt;0.01</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Primary ciliary dyskinesia</bold>
+</td><td align="left" rowspan="1" colspan="1">5 (5.5)</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">5 (10)</td><td align="left" rowspan="1" colspan="1">0.06</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Cystic fibrosis</bold>
+</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">n/a</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Inborn error of immunity</bold>
+</td><td align="left" rowspan="1" colspan="1">4 (4.4)</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">4 (8.0)</td><td align="left" rowspan="1" colspan="1">0.09</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Secondary immune deficiency (excluding HIV)</bold>
+</td><td align="left" rowspan="1" colspan="1">4 (4.4)</td><td align="left" rowspan="1" colspan="1">1 (2.6)</td><td align="left" rowspan="1" colspan="1">3 (6.0)</td><td align="left" rowspan="1" colspan="1">0.47</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Aspiration</bold>
+</td><td align="left" rowspan="1" colspan="1">2 (2.2)</td><td align="left" rowspan="1" colspan="1">1 (2.6)</td><td align="left" rowspan="1" colspan="1">1 (2.0)</td><td align="left" rowspan="1" colspan="1">&lt;0.01</td></tr></tbody></table></table-wrap></sec></sec><sec sec-type="Discussion" id="s10"><title>Discussion</title><p>
+In this study we reported data from an LMIC setting in Africa 
+describing 91 children (median age 7 years) with bronchiectasis, and 
+compared CLWH with those who were HIV uninfected.
+</p><p>
+A presumed post-infectious cause for bronchiectasis was the most 
+common aetiology described, with the majority of children having 
+previously been treated for a severe LRTI, including all 38 children 
+who were HIV infected. Furthermore, CLWH were older at diagnosis 
+of bronchiectasis, which could explain the differences in basic growth 
+parameters between the two groups, but they were also more likely 
+to be stunted, to display digital clubbing, and to have hepatomegaly. 
+Lastly, CLWH were more likely to present with multilobar disease on 
+chest CT scan.
+</p><p>
+A post-infectious aetiology has been reported as one of the 
+leading causes of bronchiectasis, especially in LMICs.<sup><xref rid="R3" ref-type="bibr">[3</xref>,<xref rid="R20" ref-type="bibr">20]</xref></sup> Severe or 
+recurrent chest infections, PTB and HIV have been documented as 
+significant risk factors in the development of bronchiectasis.<sup><xref rid="R13" ref-type="bibr">[13</xref>-<xref rid="R15" ref-type="bibr">15</xref>,<xref rid="R21" ref-type="bibr">21]</xref></sup> 
+More than two-thirds (60 - 90%) of CLWH globally reside in sub
+Saharan Africa, and the World Health Organization reports that 
+12% of newly diagnosed PTB cases in children aged &lt;15 years occur 
+in Africa, providing a large potential reservoir of children with an 
+increased incidence of bronchiectasis.<sup><xref rid="R21" ref-type="bibr">[21</xref>–<xref rid="R23" ref-type="bibr">23]</xref></sup> CLWH are also more 
+likely to develop LRTI, to have more recurrent LRTIs and to have 
+more severe LRTI, which is likely to explain the increased presence of 
+multilobar lung involvement in CLWH.<sup><xref rid="R12" ref-type="bibr">[12]</xref></sup> Ferrand et al.<sup><xref rid="R14" ref-type="bibr">[14]</xref></sup> reported 
+that 43% of their cohort of highly active antiretroviral therapy 
+(HAART)-naive adolescents living with HIV (ALWH) in Zimbabwe had bronchiectasis. The increased availability and early use of HAART 
+and sulfamethoxazole-trimethoprim prophylaxis have significantly 
+reduced the number and severity of LRTIs in CLWH, as has the 
+availability of multiple vaccines against childhood LRTI, for example 
+measles, pertussis and BCG, as well as the more recently introduced 
+pneumococcal conjugate vaccine.<sup><xref rid="R24" ref-type="bibr">[24</xref>–<xref rid="R26" ref-type="bibr">26]</xref></sup> The burden of paediatric 
+bronchiectasis in CLWH now lies with those patients with perinatally 
+acquired HIV diagnosed later in childhood.
+</p><p>
+Although older age at diagnosis of bronchiectasis in CLWH 
+could account for the differences in growth parameters between the 
+two groups, the increased burden of stunting, digital clubbing and 
+hepatomegaly is more likely to be due to the potential presence of 
+multiple chronic disease processes in CLWH and delayed initiation 
+of ARVs, and has been well described in previous studies.<sup><xref rid="R27" ref-type="bibr">[27</xref>,<xref rid="R28" ref-type="bibr">28]</xref></sup> More 
+than half of the children in our cohort were underweight for age and 
+a similar proportion were also stunted, with a significantly higher 
+prevalence of stunting in CLWH (86% v. 41%; p&lt;0.01).
+</p><p>
+Malnutrition, a condition much more prevalent in Africa and LMICs 
+than in HICs, has been implicated as a risk factor in the development of 
+bronchiectasis and chronic lung disease.<sup><xref rid="R29" ref-type="bibr">[29]</xref></sup> Furthermore, CLWH, and 
+those with a prior history of PTB, are at increased risk of developing 
+malnutrition, and bronchiectasis itself may also lead to a catabolic 
+state in children, resulting in a higher energy demand that cannot be 
+sustained, leading to malnutrition.
+</p><p>
+The most common symptom in our cohort was a chronic 
+productive cough (71%), with 18% also experiencing exertional 
+dyspnoea. This finding is similar to those in studies describing 
+CLWH from Zimbabwe and Malawi, as well as studies performed 
+in HICs, denoting that irrespective of the underlying aetiology and 
+socioeconomic background, the symptomatology of bronchiectasis 
+is similar in children whether HIV infected or uninfected.<sup><xref rid="R5" ref-type="bibr">[5</xref>,<xref rid="R14" ref-type="bibr">14</xref>,<xref rid="R16" ref-type="bibr">16]</xref></sup> The 
+majority of our cohort had digital clubbing and crackles on chest 
+auscultation, and 38% had radiological changes of bronchiectasis on 
+both hemithoraces on the chest CT scan. These findings are similar to 
+those in studies from Africa and globally, and are valuable pointers for 
+referral from primary settings for investigation.<sup><xref rid="R14" ref-type="bibr">[14</xref>,<xref rid="R16" ref-type="bibr">16</xref>,<xref rid="R30" ref-type="bibr">30</xref>,<xref rid="R31" ref-type="bibr">31]</xref></sup>
+</p><p>
+Surveillance of airway-colonising organisms is essential for all 
+patients with bronchiectasis. The majority of the children in our study 
+had a positive culture on sputum/bronchoalveolar lavage, with more 
+than half of the children (56%) culturing multiple organisms and H. 
+influenzae (34%) being the most common organism cultured. This 
+finding is similar to those of multiple studies investigating the sputum 
+of children with bronchiectasis unrelated to CF.<sup><xref rid="R15" ref-type="bibr">[15</xref>,<xref rid="R32" ref-type="bibr">32]</xref></sup>
+</p><p>
+Only a small proportion of our cohort were worked up for CF, 
+PCD and IEI, with 10% being confirmed with either PCD or IEI. 
+Although the proportion of children with underlying causes for 
+bronchiectasis, other than post-infectious, is relatively small, this 
+finding clearly demonstrates that all cases of bronchiectasis in 
+childhood warrant full aetiological investigation, as a definitive 
+diagnosis affects the management of the bronchiectasis. In a study 
+from Turkey, it was reported that with increased access to further 
+investigations, an increased number of children with an identified 
+cause for the bronchiectasis, other than post-infectious, can be 
+found, with increased cases of PCD and a decreased number of 
+idiopathic cases.<sup><xref rid="R9" ref-type="bibr">[9]</xref></sup> In our study, additional significant aetiological 
+results were found in the small number of patients who did undergo 
+full investigation. This finding suggests that we have much more to 
+learn regarding the aetiology of bronchiectasis in our setting, and an 
+increased proportion of other causes may be uncovered if all cases are 
+thoroughly investigated. However, in LMICs, nasociliary brushings 
+and TEM for the diagnosis of PCD, and any testing modality for the 
+diagnosis of CF, are not readily available outside of specialist centres, 
+and IEI investigations are costly, leaving many cases of bronchiectasis 
+deemed post-infectious or idiopathic.<sup><xref rid="R17" ref-type="bibr">[17]</xref></sup>
+</p><p>
+Spirometry was only performed on 20% of patients, with 44% 
+displaying a mixed obstructive/restrictive picture. Attia et al.<sup><xref rid="R13" ref-type="bibr">[13]</xref></sup> 
+reported that 45% of ALWH, of whom 43% had bronchiectasis on the 
+chest CT scan, had abnormal FEV<sub>1</sub>
+, while Chang et al.<sup><xref rid="R30" ref-type="bibr">[30]</xref></sup> reported that 
+children with bronchiectasis from LMICs had lower FEV<sub>1</sub> 
+and FVC 
+than those from HICs.
+</p><p>
+There are notable limitations to our study. Firstly, it was a retrospective 
+observational study, with all the inherent shortcomings of a study of 
+this type, including incomplete data capturing. Furthermore, it was a 
+single-centre study with a strict definition of CT scan confirmation of 
+bronchiectasis. In resource-limited settings, this definition may miss 
+many children, and an alternative LMIC-based approach previously 
+proposed by this group may be more appropriate.<sup><xref rid="R17" ref-type="bibr">[17]</xref></sup> The CF data 
+presented in this study may be misleading, as there is a dedicated CF 
+centre in Johannesburg to which children may have been referred 
+directly from the drainage area of our hospital, and it is therefore 
+possible that cases of CF were missed. Children were investigated 
+based on the tests that were available at their time of presentation and 
+attendance at the clinic, with children who presented in the later years 
+having more extensive testing to identify causes of bronchiectasis than 
+those in the earlier years. At the time of enrolment into the study, the 
+majority of CLWH had not been investigated any further to look for additional contributing causes of their bronchiectasis, which could 
+inadvertently have led to underdiagnosis of certain aetiologies of 
+bronchiectasis in this subgroup. At the time of enrolment, further data 
+on the immunological status of the CLWH, including their viral load, 
+CD4 count and antiretroviral status, were not available. These data 
+could have better described the CLWH population.
+</p><p>The strength of the study is that we describe in detail children with 
+chest CT scan-confirmed bronchiectasis, thereby ensuring minimal 
+possible misdiagnosis of the clinical syndrome, providing novel data 
+from an LMIC in Africa</p></sec><sec sec-type="Conclusion" id="s11"><title>Conclusion</title><p>
+A post-infectious cause was the most common aetiology described 
+in children with bronchiectasis from an LMIC in Africa, especially 
+in CLWH. With improved access to diagnostic techniques and 
+improvements in early diagnosis and management of childhood HIV, 
+the aetiology of bronchiectasis in LMICs is likely to change in the 
+coming years, to more closely resemble that in HICs.
+</p></sec></body><back><fn-group><fn id="FN1"><p>The datasets generated and analysed during the present 
+study are available from the corresponding author (CV) on reasonable 
+request. Any restrictions or additional information regarding data access 
+can be discussed with the corresponding author.</p></fn><fn id="FN2"><p>The research for this study was done in partial fulfilment 
+of the requirements for PJ’s MMed (Paed) degree at the University of the 
+Witwatersrand.</p></fn><fn id="FN3"><p><bold>Author contributions</bold>. PJ and CV conceptualised this project, analysed 
+the data, wrote the manuscript and approved the final version. ZD, KM, 
+DMG, AG and RM reviewed and revised the manuscript and approved the 
+f
+inal version. CV, DMG, AG and RM conceptualised and implemented the 
+BACPAC group and database on which this study is based.</p></fn></fn-group><ref-list><title>References</title><ref id="R1"><label>1</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Chang</surname><given-names>AB</given-names></name><name name-style="western"><surname>Byrnes</surname><given-names>CA</given-names></name><name name-style="western"><surname>Everard</surname><given-names>ML</given-names></name></person-group><article-title>Diagnosing and preventing chronic suppurative lung disease (CSLD) and bronchiectasis.</article-title><source>Paediatr Respir Rev</source><year>2011</year><volume>12</volume><issue>2</issue><fpage>97</fpage><lpage>103</lpage><pub-id pub-id-type="doi">10.7196/10.1016/j.prrv.2010.10.008</pub-id><pub-id pub-id-type="pmid">21458737</pub-id><pub-id pub-id-type="pmcid">PMC7173082</pub-id></element-citation></ref><ref id="R2"><label>2</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Goyal</surname><given-names>V</given-names></name><name name-style="western"><surname>Grimwood</surname><given-names>K</given-names></name><name name-style="western"><surname>Marchant</surname><given-names>J</given-names></name><name name-style="western"><surname>Masters</surname><given-names>IB</given-names></name><name name-style="western"><surname>Chang</surname><given-names>AB</given-names></name></person-group><article-title>Pediatric bronchiectasis: No longer an orphan disease.</article-title><source>Pediatr Pulmonol</source><year>2016</year><volume>51</volume><issue>5</issue><fpage>450</fpage><lpage>469</lpage><pub-id pub-id-type="doi">10.7196/10.1002/ppul.23380</pub-id><pub-id pub-id-type="pmid">26840008</pub-id></element-citation></ref><ref id="R3"><label>3</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Kapur</surname><given-names>N</given-names></name><name name-style="western"><surname>Karadag</surname><given-names>B</given-names></name></person-group><article-title>Differences and similarities in non-cystic fibrosis bronchiectasis between developing and affluent countries.</article-title><source>Paediatr Respir Rev</source><year>2011</year><volume>12</volume><issue>2</issue><fpage>91</fpage><lpage>96</lpage><pub-id pub-id-type="doi">10.7196/10.1016/j.prrv.2010.10.010</pub-id><pub-id pub-id-type="pmid">21458736</pub-id></element-citation></ref><ref id="R4"><label>4</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Chang</surname><given-names>AB</given-names></name><name name-style="western"><surname>Fortescue</surname><given-names>R</given-names></name><name name-style="western"><surname>Grimwood</surname><given-names>K</given-names></name><etal/></person-group><article-title>European Respiratory Society guidelines for the management of children and adolescents with bronchiectasis.</article-title><source>Eur Respir J</source><year>2021</year><volume>58</volume><issue>2</issue><fpage>2002990</fpage><pub-id pub-id-type="doi">10.7196/10.1183/13993003.02990-2020</pub-id><pub-id pub-id-type="pmid">33542057</pub-id></element-citation></ref><ref id="R5"><label>5</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Quint</surname><given-names>JK</given-names></name><name name-style="western"><surname>Millett</surname><given-names>ERC</given-names></name><name name-style="western"><surname>Joshi</surname><given-names>M</given-names></name><etal/></person-group><article-title>Changes in the incidence, prevalence and mortality of bronchiectasis in the UK from 2004 to 2013: A population-based cohort study.</article-title><source>Eur Respir J</source><year>2016</year><volume>47</volume><issue>1</issue><fpage>186</fpage><lpage>193</lpage><pub-id pub-id-type="doi">10.7196/10.1183/13993003.01033-2015</pub-id><pub-id pub-id-type="pmid">26541539</pub-id><pub-id pub-id-type="pmcid">PMC4982534</pub-id></element-citation></ref><ref id="R6"><label>6</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Quint</surname><given-names>JK</given-names></name><name name-style="western"><surname>Smith</surname><given-names>MP</given-names></name></person-group><article-title>Paediatric and adult bronchiectasis: Diagnosis, disease burden and prognosis.</article-title><source>Respirology</source><year>2019</year><volume>24</volume><issue>5</issue><fpage>413</fpage><lpage>422</lpage><pub-id pub-id-type="doi">10.7196/10.1111/resp.13495</pub-id><pub-id pub-id-type="pmid">30779274</pub-id></element-citation></ref><ref id="R7"><label>7</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Singleton</surname><given-names>RJ</given-names></name><name name-style="western"><surname>Valery</surname><given-names>PC</given-names></name><name name-style="western"><surname>Morris</surname><given-names>P</given-names></name><etal/></person-group><article-title>Indigenous children from three countries with non-cystic fibrosis chronic suppurative lung disease/bronchiectasis.</article-title><source>Pediatr Pulmonol</source><year>2014</year><volume>49</volume><issue>2</issue><fpage>189</fpage><lpage>200</lpage><pub-id pub-id-type="doi">10.7196/10.1002/ppul.22763</pub-id><pub-id pub-id-type="pmid">23401398</pub-id></element-citation></ref><ref id="R8"><label>8</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Kumar</surname><given-names>A</given-names></name><name name-style="western"><surname>Lodha</surname><given-names>R</given-names></name><name name-style="western"><surname>Kumar</surname><given-names>P</given-names></name><name name-style="western"><surname>Kabra</surname><given-names>SK</given-names></name></person-group><article-title>Non-cystic fibrosis bronchiectasis in children: Clinical profile, etiology and outcome.</article-title><source>Indian Pediatr</source><year>2015</year><volume>52</volume><issue>1</issue><fpage>35</fpage><lpage>37</lpage><pub-id pub-id-type="doi">10.7196/10.1007/s13312-015-0563-8</pub-id><pub-id pub-id-type="pmid">25638182</pub-id></element-citation></ref><ref id="R9"><label>9</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Eralp</surname><given-names>EE</given-names></name><name name-style="western"><surname>Gokdemir</surname><given-names>Y</given-names></name><name name-style="western"><surname>Atag</surname><given-names>E</given-names></name><etal/></person-group><article-title>Changing clinical characteristics of non-cystic fibrosis bronchiectasis in children.</article-title><source>BMC Pulm Med</source><year>2020</year><volume>20</volume><issue>1</issue><fpage>172</fpage><pub-id pub-id-type="doi">10.7196/10.1186/s12890-020-01214-7</pub-id><pub-id pub-id-type="pmid">32546272</pub-id><pub-id pub-id-type="pmcid">PMC7298950</pub-id></element-citation></ref><ref id="R10"><label>10</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Grimwood</surname><given-names>K</given-names></name></person-group><article-title>Airway microbiology and host defences in paediatric non-CF bronchiectasis.</article-title><source>Paediatric Respir Rev</source><year>2011</year><volume>12</volume><issue>2</issue><fpage>111</fpage><lpage>118</lpage><pub-id pub-id-type="doi">10.7196/10.1016/j.prrv.2010.10.009</pub-id><pub-id pub-id-type="pmid">21458739</pub-id></element-citation></ref><ref id="R11"><label>11</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>McCallum</surname><given-names>GB</given-names></name><name name-style="western"><surname>Binks</surname><given-names>MJ</given-names></name></person-group><article-title>The epidemiology of chronic suppurative lung disease and bronchiectasis in children and adolescents.</article-title><source>Front Pediatr</source><year>2017</year><volume>5</volume><fpage>27</fpage><pub-id pub-id-type="doi">10.7196/10.3389/fped.2017.00027</pub-id><pub-id pub-id-type="pmid">28265556</pub-id><pub-id pub-id-type="pmcid">PMC5316980</pub-id></element-citation></ref><ref id="R12"><label>12</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Gray</surname><given-names>DM</given-names></name><name name-style="western"><surname>Zar</surname><given-names>HJ</given-names></name></person-group><article-title>Community-acquired pneumonia in HIV-infected children: A global perspective.</article-title><source>Curr Opin Pulm Med</source><year>2010</year><volume>16</volume><issue>3</issue><fpage>208</fpage><lpage>216</lpage><pub-id pub-id-type="doi">10.7196/10.1097/MCP.0b013e3283387984</pub-id><pub-id pub-id-type="pmid">20375782</pub-id></element-citation></ref><ref id="R13"><label>13</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Attia</surname><given-names>EF</given-names></name><name name-style="western"><surname>Miller</surname><given-names>RF</given-names></name><name name-style="western"><surname>Ferrand</surname><given-names>RA</given-names></name></person-group><article-title>Bronchiectasis and other chronic lung diseases in adolescents living with HIV.</article-title><source>Curr Opin Infect Dis</source><year>2017</year><volume>30</volume><issue>1</issue><fpage>21</fpage><lpage>30</lpage><pub-id pub-id-type="doi">10.7196/10.1097/QCO.0000000000000325</pub-id><pub-id pub-id-type="pmid">27753690</pub-id><pub-id pub-id-type="pmcid">PMC5408733</pub-id></element-citation></ref><ref id="R14"><label>14</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Ferrand</surname><given-names>RA</given-names></name><name name-style="western"><surname>Desai</surname><given-names>SR</given-names></name><name name-style="western"><surname>Hopkins</surname><given-names>C</given-names></name><etal/></person-group><article-title>Chronic lung disease in adolescents with delayed diagnosis of vertically acquired HIV infection.</article-title><source>Clin Infect Dis</source><year>2012</year><volume>55</volume><issue>1</issue><fpage>145</fpage><lpage>152</lpage><pub-id pub-id-type="doi">10.7196/10.1093/cid/cis271</pub-id><pub-id pub-id-type="pmid">22474177</pub-id><pub-id pub-id-type="pmcid">PMC3369563</pub-id></element-citation></ref><ref id="R15"><label>15</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Masekela</surname><given-names>R</given-names></name><name name-style="western"><surname>Anderson</surname><given-names>R</given-names></name><name name-style="western"><surname>Moodley</surname><given-names>T</given-names></name><etal/></person-group><article-title>HIV-related bronchiectasis in children: An emerging spectre in high tuberculosis burden areas.</article-title><source>Int J Tuberc Lung Dis</source><year>2012</year><volume>16</volume><issue>1</issue><fpage>114</fpage><lpage>119</lpage><pub-id pub-id-type="doi">10.7196/10.5588/ijtld.11.0244</pub-id><pub-id pub-id-type="pmid">22236856</pub-id></element-citation></ref><ref id="R16"><label>16</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Mwalukomo</surname><given-names>T</given-names></name><name name-style="western"><surname>Rylance</surname><given-names>SJ</given-names></name><name name-style="western"><surname>Webb</surname><given-names>EL</given-names></name><etal/></person-group><article-title>Clinical characteristics and lung function in older children vertically infected with human immunodeficiency virus in Malawi.</article-title><source>J Pediatr Infect Dis Soc</source><year>2016</year><volume>5</volume><issue>2</issue><fpage>161</fpage><lpage>169</lpage><pub-id pub-id-type="doi">10.7196/10.1093/jpids/piv045</pub-id><pub-id pub-id-type="pmcid">PMC5407134</pub-id><pub-id pub-id-type="pmid">26407277</pub-id></element-citation></ref><ref id="R17"><label>17</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Verwey</surname><given-names>C</given-names></name><name name-style="western"><surname>Gray</surname><given-names>DM</given-names></name><name name-style="western"><surname>Dangor</surname><given-names>Z</given-names></name><etal/></person-group><article-title>Bronchiectasis in African children: Challenges and barriers to care.</article-title><source>Front Pediatr</source><year>2022</year><volume>10</volume><fpage>954608</fpage><pub-id pub-id-type="doi">10.7196/10.3389/fped.2022.954608</pub-id><pub-id pub-id-type="pmid">35958169</pub-id><pub-id pub-id-type="pmcid">PMC9357921</pub-id></element-citation></ref><ref id="R18"><label>18</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Chang</surname><given-names>AB</given-names></name><name name-style="western"><surname>Masel</surname><given-names>JP</given-names></name><name name-style="western"><surname>Boyce</surname><given-names>NC</given-names></name><name name-style="western"><surname>Wheaton</surname><given-names>G</given-names></name><name name-style="western"><surname>Torzillo</surname><given-names>PJ</given-names></name></person-group><article-title>Non-CF bronchiectasis: Clinical and HRCT evaluation.</article-title><source>Pediatr Pulmonol</source><year>2003</year><volume>35</volume><issue>6</issue><fpage>477</fpage><lpage>483</lpage><pub-id pub-id-type="doi">10.7196/10.1002/ppul.10289</pub-id><pub-id pub-id-type="pmid">12746947</pub-id></element-citation></ref><ref id="R19"><label>19</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Chang</surname><given-names>AB</given-names></name><name name-style="western"><surname>Redding</surname><given-names>GJ</given-names></name><name name-style="western"><surname>Everard</surname><given-names>ML</given-names></name></person-group><article-title>Chronic wet cough: Protracted bronchitis, chronic suppurative lung disease and bronchiectasis.</article-title><source>Pediatr Pulmonol</source><year>2008</year><volume>43</volume><issue>6</issue><fpage>519</fpage><lpage>531</lpage><pub-id pub-id-type="doi">10.7196/10.1002/ppul.20821</pub-id><pub-id pub-id-type="pmid">18435475</pub-id></element-citation></ref><ref id="R20"><label>20</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Chandrasekaran</surname><given-names>R</given-names></name><name name-style="western"><surname>Mac Aogáin</surname><given-names>M</given-names></name><name name-style="western"><surname>Chalmers</surname><given-names>JD</given-names></name><name name-style="western"><surname>Elborn</surname><given-names>SJ</given-names></name><name name-style="western"><surname>Chotirmall</surname><given-names>SH</given-names></name></person-group><article-title>Geographic variation in the aetiology, epidemiology and microbiology of bronchiectasis.</article-title><source>BMC Pulm Med</source><year>2018</year><volume>18</volume><issue>1</issue><fpage>83</fpage><pub-id pub-id-type="doi">10.7196/10.1186/s12890-018-0638-0</pub-id><pub-id pub-id-type="pmid">29788932</pub-id><pub-id pub-id-type="pmcid">PMC5964678</pub-id></element-citation></ref><ref id="R21"><label>21</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Allwood</surname><given-names>BW</given-names></name><name name-style="western"><surname>Byrne</surname><given-names>A</given-names></name><name name-style="western"><surname>Meghji</surname><given-names>J</given-names></name><name name-style="western"><surname>Rachow</surname><given-names>A</given-names></name><name name-style="western"><surname>van der Zalm</surname><given-names>MM</given-names></name><name name-style="western"><surname>Schoch</surname><given-names>OD</given-names></name></person-group><article-title>Post tuberculosis lung disease: Clinical review of an under-recognised global challenge.</article-title><source>Respiration</source><year>2021</year><volume>100</volume><issue>8</issue><fpage>751</fpage><lpage>763</lpage><pub-id pub-id-type="doi">10.7196/10.1159/000512531</pub-id><pub-id pub-id-type="pmid">33401266</pub-id></element-citation></ref><ref id="R22"><label>22</label><element-citation publication-type="book"><collab>World Health Organization</collab><article-title>Global Tuberculosis Report 2020</article-title><publisher-loc>Geneva</publisher-loc><publisher-name>WHO</publisher-name><year>2020</year><date-in-citation content-type="access-date">22 August 2023</date-in-citation><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.who.int/publications/i/item/9789240013131" ext-link-type="uri">https://www.who.int/publications/i/item/9789240013131</ext-link></element-citation></ref><ref id="R23"><label>23</label><element-citation publication-type="book"><collab>Joint United Nations Progamme on HIV/AIDS</collab><article-title>UNAIDS Data 2021</article-title><publisher-loc>Geneva</publisher-loc><publisher-name>UNAIDS</publisher-name><year>2021</year><date-in-citation content-type="access-date">22 August 2023</date-in-citation><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.unaids.org/sites/default/files/media_asset/JC3032_AIDS_Data_book_2021_En.pdf" ext-link-type="uri">https://www.unaids.org/sites/default/files/media_asset/JC3032_AIDS_Data_book_2021_En.pdf</ext-link></element-citation></ref><ref id="R24"><label>24</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>De Campos</surname><given-names>KR</given-names></name><name name-style="western"><surname>Granga</surname><given-names>DD</given-names></name><name name-style="western"><surname>Olorunju</surname><given-names>S</given-names></name><name name-style="western"><surname>Masekela</surname><given-names>R</given-names></name></person-group><article-title>The impact of highly active antiretroviral therapy on the burden of bacterial lower respiratory tract infections in children.</article-title><source>S Afr Med J</source><year>2015</year><volume>105</volume><issue>7</issue><fpage>554</fpage><lpage>557</lpage><pub-id pub-id-type="doi">10.7196/10.7196/SAMJnew.7820</pub-id><pub-id pub-id-type="pmid">26428750</pub-id></element-citation></ref><ref id="R25"><label>25</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Madhi</surname><given-names>SA</given-names></name><name name-style="western"><surname>Nunes</surname><given-names>MC</given-names></name></person-group><article-title>The potential impact of pneumococcal conjugate vaccine in Africa: Considerations and early lessons learned from the South African experience.</article-title><source>Hum Vaccin Immunother</source><year>2016</year><volume>12</volume><issue>2</issue><fpage>314</fpage><lpage>325</lpage><pub-id pub-id-type="doi">10.7196/10.1080/21645515.2015.1084450</pub-id><pub-id pub-id-type="pmid">26317537</pub-id><pub-id pub-id-type="pmcid">PMC5049711</pub-id></element-citation></ref><ref id="R26"><label>26</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Von Gottberg</surname><given-names>A</given-names></name><name name-style="western"><surname>de Gouveia</surname><given-names>L</given-names></name><name name-style="western"><surname>Tempia</surname><given-names>S</given-names></name><etal/></person-group><article-title>Effects of vaccination on invasive pneumococcal disease in South Africa.</article-title><source>N Engl J Med</source><year>2014</year><volume>371</volume><issue>20</issue><fpage>1889</fpage><lpage>1899</lpage><pub-id pub-id-type="doi">10.7196/10.1056/NEJMoa1401914</pub-id><pub-id pub-id-type="pmid">25386897</pub-id></element-citation></ref><ref id="R27"><label>27</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Bakaki</surname><given-names>P</given-names></name><name name-style="western"><surname>Kayita</surname><given-names>J</given-names></name><name name-style="western"><surname>Moura Machado</surname><given-names>JE</given-names></name><etal/></person-group><article-title>Epidemiologic and clinical features of HIV-infected and HIV-uninfected Ugandan children younger than 18 months.</article-title><source>J Acquir Immune Defic Syndr</source><year>2001</year><volume>28</volume><issue>1</issue><fpage>35</fpage><lpage>42</lpage><pub-id pub-id-type="doi">10.7196/10.1097/00042560200109010-00006</pub-id><pub-id pub-id-type="pmid">11579275</pub-id></element-citation></ref><ref id="R28"><label>28</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Ferrand</surname><given-names>RA</given-names></name><name name-style="western"><surname>Luethy</surname><given-names>R</given-names></name><name name-style="western"><surname>Bwakura</surname><given-names>F</given-names></name><name name-style="western"><surname>Mujuru</surname><given-names>H</given-names></name><name name-style="western"><surname>Miller</surname><given-names>RF</given-names></name><name name-style="western"><surname>Corbett</surname><given-names>EL</given-names></name></person-group><article-title>HIV infection presenting in older children and adolescents: A case series from Harare, Zimbabwe.</article-title><source>Clin Infect Dis</source><year>2007</year><volume>44</volume><issue>6</issue><fpage>874</fpage><lpage>878</lpage><pub-id pub-id-type="doi">10.7196/10.1086/511873</pub-id><pub-id pub-id-type="pmid">17304463</pub-id></element-citation></ref><ref id="R29"><label>29</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Callahan</surname><given-names>CW</given-names></name><name name-style="western"><surname>Redding</surname><given-names>GJ</given-names></name></person-group><article-title>Bronchiectasis in children: Orphan disease or persistent problem?</article-title><source>Pediatr Pulmonol</source><year>2002</year><volume>33</volume><issue>6</issue><fpage>492</fpage><lpage>496</lpage><pub-id pub-id-type="doi">10.7196/10.1002/ppul.10104</pub-id><pub-id pub-id-type="pmid">12001284</pub-id></element-citation></ref><ref id="R30"><label>30</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Chang</surname><given-names>AB</given-names></name><name name-style="western"><surname>Bush</surname><given-names>A</given-names></name><name name-style="western"><surname>Grimwood</surname><given-names>K</given-names></name></person-group><article-title>Bronchiectasis in children: Diagnosis and treatment.</article-title><source>Lancet</source><year>2018</year><volume>392</volume><issue>10150</issue><fpage>866</fpage><lpage>879</lpage><pub-id pub-id-type="doi">10.7196/10.1016/S01406736(18)31554-X</pub-id><pub-id pub-id-type="pmid">30215382</pub-id></element-citation></ref><ref id="R31"><label>31</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Desai</surname><given-names>SR</given-names></name><name name-style="western"><surname>Nair</surname><given-names>A</given-names></name><name name-style="western"><surname>Rylance</surname><given-names>J</given-names></name><etal/></person-group><article-title>Human immunodeficiency virus-associated chronic lung disease in children and adolescents in Zimbabwe: Chest radiographic and high resolution computed tomographic findings.</article-title><source>Clin Infect Dis</source><year>2018</year><volume>66</volume><issue>2</issue><fpage>274</fpage><lpage>281</lpage><pub-id pub-id-type="doi">10.7196/10.1093/cid/cix778</pub-id><pub-id pub-id-type="pmid">29020237</pub-id><pub-id pub-id-type="pmcid">PMC5850005</pub-id></element-citation></ref><ref id="R32"><label>32</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Verwey</surname><given-names>C</given-names></name><name name-style="western"><surname>Velaphi</surname><given-names>S</given-names></name><name name-style="western"><surname>Khan</surname><given-names>R</given-names></name></person-group><article-title>Bacteria isolated from the airways of paediatric patients with bronchiectasis according to HIV status.</article-title><source>S Afr Med J</source><year>2017</year><volume>107</volume><issue>5</issue><fpage>435</fpage><lpage>439</lpage><pub-id pub-id-type="doi">10.7196/10.7196/SAMJ.2017.v107i5.10692</pub-id><pub-id pub-id-type="pmid">28492126</pub-id></element-citation></ref></ref-list></back></article>

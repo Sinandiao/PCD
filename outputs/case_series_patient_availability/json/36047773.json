@@ -1,0 +1,140 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Recessive Mutations in CFAP74 Cause Primary Ciliary Dyskinesia with Normal Ciliary Ultrastructure |\n| PMID                       | 36047773 |\n| DOI                        | 10.1165/rcmb.2022-0032LE |\n| Publication year           | 2022 |\n| Country                    | Germany (implied by family origin and ethics committee) |\n| Study design               | Case report / Genetic study |\n| Total study population     | 3 affected individuals |\n| PCD population             | 3 |\n| Non-PCD/control population | Not specified (healthy controls mentioned for assays) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article explicitly identifies three individual patients (OP-3882 II1, OP-3882 II2, OP-4027 II1). It provides specific genetic variants, clinical phenotypes (bronchiectasis, sinusitis, normal situs), and diagnostic test results (normal nNO, normal TEM, reduced beat frequency) linked to these specific individuals. |\n| Main limitation               | Detailed demographic data (exact age, sex) and comprehensive symptom history are referenced as being in the 'data supplement' which is not included in the provided Markdown text. However, sufficient core phenotype and genotype data are present in the main text to classify as A1. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 3                                       | Text, Figure 1    |\n| Age                 | No           | Not reported | 0                                     | Text              |\n| Sex                 | Partial      | Individual | 1 (Male implied by sperm analysis)      | Text (OP-3882 II1)|\n| Birth history       | No           | Not reported | 0                                     | Text              |\n| Clinical phenotypes | Yes          | Individual | 3                                       | Text, Figure 2    |\n| Neonatal history    | No           | Not reported | 0                                     | Text              |\n| Situs abnormalities | Yes          | Individual | 3                                       | Text              |\n| nNO                 | Yes          | Individual | 3                                       | Text              |\n| TEM                 | Yes          | Individual | 2                                       | Text, Figure E2   |\n| HSVM                | Yes          | Individual | 2                                       | Text, Figure E6   |\n| IF                  | Yes          | Individual | 3                                       | Text, Figures E3-E4|\n| Genetic variants    | Yes          | Individual | 3                                       | Text, Figure 1    |\n| Final diagnosis     | Yes          | Individual | 3                                       | Text              |\n| Symptom onset       | Partial      | Group/Indiv| 3 (\"since early childhood\")             | Text              |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 3.\n2. Number of individually identifiable patients: 3.\n3. Number of patients with individual clinical phenotype information: 3.\n4. Number of patients with individual diagnostic information: 3.\n5. Number of patients with both individual clinical and diagnostic information: 3.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 3 (Chronic respiratory symptoms since childhood, normal nNO, normal TEM, confirmed genetic cause).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"OP-3882 II1 and OP-3882 II2 are siblings... In OP-4027 II1...\" | Paragraph 3 | Explicit unique identifiers for three patients. |\n| Genetic Linkage | \"Both were identified with c.907del... and c.4380_4381dup... In OP-4027 II1, the CFAP74 mutation c.4380_4381dup and also the mutation c.1706dup... were identified.\" | Paragraph 3 | Specific variants linked to specific patient IDs. |\n| Clinical Phenotype | \"All three CFAP74-affected individuals have normal situs composition (situs solitus). Medical histories reported recurrent respiratory infections... localized bronchiectasis... polyposis nasi, and pansinusitis...\" | Paragraph 4 | Clinical features attributed to the group of 3, with specific examples for OP-3882 II1 and OP-4027 II1 in Fig 2. |\n| Diagnostic Results | \"Remarkably, nasal NO production rates were in the normal range... Transmission electron microscopy (TEM) of respiratory cilia of two affected subjects proved a regular ciliary ultrastructure... HSVMA... showed reduced ciliary beat frequencies\" | Paragraph 4 & 5 | Key diagnostic tests (nNO, TEM, HSVM) results reported for the individuals. |\n| Specific Imaging | \"Computed tomography scans... show localized bronchiectasis... in OP-3882 II1... Images of the paranasal sinus of OP-4027 II1 show polyposis...\" | Figure 2 Caption | Radiological findings linked to specific patient IDs. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes, multiple times (e.g., \"Detailed methods description, clinical findings, and results are provided in the data supplement\", \"Figure E1\", \"Figure E2\", etc.).\n- **Content Included:** No. The actual content of the supplementary figures (E1-E7) and detailed clinical tables are not present in the Markdown input.\n- **Potential Additional Data:** Likely contains exact ages, sexes, detailed symptom onset dates, and full clinical history for all three patients.\n- **Revision Needed:** The current classification (A1) is robust based on the main text. Reviewing supplements would enhance completeness but is not strictly necessary to identify extractable patient-level records.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\nThe article provides clear, unambiguous links between three specific patient identifiers, their genetic mutations, and key diagnostic/clinical phenotypes (including the critical finding of normal nNO and normal TEM despite PCD diagnosis). This makes it highly valuable for constructing a dataset focused on PCD cases with atypical diagnostic profiles.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Recessive Mutations in CFAP74 Cause Primary Ciliary Dyskinesia with Normal Ciliary Ultrastructure",
+    "doi": "10.1165/rcmb.2022-0032LE",
+    "pmid": "36047773",
+    "publication_year": 2022,
+    "country": "Germany",
+    "study_design": "Case report / Genetic study",
+    "study_population": {
+      "total_population": 3,
+      "pcd_population": 3,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Three individual patients are explicitly identified by unique codes (OP-3882 II1, OP-3882 II2, OP-4027 II1). The text provides specific genetic variants, clinical phenotypes (bronchiectasis, sinusitis, normal situs), and diagnostic test results (normal nNO, normal TEM, reduced beat frequency) that can be reliably linked to these specific individuals.",
+      "main_limitation": "Detailed demographics (age, sex) and comprehensive clinical histories are referenced as being in the unavailable data supplement, though core diagnostic and genetic data are present in the main text.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 3,
+      "patients_with_individual_phenotypes": 3,
+      "patients_with_individual_diagnostic_data": 3,
+      "patients_with_linked_clinical_and_diagnostic_data": 3,
+      "patients_with_pre_diagnostic_information": 3
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": 3
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Medical histories reported recurrent respiratory infections of various degrees since early childhood. Nasal NO was normal. TEM was normal.",
+      "limitations": "Exact age at onset or specific timeline details are not provided in the main text."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "OP-3882 II1 and OP-3882 II2 are siblings descended from a nonconsanguineous German family. Both were identified with c.907del... In OP-4027 II1, the CFAP74 mutation c.4380_4381dup and also the mutation c.1706dup... were identified.",
+        "section_or_table": "Paragraph 3",
+        "interpretation": "Explicit unique identifiers for three patients are provided along with their specific genetic variants."
+      },
+      {
+        "judgment": "Clinical Phenotype Linkage",
+        "original_text": "All three CFAP74-affected individuals have normal situs composition (situs solitus)... localized bronchiectasis... in OP-3882 II1... polyposis consistent with chronic sinusitis... in OP-4027 II1",
+        "section_or_table": "Paragraph 4 and Figure 2 Caption",
+        "interpretation": "Specific clinical findings (situs, bronchiectasis, sinusitis) are linked to the group of three and specifically to individual patients via figure captions."
+      },
+      {
+        "judgment": "Diagnostic Test Linkage",
+        "original_text": "Remarkably, nasal NO production rates were in the normal range... Transmission electron microscopy (TEM) of respiratory cilia of two affected subjects proved a regular ciliary ultrastructure... HSVMA... showed reduced ciliary beat frequencies",
+        "section_or_table": "Paragraph 4 and 5",
+        "interpretation": "Key diagnostic results (nNO, TEM, HSVM) are reported for the individuals, establishing the 'normal ultrastructure/nNO' phenotype characteristic of this subset."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains high-quality, explicitly linked patient-level data for three individuals, including genetics, phenotypes, and diagnostic results, making it suitable for direct extraction into a PCD clinical screening dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "36047773",
+    "model": "qwen3.8-flash",
+    "content_sha256": "cea2886f13095d09800410a0e09c96b155ea3695627aa4b550ad21d86582e7d5",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:54:19.772167+00:00"
+  }
+}

@@ -1,0 +1,530 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="oto270079" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">OTO Open</journal-id><journal-id journal-id-type="iso-abbrev">OTO Open</journal-id><journal-id journal-id-type="pmc-domain-id">3581</journal-id><journal-id journal-id-type="pmc-domain">opn</journal-id><journal-id journal-id-type="nlm-id">101717942</journal-id><journal-id journal-id-type="publisher-id">OTO2</journal-id><journal-title-group><journal-title>OTO Open</journal-title></journal-title-group><issn pub-type="epub">2473-974X</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11843728</article-id><article-id pub-id-type="pmcid-ver">PMC11843728.1</article-id><article-id pub-id-type="pmcaid">11843728</article-id><article-id pub-id-type="pmcaiid">11843728</article-id><article-id pub-id-type="pmid">39989621</article-id><article-id pub-id-type="doi">10.1002/oto2.70079</article-id><article-id pub-id-type="publisher-id">OTO270079</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Research</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Research</subject></subj-group></article-categories><title-group><article-title>Progression of Otologic and Nasal Symptoms in Primary Ciliary Dyskinesia Throughout Childhood</article-title><alt-title alt-title-type="left-running-head">Dagher et al.</alt-title></title-group><contrib-group><contrib id="oto270079-cr-0001" contrib-type="author"><name name-style="western"><surname>Dagher</surname><given-names initials="I">Isabelle</given-names></name><degrees>MD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0002-8338-4585</contrib-id><xref rid="oto270079-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="oto270079-cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Kimple</surname><given-names initials="AJ">Adam J.</given-names></name><degrees>MD, PhD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0003-1670-8401</contrib-id><xref rid="oto270079-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="oto270079-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>adam_kimple@med.unc.edu</email></address></contrib><contrib id="oto270079-cr-0003" contrib-type="author"><name name-style="western"><surname>Ferkol</surname><given-names initials="TW">Thomas W.</given-names></name><degrees>MD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0003-2477-9357</contrib-id><xref rid="oto270079-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="oto270079-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="oto270079-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="oto270079-cr-0004" contrib-type="author"><name name-style="western"><surname>Sagel</surname><given-names initials="SD">Scott D.</given-names></name><degrees>MD, PhD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0001-6172-4465</contrib-id><xref rid="oto270079-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="oto270079-cr-0005" contrib-type="author"><name name-style="western"><surname>Dell</surname><given-names initials="SD">Sharon D.</given-names></name><degrees>MD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0003-2169-9407</contrib-id><xref rid="oto270079-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref><xref rid="oto270079-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="oto270079-cr-0006" contrib-type="author"><name name-style="western"><surname>Milla</surname><given-names initials="CE">Carlos E.</given-names></name><degrees>MD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0001-5515-3053</contrib-id><xref rid="oto270079-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref></contrib><contrib id="oto270079-cr-0007" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="L">Lang</given-names></name><degrees>PhD</degrees><xref rid="oto270079-aff-0009" ref-type="aff">
+<sup>9</sup>
+</xref></contrib><contrib id="oto270079-cr-0008" contrib-type="author"><name name-style="western"><surname>Lin</surname><given-names initials="FC">Feng‐Chang</given-names></name><degrees>PhD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0002-2638-1775</contrib-id><xref rid="oto270079-aff-0009" ref-type="aff">
+<sup>9</sup>
+</xref></contrib><contrib id="oto270079-cr-0009" contrib-type="author"><name name-style="western"><surname>Sullivan</surname><given-names initials="KM">Kelli M.</given-names></name><degrees>MPH</degrees><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0001-8564-4726</contrib-id><xref rid="oto270079-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="oto270079-cr-0010" contrib-type="author"><name name-style="western"><surname>Zariwala</surname><given-names initials="MA">Maimoona A.</given-names></name><degrees>PhD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0003-1619-1393</contrib-id><xref rid="oto270079-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="oto270079-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="oto270079-cr-0011" contrib-type="author"><name name-style="western"><surname>Knowles</surname><given-names initials="MR">Michael R.</given-names></name><degrees>MD</degrees><xref rid="oto270079-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="oto270079-aff-0010" ref-type="aff">
+<sup>10</sup>
+</xref></contrib><contrib id="oto270079-cr-0012" contrib-type="author"><name name-style="western"><surname>Rosenfeld</surname><given-names initials="M">Margaret</given-names></name><degrees>MD, MPH</degrees><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0002-8105-614X</contrib-id><xref rid="oto270079-aff-0011" ref-type="aff">
+<sup>11</sup>
+</xref><xref rid="oto270079-aff-0012" ref-type="aff">
+<sup>12</sup>
+</xref></contrib><contrib id="oto270079-cr-0013" contrib-type="author"><name name-style="western"><surname>Leigh</surname><given-names initials="MW">Margaret W.</given-names></name><degrees>MD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0002-6420-2459</contrib-id><xref rid="oto270079-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="oto270079-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="oto270079-cr-0014" contrib-type="author"><name name-style="western"><surname>Davis</surname><given-names initials="SD">Stephanie D.</given-names></name><degrees>MD</degrees><xref rid="oto270079-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="oto270079-cr-0015" contrib-type="author"><collab collab-type="authors">for the Genetic Disorders of Mucociliary Clearance Consortium</collab></contrib></contrib-group><aff id="oto270079-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>University of North Carolina at Chapel Hill</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><aff id="oto270079-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Otolaryngology–Head and Neck Surgery</named-content>
+<institution>University of North Carolina at Chapel Hill</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><aff id="oto270079-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Marsico Lung Institute</institution>
+<institution>University of North Carolina at Chapel Hill</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><aff id="oto270079-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>Washington University School of Medicine</institution>
+<city>St. Louis</city>
+<named-content content-type="country-part">Missouri</named-content>
+<country country="US">USA</country>
+</aff><aff id="oto270079-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>Children's Hospital Colorado, University of Colorado School of Medicine</institution>
+<city>Aurora</city>
+<named-content content-type="country-part">Colorado</named-content>
+<country country="US">USA</country>
+</aff><aff id="oto270079-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>BC Children's Hospital</institution>
+<city>Vancouver</city>
+<named-content content-type="country-part">British Columbia</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="oto270079-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<institution>SickKids Research Institute</institution>
+<city>Toronto</city>
+<country country="CA">Canada</country>
+</aff><aff id="oto270079-aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>Stanford University</institution>
+<city>Palo Alto</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><aff id="oto270079-aff-0009">
+<label>
+<sup>9</sup>
+</label>
+<named-content content-type="organisation-division">Department of Biostatistics</named-content>
+<institution>University of North Carolina at Chapel Hill</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><aff id="oto270079-aff-0010">
+<label>
+<sup>10</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine</named-content>
+<institution>University of North Carolina School of Medicine</institution>
+<city>Chapel Hill</city>
+<named-content content-type="country-part">North Carolina</named-content>
+<country country="US">USA</country>
+</aff><aff id="oto270079-aff-0011">
+<label>
+<sup>11</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>Seattle Children's Hospital, University of Washington School of Medicine</institution>
+<city>Seattle</city>
+<named-content content-type="country-part">Washington</named-content>
+<country country="US">USA</country>
+</aff><aff id="oto270079-aff-0012">
+<label>
+<sup>12</sup>
+</label>
+<named-content content-type="organisation-division">Center for Respiratory Biology and Therapeutics</named-content>
+<institution>Seattle Children's Research Institute</institution>
+<city>Seattle</city>
+<named-content content-type="country-part">Washington</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Corresponding Author:</bold> Adam J. Kimple, MD, Department of Otolaryngology–Head and Neck Surgery, University of North Carolina at Chapel Hill, Chapel Hill, NC 27599.<break/>
+Email: <email>adam_kimple@med.unc.edu</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>21</day><month>2</month><year>2025</year></pub-date><pub-date pub-type="collection"><season>Jan-Mar</season><year>2025</year></pub-date><volume>9</volume><issue seq="20">1</issue><issue-id pub-id-type="pmc-issue-id">478301</issue-id><issue-id pub-id-type="doi">10.1002/oto2.v9.1</issue-id><elocation-id>e70079</elocation-id><history><date date-type="rev-recd"><day>28</day><month>12</month><year>2024</year></date><date date-type="received"><day>23</day><month>9</month><year>2024</year></date><date date-type="accepted"><day>11</day><month>1</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>21</day><month>02</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>21</day><month>02</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-08-26 18:25:18.527"><day>26</day><month>08</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). OTO Open published by Wiley Periodicals LLC on behalf of American Academy of Otolaryngology‐Head and Neck Surgery Foundation.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="OTO2-9-e70079.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:OTO2-9-e70079.pdf"/><abstract><title>Abstract</title><sec id="oto270079-sec-0010"><title>Objective</title><p>Primary ciliary dyskinesia (PCD) is characterized by upper and lower airway disease. Multiple studies have demonstrated the progression of pulmonary disease; however, longitudinal changes in the otologic and nasal symptoms have not been well described in patients. This study defines age‐related prevalence, age of onset, and age‐related trends in self‐reported otologic and sinonasal comorbidities in individuals with PCD.</p></sec><sec id="oto270079-sec-0020"><title>Study Design</title><p>A prospective, longitudinal, multicenter, observational study spanning up to 12 years.</p></sec><sec id="oto270079-sec-0030"><title>Setting</title><p>Six PCD centers in North America.</p></sec><sec id="oto270079-sec-0040"><title>Methods</title><p>Inclusion criteria were &lt;19 years of age and a confirmed diagnosis of PCD based on electron microscopy and/or genetics. A standardized medical history questionnaire and physical exam were completed during each study visit. Descriptive statistics were performed for the entire cohort as well as for subgroups based on ciliary ultrastructure.</p></sec><sec id="oto270079-sec-0050"><title>Results</title><p>A total of 147 participants were followed for an average of 7.6 ± 3.2 years. Pressure equalization tubes (PETs) were placed in 80%, transient hearing loss was reported in 68%, and persistent hearing loss was reported in 30%. Hearing aids and speech therapy were utilized by 8% and 27%, respectively. PETs were placed earlier in those with inner dynein arm/microtubular disorganization defects than those with outer dynein arm defects. Participants reported chronic nasal congestion in 97%, sinusitis in 87%, and 35% underwent &gt;1 sinus surgery.</p></sec><sec id="oto270079-sec-0060"><title>Conclusion</title><p>There is a high prevalence of reported otologic and sinonasal morbidity among people with PCD that begins during early childhood and persists. Further analysis is indicated to evaluate differences over time among participants with varying ultrastructural defects.</p></sec><sec id="oto270079-sec-0070"><title>Level of Evidence</title><p>Level 2.</p></sec></abstract><kwd-group><kwd id="oto270079-kwd-0001">hearing loss</kwd><kwd id="oto270079-kwd-0002">immotile cilia syndrome</kwd><kwd id="oto270079-kwd-0003">Kartagener's syndrome</kwd><kwd id="oto270079-kwd-0004">sinusitis</kwd></kwd-group><counts><fig-count count="0"/><table-count count="3"/><page-count count="7"/><word-count count="4439"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>January-March 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.4 mode:remove_FC converted:21.02.2025</meta-value></custom-meta></custom-meta-group></article-meta></front><body><p>Primary ciliary dyskinesia (PCD) is a genetic disorder, predominantly autosomal recessive, that leads to impaired mucociliary clearance in the upper and lower airways. Over 50 genes have been implicated in PCD.<xref rid="oto270079-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Clinical manifestations include recurrent sinus infections and otologic comorbidities in addition to lung disease. Recent research has focused on defining the lower airway morbidities and progression of lung disease.<xref rid="oto270079-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="oto270079-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="oto270079-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> However, our understanding of the otologic and sinonasal comorbidities of PCD is poorly characterized, especially over time.</p><p>Several retrospective and cross‐sectional studies have evaluated otologic and sinonasal comorbidities in children and adults with PCD.<xref rid="oto270079-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="oto270079-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="oto270079-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="oto270079-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="oto270079-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="oto270079-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="oto270079-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="oto270079-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="oto270079-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="oto270079-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="oto270079-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> These studies generally demonstrate high rates of hearing loss, nasal congestion, and sinusitis. However, several limitations exist in existing literature including the following: (1) the studies are retrospective in nature and performed at otolaryngology clinics; (2) accurate diagnosis of PCD is questionable in older studies; (3) existing studies generally have low sample size and represent a single time point. We present a unique data set that was collected using contemporary diagnostic criteria adopted by the American Thoracic Society in 2018. We described symptoms of 147 patients with 933 visits that were evaluated without referral to otolaryngology or audiology. Overall, it is unknown if otologic and nasal symptoms continually worsen over time or if people with PCD with these comorbidities improve over time.</p><p>Defects in the ultrastructure and function of motile cilia cause PCD. Approximately 70% of genetic defects can be characterized using transmission electron microscopy (TEM); however, some patients with PCD have normal TEM. Additionally, the motility of cilia varies across PCD genetic variants with subsets having motile cilia that cannot effectively coordinate to transport mucus. Contemporary diagnostic criteria involve the assessment of the clinical presentation, TEM, genotyping, high‐speed video microscopy analysis, fluorescent antibody testing, and/or nasal nitric oxide testing.<xref rid="oto270079-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="oto270079-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+</p><p>Recent studies have reported that certain ultrastructural defects, associated with specific genetic variants, can lead to worse lower airway disease.<xref rid="oto270079-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="oto270079-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> Specifically, inner dynein arm coupled with microtubular disorganization (IDA/MTD) defects are associated with worse lung function compared to outer dynein arm (ODA) defects.<xref rid="oto270079-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="oto270079-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="oto270079-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> The timeline of disease progression, as well as genotype–phenotype relationships, has not yet been established with respect to the otologic and rhinologic symptoms of PCD.</p><p>We hypothesized that both nasal and otologic symptoms would improve over time as the sinonasal cavity and Eustachian tube develop during childhood. The main objectives of this study are to define (1) age‐related prevalence, age of onset, and age‐related trends of upper airway comorbidities in PCD; and (2) differences in comorbidities based on ultrastructural defects and/or genotypes.</p><sec sec-type="methods" id="oto270079-sec-0090"><title>Methods</title><sec id="oto270079-sec-0100"><title>Participants</title><p>Participants were enrolled at 6 sites—University of North Carolina, Chapel Hill, NC; Washington University, St. Louis, MO; Children's Hospital Colorado, Aurora, CO; Seattle Children's Hospital, Seattle, WA; The Hospital for Sick Children, Toronto, Canada; and Lucile Packard Children's Hospital‐Stanford, Palo Alto, CA—through the Genetic Disorders of Mucociliary Clearance Consortium. Institutional Review Boards approved the protocols at each individual site. Inclusion criteria included an age of less than 19 years at enrollment and a confirmed diagnosis of PCD.</p><p>PCD diagnosis was defined as a compatible clinical phenotype (key clinical features of the chronic sinopulmonary disease and/or neonatal respiratory distress and situs inversus) plus a defect in ciliary ultrastructure (inner or outer dynein arm, MTD, radial spoke, and central complex), and/or identification of 2 known disease‐causing gene mutations, as described previously by Shapiro et al.<xref rid="oto270079-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Exclusion criteria were lung transplantation, pregnant or lactating females and those with co‐existing malignancy, end‐stage renal disease, or severe diseases that may have significant impact on lung function (eg, cystic fibrosis, primary immune deficiency, severe congenital heart disease, and severe scoliosis). Institutional Review Board approval was obtained at each site, along with informed consent from the participant's parent/legal guardian and/or assent as appropriate based on age.</p><p>Study visits were held annually with a goal of 10 years per participant. At each visit, a medical history (complete history at the initial visit and interval history during subsequent visits) and physical examination were completed. Medical history included the following:
+<list list-type="simple"><list-item><label>1.</label><p>Birth history: gestational age, days in the hospital, days on oxygen, presence or absence of meconium aspiration, presence or absence of neonatal respiratory distress syndrome, and presence or absence of a laterality defect.</p></list-item><list-item><label>2.</label><p>Otitis media: history of otitis media including age of first infection, number of infections within first 2 years of life, presence or absence of ear tubes, age at the first set of ear tubes, number of sets of ear tubes, presence or absence of transient hearing loss, permanent hearing loss, need for speech therapy, and need for hearing aids.</p></list-item><list-item><label>3.</label><p>Sinusitis: history of sinusitis, number of episodes per year, number of sinus surgeries, presence or absence of radiographic evidence of sinus disease. A physician reviewed radiographic studies if available.</p></list-item><list-item><label>4.</label><p>Chronic nasal congestion: history of chronic nasal congestion and whether this occurred based on the season or throughout the year.</p></list-item></list>
+</p><p>At subsequent visits, interval medical history questionnaires included the following:
+<list list-type="simple"><list-item><label>1.</label><p>Otitis media: number of infections since the last visit, presence or absence of ear tubes and if placed since the last visit, presence or absence of transient hearing loss, permanent hearing loss, need for speech therapy, and need for hearing aids.</p></list-item><list-item><label>2.</label><p>Sinusitis: number of episodes since the last visit, number of surgeries since the last visit, and presence or absence of radiographic evidence of sinus disease. Radiographic studies were reviewed if available.</p></list-item><list-item><label>3.</label><p>Chronic nasal congestion: presence since the last visit. A physical examination was performed by a physician at each study visit.</p></list-item></list>
+</p><p>Nasal biopsies for electron microscopy were performed using a standardized nasal curettage technique of the inferior turbinate using a Rhino‐Pro<sup>TM</sup> (Arlington Scientific, Inc.) from the surface of the inferior turbinate as described previously.<xref rid="oto270079-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="oto270079-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> The methods used for examining ciliary ultrastructure have been described previously.<xref rid="oto270079-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="oto270079-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="oto270079-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="oto270079-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Electron photomicrographs were reviewed and scored by 3 independent investigators for the presence of Class 1 ultrastructural defects associated with PCD,<xref rid="oto270079-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> including the absence of ODA, absence of ODA and IDA, and absence of IDA with MTD (IDA/MTD).</p></sec><sec id="oto270079-sec-0110"><title>Statistical Analysis</title><p>Participants were grouped based on these ultrastructural defects and/or genetic variants associated with specific ultrastructural defects, plus normal/near normal/other ultrastructural defects. The 5 groupings were as follows: (1) ODA defects, (2) IDA/MTD defects, (3) ODA/IDA defects, (4) normal/near normal/other ultrastructural defects, and (5) <italic toggle="yes">DNAH11</italic> gene mutation. Those with <italic toggle="yes">DNAH11</italic> mutations are grouped and analyzed separately because although they appear to have normal axonemal ultrastructure on TEM, this gene encodes a component of the ODA.</p><p>Descriptive statistics are presented for the entire cohort and for the 5 ciliary ultrastructure/genetic defect groups. Generalized linear mixed models were used to assess the trend of upper airway comorbidities. Adjusted odds ratios (OR), 95% confidence intervals (CI), and <italic toggle="yes">P</italic> values are reported. The analysis was conducted using SAS 9.4 software (SAS Institute).</p></sec></sec><sec sec-type="results" id="oto270079-sec-0120"><title>Results</title><p>A total of 147 participants were enrolled. Demographics are described in <xref rid="oto270079-tbl-0001" ref-type="table">Table 1</xref>. These participants completed 933 study visits, with a median of 6 visits per participant (range 1‐9). The average ages of participants' first and last visits were 7.9 and 15.5 years, respectively. Participants were followed for an average of 7.6 ± 3.2 years. The majority of our cohort had ODA defects (40.1%) and IDA/MTD defects represented 27.9% of the participants studied.</p><table-wrap position="float" id="oto270079-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Demographics and Ultrastructural Defects of Enrolled Participants</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">Total (n = 147)</th><th align="center" valign="bottom" rowspan="1" colspan="1">ODA (n = 59)</th><th align="center" valign="bottom" rowspan="1" colspan="1">IDA/MTD (n = 41)</th><th align="center" valign="bottom" rowspan="1" colspan="1">ODA/IDA (n = 21)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Normal ultrastructure (n = 14)</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH11</italic> (n = 12)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Gender</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Male</td><td align="center" valign="top" rowspan="1" colspan="1">75 (51.0%)</td><td align="center" valign="top" rowspan="1" colspan="1">31 (52.5%)</td><td align="center" valign="top" rowspan="1" colspan="1">21 (51.2%)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (61.9%)</td><td align="center" valign="top" rowspan="1" colspan="1">7 (50.0%)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (25.0%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Race</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">White</td><td align="center" valign="top" rowspan="1" colspan="1">118 (80.3%)</td><td align="center" valign="top" rowspan="1" colspan="1">51 (86.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">32 (78.0%)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (61.9%)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (92.9%)</td><td align="center" valign="top" rowspan="1" colspan="1">9 (75.0%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Black</td><td align="center" valign="top" rowspan="1" colspan="1">5 (3.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (1.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (4.9%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (9.5%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Asian</td><td align="center" valign="top" rowspan="1" colspan="1">17 (11.6%)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (6.8%)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (9.8%)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (28.6%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (7.1%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (16.7%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">American Indian/Alaskan</td><td align="center" valign="top" rowspan="1" colspan="1">4 (2.7%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (3.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (2.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">1 (8.3%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Pacific Islander/Hawaiian</td><td align="center" valign="top" rowspan="1" colspan="1">1 (0.7%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (1.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Unknown</td><td align="center" valign="top" rowspan="1" colspan="1">2 (1.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">2 (4.9%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Ethnicity</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Non‐Hispanic</td><td align="center" valign="top" rowspan="1" colspan="1">133 (90.5%)</td><td align="center" valign="top" rowspan="1" colspan="1">56 (94.9%)</td><td align="center" valign="top" rowspan="1" colspan="1">36 (87.8%)</td><td align="center" valign="top" rowspan="1" colspan="1">20 (95.2%)</td><td align="center" valign="top" rowspan="1" colspan="1">11 (78.6%)</td><td align="center" valign="top" rowspan="1" colspan="1">10 (83.3%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Hispanic or Latino</td><td align="center" valign="top" rowspan="1" colspan="1">14 (9.5%)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (5.1%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (12.2%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (4.8%)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (21.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (16.7%)</td></tr></tbody></table><table-wrap-foot><fn id="oto270079-tbl1-note-0001"><p>Abbreviations: IDA/MTD, inner dynein arm/microtubular disorganization; ODA, outer dynein arm; ODA/IDA, outer dynein arm/inner dynein arm.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><sec id="oto270079-sec-0130"><title>Overall Prevalence of Otologic and Nasal Comorbidities</title><p>The prevalence of chronic/recurrent otitis media and chronic sinonasal congestion is &gt;97% across all groupings (<xref rid="oto270079-tbl-0002" ref-type="table">Table 2</xref>). At least 1 set of pressure equalizer tubes (PETs) was placed in 80% of participants, 68% reported transient hearing loss, and 30% reported persistent hearing loss. Sinusitis was reported in 88% of participants. Notably, 35% of participants had at least 1 sinus surgery. The breakdown of prevalence by ultrastructural group/genetics is also noted in <xref rid="oto270079-tbl-0002" ref-type="table">Table 2</xref>. There were no significant differences in the prevalence of upper airway disease manifestations based on ultrastructural grouping or genetics.</p><table-wrap position="float" id="oto270079-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Prevalence of Upper Airway Comorbidities</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col align="center" style="border-bottom:solid 1px #000000; border-right:solid 1px #000000" span="1"/><col align="center" style="border-bottom:solid 1px #000000; border-right:solid 1px #000000" span="1"/><col align="center" style="border-bottom:solid 1px #000000; border-right:solid 1px #000000" span="1"/><col align="center" style="border-bottom:solid 1px #000000; border-right:solid 1px #000000" span="1"/><col align="center" style="border-bottom:solid 1px #000000; border-right:solid 1px #000000" span="1"/><col align="center" style="border-bottom:solid 1px #000000; border-right:solid 1px #000000" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">Total (n = 147)</th><th align="center" valign="bottom" rowspan="1" colspan="1">ODA (n = 59)</th><th align="center" valign="bottom" rowspan="1" colspan="1">IDA + MTD (n = 41)</th><th align="center" valign="bottom" rowspan="1" colspan="1">ODA/IDA (n = 21)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Normal EM (n = 14)</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH11</italic> (n = 12)</th></tr></thead><tbody valign="top"><tr><td rowspan="6" align="left" valign="top" colspan="1">Otologic</td><td align="center" valign="top" rowspan="1" colspan="1">Chronic/recurrent otitis media</td><td align="center" valign="top" rowspan="1" colspan="1">144 (98%)</td><td align="center" valign="top" rowspan="1" colspan="1">59 (100%)</td><td align="center" valign="top" rowspan="1" colspan="1">40 (98%)</td><td align="center" valign="top" rowspan="1" colspan="1">20 (95%)</td><td align="center" valign="top" rowspan="1" colspan="1">14 (100%)</td><td align="center" valign="top" rowspan="1" colspan="1">11 (92%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">PETs</td><td align="center" valign="top" rowspan="1" colspan="1">117 (80%)</td><td align="center" valign="top" rowspan="1" colspan="1">46 (78%)</td><td align="center" valign="top" rowspan="1" colspan="1">33 (80%)</td><td align="center" valign="top" rowspan="1" colspan="1">15 (71%)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (93%)</td><td align="center" valign="top" rowspan="1" colspan="1">10 (83%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Transient hearing loss</td><td align="center" valign="top" rowspan="1" colspan="1">100 (68%)</td><td align="center" valign="top" rowspan="1" colspan="1">45 (76%)</td><td align="center" valign="top" rowspan="1" colspan="1">24 (59%)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (62%)</td><td align="center" valign="top" rowspan="1" colspan="1">10 (71%)</td><td align="center" valign="top" rowspan="1" colspan="1">8 (67%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Permanent hearing loss</td><td align="center" valign="top" rowspan="1" colspan="1">44 (30%)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (22%)</td><td align="center" valign="top" rowspan="1" colspan="1">17 (41%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (24%)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (29%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (42%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Hearing aids</td><td align="center" valign="top" rowspan="1" colspan="1">12 (8%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (8%)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (15%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (7%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Speech therapy</td><td align="center" valign="top" rowspan="1" colspan="1">39 (27%)</td><td align="center" valign="top" rowspan="1" colspan="1">17 (29%)</td><td align="center" valign="top" rowspan="1" colspan="1">9 (22%)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (29%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (36%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (17%)</td></tr><tr><td rowspan="4" align="left" valign="top" colspan="1">Nasal</td><td align="center" valign="top" rowspan="1" colspan="1">Chronic nasal congestion</td><td align="center" valign="top" rowspan="1" colspan="1">142 (97%)</td><td align="center" valign="top" rowspan="1" colspan="1">58 (98%)</td><td align="center" valign="top" rowspan="1" colspan="1">40 (98%)</td><td align="center" valign="top" rowspan="1" colspan="1">19 (90%)</td><td align="center" valign="top" rowspan="1" colspan="1">14 (100%)</td><td align="center" valign="top" rowspan="1" colspan="1">11 (92%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Sinusitis</td><td align="center" valign="top" rowspan="1" colspan="1">13 (88%)</td><td align="center" valign="top" rowspan="1" colspan="1">54 (92%)</td><td align="center" valign="top" rowspan="1" colspan="1">33 (80%)</td><td align="center" valign="top" rowspan="1" colspan="1">17 (81%)</td><td align="center" valign="top" rowspan="1" colspan="1">14 (100%)</td><td align="center" valign="top" rowspan="1" colspan="1">12 (100%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Nasal polyps</td><td align="center" valign="top" rowspan="1" colspan="1">31 (21%)</td><td align="center" valign="top" rowspan="1" colspan="1">16 (27%)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (15%)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (19%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (36%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Sinus surgery</td><td align="center" valign="top" rowspan="1" colspan="1">52 (35%)</td><td align="center" valign="top" rowspan="1" colspan="1">23 (39%)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (32%)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (14%)</td><td align="center" valign="top" rowspan="1" colspan="1">9 (64%)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (33%)</td></tr></tbody></table><table-wrap-foot><fn id="oto270079-tbl2-note-0001"><p>Abbreviations: IDA/MTD, inner dynein arm/microtubular disorganization; ODA, outer dynein arm; ODA/IDA, outer dynein arm/inner dynein arm; PETs, pressure equalizing tubes.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="oto270079-sec-0140"><title>Age‐Related Trends</title><p>By 24 months of age, 50% of participants had PETs (<xref rid="oto270079-tbl-0003" ref-type="table">Table 3</xref>). By the age of 4 months, 50% had developed OM in the ODA and IDA/MTD ultrastructure groups. In the ODA/IDA, normal ultrastructure group, and <italic toggle="yes">DNAH11</italic> group, 50% had developed OM by 6 months of age. The average age of the first set of PETs was significantly different in the IDA/MTD group (15.8 ± 12.5 months) compared to the ODA group (24.2 ± 21 months), <italic toggle="yes">P</italic> &lt; .04. There were no other significant differences between groups.</p><table-wrap position="float" id="oto270079-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Age of the First Occurrence of Upper Airway Comorbidities</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Average age (AA)</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<p>ODA (n = 59)</p>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<p>IDA + MTD (n = 41)</p>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<p>ODA/IDA (n = 21)</p>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<p>Normal (n = 14)</p>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">DNAH11</italic> (n = 12)</p>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">First OM (mo)</td><td align="center" valign="top" rowspan="1" colspan="1">15.4 ± 43.2</td><td align="center" valign="top" rowspan="1" colspan="1">8.7 ± 15.4</td><td align="center" valign="top" rowspan="1" colspan="1">10.3 ± 12.8</td><td align="center" valign="top" rowspan="1" colspan="1">5.3 ± 3.4</td><td align="center" valign="top" rowspan="1" colspan="1">9.2 ± 9.8</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">50% OM (mo)</td><td align="center" valign="top" rowspan="1" colspan="1">4</td><td align="center" valign="top" rowspan="1" colspan="1">4</td><td align="center" valign="top" rowspan="1" colspan="1">6</td><td align="center" valign="top" rowspan="1" colspan="1">6</td><td align="center" valign="top" rowspan="1" colspan="1">6</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">First PETs (mo)</td><td align="center" valign="top" rowspan="1" colspan="1">24.2 ± 21</td><td align="center" valign="top" rowspan="1" colspan="1">15.8 ± 12.5</td><td align="center" valign="top" rowspan="1" colspan="1">31.1 ± 27.5</td><td align="center" valign="top" rowspan="1" colspan="1">24.9 ± 25.7</td><td align="center" valign="top" rowspan="1" colspan="1">26.6 ± 17.7</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">50% PETs (mo)</td><td align="center" valign="top" rowspan="1" colspan="1">18</td><td align="center" valign="top" rowspan="1" colspan="1">12</td><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">15</td><td align="center" valign="top" rowspan="1" colspan="1">24</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">First sinus surgery (y)</td><td align="center" valign="top" rowspan="1" colspan="1">7.7 ± 4.3</td><td align="center" valign="top" rowspan="1" colspan="1">7.2 ± 5.7</td><td align="center" valign="top" rowspan="1" colspan="1">3.5 ± 0.7</td><td align="center" valign="top" rowspan="1" colspan="1">7.3 ± 3.8</td><td align="center" valign="top" rowspan="1" colspan="1">11.3 ± 5.0</td></tr></tbody></table><table-wrap-foot><fn id="oto270079-tbl3-note-0001"><p>Abbreviations: IDA/MTD, inner dynein arm/microtubular disorganization; ODA, outer dynein arm; ODA/IDA, outer dynein arm/inner dynein arm; OM, otitis media; PETs, pressure equalizing tubes.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>As the cohort aged most comorbidities including nasal congestion remained stable, but sinusitis increased (Supplemental <xref rid="oto270079-suppl-0001" ref-type="supplementary-material">Figure S1</xref>, available online). The prevalence of otitis media remains high (&gt;80% of the population), and ear tubes remain present in &gt;75% of participants across the age spectrum.</p><p>For every 1‐year increase in age: (1) there was an increase in the odds of experiencing sinusitis by 29% (95% CI 1.20‐1.39, <italic toggle="yes">P </italic>&lt; .0001); (2) there was a significant decrease in the odds of experiencing transient hearing loss by 6% (95% CI 0.90‐0.97, <italic toggle="yes">P </italic>&lt; .001); and (3) there was a significant decrease in the odds of needing speech therapy by 13% (95% CI 0.82‐0.93, <italic toggle="yes">P </italic>&lt; .0001) (Supplemental <xref rid="oto270079-suppl-0001" ref-type="supplementary-material">Figure S2</xref>, available online).</p></sec></sec><sec sec-type="discussion" id="oto270079-sec-0150"><title>Discussion</title><p>This large, prospective, longitudinal, North American multicenter, observational study of children with PCD highlights the significant otologic and nasal morbidity associated with this disorder. This cohort provides novel data on age‐related prevalence, age of onset, and age‐related trends of otologic and nasal morbidities. Across all ultrastructural/genotype groups, there was a high prevalence of morbidity.</p><p>Otologic complaints are widely reported in studies of individuals with PCD.<xref rid="oto270079-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="oto270079-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="oto270079-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="oto270079-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> In our longitudinal study, chronic or recurrent otitis media was nearly universal (98%). It was present in 100% of those with ODA defects, 98% with IDA/MTD defects, 95% with ODA/IDA defects, 100% with normal ciliary ultrastructure, and 92% with <italic toggle="yes">DNAH11</italic> mutations. Diagnosis of the first otitis media infection occurred on average at 15.4 ± 43.2 months in the ODA group, 8.7 ± 15.4 months in the IDA/MTD group, 10.3 ± 12.8 months in the ODA/IDA group, 5.3 ± 3.4 months in the normal ultrastructural group, and 9.2 ± 9.8 months in the <italic toggle="yes">DNAH11</italic> group. While there was an age range among groups regarding the development of the first episode of otitis media (5.3‐15.4 months), half of the participants in each group developed otitis media much earlier, ranging from 4 to 6 months of age.</p><p>International trends in PET placement for PCD vary widely, with European groups tending to favor amplification (ie, hearing aids) and avoidance of PETs and North American groups tending to favor PETs. Our cohort received no specific guidance regarding otologic evaluation or placement of ear tubes and was frequently treated by local clinicians not associated with academic centers. In our cohort, at least 1 set of tubes was placed in 80% of participants, consistent with previous studies.<xref rid="oto270079-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="oto270079-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> PETs were placed in 78% of participants with ODA defects, 80% with IDA/MTD defects, 71% with ODA/IDA defects, 93% with normal ultrastructure, and 83% with <italic toggle="yes">DNAH11</italic> mutations. In comparison, in the United States, ~8% of children undergo PET placement.<xref rid="oto270079-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> The average age of the first set of PETs placement was 24 months in the ODA group, 16 months in the IDA + MTD group, 31 months in the ODA/IDA group, 25 months in the normal ultrastructure group, and 27 months in the <italic toggle="yes">DNAH11</italic> group. Unlike the prevalence of PETs, the age at the first tube is consistent with individuals without PCD whose average age of PET insertion is ~1.4 years.<xref rid="oto270079-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> The placement of the first set of PETs differed significantly between the ODA group and the IDA + MTD group with the IDA/MTD group having PETs placed earlier (15.8 ± 12.5 months vs 24.2 ± 21 months). The IDA/MTD cohort requiring earlier intervention for an otologic comorbidity is consistent with previous studies demonstrating that the IDA + MTD group were diagnosed earlier, have worse lung function, and worse growth curves compared to those with ODA defects.<xref rid="oto270079-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Again, while there was an age range of placement of first PETs (15.8‐31.1 months), the age at which half of the participants had their first set placed was much earlier, ranging from 12 to 24 months.</p><p>Previous cross‐sectional studies with smaller cohorts report varied findings regarding hearing loss, through both subjective and measured tools.<xref rid="oto270079-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="oto270079-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="oto270079-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="oto270079-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> We expected high rates of transient conductive hearing loss that would improve as children grew. Transient hearing loss was reported by 68% of individuals but improved with age. However, the high rate of permanent hearing loss (30%) warrants more attention to determine if this is due to unresolved effusions, tympanosclerosis, or ototoxic complications of medical treatment. As hearing loss was a patient‐reported outcome in this study, we do not have data on whether this was a conductive versus sensorineural hearing loss; therefore, the problem is likely underestimated.</p><p>The prevalence of hearing aid use (8%) and speech therapy (27%) among children with PCD has not been previously reported in the literature. The prevalence of these therapies is notable as they incur high monetary costs and significant time commitments from patients and their families. Given that initial hearing loss is expected to result from conductive hearing loss related to chronic effusions, early ear tube placement or amplification may prevent the need for speech therapy.</p><p>Consistent with previous non‐longitudinal cohort studies,<xref rid="oto270079-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="oto270079-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> self‐reported chronic nasal congestion (97%) and self‐reported sinusitis (88%) were common. Sinus surgery for the recalcitrant disease was reported in 35% of participants, with an average age of first surgery ranging from 3.5 ± 0.7 years to 11.3 ± 5.0 years depending on the ultrastructural group. More research is needed regarding the efficacy of sinus surgery, optimal extent of surgery, and long‐term outcomes, such as how surgery affects quality of life and respiratory disease.</p><p>While this is a large study of a rare disease, there are limitations. Prominently, no evaluation was performed by an otolaryngologist to confirm reported symptoms and/or reported interventions (ie, sinus surgery). Physical examination did not include formal nasal endoscopy. Hearing loss was also self‐reported based on history, and we were unable to determine whether it was sensorineural, conductive, or mixed. While these limitations are significant, unlike many current studies and even futures studies, there is limited selection bias for patients with more severe otologic and nasal symptoms, diagnosis of PCD was made using well‐established criteria, and data from 147 individuals and nearly 1000 patient visits were reported. Additionally, subjective patient reports directly reflect the morbidity experience by the patients.</p></sec><sec sec-type="conclusions" id="oto270079-sec-0160"><title>Conclusion</title><p>This study defined the prevalence and age‐related trends of upper airway morbidities experienced by those with PCD. We report that otitis media and nasal congestion are present in nearly every participant and that prevalence remains persistently high throughout childhood. PETs were placed at a significantly earlier age in the IDA/MTD group, which is an ultrastructural defect associated with poorer lung function. This study provides a broad, longitudinal description of the upper airway morbidities in a large cohort of patients with PCD throughout childhood and emphasizes the need for additional study of the otolaryngologic complications of PCD. Toward this, the Genetics Disorders of Mucociliary Clearance Consortium is actively conducting an international, multi‐center study that involves obtaining audiograms, tympanograms, radiographic data, nasal endoscopy evaluation, mucus analysis, and olfactory testing at a single visit for ~100 individuals with PCD.</p></sec><sec id="oto270079-sec-0180"><title>Author Contributions</title><p>
+<bold>Isabelle Dagher</bold>, drafting the manuscript, analysis, interpretation; <bold>Adam J. Kimple</bold>, drafting the manuscript, analysis, interpretation, final approval of the manuscript; <bold>Thomas W. Ferkol</bold>, design of the work, data acquisition, revising the manuscript; <bold>Scott D. Sagel</bold>, design of the work, data acquisition, revising the manuscript; <bold>Sharon D. Dell</bold>, design of the work, data acquisition, revising the manuscript; <bold>Carlos E. Milla</bold>, design of the work, data acquisition, revising the manuscript; <bold>Lang Li</bold>, analysis, analysis, revising the manuscript; <bold>Feng‐Chang Lin</bold>, analysis, analysis, revising the manuscript; <bold>Kelli M. Sullivan</bold>, design of the work, data acquisition, revising the manuscript; <bold>Maimoona A. Zariwala</bold>, design of the work, data acquisition, revising the manuscript; <bold>Michael R. Knowles</bold>, design of the work, data acquisition, revising the manuscript; <bold>Margaret Rosenfeld</bold>, design of the work, data acquisition, revising the manuscript; <bold>Margaret W. Leigh</bold>, design of the work, data acquisition, revising the manuscript; <bold>Stephanie D. Davis</bold>, design of the work, data acquisition, revising the manuscript.</p></sec><sec id="oto270079-sec-0190"><title>Disclosures</title><sec sec-type="COI-statement" id="oto270079-sec-0200"><title>Competing interests</title><p>S.D.D.: PI of clinical study for ReCode Therapeutics. T.W.F.: Co‐investigator of clinical study for ReCode Therapeutics and lead‐investigator for clinical trial for Parion Sciences. S.D.D., A.J.K., T.W.F., M.R.K., M.W.L., M.R., and M.A.Z. are members of the Medical and Scientific Advisory Council of the Primary Ciliary Dyskinesia Foundation. Remaining authors have no conflicts of interest to disclose regarding this submission.</p></sec><sec id="oto270079-sec-0220"><title>Funding source</title><p>The Genetic Disorders of Mucociliary Clearance Consortium (U54HL096458) is part of the National Center for Advancing Translational Sciences (NCATS) Rare Diseases Clinical Research Network (RDCRN). RDCRN is an initiative of the Office of Rare Diseases Research (ORDR) funded through a collaboration between NCATS and the National Heart, Lung, and Blood Institute (NHLBI). Other support includes NIH/NHLBI R01HL071798, NIH/NCATS Colorado CTSA UMI TR004399, and the UNC Children's Research Institute Carolina for the Kids Grant Program. The study was also supported in part (KNO) by the intramural research program of the NHLBI and NIH.</p></sec></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="oto270079-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting information</bold>.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="OTO2-9-e70079-s001.pdf" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ref-list id="oto270079-bibl-0001" content-type="cited-references"><title>References</title><ref id="oto270079-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="oto270079-cit-0001">
+<string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Primary ciliary dyskinesia in the genomics age</article-title>. <source>Lancet Respir Med</source>. <year>2020</year>;<volume>8</volume>(<issue>2</issue>):<fpage>202</fpage>‐<lpage>216</lpage>.<pub-id pub-id-type="pmid">31624012</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2213-2600(19)30374-1</pub-id></mixed-citation></ref><ref id="oto270079-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="oto270079-cit-0002">
+<string-name name-style="western">
+<surname>Davis</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenfeld</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>HS</given-names>
+</string-name>, et al. <article-title>Primary ciliary dyskinesia: longitudinal study of lung disease by ultrastructure defect and genotype</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2019</year>;<volume>199</volume>(<issue>2</issue>):<fpage>190</fpage>‐<lpage>198</lpage>.<pub-id pub-id-type="pmid">30067075</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201803-0548OC</pub-id><pub-id pub-id-type="pmcid">PMC6353004</pub-id></mixed-citation></ref><ref id="oto270079-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="oto270079-cit-0003">
+<string-name name-style="western">
+<surname>Marthin</surname>
+<given-names>JK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petersen</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Skovgaard</surname>
+<given-names>LT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>KG</given-names>
+</string-name>. <article-title>Lung function in patients with primary ciliary dyskinesia: a cross‐sectional and 3‐decade longitudinal study</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2010</year>;<volume>181</volume>(<issue>11</issue>):<fpage>1262</fpage>‐<lpage>1268</lpage>.<pub-id pub-id-type="pmid">20167855</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.200811-1731OC</pub-id></mixed-citation></ref><ref id="oto270079-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="oto270079-cit-0004">
+<string-name name-style="western">
+<surname>Ellerman</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bisgaard</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Longitudinal study of lung function in a cohort of primary ciliary dyskinesia</article-title>. <source>Eur Respir J</source>. <year>1997</year>;<volume>10</volume>(<issue>10</issue>):<fpage>2376</fpage>‐<lpage>2379</lpage>.<pub-id pub-id-type="pmid">9387968</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.97.10102376</pub-id></mixed-citation></ref><ref id="oto270079-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="oto270079-cit-0005">
+<string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polineni</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Diagnosis of primary ciliary dyskinesia. An official American Thoracic Society Clinical Practice Guideline</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2018</year>;<volume>197</volume>(<issue>12</issue>):<fpage>e24</fpage>‐<lpage>e39</lpage>.<pub-id pub-id-type="pmid">29905515</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201805-0819ST</pub-id><pub-id pub-id-type="pmcid">PMC6006411</pub-id></mixed-citation></ref><ref id="oto270079-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="oto270079-cit-0006">
+<string-name name-style="western">
+<surname>Davis</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>
+<given-names>TW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenfeld</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Clinical features of childhood primary ciliary dyskinesia by genotype and ultrastructural phenotype</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2015</year>;<volume>191</volume>(<issue>3</issue>):<fpage>316</fpage>‐<lpage>324</lpage>.<pub-id pub-id-type="pmid">25493340</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201409-1672OC</pub-id><pub-id pub-id-type="pmcid">PMC4351577</pub-id></mixed-citation></ref><ref id="oto270079-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="oto270079-cit-0007">
+<string-name name-style="western">
+<surname>Fassad</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Legendre</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Mutations in outer dynein arm heavy chain DNAH9 cause motile cilia defects and situs inversus</article-title>. <source>Am J Hum Genet</source>. <year>2018</year>;<volume>103</volume>(<issue>6</issue>):<fpage>984</fpage>‐<lpage>994</lpage>.<pub-id pub-id-type="pmid">30471717</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2018.10.016</pub-id><pub-id pub-id-type="pmcid">PMC6288320</pub-id></mixed-citation></ref><ref id="oto270079-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="oto270079-cit-0008">
+<string-name name-style="western">
+<surname>Leigh</surname>
+<given-names>MW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>
+<given-names>TW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>SD</given-names>
+</string-name>, et al. <article-title>Clinical features and associated likelihood of primary ciliary dyskinesia in children and adolescents</article-title>. <source>Ann Am Thorac Soc</source>. <year>2016</year>;<volume>13</volume>(<issue>8</issue>):<fpage>1305</fpage>‐<lpage>1313</lpage>.<pub-id pub-id-type="pmid">27070726</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.201511-748OC</pub-id><pub-id pub-id-type="pmcid">PMC5021075</pub-id></mixed-citation></ref><ref id="oto270079-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="oto270079-cit-0009">
+<string-name name-style="western">
+<surname>Olin</surname>
+<given-names>JT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burns</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carson</surname>
+<given-names>JL</given-names>
+</string-name>, et al. <article-title>Diagnostic yield of nasal scrape biopsies in primary ciliary dyskinesia: a multicenter experience</article-title>. <source>Pediatr Pulmonol</source>. <year>2011</year>;<volume>46</volume>(<issue>5</issue>):<fpage>483</fpage>‐<lpage>488</lpage>.<pub-id pub-id-type="pmid">21284095</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.21402</pub-id><pub-id pub-id-type="pmcid">PMC3875629</pub-id></mixed-citation></ref><ref id="oto270079-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="oto270079-cit-0010">
+<string-name name-style="western">
+<surname>Noone</surname>
+<given-names>PG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>
+<given-names>MW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sannuti</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Primary ciliary dyskinesia: diagnostic and phenotypic features</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2004</year>;<volume>169</volume>(<issue>4</issue>):<fpage>459</fpage>‐<lpage>467</lpage>.<pub-id pub-id-type="pmid">14656747</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.200303-365OC</pub-id></mixed-citation></ref><ref id="oto270079-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="oto270079-cit-0011">
+<string-name name-style="western">
+<surname>Leigh</surname>
+<given-names>MW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hazucha</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chawla</surname>
+<given-names>KK</given-names>
+</string-name>, et al. <article-title>Standardizing nasal nitric oxide measurement as a test for primary ciliary dyskinesia</article-title>. <source>Ann Am Thorac Soc</source>. <year>2013</year>;<volume>10</volume>(<issue>6</issue>):<fpage>574</fpage>‐<lpage>581</lpage>.<pub-id pub-id-type="pmid">24024753</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.201305-110OC</pub-id><pub-id pub-id-type="pmcid">PMC3960971</pub-id></mixed-citation></ref><ref id="oto270079-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="oto270079-cit-0012">
+<string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boon</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brochhausen</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>International consensus guideline for reporting transmission electron microscopy results in the diagnosis of primary ciliary dyskinesia (BEAT PCD TEM Criteria)</article-title>. <source>Eur Respir J</source>. <year>2020</year>;<volume>55</volume>(<issue>4</issue>):<elocation-id>1900725</elocation-id>.<pub-id pub-id-type="pmid">32060067</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00725-2019</pub-id></mixed-citation></ref><ref id="oto270079-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="oto270079-cit-0013">
+<string-name name-style="western">
+<surname>Ernstson</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Afzelius</surname>
+<given-names>BA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mossberg</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Otologic manifestations of the immotile‐cilia syndrome</article-title>. <source>Acta Otolaryngol</source>. <year>1984</year>;<volume>97</volume>(<issue>1‐2</issue>):<fpage>83</fpage>‐<lpage>92</lpage>.<pub-id pub-id-type="pmid">6537791</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3109/00016488409130967</pub-id></mixed-citation></ref><ref id="oto270079-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="oto270079-cit-0014">
+<string-name name-style="western">
+<surname>el‐Sayed</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>al‐Sarhani</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>al‐Essa</surname>
+<given-names>AR</given-names>
+</string-name>. <article-title>Otological manifestations of primary ciliary dyskinesia</article-title>. <source>Clin Otolaryngol Allied Sci</source>. <year>1997</year>;<volume>22</volume>(<issue>3</issue>):<fpage>266</fpage>‐<lpage>270</lpage>.<pub-id pub-id-type="pmid">9222635</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1046/j.1365-2273.1997.00895.x</pub-id></mixed-citation></ref><ref id="oto270079-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="oto270079-cit-0015">
+<string-name name-style="western">
+<surname>Prulière‐Escabasse</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coste</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chauvin</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>Otologic features in children with primary ciliary dyskinesia</article-title>. <source>Arch Otolaryngol Head Neck Surg</source>. <year>2010</year>;<volume>136</volume>(<issue>11</issue>):<fpage>1121</fpage>‐<lpage>1126</lpage>.<pub-id pub-id-type="pmid">21079168</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/archoto.2010.183</pub-id><pub-id pub-id-type="pmcid">PMC3307375</pub-id></mixed-citation></ref><ref id="oto270079-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="oto270079-cit-0016">
+<string-name name-style="western">
+<surname>Olin</surname>
+<given-names>JT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burns</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carson</surname>
+<given-names>JL</given-names>
+</string-name>, et al. <article-title>Diagnostic yield of nasal scrape biopsies in primary ciliary dyskinesia: a multicenter experience</article-title>. <source>Pediatr Pulmonol</source>. <year>2011</year> May;<volume>46</volume>(<issue>5</issue>):<fpage>483</fpage>‐<lpage>488</lpage>.<pub-id pub-id-type="pmid">21284095</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.21402</pub-id><pub-id pub-id-type="pmcid">PMC3875629</pub-id></mixed-citation></ref><ref id="oto270079-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="oto270079-cit-0017">
+<string-name name-style="western">
+<surname>Sommer</surname>
+<given-names>JU</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schäfer</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>ENT manifestations in patients with primary ciliary dyskinesia: prevalence and significance of otorhinolaryngologic co‐morbidities</article-title>. <source>Eur Arch Otrhinolaryngol</source>. <year>2011</year>;<volume>268</volume>(<issue>3</issue>):<fpage>383</fpage>‐<lpage>388</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00405-010-1341-9</pub-id><pub-id pub-id-type="pmid">20652291</pub-id></mixed-citation></ref><ref id="oto270079-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="oto270079-cit-0018">
+<string-name name-style="western">
+<surname>Bhattacharyya</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shay</surname>
+<given-names>SG</given-names>
+</string-name>. <article-title>Epidemiology of pediatric tympanostomy tube placement in the United States</article-title>. <source>Otolaryngol Head Neck Surg</source>. Sep <year>2020</year>;<volume>163</volume>(<issue>3</issue>):<fpage>600</fpage>‐<lpage>602</lpage>.<pub-id pub-id-type="pmid">32284005</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0194599820917397</pub-id></mixed-citation></ref><ref id="oto270079-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="oto270079-cit-0019">
+<string-name name-style="western">
+<surname>Padia</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hall</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sjogren</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Narayanan</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meier</surname>
+<given-names>JD</given-names>
+</string-name>. <article-title>Sequelae of tympanostomy tubes in a multihospital health system</article-title>. <source>Otolaryngol Head Neck Surg</source>. May <year>2018</year>;<volume>158</volume>(<issue>5</issue>):<fpage>930</fpage>‐<lpage>933</lpage>.<pub-id pub-id-type="pmid">29336221</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0194599817752633</pub-id></mixed-citation></ref><ref id="oto270079-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="oto270079-cit-0020">
+<string-name name-style="western">
+<surname>Kreicher</surname>
+<given-names>KL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schopper</surname>
+<given-names>HK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Naik</surname>
+<given-names>AN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hatch</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meyer</surname>
+<given-names>TA</given-names>
+</string-name>. <article-title>Hearing loss in children with primary ciliary dyskinesia</article-title>. <source>Int J Pediatr Otorhinolaryngol</source>. <year>2018</year>;<volume>104</volume>:<fpage>161</fpage>‐<lpage>165</lpage>.<pub-id pub-id-type="pmid">29287859</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ijporl.2017.11.005</pub-id></mixed-citation></ref><ref id="oto270079-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="oto270079-cit-0021">
+<string-name name-style="western">
+<surname>Majithia</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fong</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hariri</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harcourt</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Hearing outcomes in children with primary ciliary dyskinesia–a longitudinal study</article-title>. <source>Int J Pediatr Otorhinolaryngol</source>. <year>2005</year>;<volume>69</volume>(<issue>8</issue>):<fpage>1061</fpage>‐<lpage>1064</lpage>.<pub-id pub-id-type="pmid">16005347</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ijporl.2005.02.013</pub-id></mixed-citation></ref><ref id="oto270079-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="oto270079-cit-0022">
+<string-name name-style="western">
+<surname>van der Baan</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Primary ciliary dyskinesia and the middle ear</article-title>. <source>Laryngoscope</source>. <year>1991</year>;<volume>101</volume>(<issue>7 Pt 1</issue>):<fpage>751</fpage>‐<lpage>754</lpage>.<pub-id pub-id-type="pmid">2062156</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1288/00005537-199107000-00010</pub-id></mixed-citation></ref><ref id="oto270079-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="oto270079-cit-0023">
+<string-name name-style="western">
+<surname>Zawawi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Otolaryngology manifestations of primary ciliary dyskinesia: a multicenter study</article-title>. <source>Otolaryngol Head Neck Surg</source>. <year>2022</year>;<volume>166</volume>(<issue>3</issue>):<fpage>540</fpage>‐<lpage>547</lpage>.<pub-id pub-id-type="pmid">34154450</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/01945998211019320</pub-id><pub-id pub-id-type="pmcid">PMC9194911</pub-id></mixed-citation></ref></ref-list></back></article>

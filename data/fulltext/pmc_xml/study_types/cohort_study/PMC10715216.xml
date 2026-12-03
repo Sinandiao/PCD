@@ -1,0 +1,1546 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Microbiol Spectr</journal-id><journal-id journal-id-type="iso-abbrev">Microbiol Spectr</journal-id><journal-id journal-id-type="pmc-domain-id">3931</journal-id><journal-id journal-id-type="pmc-domain">microbiolspectr</journal-id><journal-id journal-id-type="nlm-id">101634614</journal-id><journal-id journal-id-type="publisher-id">spectrum</journal-id><journal-title-group><journal-title>Microbiology Spectrum</journal-title></journal-title-group><issn pub-type="epub">2165-0497</issn><publisher><publisher-name>American Society for Microbiology (ASM)</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10715216</article-id><article-id pub-id-type="pmcid-ver">PMC10715216.1</article-id><article-id pub-id-type="pmcaid">10715216</article-id><article-id pub-id-type="pmcaiid">10715216</article-id><article-id pub-id-type="pmid">37796006</article-id><article-id pub-id-type="doi">10.1128/spectrum.02213-23</article-id><article-id pub-id-type="publisher-id">02213-23</article-id><article-id pub-id-type="publisher-id">spectrum.02213-23</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group><subj-group subj-group-type="biological-terms"><compound-subject><compound-subject-part content-type="code">clinical-microbiology</compound-subject-part><compound-subject-part content-type="label">Clinical Microbiology</compound-subject-part></compound-subject></subj-group></article-categories><title-group><article-title>Airway microbiota correlated with pulmonary exacerbation in primary ciliary dyskinesia patients</article-title></title-group><contrib-group><contrib contrib-type="author" equal-contrib="yes"><name name-style="western"><surname>Zhou</surname><given-names initials="W">Weitao</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Data curation" vocab-term-identifier="https://credit.niso.org/contributor-roles/data-curation/">Data curation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing – original draft</role></contrib><contrib contrib-type="author" equal-contrib="yes"><name name-style="western"><surname>Guo</surname><given-names initials="Z">Zhuoyao</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Data curation" vocab-term-identifier="https://credit.niso.org/contributor-roles/data-curation/">Data curation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Formal analysis" vocab-term-identifier="https://credit.niso.org/contributor-roles/formal-analysis/">Formal analysis</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – review and editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review and editing</role></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0001-8381-5181</contrib-id><name name-style="western"><surname>Chen</surname><given-names initials="J">Jinglong</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Project administration" vocab-term-identifier="https://credit.niso.org/contributor-roles/project-administration/">Project administration</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – review and editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review and editing</role></contrib><contrib contrib-type="author"><name name-style="western"><surname>Chen</surname><given-names initials="Y">Yao</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Project administration" vocab-term-identifier="https://credit.niso.org/contributor-roles/project-administration/">Project administration</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – review and editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review and editing</role></contrib><contrib contrib-type="author"><name name-style="western"><surname>He</surname><given-names initials="C">Chen</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Resources" vocab-term-identifier="https://credit.niso.org/contributor-roles/resources/">Resources</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – review and editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review and editing</role></contrib><contrib contrib-type="author"><name name-style="western"><surname>Lu</surname><given-names initials="A">Aizhen</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision/">Supervision</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – review and editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review and editing</role></contrib><contrib contrib-type="author" corresp="yes"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-7380-8209</contrib-id><name name-style="western"><surname>Qian</surname><given-names initials="L">Liling</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="cor1" ref-type="corresp"/><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Funding acquisition" vocab-term-identifier="https://credit.niso.org/contributor-roles/funding-acquisition/">Funding acquisition</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision/">Supervision</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – review and editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review and editing</role><email>llqian@126.com</email></contrib><aff id="aff1">
+<label>1</label>
+<institution-wrap><institution>Department of Respiratory Medicine, Children’s Hospital of Fudan University</institution></institution-wrap>, <city>Shanghai</city>, <country>China</country>
+</aff></contrib-group><contrib-group><contrib contrib-type="editor"><role>Editor</role><name name-style="western"><surname>Faucher</surname><given-names initials="SP">Sébastien P.</given-names></name><aff>
+<institution-wrap><institution>McGill University</institution></institution-wrap>, <city>Ste-Anne-de-Bellevue</city>, <state>Quebec</state>, <country>Canada</country>
+</aff></contrib></contrib-group><author-notes><corresp id="cor1">Address correspondence to Liling Qian, <email xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="mailto:llqian@126.com">llqian@126.com</email>
+</corresp><fn fn-type="equal"><p>Weitao Zhou and Zhuoyao Guo contributed equally to this article. W.T. Zhou contributed to the study design, sample processing, analysis and interpretation of data, and wrote the manuscript. Z.Y. Guo contributed to the data analysis and statistical interpretation, and review of the manuscript.</p></fn><fn fn-type="COI-statement"><p>The authors declare no conflict of interest.</p></fn></author-notes><pub-date publication-format="electronic" date-type="collection"><season>Nov-Dec</season><year>2023</year></pub-date><pub-date date-type="pub" publication-format="electronic"><day>05</day><month>10</month><year>2023</year></pub-date><volume>11</volume><issue>6</issue><issue-id pub-id-type="pmc-issue-id">450835</issue-id><elocation-id>e02213-23</elocation-id><history><date date-type="received"><day>25</day><month>5</month><year>2023</year></date><date date-type="accepted"><day>16</day><month>8</month><year>2023</year></date></history><pub-history><event event-type="pmc-release"><date><day>05</day><month>10</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>13</day><month>12</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-08-30 00:25:15.980"><day>30</day><month>08</month><year>2025</year></date></event></pub-history><permissions><copyright-statement>Copyright © 2023 Zhou et al.</copyright-statement><copyright-year>2023</copyright-year><copyright-holder>Zhou et al.</copyright-holder><ali:free_to_read xmlns:ali="http://www.niso.org/schemas/ali/1.0/" start_date="2023-10-05"/><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open-access article distributed under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International license</ext-link>.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="spectrum.02213-23.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="spectrum.02213-23.pdf"/><abstract abstract-type="primary"><title>ABSTRACT</title><p>Primary ciliary dyskinesia (PCD) is characterized by symptoms such as productive cough, rhinitis, and recurrent infections in both the upper and lower airways, which can lead to chronic infection, bronchiectasis, and decreased pulmonary function. Our study aimed to analyze the diversity and composition of the microbiota in the respiratory tract and investigate the correlation of the microbiota with pulmonary exacerbation in PCD patients. This study employed 16S rRNA amplicon sequencing to explore the microbiota present in both bronchoalveolar lavage fluid (BALF) and sputum samples collected from PCD patients. Eighty-five airway samples (17 BALF and 68 sputum samples) were collected from 72 patients aged 2 months to 60 years. Significantly lower sputum microbiota diversity and richness were found in the pulmonary exacerbation group than in the pulmonary stabilization group; additionally, the relative abundance of <italic toggle="yes">Pseudomonas</italic> increased when pulmonary exacerbation occurred. There was a positive correlation between pulmonary exacerbation and the relative abundance of <italic toggle="yes">Pseudomonas</italic>, while <italic toggle="yes">Streptococcus</italic>, <italic toggle="yes">Moraxella</italic>, and <italic toggle="yes">Haemophilus</italic> showed a negative correlation. Although there was no significant difference in the sputum microbiota diversity and composition in children aged 6–18 years with pulmonary exacerbation, <italic toggle="yes">Pseudomonas</italic> increased during pulmonary exacerbation. BALF samples of pediatric patients with pulmonary exacerbation had a lower microbiota diversity and richness; furthermore, <italic toggle="yes">Pseudomonas</italic> had a higher abundance and a moderate distinguishing effect. We found that microbiota beta diversity and dominance were decreased during pulmonary exacerbation. Additionally, <italic toggle="yes">Pseudomonas</italic> had a higher abundance and moderate distinguishing effect in pediatric patients with pulmonary exacerbation.</p><sec><title>IMPORTANCE</title><p>PCD is a rare disease characterized by productive cough, rhinitis, and recurrent infections of the upper and lower airways. Because the diagnosis of PCD is often delayed, patients receive more antibiotics, experience a heavier financial burden, and have a worse prognosis; thus, it is very important to identify the pathogeny and use the correct antibiotic. In this large single-center study of PCD microbiota, we identified an outline of the bacterial microbes from the respiratory tract; furthermore, we found that the microbiota diversity in pediatric sputum was richer than that in pediatric BALF through sequencing, indicating a heterogeneous community structure. The microbiota diversity and richness were lower during pulmonary exacerbation than during pulmonary stabilization. A significantly higher abundance of <italic toggle="yes">Pseudomonas</italic> had a moderate distinguishing effect for lung exacerbation, which attracted more attention for the study of <italic toggle="yes">Pseudomonas</italic> therapy in pediatric patients with PCD.</p></sec></abstract><kwd-group><title>KEYWORDS</title><kwd>airway microbiota</kwd><kwd>pulmonary exacerbation</kwd><kwd>primary ciliary dyskinesia</kwd><kwd>microbiota diversity</kwd></kwd-group><funding-group specific-use="FundRef"><award-group award-type="grant" id="award-1"><funding-source>
+<institution-wrap><institution>MOST | National Natural Science Foundation of China (NSFC)</institution></institution-wrap>
+</funding-source><award-id>82171707</award-id><principal-award-recipient>
+<name name-style="western"><surname>Qian</surname><given-names>Liling</given-names></name>
+</principal-award-recipient></award-group></funding-group><counts><count count="3" count-type="supplementary-material"/><count count-type="authors" count="7"/><fig-count count="4"/><table-count count="1"/><ref-count count="37"/><page-count count="13"/><word-count count="6752"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November/December 2023</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec sec-type="intro" id="s1"><title>INTRODUCTION</title><p>Primary ciliary dyskinesia (PCD) is characterized by productive cough, rhinitis, and recurrent infections of the upper and lower airways. Situs inversus occurs in approximately 40%–50% of patients; other disease manifestations associated with PCD include infertility in males, hydrocephalus, and complex heart disease (<xref rid="B1" ref-type="bibr">1</xref>). PCD is a rare disease, and the predicted worldwide morbidity varies between 1:2,000 and 1:40,000 according to different methods (<xref rid="B2" ref-type="bibr">2</xref>). The diagnosis of PCD is difficult due to its clinical variability and extensive genetic heterogeneity. Notably, mutations that lead to this syndrome have been discovered in approximately 50 genes, and newly related genes continue to be reported (<xref rid="B3" ref-type="bibr">3</xref>).</p><p>As the diagnosis of PCD is often delayed, patients receive more antibiotics, bear a heavier financial burden, and have a worse prognosis (<xref rid="B4" ref-type="bibr">4</xref>). Occult PCD patients are affected in early childhood and exhibit pulmonary exacerbations and variable prognoses, so it is crucial to precisely diagnose and distinguish the stable stage (SS) from the exacerbated stage (SE). Chronic infections play a role in pulmonary exacerbation, which leads to bronchiectasis and high mortality (<xref rid="B5" ref-type="bibr">5</xref>). Several microbes, such as <italic toggle="yes">Pseudomonas aeruginosa</italic>, <italic toggle="yes">Haemophilus influenzae</italic>, <italic toggle="yes">Staphylococcus aureus</italic>, <italic toggle="yes">Moraxella catarrhalis</italic>, and <italic toggle="yes">Streptococcus pneumoniae</italic>, have been discovered in PCD patients by traditional culture methods (<xref rid="B6" ref-type="bibr">6</xref>). <italic toggle="yes">H. influenzae</italic> is the dominant bacteria in children, and <italic toggle="yes">P. aeruginosa</italic> infection in teenagers and adults is a common cause of reduplicative lung infections, chronic infection, bronchiectasis, and decreased pulmonary function (<xref rid="B7" ref-type="bibr">7</xref>). However, in addition to these traditionally cultured microbes, the microbiota of PCD patients comprises unculturable microbes.</p><p>Due to the development of next-generation sequencing, 16S rRNA gene amplicon sequencing can be used to identify detailed airway bacteria in pulmonary diseases (<xref rid="B8" ref-type="bibr">8</xref>). The diversity of the human lower respiratory airway microbiome increases gradually before reaching stability within the first 2 postnatal months, after which the composition resembles the healthy adult lung microbiota (<xref rid="B9" ref-type="bibr">9</xref>). Cystic fibrosis (CF) patients of different ages have been shown to have different microbial susceptibilities and diverse prognoses (<xref rid="B10" ref-type="bibr">10</xref>). In patients with bronchiectasis, the risk of exacerbation was found to be associated with reduced complex microbial cooccurrence networks, decreased diversity, and a higher prevalence of antagonistic interactions in the airway microbiome; furthermore, interactions within the <italic toggle="yes">Pseudomonas</italic> microbial community enhance the clinical predictability of exacerbation models (<xref rid="B11" ref-type="bibr">11</xref>). To date, only two studies have reported a positive correlation between bacterial load and age and no significant difference between community diversity and pulmonary function in PCD patients (<xref rid="B12" ref-type="bibr">12</xref>, <xref rid="B13" ref-type="bibr">13</xref>).</p><p>In this study, 16S rRNA amplicon sequencing was used to analyze collected bronchoalveolar lavage fluid (BALF) and sputum samples from PCD patients. We hypothesized that the airway microbiota diversity would differ between BALF and sputum and that some dominant genera may correlate with pulmonary exacerbation.</p></sec><sec sec-type="materials|methods" id="s2"><title>MATERIALS AND METHODS</title><sec id="s2-1"><title>Study design and patients</title><p>A retrospective cross-sectional study was conducted including 72 PCD patients during a 3-year period (July 2020 to December 2022) at the Children’s Hospital of Fudan University. Seventeen BALF samples and 49 sputum samples from children with PCD were collected at the hospital, and 19 sputum samples from adult patients were transferred on ice to the laboratory from the patients’ homes. All samples were collected in the first 3 days of illness. These samples were immediately placed in a −80°C refrigerator once they arrived at the laboratory. The study was approved by the ethics committee of the Children’s Hospital of Fudan University.</p></sec><sec id="s2-2"><title>PCD diagnosis and BMI</title><p>PCD was diagnosed by the international diagnostic guidelines as published previously (<xref rid="B14" ref-type="bibr">14</xref>). Pulmonary exacerbation was diagnosed by the expert consensus definition from 2019, which stated that patients should meet three or more criteria (<xref rid="B15" ref-type="bibr">15</xref>). Pulmonary function was measured by the European Respiratory Society/American Thoracic Society (ERS/ATS) guidelines (<xref rid="B16" ref-type="bibr">16</xref>), and forced expiratory volume in 1 second (FEV1) was chosen as the pulmonary function indicator. According to the American Medical Association guidelines from 2005, pulmonary ventilatory disorders were classified into three levels. Age-adjusted body mass index (BMI) z scores in PCD patients were calculated according to the guidelines of the World Health Organization (WHO). There were no BMI z scores for adults, which were computed based on the reference values for 19-year-olds (<xref rid="B17" ref-type="bibr">17</xref>).</p></sec><sec id="s2-3"><title>16S rRNA gene library preparation and sequencing</title><p>Total DNA from sputum and BALF samples was extracted using the sodium dodecyl sulfate (SDS) method and purified with a TIANgel Purification Kit (Qiagen, Germany) (<xref rid="B18" ref-type="bibr">18</xref>). The DNA concentration was measured with Qbit 4, which was followed by 250 bp double-ended sequencing of the V3 and V4 regions on an Illumina MiSeq 300 (<xref rid="B19" ref-type="bibr">19</xref>). The sequencing data underwent refinement to remove adaptors, low-quality reads, and ambiguous bases. After removing chimeric sequences using DADA2, the amplicon sequence variants (ASVs) were classified based on 99% similarity, and a representative sequence was obtained from each ASV cluster. The alpha diversity was calculated using the Shannon index; the beta diversity was assessed using Bray‒Curtis distances in QIIME and visualized by principal coordinate analysis (PCoA). The random forest R package was used to analyze a random forest classifier model trained by 10-fold cross-validation. The Wilcoxon rank sum test was used to compare taxonomic relative abundance between the two groups.</p></sec><sec id="s2-4"><title>Statistical analysis</title><p>SPSS22 software and R version 4.0.2 were used for statistical analysis of all data. Age range, z score, FEV1, and nasal nitric oxide are expressed as the median (quartile spacing: Q1 and Q3) with a skewed distribution. The Mann‒Whitney <italic toggle="yes">U</italic> test was used to compare the differences in Shannon index and microbe mean relative abundance between the two groups. PCoA plots were created to visualize the sample separation using pairwise distances, and permutational multivariate analysis of variance (PERMANOVA) was conducted to assess the statistical significance of the differences observed in PCoA. Receiver operating characteristic curves were used to analyze the correlation between the microbiota abundance at the genus level and pulmonary exacerbation. Spearman’s test was used to measure the relationship between FEV1 and age. Statistical significance was determined by two-tailed <italic toggle="yes">P</italic> values less than 0.05.</p></sec></sec><sec sec-type="results" id="s3"><title>RESULTS</title><sec id="s3-1"><title>Population clinical characteristics</title><p>From July 2020 to December 2022, 72 patients were recruited, 34 males and 38 females with a median age of 11.3 years (range: 6.7–22.8). Fifteen patients were younger than 6 years old, with a median age of 2.3 years (range: 1.3–4.5); 38 patients were aged 6–18 years, with a mean age of 11.2 years (range: 8.7–12.8); and 19 patients were adults, with a median age of 30 years (range: 28–38). Seventeen BALF samples and 68 sputum samples were collected, and the clinical data are summarized in <xref rid="T1" ref-type="table">Table 1</xref>; <xref rid="SuF1" ref-type="supplementary-material">Table S1</xref>. The average BMI z score was −1.35 (range: −0.41 to 0.40), which had no correlation with age. The mean FEV1 of 53 patients was 70% (range: 52.7%–84.1%); 16 people had an FEV1 &gt;80% (mean 87.9%; 95.4–93.5); 20 people had an FEV1 between 60% and 80% (mean 70.1%; 65.3%–74.2%); eight people had an FEV1 between 40% and 60% (mean 52.7%; 51%–56.2%); and nine people had an FEV1 less than 40% (mean 35.8%; 31%–37.6%). FEV1 had a significant negative correlation with age (r = −0.536, <italic toggle="yes">P</italic> &lt; 0.05), which was consistent with a previous study (<xref rid="B7" ref-type="bibr">7</xref>). The average nasal nitric oxide level of 38 people was 12.2 (range 8.7–25). At the time of sampling, there were 43 individuals with a stable condition, 46 patients were undergoing antibiotic therapy, and 45 patients had bronchiectasis. All participants had complications of wet cough and sinusitis.</p><table-wrap position="float" id="T1" orientation="portrait"><label>TABLE 1</label><caption><p>Summary characteristics of the study population<xref rid="T1_FN1" ref-type="table-fn">
+<sup>
+<italic toggle="yes">a</italic>
+</sup>
+</xref>
+</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/></colgroup><thead><tr><th align="left" valign="top" colspan="1" rowspan="1">Subject characteristics</th><th align="left" valign="top" colspan="1" rowspan="1">Data</th></tr></thead><tbody><tr><td align="left" valign="top" colspan="1" rowspan="1">Age range (median)</td><td align="left" valign="top" colspan="1" rowspan="1">11.3 y (6.7, 22.8)/72</td></tr><tr><td align="left" valign="top" colspan="1" rowspan="1">&lt;6 y [% (no.)]</td><td align="left" valign="top" colspan="1" rowspan="1">2.3 (1.3, 4.5)/15</td></tr><tr><td align="left" valign="top" colspan="1" rowspan="1">6–18 y [% (no.)]</td><td align="left" valign="top" colspan="1" rowspan="1">11.2 (8.7, 12.8)/38</td></tr><tr><td align="left" valign="top" colspan="1" rowspan="1">&gt;18 y [% (no.)]</td><td align="left" valign="top" colspan="1" rowspan="1">30 (28, 38)/19</td></tr><tr><td align="left" valign="top" colspan="1" rowspan="1">Male/female ratio [% (no.)]</td><td align="left" valign="top" colspan="1" rowspan="1">47.2/34</td></tr><tr><td align="left" valign="top" colspan="1" rowspan="1">Z score</td><td align="left" valign="top" colspan="1" rowspan="1">1.35 (−0.41, 0.40)</td></tr><tr><td align="left" valign="top" colspan="1" rowspan="1">FEV1% pred [% (no.)]</td><td align="left" valign="top" colspan="1" rowspan="1">70 (52.7, 84.1)/53</td></tr><tr><td align="left" valign="top" colspan="1" rowspan="1">&gt;80</td><td align="left" valign="top" colspan="1" rowspan="1">87.9 (85.4, 93.5)/16</td></tr><tr><td align="left" valign="top" colspan="1" rowspan="1">60–80</td><td align="left" valign="top" colspan="1" rowspan="1">70.1 (65.3, 74.2)/20</td></tr><tr><td align="left" valign="top" colspan="1" rowspan="1">40–60</td><td align="left" valign="top" colspan="1" rowspan="1">52.7 (51, 56.2)/8</td></tr><tr><td align="left" valign="top" colspan="1" rowspan="1">&lt;40</td><td align="left" valign="top" colspan="1" rowspan="1">35.8 (31, 37.6)/9</td></tr><tr><td align="left" valign="top" colspan="1" rowspan="1">Nasal nitric oxide</td><td align="left" valign="top" colspan="1" rowspan="1">12.2 (8.7, 25)/38</td></tr><tr><td align="left" valign="top" colspan="1" rowspan="1">Stable at time of sampling (no.）</td><td align="left" valign="top" colspan="1" rowspan="1">43</td></tr><tr><td align="left" valign="top" colspan="1" rowspan="1">Antibiotic therapy at time of sampling (no.)</td><td align="left" valign="top" colspan="1" rowspan="1">45</td></tr><tr><td align="left" valign="top" colspan="1" rowspan="1">Wet cough</td><td align="left" valign="top" colspan="1" rowspan="1">72</td></tr><tr><td align="left" valign="top" colspan="1" rowspan="1">Sinusitis</td><td align="left" valign="top" colspan="1" rowspan="1">72</td></tr><tr><td align="left" valign="top" colspan="1" rowspan="1">Bronchiectasis</td><td align="left" valign="top" colspan="1" rowspan="1">46</td></tr></tbody></table><table-wrap-foot><fn id="T1_FN1"><label>
+<sup>
+<italic toggle="yes">a</italic>
+</sup>
+</label><p>FEV1= forced expiratory volume in 1 second.</p></fn></table-wrap-foot></table-wrap></sec><sec id="s3-2"><title>Correlation of pulmonary exacerbation with sputum microbiota</title><p>Filtered reads through 16S sequencing in all samples were between 41,115 and 133,092, and the ASV number ranged from 36 to 1805. First, we investigated the relationship between pulmonary exacerbation and the sputum microbiota in all 68 samples. The Shannon index (<xref rid="SuF2" ref-type="supplementary-material">Table S2</xref>), an alpha-diversity index, was used to describe sample bacterial richness and diversity. The Shannon index of sputum in the SS was lower than that of sputum in the SE, but the difference was not significant (<xref rid="F1" ref-type="fig">Fig. 1A</xref>). PCoA was performed with calculated weighted UniFrac distance metrics, which reflected bacterial diversity among different groups (<xref rid="SuF3" ref-type="supplementary-material">Table S3</xref>), and PCoA significantly differed between the SS and SE groups (PERMANOVA: <italic toggle="yes">P</italic> = 0.001; <italic toggle="yes">R</italic>
+<sup>2</sup> = 0.056; <xref rid="F1" ref-type="fig">Fig. 1B</xref>). The microbiota compositional nonuniformity (<xref rid="SuF3" ref-type="supplementary-material">Table S3</xref>) was different between the SS group and SE group (<xref rid="F1" ref-type="fig">Fig. 1C</xref>). The relative abundance of <italic toggle="yes">Pseudomonas</italic> was significantly higher during pulmonary exacerbation (<xref rid="F1" ref-type="fig">Fig. 1D</xref>); however, the relative abundances of <italic toggle="yes">Haemophilus</italic>, <italic toggle="yes">Streptococcus</italic>, and <italic toggle="yes">Moraxella</italic> were significantly lower (<xref rid="F1" ref-type="fig">Fig. 1E through G</xref>). <italic toggle="yes">Fusobacterium</italic> was lower in the SE group, but there was no significant difference (<xref rid="F1" ref-type="fig">Fig. 1H</xref>). A selected model of SE was established using the top 1% of abundant genera by random forest analysis, which can be used to distinguish the key microbial taxonomy in different groups, and <italic toggle="yes">Streptococcus</italic>, <italic toggle="yes">Haemophilus</italic>, and <italic toggle="yes">Pseudomonas</italic> were the top three significantly different genera (<xref rid="F1" ref-type="fig">Fig. 1I</xref>). There was a positive correlation between pulmonary exacerbation and the relative abundance of <italic toggle="yes">Pseudomonas</italic> (<italic toggle="yes">R</italic> = 0.312, <italic toggle="yes">P</italic> = 0.0095), while <italic toggle="yes">Streptococcus</italic> (<italic toggle="yes">R</italic> = −0.364, <italic toggle="yes">P</italic> = 0.0023), <italic toggle="yes">Moraxella</italic> (<italic toggle="yes">R</italic> = −0.334, <italic toggle="yes">P</italic> = 0.0053), and <italic toggle="yes">Haemophilus</italic> (<italic toggle="yes">R</italic> = −0.281, <italic toggle="yes">P</italic> = 0.020) showed a negative correlation (<xref rid="F1" ref-type="fig">Fig. 1J</xref>).</p><fig position="float" fig-type="figure" id="F1" orientation="portrait"><label>Fig 1</label><caption><p>Structural shift in the sputum microbiota in patients with PCD. (A) Microbial diversity in the SS and SE groups (Shannon index; <italic toggle="yes">P</italic> &gt; 0.05). (B) Principal coordinate analysis (PCoA) based on weighted UniFrac distance by analysis of similarities (Adonis; <italic toggle="yes">P</italic> &lt; 0.01). (C) The relative abundance of microbial taxa at the genus level; genera with a relative abundance ranking in the top 1%. (D–H) Median relative abundance for <italic toggle="yes">Pseudomonas</italic> (D), <italic toggle="yes">Streptococcus</italic> (E), <italic toggle="yes">Haemophilus</italic> (F), <italic toggle="yes">Moraxella</italic> (G), and <italic toggle="yes">Fusobacterium</italic> (H) associated with SS and SE PCD patients. (I) Classification performance of the top 1% most discriminant genera of the SE group by a random forest model. (J) Spearman’s correlation coefficients for the relative abundance of bacterial taxa related to sputum exacerbation. Red, positive correlations; blue, negative correlations; gray, no correlations. Positive (up) and negative (down) correlations are also indicated by the direction of the arrowhead symbol in the heatmap. Correlation values &gt;0.25 or &lt;−0.25 have <italic toggle="yes">P</italic> values &lt; 0.05. Boxes show the 25th–75th interquartile range (IQR). The median is indicated by a solid line in the box. PCD: primary ciliary dyskinesia, SS: sputum in stable stage (<italic toggle="yes">n</italic> = 41), SE: sputum in exacerbation stage (<italic toggle="yes">n</italic> = 27), *: <italic toggle="yes">P</italic> &lt; 0.05; **: <italic toggle="yes">P</italic> &lt; 0.01 for statistically significant differences.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="spectrum.02213-23.f001.jpg"/></fig></sec><sec id="s3-3"><title>Association between pulmonary exacerbation and the sputum microbiota dominated by <italic toggle="yes">Streptococcus</italic> and <italic toggle="yes">Moraxella</italic> in school-aged children</title><p>The dominant microbiota in pediatric PCD patients was different from that in adults, so we further explored the relationship between patients of different ages with pulmonary exacerbation and the sputum microbiota. The mean age at diagnosis was 8.3 years, and FEV1 declined at 6 years (<xref rid="B20" ref-type="bibr">20</xref>), so it is important to determine the factors of pulmonary exacerbation in earlier stages. As there were only two sputum samples in the pulmonary exacerbation group from patients aged &lt;6 years, we analyzed the sputum microbiota correlation in the pulmonary exacerbation group aged 6–18 years. There was no significant difference in the Shannon diversity index or PERMANOVA between the two groups (<xref rid="F2" ref-type="fig">Fig. 2A and B</xref>); however, specific microbiota exhibited distinct relative abundances between the groups (<xref rid="F2" ref-type="fig">Fig. 2C</xref>). The relative abundance of <italic toggle="yes">Pseudomonas</italic> in sputum of pediatric exacerbation stage patients aged 6–18 years was higher, while that of <italic toggle="yes">Haemophilus, Streptococcus</italic>, <italic toggle="yes">Moraxella</italic>, and <italic toggle="yes">Fusobacterium</italic> was lower (<xref rid="F2" ref-type="fig">Fig. 2D through H</xref>); only <italic toggle="yes">Streptococcus</italic> and <italic toggle="yes">Moraxella</italic> had significant differences. According to the random forest analysis mentioned above, <italic toggle="yes">Streptococcus</italic> and <italic toggle="yes">Moraxella</italic>, which were among the top five genera, exhibited moderate distinguishing effects in the pulmonary exacerbation group, with area under the curve (AUC) values of 0.702 and 0.776 in the discovery cohort (<xref rid="F2" ref-type="fig">Fig. 2I and J</xref>).</p><fig position="float" fig-type="figure" id="F2" orientation="portrait"><label>Fig 2</label><caption><p>Structural shift in the sputum microbiota in pediatric PCD patients aged 6–18 years. (A) Microbial diversity among the SAS and SAE groups aged 6–18 years (Shannon index; <italic toggle="yes">P</italic> &gt; 0.05, <italic toggle="yes">n</italic>1: <italic toggle="yes">n</italic>2 = 23:13). (B) Principal coordinate analysis (PCoA) based on weighted UniFrac distance by analysis of similarities (Adonis) in the SAS and SAE patients aged 6–18 years (<italic toggle="yes">P</italic> &lt; 0.05). (C) The relative abundance of microbial taxa at the genus level in the SAS and SAE groups aged 6–18 years; genera with a relative abundance ranking in the top 1%. (D–H) Median relative abundance of <italic toggle="yes">Pseudomonas</italic> (D), <italic toggle="yes">Streptococcus</italic> (E), <italic toggle="yes">Haemophilus</italic> (F), <italic toggle="yes">Moraxella</italic> (G), and <italic toggle="yes">Fusobacterium</italic> (H) in patients aged 6–18 years in SPS and SPE groups. (I) The relative abundance of microbial taxa at the genus level. Classification performance of the top 1% most discriminant genera of the SPE patients aged 6–18 years by a random forest model. (J) Receiver operating characteristic (ROC) curves and their corresponding area under the curve (AUC), employing the top five genera in the SPE patients aged 6–18 years. Boxes show the 25th–75th interquartile range (IQR). The median is indicated by a solid line in the box. PCD: primary ciliary dyskinesia, SPS: sputum of pediatric stable stage, SPE: sputum of pediatric exacerbation stage, *: <italic toggle="yes">P</italic> &lt; 0.05; **: <italic toggle="yes">P</italic> &lt; 0.01 for statistically significant differences.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="spectrum.02213-23.f002.jpg"/></fig></sec><sec id="s3-4"><title>Differences between BALF and sputum microbiota in children</title><p>Bronchoscopy with BALF collection can be utilized to identify pathogens, but it is not recommended for routine surveillance in PCD patients because it requires sedation and has not been shown to improve outcomes (<xref rid="B21" ref-type="bibr">21</xref>, <xref rid="B22" ref-type="bibr">22</xref>). BALF represents the real pathogeny but was rarely obtained. The Shannon index of pediatric sputum (SP) was lower than that of pediatric BALF (BP); however, they were not significantly different (<xref rid="F3" ref-type="fig">Fig. 3A</xref>). The SP group had a significant difference in PCoA compared with the BP group (PERMANOVA: <italic toggle="yes">P</italic> = 0.003; <italic toggle="yes">R</italic>
+<sup>2</sup> = 0.076; <xref rid="F3" ref-type="fig">Fig. 3B</xref>). Furthermore, we found increased microbiota compositional dissimilarity in the sputum group, implying a more complex heterogeneous community structure compared with the BP group (<xref rid="F3" ref-type="fig">Fig. 3C</xref>). At the genus level, the relative abundance of <italic toggle="yes">Pseudomonas</italic> in the BP group was significantly higher than that in the SP group (<xref rid="F3" ref-type="fig">Fig. 3D</xref>); those of <italic toggle="yes">Streptococcus</italic>, <italic toggle="yes">Porphyromonas</italic>, <italic toggle="yes">Haemophilus</italic>, and <italic toggle="yes">Neisseria</italic> were lower, but only <italic toggle="yes">Porphyromonas</italic> and <italic toggle="yes">Neisseria</italic> had significant differences (<xref rid="F3" ref-type="fig">Fig. 3E through H</xref>).</p><fig position="float" fig-type="figure" id="F3" orientation="portrait"><label>Fig 3</label><caption><p>Comparison of the BALF and sputum microbiota in children with PCD. (A) Microbial diversity in the BP and SP groups (Shannon index; <italic toggle="yes">P</italic> &gt; 0.05). (B) Principal coordinate analysis (PCoA) based on weighted UniFrac distance by analysis of similarities (Adonis; <italic toggle="yes">P</italic> &lt; 0.01). (C) The relative abundance of microbial taxa at the genus level; genera with a relative abundance ranking in the top 1%. (D–H) Median relative abundances of <italic toggle="yes">Pseudomonas</italic> (D), <italic toggle="yes">Streptococcus</italic> (E), <italic toggle="yes">Porphyromonas</italic> (F), <italic toggle="yes">Haemophilus</italic> (G), and <italic toggle="yes">Neisseria</italic> (H) in the BP and SP groups. Boxes show the 25th–75th interquartile range (IQR). The median is indicated by a solid line in the box. PCD: primary ciliary dyskinesia, BP: pediatric bronchoalveolar lavage fluid (<italic toggle="yes">n</italic> = 17), SP: pediatric sputum (<italic toggle="yes">n</italic> = 49), *: <italic toggle="yes">P</italic> &lt; 0.05; **: <italic toggle="yes">P</italic> &lt; 0.01 for statistically significant differences.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="spectrum.02213-23.f003.jpg"/></fig></sec><sec id="s3-5"><title>BALF microbiota dominated by <italic toggle="yes">Pseudomonas</italic> are associated with pulmonary exacerbation</title><p>To precisely distinguish the different microbiota categories and richness between pulmonary exacerbation and pulmonary stabilization, we compared the 16S sequences in pediatric stable BALF (BPS) samples with those in BALF samples of pediatric exacerbation (BPE). First, the Shannon index in the BPE group was lower than that in the BPS group (6.260 vs. 5.904, <italic toggle="yes">P</italic> = 0.178); however, no significant difference was found between the groups (<xref rid="F4" ref-type="fig">Fig. 4A</xref>). Second, PCoA presented a difference in the microbiota diversity between the two groups, but there was no significant difference due to the limited sample size (<xref rid="F4" ref-type="fig">Fig. 4B</xref>). Third, at the genus level, there was increased microbiota compositional dissimilarity in the BPE group compared with the BPS group. Moreover, the BPE group was characterized by a higher abundance of <italic toggle="yes">Pseudomonas</italic>, <italic toggle="yes">Streptococcus</italic>, <italic toggle="yes">Porphyromonas</italic>, <italic toggle="yes">Fusobacterium</italic>, <italic toggle="yes">Moraxella</italic>, and <italic toggle="yes">Ralstonia</italic> and a lower abundance of <italic toggle="yes">Haemophilus</italic> (<xref rid="F4" ref-type="fig">Fig. 4C</xref>); however, only <italic toggle="yes">Pseudomonas</italic> was significantly different between the two groups (<xref rid="F4" ref-type="fig">Fig. 4D</xref>). <italic toggle="yes">Pseudomonas</italic> had a moderate discriminating effect for BPE, with an AUC of 0.833 and a sensitivity of 66.67% (<xref rid="F4" ref-type="fig">Fig. 4E</xref>).</p><fig position="float" fig-type="figure" id="F4" orientation="portrait"><label>Fig 4</label><caption><p>Structural shift in the BALF microbiota in children with PCD with pulmonary exacerbation. (A) Microbial diversity among the BPS and BPE groups (Shannon index; <italic toggle="yes">P</italic> &gt; 0.05). (B) Principal coordinate analysis (PCoA) based on weighted UniFrac distance by analysis of similarities (Adonis; <italic toggle="yes">P</italic> = 0.193). (C) The relative abundance of microbial taxa at the genus level; genera with a relative abundance ranking in the top 1%. (D) Median relative abundance of <italic toggle="yes">Pseudomonas</italic> associated with BPS and BPE PCD patients. (E) Receiver operating characteristic (ROC) curves and their corresponding area under the curve (AUC) for <italic toggle="yes">Pseudomonas</italic> in the BPS and BPE groups. Boxes show the 25th–75th interquartile range (IQR). The median is indicated by a solid line in the box. PCD: primary ciliary dyskinesia, BALF: bronchoalveolar lavage fluid, BPS: pediatric stable bronchoalveolar lavage fluid (<italic toggle="yes">n</italic> = 8), and BPE: bronchoalveolar lavage fluid of pediatric exacerbation (<italic toggle="yes">n</italic> = 9), *: <italic toggle="yes">P</italic> &lt; 0.05; **: <italic toggle="yes">P</italic> &lt; 0.01 for statistically significant differences.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="spectrum.02213-23.f004.jpg"/></fig></sec></sec><sec sec-type="discussion" id="s4"><title>DISCUSSION</title><p>In this large single-center study of PCD microbiota, we created an outline of the bacterial microbes in the respiratory tract; furthermore, the correlation with pulmonary exacerbation was compared. We found that the microbiota diversity in SP was richer than that in pediatric BALF through sequencing, indicating a heterogeneous community structure. The microbiota beta diversity and richness were lower during pulmonary exacerbation than during pulmonary stabilization, but compositional dissimilarity was reduced because the dominant genus was highly abundant. A significantly higher abundance of <italic toggle="yes">Pseudomonas</italic> had a moderate distinguishing effect for lung exacerbation.</p><p>Pulmonary exacerbation in PCD patients is caused by persistent lung infections, chronic inflammation, and changes in the lower airway microbiota over time, which leads to significant morbidity in patients with this condition (<xref rid="B23" ref-type="bibr">23</xref>, <xref rid="B24" ref-type="bibr">24</xref>). According to previous reports, <italic toggle="yes">Pseudomonas</italic> is the most common bacterial pathogen in adults, while <italic toggle="yes">Haemophilus</italic> is the most common pathogen in children (<xref rid="B6" ref-type="bibr">6</xref>, <xref rid="B25" ref-type="bibr">25</xref>, <xref rid="B26" ref-type="bibr">26</xref>), which is consistent with our findings. There was no consensus reached about the microbiota associated with pulmonary exacerbation. In our research, we found significant differences in <italic toggle="yes">Pseudomonas</italic>, <italic toggle="yes">Streptococcus</italic>, and <italic toggle="yes">Haemophilus</italic> in pulmonary exacerbation, which can be used to distinguish exacerbation by random forest analysis. However, among the top 1% of genera, only <italic toggle="yes">Pseudomonas</italic> had a moderate discriminating effect in pediatric pulmonary exacerbation, owing to being more sensitive than traditional culture. The SAE group had a higher prevalence of <italic toggle="yes">Pseudomonas</italic> infection (<xref rid="B27" ref-type="bibr">27</xref>), but no significant difference was found between the SAS and SAE groups, owing to the small sample size.</p><p>In children with acute respiratory tract infections (RTIs), the viral and bacterial communities in paired nasopharyngeal and tracheal samples showed considerable overlap, indicating that the upper respiratory tract microbiota could be the origin of the lower respiratory tract microbiota (<xref rid="B28" ref-type="bibr">28</xref>). The most common cultured genera were <italic toggle="yes">Pseudomonas</italic>, <italic toggle="yes">Haemophilus</italic>, <italic toggle="yes">and Moraxella</italic>, regardless of sputum or BALF, which was consistent with other studies (<xref rid="B7" ref-type="bibr">7</xref>, <xref rid="B26" ref-type="bibr">26</xref>). However, sequencing can be used to detect some gram-negative bacilli, such as <italic toggle="yes">Stenotrophomonas</italic>, <italic toggle="yes">Bacillus</italic>, <italic toggle="yes">Ralstonia</italic>, and <italic toggle="yes">Escherichia-Shigella</italic>, in BALF. Although <italic toggle="yes">Ralstonia</italic> has been identified in PCD and CF patients in the past, its role in PCD is poorly understood (<xref rid="B13" ref-type="bibr">13</xref>, <xref rid="B26" ref-type="bibr">26</xref>, <xref rid="B29" ref-type="bibr">29</xref>). The prevalence of <italic toggle="yes">Ralstonia</italic> infection in CF patients remains unclear due to the challenges in isolating the organism; Fluit and colleagues reported the identification of only nine <italic toggle="yes">Ralstonia</italic> isolates out of a total of 286 specimens, indicating a low prevalence of <italic toggle="yes">Ralstonia</italic> infection in CF patients (<xref rid="B30" ref-type="bibr">30</xref>). Similar to <italic toggle="yes">Ralstonia</italic> leading to the loss of microbial diversity in severe lung disease (<xref rid="B31" ref-type="bibr">31</xref>), it is probably harmful in PCD patients. <italic toggle="yes">Stenotrophomonas</italic> is increasingly prevalent among individuals with CF and is considered one of the most common emerging multidrug-resistant organisms found in the lungs (<xref rid="B32" ref-type="bibr">32</xref>). In addition, one study showed that its emergence is associated with a loss of microbial diversity and severe lung disease in individuals with CF (<xref rid="B33" ref-type="bibr">33</xref>). <italic toggle="yes">Stenotrophomonas</italic> in PCD patients may also be harmful, although related research is rare. The results indicate that a complementary strategy involving both traditional culture-based methods and advanced molecular techniques could enhance microbiological diagnostics in the future, although further investigations are warranted to elucidate the clinical significance of positive sequencing results in the context of negative cultures.</p><p>Some longitudinal cohort studies have shown a correlation between the early development of respiratory microbiota and susceptibility to RTIs as well as its impact on respiratory health later in life (<xref rid="B34" ref-type="bibr">34</xref>, <xref rid="B35" ref-type="bibr">35</xref>). This study demonstrated that the relative abundance of <italic toggle="yes">Pseudomonas</italic> was significantly higher during pulmonary exacerbation in teenagers and adults than in preschool children, which was consistent with the age trend in previous reports (<xref rid="B6" ref-type="bibr">6</xref>). A recent study found that the <italic toggle="yes">Pseudomonas</italic> interactome indicates that interaction networks are linked to exacerbation risk and that including microbial interaction data enhances clinical prediction models (<xref rid="B11" ref-type="bibr">11</xref>). In this study, we found that <italic toggle="yes">Pseudomonas</italic> had a moderate predictive effect on pulmonary exacerbation, and we can use appropriate antibiotics when considering <italic toggle="yes">Pseudomonas</italic> infection in preschool PCD patients. Previous studies found that <italic toggle="yes">Haemophilus</italic> and <italic toggle="yes">Streptococcus</italic> were increased in early childhood (<xref rid="B6" ref-type="bibr">6</xref>), but <italic toggle="yes">Haemophilus</italic> may have some uncertain influence on clinical features in preschool children, perhaps associated with decreased pulmonary function. <italic toggle="yes">Streptococcus</italic> was among the top three genera in children; its abundance decreased with age and had a distinguishing effect on pulmonary exacerbation. All this evidence highlights the contribution of <italic toggle="yes">Streptococcus</italic>, particularly in early childhood, in PCD patients, which should attract more research attention. <italic toggle="yes">Prevotella</italic> is typically considered a normal commensal microbe in the upper respiratory tract in healthy individuals. However, it has been related to increased levels of IL-17+ CD + T cells and neutrophils, indicating an immune response in lower RTIs (<xref rid="B36" ref-type="bibr">36</xref>). <italic toggle="yes">Prevotella</italic> detected by culture may influence airway inflammation in CF patients (<xref rid="B10" ref-type="bibr">10</xref>), and it may be associated with airway inflammation and repeated infection in adult PCD patients. <italic toggle="yes">Staphylococcus</italic> is one of the dominant genera in adults (<xref rid="B7" ref-type="bibr">7</xref>), but its relative abundance was not in the top 20, perhaps due to its strong pathogenicity.</p><p>Our study has some limitations. The administration of antibiotics when collecting samples was found to be correlated with reduced microbial diversity, but antibiotic type and duration were not clear because most patients had already received different antibiotic treatments at the time of consultation (<xref rid="B37" ref-type="bibr">37</xref>). Due to the small sample size, there were some changes in the Shannon index and relative abundance of taxa among different groups, but the differences were not statistically significant. Our study assessed BALF only from pediatric patients, and since we are a children’s hospital, we were able to acquire only a small number of sputum samples from adults. 16S rRNA sequencing has limitations in precisely identifying species and cannot be used to detect viruses or fungi. If necessary, metagenomic sequencing can be used for a more comprehensive analysis. We were unable to provide pulmonary function data for children under 6 years of age due to limitations in the detection technology.</p><sec id="s4-1"><title>Conclusion</title><p>In this study of PCD respiratory tract microbiology by 16S sequencing, we found that the beta diversity and richness of the microbiota were decreased during pulmonary exacerbation. Pulmonary exacerbation correlated positively with <italic toggle="yes">Pseudomonas</italic> and negatively with <italic toggle="yes">Streptococcus</italic>, <italic toggle="yes">Haemophilus</italic>, <italic toggle="yes">Moraxella</italic>, and <italic toggle="yes">Veillonella. Pseudomonas</italic> had a moderate distinguishing effect on lung exacerbation, and we should pay more attention to <italic toggle="yes">Pseudomonas</italic> infection in preschool PCD patients.</p></sec></sec></body><back><ack><title>ACKNOWLEDGMENTS</title><p>This work was supported by the National Natural Science Foundation of China (NSFC) Grant 82171707.</p><p>W.T.Z. contributed to the study design, sample processing, analysis, and interpretation of data and wrote the manuscript. Z.Y.G. contributed to the data analysis and statistical interpretation and reviewed the manuscript. J.L.C. and Y.C. contributed to sample processing and reviewed the manuscript. C.H. contributed to the study design and reviewed the manuscript. A.Z.L. and L.L.Q. contributed to the study design and data interpretation and reviewed the manuscript.</p><p>The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</p></ack><sec sec-type="ethics" id="s5-1"><title>ETHICS APPROVAL</title><p>The study was approved by the ethics committee of the Children’s Hospital of Fudan University (No. 2021–54). All patients provided written informed consent before study entry.</p></sec><sec sec-type="data-availability" id="s5-2"><title>DATA AVAILABILITY</title><p>The raw data from 16S sequencing have been deposited in the NCBI Sequence Read Archive (SRA) database (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.ncbi.nlm.nih.gov/sra" ext-link-type="uri">http://www.ncbi.nlm.nih.gov/sra</ext-link>) with the accession number <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008078" ext-link-type="uri">PRJNA1008078</ext-link>. All data needed to evaluate the conclusions in this paper are presented in the paper and the Supplementary Materials. Additional data are available from the authors upon request.</p></sec><sec sec-type="supplementary-material" id="s5-3"><title>SUPPLEMENTAL MATERIAL</title><p specific-use="print-only">The following material is available online at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1128/spectrum.02213-23" ext-link-type="uri">https://doi.org/10.1128/spectrum.02213-23</ext-link>.</p><supplementary-material id="SuF1" position="float" content-type="local-data" orientation="portrait"><object-id pub-id-type="doi">10.1128/spectrum.02213-23.SuF1</object-id><label>Table S1</label><caption><title>spectrum.02213-23-s0001.xlsx</title><p>Detailed summary characteristics of the study population.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="spectrum.02213-23-s0001.xlsx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="SuF2" position="float" content-type="local-data" orientation="portrait"><object-id pub-id-type="doi">10.1128/spectrum.02213-23.SuF2</object-id><label>Table S2</label><caption><title>spectrum.02213-23-s0002.xlsx</title><p>Shannon index of the study population.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="spectrum.02213-23-s0002.xlsx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="SuF3" position="float" content-type="local-data" orientation="portrait"><object-id pub-id-type="doi">10.1128/spectrum.02213-23.SuF3</object-id><label>Table S3</label><caption><title>spectrum.02213-23-s0003.xlsx</title><p>Top 1% genus relative abundance of the study population.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="spectrum.02213-23-s0003.xlsx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><p specific-use="online-only">ASM does not own the copyrights to Supplemental Material that may be linked to, or accessed through, an article. The authors have granted ASM a non-exclusive, world-wide license to publish the Supplemental Material files. Please contact the corresponding author directly for reuse. </p></sec><ref-list><title>REFERENCES</title><ref id="B1"><label>1</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Goutaki</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meier</surname>
+<given-names>AB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Halbeisen</surname>
+<given-names>FS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maurer</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Casaulta</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jurca</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spycher</surname>
+<given-names>BD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuehni</surname>
+<given-names>CE</given-names>
+</string-name>
+</person-group>. <year>2016</year>. <article-title>Clinical manifestations in primary ciliary dyskinesia: systematic review and meta-analysis</article-title>. <source>Eur Respir J</source>
+<volume>48</volume>:<fpage>1081</fpage>–<lpage>1095</lpage>. doi:<pub-id pub-id-type="doi">10.1183/13993003.00736-2016</pub-id>
+<pub-id pub-id-type="pmid">27492829</pub-id>
+</mixed-citation></ref><ref id="B2"><label>2</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Kuehni</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frischer</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Strippoli</surname>
+<given-names>M-P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maurer</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bush</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>KG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Escribano</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>JSA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yiallouros</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eber</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O’Callaghan</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Snijders</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barbato</surname>
+<given-names>A</given-names>
+</string-name>, <collab>ERS Task Force on Primary Ciliary Dyskinesia in Children</collab>
+</person-group>. <year>2010</year>. <article-title>Factors influencing age at diagnosis of primary ciliary dyskinesia in European children</article-title>. <source>Eur Respir J</source>
+<volume>36</volume>:<fpage>1248</fpage>–<lpage>1258</lpage>. doi:<pub-id pub-id-type="doi">10.1183/09031936.00001010</pub-id>
+<pub-id pub-id-type="pmid">20530032</pub-id>
+</mixed-citation></ref><ref id="B3"><label>3</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>
+</person-group>. <year>2020</year>. <article-title>Primary ciliary dyskinesia in the genomics age</article-title>. <source>Lancet Respir Med</source>
+<volume>8</volume>:<fpage>202</fpage>–<lpage>216</lpage>. doi:<pub-id pub-id-type="doi">10.1016/S2213-2600(19)30374-1</pub-id>
+<pub-id pub-id-type="pmid">31624012</pub-id>
+</mixed-citation></ref><ref id="B4"><label>4</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Asfuroglu</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramasli Gursoy</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sismanlar Eyuboglu</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aslan</surname>
+<given-names>AT</given-names>
+</string-name>
+</person-group>. <year>2021</year>. <article-title>Evaluation of age at diagnosis and clinical findings of children with primary ciliary dyskinesia</article-title>. <source>Pediatr Pulmonol</source>
+<volume>56</volume>:<fpage>2717</fpage>–<lpage>2723</lpage>. doi:<pub-id pub-id-type="doi">10.1002/ppul.25533</pub-id>
+<pub-id pub-id-type="pmid">34133086</pub-id>
+</mixed-citation></ref><ref id="B5"><label>5</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Kocurek</surname>
+<given-names>EG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jagana</surname>
+<given-names>R</given-names>
+</string-name>
+</person-group>. <year>2019</year>. <article-title>Noncystic fibrosis bronchiectasis management: opportunities and challenges</article-title>. <source>Curr Opin Pulm Med</source>
+<volume>25</volume>:<fpage>192</fpage>–<lpage>200</lpage>. doi:<pub-id pub-id-type="doi">10.1097/MCP.0000000000000562</pub-id>
+<pub-id pub-id-type="pmid">30640187</pub-id>
+</mixed-citation></ref><ref id="B6"><label>6</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Alanin</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>KG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>von Buchwald</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Skov</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aanaes</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Høiby</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johansen</surname>
+<given-names>HK</given-names>
+</string-name>
+</person-group>. <year>2015</year>. <article-title>A longitudinal study of lung bacterial pathogens in patients with primary ciliary dyskinesia</article-title>. <source>Clin Microbiol Infect</source>
+<volume>21</volume>:<fpage>1093</fpage>. doi:<pub-id pub-id-type="doi">10.1016/j.cmi.2015.08.020</pub-id>
+<pub-id pub-id-type="pmid">26341913</pub-id></mixed-citation></ref><ref id="B7"><label>7</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Roden</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Görlich</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peters</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Große-Onnebrink</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kahl</surname>
+<given-names>BC</given-names>
+</string-name>
+</person-group>. <year>2019</year>. <article-title>A retrospective analysis of the pathogens in the airways of patients with primary ciliary dyskinesia</article-title>. <source>Respir Med</source>
+<volume>156</volume>:<fpage>69</fpage>–<lpage>77</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.rmed.2019.08.009</pub-id>
+<pub-id pub-id-type="pmid">31437650</pub-id>
+</mixed-citation></ref><ref id="B8"><label>8</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tan</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>An</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhuo</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pan</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ma</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jia</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bi</surname>
+<given-names>Y</given-names>
+</string-name>
+</person-group>. <year>2023</year>. <article-title>Characterization of lung and oral microbiomes in lung cancer patients using culturomics and 16S rRNA gene sequencing</article-title>. <source>Microbiol Spectr</source>
+<volume>11</volume>:<elocation-id>e0031423</elocation-id>. doi:<pub-id pub-id-type="doi">10.1128/spectrum.00314-23</pub-id>
+<pub-id pub-id-type="pmid">37092999</pub-id>
+<pub-id pub-id-type="pmcid">PMC10269771</pub-id></mixed-citation></ref><ref id="B9"><label>9</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Pattaroni</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Watzenboeck</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schneidegger</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kieser</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wong</surname>
+<given-names>NC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bernasconi</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pernot</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mercier</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knapp</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nicod</surname>
+<given-names>LP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marsland</surname>
+<given-names>CP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roth-Kleiner</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marsland</surname>
+<given-names>BJ</given-names>
+</string-name>
+</person-group>. <year>2018</year>. <article-title>Early-life formation of the microbial and immunological environment of the human airways</article-title>. <source>Cell Host Microbe</source>
+<volume>24</volume>:<fpage>857</fpage>–<lpage>865</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.chom.2018.10.019</pub-id>
+<pub-id pub-id-type="pmid">30503510</pub-id>
+</mixed-citation></ref><ref id="B10"><label>10</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Zemanick</surname>
+<given-names>ET</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wagner</surname>
+<given-names>BD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robertson</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ahrens</surname>
+<given-names>RC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chmiel</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clancy</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gibson</surname>
+<given-names>RL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harris</surname>
+<given-names>WT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kurland</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Laguna</surname>
+<given-names>TA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McColley</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCoy</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Retsch-Bogart</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sobush</surname>
+<given-names>KT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zeitlin</surname>
+<given-names>PL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stevens</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Accurso</surname>
+<given-names>FJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sagel</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harris</surname>
+<given-names>JK</given-names>
+</string-name>
+</person-group>. <year>2017</year>. <article-title>Airway microbiota across age and disease spectrum in cystic fibrosis</article-title>. <source>Eur Respir J</source>
+<volume>50</volume>:<elocation-id>1700832</elocation-id>. doi:<pub-id pub-id-type="doi">10.1183/13993003.00832-2017</pub-id>
+<pub-id pub-id-type="pmid">29146601</pub-id>
+<pub-id pub-id-type="pmcid">PMC5935257</pub-id></mixed-citation></ref><ref id="B11"><label>11</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Mac Aogáin</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Narayana</surname>
+<given-names>JK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tiew</surname>
+<given-names>PY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ali</surname>
+<given-names>NABM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yong</surname>
+<given-names>VFL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jaggi</surname>
+<given-names>TK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lim</surname>
+<given-names>AYH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Keir</surname>
+<given-names>HR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dicker</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thng</surname>
+<given-names>KX</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsang</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ivan</surname>
+<given-names>FX</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Poh</surname>
+<given-names>ME</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oriano</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aliberti</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blasi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Low</surname>
+<given-names>TB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ong</surname>
+<given-names>TH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oliver</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giam</surname>
+<given-names>YH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tee</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koh</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abisheganaden</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsaneva-Atanasova</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chalmers</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chotirmall</surname>
+<given-names>SH</given-names>
+</string-name>
+</person-group>. <year>2021</year>. <article-title>Integrative microbiomics in bronchiectasis exacerbations</article-title>. <source>Nat Med</source>
+<volume>27</volume>:<fpage>688</fpage>–<lpage>699</lpage>. doi:<pub-id pub-id-type="doi">10.1038/s41591-021-01289-7</pub-id>
+<pub-id pub-id-type="pmid">33820995</pub-id>
+</mixed-citation></ref><ref id="B12"><label>12</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ahmed</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cox</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cuthbertson</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>James</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gardner</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cookson</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davies</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moffatt</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bush</surname>
+<given-names>A</given-names>
+</string-name>
+</person-group>. <year>2021</year>. <article-title>Comparison of the airway microbiota in children with chronic suppurative lung disease</article-title>. <source>BMJ Open Resp Res</source>
+<volume>8</volume>:<elocation-id>e001106</elocation-id>. doi:<pub-id pub-id-type="doi">10.1136/bmjresp-2021-001106</pub-id>
+<pub-id pub-id-type="pmcid">PMC8705203</pub-id><pub-id pub-id-type="pmid">34949574</pub-id></mixed-citation></ref><ref id="B13"><label>13</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Rogers</surname>
+<given-names>GB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carroll</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zain</surname>
+<given-names>NMM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bruce</surname>
+<given-names>KD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lock</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walker</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jones</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daniels</surname>
+<given-names>TWV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>JS</given-names>
+</string-name>
+</person-group>. <year>2013</year>. <article-title>Complexity, temporal stability, and clinical correlates of airway bacterial community composition in primary ciliary dyskinesia</article-title>. <source>J Clin Microbiol</source>
+<volume>51</volume>:<fpage>4029</fpage>–<lpage>4035</lpage>. doi:<pub-id pub-id-type="doi">10.1128/JCM.02164-13</pub-id>
+<pub-id pub-id-type="pmid">24068019</pub-id>
+<pub-id pub-id-type="pmcid">PMC3838088</pub-id></mixed-citation></ref><ref id="B14"><label>14</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Guo</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qian</surname>
+<given-names>L</given-names>
+</string-name>
+</person-group>. <year>2020</year>. <article-title>Clinical and genetic spectrum of children with primary ciliary dyskinesia in China</article-title>. <source>J Pediatr</source>
+<volume>225</volume>:<fpage>157</fpage>–<lpage>165</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.jpeds.2020.05.052</pub-id>
+<pub-id pub-id-type="pmid">32502479</pub-id>
+</mixed-citation></ref><ref id="B15"><label>15</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gahleitner</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amorim</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boon</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Constant</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cook</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crowley</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Destouches</surname>
+<given-names>DMS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eber</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mussaffi</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haarman</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harris</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koerner-Rettberg</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuehni</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Latzin</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loebinger</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lorent</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maitre</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moreno-Galdó</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>KG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Özçelik</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Philipsen</surname>
+<given-names>LKD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pohunek</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polverino</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rademacher</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robinson</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Snijders</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yiallouros</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carr</surname>
+<given-names>SB</given-names>
+</string-name>
+</person-group>. <year>2019</year>. <article-title>Pulmonary exacerbations in patients with primary ciliary dyskinesia: an expert consensus definition for use in clinical trials</article-title>. <source>ERJ Open Res</source>
+<volume>5</volume>:<elocation-id>00147-2018</elocation-id>. doi:<pub-id pub-id-type="doi">10.1183/23120541.00147-2018</pub-id>
+<pub-id pub-id-type="pmid">30723730</pub-id>
+<pub-id pub-id-type="pmcid">PMC6355979</pub-id></mixed-citation></ref><ref id="B16"><label>16</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Graham</surname>
+<given-names>BL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steenbruggen</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miller</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barjaktarevic</surname>
+<given-names>IZ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cooper</surname>
+<given-names>BG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hall</surname>
+<given-names>GL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hallstrand</surname>
+<given-names>TS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaminsky</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCarthy</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCormack</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oropez</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenfeld</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stanojevic</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Swanney</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>
+<given-names>BR</given-names>
+</string-name>
+</person-group>. <year>2019</year>. <article-title>Standardization of spirometry 2019 update. An official American thoracic society and European respiratory society technical statement</article-title>. <source>Am J Respir Crit Care Med</source>
+<volume>200</volume>:<fpage>e70</fpage>–<lpage>e88</lpage>. doi:<pub-id pub-id-type="doi">10.1164/rccm.201908-1590ST</pub-id>
+<pub-id pub-id-type="pmid">31613151</pub-id>
+<pub-id pub-id-type="pmcid">PMC6794117</pub-id></mixed-citation></ref><ref id="B17"><label>17</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Goutaki</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Halbeisen</surname>
+<given-names>FS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spycher</surname>
+<given-names>BD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maurer</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Belle</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amirav</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Behan</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boon</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carr</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Casaulta</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clement</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crowley</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haarman</surname>
+<given-names>EG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karadag</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knowles</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koerner-Rettberg</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>
+<given-names>MW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loebinger</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mazurek</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morgan</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>KG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Phillipsen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sagel</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Santamaria</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schwerk</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yiallouros</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuehni</surname>
+<given-names>CE</given-names>
+</string-name>, <collab>PCD Israeli Consortium</collab>, <collab>Swiss PCD Group</collab>, <collab>French Reference Centre for Rare Lung Diseases</collab>
+</person-group>. <year>2017</year>. <article-title>Growth and nutritional status, and their association with lung function: a study from the international primary ciliary dyskinesia cohort</article-title>. <source>Eur Respir J</source>
+<volume>50</volume>:<elocation-id>1701659</elocation-id>. doi:<pub-id pub-id-type="doi">10.1183/13993003.01659-2017</pub-id>
+<pub-id pub-id-type="pmid">29269581</pub-id>
+</mixed-citation></ref><ref id="B18"><label>18</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Saralegui</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>García-Durán</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Romeu</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hernáez-Sánchez</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maruri</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bastón-Paz</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lamas</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vicente</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pérez-Ruiz</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Delgado</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luna-Paredes</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caballero</surname>
+<given-names>J de D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zamora</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Monteoliva</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gil</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Del Campo</surname>
+<given-names>R</given-names>
+</string-name>
+</person-group>. <year>2022</year>. <article-title>Statistical evaluation of metaproteomics and 16S rRNA amplicon sequencing techniques for study of gut microbiota establishment in infants with cystic fibrosis</article-title>. <source>Microbiol Spectr</source>
+<volume>10</volume>:<elocation-id>e0146622</elocation-id>. doi:<pub-id pub-id-type="doi">10.1128/spectrum.01466-22</pub-id>
+<pub-id pub-id-type="pmid">36255300</pub-id>
+<pub-id pub-id-type="pmcid">PMC9784762</pub-id></mixed-citation></ref><ref id="B19"><label>19</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Grice</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kong</surname>
+<given-names>HH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Conlan</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deming</surname>
+<given-names>CB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Young</surname>
+<given-names>AC</given-names>
+</string-name>, <collab>NISC Comparative Sequencing Program</collab>, <string-name name-style="western">
+<surname>Bouffard</surname>
+<given-names>GG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blakesley</surname>
+<given-names>RW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murray</surname>
+<given-names>PR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Green</surname>
+<given-names>ED</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Turner</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Segre</surname>
+<given-names>JA</given-names>
+</string-name>
+</person-group>. <year>2009</year>. <article-title>Topographical and temporal diversity of the human skin microbiome</article-title>. <source>Science</source>
+<volume>324</volume>:<fpage>1190</fpage>–<lpage>1192</lpage>. doi:<pub-id pub-id-type="doi">10.1126/science.1171700</pub-id>
+<pub-id pub-id-type="pmid">19478181</pub-id>
+<pub-id pub-id-type="pmcid">PMC2805064</pub-id></mixed-citation></ref><ref id="B20"><label>20</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Halbeisen</surname>
+<given-names>FS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pedersen</surname>
+<given-names>ESL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goutaki</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spycher</surname>
+<given-names>BD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amirav</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boon</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cohen-Cymberknoh</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crowley</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Emiralioglu</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haarman</surname>
+<given-names>EG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karadag</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koerner-Rettberg</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Latzin</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loebinger</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mazurek</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morgan</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marthin</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pohunek</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Santamaria</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schwerk</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thouvenin</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yiallouros</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>KG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuehni</surname>
+<given-names>CE</given-names>
+</string-name>
+</person-group>. <year>2022</year>. <article-title>Lung function from school age to adulthood in primary ciliary dyskinesia</article-title>. <source>Eur Respir J</source>
+<volume>60</volume>:<fpage>2101918</fpage>. doi:<pub-id pub-id-type="doi">10.1183/13993003.01918-2021</pub-id>
+<pub-id pub-id-type="pmid">35301251</pub-id>
+<pub-id pub-id-type="pmcid">PMC9582507</pub-id></mixed-citation></ref><ref id="B21"><label>21</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polineni</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manion</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenfeld</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chilvers</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>
+<given-names>TW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sagel</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Josephson</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morgan</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yilmaz</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olivier</surname>
+<given-names>KN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Milla</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pittman</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daniels</surname>
+<given-names>MLA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jones</surname>
+<given-names>MH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Janahi</surname>
+<given-names>IA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ware</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daniel</surname>
+<given-names>SJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cooper</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nogee</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anton</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eastvold</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ehrne</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guadagno</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knowles</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>
+<given-names>MW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lavergne</surname>
+<given-names>V</given-names>
+</string-name>, <collab>American Thoracic Society Assembly on Pediatrics</collab>
+</person-group>. <year>2018</year>. <article-title>Diagnosis of primary ciliary dyskinesia. An official American thoracic society clinical practice guideline</article-title>. <source>Am J Respir Crit Care Med</source>
+<volume>197</volume>:<fpage>e24</fpage>–<lpage>e39</lpage>. doi:<pub-id pub-id-type="doi">10.1164/rccm.201805-0819ST</pub-id>
+<pub-id pub-id-type="pmid">29905515</pub-id>
+<pub-id pub-id-type="pmcid">PMC6006411</pub-id></mixed-citation></ref><ref id="B22"><label>22</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Carlens</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fuge</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Price</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>DeLuca</surname>
+<given-names>DS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Price</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hansen</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schwerk</surname>
+<given-names>N</given-names>
+</string-name>
+</person-group>. <year>2018</year>. <article-title>Complications and risk factors in pediatric bronchoscopy in a tertiary pediatric respiratory center</article-title>. <source>Pediatr Pulmonol</source>
+<volume>53</volume>:<fpage>619</fpage>–<lpage>627</lpage>. doi:<pub-id pub-id-type="doi">10.1002/ppul.23957</pub-id>
+<pub-id pub-id-type="pmid">29393584</pub-id>
+</mixed-citation></ref><ref id="B23"><label>23</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Marthin</surname>
+<given-names>JK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petersen</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Skovgaard</surname>
+<given-names>LT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>KG</given-names>
+</string-name>
+</person-group>. <year>2010</year>. <article-title>Lung function in patients with primary ciliary dyskinesia: a cross-sectional and 3-decade longitudinal study</article-title>. <source>Am J Respir Crit Care Med</source>
+<volume>181</volume>:<fpage>1262</fpage>–<lpage>1268</lpage>. doi:<pub-id pub-id-type="doi">10.1164/rccm.200811-1731OC</pub-id>
+<pub-id pub-id-type="pmid">20167855</pub-id>
+</mixed-citation></ref><ref id="B24"><label>24</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Knowles</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daniels</surname>
+<given-names>LA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>
+<given-names>MW</given-names>
+</string-name>
+</person-group>. <year>2013</year>. <article-title>Primary ciliary dyskinesia. recent advances in diagnostics, genetics, and characterization of clinical disease</article-title>. <source>Am J Respir Crit Care Med</source>
+<volume>188</volume>:<fpage>913</fpage>–<lpage>922</lpage>. doi:<pub-id pub-id-type="doi">10.1164/rccm.201301-0059CI</pub-id>
+<pub-id pub-id-type="pmid">23796196</pub-id>
+<pub-id pub-id-type="pmcid">PMC3826280</pub-id></mixed-citation></ref><ref id="B25"><label>25</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Maglione</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bush</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>KG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hogg</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Montella</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marthin</surname>
+<given-names>JK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Di Giorgio</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Santamaria</surname>
+<given-names>F</given-names>
+</string-name>
+</person-group>. <year>2014</year>. <article-title>Multicenter analysis of body mass index, lung function, and sputum microbiology in primary ciliary dyskinesia</article-title>. <source>Pediatr Pulmonol</source>
+<volume>49</volume>:<fpage>1243</fpage>–<lpage>1250</lpage>. doi:<pub-id pub-id-type="doi">10.1002/ppul.22984</pub-id>
+<pub-id pub-id-type="pmid">24420929</pub-id>
+</mixed-citation></ref><ref id="B26"><label>26</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wijers</surname>
+<given-names>CD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chmiel</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gaston</surname>
+<given-names>BM</given-names>
+</string-name>
+</person-group>. <year>2017</year>. <article-title>Bacterial infections in patients with primary ciliary dyskinesia: comparison with cystic fibrosis</article-title>. <source>Chron Respir Dis</source>
+<volume>14</volume>:<fpage>392</fpage>–<lpage>406</lpage>. doi:<pub-id pub-id-type="doi">10.1177/1479972317694621</pub-id>
+<pub-id pub-id-type="pmid">29081265</pub-id>
+<pub-id pub-id-type="pmcid">PMC5729729</pub-id></mixed-citation></ref><ref id="B27"><label>27</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Piatti</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Santi</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farolfi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zuccotti</surname>
+<given-names>GV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>D’Auria</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patria</surname>
+<given-names>MF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Torretta</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Consonni</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ambrosetti</surname>
+<given-names>U</given-names>
+</string-name>
+</person-group>. <year>2020</year>. <article-title>Exacerbations and Pseudomonas aeruginosa colonization are associated with altered lung structure and function in primary ciliary dyskinesia</article-title>. <source>BMC Pediatr</source>
+<volume>20</volume>:<elocation-id>158</elocation-id>. doi:<pub-id pub-id-type="doi">10.1186/s12887-020-02062-4</pub-id>
+<pub-id pub-id-type="pmid">32284045</pub-id>
+<pub-id pub-id-type="pmcid">PMC7153224</pub-id></mixed-citation></ref><ref id="B28"><label>28</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Man</surname>
+<given-names>WH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Houten</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mérelle</surname>
+<given-names>ME</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vlieger</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chu</surname>
+<given-names>MLJN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jansen</surname>
+<given-names>NJG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sanders</surname>
+<given-names>EAM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bogaert</surname>
+<given-names>D</given-names>
+</string-name>
+</person-group>. <year>2019</year>. <article-title>Bacterial and viral respiratory tract microbiota and host characteristics in children with lower respiratory tract infections: a matched case-control study</article-title>. <source>Lancet Respir Med</source>
+<volume>7</volume>:<fpage>417</fpage>–<lpage>426</lpage>. doi:<pub-id pub-id-type="doi">10.1016/S2213-2600(18)30449-1</pub-id>
+<pub-id pub-id-type="pmid">30885620</pub-id>
+<pub-id pub-id-type="pmcid">PMC7172745</pub-id></mixed-citation></ref><ref id="B29"><label>29</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ryan</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pembroke</surname>
+<given-names>JT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adley</surname>
+<given-names>CC</given-names>
+</string-name>
+</person-group>. <year>2006</year>. <article-title>Ralstonia pickettii: a persistent gram-negative nosocomial infectious organism</article-title>. <source>J Hosp Infect</source>
+<volume>62</volume>:<fpage>278</fpage>–<lpage>284</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.jhin.2005.08.015</pub-id>
+<pub-id pub-id-type="pmid">16337309</pub-id>
+</mixed-citation></ref><ref id="B30"><label>30</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Díez-Aguilar</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ekkelenkamp</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morosini</surname>
+<given-names>M-I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Merino</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Dios Caballero</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jones</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Westreenen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tunney</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cantón</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fluit</surname>
+<given-names>AC</given-names>
+</string-name>
+</person-group>. <year>2019</year>. <article-title>Antimicrobial susceptibility of non-fermenting gram-negative pathogens isolated from cystic fibrosis patients</article-title>. <source>Int J Antimicrob Agents</source>
+<volume>53</volume>:<fpage>84</fpage>–<lpage>88</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.ijantimicag.2018.09.001</pub-id>
+<pub-id pub-id-type="pmid">30240837</pub-id>
+</mixed-citation></ref><ref id="B31"><label>31</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Flight</surname>
+<given-names>WG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paisey</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marchesi</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bull</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Norville</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mutton</surname>
+<given-names>KJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Webb</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bright-Thomas</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jones</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mahenthiralingam</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McAdam</surname>
+<given-names>AJ</given-names>
+</string-name>
+</person-group>. <year>2015</year>. <article-title>Rapid detection of emerging pathogens and loss of microbial diversity associated with severe lung disease in cystic fibrosis</article-title>. <source>J Clin Microbiol</source>
+<volume>53</volume>:<fpage>2022</fpage>–<lpage>2029</lpage>. doi:<pub-id pub-id-type="doi">10.1128/JCM.00432-15</pub-id>
+<pub-id pub-id-type="pmid">25878338</pub-id>
+<pub-id pub-id-type="pmcid">PMC4473198</pub-id></mixed-citation></ref><ref id="B32"><label>32</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Amin</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Waters</surname>
+<given-names>V</given-names>
+</string-name>
+</person-group>. <year>2016</year>. <article-title>Antibiotic treatment for Stenotrophomonas maltophilia in people with cystic fibrosis</article-title>. <source>Cochrane Database Syst Rev</source>
+<volume>7</volume>:<elocation-id>CD009249</elocation-id>. doi:<pub-id pub-id-type="doi">10.1002/14651858.CD009249.pub4</pub-id>
+<pub-id pub-id-type="pmid">27415821</pub-id>
+<pub-id pub-id-type="pmcid">PMC6434580</pub-id></mixed-citation></ref><ref id="B33"><label>33</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Barsky</surname>
+<given-names>EE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Priebe</surname>
+<given-names>GP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sawicki</surname>
+<given-names>GS</given-names>
+</string-name>
+</person-group>. <year>2017</year>. <article-title>Incident Stenotrophomonas maltophilia infection and lung function decline in cystic fibrosis</article-title>. <source>Pediatr Pulmonol</source>
+<volume>52</volume>:<fpage>1276</fpage>–<lpage>1282</lpage>. doi:<pub-id pub-id-type="doi">10.1002/ppul.23781</pub-id>
+<pub-id pub-id-type="pmid">28815999</pub-id>
+</mixed-citation></ref><ref id="B34"><label>34</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Biesbroek</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsivtsivadze</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sanders</surname>
+<given-names>EAM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Montijn</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Veenhoven</surname>
+<given-names>RH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Keijser</surname>
+<given-names>BJF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bogaert</surname>
+<given-names>D</given-names>
+</string-name>
+</person-group>. <year>2014</year>. <article-title>Early respiratory microbiota composition determines bacterial succession patterns and respiratory health in children</article-title>. <source>Am J Respir Crit Care Med</source>
+<volume>190</volume>:<fpage>1283</fpage>–<lpage>1292</lpage>. doi:<pub-id pub-id-type="doi">10.1164/rccm.201407-1240OC</pub-id>
+<pub-id pub-id-type="pmid">25329446</pub-id>
+</mixed-citation></ref><ref id="B35"><label>35</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Bosch</surname>
+<given-names>AATM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Steenhuijsen Piters</surname>
+<given-names>WAA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Houten</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chu</surname>
+<given-names>MLJN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Biesbroek</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kool</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pernet</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Groot</surname>
+<given-names>P-KCM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eijkemans</surname>
+<given-names>MJC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Keijser</surname>
+<given-names>BJF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sanders</surname>
+<given-names>EAM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bogaert</surname>
+<given-names>D</given-names>
+</string-name>
+</person-group>. <year>2017</year>. <article-title>Maturation of the infant respiratory microbiota, environmental drivers, and health consequences. A prospective cohort study</article-title>. <source>Am J Respir Crit Care Med</source>
+<volume>196</volume>:<fpage>1582</fpage>–<lpage>1590</lpage>. doi:<pub-id pub-id-type="doi">10.1164/rccm.201703-0554OC</pub-id>
+<pub-id pub-id-type="pmid">28665684</pub-id>
+</mixed-citation></ref><ref id="B36"><label>36</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Segal</surname>
+<given-names>LN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clemente</surname>
+<given-names>JC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsay</surname>
+<given-names>J-CJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koralov</surname>
+<given-names>SB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Keller</surname>
+<given-names>BC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>BG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shen</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ghedin</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morris</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Diaz</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wikoff</surname>
+<given-names>WR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ubeda</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Artacho</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rom</surname>
+<given-names>WN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sterman</surname>
+<given-names>DH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collman</surname>
+<given-names>RG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blaser</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weiden</surname>
+<given-names>MD</given-names>
+</string-name>
+</person-group>. <year>2016</year>. <article-title>Enrichment of the lung microbiome with oral taxa is associated with lung inflammation of a Th17 phenotype</article-title>. <source>Nat Microbiol</source>
+<volume>1</volume>:<fpage>16031</fpage>. doi:<pub-id pub-id-type="doi">10.1038/nmicrobiol.2016.31</pub-id>
+<pub-id pub-id-type="pmid">27572644</pub-id>
+<pub-id pub-id-type="pmcid">PMC5010013</pub-id></mixed-citation></ref><ref id="B37"><label>37</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Kobbernagel</surname>
+<given-names>HE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buchvald</surname>
+<given-names>FF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haarman</surname>
+<given-names>EG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Casaulta</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collins</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hogg</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuehni</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moser</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Quittner</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raidt</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosthøj</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sørensen</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomsen</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Werner</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>KG</given-names>
+</string-name>
+</person-group>. <year>2020</year>. <article-title>Efficacy and safety of azithromycin maintenance therapy in primary ciliary dyskinesia BESTCILIA): a multicentre, double-blind, randomised, placebo-controlled phase 3 trial</article-title>. <source>Lancet Respir Med</source>
+<volume>8</volume>:<fpage>493</fpage>–<lpage>505</lpage>. doi:<pub-id pub-id-type="doi">10.1016/S2213-2600(20)30058-8</pub-id>
+<pub-id pub-id-type="pmid">32380069</pub-id>
+</mixed-citation></ref></ref-list></back></article>

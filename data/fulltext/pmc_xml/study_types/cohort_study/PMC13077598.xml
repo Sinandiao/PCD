@@ -1,0 +1,459 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Open Respir Med J</journal-id><journal-id journal-id-type="iso-abbrev">Open Respir Med J</journal-id><journal-id journal-id-type="pmc-domain-id">691</journal-id><journal-id journal-id-type="pmc-domain">openrespmedj</journal-id><journal-id journal-id-type="nlm-id">101480481</journal-id><journal-id journal-id-type="publisher-id">TORMJ</journal-id><journal-title-group><journal-title>The Open Respiratory Medicine Journal</journal-title></journal-title-group><issn pub-type="epub">1874-3064</issn><publisher><publisher-name>Bentham Science Publishers</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13077598</article-id><article-id pub-id-type="pmcid-ver">PMC13077598.1</article-id><article-id pub-id-type="pmcaid">13077598</article-id><article-id pub-id-type="pmcaiid">13077598</article-id><article-id pub-id-type="pmid">41987841</article-id><article-id pub-id-type="doi">10.2174/0118743064429529260119050836</article-id><article-id pub-id-type="publisher-id">TORMJ-20-E18743064429529</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Ventilation-perfusion Scan: A Functional Imaging Approach to Regional Lung Disease in Primary Ciliary Dyskinesia</article-title></title-group><contrib-group><contrib contrib-type="author" corresp="yes"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-2904-8284</contrib-id><name name-style="western"><surname>Román-Ríos</surname><given-names initials="G">Gabriel</given-names></name><xref rid="aff1" ref-type="aff">1</xref><xref rid="cor1" ref-type="corresp">*</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Rosario-Ortiz</surname><given-names initials="G">Gabriel</given-names></name><xref rid="aff1" ref-type="aff">1</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9445-3294</contrib-id><name name-style="western"><surname>Ramos-Benitez</surname><given-names initials="MJ">Marcos J.</given-names></name><xref rid="aff1" ref-type="aff">1</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5350-331X</contrib-id><name name-style="western"><surname>Mosquera</surname><given-names initials="RA">Ricardo A.</given-names></name><xref rid="aff2" ref-type="aff">2</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6133-3517</contrib-id><name name-style="western"><surname>De Jesús-Rojas</surname><given-names initials="W">Wilfredo</given-names></name><xref rid="aff1" ref-type="aff">1</xref></contrib><aff id="aff1">
+<label>1</label>
+<institution content-type="dept">Department of Basic Sciences</institution>, <institution>Ponce Health Sciences University</institution>, <addr-line><city>Ponce</city>, <state>PR</state><postal-code>00716</postal-code></addr-line>, <country country="us">USA</country></aff><aff id="aff2">
+<label>2</label>
+<institution content-type="dept">Department of Pediatrics, McGovern Medical School</institution>, <institution>University of Texas Health Science Center at Houston</institution>, <addr-line><city>Houston</city>, <state>TX</state><postal-code>77030</postal-code></addr-line>, <country country="us">USA</country></aff></contrib-group><author-notes><corresp id="cor1"><label>*</label>Address correspondence to this author at the <institution content-type="dept">Department of Basic Sciences</institution>, <institution>Ponce Health Sciences University</institution>, <addr-line><city>Ponce</city>, <state>PR</state><postal-code>00716</postal-code></addr-line>, <country country="us">USA</country>; E-mail: <email xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="groman25@stu.psm.edu">groman25@stu.psm.edu</email></corresp></author-notes><pub-date pub-type="epub"><day>02</day><month>2</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>20</volume><issue-id pub-id-type="pmc-issue-id">507929</issue-id><elocation-id>e18743064429529</elocation-id><history><date date-type="received"><day>25</day><month>7</month><year>2025</year></date><date date-type="rev-recd"><day>29</day><month>10</month><year>2025</year></date><date date-type="accepted"><day>05</day><month>11</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>02</day><month>02</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>15</day><month>04</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-04-16 09:25:13.197"><day>16</day><month>04</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>© 2026 The Author(s). Published by Bentham Open.</copyright-statement><copyright-year>2026</copyright-year><copyright-holder>The Author(s).</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article distributed under the terms of the Creative Commons Attribution 4.0 International Public License (CC-BY 4.0), a copy of which is available at: <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</uri>. This license permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="TORMJ-20-E18743064429529.pdf"/><abstract><sec><title>
+<styled-content style="background:other">Introduction</styled-content>
+</title><p>
+<styled-content style="background:other">As a rare genetic disorder defined by defective ciliary motility, Primary Ciliary Dyskinesia (PCD) leads to chronic respiratory complications. A founder variant in the </styled-content>
+<italic toggle="yes">
+<styled-content style="background:other">RSPH4A</styled-content>
+</italic>
+<styled-content style="background:other"> [c.921+3_921+6delAAGT] gene, common in Puerto Rico, impairs ciliary function and contributes to progressive lung disease. Today, the clinical value of ventilation/perfusion (V/Q) scans in PCD has not been thoroughly investigated as well as pulmonary function tests (PFTs) and chest imaging. To explore the role and clinical utility of V/Q scans in PCD.</styled-content>
+</p></sec><sec><title>
+<styled-content style="background:other">Methods</styled-content>
+</title><p>
+<styled-content style="background:other">Retrospective evaluation of pulmonary function tests, chest imaging, and Tc-99m DTPA ventilation and Tc-99m MAA perfusion scans in ten patients with genetically confirmed </styled-content>
+<italic toggle="yes">
+<styled-content style="background:other">RSPH4A</styled-content>
+</italic>
+<styled-content style="background:other">-associated PCD.</styled-content>
+</p></sec><sec><title>
+<styled-content style="background:other">Results</styled-content>
+</title><p>
+<styled-content style="background:other">Regional lung dysfunction was present in V/Q scans of patients with PCD. Age-related FEV</styled-content>
+<sub>
+<styled-content style="background:other">1</styled-content>
+</sub>
+<styled-content style="background:other"> decline and severity of bronchiectasis on chest imaging were depicted in V/Q scans.</styled-content>
+</p></sec><sec><title>Discussion</title><p>These findings suggest that V/Q scans can provide additional functional and physiological information beyond that obtained from CT scans in patients with PCD. Furthermore, future longitudinal studies are needed to confirm their value for monitoring disease progression and guiding clinical care in PCD.</p></sec><sec><title>
+<styled-content style="background:other">Conclusion</styled-content>
+</title><p>
+<styled-content style="background:other">V/Q scans may identify functional abnormalities in PCD and complement standard imaging and pulmonary function tests. These scans may serve as valuable tools for monitoring disease progression and informing clinical decision-making.</styled-content>
+</p></sec></abstract><kwd-group kwd-group-type="author"><title>Keywords</title><kwd>Ciliary dyskinesia</kwd><kwd>V/Q scan</kwd><kwd><italic toggle="yes">RSPH4A</italic></kwd><kwd>Lung disease</kwd><kwd>Bronchiectasis</kwd><kwd>Chest CT imaging</kwd></kwd-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec sec-type="intro" id="sec1"><label>1</label><title>INTRODUCTION</title><p>
+<styled-content style="background:other">Primary Ciliary Dyskinesia (PCD) is a rare, genetically heterogeneous disorder caused by defects in motile cilia, leading to impaired mucociliary clearance and chronic respiratory disease [</styled-content>
+<xref rid="r1" ref-type="bibr">1</xref>
+<styled-content style="background:other">]. Neonatal respiratory distress, persistent wet cough, sinusitis, otitis media, and bronchiectasis are common findings of this disorder [</styled-content>
+<xref rid="r2" ref-type="bibr">2</xref>, <xref rid="r3" ref-type="bibr">3</xref><styled-content style="background:other">]. PCD diagnosis can be a challenge, since it often requires a clinical history with a combination of different tools, like nasal nitric oxide measurements [</styled-content><xref rid="r4" ref-type="bibr">4</xref><styled-content style="background:other">], ciliary ultrastructure assessment [</styled-content><xref rid="r5" ref-type="bibr">5</xref><styled-content style="background:other">], high-speed videomicroscopy [</styled-content><xref rid="r6" ref-type="bibr">6</xref><styled-content style="background:other">], and genetic testing [</styled-content><xref rid="r7" ref-type="bibr">7</xref><styled-content style="background:other">]. A population-based pathogenic variant in the </styled-content><italic toggle="yes"><styled-content style="background:other">RSPH4A</styled-content></italic><styled-content style="background:other"> [c.921+3_921+6delAAGT] gene has been identified as a prevalent founder variant associated with PCD in Puerto Rico [</styled-content><xref rid="r8" ref-type="bibr">8</xref><styled-content style="background:other">]. The intronic deletion in the </styled-content><italic toggle="yes"><styled-content style="background:other">RSPH4A</styled-content></italic><styled-content style="background:other"> gene affects the radial spoke head protein 4A, which is critical for proper ciliary beat function [</styled-content><xref rid="r9" ref-type="bibr">9</xref><styled-content style="background:other">]. </styled-content><italic toggle="yes"><styled-content style="background:other">RSPH4A</styled-content></italic><styled-content style="background:other">-associated PCD shows a progressive decline in pulmonary function. Over time, patients develop increasing evidence of airway damage, bronchiectasis, and hypoxemia, despite early supportive care [</styled-content><xref rid="r10" ref-type="bibr">10</xref><styled-content style="background:other">]. Pulmonary function tests (PFTs) [</styled-content><xref rid="r11" ref-type="bibr">11</xref><styled-content style="background:other">], impulse oscillometry [</styled-content><xref rid="r12" ref-type="bibr">12</xref><styled-content style="background:other">] and chest Computed Tomography (CT) scans [</styled-content><xref rid="r13" ref-type="bibr">13</xref><styled-content style="background:other">] are commonly used to monitor lung disease progression in PCD. However, there is a gap in knowledge regarding the role of nuclear imaging in PCD, particularly the ventilation/perfusion (V/Q) scan. Today, V/Q scans are used in cystic fibrosis, chronic obstructive pulmonary disease (COPD), and pulmonary embolisms to evaluate lung function and regional perfusion mismatches [</styled-content><xref rid="r14" ref-type="bibr">14</xref>-<xref rid="r16" ref-type="bibr">16</xref><styled-content style="background:other">]. Information about the application in PCD remains limited. Understanding the anatomic and physiologic changes present on V/Q imaging may enhance PCD disease monitoring and improve clinical decisions. V/Q scans may predict the need for therapeutic escalation or transplant evaluation. Our communication tries to explore the medical relevance of V/Q scans in characterizing PCD pulmonary involvement, especially among our patients with </styled-content><italic toggle="yes"><styled-content style="background:other">RSPH4A</styled-content></italic><styled-content style="background:other">-associated PCD in Puerto Rico.</styled-content></p></sec><sec sec-type="materials|methods" id="sec2"><label>2</label><title>MATERIALS AND METHODS</title><p>
+<styled-content style="background:other">A retrospective review of clinical data from a cohort of ten (</styled-content>
+<italic toggle="yes">
+<styled-content style="background:other">n</styled-content>
+</italic>
+<styled-content style="background:other">=10) patients from Puerto Rico with PCD carrying the homozygous or compound heterozygous </styled-content>
+<italic toggle="yes">
+<styled-content style="background:other">RSPH4A</styled-content>
+</italic>
+<styled-content style="background:other"> [c.921+3_921+6delAAGT] genetic variant was conducted. The ten patients were evaluated at the PCD center in Puerto Rico between 2019 and 2024. Inclusion criteria required a confirmed PCD genetic diagnosis and the availability of V/Q scans, PFTs, and chest imaging. Pulmonary function tests included spirometry (FEV</styled-content>
+<sub>
+<styled-content style="background:other">1</styled-content>
+</sub>
+<styled-content style="background:other">), which were performed according to ATS/ERS guidelines [</styled-content>
+<xref rid="r17" ref-type="bibr">17</xref>
+<styled-content style="background:other">]. V/Q scans were reviewed as part of the comprehensive pulmonary evaluation at diagnosis to identify regional ventilation-perfusion mismatch. Tc-99m DTPA (diethylene-triamine-pentaacetate) aerosol for venti-lation imaging and Tc-99m macroaggregated albumin (MAA) for perfusion were used in all V/Q scans included in this study. All V/Q scans were completed at the same clinical center and with the same equipment. A board-certified nuclear medicine physician interpreted and reviewed all scans for the presence and distribution of V/Q mismatches or defects. All chest CT scans were analyzed to assess the presence and severity of bronchiectasis, and other structural abnormalities among different ages in axial and coronal views. Correlations and comparisons between imaging findings, age, and FEV</styled-content>
+<sub>
+<styled-content style="background:other">1</styled-content>
+</sub>
+<styled-content style="background:other"> were completed. The Institutional Review Board of Ponce Health Sciences University (IRB protocol #2309163682) approved this protocol on February 5, 2024.</styled-content>
+</p></sec><sec sec-type="results" id="sec3"><label>3</label><title>RESULTS</title><sec id="sec3.1"><label>3.1</label><title>Subjects Characteristics</title><p>
+<styled-content style="background:other">A total of 10 patients (</styled-content>
+<italic toggle="yes">
+<styled-content style="background:other">n</styled-content>
+</italic>
+<styled-content style="background:other">=10) with genetically confirmed PCD, all homozygous for the </styled-content>
+<italic toggle="yes">
+<styled-content style="background:other">RSPH4A</styled-content>
+</italic>
+<styled-content style="background:other"> [c.921+3_
+921+6delAAGT] genetic variant, were evaluated with PFTs, chest CT scans, and V/Q scans. The cohort in this study included both pediatric (</styled-content>
+<italic toggle="yes">
+<styled-content style="background:other">n</styled-content>
+</italic>
+<styled-content style="background:other">=5) and adult (</styled-content>
+<italic toggle="yes">
+<styled-content style="background:other">n</styled-content>
+</italic>
+<styled-content style="background:other">=5) patients. Age ranged from 11 to 55 years, with 7 out of 10 patients being females. Table </styled-content>
+<bold>
+<styled-content style="background:other">
+<bold>
+<xref rid="T1" ref-type="table">1</xref>
+</bold>
+</styled-content>
+</bold>
+<styled-content style="background:other"> shows patient character-istics, including age, sex, genotype, and infection status.</styled-content>
+</p></sec><sec id="sec3.2"><label>3.2</label><title>
+<styled-content style="background:other">Pulmonary Function Tests (PFTs)</styled-content>
+</title><p>
+<styled-content style="background:other">Preserved lung function (mean FEV</styled-content>
+<sub>
+<styled-content style="background:other">1</styled-content>
+</sub>
+<styled-content style="background:other">: 62%) was present in pediatric patients, whereas adult patients demonstrated moderate to severe airflow limitation (mean FEV</styled-content>
+<sub>
+<styled-content style="background:other">1</styled-content>
+</sub>
+<styled-content style="background:other">: 43%) in most cases. A 11-year-old male with </styled-content>
+<italic toggle="yes">
+<styled-content style="background:other">Burkholderia cepacia</styled-content>
+</italic>
+<styled-content style="background:other"> had the lowest FEV</styled-content>
+<sub>
+<styled-content style="background:other">1</styled-content>
+</sub>
+<styled-content style="background:other"> (48%) among all pediatric patients.</styled-content>
+</p></sec><sec id="sec3.3"><label>3.3</label><title>
+<styled-content style="background:other">Chest CT Scan</styled-content>
+</title><p>
+<styled-content style="background:other">The CT scans showed the presence of worsening bronchiectasis with age, mucus plugging, and airway wall thickening, with more severe abnormalities observed in adults (Fig. </styled-content>
+<bold>
+<styled-content style="background:other">
+<bold>
+<xref rid="F1" ref-type="fig">1</xref>
+</bold>
+</styled-content>
+</bold>
+<styled-content style="background:other">). All pediatric patients presented early structural changes in the lower lobes. The adults demons-trated widespread bilateral bronchiectasis and architec-tural distortion on CT scans.</styled-content>
+</p></sec><sec id="sec3.4"><label>3.4</label><title>
+<styled-content style="background:other">Ventilation/Perfusion (V/Q) Scan</styled-content>
+</title><p>
+<styled-content style="background:other">All patients with PCD demonstrated V/Q scans with mismatches (Fig. </styled-content>
+<bold>
+<styled-content style="background:other">
+<bold>
+<xref rid="F2" ref-type="fig">2</xref>
+</bold>
+</styled-content>
+</bold>
+<styled-content style="background:other">). Pediatric patients showed peripheral ventilation defects, with mostly preserved perfusion. Compared with children, adults showed pronounced mismatches. The extent of V/Q abnormalities increases with age, reductions in FEV</styled-content>
+<sub>
+<styled-content style="background:other">1</styled-content>
+</sub>
+<styled-content style="background:other">, and radiographic changes on chest CT scans.</styled-content>
+</p></sec></sec><sec sec-type="discussion" id="sec4"><label>4</label><title>
+<styled-content style="background:other">DISCUSSION</styled-content>
+</title><p>
+<styled-content style="background:other">This study explores the role of complementary pulmonary function tests, chest CT scans, and V/Q scans in a genetically homogeneous PCD cohort to create a multidimensional view of disease progression, using V/Q mismatch as a possible marker of worsening lung function. A significant V/Q mismatch as a hallmark of lung dysfunction in Puerto Rican patients with PCD carrying the homozygous </styled-content>
+<italic toggle="yes">
+<styled-content style="background:other">RSPH4A</styled-content>
+</italic>
+<styled-content style="background:other"> [c.921+3_921+6delAAGT] genetic variant was depicted in this study. The cohort of patients with PCD included in this study exhibited functional abnormalities on V/Q scans. The adult patients showed more extensive and severe defects as compared with pediatric patients. The physiological impairments were accompanied by an age-related decline in FEV</styled-content>
+<sub>
+<styled-content style="background:other">1</styled-content>
+</sub>
+<styled-content style="background:other">. Furthermore, there was increased bronchiectasis severity with age on chest CT scans.</styled-content>
+</p><p>
+<styled-content style="background:other">The imaging abnormalities observed in this study reflect the underlying mechanism of PCD. The dysfunctional ciliary motility leads to chronic mucus accumulation, which increases the risk of recurrent infections, progressive airway changes, and remodeling [</styled-content>
+<xref rid="r10" ref-type="bibr">10</xref>
+<styled-content style="background:other">]. Several mechanisms affect PCD, including mucus plugging, atelectasis, and bronchial wall damage, all of which may result in regional ventilation defects and localized hypoxic vasoconstriction, causing secondary perfusion defects [</styled-content>
+<xref rid="r18" ref-type="bibr">18</xref>
+<styled-content style="background:other">]. These mechanisms were evident in our V/Q findings, where ventilation abnormalities appeared early in pediatric patients. The perfusion defects became more pronounced in adults with parallel structural damage seen on chest CT scans. Previous studies have shown that V/Q mismatch is a sensitive indicator of regional lung dysfunction; examples include diseases such as cystic fibrosis [</styled-content>
+<xref rid="r19" ref-type="bibr">19</xref>
+<styled-content style="background:other">] and chronic obstructive pulmonary disease [</styled-content>
+<xref rid="r20" ref-type="bibr">20</xref>
+<styled-content style="background:other">], in which heterogeneous lung involvement is common.</styled-content>
+</p><p>
+<styled-content style="background:other">The findings in V/Q abnormalities across patients with PCD, and their correlation with age and FEV</styled-content>
+<sub>
+<styled-content style="background:other">1</styled-content>
+</sub>
+<styled-content style="background:other">, support the potential role of V/Q scans as a tool for future monitoring of PCD progression. The V/Q scans may detect physiologic impairment before gross structural changes become evident on chest CT scans [</styled-content>
+<xref rid="r21" ref-type="bibr">21</xref>
+<styled-content style="background:other">], particularly in pediatric patients. In our cohort, pediatric patients with relatively preserved spirometry already exhibited patchy ventilation defects. These findings explore the possible utility of V/Q scans in identifying early stages of disease, which aligns with MRI-based studies in PCD showing that ventilation and perfusion abnormalities can precede spirometric decline [</styled-content>
+<xref rid="r22" ref-type="bibr">22</xref>, <xref rid="r23" ref-type="bibr">23</xref><styled-content style="background:other">]. The identification of regional functional impairment by V/Q scans may help PCD providers tailor personalized interventions. These may include intensifying airway clearance strategies and counseling adults with extensive V/Q defects about early referral for lung transplant evaluation.</styled-content></p><p>
+<styled-content style="background:other">In cystic fibrosis literature, perfusion abnormalities on V/Q scans have been shown to correlate with disease severity and prognosis, with greater disparity predicting poorer outcomes [</styled-content>
+<xref rid="r24" ref-type="bibr">24</xref>
+<styled-content style="background:other">]. Furthermore, in COPD, V/Q scans reveal disease heterogeneity and guide surgical planification for volume reduction and other interventional therapy [</styled-content>
+<xref rid="r25" ref-type="bibr">25</xref>
+<styled-content style="background:other">]. Nevertheless, in PCD, the use of V/Q scans is not included in recent PCD guidelines. While radioaerosol clearance studies have proven valuable for diagnosing ciliary dysfunction [</styled-content>
+<xref rid="r26" ref-type="bibr">26</xref>
+<styled-content style="background:other">], few studies have examined the use of standard V/Q scans to evaluate lung function or progression. The findings presented in this study begin to fill this knowledge gap by characterizing typical V/Q scan patterns in genetically defined patients with PCD and demonstrating their relationship with clinical and structural markers of disease currently used in clinical practice.</styled-content>
+</p><p>
+<styled-content style="background:other">This study has several notable strengths. Our study focuses on a well-defined genetic subgroup of PCD with a single pathogenic genetic variant. The uniformity presented in this study minimizes genetic heterogeneity as a confounding factor. The results allow for more precise interpretation of clinical, functional, and imaging findings of this PCD cohort. The comparison of different variables, including chest CT imaging and FEV<sub>1</sub>, offers a complementary perspective on PCD severity. The inclusion of pediatric and adult patients across different clinical presentations provides age-related trends in pulmonary function decline. Also, structural damage and physiologic impairment, particularly in relation to chronic infection status with <italic toggle="yes">P. aeruginosa</italic> or other PCD-related pathogens was explored. This characterization enhances the relevance and interpretability of our findings within the context of genotype-specific disease progression in PCD. Apart from the sample size and the possible generalizability of the findings, the absence of semi-quantitative scoring for V/Q abnormalities and the lack of longitudinal follow-up precluded the assessment of temporal changes or treatment response at the individual level. Future studies may use quantitative methods to identify statistical differences and validate results in cohorts with PCD genetic diversity.</styled-content>
+</p><p>
+<styled-content style="background:other">The possible integration of V/Q scans with advanced functional imaging modalities, such as hyperpolarized gas MRI or dynamic V/Q MRI, may offer additional physiological insights into regional lung dysfunction in patients with PCD. Each multimodal approach in physiologic studies and imaging could ultimately support the development of precision medicine strategies in PCD. The final goal should be to enable genotype-informed treatment selection and dynamic monitoring of disease progression and therapeutic response over time.</styled-content>
+</p></sec><sec sec-type="conclusions"><title>
+<styled-content style="background:other">CONCLUSION</styled-content>
+</title><p>
+<styled-content style="background:other">A progressive age-related physiological and anatomical lung impairment was observed in patients with PCD carrying the homozygous <italic toggle="yes">RSPH4A</italic> [c.921+3_921+6
+delAAGT] genetic variant. This analysis revealed a possible pattern of declining FEV<sub>1</sub>, increasing bronchiectasis on chest CT scans, and worsening V/Q mismatch on scans. Moreover, V/Q scans were able to identify physiological abnormalities even in children with relatively preserved spirometry. These findings highlight the potential utility of V/Q scans as a tool for regional lung dysfunction detection. V/Q scans may support the role of current imaging modalities and PFTs in the longitudinal monitoring of PCD progression. Additional prospective studies are needed to define its prognostic value and potential to guide personalized clinical management in PCD.</styled-content>
+</p></sec></body><back><ack><title>ACKNOWLEDGEMENTS</title><p>Declared none.</p></ack><sec sec-type="authors-contributions"><title>AUTHORS’ CONTRIBUTIONS</title><p>The authors confirm contribution to the paper as follows: W.D.-R.: Conceptualization; G.R.-R.: Methodology; G.R.-R., G.R.-O.: Software; G.R.-R., G.R.-O. and W.D.-R.: Validation, G.R.-R.: Formal analysis; W.D.-R: Investigation; M.J.R.-B., W.D.-R, R.A.M.: Resources; G.R.-R.: Data curation; G.R.-R.: Writing-original draft preparation; G.R.-R., G.R.-O.: Writing-review and editing; G.R.-R., G.R.-O., W.D.-R.: Visualization; W.D.-R., R.A.M.: Supervision; W.D.-R.: Funding acquisition. All authors have read and agreed to the published version of the manuscript.</p></sec><glossary><title>LIST OF ABBREVIATIONS</title><def-list><def-item><term>PCD</term><def><p>Primary Ciliary Dyskinesia</p></def></def-item><def-item><term>PFTs</term><def><p>Pulmonary Function Tests</p></def></def-item><def-item><term>V/Q</term><def><p>Ventilation/Perfusion</p></def></def-item><def-item><term>CT</term><def><p>Computed Tomography</p></def></def-item><def-item><term>
+<italic toggle="yes">RSPH4A</italic>
+</term><def><p>Radial Spoke Head Component 4A</p></def></def-item><def-item><term>
+<italic toggle="yes">B. cepacia</italic>
+</term><def><p>Burkholderia cepacia</p></def></def-item><def-item><term>
+<italic toggle="yes">H. parainfluenzae</italic>
+</term><def><p>Haemophilus parainfluenzae</p></def></def-item><def-item><term>
+<italic toggle="yes">P. aeruginosa</italic>
+</term><def><p>Pseudomonas aeruginosa</p></def></def-item></def-list></glossary><sec sec-type="ethics-approval"><title>ETHICS APPROVAL AND CONSENT TO PARTICIPATE</title><p>The study was approved by the Institutional Review Board of Ponce Health Sciences University, USA (Protocol #2309163682) on February 5, 2024.</p></sec><sec sec-type="ethics-statement"><title>HUMAN AND ANIMAL RIGHTS</title><p>All procedures performed in studies involving human participants were in accordance with the ethical standards of institutional and/or research committee and with the 1975 Declaration of Helsinki, as revised in 2013.</p></sec><sec sec-type="ethics-consent-to-publish"><title>CONSENT FOR PUBLICATION</title><p>The consent was waived rephrase due to the retrospective nature of our study. No individual data, personal information, samples or audio-video material were included in this study.</p></sec><sec sec-type="standards-of-reporting"><title>STANDARDS OF REPORTING</title><p>STROBE guidelines were followed.</p></sec><sec sec-type="data-availability"><title>AVAILABILITY OF DATA AND MATERIALS</title><p>The data that support the findings of this study are available from the corresponding author, [G.R.-R.], on special request.</p></sec><sec sec-type="funding-statement"><title>FUNDING</title><p>This research was funded by the Research Centers in Minority Institutions (RCMI) Center for Research Resources Grant and the Molecular and Genomics Core #U54MD007579 and the PR-INBRE Developmental Research Project Program (DRPP) #5P20GM103475-21.</p></sec><sec sec-type="COI-statement"><title>CONFLICT OF INTEREST</title><p>The authors declare no conflict of interest, financial or otherwise.</p></sec><ref-list><title>REFERENCES</title><ref id="r1"><label>1</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Wee</surname><given-names>W.B.</given-names></name>
+<name name-style="western"><surname>Kinghorn</surname><given-names>B.</given-names></name>
+<name name-style="western"><surname>Davis</surname><given-names>S.D.</given-names></name>
+<name name-style="western"><surname>Ferkol</surname><given-names>T.W.</given-names></name>
+<name name-style="western"><surname>Shapiro</surname><given-names>A.J.</given-names></name>
+</person-group><article-title>Primary ciliary Dyskinesia.</article-title><source>Pediatrics</source><year>2024</year><volume>153</volume><issue>6</issue><fpage>e2023063064</fpage><pub-id pub-id-type="doi">10.1542/peds.2023-063064</pub-id><pub-id pub-id-type="pmid">38695103</pub-id><pub-id pub-id-type="pmcid">PMC11153322</pub-id></element-citation></ref><ref id="r2"><label>2</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Mullowney</surname><given-names>T.</given-names></name>
+<name name-style="western"><surname>Manson</surname><given-names>D.</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>R.</given-names></name>
+<name name-style="western"><surname>Stephens</surname><given-names>D.</given-names></name>
+<name name-style="western"><surname>Shah</surname><given-names>V.</given-names></name>
+<name name-style="western"><surname>Dell</surname><given-names>S.</given-names></name>
+</person-group><article-title>Primary ciliary dyskinesia and neonatal respiratory distress.</article-title><source>Pediatrics</source><year>2014</year><volume>134</volume><issue>6</issue><fpage>1160</fpage><lpage>1166</lpage><pub-id pub-id-type="doi">10.1542/peds.2014-0808</pub-id><pub-id pub-id-type="pmid">25422025</pub-id><pub-id pub-id-type="pmcid">PMC4243067</pub-id></element-citation></ref><ref id="r3"><label>3</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Goutaki</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Shoemark</surname><given-names>A.</given-names></name>
+</person-group><article-title>Diagnosis of primary ciliary dyskinesia.</article-title><source>Clin. Chest Med.</source><year>2022</year><volume>43</volume><issue>1</issue><fpage>127</fpage><lpage>140</lpage><pub-id pub-id-type="doi">10.1016/j.ccm.2021.11.008</pub-id><pub-id pub-id-type="pmid">35236553</pub-id></element-citation></ref><ref id="r4"><label>4</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Shapiro</surname><given-names>A.J.</given-names></name>
+<name name-style="western"><surname>Dell</surname><given-names>S.D.</given-names></name>
+<name name-style="western"><surname>Gaston</surname><given-names>B.</given-names></name>
+<name name-style="western"><surname>O’Connor</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Marozkina</surname><given-names>N.</given-names></name>
+<name name-style="western"><surname>Manion</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Hazucha</surname><given-names>M.J.</given-names></name>
+<name name-style="western"><surname>Leigh</surname><given-names>M.W.</given-names></name>
+</person-group><article-title>Nasal Nitric Oxide measurement in primary ciliary dyskinesia. A technical paper on standardized testing protocols.</article-title><source>Ann. Am. Thorac. Soc.</source><year>2020</year><volume>17</volume><issue>2</issue><fpage>e1</fpage><lpage>e12</lpage><pub-id pub-id-type="doi">10.1513/AnnalsATS.201904-347OT</pub-id><pub-id pub-id-type="pmid">31770003</pub-id><pub-id pub-id-type="pmcid">PMC6993796</pub-id></element-citation></ref><ref id="r5"><label>5</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Rezaei</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Soheili</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Ziai</surname><given-names>S.A.</given-names></name>
+<name name-style="western"><surname>Fakharian</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Toreyhi</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Pourabdollah</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Ghorbani</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Karimi-Galougahi</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Mahdaviani</surname><given-names>S.A.</given-names></name>
+<name name-style="western"><surname>Hasanzad</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Eslaminejad</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Ghaffaripour</surname><given-names>H.A.</given-names></name>
+<name name-style="western"><surname>Mahmoudian</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Rodafshani</surname><given-names>Z.</given-names></name>
+<name name-style="western"><surname>Mirenayat</surname><given-names>M.S.</given-names></name>
+<name name-style="western"><surname>Varahram</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Marjani</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Tabarsi</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Mansouri</surname><given-names>D.</given-names></name>
+<name name-style="western"><surname>Jamaati</surname><given-names>H.R.</given-names></name>
+<name name-style="western"><surname>Velayati</surname><given-names>A.A.</given-names></name>
+</person-group><article-title>Transmission electron microscopy study of suspected primary ciliary dyskinesia patients.</article-title><source>Sci. Rep.</source><year>2022</year><volume>12</volume><issue>1</issue><fpage>2375</fpage><pub-id pub-id-type="doi">10.1038/s41598-022-06370-w</pub-id><pub-id pub-id-type="pmid">35149751</pub-id><pub-id pub-id-type="pmcid">PMC8837606</pub-id></element-citation></ref><ref id="r6"><label>6</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>De Jesús-Rojas</surname><given-names>W.</given-names></name>
+<name name-style="western"><surname>Demetriou</surname><given-names>Z.J.</given-names></name>
+<name name-style="western"><surname>Muñiz-Hernández</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Rosario-Ortiz</surname><given-names>G.</given-names></name>
+<name name-style="western"><surname>Quiñones</surname><given-names>F.M.</given-names></name>
+<name name-style="western"><surname>Ramos-Benitez</surname><given-names>M.J.</given-names></name>
+<name name-style="western"><surname>Mosquera</surname><given-names>R.A.</given-names></name>
+</person-group><article-title>Advancing primary ciliary dyskinesia diagnosis through high-speed video microscopy analysis.</article-title><source>Cells</source><year>2024</year><volume>13</volume><issue>7</issue><fpage>567</fpage><pub-id pub-id-type="doi">10.3390/cells13070567</pub-id><pub-id pub-id-type="pmid">38607006</pub-id><pub-id pub-id-type="pmcid">PMC11011699</pub-id></element-citation></ref><ref id="r7"><label>7</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Horani</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Ferkol</surname><given-names>T.W.</given-names></name>
+<name name-style="western"><surname>Dutcher</surname><given-names>S.K.</given-names></name>
+<name name-style="western"><surname>Brody</surname><given-names>S.L.</given-names></name>
+</person-group><article-title>Genetics and biology of primary ciliary dyskinesia.</article-title><source>Paediatr. Respir. Rev.</source><year>2016</year><volume>18</volume><fpage>18</fpage><lpage>24</lpage><pub-id pub-id-type="pmid">26476603</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.prrv.2015.09.001</pub-id><pub-id pub-id-type="pmcid">PMC4864047</pub-id></element-citation></ref><ref id="r8"><label>8</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>De Jesús-Rojas</surname><given-names>W.</given-names></name>
+<name name-style="western"><surname>Reyes De Jesús</surname><given-names>D.</given-names></name>
+<name name-style="western"><surname>Nieves</surname><given-names>A.M.</given-names></name>
+<name name-style="western"><surname>Mosquera</surname><given-names>R.A.</given-names></name>
+<name name-style="western"><surname>Martinez-Cruzado</surname><given-names>J.C.</given-names></name>
+</person-group><article-title>Primary ciliary dyskinesia: Ancestral Haplotypes analysis of the RSPH4A founder mutation in Puerto Rico.</article-title><source>Cureus</source><year>2021</year><volume>13</volume><issue>9</issue><fpage>e17673</fpage><pub-id pub-id-type="doi">10.7759/cureus.17673</pub-id><pub-id pub-id-type="pmid">34513534</pub-id><pub-id pub-id-type="pmcid">PMC8415044</pub-id></element-citation></ref><ref id="r9"><label>9</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>De Jesús-Rojas</surname><given-names>W.</given-names></name>
+<name name-style="western"><surname>Meléndez-Montañez</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Muñiz-Hernández</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Marra-Nazario</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Alvarado-Huerta</surname><given-names>F.</given-names></name>
+<name name-style="western"><surname>Santos-López</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Ramos-Benitez</surname><given-names>M.J.</given-names></name>
+<name name-style="western"><surname>Mosquera</surname><given-names>R.A.</given-names></name>
+</person-group><article-title>The <italic toggle="yes">RSPH4A</italic> gene in primary ciliary dyskinesia.</article-title><source>Int. J. Mol. Sci.</source><year>2023</year><volume>24</volume><issue>3</issue><fpage>1936</fpage><pub-id pub-id-type="doi">10.3390/ijms24031936</pub-id><pub-id pub-id-type="pmid">36768259</pub-id><pub-id pub-id-type="pmcid">PMC9915723</pub-id></element-citation></ref><ref id="r10"><label>10</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>De Jesús-Rojas</surname><given-names>W.</given-names></name>
+<name name-style="western"><surname>Shapiro</surname><given-names>A.J.</given-names></name>
+<name name-style="western"><surname>Shoemark</surname><given-names>A.</given-names></name>
+</person-group><article-title>Respiratory aspects of primary ciliary dyskinesia.</article-title><source>Clin. Chest Med.</source><year>2024</year><volume>45</volume><issue>3</issue><fpage>717</fpage><lpage>728</lpage><pub-id pub-id-type="doi">10.1016/j.ccm.2024.02.020</pub-id><pub-id pub-id-type="pmid">39069333</pub-id></element-citation></ref><ref id="r11"><label>11</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Halbeisen</surname><given-names>F.S.</given-names></name>
+<name name-style="western"><surname>Goutaki</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Spycher</surname><given-names>B.D.</given-names></name>
+<name name-style="western"><surname>Amirav</surname><given-names>I.</given-names></name>
+<name name-style="western"><surname>Behan</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Boon</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Hogg</surname><given-names>C.</given-names></name>
+<name name-style="western"><surname>Casaulta</surname><given-names>C.</given-names></name>
+<name name-style="western"><surname>Crowley</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Haarman</surname><given-names>E.G.</given-names></name>
+<name name-style="western"><surname>Karadag</surname><given-names>B.</given-names></name>
+<name name-style="western"><surname>Koerner-Rettberg</surname><given-names>C.</given-names></name>
+<name name-style="western"><surname>Loebinger</surname><given-names>M.R.</given-names></name>
+<name name-style="western"><surname>Mazurek</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Morgan</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Nielsen</surname><given-names>K.G.</given-names></name>
+<name name-style="western"><surname>Omran</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Santamaria</surname><given-names>F.</given-names></name>
+<name name-style="western"><surname>Schwerk</surname><given-names>N.</given-names></name>
+<name name-style="western"><surname>Thouvenin</surname><given-names>G.</given-names></name>
+<name name-style="western"><surname>Yiallouros</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Lucas</surname><given-names>J.S.</given-names></name>
+<name name-style="western"><surname>Latzin</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Kuehni</surname><given-names>C.E.</given-names></name>
+</person-group><article-title>Lung function in patients with primary ciliary dyskinesia: an iPCD Cohort study.</article-title><source>Eur. Respir. J.</source><year>2018</year><volume>52</volume><issue>2</issue><fpage>1801040</fpage><pub-id pub-id-type="doi">10.1183/13993003.01040-2018</pub-id><pub-id pub-id-type="pmid">30049738</pub-id></element-citation></ref><ref id="r12"><label>12</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>De Jesús-Rojas</surname><given-names>W.</given-names></name>
+<name name-style="western"><surname>Reyes-Peña</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Muñiz-Hernández</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Quiles Ruiz de Porras</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Meléndez-Montañez</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Ramos-Benitez</surname><given-names>M.J.</given-names></name>
+<name name-style="western"><surname>Mosquera</surname><given-names>R.A.</given-names></name>
+</person-group><article-title>Bronchiectasis assessment in primary ciliary dyskinesia: A non-invasive approach using forced oscillation technique.</article-title><source>Diagnostics</source><year>2023</year><volume>13</volume><issue>13</issue><fpage>2287</fpage><pub-id pub-id-type="doi">10.3390/diagnostics13132287</pub-id><pub-id pub-id-type="pmid">37443681</pub-id><pub-id pub-id-type="pmcid">PMC10340430</pub-id></element-citation></ref><ref id="r13"><label>13</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kennedy</surname><given-names>M.P.</given-names></name>
+<name name-style="western"><surname>Noone</surname><given-names>P.G.</given-names></name>
+<name name-style="western"><surname>Leigh</surname><given-names>M.W.</given-names></name>
+<name name-style="western"><surname>Zariwala</surname><given-names>M.A.</given-names></name>
+<name name-style="western"><surname>Minnix</surname><given-names>S.L.</given-names></name>
+<name name-style="western"><surname>Knowles</surname><given-names>M.R.</given-names></name>
+<name name-style="western"><surname>Molina</surname><given-names>P.L.</given-names></name>
+</person-group><article-title>High-resolution CT of patients with primary ciliary dyskinesia.</article-title><source>AJR Am. J. Roentgenol.</source><year>2007</year><volume>188</volume><issue>5</issue><fpage>1232</fpage><lpage>1238</lpage><pub-id pub-id-type="doi">10.2214/AJR.06.0965</pub-id><pub-id pub-id-type="pmid">17449765</pub-id></element-citation></ref><ref id="r14"><label>14</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Itti</surname><given-names>E.</given-names></name>
+<name name-style="western"><surname>Fauroux</surname><given-names>B.</given-names></name>
+<name name-style="western"><surname>Pigeot</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Isabey</surname><given-names>D.</given-names></name>
+<name name-style="western"><surname>Clement</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Evangelista</surname><given-names>E.</given-names></name>
+<name name-style="western"><surname>Harf</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Meignan</surname><given-names>M.</given-names></name>
+</person-group><article-title>Quantitative lung perfusion scan as a predictor of aerosol distribution heterogeneity and disease severity in children with cystic fibrosis.</article-title><source>Nucl. Med. Commun.</source><year>2004</year><volume>25</volume><issue>6</issue><fpage>563</fpage><lpage>569</lpage><pub-id pub-id-type="doi">10.1097/01.mnm.0000126508.96340.1d</pub-id><pub-id pub-id-type="pmid">15167515</pub-id></element-citation></ref><ref id="r15"><label>15</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Mortensen</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Berg</surname><given-names>R.M.G.</given-names></name>
+</person-group><article-title>Lung Scintigraphy in COPD.</article-title><source>Semin. Nucl. Med.</source><year>2019</year><volume>49</volume><issue>1</issue><fpage>16</fpage><lpage>21</lpage><pub-id pub-id-type="doi">10.1053/j.semnuclmed.2018.10.010</pub-id><pub-id pub-id-type="pmid">30545511</pub-id></element-citation></ref><ref id="r16"><label>16</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Costello</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Gupta</surname><given-names>K.B.</given-names></name>
+</person-group><article-title>Pulmonary embolism: imaging modalities--V/Q scan, spiral (helical) CT, and MRI.</article-title><source>Semin. Vasc. Med.</source><year>2001</year><volume>1</volume><issue>2</issue><fpage>155</fpage><lpage>164</lpage><pub-id pub-id-type="doi">10.1055/s-2001-18483</pub-id><pub-id pub-id-type="pmid">15199498</pub-id></element-citation></ref><ref id="r17"><label>17</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Stanojevic</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Kaminsky</surname><given-names>D.A.</given-names></name>
+<name name-style="western"><surname>Miller</surname><given-names>M.R.</given-names></name>
+<name name-style="western"><surname>Thompson</surname><given-names>B.</given-names></name>
+<name name-style="western"><surname>Aliverti</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Barjaktarevic</surname><given-names>I.</given-names></name>
+<name name-style="western"><surname>Cooper</surname><given-names>B.G.</given-names></name>
+<name name-style="western"><surname>Culver</surname><given-names>B.</given-names></name>
+<name name-style="western"><surname>Derom</surname><given-names>E.</given-names></name>
+<name name-style="western"><surname>Hall</surname><given-names>G.L.</given-names></name>
+<name name-style="western"><surname>Hallstrand</surname><given-names>T.S.</given-names></name>
+<name name-style="western"><surname>Leuppi</surname><given-names>J.D.</given-names></name>
+<name name-style="western"><surname>MacIntyre</surname><given-names>N.</given-names></name>
+<name name-style="western"><surname>McCormack</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Rosenfeld</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Swenson</surname><given-names>E.R.</given-names></name>
+</person-group><article-title>ERS/ATS technical standard on interpretive strategies for routine lung function tests.</article-title><source>Eur. Respir. J.</source><year>2022</year><volume>60</volume><issue>1</issue><fpage>2101499</fpage><pub-id pub-id-type="doi">10.1183/13993003.01499-2021</pub-id><pub-id pub-id-type="pmid">34949706</pub-id></element-citation></ref><ref id="r18"><label>18</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Dunham-Snary</surname><given-names>K.J.</given-names></name>
+<name name-style="western"><surname>Wu</surname><given-names>D.</given-names></name>
+<name name-style="western"><surname>Sykes</surname><given-names>E.A.</given-names></name>
+<name name-style="western"><surname>Thakrar</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Parlow</surname><given-names>L.R.G.</given-names></name>
+<name name-style="western"><surname>Mewburn</surname><given-names>J.D.</given-names></name>
+<name name-style="western"><surname>Parlow</surname><given-names>J.L.</given-names></name>
+<name name-style="western"><surname>Archer</surname><given-names>S.L.</given-names></name>
+</person-group><article-title>Hypoxic pulmonary vasoconstriction.</article-title><source>Chest</source><year>2017</year><volume>151</volume><issue>1</issue><fpage>181</fpage><lpage>192</lpage><pub-id pub-id-type="doi">10.1016/j.chest.2016.09.001</pub-id><pub-id pub-id-type="pmid">27645688</pub-id><pub-id pub-id-type="pmcid">PMC5310129</pub-id></element-citation></ref><ref id="r19"><label>19</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Gustafsson</surname><given-names>P.M.</given-names></name>
+<name name-style="western"><surname>Aurora</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Lindblad</surname><given-names>A.</given-names></name>
+</person-group><article-title>Evaluation of ventilation maldistribution as an early indicator of lung disease in children with cystic fibrosis.</article-title><source>Eur. Respir. J.</source><year>2003</year><volume>22</volume><issue>6</issue><fpage>972</fpage><lpage>979</lpage><pub-id pub-id-type="doi">10.1183/09031936.03.00049502</pub-id><pub-id pub-id-type="pmid">14680088</pub-id></element-citation></ref><ref id="r20"><label>20</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Hwang</surname><given-names>H.J.</given-names></name>
+<name name-style="western"><surname>Lee</surname><given-names>S.M.</given-names></name>
+<name name-style="western"><surname>Seo</surname><given-names>J.B.</given-names></name>
+<name name-style="western"><surname>Lee</surname><given-names>J.S.</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>N.</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>C.</given-names></name>
+<name name-style="western"><surname>Oh</surname><given-names>S.Y.</given-names></name>
+<name name-style="western"><surname>Lee</surname><given-names>S.W.</given-names></name>
+</person-group><article-title>Assessment Of changes in regional xenon-ventilation, perfusion, and ventilation-perfusion mismatch using dual-energy computed tomography after pharmacological treatment in patients with chronic obstructive pulmonary disease: Visual And quantitative analysis.</article-title><source>Int. J. Chron. Obstruct. Pulmon. Dis.</source><year>2019</year><volume>14</volume><fpage>2195</fpage><lpage>2203</lpage><pub-id pub-id-type="doi">10.2147/COPD.S210555</pub-id><pub-id pub-id-type="pmid">31576116</pub-id><pub-id pub-id-type="pmcid">PMC6768130</pub-id></element-citation></ref><ref id="r21"><label>21</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Roach</surname><given-names>P.J.</given-names></name>
+<name name-style="western"><surname>Bailey</surname><given-names>D.L.</given-names></name>
+<name name-style="western"><surname>Harris</surname><given-names>B.E.</given-names></name>
+</person-group><article-title>Enhancing lung scintigraphy with single-photon emission computed tomography.</article-title><source>Semin. Nucl. Med.</source><year>2008</year><volume>38</volume><issue>6</issue><fpage>441</fpage><lpage>449</lpage><pub-id pub-id-type="doi">10.1053/j.semnuclmed.2008.06.002</pub-id><pub-id pub-id-type="pmid">19331838</pub-id></element-citation></ref><ref id="r22"><label>22</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Wucherpfennig</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Wuennemann</surname><given-names>F.</given-names></name>
+<name name-style="western"><surname>Eichinger</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Schmitt</surname><given-names>N.</given-names></name>
+<name name-style="western"><surname>Seitz</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Baumann</surname><given-names>I.</given-names></name>
+<name name-style="western"><surname>Roehmel</surname><given-names>J.F.</given-names></name>
+<name name-style="western"><surname>Stahl</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Hämmerling</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Chung</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Schenk</surname><given-names>J.P.</given-names></name>
+<name name-style="western"><surname>Alrajab</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Kauczor</surname><given-names>H.U.</given-names></name>
+<name name-style="western"><surname>Mall</surname><given-names>M.A.</given-names></name>
+<name name-style="western"><surname>Wielpütz</surname><given-names>M.O.</given-names></name>
+<name name-style="western"><surname>Sommerburg</surname><given-names>O.</given-names></name>
+</person-group><article-title>Magnetic resonance imaging of pulmonary and paranasal sinus abnormalities in children with primary ciliary dyskinesia compared to children with cystic fibrosis.</article-title><source>Ann. Am. Thorac. Soc.</source><year>2024</year><volume>21</volume><issue>3</issue><fpage>438</fpage><lpage>448</lpage><pub-id pub-id-type="doi">10.1513/AnnalsATS.202305-453OC</pub-id><pub-id pub-id-type="pmid">38206973</pub-id></element-citation></ref><ref id="r23"><label>23</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Smith</surname><given-names>L.J.</given-names></name>
+<name name-style="western"><surname>West</surname><given-names>N.</given-names></name>
+<name name-style="western"><surname>Hughes</surname><given-names>D.</given-names></name>
+<name name-style="western"><surname>Marshall</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Johns</surname><given-names>C.S.</given-names></name>
+<name name-style="western"><surname>Stewart</surname><given-names>N.J.</given-names></name>
+<name name-style="western"><surname>Chan</surname><given-names>H.F.</given-names></name>
+<name name-style="western"><surname>Rao</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Capener</surname><given-names>D.J.</given-names></name>
+<name name-style="western"><surname>Bray</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Collier</surname><given-names>G.J.</given-names></name>
+<name name-style="western"><surname>Hughes</surname><given-names>P.J.C.</given-names></name>
+<name name-style="western"><surname>Norquay</surname><given-names>G.</given-names></name>
+<name name-style="western"><surname>Schofield</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Chetcuti</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Moya</surname><given-names>E.</given-names></name>
+<name name-style="western"><surname>Wild</surname><given-names>J.M.</given-names></name>
+</person-group><article-title>Imaging lung function abnormalities in primary ciliary dyskinesia using hyperpolarized gas ventilation MRI.</article-title><source>Ann. Am. Thorac. Soc.</source><year>2018</year><volume>15</volume><issue>12</issue><fpage>1487</fpage><lpage>1490</lpage><pub-id pub-id-type="doi">10.1513/AnnalsATS.201711-890RL</pub-id><pub-id pub-id-type="pmid">29684285</pub-id><pub-id pub-id-type="pmcid">PMC6322019</pub-id></element-citation></ref><ref id="r24"><label>24</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Stanchina</surname><given-names>M.L.</given-names></name>
+<name name-style="western"><surname>Tantisira</surname><given-names>K.G.</given-names></name>
+<name name-style="western"><surname>Aquino</surname><given-names>S.L.</given-names></name>
+<name name-style="western"><surname>Wain</surname><given-names>J.C.</given-names></name>
+<name name-style="western"><surname>Ginns</surname><given-names>L.C.</given-names></name>
+</person-group><article-title>Association of lung perfusion disparity and mortality in patients with cystic fibrosis awaiting lung transplantation.</article-title><source>J. Heart Lung Transplant.</source><year>2002</year><volume>21</volume><issue>2</issue><fpage>217</fpage><lpage>225</lpage><pub-id pub-id-type="doi">10.1016/S1053-2498(01)00376-X</pub-id><pub-id pub-id-type="pmid">11834350</pub-id></element-citation></ref><ref id="r25"><label>25</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kristiansen</surname><given-names>J.F.</given-names></name>
+<name name-style="western"><surname>Perch</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Iversen</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Krakauer</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Mortensen</surname><given-names>J.</given-names></name>
+</person-group><article-title>Lobar quantification by Ventilation/Perfusion SPECT/CT in patients with severe emphysema undergoing lung volume reduction with endobronchial valves.</article-title><source>Respiration</source><year>2019</year><volume>98</volume><issue>3</issue><fpage>230</fpage><lpage>238</lpage><pub-id pub-id-type="doi">10.1159/000500407</pub-id><pub-id pub-id-type="pmid">31167210</pub-id></element-citation></ref><ref id="r26"><label>26</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Marthin</surname><given-names>J.K.</given-names></name>
+<name name-style="western"><surname>Mortensen</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Pressler</surname><given-names>T.</given-names></name>
+<name name-style="western"><surname>Nielsen</surname><given-names>K.G.</given-names></name>
+</person-group><article-title>Pulmonary radioaerosol mucociliary clearance in diagnosis of primary ciliary dyskinesia.</article-title><source>Chest</source><year>2007</year><volume>132</volume><issue>3</issue><fpage>966</fpage><lpage>976</lpage><pub-id pub-id-type="doi">10.1378/chest.06-2951</pub-id><pub-id pub-id-type="pmid">17646235</pub-id></element-citation></ref></ref-list></back><floats-group><fig position="float" id="F1" fig-type="figure" orientation="portrait"><label>Fig. (1)</label><caption><p>Pulmonary Function Testing, Chest CT Imaging, and Ventilation/perfusion (V/Q) Scans in Pediatric and Adult Patients with Primary Ciliary Dyskinesia (PCD) carrying the Homozygous <italic toggle="yes">RSPH4A</italic> [c.921+3_921+6delAAGT] Genetic Variant. Each panel includes FEV<sub>1</sub> values, coronal or axial chest CT images, and posterior V/Q scan views. Tc-99m DTPA was used for ventilation, and Tc-99m MAA for perfusion. A progressive decline in lung function is observed across age groups, with worsening FEV<sub>1</sub> values and increasingly severe bronchiectasis on CT scans. V/Q scans demonstrate a corresponding increase in ventilation–perfusion defects, particularly in the lower lobes.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TORMJ-20-E18743064429529_F1.jpg"/></fig><fig position="float" id="F2" fig-type="figure" orientation="portrait"><label>Fig. (2)</label><caption><p>Ventilation/perfusion (V/Q) scans in Pediatric and Adult Patients with Primary Ciliary Dyskinesia (PCD) carrying the homozygous <italic toggle="yes">RSPH4A</italic> [c.921+3_921+6delAAGT] genetic variant. Representative planar V/Q scan images from children, adolescents, and adults with genetically confirmed PCD are shown in Anterior (ANT), Posterior (POST), Right Posterior Oblique (RPO), and Left Posterior Oblique (LPO) projections.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TORMJ-20-E18743064429529_F2.jpg"/></fig><table-wrap position="float" id="T1" orientation="portrait"><label>Table 1</label><caption><p>
+<styled-content style="background:other">Clinical and demographic characteristics: Demographic data, clinical parameters, and imaging findings of ten patients with PCD.</styled-content>
+</p></caption><table frame="border" rules="all" width="100%"><thead><tr><th valign="middle" align="center" scope="col" rowspan="1" colspan="1">
+<bold>Patient ID</bold>
+</th><th valign="middle" align="center" scope="col" rowspan="1" colspan="1">
+<bold>Age (years)</bold>
+</th><th valign="middle" align="center" scope="col" rowspan="1" colspan="1">
+<bold>Sex</bold>
+</th><th valign="middle" align="center" scope="col" rowspan="1" colspan="1">
+<bold>FEV<sub>1</sub> (%)</bold>
+</th><th valign="middle" align="center" scope="col" rowspan="1" colspan="1">
+<bold>Infection Status</bold>
+</th><th valign="middle" align="center" scope="col" rowspan="1" colspan="1">
+<bold>Bronchiectasis (chest CT scan)</bold>
+</th><th valign="middle" align="center" scope="col" rowspan="1" colspan="1">
+<bold>V/Q Scan Findings</bold>
+</th></tr></thead><tbody><tr><td valign="middle" align="center" scope="row" rowspan="1" colspan="1">PCD-01</td><td valign="middle" align="center" rowspan="1" colspan="1">11</td><td valign="middle" align="center" rowspan="1" colspan="1">Male</td><td valign="middle" align="center" rowspan="1" colspan="1">48</td><td valign="middle" align="center" rowspan="1" colspan="1">
+<italic toggle="yes">B. cepacia</italic>
+</td><td valign="middle" align="center" rowspan="1" colspan="1">Moderate</td><td valign="middle" align="center" rowspan="1" colspan="1">Patchy lower lobe defects</td></tr><tr><td valign="middle" align="center" scope="row" rowspan="1" colspan="1">PCD-02</td><td valign="middle" align="center" rowspan="1" colspan="1">12</td><td valign="middle" align="center" rowspan="1" colspan="1">Male</td><td valign="middle" align="center" rowspan="1" colspan="1">66</td><td valign="middle" align="center" rowspan="1" colspan="1">
+<italic toggle="yes">H. parainfluenzae</italic>
+</td><td valign="middle" align="center" rowspan="1" colspan="1">Mild</td><td valign="middle" align="center" rowspan="1" colspan="1">Mild peripheral defects</td></tr><tr><td valign="middle" align="center" scope="row" rowspan="1" colspan="1">PCD-03</td><td valign="middle" align="center" rowspan="1" colspan="1">15</td><td valign="middle" align="center" rowspan="1" colspan="1">Female</td><td valign="middle" align="center" rowspan="1" colspan="1">73</td><td valign="middle" align="center" rowspan="1" colspan="1">
+<italic toggle="yes">P. aeruginosa</italic>
+</td><td valign="middle" align="center" rowspan="1" colspan="1">Mild</td><td valign="middle" align="center" rowspan="1" colspan="1">Moderate mismatch</td></tr><tr><td valign="middle" align="center" scope="row" rowspan="1" colspan="1">PCD-04</td><td valign="middle" align="center" rowspan="1" colspan="1">18</td><td valign="middle" align="center" rowspan="1" colspan="1">Female</td><td valign="middle" align="center" rowspan="1" colspan="1">66</td><td valign="middle" align="center" rowspan="1" colspan="1">
+<italic toggle="yes">P. aeruginosa</italic>
+</td><td valign="middle" align="center" rowspan="1" colspan="1">Moderate</td><td valign="middle" align="center" rowspan="1" colspan="1">Moderate mismatch</td></tr><tr><td valign="middle" align="center" scope="row" rowspan="1" colspan="1">PCD-05</td><td valign="middle" align="center" rowspan="1" colspan="1">20</td><td valign="middle" align="center" rowspan="1" colspan="1">Female</td><td valign="middle" align="center" rowspan="1" colspan="1">58</td><td valign="middle" align="center" rowspan="1" colspan="1">
+<italic toggle="yes">P. aeruginosa</italic>
+</td><td valign="middle" align="center" rowspan="1" colspan="1">Moderate</td><td valign="middle" align="center" rowspan="1" colspan="1">Moderate mismatch</td></tr><tr><td valign="middle" align="center" scope="row" rowspan="1" colspan="1">PCD-06</td><td valign="middle" align="center" rowspan="1" colspan="1">34</td><td valign="middle" align="center" rowspan="1" colspan="1">Female</td><td valign="middle" align="center" rowspan="1" colspan="1">39</td><td valign="middle" align="center" rowspan="1" colspan="1">
+<italic toggle="yes">P. aeruginosa</italic>
+</td><td valign="middle" align="center" rowspan="1" colspan="1">Severe</td><td valign="middle" align="center" rowspan="1" colspan="1">Bibasilar defects</td></tr><tr><td valign="middle" align="center" scope="row" rowspan="1" colspan="1">PCD-07</td><td valign="middle" align="center" rowspan="1" colspan="1">40</td><td valign="middle" align="center" rowspan="1" colspan="1">Female</td><td valign="middle" align="center" rowspan="1" colspan="1">42</td><td valign="middle" align="center" rowspan="1" colspan="1">
+<italic toggle="yes">P. aeruginosa</italic>
+</td><td valign="middle" align="center" rowspan="1" colspan="1">Severe</td><td valign="middle" align="center" rowspan="1" colspan="1">Bibasilar defects</td></tr><tr><td valign="middle" align="center" scope="row" rowspan="1" colspan="1">PCD-08</td><td valign="middle" align="center" rowspan="1" colspan="1">42</td><td valign="middle" align="center" rowspan="1" colspan="1">Female</td><td valign="middle" align="center" rowspan="1" colspan="1">53</td><td valign="middle" align="center" rowspan="1" colspan="1">
+<italic toggle="yes">P. aeruginosa</italic>
+</td><td valign="middle" align="center" rowspan="1" colspan="1">Severe</td><td valign="middle" align="center" rowspan="1" colspan="1">Bibasilar defects</td></tr><tr><td valign="middle" align="center" scope="row" rowspan="1" colspan="1">PCD-09</td><td valign="middle" align="center" rowspan="1" colspan="1">55</td><td valign="middle" align="center" rowspan="1" colspan="1">Female</td><td valign="middle" align="center" rowspan="1" colspan="1">51</td><td valign="middle" align="center" rowspan="1" colspan="1">
+<italic toggle="yes">P. aeruginosa</italic>
+</td><td valign="middle" align="center" rowspan="1" colspan="1">Severe</td><td valign="middle" align="center" rowspan="1" colspan="1">Severe mismatch</td></tr><tr><td valign="middle" align="center" scope="row" rowspan="1" colspan="1">PCD-10</td><td valign="middle" align="center" rowspan="1" colspan="1">55</td><td valign="middle" align="center" rowspan="1" colspan="1">Male</td><td valign="middle" align="center" rowspan="1" colspan="1">32</td><td valign="middle" align="center" rowspan="1" colspan="1">
+<italic toggle="yes">P. aeruginosa</italic>
+</td><td valign="middle" align="center" rowspan="1" colspan="1">Severe</td><td valign="middle" align="center" rowspan="1" colspan="1">Severe mismatch</td></tr></tbody></table><table-wrap-foot><p>
+<bold>Note: </bold>
+<styled-content style="background:other">The FEV<sub>1</sub> shows a trend of declining values with age. <italic toggle="yes">Pseudomonas aeruginosa</italic> predominates among adults. Younger patients with PCD presented with other organisms such as <italic toggle="yes">Burkholderia cepacia</italic> and <italic toggle="yes">Haemophilus parainfluenzae</italic>. Varying degrees of bronchiectasis severity were present, with adult patients exhibiting more structural lung damage than pediatric patients. V/Q scans revealed physiologic abnormalities consistent with V/Q mismatch in all cases.</styled-content>
+</p></table-wrap-foot></table-wrap></floats-group></article>

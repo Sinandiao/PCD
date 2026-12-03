@@ -1,0 +1,155 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Ciliopathy patient variants reveal organelle-specific functions for TUBB4B in axonemal microtubules |\n| PMID                       | 38662826 |\n| DOI                        | 10.1126/science.adf5489 |\n| Publication year           | 2024 |\n| Country                    | Not reported (Multi-national collaboration: UK, France, Germany, USA, etc.) |\n| Study design               | Cohort study / Case series with functional validation |\n| Total study population     | 12 patients with PCD/ciliopathy |\n| PCD population             | 12 |\n| Non-PCD/control population | Healthy relatives and controls mentioned, but no individual data provided |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A2 |\n| Classification confidence     | High |\n| Manual review required        | Yes |\n| Main classification rationale | The article identifies 12 specific patients (P1-P12) with explicit genetic variants (TUBB4B). It provides some individual clinical details (e.g., P1 has hydrocephalus and ciliary agenesis; P4/P5 have specific TEM findings). However, most clinical phenotypes (respiratory symptoms, age, sex) are reported at the cohort level or grouped by genotype/phenotype class rather than per individual patient. Detailed individual data is likely in Supplementary Tables S1/S2, which are not included in the Markdown. |\n| Main limitation               | Lack of individual-level demographic and detailed respiratory phenotype data in the main text. Reliance on supplementary materials for full patient profiles. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 12                                      | Methods - Subjects |\n| Age                 | No           | Not reported | 0                                       | N/A               |\n| Sex                 | Partial      | Group-level | 0 (Grouped as 6F/6M total)              | Methods - Subjects |\n| Birth history       | No           | Not reported | 0                                       | N/A               |\n| Clinical phenotypes | Partial      | Mixed      | ~2-3                                    | Results - Identification... |\n| Neonatal history    | No           | Not reported | 0                                       | N/A               |\n| Situs abnormalities | Partial      | Group-level | 0 (1/12 had laterality defect)          | Results - Identification... |\n| nNO                 | No           | Not reported | 0                                       | N/A               |\n| TEM                 | Partial      | Individual | 2 (P1, P4, P5 mentioned specifically)   | Methods - TEM human |\n| HSVM                | Partial      | Group-level | 0 (Performed on P1-P6, P8-P10, P12)     | Methods - HSVM    |\n| IF                  | Partial      | Individual | 2 (P1, P9 used for proteomics/transcriptomics) | Methods - Proteomics |\n| Genetic variants    | Yes          | Individual | 12                                      | Results - Identification... |\n| Final diagnosis     | Yes          | Individual | 12                                      | Abstract/Results  |\n| Symptom onset       | No           | Not reported | 0                                       | N/A               |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 12.\n2. **Number of individually identifiable patients:** 12 (labeled P1 through P12).\n3. **Number of patients with individual clinical phenotype information:** Low. Only P1 (hydrocephalus, ciliary agenesis), P4/P5 (TEM specifics), and general grouping (PCD-only vs PCD+SND) are clear. Most respiratory symptoms are aggregated.\n4. **Number of patients with individual diagnostic information:** Moderate. All 12 have genetic diagnoses. Some have specific ultrastructural (TEM) or cellular (IF/proteomics) data linked to them.\n5. **Number of patients with both individual clinical and diagnostic information:** Low/Moderate. Linkage exists for genetics -> patient ID. Clinical -> Patient ID is weak except for specific severe features like hydrocephalus in P1.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 0. Pre-diagnostic timeline and specific symptom onset ages are not reported individually.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient IDs exist | \"Twelve affected individuals... P1 (UOE)... P2... P12\" | Materials and Methods - Subjects | Patients are explicitly labeled P1-P12. |\n| Genetic linkage | \"patient P1 carried a de novo missense mutation – p.P259L... in the TUBB4B gene\" | Results - Identification... | Variant p.P259L is linked to P1. |\n| Phenotype grouping | \"8/12 patients presented with PCD only... four patients with the p.P358S substitution also presented with Leber congenital amaurosis\" | Results - Identification... | Phenotypes are grouped by variant/class, not always per individual ID. |\n| Specific Clinical Feature | \"This patient [P1] also had shunted hydrocephalus.\" | Results - Identification... | Hydrocephalus is linked to P1. |\n| Specific Diagnostic Finding | \"In the case of ciliary agenesis... e.g. P4 had 9 cilia cross sections, and P5 had 4 cilia cross-sections\" | Methods - TEM human | TEM quantification is linked to P4 and P5. |\n| Missing Demographics | \"6 females and 6 males\" | Methods - Subjects | Sex is reported only as a group total, not per patient. |\n\n### Section 6. Supplementary materials\n\n- **Supplementary materials mentioned:** Yes (Tables S1, S2, S3, S4, S5, S6, S7, S8; Figures S1-S15; Movies S1-S6).\n- **Content included in Markdown:** No. Only references to them are present.\n- **Potential additional patient data:** High probability. Table S1 and S2 likely contain detailed clinical characteristics (age, sex, symptoms) for each of the 12 patients.\n- **Requires further review:** Yes. To upgrade to A1, the content of Tables S1 and S2 must be extracted.\n\n### Section 7. Final recommendation\n\n**Priority 2: Suitable for partial patient-level extraction.**\nThe article provides a defined cohort of 12 patients with confirmed genetic diagnoses and some specific clinical/ultrastructural findings linked to individual IDs (P1, P4, P5, P9). However, comprehensive clinical phenotyping (respiratory symptoms, demographics) is largely aggregated or hidden in unavailable supplementary tables. It is valuable for linking specific TUBB4B variants to distinct ciliopathic subtypes (PCD-only vs Syndromic) but insufficient for a complete patient-level screening dataset without supplementary data.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Ciliopathy patient variants reveal organelle-specific functions for TUBB4B in axonemal microtubules",
+    "doi": "10.1126/science.adf5489",
+    "pmid": "38662826",
+    "publication_year": 2024,
+    "country": null,
+    "study_design": "Cohort study / Case series",
+    "study_population": {
+      "total_population": 12,
+      "pcd_population": 12,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A2",
+      "confidence": "High",
+      "manual_review_required": true,
+      "classification_rationale": "Individual patients (P1-P12) are identified and genetically characterized. Some specific clinical features (hydrocephalus in P1, TEM counts in P4/P5) are linked to individuals. However, most clinical phenotypes and demographics are reported at the group level or require supplementary tables (S1/S2) not present in the markdown.",
+      "main_limitation": "Detailed individual clinical phenotypes and demographics are missing from the main text, relying on unprovided supplementary materials.",
+      "priority": 2
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 12,
+      "patients_with_individual_phenotypes": 3,
+      "patients_with_individual_diagnostic_data": 12,
+      "patients_with_linked_clinical_and_diagnostic_data": 3,
+      "patients_with_pre_diagnostic_information": 0
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 0
+      },
+      "clinical_phenotypes": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": 3
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 0
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "HSVM": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 12
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 12
+      },
+      "temporal_information": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": "Partial",
+      "diagnostic_to_patient_linkage": "Yes",
+      "genetic_to_patient_linkage": "Yes",
+      "clinical_to_diagnostic_linkage": "Partial",
+      "linkage_ambiguities": [
+        "Most clinical symptoms (cough, sinusitis) are reported as cohort statistics (e.g., 'Common clinical features... observed across the cohort') rather than per patient.",
+        "Sex is reported as a total count (6F/6M) without specifying which patients are male/female."
+      ]
+    },
+    "pre_diagnostic_information": {
+      "available": false,
+      "evidence": null,
+      "limitations": "No information on age at symptom onset or diagnostic delay is provided for individual patients."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": true
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Twelve affected individuals from twelve unrelated families... P1 (UOE)... P2... P12",
+        "section_or_table": "Materials and Methods - Subjects",
+        "interpretation": "Explicit patient identifiers P1-P12 are used."
+      },
+      {
+        "judgment": "Genetic linkage",
+        "original_text": "patient P1 carried a de novo missense mutation – p.P259L... in the TUBB4B gene",
+        "section_or_table": "Results - Identification of de novo heterozygous TUBB4B variants in PCD cases",
+        "interpretation": "Specific variant is linked to specific patient ID."
+      },
+      {
+        "judgment": "Clinical linkage",
+        "original_text": "This patient [P1] also had shunted hydrocephalus.",
+        "section_or_table": "Results - Identification of de novo heterozygous TUBB4B variants in PCD cases",
+        "interpretation": "Hydrocephalus is explicitly linked to P1."
+      },
+      {
+        "judgment": "Diagnostic linkage",
+        "original_text": "e.g. P4 had 9 cilia cross sections, and P5 had 4 cilia cross-sections",
+        "section_or_table": "Materials and Methods - Transmission electron microscopy- human",
+        "interpretation": "TEM quantitative results are linked to P4 and P5."
+      },
+      {
+        "judgment": "Missing demographics",
+        "original_text": "(6 females and 6 males)",
+        "section_or_table": "Materials and Methods - Subjects",
+        "interpretation": "Sex distribution is given for the whole cohort, not per patient."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 2",
+      "reason": "Suitable for partial extraction. Strong genetic and some specific diagnostic/clinical links exist for key patients (P1, P4, P5, P9), but comprehensive clinical phenotyping requires access to Supplementary Tables S1 and S2."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "38662826",
+    "model": "qwen3.8-flash",
+    "content_sha256": "48574b420385d718429514bd273e394a84163ded1ec29caf559c6b7793b92525",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:54:46.960075+00:00"
+  }
+}

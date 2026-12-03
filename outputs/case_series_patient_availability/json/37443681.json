@@ -1,0 +1,154 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Bronchiectasis Assessment in Primary Ciliary Dyskinesia: A Non-Invasive Approach Using Forced Oscillation Technique |\n| PMID                       | 37443681 |\n| DOI                        | 10.3390/diagnostics13132287 |\n| Publication year           | 2023 |\n| Country                    | Puerto Rico (USA) |\n| Study design               | Retrospective chart review |\n| Total study population     | 7 |\n| PCD population             | 7 |\n| Non-PCD/control population | 0 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article explicitly identifies individual patients (Cases A-G) and links specific clinical phenotypes (age, sex, bronchiectasis location/severity), diagnostic results (FOT values, spirometry, HRCT findings), and genetic data (RSPH4A mutation) to these individuals. |\n| Main limitation               | Detailed demographic history (e.g., neonatal specifics per patient, family history) is largely reported at the cohort level or inferred from aggregate statistics rather than explicit individual rows for every variable. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 7                                       | Results Section 3 |\n| Age                 | Yes          | Individual | 7                                       | Results Section 3 |\n| Sex                 | Yes          | Individual | 7                                       | Results Section 3 |\n| Birth history       | Partial      | Mixed      | Not determinable                        | Results Section 3 |\n| Clinical phenotypes | Yes          | Individual | 7                                       | Results Section 3 |\n| Neonatal history    | Partial      | Group-level| 0                                       | Results Section 3 |\n| Situs abnormalities | Unclear      | Not reported| 0                                      | Not mentioned     |\n| nNO                 | No           | Not reported| 0                                      | Not mentioned     |\n| TEM                 | No           | Not reported| 0                                      | Not mentioned     |\n| HSVM                | No           | Not reported| 0                                      | Not mentioned     |\n| IF                  | No           | Not reported| 0                                      | Not mentioned     |\n| Genetic variants    | Yes          | Group-level| 7                                       | Abstract/Methods  |\n| Final diagnosis     | Yes          | Individual | 7                                       | Methods/Results   |\n| Symptom onset       | Partial      | Group-level| 0                                       | Results Section 3 |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 7\n2. Number of individually identifiable patients: 7 (Cases A through G)\n3. Number of patients with individual clinical phenotype information: 7 (Age, Sex, Bronchiectasis pattern described for each case)\n4. Number of patients with individual diagnostic information: 7 (FOT results and Spirometry patterns linked to cases; HRCT descriptions linked to cases)\n5. Number of patients with both individual clinical and diagnostic information: 7\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 0 (Study focuses on monitoring established disease; no detailed timeline of symptom onset vs diagnosis provided per patient)\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Case A: a 24-year-old female... Case B: a 54-year-old female...\" | Results | Explicit labeling of individual patients allows for data extraction. |\n| Clinical Phenotype Linkage | \"Case F: a 23-year-old female with severe cylindrical bronchiectasis bilaterally affecting lower lobes... In this case, both Rrs and Xrs were outside the normal range\" | Results | Links specific radiographic finding (bronchiectasis severity/location) to specific physiological test result (FOT). |\n| Genetic Data | \"seven patients with PCD, who had the (RSPH4A (c.921+3_921+6delAAGT (intronic)) founder mutation.\" | Results | All 7 patients share the same genotype, allowing assignment of this variant to all identified cases. |\n| Diagnostic Data | \"Table 2 presents the baseline spirometry results of seven patients... Case G having a normal FVC of 94%.\" | Results | Specific spirometry values are attributed to specific cases. |\n| Cohort Statistics | \"Neonatal respiratory distress was reported in 42.8% of patients.\" | Results | This statistic applies to the group (approx 3 patients), but it is not specified *which* patients had it. Thus, neonatal history is not fully extractable at the individual level. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** No.\n- **Content included in Markdown:** N/A.\n- **Potential additional patient data:** None indicated.\n- **Requires further review:** No.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides clear, labeled case descriptions (A-G) with linked demographics, imaging findings, and functional test results. While some historical data (neonatal) is aggregated, the core clinical and diagnostic data required for characterizing PCD phenotypes and their correlation with lung function is available at the individual patient level.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Bronchiectasis Assessment in Primary Ciliary Dyskinesia: A Non-Invasive Approach Using Forced Oscillation Technique",
+    "doi": "10.3390/diagnostics13132287",
+    "pmid": "37443681",
+    "publication_year": 2023,
+    "country": "Puerto Rico (USA)",
+    "study_design": "Retrospective chart review",
+    "study_population": {
+      "total_population": 7,
+      "pcd_population": 7,
+      "non_pcd_population": 0,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article explicitly identifies individual patients (Cases A-G) and links specific clinical phenotypes (age, sex, bronchiectasis location/severity), diagnostic results (FOT values, spirometry, HRCT findings), and genetic data (RSPH4A mutation) to these individuals.",
+      "main_limitation": "Detailed demographic history (e.g., neonatal specifics per patient, family history) is largely reported at the cohort level or inferred from aggregate statistics rather than explicit individual rows for every variable.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 7,
+      "patients_with_individual_phenotypes": 7,
+      "patients_with_individual_diagnostic_data": 7,
+      "patients_with_linked_clinical_and_diagnostic_data": 7,
+      "patients_with_pre_diagnostic_information": 0
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Unclear",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Group-level",
+        "patient_count": 7
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": [
+        "Neonatal respiratory distress is reported as a percentage (42.8%) without specifying which cases experienced it."
+      ]
+    },
+    "pre_diagnostic_information": {
+      "available": false,
+      "evidence": "The study is a retrospective analysis of established PCD patients focusing on monitoring bronchiectasis progression using FOT. It does not provide timelines for symptom onset relative to diagnosis for individual patients.",
+      "limitations": "Lack of longitudinal data on initial presentation prevents assessment of diagnostic delay or early screening markers."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "Case A: a 24-year-old female... Case B: a 54-year-old female...",
+        "section_or_table": "Results",
+        "interpretation": "Explicit labeling of individual patients allows for data extraction."
+      },
+      {
+        "judgment": "Clinical Phenotype Linkage",
+        "original_text": "Case F: a 23-year-old female with severe cylindrical bronchiectasis bilaterally affecting lower lobes... In this case, both Rrs and Xrs were outside the normal range",
+        "section_or_table": "Results",
+        "interpretation": "Links specific radiographic finding (bronchiectasis severity/location) to specific physiological test result (FOT)."
+      },
+      {
+        "judgment": "Genetic Data",
+        "original_text": "seven patients with PCD, who had the (RSPH4A (c.921+3_921+6delAAGT (intronic)) founder mutation.",
+        "section_or_table": "Results",
+        "interpretation": "All 7 patients share the same genotype, allowing assignment of this variant to all identified cases."
+      },
+      {
+        "judgment": "Diagnostic Data",
+        "original_text": "Table 2 presents the baseline spirometry results of seven patients... Case G having a normal FVC of 94%.",
+        "section_or_table": "Results",
+        "interpretation": "Specific spirometry values are attributed to specific cases."
+      },
+      {
+        "judgment": "Cohort Statistics",
+        "original_text": "Neonatal respiratory distress was reported in 42.8% of patients.",
+        "section_or_table": "Results",
+        "interpretation": "This statistic applies to the group (approx 3 patients), but it is not specified which patients had it. Thus, neonatal history is not fully extractable at the individual level."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article provides clear, labeled case descriptions (A-G) with linked demographics, imaging findings, and functional test results. While some historical data (neonatal) is aggregated, the core clinical and diagnostic data required for characterizing PCD phenotypes and their correlation with lung function is available at the individual patient level."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "37443681",
+    "model": "qwen3.8-flash",
+    "content_sha256": "b1d051a93caa96c1e5fc18b6d63efa3122d79de2a879256d2f2ec9bb7306d150",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:54:13.806377+00:00"
+  }
+}

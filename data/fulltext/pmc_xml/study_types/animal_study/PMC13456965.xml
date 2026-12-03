@@ -1,0 +1,275 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="age70183" xml:lang="en" article-type="brief-report" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Anim Genet</journal-id><journal-id journal-id-type="iso-abbrev">Anim Genet</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8605704</journal-id><journal-id journal-id-type="publisher-id">AGE</journal-id><journal-title-group><journal-title>Animal Genetics</journal-title></journal-title-group><issn pub-type="ppub">0268-9146</issn><issn pub-type="epub">1365-2052</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13456965</article-id><article-id pub-id-type="pmcid-ver">PMC13456965.1</article-id><article-id pub-id-type="pmcaid">13456965</article-id><article-id pub-id-type="pmcaiid">13456965</article-id><article-id pub-id-type="pmid">42575707</article-id><article-id pub-id-type="doi">10.1002/age.70183</article-id><article-id pub-id-type="publisher-id">AGE70183</article-id><article-id pub-id-type="other">5167722</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Short Communication</subject></subj-group><subj-group subj-group-type="heading"><subject>Short Communication</subject></subj-group></article-categories><title-group><article-title>A Novel Frameshift Variant in <italic toggle="no">SPAG1</italic> Likely Causes Primary Ciliary Dyskinesia in Cocker Spaniels in Australia</article-title></title-group><contrib-group><contrib id="age70183-cr-0001" contrib-type="author"><name name-style="western"><surname>Mead</surname><given-names initials="SE">S. E.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9362-6525</contrib-id><xref rid="age70183-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="age70183-cr-0002" contrib-type="author"><name name-style="western"><surname>Hambrook</surname><given-names initials="LE">L. E.</given-names></name><xref rid="age70183-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="age70183-cr-0003" contrib-type="author"><name name-style="western"><surname>Suryadinata</surname><given-names initials="R">R.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1177-375X</contrib-id><xref rid="age70183-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="age70183-cr-0004" contrib-type="author"><name name-style="western"><surname>Robinson</surname><given-names initials="P">P.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6129-9075</contrib-id><xref rid="age70183-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="age70183-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="age70183-cr-0005" contrib-type="author" corresp="yes"><name name-style="western"><surname>Wade</surname><given-names initials="CM">C. M.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3413-4771</contrib-id><xref rid="age70183-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><address><email>claire.wade@sydney.edu.au</email></address></contrib></contrib-group><aff id="age70183-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Science, Sydney School of Veterinary Science</named-content>
+<institution>The University of Sydney</institution>
+<city>Sydney</city>
+<named-content content-type="country-part">New South Wales</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="age70183-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Advanced Vet Care</institution>
+<city>Kensington</city>
+<named-content content-type="country-part">Victoria</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="age70183-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Victorian Diagnostic Service for PCD, Department of Respiratory &amp; Sleep Medicine</named-content>
+<institution>The Royal Children's Hospital Melbourne</institution>
+<city>Parkville</city>
+<named-content content-type="country-part">Victoria</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="age70183-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Paediatrics</named-content>
+<institution>The University of Melbourne</institution>
+<city>Parkville</city>
+<named-content content-type="country-part">Victoria</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="age70183-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Science, School of Life and Environmental Sciences Camperdown</named-content>
+<institution>The University of Sydney</institution>
+<city>Sydney</city>
+<named-content content-type="country-part">New South Wales</named-content>
+<country country="AU">Australia</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+C. M. Wade (<email>claire.wade@sydney.edu.au</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>10</day><month>8</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>8</month><year>2026</year></pub-date><volume>57</volume><issue seq="340">4</issue><issue-id pub-id-type="pmc-issue-id">519359</issue-id><issue-id pub-id-type="doi">10.1002/age.v57.4</issue-id><elocation-id>e70183</elocation-id><history><date date-type="rev-recd"><day>16</day><month>7</month><year>2026</year></date><date date-type="received"><day>27</day><month>5</month><year>2026</year></date><date date-type="accepted"><day>04</day><month>8</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>10</day><month>08</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>11</day><month>08</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-08-24 18:25:18.597"><day>24</day><month>08</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Animal Genetics</italic> published by John Wiley &amp; Sons Ltd on behalf of Stichting International Foundation for Animal Genetics.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="AGE-57-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:AGE-57-0.pdf"/><abstract><title>ABSTRACT</title><p>Primary ciliary dyskinesia (PCD) is a clinical syndrome that in dogs primarily manifests as chronic respiratory disease associated with cilial malfunction. The current study employs whole‐genome sequencing and a candidate gene approach to uncover the genetic basis of PCD in three Cocker Spaniel siblings following diagnosis of their respiratory cilia by scanning electron microscopy and high‐speed video microscopy. Absence of the disorder in the parents suggested autosomal recessive inheritance. A 29 bp frameshift insertion in the eleventh exon of the candidate gene sperm‐associated antigen 1 (<italic toggle="no">SPAG1</italic>) [<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NC_049234.1">NC_049234.1</ext-link>:g.2213788_2213789insGGCGGCGGCAAGCGGCCGGAGAGGGGCGC] was identified as likely causative for PCD in this family. The 29 bp frameshift variant was unobserved in a public variant call file including 1987 dogs from the Dog10K resource however an in‐frame insertion was sometimes observed at the same locus. A Cocker Spaniel with similar symptoms from a different family tested negative for the identified variant suggesting that there are multiple causes for the condition in Cocker Spaniels.</p></abstract><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Canine Research Foundation</institution><institution-id institution-id-type="doi">10.13039/100007456</institution-id></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="1"/><table-count count="1"/><page-count count="4"/><word-count count="2300"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>August 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.5 mode:remove_FC converted:10.08.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="age70183-body-0001"><p>Primary ciliary dyskinesia (PCD) (OMIA:<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://omia.org/OMIA000573/9615/" ext-link-type="uri">000573‐9615</ext-link>) is a disease affecting the motile cilia throughout the body (Bell et al. <xref rid="age70183-bib-0003" ref-type="bibr">2016</xref>). PCD is caused by defects in the structure or function of the motile cilia (Anderegg et al. <xref rid="age70183-bib-0002" ref-type="bibr">2019</xref>; Jung et al. <xref rid="age70183-bib-0007" ref-type="bibr">2023</xref>), which move substances across the surface of cells (Christen et al. <xref rid="age70183-bib-0004" ref-type="bibr">2023</xref>). Motile cilia are present in the respiratory tract, middle ear, auditory tube, reproductive tract, brain ventricles, and spinal cord (Bell et al. <xref rid="age70183-bib-0003" ref-type="bibr">2016</xref>; Anderegg et al. <xref rid="age70183-bib-0002" ref-type="bibr">2019</xref>). The predominant clinical sign associated with PCD in mammals is defective respiratory mucokinesis caused by decreased ciliary function, specifically caused by defects of the inner and/or outer dynein arms of the cilia (Bell et al. <xref rid="age70183-bib-0003" ref-type="bibr">2016</xref>; Anderegg et al. <xref rid="age70183-bib-0002" ref-type="bibr">2019</xref>; Haller and Guscetti <xref rid="age70183-bib-0005" ref-type="bibr">1994</xref>; Reichler et al. <xref rid="age70183-bib-0015" ref-type="bibr">2001</xref>). Three female Cocker Spaniel siblings presented with chronic rhinitis/bronchitis from day three of life that resisted standard veterinary treatment. Pathophysiological examination of bronchial and nasal mucosal cellular samples using high‐speed video microscopy and electron microscopy conducted by the PCD diagnostic unit of the Royal Children's Hospital, Melbourne confirmed the diagnosis of PCD (Table <xref rid="age70183-tbl-0001" ref-type="table">1</xref>, Figures <xref rid="age70183-supitem-0001" ref-type="supplementary-material">S1</xref> and <xref rid="age70183-supitem-0001" ref-type="supplementary-material">S2A–D</xref>). Situs inversus was not observed in the affected pups.</p><table-wrap position="float" id="age70183-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Ciliary function phenotypes of primary ciliary dyskinesia affected Cocker Spaniels sequenced in this study.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Identifier</th><th align="center" valign="bottom" rowspan="1" colspan="1">Family</th><th align="center" valign="bottom" rowspan="1" colspan="1">Ciliary function phenotype</th><th align="center" valign="bottom" rowspan="1" colspan="1">Source</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">80439</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">Absence of both inner and outer dynein arms in most cross‐sections. Cilial beat largely immotile 4.59 Hz. No situs inversus</td><td align="center" valign="top" rowspan="1" colspan="1">Electron microscopy this study</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">80440</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">Absence of both inner and outer dynein arms in most cross‐sections. Cilial beat absent 0 Hz. No situs inversus</td><td align="center" valign="top" rowspan="1" colspan="1">Electron microscopy this study</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">80445</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">Absence of both inner and outer dynein arms in most cross‐sections. Cilial beat mostly absent 1.5 Hz. No situs inversus</td><td align="center" valign="top" rowspan="1" colspan="1">Electron microscopy this study</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">80446</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">Electron microscopy confirmed structural abnormalities of cilia with an outer dynein arm defect. No situs inversus</td><td align="center" valign="top" rowspan="1" colspan="1">Bell et al. (<xref rid="age70183-bib-0003" ref-type="bibr">2016</xref>) (Case 1 Figures 2, 3 and Table 1)</td></tr></tbody></table></table-wrap><p>DNA was purified and sequenced from eight individuals, including seven individual Cocker Spaniels from the extended family (Family 1) and one distantly related previously diagnosed case (Bell et al. <xref rid="age70183-bib-0003" ref-type="bibr">2016</xref>). Samples included five littermates (3 affected females, two normals: one male and one female). The dam and the paternal granddam were also sampled (Figure <xref rid="age70183-fig-0001" ref-type="fig">1A</xref>). The litter included two further males that were reported to be clinically normal. The sire was clinically normal but unavailable for sampling. All individuals were sequenced with Illumina HiSeq whole‐genome sequencing by the Ramaciotti Centre (Sydney, Australia). Sequences were aligned to UU_Cfam_GSD_1.0 (Wang et al. <xref rid="age70183-bib-0016" ref-type="bibr">2021</xref>), and variants were called using recommended protocols with default parameters (Li and Durbin <xref rid="age70183-bib-0009" ref-type="bibr">2009</xref>; Li et al. <xref rid="age70183-bib-0010" ref-type="bibr">2009</xref>; McKenna et al. <xref rid="age70183-bib-0011" ref-type="bibr">2010</xref>). Candidate genes were identified using Online Mendelian Inheritance in Man (OMIM) Phenotypic Series PS244400 (accessed October 21 2025) (Amberger et al. <xref rid="age70183-bib-0001" ref-type="bibr">2015</xref>). Variants were located on UU_Cfam_GSD_1.0 from the longest transcript boundary for each gene with 500 kilobase padding (Table <xref rid="age70183-supitem-0001" ref-type="supplementary-material">S1</xref>). Regions considering specific genes (rather than mapped loci not localized to a gene) consistent with the recessive hypothesis were considered further. Variants in the specified regions were carefully examined, identifying variants in exons, splice sites, and untranslated regions of transcripts. Sequences were specifically examined at previously reported canine PCD loci identified in OMIA (Anderegg et al. <xref rid="age70183-bib-0002" ref-type="bibr">2019</xref>; Christen et al. <xref rid="age70183-bib-0004" ref-type="bibr">2023</xref>; Hedgespeth et al. <xref rid="age70183-bib-0006" ref-type="bibr">2021</xref>; Merveille et al. <xref rid="age70183-bib-0013" ref-type="bibr">2011</xref>; Nicholas et al. <xref rid="age70183-bib-0014" ref-type="bibr">1995</xref>).</p><fig position="float" fig-type="FIGURE" id="age70183-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>(A) Three‐generation pedigree shows a frameshift variant allele (red) segregating with clinical Primary Ciliary Dyskinesia (PCD) in a Cocker Spaniel family but not present in an unrelated case. (B) A 29 bp insertion in <italic toggle="yes">SPAG1</italic> exon 11 is likely functional for PCD in one Cocker Spaniel family. Positions are in UU_Cfam_GSD_1.0 coordinates.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="AGE-57-0-g001.jpg"/></fig><p>All cases were homozygous for the reference allele at previously reported canine PCD variant sites <italic toggle="yes">NAT10</italic> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_038563052.1">XM_038563052.1</ext-link>:c.1092A&gt;C), <italic toggle="yes">NME5</italic> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_038552280.1">XM_038552280.1</ext-link>:c.43delA), <italic toggle="yes">CCDC39</italic> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_038583459.1">XM_038583459.1</ext-link>:c.286G&gt;A), and <italic toggle="yes">STK36</italic> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_038585732.1">XM_038585732.1</ext-link>:c.2868G&gt;A). Of 12 036 identified variants across all candidate loci in the eight sequenced dogs, 238 variants on one chromosome (chr 13) harbouring two candidate genes (<italic toggle="yes">SPAG1</italic> and <italic toggle="yes">LRRC6</italic>) segregated in a manner consistent with the hypothesis of recessive inheritance affecting Family 1 (homozygous for a rare allele in cases, heterozygous in dam, heterozygous or homozygous for the reference allele in controls). The distantly related case (Family 2) was not homozygous alternate at either of the two chr 13 gene locations. Scrutiny of the diagnostic reports for all cases revealed a difference in phenotype between individuals of Family 1 (exhibiting defects of both inner and outer dynein arms) and that of the less related case individual (80446) (defects in outer dynein arms only) (Table <xref rid="age70183-tbl-0001" ref-type="table">1</xref>, Figure <xref rid="age70183-supitem-0001" ref-type="supplementary-material">S1</xref>).</p><p>Mutation screening identified a frameshift variant (ins29) in the gene <italic toggle="yes">SPAG1</italic> [<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NC_049234.1">NC_049234.1</ext-link>:g.2213788_2213789insGGCGGCGGCAAGCGGCCGGAGAGGGGCGC; <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_038555197.1">XM_038555197.1</ext-link>:c.1188_1189insGGCGGCGGCAAGCGGCCGGAGAGGGGCGC] (Figure <xref rid="age70183-fig-0001" ref-type="fig">1B</xref>, Figures <xref rid="age70183-supitem-0001" ref-type="supplementary-material">S3</xref> and <xref rid="age70183-supitem-0001" ref-type="supplementary-material">S4</xref>) that segregated in accordance with recessive inheritance in Family 1. Among the tested controls, the dam was heterozygous for the frameshift, the paternal granddam was homozygous for the reference allele, and the two unaffected siblings were homozygous for the reference allele. Unrelated case 80 446 was heterozygous for the reference allele and an in‐frame insertion of 24 bp (ins24) at the same site [<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_038555197.1">XM_038555197.1</ext-link>:c.1188_1189insGGCGAGGGCGGCGGCGGCGGCGGC]. The ins29 variant was unrecorded in a large public vcf of 1987 dogs (Dog10K) (Meadows et al. <xref rid="age70183-bib-0012" ref-type="bibr">2023</xref>). The ins24 variant was present in the Dog10K resource with an allele frequency of 0.109.</p><p>Two potential functional variants were observed in <italic toggle="yes">LRRC6</italic> (rs851898021 and rs851036964) that segregated with risk in all cases. Cases in Family 1 were homozygous for the alternate allele of rs851036964, and the 80 446 was a compound heterozygote for the variants (in <italic toggle="yes">trans</italic> by phase). The alternate variants code for missense mutations in some gene transcripts annotated by the Uppsala University GSD1.0 gene annotations (e.g., <italic toggle="yes">LRRC6.3:p.P29L</italic> and <italic toggle="yes">LRRC6.3</italic>:p.V20L, respectively) but in others are in the 5′UTR. PCD is a rare recessive disorder that is fully penetrant in homozygous or compound heterozygous mutants. As the affected genotypes at <italic toggle="yes">LRRC6</italic> were common in the Dog10K resource the variants were excluded as causal.</p><p>In humans, biallelic loss‐of‐function mutations in <italic toggle="yes">SPAG1</italic> result in defects of both inner and outer dynein arms of cilia, reproductive deficits and sometimes situs inversus (Knowles et al. <xref rid="age70183-bib-0008" ref-type="bibr">2013</xref>). The observed frameshift (ins29) mutation <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="XP_038411125.1">XP_038411125.1</ext-link>:p.396 is expected to result in a nonsense transcript from aa396 with significant truncation of the resulting protein occurring approximately 64 amino acids later. The normal protein has a length of 930 amino acids. Absence of the risk allele in another identified case suggests that further functional variants exist that are associated with the condition in Cocker Spaniels.</p><sec id="age70183-sec-0009"><title>Author Contributions</title><p>
+<bold>L. E. Hambrook:</bold> conceptualization, supervision, writing – review and editing, funding acquisition. <bold>S. E. Mead:</bold> investigation, writing – original draft. <bold>P. Robinson:</bold> investigation, writing – review and editing, formal analysis. <bold>R. Suryadinata:</bold> investigation, writing – review and editing, formal analysis. <bold>C. M. Wade:</bold> conceptualization, investigation, funding acquisition, writing – review and editing, project administration.</p></sec><sec id="age70183-sec-0003"><title>Funding</title><p>This work was supported by Canine Research Foundation.</p></sec><sec id="age70183-sec-0004"><title>Ethics Statement</title><p>University of Sydney Animal Ethics Committee (Approval number: 2021/2005).</p></sec><sec sec-type="COI-statement" id="age70183-sec-0005"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="age70183-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Figure S1:</bold> (A) Normal cilia structure and scanning electron micrographs of affected Cocker spaniel individuals (B) 80 439, (C) 80 440, and (D) 80 445.</p><p>
+<bold>Figure S2:</bold> (A) Normal ciliary beating and high‐speed video microscopy of affected Cocker spaniel individuals (B) 80 439, (C) 80 440, and (D) 80 445.</p><p>
+<bold>Figure S3:</bold> Detailed Integrative Genomics Viewer visualisation of mutation region (A) View showing 8 individuals revealing increased depth over bases chr13:2213789‐2 213 818 resulting from a 29 bp insertion in affected individuals from Family 1 that closely duplicates those bases (B) View with insertion expanded revealing agreement on the 29 bp insertion in affected individuals. Reads that show as an insertion, rather than as duplication, are the few reads that contain small sequencing errors. The true insertion sequence (part B) is a duplicate of the next 29 bp (GGCGGCGGCAAGCGGCCGGAGAGGGGCGC).</p><p>
+<bold>Figure S4:</bold> Manual alignment of sequencing reads from individual 80 439 demonstrating the presence of consistent alignment for consensus homozygosity of a 29 bp insertion sequence that is a duplication of the sequence following (blue shading). The genomic region including the sequencing reads is anchored by red shaded sequences that are unique within the genome. While the region is GC rich, the duplication is clearly revealed in manual alignment to a reference including the inserted sequence.</p><p>
+<bold>Table S1:</bold> Primary ciliary dyskinesia candidate gene regions assessed for variant calls in sequenced Cocker Spaniels in this study.</p><p>
+<bold>Table S2:</bold> Genotypes at possible functional mutation loci in Dog10K variant call file and eight locally sequenced Cocker Spaniel samples.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="AGE-57-0-s003.xlsx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="age70183-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Data S1:</bold> age70183‐sup‐0002‐VideoS1.mp4.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="AGE-57-0-s005.mp4" mimetype="video" mime-subtype="mp4" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="age70183-supitem-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Data S2:</bold> age70183‐sup‐0003‐VideoS2.mp4.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="AGE-57-0-s002.mp4" mimetype="video" mime-subtype="mp4" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="age70183-supitem-0004" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Data S3:</bold> age70183‐sup‐0004‐VideoS3.mp4.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="AGE-57-0-s004.mp4" mimetype="video" mime-subtype="mp4" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="age70183-supitem-0005" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Data S4:</bold> age70183‐sup‐0005‐VideoS4.mp4.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="AGE-57-0-s001.mp4" mimetype="video" mime-subtype="mp4" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="age70183-sec-0002"><title>Acknowledgments</title><p>The Canine Research Foundation, an Australian public charitable trust supported this project. The authors thank the breeders and owners who came forward to help this study. Open access publishing facilitated by The University of Sydney, as part of the Wiley ‐ The University of Sydney agreement via the Council of Australasian University Librarians.</p></ack><sec sec-type="data-availability" id="age70183-sec-0007"><title>Data Availability Statement</title><p>Genome sequences can be found in the European Nucleotide Archive (PRJEB113647). Ciliary high‐speed video microscopy images are available via Figshare (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://figshare.com/s/271a2fe7b4ada5b6252f?file=65847432" ext-link-type="uri" specific-use="software is-supplemented-by">https://figshare.com/s/271a2fe7b4ada5b6252f?file=65847432</ext-link>).</p></sec><ref-list content-type="cited-references" id="age70183-bibl-0001"><title>References</title><ref id="age70183-bib-0001"><mixed-citation publication-type="journal" id="age70183-cit-0001">
+<string-name name-style="western">
+<surname>Amberger</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Bocchini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Schiettecatte</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. F.</given-names>
+<surname>Scott</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hamosh</surname>
+</string-name>. <year>2015</year>. “<article-title>OMIM.org: Online Mendelian Inheritance in Man (OMIM), an Online Catalog of Human Genes and Genetic Disorders</article-title>.” <source>Nucleic Acids Research</source>
+<volume>43</volume>, no. <issue>D1</issue>: <fpage>D789</fpage>–<lpage>D798</lpage>.<pub-id pub-id-type="pmid">25428349</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gku1205</pub-id><pub-id pub-id-type="pmcid">PMC4383985</pub-id></mixed-citation></ref><ref id="age70183-bib-0002"><mixed-citation publication-type="journal" id="age70183-cit-0002">
+<string-name name-style="western">
+<surname>Anderegg</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Im Hof Gut</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Hetzel</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>NME5 Frameshift Variant in Alaskan Malamutes With Primary Ciliary Dyskinesia</article-title>.” <source>PLoS Genetics</source>
+<volume>15</volume>, no. <issue>9</issue>: <elocation-id>e1008378</elocation-id>.<pub-id pub-id-type="pmid">31479451</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pgen.1008378</pub-id><pub-id pub-id-type="pmcid">PMC6743793</pub-id></mixed-citation></ref><ref id="age70183-bib-0003"><mixed-citation publication-type="journal" id="age70183-cit-0003">
+<string-name name-style="western">
+<surname>Bell</surname>, <given-names>E. T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Griffin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Martinello</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Robinson</surname>
+</string-name>. <year>2016</year>. “<article-title>Primary Ciliary Dyskinesia in Two English Cocker Spaniels</article-title>.” <source>Australian Veterinary Journal</source>
+<volume>94</volume>, no. <issue>5</issue>: <fpage>149</fpage>–<lpage>153</lpage>.<pub-id pub-id-type="pmid">27113985</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/avj.12418</pub-id></mixed-citation></ref><ref id="age70183-bib-0004"><mixed-citation publication-type="journal" id="age70183-cit-0004">
+<string-name name-style="western">
+<surname>Christen</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Ludwig‐Peisker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Jagannathan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Hetzel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Schönball</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Leeb</surname>
+</string-name>. <year>2023</year>. “<article-title>STK36 Splice Site Variant in an Australian Shepherd Dog With Primary Ciliary Dyskinesia</article-title>.” <source>Animal Genetics</source>
+<volume>54</volume>, no. <issue>3</issue>: <fpage>412</fpage>–<lpage>415</lpage>.<pub-id pub-id-type="pmid">36786090</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/age.13306</pub-id></mixed-citation></ref><ref id="age70183-bib-0005"><mixed-citation publication-type="journal" id="age70183-cit-0005">
+<string-name name-style="western">
+<surname>Haller</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Guscetti</surname>
+</string-name>. <year>1994</year>. “<article-title>Chronic Rhinosinusitis, Bronchitis and Situs Inversus in Two English Cocker Spaniel Litter Mates: Primary Ciliary Dyskinesia?</article-title>” <source>Kleintierpraxis</source>
+<volume>39</volume>, no. <issue>12</issue>: <fpage>865</fpage>–<lpage>868</lpage>.</mixed-citation></ref><ref id="age70183-bib-0006"><mixed-citation publication-type="journal" id="age70183-cit-0006">
+<string-name name-style="western">
+<surname>Hedgespeth</surname>, <given-names>B. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Birkenheuer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. G.</given-names>
+<surname>Friedenberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. J.</given-names>
+<surname>Olby</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Meurs</surname>
+</string-name>. <year>2021</year>. “<article-title>A Novel Missense Mutation of the NAT10 Gene in a Juvenile Schnauzer Dog With Chronic Respiratory Tract Infections</article-title>.” <source>Journal of Veterinary Internal Medicine</source>
+<volume>35</volume>, no. <issue>3</issue>: <fpage>1542</fpage>–<lpage>1546</lpage>.<pub-id pub-id-type="pmid">33755251</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.16100</pub-id><pub-id pub-id-type="pmcid">PMC8162599</pub-id></mixed-citation></ref><ref id="age70183-bib-0007"><mixed-citation publication-type="journal" id="age70183-cit-0007">
+<string-name name-style="western">
+<surname>Jung</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Choi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Bae</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. I.</given-names>
+<surname>Jung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. O.</given-names>
+<surname>Cho</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Yu</surname>
+</string-name>. <year>2023</year>. “<article-title>Siewert–Kartagener's Syndrome in a Dog</article-title>.” <source>Journal of Veterinary Science</source>
+<volume>24</volume>, no. <issue>4</issue>: <fpage>86</fpage>–<lpage>93</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4142/jvs.23029</pub-id><pub-id pub-id-type="pmcid">PMC10404705</pub-id><pub-id pub-id-type="pmid">37532300</pub-id></mixed-citation></ref><ref id="age70183-bib-0008"><mixed-citation publication-type="journal" id="age70183-cit-0008">
+<string-name name-style="western">
+<surname>Knowles</surname>, <given-names>M. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Ostrowski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. T.</given-names>
+<surname>Loges</surname>
+</string-name>, et al. <year>2013</year>. “<article-title>Mutations in SPAG1 Cause Primary Ciliary Dyskinesia Associated With Defective Outer and Inner Dynein Arms</article-title>.” <source>American Journal of Human Genetics</source>
+<volume>93</volume>, no. <issue>4</issue>: <fpage>711</fpage>–<lpage>720</lpage>.<pub-id pub-id-type="pmid">24055112</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2013.07.025</pub-id><pub-id pub-id-type="pmcid">PMC3791252</pub-id></mixed-citation></ref><ref id="age70183-bib-0009"><mixed-citation publication-type="journal" id="age70183-cit-0009">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>H.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Durbin</surname>
+</string-name>. <year>2009</year>. “<article-title>Fast and Accurate Short Read Alignment With Burrows‐Wheeler Transform</article-title>.” <source>Bioinformatics</source>
+<volume>25</volume>, no. <issue>14</issue>: <fpage>1754</fpage>–<lpage>1760</lpage>.<pub-id pub-id-type="pmid">19451168</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/btp324</pub-id><pub-id pub-id-type="pmcid">PMC2705234</pub-id></mixed-citation></ref><ref id="age70183-bib-0010"><mixed-citation publication-type="journal" id="age70183-cit-0010">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Handsaker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Wysoker</surname>
+</string-name>, et al. <year>2009</year>. “<article-title>The Sequence Alignment/Map Format and SAMtools</article-title>.” <source>Bioinformatics</source>
+<volume>25</volume>, no. <issue>16</issue>: <fpage>2078</fpage>–<lpage>2079</lpage>.<pub-id pub-id-type="pmid">19505943</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/btp352</pub-id><pub-id pub-id-type="pmcid">PMC2723002</pub-id></mixed-citation></ref><ref id="age70183-bib-0011"><mixed-citation publication-type="journal" id="age70183-cit-0011">
+<string-name name-style="western">
+<surname>McKenna</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hanna</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Banks</surname>
+</string-name>, et al. <year>2010</year>. “<article-title>The Genome Analysis Toolkit: A MapReduce Framework for Analyzing Next‐Generation DNA Sequencing Data</article-title>.” <source>Genome Research</source>
+<volume>20</volume>, no. <issue>9</issue>: <fpage>1297</fpage>–<lpage>1303</lpage>.<pub-id pub-id-type="pmid">20644199</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1101/gr.107524.110</pub-id><pub-id pub-id-type="pmcid">PMC2928508</pub-id></mixed-citation></ref><ref id="age70183-bib-0012"><mixed-citation publication-type="journal" id="age70183-cit-0012">
+<string-name name-style="western">
+<surname>Meadows</surname>, <given-names>J. R. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Kidd</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. D.</given-names>
+<surname>Wang</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Genome Sequencing of 2000 Canids by the Dog10K Consortium Advances the Understanding of Demography, Genome Function and Architecture</article-title>.” <source>Genome Biology</source>
+<volume>24</volume>, no. <issue>1</issue>: <fpage>187</fpage>.<pub-id pub-id-type="pmid">37582787</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13059-023-03023-7</pub-id><pub-id pub-id-type="pmcid">PMC10426128</pub-id></mixed-citation></ref><ref id="age70183-bib-0013"><mixed-citation publication-type="journal" id="age70183-cit-0013">
+<string-name name-style="western">
+<surname>Merveille</surname>, <given-names>A.‐C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E. E.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Becker‐Heck</surname>
+</string-name>, et al. <year>2011</year>. “<article-title>CCDC39 Is Required for Assembly of Inner Dynein Arms and the Dynein Regulatory Complex and for Normal Ciliary Motility in Humans and Dogs</article-title>.” <source>Nature Genetics</source>
+<volume>43</volume>, no. <issue>1</issue>: <fpage>72</fpage>–<lpage>78</lpage>.<pub-id pub-id-type="pmid">21131972</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ng.726</pub-id><pub-id pub-id-type="pmcid">PMC3509786</pub-id></mixed-citation></ref><ref id="age70183-bib-0014"><mixed-citation publication-type="book" id="age70183-cit-0014">
+<string-name name-style="western">
+<surname>Nicholas</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Tammen</surname>
+</string-name>, and <collab collab-type="authors">Sydney Informatics Hub</collab>
+. <year>1995</year>. <source>Online Mendelian Inheritance in Animals (OMIA)</source>. <publisher-name>University of Sydney</publisher-name>.</mixed-citation></ref><ref id="age70183-bib-0015"><mixed-citation publication-type="journal" id="age70183-cit-0015">
+<string-name name-style="western">
+<surname>Reichler</surname>, <given-names>I. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hoerauf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Guscetti</surname>
+</string-name>, et al. <year>2001</year>. “<article-title>Primary Ciliary Dyskinesia With Situs Inversus Totalis, Hydrocephalus Internus and Cardiac Malformations in a Dog</article-title>.” <source>Journal of Small Animal Practice</source>
+<volume>42</volume>, no. <issue>7</issue>: <fpage>345</fpage>–<lpage>348</lpage>.<pub-id pub-id-type="pmid">11480901</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1748-5827.2001.tb02471.x</pub-id></mixed-citation></ref><ref id="age70183-bib-0016"><mixed-citation publication-type="journal" id="age70183-cit-0016">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Wallerman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. L.</given-names>
+<surname>Arendt</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>A Novel Canine Reference Genome Resolves Genomic Architecture and Uncovers Transcript Complexity</article-title>.” <source>Communications Biology</source>
+<volume>4</volume>, no. <issue>1</issue>: <fpage>111</fpage>–<lpage>185</lpage>.<pub-id pub-id-type="pmid">33568770</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s42003-021-01698-x</pub-id><pub-id pub-id-type="pmcid">PMC7875987</pub-id></mixed-citation></ref></ref-list></back></article>

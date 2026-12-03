@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Defects in the cytoplasmic assembly of axonemal dynein arms cause morphological abnormalities and dysmotility in sperm cells leading to male infertility |\n| PMID                       | 33635866 |\n| DOI                        | 10.1371/journal.pgen.1009306 |\n| Publication year           | 2021 |\n| Country                    | Germany (implied by University Hospital, Muenster) |\n| Study design               | Retrospective and prospective cohort study / Case series |\n| Total study population     | 9 PCD individuals + healthy controls |\n| PCD population             | 9 |\n| Non-PCD/control population | Not explicitly numbered, but included as controls |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides a detailed table (Table 2) listing individual patient identifiers (e.g., OP-146 II3), specific genetic mutations, diagnostic test results (TEM, IF, HVMA, nNO), and clinical phenotypes (situs inversus, consanguinity, respiratory symptoms). Individual patients are clearly distinguishable, and data is linked at the patient level. |\n| Main limitation               | Detailed semen analysis parameters (count, motility percentages) for all patients are referenced in Supplementary Material S1 Appendix, which is not fully transcribed in the Markdown text, though summary findings are present in the main text. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 9                                       | Table 2           |\n| Age                 | Partial      | Group-level| 0 (stated as adults >=18y)              | Methods           |\n| Sex                 | Yes          | Individual | 9 (all male)                            | Text/Methods      |\n| Birth history       | Partial      | Individual | 9 (Neonatal period column)              | Table 2           |\n| Clinical phenotypes | Yes          | Individual | 9                                       | Table 2           |\n| Neonatal history    | Yes          | Individual | 9                                       | Table 2           |\n| Situs abnormalities | Yes          | Individual | 9                                       | Table 2           |\n| nNO                 | Partial      | Individual | 7                                       | Table 2           |\n| TEM                 | Yes          | Individual | 9                                       | Table 2           |\n| HSVM                | Yes          | Individual | 9                                       | Table 2           |\n| IF                  | Yes          | Individual | 9                                       | Table 2           |\n| Genetic variants    | Yes          | Individual | 9                                       | Table 2           |\n| Final diagnosis     | Yes          | Individual | 9                                       | Table 2           |\n| Symptom onset       | Unclear      | Not reported| 0                                       | N/A               |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 9.\n2. Number of individually identifiable patients: 9.\n3. Number of patients with individual clinical phenotype information: 9.\n4. Number of patients with individual diagnostic information: 9.\n5. Number of patients with both individual clinical and diagnostic information: 9.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 9 (Clinical features like chronic cough, nasal congestion, and neonatal distress are listed per patient).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"OP-146 II3\", \"OP-234 II1\", etc. | Table 2 | Explicit unique identifiers for each patient. |\n| Genetic Linkage | \"DNAAF2: c.1214ˆ1215insACGATACCTGCGTGGC,p.Gly406Argfs*89(homozygous)\" | Table 2 | Specific HGVS variants linked to specific patient IDs. |\n| Diagnostic Linkage | \"nNO(nl/min)... 7.6\" for OP-234 II1 | Table 2 | Quantitative diagnostic values linked to specific patients. |\n| Phenotype Linkage | \"Chronic nasal congestion... yes\" for OP-146 II3 | Table 2 | Binary clinical features linked to specific patients. |\n| Consanguinity | \"Three of the families are consanguineous (for OP-3399 see pedigree...)\" | Results | Family history linked to specific patient ID. |\n| Situs Inversus | \"SI... yes\" for OP-234 II1, OP-596 II2, etc. | Table 2 | Laterality defect status linked to specific patients. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (S1-S2 Figs, S1-S2 Appendices, S1-S3 Tables, Videos).\n- **Content Included:** Partially. Summaries of S1 Appendix (semen analysis) are in the text. Full tables/videos are not in Markdown.\n- **Potential Additional Data:** Detailed semen parameters (concentration, motility %) for all patients might be in S1 Appendix/S1 Table.\n- **Revision Needed:** No, current data is sufficient for A1 classification.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides high-quality, linked patient-level data including genetics, diagnostics, and key clinical phenotypes suitable for building a PCD screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Defects in the cytoplasmic assembly of axonemal dynein arms cause morphological abnormalities and dysmotility in sperm cells leading to male infertility",
+    "doi": "10.1371/journal.pgen.1009306",
+    "pmid": "33635866",
+    "publication_year": 2021,
+    "country": "Germany",
+    "study_design": "Retrospective and prospective cohort study",
+    "study_population": {
+      "total_population": 9,
+      "pcd_population": 9,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article contains a structured table (Table 2) with explicit patient identifiers, linking individual genetic variants, diagnostic test results (TEM, IF, HVMA, nNO), and clinical phenotypes (respiratory symptoms, situs inversus, consanguinity) to specific patients.",
+      "main_limitation": "Detailed quantitative semen analysis data is referenced in supplementary materials not fully provided in the markdown, though qualitative summaries are available in the text.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 9,
+      "patients_with_individual_phenotypes": 9,
+      "patients_with_individual_diagnostic_data": 9,
+      "patients_with_linked_clinical_and_diagnostic_data": 9,
+      "patients_with_pre_diagnostic_information": 9
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "temporal_information": {
+        "availability": "Unclear",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 2 lists 'Chronic nasal congestion', 'Recurrent respiratory infections/wet cough', 'Neonatal period' (RDS or no problems), and 'Consanguinity' for each identified patient.",
+      "limitations": "Exact age at symptom onset is not reported."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "OP-146 II3, OP-234 II1, OP-6 II5...",
+        "section_or_table": "Table 2",
+        "interpretation": "Unique alphanumeric identifiers are used for each patient row."
+      },
+      {
+        "judgment": "Genetic variant linkage",
+        "original_text": "DNAAF2: c.1214ˆ1215insACGATACCTGCGTGGC,p.Gly406Argfs*89(homozygous)",
+        "section_or_table": "Table 2",
+        "interpretation": "Specific HGVS notation is linked to patient OP-146 II3."
+      },
+      {
+        "judgment": "Diagnostic result linkage",
+        "original_text": "nNO(nl/min)... 7.6",
+        "section_or_table": "Table 2",
+        "interpretation": "Quantitative nNO value is linked to patient OP-234 II1."
+      },
+      {
+        "judgment": "Clinical phenotype linkage",
+        "original_text": "Chronic nasal congestion... yes",
+        "section_or_table": "Table 2",
+        "interpretation": "Binary clinical feature is linked to specific patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The study provides comprehensive, linked patient-level data on genetics, diagnostics, and clinical phenotypes, making it highly suitable for constructing a PCD clinical screening dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "33635866",
+    "model": "qwen3.8-flash",
+    "content_sha256": "19f2041cfdea3ac350d3887f41e32378762e23f893d70f6cdac869ed63e56a93",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:53:53.325955+00:00"
+  }
+}

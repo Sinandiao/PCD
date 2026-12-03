@@ -1,0 +1,449 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="joim20034" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Intern Med</journal-id><journal-id journal-id-type="iso-abbrev">J Intern Med</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8904841</journal-id><journal-id journal-id-type="publisher-id">JOIM</journal-id><journal-title-group><journal-title>Journal of Internal Medicine</journal-title></journal-title-group><issn pub-type="ppub">0954-6820</issn><issn pub-type="epub">1365-2796</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11636425</article-id><article-id pub-id-type="pmcid-ver">PMC11636425.1</article-id><article-id pub-id-type="pmcaid">11636425</article-id><article-id pub-id-type="pmcaiid">11636425</article-id><article-id pub-id-type="pmid">39578984</article-id><article-id pub-id-type="doi">10.1111/joim.20034</article-id><article-id pub-id-type="publisher-id">JOIM20034</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>An electronic medical record retrieval system can be used to identify missed diagnosis in patients with primary ciliary dyskinesia</article-title><alt-title alt-title-type="left-running-head">W. Zhou et al.</alt-title><alt-title alt-title-type="right-running-head">EMR retrieval system spots missed PCD</alt-title></title-group><contrib-group><contrib id="joim20034-cr-0001" contrib-type="author"><name name-style="western"><surname>Zhou</surname><given-names initials="W">Wangji</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0308-8450</contrib-id><xref rid="joim20034-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="joim20034-cr-0002" contrib-type="author"><name name-style="western"><surname>Chen</surname><given-names initials="Q">Qiaoling</given-names></name><xref rid="joim20034-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="joim20034-cr-0003" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="Y">Yaqi</given-names></name><xref rid="joim20034-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="joim20034-cr-0004" contrib-type="author"><name name-style="western"><surname>Guo</surname><given-names initials="A">Anhui</given-names></name><xref rid="joim20034-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="joim20034-cr-0005" contrib-type="author"><name name-style="western"><surname>Wu</surname><given-names initials="A">Aohua</given-names></name><xref rid="joim20034-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="joim20034-cr-0006" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="X">Xueqi</given-names></name><xref rid="joim20034-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="joim20034-cr-0007" contrib-type="author"><name name-style="western"><surname>Dai</surname><given-names initials="J">Jinrong</given-names></name><xref rid="joim20034-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="joim20034-cr-0008" contrib-type="author"><name name-style="western"><surname>Meng</surname><given-names initials="S">Shuzhen</given-names></name><xref rid="joim20034-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="joim20034-cr-0009" contrib-type="author"><name name-style="western"><surname>Situ</surname><given-names initials="C">Christopher</given-names></name><xref rid="joim20034-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="joim20034-cr-0010" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="Y">Yaping</given-names></name><xref rid="joim20034-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="joim20034-cr-0011" contrib-type="author"><name name-style="western"><surname>Xu</surname><given-names initials="KF">Kai‐Feng</given-names></name><xref rid="joim20034-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="joim20034-cr-0012" contrib-type="author" corresp="yes"><name name-style="western"><surname>Zhu</surname><given-names initials="W">Weiguo</given-names></name><xref rid="joim20034-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>zhuwg@pumch.cn</email></address></contrib><contrib id="joim20034-cr-0013" contrib-type="author" corresp="yes"><name name-style="western"><surname>Tian</surname><given-names initials="X">Xinlun</given-names></name><xref rid="joim20034-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>xinlun_t@sina.com</email></address></contrib></contrib-group><aff id="joim20034-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pulmonary and Critical Care Medicine</named-content>
+<named-content content-type="organisation-division">State Key Laboratory of Complex Severe and Rare Diseases</named-content>
+<institution>Peking Union Medical College Hospital</institution>
+<institution>Chinese Academy of Medical Sciences, Peking Union Medical College</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="joim20034-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Primary Care and Family Medicine</named-content>
+<named-content content-type="organisation-division">State Key Laboratory of Complex Severe and Rare Diseases</named-content>
+<institution>Peking Union Medical College Hospital</institution>
+<institution>Chinese Academy of Medical Sciences and Peking Union Medical College</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="joim20034-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Laboratory Medicine and Pathobiology</named-content>
+<named-content content-type="organisation-division">Faculty of Medicine</named-content>
+<institution>University of Toronto</institution>
+<city>Toronto</city>
+<country country="CA">Canada</country>
+</aff><aff id="joim20034-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">The State Key Laboratory for Complex, Severe, and Rare Diseases, The State Key Sci‐tech Infrastructure for Translational Medicine</named-content>
+<institution>Peking Union Medical College Hospital</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<italic toggle="yes">Correspondence</italic>: Xinlun Tian, Department of Pulmonary and Critical Care Medicine, State Key Laboratory of Complex Severe and Rare Diseases, Peking Union Medical College Hospital, # 1 Shuaifuyuan, Wangfujing, Beijing 100730, China.<break/>Email: <email>xinlun_t@sina.com</email>
+<break/>Weiguo Zhu, Department of Primary Care and Family Medicine, State Key Laboratory of Complex Severe and Rare Diseases, Peking Union Medical College Hospital #1 Shuaifuyuan, Wangfujing, Beijing, 100730, China.<break/> Email: <email>zhuwg@pumch.cn</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>23</day><month>11</month><year>2024</year></pub-date><pub-date pub-type="ppub"><month>1</month><year>2025</year></pub-date><volume>297</volume><issue seq="80">1</issue><issue-id pub-id-type="pmc-issue-id">476884</issue-id><issue-id pub-id-type="doi">10.1111/joim.v297.1</issue-id><fpage>93</fpage><lpage>100</lpage><pub-history><event event-type="pmc-release"><date><day>12</day><month>12</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>13</day><month>12</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-03-17 14:25:13.210"><day>17</day><month>03</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2024 The Author(s). <italic toggle="yes">Journal of Internal Medicine</italic> published by John Wiley &amp; Sons Ltd on behalf of Association for Publication of The <italic toggle="yes">Journal of Internal Medicine</italic>.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JOIM-297-93.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JOIM-297-93.pdf"/><abstract><title>Abstract</title><sec id="joim20034-sec-0010"><title>Background</title><p>Primary ciliary dyskinesia (PCD) is a rare, genetically heterogeneous disease. Due to difficulty accessing diagnostic services and a lack of awareness of the syndrome, clinicians often fail to recognize the classic phenotype, leading to missed diagnoses.</p></sec><sec id="joim20034-sec-0020"><title>Methods</title><p>Relevant medical records were accessed through The BIG DATA QUERY AND ANALYSIS SYSTEM of Peking Union Medical College Hospital from September 1, 2012 to March 31, 2024. The search strategy included the following key terms: (bronchiectasis OR atelectasis OR recurrent cough OR recurrent expectoration OR hemoptysis) AND (sinusitis OR nasal polyps OR otitis media OR neonatal pneumonia OR neonatal respiratory distress OR ectopic pregnancy OR infertility OR artificial insemination OR assisted reproduction OR hydrocephalus OR congenital heart disease OR organ laterality defect OR right‐sided heart OR semen OR consanguineous marriage). Patients were filtered according to inclusion and exclusion criteria, and those with clinical suspicion of PCD were invited for screening, which included nasal nitric oxide and whole exome sequencing.</p></sec><sec id="joim20034-sec-0030"><title>Results</title><p>A total of 874 medical records were retrieved. After filtering based on inclusion and exclusion criteria, 65 patients with clinical suspicion of PCD were identified, 21 of whom accepted our invitation to complete PCD‐related screening. Among them, four were diagnosed with PCD, one was diagnosed with cystic fibrosis, and one was diagnosed with immunodeficiency‐21.</p></sec><sec id="joim20034-sec-0040"><title>Conclusions</title><p>This is the first study to use an electronic medical record retrieval system to identify missed diagnoses PCD. We believe that the methods used in this study can be extended to other rare diseases in the future.</p></sec></abstract><abstract id="joim20034-abs-0001" abstract-type="graphical"><p>
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JOIM-297-93-g002.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="joim20034-kwd-0001">electronic medical records</kwd><kwd id="joim20034-kwd-0002">missed diagnosis</kwd><kwd id="joim20034-kwd-0003">primary ciliary dyskinesia</kwd><kwd id="joim20034-kwd-0004">rare disease</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Chinese Academy of Medical Sciences Innovation Fund</funding-source><award-id>CIFMS 2021‐I2M‐1‐056</award-id><award-id>2023‐I2M‐C&amp;T‐A‐002</award-id></award-group><award-group id="funding-0002"><funding-source>Capital's Funds for Health Improvement and Research</funding-source><award-id>2024‐1‐2093</award-id></award-group><award-group id="funding-0003"><funding-source>National High‐Level Hospital Clinical Research Funding</funding-source><award-id>2022‐PUMCH‐B‐107</award-id></award-group></funding-group><counts><fig-count count="2"/><table-count count="1"/><page-count count="8"/><word-count count="4273"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>January 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.1 mode:remove_FC converted:12.12.2024</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="self-citation" id="joim20034-cit-0017">
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guo</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>X</given-names>
+</string-name>, et al. <article-title>An electronic medical record retrieval system can be used to identify missed diagnosis in patients with primary ciliary dyskinesia</article-title>. <source>J Intern Med</source>. <year>2025</year>;<fpage>93</fpage>–<lpage>100</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/joim.20034</pub-id><pub-id pub-id-type="pmcid">PMC11636425</pub-id><pub-id pub-id-type="pmid">39578984</pub-id></mixed-citation>
+</p></notes></front><body><def-list list-content="abbreviations" id="joim20034-dl-0001"><title>Abbreviations</title><def-item><term>NLP</term><def><p>natural language processing</p></def></def-item><def-item><term>nNO</term><def><p>nasal nitric oxide</p></def></def-item><def-item><term>PCD</term><def><p>primary ciliary dyskinesia</p></def></def-item><def-item><term>PUMCH</term><def><p>Peking Union Medical College Hospital</p></def></def-item><def-item><term>WES</term><def><p>whole exome sequencing</p></def></def-item></def-list><sec id="joim20034-sec-0050"><title>Introduction</title><p>Primary ciliary dyskinesia (PCD) is a rare, genetically heterogeneous disease caused by mutations in genes that encode the specific structure or function of motile cilia. More than 40 genes have been associated with this syndrome, and additional genes continue to be discovered [<xref rid="joim20034-bib-0001" ref-type="bibr">1</xref>]. In most cases, PCD is transmitted by an autosomal recessive pattern of inheritance; however, X‐linked and autosomal dominant inheritance patterns are known [<xref rid="joim20034-bib-0002" ref-type="bibr">2</xref>, <xref rid="joim20034-bib-0003" ref-type="bibr">3</xref>]. PCD is estimated to occur in approximately 1 in 20,000 live births in Europeans [<xref rid="joim20034-bib-0004" ref-type="bibr">4</xref>]. In China, as of May 2021, a total of 244 patients with PCD have been reported [<xref rid="joim20034-bib-0005" ref-type="bibr">5</xref>]. Patients with PCD typically manifest symptoms such as unexplained neonatal respiratory distress, chronic wet cough, sinusitis, otitis media, organ laterality defects, infertility, and nearly 100% concomitance of bronchiectasis in adulthood. Some patients also have congenital heart disease and hydrocephalus [<xref rid="joim20034-bib-0001" ref-type="bibr">1</xref>].</p><p>Early diagnosis and treatment of PCD are critically important to reduce long‐term pulmonary morbidity and prevent the development of severe bronchiectasis [<xref rid="joim20034-bib-0006" ref-type="bibr">6</xref>]. Correct diagnosis can also play a vital role in genetic counseling and assessing the risk of infertility. However, diagnosing PCD has historically been difficult because of the inaccessibility of diagnostic services coupled with the lack of awareness of the syndrome, leading to clinicians often failing to recognize its classic phenotype [<xref rid="joim20034-bib-0003" ref-type="bibr">3</xref>]. A survey of specialists in Europe reported that only a small proportion of patients estimated to have PCD have been diagnosed. Moreover, 37% of patients reported in an international survey that they had visited a doctor for PCD‐related symptoms more than 40 times before being referred for testing [<xref rid="joim20034-bib-0007" ref-type="bibr">7</xref>]. We speculate that patients with bronchiectasis represent a probable reservoir of undiagnosed PCD patients.</p><p>At present, electronic medical record systems have been widely popularized in large hospitals, containing extensive clinical information regarding patient phenotypes. The BIG DATA QUERY AND ANALYSIS SYSTEM of Peking Union Medical College Hospital (PUMCH) is essentially an electronic medical record retrieval system that can accurately extract structured and post‐structured field variables from electronic medical records through natural language processing (NLP). The principal stages involved in the extraction of variables from electronic medical records through the utilization of NLP technology can be broadly categorized as follows: text preprocessing, creating the extraction schema, entity recognition and relation extraction, model training, and optimization. To our knowledge, similar medical record retrieval systems exist in other large tertiary hospitals.</p><p>The first step in diagnosing rare diseases is to stratify patients into subgroups with similar phenotypic characterizations [<xref rid="joim20034-bib-0008" ref-type="bibr">8</xref>]. Given that PCD has a relatively specific clinical phenotype, we hypothesize that patient phenotype information obtained from electronic medical records can be utilized to identify previously unrecognized PCD patients. In this study, we used the BIG DATA QUERY AND ANALYSIS SYSTEM to search for patients with PCD‐specific phenotypes, inviting suitable candidates for PCD‐related screening such as nasal nitric oxide (nNO) measurement and whole exome sequencing (WES) to confirm our hypothesis.</p></sec><sec id="joim20034-sec-0060"><title>Methods</title><sec id="joim20034-sec-0070"><title>Medical record sources and search strategies</title><p>Relevant outpatient and inpatient medical records were collected by searching the BIG DATA QUERY AND ANALYSIS SYSTEM of PUMCH from September 1, 2012 to March 31, 2024. The search strategy included the following key terms: (bronchiectasis OR atelectasis OR recurrent cough OR recurrent expectoration OR hemoptysis) AND (sinusitis OR nasal polyps OR otitis media OR neonatal pneumonia OR neonatal respiratory distress OR ectopic pregnancy OR infertility OR artificial insemination OR assisted reproduction OR hydrocephalus OR congenital heart disease OR organ laterality defect OR right‐sided heart OR semen OR consanguineous marriage).</p><p>The BIG DATA QUERY AND ANALYSIS SYSTEM is restricted to hospital personnel. Terms nested within each search box, as denoted by parentheses, are connected using the OR Boolean search operator, whereas separate search boxes are connected using the AND operator. Search boxes could be added further based on the search conditions. The search results showed detailed patient diagnosis and treatment information, including the department visited, attending physician, date of visit, medical record, diagnosis, laboratory reports, examination reports, and the patient's complete visit history.</p></sec><sec id="joim20034-sec-0080"><title>Inclusion and exclusion criteria</title><p>The inclusion criteria included the following: (1) recurrent cough and expectoration before the age of 18; (2) diagnosis with sinusitis or otitis media before the age of 18; (3) history of neonatal pneumonia or neonatal respiratory distress in full‐term infants; (4) organ laterality defects or right‐sided heart; and (5) family history of PCD.</p><p>The exclusion criteria were defined as follows: (1) duplicate patient entries; (2) patients lacking detailed medical record information; (3) chest CT scans indicating the absence of bronchiectasis or atelectasis; and (4) patients previously diagnosed with PCD, cystic fibrosis (CF), or immunodeficiency.</p><p>Two investigators independently reviewed the selected medical records and identified patients with clinical suspicion of PCD, according to the above criteria (meeting one or more of the inclusion criteria and not meeting all exclusion criteria). Discrepancies in patient selection between the two investigators were resolved through subsequent discussion.</p></sec><sec id="joim20034-sec-0090"><title>Inviting patients with clinical suspicion of PCD for screening</title><p>Patients with clinical suspicion of PCD were invited via telephone or text message to visit the Department of Pulmonary and Critical Care Medicine at PUMCH for screening. Patient demographic information (including age and gender) and medical history were collected, followed by physical examinations (with particular attention to organ laterality defects), nNO measurement, and WES. Although nNO measurement was optional, all patients underwent WES. All costs associated with WES were afforded by the researchers.</p><p>Informed consent was obtained from all patients or their legal guardians. The study was approved by the Ethics Committee of PUMCH (Identifier: JS‐2640 and I‐24PJ0537) and was carried out in accordance with the tenets of the Declaration of Helsinki.</p></sec><sec id="joim20034-sec-0100"><title>Diagnostic criteria</title><p>PCD was diagnosed based on at least one of the following criteria: (1) low nNO level (&lt;77 nL/min, excluding CF) in conjunction with at least two of the four key clinical features for PCD, namely, unexplained neonatal respiratory distress in term infants, year‐round daily cough beginning before 6 months of age, year‐round daily nasal congestion beginning before 6 months of age, or organ laterality defects; (2) recognized ciliary ultrastructural defects by TEM analysis; (3) biallelic pathogenic variants in PCD‐associated genes; and (4) Kartagener syndrome [<xref rid="joim20034-bib-0009" ref-type="bibr">9</xref>].</p><p>If WES indicated other diseases, according to the guidelines of the American College of Medical Genetics and Genomics [<xref rid="joim20034-bib-0010" ref-type="bibr">10</xref>], the presence of biallelic autosomal recessive pathogenic or likely pathogenic variants, or one autosomal dominant pathogenic or likely pathogenic variant, was considered a positive result.</p></sec><sec id="joim20034-sec-0110"><title>Statistical analysis</title><p>Data analysis was conducted using SPSS version 22.0 software (IBM SPSS). Continuous variables are reported as mean ± standard deviation or median (interquartile range), and categorical variables are described with the corresponding percentage, No. (%). The chi‐squared test or Fisher's exact test (as appropriate) were used to compare categorical variables. <italic toggle="yes">p </italic>&lt; 0.05 was deemed statistically significant for all analyses.</p></sec></sec><sec id="joim20034-sec-0120"><title>Results</title><p>A total of 874 medical records were retrieved. After filtering based on inclusion and exclusion criteria, 65 patients with clinical suspicion of PCD were identified, 21 of whom accepted our invitation to complete PCD‐related screening. Six (28.6%) patients reported positive results. Among them, four were diagnosed with PCD, one was diagnosed with CF, and one was diagnosed with immunodeficiency‐21. An overview of the study's search and inclusion process is illustrated in Fig. <xref rid="joim20034-fig-0001" ref-type="fig">1</xref>.</p><fig position="float" fig-type="Fig." id="joim20034-fig-0001" orientation="portrait"><label>Fig. 1</label><caption><p>Trial inclusion and exclusion flow chart. CF, cystic fibrosis; PCD, primary ciliary dyskinesia; PUMCH, Peking Union Medical College Hospital.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="JOIM-297-93-g001.jpg"/></fig><sec id="joim20034-sec-0130"><title>Distribution of departments and doctors</title><p>Of the 65 patients with clinical suspicion of PCD, 61 (93.9%) were outpatients or inpatients of the Department of Pulmonary and Critical Care Medicine, 2 (3.1%) were outpatients of the Department of Allergy, 1 (1.5%) was an outpatient of the Department of Infectious Medicine, and 1 (1.5%) was an outpatient of the Department of Geriatrics. Twenty‐seven (41.5%) patients visited the same doctor, whereas the remaining 38 (58.5%) patients visited 21 different doctors.</p><p>All 21 patients who accepted the invitation for PCD screening were outpatients or inpatients of the Department of Pulmonary and Critical Care Medicine. A total of 12 (57.1%) patients visited the same doctor, as noted previously, whereas the remaining 9 (42.9%) patients visited 7 different doctors.</p><p>Of the six patients with positive screening results, two (33.3%) came from the same doctor's clinic yet again, whereas the remaining four (66.7%) came from the clinics of three other doctors.</p><p>There was no statistically significant difference in the distribution of departments (<italic toggle="yes">p </italic>= 0.672) and doctors (<italic toggle="yes">p </italic>= 0.388) among the three groups of patients mentioned above.</p></sec><sec id="joim20034-sec-0140"><title>Demographic and PCD screening results of 21 patients</title><p>Among the 21 patients who accepted the invitation for PCD screening, 15 (71.4%) were males and 6 (28.6%) were females. The average age was 29.0 ± 11.3 years old, with 16 (76.2%) adults. None of the patients exhibited organ laterality defects. Among the 17 (81.0%) patients who underwent nNO measurement, 7 (41.2%) patients had low nNO levels (&lt;77 nL/min). Notably, this number included all four patients newly diagnosed with PCD. Additionally, all 21 patients underwent WES, with 6 (28.6%) patients reporting positive results. The four patients with PCD carry biallelic variants of <italic toggle="yes">DNAAF4</italic>, <italic toggle="yes">DNAH5</italic>, <italic toggle="yes">RSPH3</italic>, and <italic toggle="yes">DNAAF1</italic>, respectively. Moreover, one patient carries two CF‐causing <italic toggle="yes">CFTR</italic> mutations, and the other patient carries a likely pathogenic <italic toggle="yes">GATA2</italic> variant. Demographic data and detailed PCD screening results of all 21 patients are summarized in Table <xref rid="joim20034-tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="joim20034-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Demographic information and primary ciliary dyskinesia (PCD) screening results of 21 patients.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1"/><th align="center" colspan="4" style="border-bottom:solid 1px #000000" rowspan="1">WES results</th><th align="center" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Patient No.</th><th align="center" rowspan="1" colspan="1">Gender</th><th align="center" rowspan="1" colspan="1">Age (years)</th><th align="center" rowspan="1" colspan="1">nNO (nL/min)</th><th align="center" rowspan="1" colspan="1">Gene</th><th align="center" rowspan="1" colspan="1">Genotype</th><th align="center" rowspan="1" colspan="1">Mutations</th><th align="center" rowspan="1" colspan="1">ACMG</th><th align="center" rowspan="1" colspan="1">Diagnosis</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">30</td><td align="center" rowspan="1" colspan="1">16.3</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF4</italic>
+</td><td align="center" rowspan="1" colspan="1">Homozygous</td><td align="left" rowspan="1" colspan="1">c.30G&gt;A(p.Trp10*)</td><td align="center" rowspan="1" colspan="1">LP</td><td align="center" rowspan="1" colspan="1">PCD</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">Male</td><td align="center" rowspan="1" colspan="1">15</td><td align="center" rowspan="1" colspan="1">5.8</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH5</italic>
+</td><td align="center" rowspan="1" colspan="1">Compound heterozygous</td><td align="left" rowspan="1" colspan="1">
+<p>c.9213del(p.His3071Glnfs*5)</p>
+<p>c.6786del(p.Ser2264Valfs*12)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>LP</p>
+<p>LP</p>
+</td><td align="center" rowspan="1" colspan="1">PCD</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">Male</td><td align="center" rowspan="1" colspan="1">17</td><td align="center" rowspan="1" colspan="1">45.6</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">RSPH3</italic>
+</td><td align="center" rowspan="1" colspan="1">Compound heterozygous</td><td align="left" rowspan="1" colspan="1">
+<p>c.1105C&gt;T(p.Arg369*)</p>
+<p>c.1096C&gt;T(p.Gln366*)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>P</p>
+<p>LP</p>
+</td><td align="center" rowspan="1" colspan="1">PCD</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">17</td><td align="center" rowspan="1" colspan="1">11.0</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">DNAAF1</italic>
+</td><td align="center" rowspan="1" colspan="1">Compound heterozygous</td><td align="left" rowspan="1" colspan="1">
+<p>c.376del(p.Glu126Lysfs*35)</p>
+<p>c.394del(p.Arg132Alafs*29)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>P</p>
+<p>LP</p>
+</td><td align="center" rowspan="1" colspan="1">PCD</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">Male</td><td align="center" rowspan="1" colspan="1">35</td><td align="center" rowspan="1" colspan="1">81.5</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">CFTR</italic>
+</td><td align="center" rowspan="1" colspan="1">Homozygous</td><td align="left" rowspan="1" colspan="1">c.2909G&gt;A(p.Gly970Asp)</td><td align="center" rowspan="1" colspan="1">P</td><td align="center" rowspan="1" colspan="1">CF</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">15</td><td align="center" rowspan="1" colspan="1">NA</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">GATA2*</italic>
+</td><td align="center" rowspan="1" colspan="1">Heterozygous</td><td align="left" rowspan="1" colspan="1">c.1099_1105del(p.Asp367Serfs*18)</td><td align="center" rowspan="1" colspan="1">LP</td><td align="center" rowspan="1" colspan="1">Immunodeficiency‐21</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">33</td><td align="center" rowspan="1" colspan="1">81.2</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH11</italic>
+</td><td align="center" rowspan="1" colspan="1">Heterozygous</td><td align="left" rowspan="1" colspan="1">c.3025C&gt;G(p.Leu1009Val)</td><td align="center" rowspan="1" colspan="1">VUS</td><td align="center" rowspan="1" colspan="1">Undefined</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">20</td><td align="center" rowspan="1" colspan="1">24.4</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH1</italic>
+</td><td align="center" rowspan="1" colspan="1">Heterozygous</td><td align="left" rowspan="1" colspan="1">c.11726_11727delCT(p.Pro3909Argfs*33)</td><td align="center" rowspan="1" colspan="1">P</td><td align="center" rowspan="1" colspan="1">Undefined</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">DNAH11</italic>
+</td><td align="center" rowspan="1" colspan="1">Compound heterozygous</td><td align="left" rowspan="1" colspan="1">
+<p>c.13394C&gt;T(p.Pro4465Leu)</p>
+<p>c.6852C&gt;G(p.Asn2284Lys)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>LPM</p>
+<p>VUS</p>
+</td><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="center" rowspan="1" colspan="1">Male</td><td align="center" rowspan="1" colspan="1">20</td><td align="center" rowspan="1" colspan="1">196.7</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">CFTR</italic>
+</td><td align="center" rowspan="1" colspan="1">Heterozygous</td><td align="left" rowspan="1" colspan="1">c.1069G&gt;A(p.Ala357Thr)</td><td align="center" rowspan="1" colspan="1">VUS</td><td align="center" rowspan="1" colspan="1">Undefined</td></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">32</td><td align="center" rowspan="1" colspan="1">233.4</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">CFTR</italic>
+</td><td align="center" rowspan="1" colspan="1">Heterozygous</td><td align="left" rowspan="1" colspan="1">c.2991G&gt;C(p.Leu997Phe)</td><td align="center" rowspan="1" colspan="1">VUS</td><td align="center" rowspan="1" colspan="1">Undefined</td></tr><tr><td align="left" rowspan="1" colspan="1">11</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">33</td><td align="center" rowspan="1" colspan="1">101.8</td><td align="center" rowspan="1" colspan="1">Negative</td><td align="center" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">Undefined</td></tr><tr><td align="left" rowspan="1" colspan="1">12</td><td align="center" rowspan="1" colspan="1">Male</td><td align="center" rowspan="1" colspan="1">39</td><td align="center" rowspan="1" colspan="1">91.4</td><td align="center" rowspan="1" colspan="1">Negative</td><td align="center" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">Undefined</td></tr><tr><td align="left" rowspan="1" colspan="1">13</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">34</td><td align="center" rowspan="1" colspan="1">NA</td><td align="center" rowspan="1" colspan="1">Negative</td><td align="center" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">Undefined</td></tr><tr><td align="left" rowspan="1" colspan="1">14</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">23</td><td align="center" rowspan="1" colspan="1">NA</td><td align="center" rowspan="1" colspan="1">Negative</td><td align="center" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">Undefined</td></tr><tr><td align="left" rowspan="1" colspan="1">15</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">42</td><td align="center" rowspan="1" colspan="1">326.4</td><td align="center" rowspan="1" colspan="1">Negative</td><td align="center" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">Undefined</td></tr><tr><td align="left" rowspan="1" colspan="1">16</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">36</td><td align="center" rowspan="1" colspan="1">47.1</td><td align="center" rowspan="1" colspan="1">Negative</td><td align="center" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">Undefined</td></tr><tr><td align="left" rowspan="1" colspan="1">17</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">32</td><td align="center" rowspan="1" colspan="1">287.4</td><td align="center" rowspan="1" colspan="1">Negative</td><td align="center" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">Undefined</td></tr><tr><td align="left" rowspan="1" colspan="1">18</td><td align="center" rowspan="1" colspan="1">Male</td><td align="center" rowspan="1" colspan="1">46</td><td align="center" rowspan="1" colspan="1">193.9</td><td align="center" rowspan="1" colspan="1">Negative</td><td align="center" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">Undefined</td></tr><tr><td align="left" rowspan="1" colspan="1">19</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">55</td><td align="center" rowspan="1" colspan="1">197.6</td><td align="center" rowspan="1" colspan="1">Negative</td><td align="center" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">Undefined</td></tr><tr><td align="left" rowspan="1" colspan="1">20</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">22</td><td align="center" rowspan="1" colspan="1">66.2</td><td align="center" rowspan="1" colspan="1">Negative</td><td align="center" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">Undefined</td></tr><tr><td align="left" rowspan="1" colspan="1">21</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">14</td><td align="center" rowspan="1" colspan="1">NA</td><td align="center" rowspan="1" colspan="1">Negative</td><td align="center" rowspan="1" colspan="1">/</td><td align="left" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">/</td><td align="center" rowspan="1" colspan="1">Undefined</td></tr></tbody></table><table-wrap-foot><fn id="joim20034-tbl1-note-0001"><p>
+<italic toggle="yes">Note</italic>: “*” Heterozygous variations in the <italic toggle="yes">GATA2</italic> gene can lead to immune dysfunction‐21, with an autosomal dominant inheritance pattern. All other discovered variations exhibit autosomal recessive inheritance.</p></fn><fn id="joim20034-tbl1-note-0002"><p>Abbreviations: ACMG, American College of Medical Genetics and Genomics; CF, cystic fibrosis; LP, likely pathogenic; NA, not available; nNO, nasal nitric oxide measurement; P, pathogenic; VUS, variant of uncertain significance; WES, whole exome sequencing.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec></sec><sec id="joim20034-sec-0150"><title>Discussion</title><p>This is the first study to use an electronic medical record retrieval system (The BIG DATA QUERY AND ANALYSIS SYSTEM of PUMCH) to identify patients with missed diagnoses of PCD. We used the specific clinical phenotype of PCD as search terms in the BIG DATA QUERY AND ANALYSIS SYSTEM to identify patients with clinical suspicion of PCD and invited them for PCD‐related screening. Our results showed that among the 21 patients screened, nearly one‐third of them had a positive screening result, including 4 patients with PCD. Considering that there may still be a certain proportion of patients with PCD among the 44 patients who did not accept the invitation, our study actually underestimated the number of patients with PCD who were misdiagnosed. This confirms our hypothesis that an electronic medical record retrieval system is an effective approach for identifying previously unrecognized PCD patients.</p><p>Although there is currently no causative treatment for PCD, many studies have demonstrated the negative effect of delayed diagnosis in PCD. According to the retrospective study by Shah et al., late diagnosis of PCD is associated with decreased forced expiratory volume in 1 s (FEV<sub>1</sub>) and increased colonization of <italic toggle="yes">Pseudomonas aeruginosa</italic> in a large adult PCD population [<xref rid="joim20034-bib-0006" ref-type="bibr">6</xref>]. Recently, Gatt et al. conducted a study to determine whether early diagnosis of PCD is related to improving long‐term outcomes. They found that a later diagnosis (&gt;8 years) was associated with lower FEV<sub>1</sub> and higher rates of pulmonary exacerbations throughout childhood, although once diagnosed, there was no difference in annual decline rate [<xref rid="joim20034-bib-0011" ref-type="bibr">11</xref>]. In addition, several studies have been published describing the partial restoration of ciliary function in vitro using gene or transcript therapy, indicating that significant progress may be made in the treatment of PCD in the future [<xref rid="joim20034-bib-0012" ref-type="bibr">12</xref>]. Besides, correct diagnosis also plays a crucial role in genetic counseling and assessing infertility risk.</p><p>According to the European Respiratory Society guidelines for the diagnosis of PCD, patients with a high clinical suspicion of PCD should be recalled for further testing as new diagnostic tests become available. Patients with several of the following features: persistent wet cough, situs anomalies, congenital cardiac defects, persistent rhinitis, chronic middle ear disease with or without hearing loss, a history in term infants of neonatal upper and lower respiratory symptoms or neonatal intensive care admittance, warrant particular suspicion of PCD [4]. Consequently, we propose the hypothesis of utilizing an electronic medical record retrieval system to identify previously unrecognized PCD patients. Considering that almost 100% of patients with PCD concomitance of bronchiectasis in adulthood and that patients at PUMCH are mainly adults, we used the clinical symptoms of bronchiectasis as search terms along with other PCD‐specific symptoms, including sinusitis, otitis media, infertility, neonatal respiratory distress in term infant, organ laterality defects, congenital heart disease, or hydrocephalus. Patients usually experience these symptoms from childhood or even in the neonatal period. However, due to the difficulty in recalling these symptoms, our study limited the onset time to before adulthood.</p><p>In addition to four patients with PCD, our study also found one case of CF and one case of immunodeficiency‐21. This may be because both CF and immunodeficiency are genetic causes of bronchiectasis that can occur during adolescence. Similarly, sinusitis, otitis media, and other conditions are also observed in patients with these diseases [<xref rid="joim20034-bib-0013" ref-type="bibr">13</xref>, <xref rid="joim20034-bib-0014" ref-type="bibr">14</xref>].</p><p>The patient's visiting department and attending physician may have impacted the results. Most of the patients in this study came from the Department of Pulmonary and Critical Care Medicine and were treated by the same doctor. Due to the use of specific PCD‐related terms in retrieving electronic medical records for this study, doctors who considered the diagnosis of PCD in their medical history inquiries were more likely to include PCD‐specific phenotype keywords in their electronic medical records. Conversely, doctors who did not consider the diagnosis of PCD were less likely to describe the specific phenotype of PCD in their medical records. For example, chest physicians were more likely to record specific phenotypes of PCD in their medical records compared to doctors from other departments, which helps explain why there were few patients outside of the Department of Pulmonary and Critical Care Medicine in this study. Nonetheless, there were no significant differences in the distribution of departments and doctors among the 65 patients with clinical suspicion of PCD, 21 patients who accepted the invitation for PCD screening, or the 6 patients with positive screening results, increasing confidence that our findings were not substantially influenced by the distribution of departments and doctors.</p><p>This study may be extended to other rare diseases in the future. Rare diseases pose a significant challenge globally, affecting approximately 10% of the population. In China, it is estimated that 49–82 million individuals have rare diseases [<xref rid="joim20034-bib-0015" ref-type="bibr">15</xref>]. One of the main difficulties faced by patients with rare diseases is the lack of qualified doctors specializing in these diseases, resulting in increasingly common delayed or missed diagnoses [<xref rid="joim20034-bib-0016" ref-type="bibr">16</xref>]. Increasing medical sub‐specialization and segmentation only serve to further exacerbate these issues. Fortunately, recent breakthroughs in big data and artificial intelligence offer powerful new methods to shorten the diagnosis time for patients. The first step in diagnosing rare diseases is to divide patients into subgroups with similar phenotypic characteristics. This approach is exemplified by the Human Phenotype Ontology, which was built to collect human phenotypic information for the differential diagnosis of rare diseases [<xref rid="joim20034-bib-0008" ref-type="bibr">8</xref>]. We believe that the methods used in this study can be adapted to search for specific phenotypes of other rare diseases in electronic medical record systems, ultimately helping to identify undiagnosed patients with rare diseases.</p><p>There are some limitations in this study. First, genetic causes can only be identified in approximately 70% of patients known to have PCD; therefore, negative genetic testing cannot completely exclude diagnosis [<xref rid="joim20034-bib-0001" ref-type="bibr">1</xref>]. Nevertheless, the combined use of transmission electron microscopy analysis and high‐speed video microscopy analysis can help improve the diagnostic rate of PCD [<xref rid="joim20034-bib-0009" ref-type="bibr">9</xref>]. Second, as the largest rare disease diagnosis and treatment center in China, PUMCH may have a disproportionately high number of rare disease cases, including PCD, because patients with rare diseases are referred to PUMCH from various local institutions throughout China. Third, given that this study only analyzed patients in the PUMCH, the results obtained require validation in other locations, and related studies are currently underway. Because multiple missed PCD patients were identified at PUMCH, it is reasonable to speculate that there may also be a considerable number of missed PCD patients in other large tertiary hospitals.</p></sec><sec id="joim20034-sec-0160"><title>Conclusions</title><p>This is the first study to use an electronic medical record retrieval system (The BIG DATA QUERY AND ANALYSIS SYSTEM of PUMCH) to screen for individuals with PCD‐specific phenotypes, thereby identifying previously undiagnosed patients with PCD. We believe that the methods used in this study can be extended to other rare diseases in the future. Ultimately, this represents a new medical paradigm beyond the traditional patient‐seeking‐doctor model, where doctors seek patients. This is of great significance in the context where specialists in rare diseases are even rarer than patients with rare diseases.</p></sec><sec id="joim20034-sec-0170"><title>Author contributions</title><p>Weiguo Zhu and Xinlun Tian proposed the idea and contributed a critical review of the manuscript. Wangji Zhou wrote the initial draft to which all authors contributed. Christopher Situ polished the English version of the manuscript. Wangji Zhou, Qiaoling Chen, Yaqi Wang, Anhui Guo, Aohua Wu, Xueqi Liu, Jinrong Dai, and Shuzhen Meng contributed to the collection of data. Anhui Guo assisted in the revision of the manuscript. Wangji Zhou, Yaping Liu, Kai‐Feng Xu, Weiguo Zhu, and Xinlun Tian contributed to data analysis, data interpretation, and approval of the final version. All authors read and approved the final manuscript.</p></sec><sec sec-type="COI-statement" id="joim20034-sec-0190"><title>Conflict of interest statement</title><p>The authors declare that they have no conflicts of interest.</p></sec><sec id="joim20034-sec-0200"><title>Funding information</title><p>Chinese Academy of Medical Sciences Innovation Fund for Medical Sciences [CIFMS 2021‐I2M‐1‐056 and 2023‐I2M‐C&amp;T‐A‐002], Capital's Funds for Health Improvement and Research [2024‐1‐2093], and National High‐Level Hospital Clinical Research Funding [2022‐PUMCH‐B‐107].</p></sec></body><back><ack id="joim20034-sec-0180"><title>Acknowledgments</title><p>The authors thank all the patients who participated in this study.</p></ack><sec sec-type="data-availability" id="joim20034-sec-0220"><title>Data availability statement</title><p>Data described in this manuscript that have been collected by the research team during this study and that can be anonymized can be made available upon reasonable request to the corresponding author pending approval.</p></sec><ref-list id="joim20034-bibl-0001"><title>References</title><ref id="joim20034-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="joim20034-cit-0001">
+<string-name name-style="western">
+<surname>Horani</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>
+<given-names>TW</given-names>
+</string-name>. <article-title>Advances in the genetics of primary ciliary dyskinesia: clinical implications</article-title>. <source>Chest.</source>
+<year>2018</year>;<volume>154</volume>:<fpage>645</fpage>–<lpage>652</lpage>.<pub-id pub-id-type="pmid">29800551</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.chest.2018.05.007</pub-id><pub-id pub-id-type="pmcid">PMC6130327</pub-id></mixed-citation></ref><ref id="joim20034-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="joim20034-cit-0002">
+<string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaspy</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daniels</surname>
+<given-names>MLA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stonebraker</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>VH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Joyal</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Autosomal dominant variants in FOXJ1 causing primary ciliary dyskinesia in two patients with obstructive hydrocephalus</article-title>. <source>Mol Genet Genomic Med.</source>
+<year>2021</year>;<volume>9</volume>:<elocation-id>e1726</elocation-id>.<pub-id pub-id-type="pmid">34132502</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/mgg3.1726</pub-id><pub-id pub-id-type="pmcid">PMC8372090</pub-id></mixed-citation></ref><ref id="joim20034-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="joim20034-cit-0003">
+<string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Primary ciliary dyskinesia in the genomics age</article-title>. <source>Lancet Respir Med.</source>
+<year>2020</year>;<volume>8</volume>:<fpage>202</fpage>–<lpage>216</lpage>.<pub-id pub-id-type="pmid">31624012</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2213-2600(19)30374-1</pub-id></mixed-citation></ref><ref id="joim20034-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="joim20034-cit-0004">
+<string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barbato</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collins</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goutaki</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Behan</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caudri</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>European Respiratory Society guidelines for the diagnosis of primary ciliary dyskinesia</article-title>. <source>Eur Respir J.</source>
+<year>2017</year>;<volume>49</volume>:<elocation-id>1601090</elocation-id>.<pub-id pub-id-type="pmid">27836958</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01090-2016</pub-id><pub-id pub-id-type="pmcid">PMC6054534</pub-id></mixed-citation></ref><ref id="joim20034-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="joim20034-cit-0005">
+<string-name name-style="western">
+<surname>Peng</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gao</surname>
+<given-names>YH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xie</surname>
+<given-names>JQ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>He</surname>
+<given-names>XW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>CC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>
+<given-names>JF</given-names>
+</string-name>, et al. <article-title>Clinical and genetic spectrum of primary ciliary dyskinesia in Chinese patients: a systematic review</article-title>. <source>Orphanet J Rare Dis.</source>
+<year>2022</year>; <volume>17</volume>:<fpage>283</fpage>.<pub-id pub-id-type="pmid">35854386</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13023-022-02427-1</pub-id><pub-id pub-id-type="pmcid">PMC9295413</pub-id></mixed-citation></ref><ref id="joim20034-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="joim20034-cit-0006">
+<string-name name-style="western">
+<surname>Shah</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>MacNeill</surname>
+<given-names>SJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bhaludin</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rogers</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bilton</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>A longitudinal study characterising a large adult primary ciliary dyskinesia population</article-title>. <source>Eur Respir J.</source>
+<year>2016</year>;<volume>48</volume>:<fpage>441</fpage>–<lpage>450</lpage>.<pub-id pub-id-type="pmid">27288033</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00209-2016</pub-id></mixed-citation></ref><ref id="joim20034-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="joim20034-cit-0007">
+<string-name name-style="western">
+<surname>Behan</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dunn Galvin</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rubbo</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Masefield</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Copeland</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manion</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Diagnosing primary ciliary dyskinesia: an international patient perspective</article-title>. <source>Eur Respir J.</source>
+<year>2016</year>;<volume>48</volume>:<fpage>1096</fpage>–<lpage>1107</lpage>.<pub-id pub-id-type="pmid">27492837</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.02018-2015</pub-id><pub-id pub-id-type="pmcid">PMC5045441</pub-id></mixed-citation></ref><ref id="joim20034-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="joim20034-cit-0008">
+<string-name name-style="western">
+<surname>Shen</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wen</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Utilization of electronic medical records and biomedical literature to support the diagnosis of rare diseases using data fusion and collaborative filtering approaches</article-title>. <source>JMIR Med Inform.</source>
+<year>2018</year>;<volume>6</volume>:<elocation-id>e11301</elocation-id>.<pub-id pub-id-type="pmid">30305261</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2196/11301</pub-id><pub-id pub-id-type="pmcid">PMC6231873</pub-id></mixed-citation></ref><ref id="joim20034-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="joim20034-cit-0009">
+<string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polineni</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manion</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenfeld</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>
+<given-names>SD</given-names>
+</string-name>, et al. <article-title>Diagnosis of primary ciliary dyskinesia. An Official American Thoracic Society clinical practice guideline</article-title>. <source>Am J Respir Crit Care Med.</source>
+<year>2018</year>;<volume>197</volume>:<fpage>e24</fpage>–<lpage>e39</lpage>.<pub-id pub-id-type="pmid">29905515</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201805-0819ST</pub-id><pub-id pub-id-type="pmcid">PMC6006411</pub-id></mixed-citation></ref><ref id="joim20034-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="joim20034-cit-0010">
+<string-name name-style="western">
+<surname>Richards</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aziz</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bale</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bick</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Das</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gastier‐Foster</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology</article-title>. <source>Genet Med.</source>
+<year>2015</year>;<volume>17</volume>:<fpage>405</fpage>–<lpage>424</lpage>.<pub-id pub-id-type="pmid">25741868</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/gim.2015.30</pub-id><pub-id pub-id-type="pmcid">PMC4544753</pub-id></mixed-citation></ref><ref id="joim20034-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="joim20034-cit-0011">
+<string-name name-style="western">
+<surname>Gatt</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaw</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kritzinger</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Solomon</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ratjen</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>The impact of age of diagnosis in children with primary ciliary dyskinesia</article-title>. <source>Ann Am Thorac Soc.</source>
+<year>2024</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.202403-230OC</pub-id><pub-id pub-id-type="pmid">39269367</pub-id></mixed-citation></ref><ref id="joim20034-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="joim20034-cit-0012">
+<string-name name-style="western">
+<surname>Paff</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>KG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haarman</surname>
+<given-names>EG</given-names>
+</string-name>. <article-title>Current and Future Treatments in Primary Ciliary Dyskinesia</article-title>. <source>Int J Mol Sci.</source>
+<year>2021</year>;<volume>22</volume>:<fpage>9834</fpage>.<pub-id pub-id-type="pmid">34575997</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ijms22189834</pub-id><pub-id pub-id-type="pmcid">PMC8470068</pub-id></mixed-citation></ref><ref id="joim20034-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="joim20034-cit-0013">
+<string-name name-style="western">
+<surname>Pereira</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barbosa</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cardoso</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sá</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sousa</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Cystic fibrosis and primary ciliary dyskinesia: similarities and differences</article-title>. <source>Respir Med.</source>
+<year>2023</year>;<volume>209</volume>:<elocation-id>107169</elocation-id>.<pub-id pub-id-type="pmid">36828173</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rmed.2023.107169</pub-id></mixed-citation></ref><ref id="joim20034-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="joim20034-cit-0014">
+<string-name name-style="western">
+<surname>Hill</surname>
+<given-names>AT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sullivan</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chalmers</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Soyza</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elborn</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Floto</surname>
+<given-names>RA</given-names>
+</string-name>, et al. <article-title>British Thoracic Society Guideline for bronchiectasis in adults</article-title>. <source>Thorax.</source>
+<year>2019</year>;<volume>74</volume>:<fpage>1</fpage>–<lpage>69</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2018-212463</pub-id><pub-id pub-id-type="pmid">30545985</pub-id></mixed-citation></ref><ref id="joim20034-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="joim20034-cit-0015">
+<string-name name-style="western">
+<surname>Guo</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lv</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>
+<given-names>W</given-names>
+</string-name>, et al. <article-title>National Rare Diseases Registry System (NRDRS): China's first nation‐wide rare diseases demographic analyses</article-title>. <source>Orphanet J Rare Dis.</source>
+<year>2021</year>;<volume>16</volume>:<fpage>515</fpage>.<pub-id pub-id-type="pmid">34922584</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13023-021-02130-7</pub-id><pub-id pub-id-type="pmcid">PMC8684272</pub-id></mixed-citation></ref><ref id="joim20034-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="joim20034-cit-0016">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Rare disease awareness and perspectives of physicians in China: a questionnaire‐based study</article-title>. <source>Orphanet J Rare Dis.</source>
+<year>2021</year>;<volume>16</volume>:<fpage>171</fpage>.<pub-id pub-id-type="pmid">33849615</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13023-021-01788-3</pub-id><pub-id pub-id-type="pmcid">PMC8042908</pub-id></mixed-citation></ref></ref-list></back></article>

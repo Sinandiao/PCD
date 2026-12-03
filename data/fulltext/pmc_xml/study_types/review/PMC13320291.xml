@@ -1,0 +1,1024 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul71710" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13320291</article-id><article-id pub-id-type="pmcid-ver">PMC13320291.1</article-id><article-id pub-id-type="pmcaid">13320291</article-id><article-id pub-id-type="pmcaiid">13320291</article-id><article-id pub-id-type="pmid">42381478</article-id><article-id pub-id-type="doi">10.1002/ppul.71710</article-id><article-id pub-id-type="publisher-id">PPUL71710</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review</subject></subj-group><subj-group subj-group-type="heading"><subject>Review</subject></subj-group></article-categories><title-group><article-title>Pulmonary Exacerbations and Treatment in PCD: A Narrative Review</article-title></title-group><contrib-group><contrib id="ppul71710-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Anagnostopoulou</surname><given-names initials="P">Pinelopi</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2597-8016</contrib-id><xref rid="ppul71710-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>anagnostopoulou.pinelopi@ucy.ac.cy</email></address></contrib><contrib id="ppul71710-cr-0002" contrib-type="author"><name name-style="western"><surname>Thee</surname><given-names initials="S">Stephanie</given-names></name><xref rid="ppul71710-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="ppul71710-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="ppul71710-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><xref rid="ppul71710-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="ppul71710-cr-0003" contrib-type="author"><name name-style="western"><surname>Kouis</surname><given-names initials="P">Panayiotis</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0511-5352</contrib-id><xref rid="ppul71710-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71710-cr-0004" contrib-type="author"><name name-style="western"><surname>Yiallouros</surname><given-names initials="P">Panayiotis</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8339-9285</contrib-id><xref rid="ppul71710-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="ppul71710-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Medical School</named-content>
+<institution>University of Cyprus</institution>
+<city>Nicosia</city>
+<country country="CY">Cyprus</country>
+</aff><aff id="ppul71710-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatric Respiratory Medicine, Immunology and Critical Care Medicine</named-content>
+<institution>Charité ‐ Universitätsmedizin Berlin</institution>
+<city>Berlin</city>
+<country country="DE">Germany</country>
+</aff><aff id="ppul71710-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Berlin Institute of Health at Charité ‐ Universitätsmedizin Berlin</institution>
+<city>Berlin</city>
+<country country="DE">Germany</country>
+</aff><aff id="ppul71710-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">German Centre for Child and Adolescent Health (DZKJ)</named-content>
+<institution>partner site Berlin</institution>
+<city>Berlin</city>
+<country country="DE">Germany</country>
+</aff><aff id="ppul71710-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">German Centre for Lung Research (DZL)</named-content>
+<institution>associated partner</institution>
+<city>Berlin</city>
+<country country="DE">Germany</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Pinelopi Anagnostopoulou (<email>anagnostopoulou.pinelopi@ucy.ac.cy</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>01</day><month>7</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>7</month><year>2026</year></pub-date><volume>61</volume><issue seq="20">7</issue><issue-id pub-id-type="pmc-issue-id">516713</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v61.7</issue-id><issue-title content-type="special-issue-title">SPECIAL ISSUE Advances and Challenges in Primary Ciliary Dyskinesia</issue-title><elocation-id>e71710</elocation-id><history><date date-type="rev-recd"><day>10</day><month>6</month><year>2026</year></date><date date-type="received"><day>09</day><month>12</month><year>2025</year></date><date date-type="accepted"><day>13</day><month>6</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>01</day><month>07</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>02</day><month>07</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-25 18:06:00.650"><day>25</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-61-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-61-0.pdf"/><abstract><title>ABSTRACT</title><p>Primary ciliary dyskinesia (PCD) is a rare genetic disorder that causes chronic lung disease. Patients with PCD often experience pulmonary exacerbations with worsening symptoms and lung function decline. This review provides an overview of the existing knowledge regarding the PEx in PCD and reveals understudied topics that should be addressed in the future. We describe the different PCD‐specific PEx definitions that exist in the literature, and provide data on the frequency of PEx. Few studies targeted the pathophysiology of PEx, with a focus on the most common microorganisms in the airways and on inflammatory markers that are increased in the sputum (total cells, neutrophils, neutrophil elastase, interleukin‐8). Several risk factors for PEx have been identified, among them female sex, age, and airway infection with Pseudomonas aeruginosa. Lung clearance index appears to be a good prognostic factor for future PEx. Current treatment and prevention strategies are described. Further research is needed to enhance our knowledge on PEx mechanisms, on appropriate treatment therapies, and on the long‐term consequences of this condition.</p></abstract><kwd-group><kwd id="ppul71710-kwd-0001">primary ciliary dyskinesia</kwd><kwd id="ppul71710-kwd-0002">pulmonary exacerbation</kwd><kwd id="ppul71710-kwd-0003">rare disease</kwd></kwd-group><counts><fig-count count="0"/><table-count count="2"/><page-count count="10"/><word-count count="7658"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>July 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.2 mode:remove_FC converted:01.07.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="ppul71710-sec-0010"><label>1</label><title>Introduction</title><p>Primary ciliary dyskinesia (PCD) is a rare genetic disorder that causes impaired motility of the cilia found on epithelial surfaces in many organs of the human body [<xref rid="ppul71710-bib-0001" ref-type="bibr">1</xref>]. The prevalence of diagnosed PCD cases is highly variable. Although based on genome data, its prevalence is estimated at 1:7500 people, it remains grossly underdiagnosed in many regions of the world [<xref rid="ppul71710-bib-0002" ref-type="bibr">2</xref>]. PCD primarily affects the respiratory system, as both the upper and the lower airways are covered by ciliated epithelium, and leads to defective mucociliary clearance, a critical defensive mechanism of the airways [<xref rid="ppul71710-bib-0003" ref-type="bibr">3</xref>]. Patients with PCD present with respiratory symptoms, such as chronic cough, sputum production, chronic sinusitis, and recurrent ear infections [<xref rid="ppul71710-bib-0004" ref-type="bibr">4</xref>]. As the disease progresses, it causes structural changes in the lungs, resulting in bronchiectasis [<xref rid="ppul71710-bib-0005" ref-type="bibr">5</xref>]. Apart from the chronicity of clinical symptoms, patients often experience periods of worsening of lower airway symptoms, which may require changes in their treatment plan, closer monitoring, or hospitalization [<xref rid="ppul71710-bib-0001" ref-type="bibr">1</xref>]. These incidents are considered pulmonary exacerbations (PEx), although a universal definition of this clinical entity is lacking. As is known from other chronic respiratory disorders, the frequency and severity of PEx are important determinants of the disease burden and may impact both quality of life and disease progression [<xref rid="ppul71710-bib-0006" ref-type="bibr">6</xref>]. Therefore, clinical trials often include PEx as a primary endpoint, as new therapeutic agents are primarily aimed at reducing PEx frequency and/or severity.</p><p>This article provides a narrative review of the current knowledge on PEx in PCD based on published data (search methodology is presented in detail in the <xref rid="ppul71710-suppl-0001" ref-type="supplementary-material">supplementary material S1</xref>). It also highlights understudied areas relevant to PEx that could be the focus of future research in the field.</p></sec><sec id="ppul71710-sec-0020"><label>2</label><title>Definitions</title><p>The diagnostic criteria for PEx in PCD vary among healthcare providers, but clearer criteria are needed to define PEx for clinical studies. To define a PEx in PCD, several studies have used the initiation of antibiotic treatment in response to an acute worsening of clinical symptoms [<xref rid="ppul71710-bib-0007" ref-type="bibr">7</xref>, <xref rid="ppul71710-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71710-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71710-bib-0010" ref-type="bibr">10</xref>]. This clinical definition, based on the objective clinical metric of antibiotic use, has also been used previously in cystic fibrosis (CF) and non‐CF bronchiectasis [<xref rid="ppul71710-bib-0006" ref-type="bibr">6</xref>]. A randomized clinical trial of azithromycin in PCD used the decline ≥ 10% in forced expiratory volume at 1 s (FEV1) as an alternative definition for PEx [<xref rid="ppul71710-bib-0007" ref-type="bibr">7</xref>]. Interestingly, few studies have combined antibiotic use with at least one clinical sign of deterioration [<xref rid="ppul71710-bib-0011" ref-type="bibr">11</xref>, <xref rid="ppul71710-bib-0012" ref-type="bibr">12</xref>, <xref rid="ppul71710-bib-0013" ref-type="bibr">13</xref>].</p><p>To unify the above definitions, a consensus by a multidisciplinary international panel of PCD experts was developed a few years ago. Using an e‐Delphi methodology, a PEx was defined as the presence of three or more of the following seven criteria: (1) increased cough, (2) change in sputum volume and/or color, (3) increased shortness of breath (4) decision to start or change antibiotic treatment because of perceived pulmonary symptoms, (5) malaise, tiredness, fatigue or lethargy, (6) new or increased haemoptysis, and (7) temperature &gt; 38°C [<xref rid="ppul71710-bib-0014" ref-type="bibr">14</xref>]. These clinical manifestations can be directly reported by the patient, so this definition does not necessarily involve the physician's diagnosis. Since its publication, this definition has been used in several studies [<xref rid="ppul71710-bib-0015" ref-type="bibr">15</xref>, <xref rid="ppul71710-bib-0016" ref-type="bibr">16</xref>, <xref rid="ppul71710-bib-0017" ref-type="bibr">17</xref>, <xref rid="ppul71710-bib-0018" ref-type="bibr">18</xref>, <xref rid="ppul71710-bib-0019" ref-type="bibr">19</xref>], although it has not been validated so far.</p><p>A recent multicenter study attempted a comparison of the expert consensus definition and the definition based on antibiotic use, revealing a moderate agreement between them, without clear superiority of either definition [<xref rid="ppul71710-bib-0016" ref-type="bibr">16</xref>]. As the two definitions cannot be used interchangeably, it is important to consider the study design and the targeted population before choosing the most relevant definition. The same study recorded the patients' perception of experiencing a PEx by asking directly if they thought they had one. Interestingly, 57.9% of patients reported at least once a PEx in response to the direct question, while in the same month, they didn't fulfill the minimum of three criteria to capture the PEx definition according to the consensus (unpublished data). This finding suggests that patients may experience PEx more often than it is detected by the clinical criteria. A similar pattern has been observed in COPD patients [<xref rid="ppul71710-bib-0020" ref-type="bibr">20</xref>], suggesting that patient‐reported PEx could be included as a separate item in future studies.</p><p>Further, while PCD is included in the causes of non‐CF bronchiectasis, the existing PEx definitions for non‐CF bronchiectasis are not in complete agreement with the above‐mentioned PCD‐specific definitions [<xref rid="ppul71710-bib-0021" ref-type="bibr">21</xref>, <xref rid="ppul71710-bib-0022" ref-type="bibr">22</xref>].</p><sec id="ppul71710-sec-0030"><label>2.1</label><title>Epidemiology</title><p>Two recent international observational studies have evaluated the frequency of PEx in patients with PCD. Schreck et al analyzed weekly data provided directly by 660 patients on a voluntary basis using an online platform and reported an incidence rate of 3.06 PEx per person per year using the expert consensus definition [<xref rid="ppul71710-bib-0015" ref-type="bibr">15</xref>]. Anagnostopoulou et al evaluated the annual PEx frequency in a prospective multicenter study that included 271 patients with a genetic confirmation of PCD [<xref rid="ppul71710-bib-0016" ref-type="bibr">16</xref>]. Data were collected by monthly telephone interviews of patients performed by healthcare professionals. Using the expert consensus definition, this study indicated a median annual frequency of 2 (interquartile range (IQR) 0–4) PEx. Using the definition based on the initiation or change of antibiotics, the median annual PEx frequency was 1 (IQR 0.25–3) (Table <xref rid="ppul71710-tbl-0001" ref-type="table">1</xref>). A direct comparison of these two studies is not possible due to the different metrics used, but also due to methodological and data collection differences, which might have influenced the results. The latter study also indicated a high heterogeneity in the prevalence of PEx among patients. While 30% of the study population reported three or more PEx over a year, another 20% reported no PEx. This finding is in accordance with previous studies showing high phenotypical heterogeneity of the disease [<xref rid="ppul71710-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71710-bib-0023" ref-type="bibr">23</xref>].</p><table-wrap position="float" id="ppul71710-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Summary of studies that report frequency of pulmonary exacerbations (PEx) in patients with PCD.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Study</th><th align="center" valign="bottom" rowspan="1" colspan="1">Type of study</th><th align="center" valign="bottom" rowspan="1" colspan="1">Study design</th><th align="center" valign="bottom" rowspan="1" colspan="1">PCD diagnosis</th><th align="center" valign="bottom" rowspan="1" colspan="1">No of participants</th><th align="center" valign="bottom" rowspan="1" colspan="1">PEx definition</th><th align="center" valign="bottom" rowspan="1" colspan="1">PEx Frequency</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Schreck et al. [<xref rid="ppul71710-bib-0015" ref-type="bibr">15</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">Prospective</td><td align="center" valign="top" rowspan="1" colspan="1">International, patient‐reported data platform</td><td align="center" valign="top" rowspan="1" colspan="1">Patient reported</td><td align="center" valign="top" rowspan="1" colspan="1">660</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Lucas</italic> et al. [<xref rid="ppul71710-bib-0014" ref-type="bibr">14</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">Incidence rate/year: 3.06</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">Anagnostopoulou et al. [<xref rid="ppul71710-bib-0016" ref-type="bibr">16</xref>]</td><td valign="middle" rowspan="2" align="center" colspan="1">Prospective</td><td valign="middle" rowspan="2" align="center" colspan="1">International, multicenter</td><td valign="middle" rowspan="2" align="center" colspan="1">Genetically confirmed</td><td valign="middle" rowspan="2" align="center" colspan="1">271</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Lucas</italic> et al. [<xref rid="ppul71710-bib-0014" ref-type="bibr">14</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">Median (IQR) per year: 2 (0–4)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Use of antibiotics [<xref rid="ppul71710-bib-0007" ref-type="bibr">7</xref>, <xref rid="ppul71710-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71710-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71710-bib-0010" ref-type="bibr">10</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">Median (IQR) per year: 1(0.25–3)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Piatti et al. [<xref rid="ppul71710-bib-0018" ref-type="bibr">18</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">Retrospective</td><td align="center" valign="top" rowspan="1" colspan="1">Single‐center</td><td align="center" valign="top" rowspan="1" colspan="1">PCD positive and PCD highly likely [4]</td><td align="center" valign="top" rowspan="1" colspan="1">58</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Lucas</italic> et al. [<xref rid="ppul71710-bib-0014" ref-type="bibr">14</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Median per year: 2.
+<list list-type="simple"><list-item><label>‐</label><p>For children, Mean (SD): 1.6 (1.0).</p></list-item><list-item><label>‐</label><p>For adults, Mean (SD): 2.3 (1.1)</p></list-item></list>
+</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Riccio et al. [<xref rid="ppul71710-bib-0019" ref-type="bibr">19</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">Prospective</td><td align="center" valign="top" rowspan="1" colspan="1">Single‐center</td><td align="center" valign="top" rowspan="1" colspan="1">PCD positive [4]</td><td align="center" valign="top" rowspan="1" colspan="1">27</td><td align="center" valign="top" rowspan="1" colspan="1">Use of antibiotics [<xref rid="ppul71710-bib-0007" ref-type="bibr">7</xref>, <xref rid="ppul71710-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71710-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71710-bib-0010" ref-type="bibr">10</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">Median (IQR) per 4‐months:1 (0–1)</td></tr></tbody></table><table-wrap-foot><fn id="ppul71710-tbl1-note-0001"><p>
+<italic toggle="yes">Note:</italic> All studies included both children and adults with PCD.</p></fn><fn id="ppul71710-tbl1-note-0002"><p>Abbreviations: IQR, interquartile range; SD, standard deviation.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Smaller retrospective single‐center studies have also reported the prevalence of PEx, although this was not the primary outcome. Piatti et al reported a median number of 2 PEx per year in 58 patients [<xref rid="ppul71710-bib-0018" ref-type="bibr">18</xref>], while Riccio et al presented a median of one PEx over a 4‐month period in 27 patients [<xref rid="ppul71710-bib-0019" ref-type="bibr">19</xref>] (Table <xref rid="ppul71710-tbl-0001" ref-type="table">1</xref>). Interestingly, data from the US Bronchiectasis Registry and the German Registry of Adult Bronchiectasis showed that PCD patients present more frequent exacerbations within a certain study period compared to other causes of non‐CF bronchiectasis [<xref rid="ppul71710-bib-0024" ref-type="bibr">24</xref>, <xref rid="ppul71710-bib-0025" ref-type="bibr">25</xref>].</p></sec><sec id="ppul71710-sec-0040"><label>2.2</label><title>Pathophysiology</title><p>The vicious cycle of mucus retention, airways infection, and chronic inflammation is likely playing a key role in the presentation and severity of PEx in PCD [<xref rid="ppul71710-bib-0026" ref-type="bibr">26</xref>], although our current understanding of the pathophysiology of PEx remains incomplete.</p><p>Acute infections seem to be a critical determinant of PEx, and often the terms infection and exacerbation are used interchangeably in the literature [<xref rid="ppul71710-bib-0027" ref-type="bibr">27</xref>]. Microbial infections in PCD have been the focus of several studies. The most commonly isolated microorganism in the patients' airways at stable condition was <italic toggle="yes">Haemophilus influenzae</italic>, followed by <italic toggle="yes">Pseudomonas aeruginosa (PA), Streptococcus pneumoniae, Moraxella catarrhalis,</italic> and <italic toggle="yes">Staphylococcus aureus</italic> [<xref rid="ppul71710-bib-0028" ref-type="bibr">28</xref>, <xref rid="ppul71710-bib-0029" ref-type="bibr">29</xref>]. Two studies in pediatric PCD patients confirm these findings at diagnosis of a PEx [<xref rid="ppul71710-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71710-bib-0010" ref-type="bibr">10</xref>]. Furthermore, the study by Gatt et al detected more than one pathogen in airway cultures in a small proportion of pediatric patients (4%) [<xref rid="ppul71710-bib-0010" ref-type="bibr">10</xref>]. On the other hand, the study by Zhou et al, including children and young adults, showed predominance of <italic toggle="yes">PA</italic> in the microbiota of the bronchoalveolar lavage during a PEx. This study also indicated a decreased beta‐diversity and richness of the microbiota in PEx, compared to the stable condition [<xref rid="ppul71710-bib-0030" ref-type="bibr">30</xref>]. However, a systematic analysis of microbiological data during PEx in PCD patients of all age groups is lacking, and no data are available so far for other bacteria commonly found in bronchiectasis, such as non‐tuberculous mycobacteria. Viral infections are considered to be an important cause of PEx in PCD [<xref rid="ppul71710-bib-0014" ref-type="bibr">14</xref>], but so far, data on viral abundance and its correlation with PEx do not exist [<xref rid="ppul71710-bib-0027" ref-type="bibr">27</xref>]. Data on fungal infections are also scarce [<xref rid="ppul71710-bib-0031" ref-type="bibr">31</xref>, <xref rid="ppul71710-bib-0032" ref-type="bibr">32</xref>]. A recent report in non‐CF bronchiectasis patients, including PCD, shows that aspergillus sensitization and allergic bronchopulmonary aspergillosis increase the risk of exacerbations, but PCD patients were not analyzed separately [<xref rid="ppul71710-bib-0033" ref-type="bibr">33</xref>].</p><p>To our knowledge, there is only one study that has systematically recorded inflammatory changes in the sputum of pediatric patients with PCD at the time of a PEx, which included only PCD patients with isolated <italic toggle="yes">Haemophilus influenzae</italic> and/or <italic toggle="yes">Staphylococcus aureus</italic> in sputum and compared them with CF patients [<xref rid="ppul71710-bib-0008" ref-type="bibr">8</xref>]. During PEx, participants with PCD had a high number of total cells and neutrophil counts, although the bacterial load was lower compared to CF. Interleukin –8 (IL‐8) and neutrophil elastase (NE) activity were also found to be high. After 3 weeks of treatment with oral antibiotics, there was a significant reduction in total cells, neutrophils, and NE activity in sputum, but no effect on IL‐8. However, as patients with other bacteria, such as <italic toggle="yes">PA</italic>, were excluded, the results might be limited to inflammatory responses specific to the included bacteria. Matrix metalloproteinases, interleukin 1beta, and tumor necrosis factor alpha have also been found to be increased in the sputum of patients with PCD [<xref rid="ppul71710-bib-0034" ref-type="bibr">34</xref>, <xref rid="ppul71710-bib-0035" ref-type="bibr">35</xref>], but so far their role in PEx remains unknown. NO metabolite levels (nitrate and nitrite) in sputum were found to be low during a PEx in a small cohort of children with PCD, which temporarily improved 4 weeks after initiation of oral antibiotics, suggesting that anti‐inflammatory strategies may improve the NO homeostasis in the airways [<xref rid="ppul71710-bib-0036" ref-type="bibr">36</xref>]. Another small study in pediatric PCD patients hospitalized for PEx (<italic toggle="yes">n</italic> = 7) indicated increased plasma sphingomyelin and ceramide levels during and after PEx [<xref rid="ppul71710-bib-0037" ref-type="bibr">37</xref>].</p><p>As shown above, our current understanding of the role of microorganisms and inflammatory pathways in the progression and severity of PEx remains fragmented, and future research is needed to explore this area.</p></sec><sec id="ppul71710-sec-0050"><label>2.3</label><title>Risk Factors and Predictors of PEx</title><p>Female sex has been associated with increased risk of PEx in two large multicentre international studies [<xref rid="ppul71710-bib-0015" ref-type="bibr">15</xref>, <xref rid="ppul71710-bib-0016" ref-type="bibr">16</xref>]. This finding is in line with earlier studies showing worse lung function in females with PCD compared to males [<xref rid="ppul71710-bib-0029" ref-type="bibr">29</xref>], similar to what has also been observed previously in CF [<xref rid="ppul71710-bib-0038" ref-type="bibr">38</xref>]. Although hormonal profiles in females have been proposed to affect the airway surface liquid dynamics and ciliary beating [<xref rid="ppul71710-bib-0039" ref-type="bibr">39</xref>], further research is needed to comprehend the mechanisms behind this observation.</p><p>Although the frequency of PEx does not seem to differ between children and adults with PCD [<xref rid="ppul71710-bib-0015" ref-type="bibr">15</xref>], increasing age has been shown to be a risk factor for PEx using the expert consensus definition [<xref rid="ppul71710-bib-0016" ref-type="bibr">16</xref>]. As PCD is a progressive disease complicated by the development of bronchiectasis as patients grow older, this finding is somewhat expected. This is further supported by a single‐center study that demonstrated a positive association between the severity of lung disease, as indicated by scoring of CT scans, and a higher PEx frequency [<xref rid="ppul71710-bib-0018" ref-type="bibr">18</xref>]. In addition, the age at diagnosis seems to be important, as patients diagnosed late show significantly higher rates of PEx [<xref rid="ppul71710-bib-0040" ref-type="bibr">40</xref>].</p><p>From other patient characteristics, the study by Schreck et al showed that congenital heart disease increases the risk for PEx in adults with PCD [<xref rid="ppul71710-bib-0015" ref-type="bibr">15</xref>]. Data from the international PCD Cohort indicated that height and body mass index (BMI) were positively associated with lung function [<xref rid="ppul71710-bib-0041" ref-type="bibr">41</xref>], and children with low BMI showed significantly lower rates of recovery to baseline FEV1 after a PEx treated with intravenous antibiotics [<xref rid="ppul71710-bib-0010" ref-type="bibr">10</xref>]. Up to now, there is no evidence that anthropometrics play a role in PEx frequency [<xref rid="ppul71710-bib-0015" ref-type="bibr">15</xref>, <xref rid="ppul71710-bib-0016" ref-type="bibr">16</xref>].</p><p>At present, the evidence on the association of chronic infection with <italic toggle="yes">PA</italic> with worse lung function and more severe lung disease in PCD remains conflicting [<xref rid="ppul71710-bib-0029" ref-type="bibr">29</xref>, <xref rid="ppul71710-bib-0042" ref-type="bibr">42</xref>, <xref rid="ppul71710-bib-0043" ref-type="bibr">43</xref>]. Few studies have shown that airways colonization with <italic toggle="yes">PA</italic> [<xref rid="ppul71710-bib-0018" ref-type="bibr">18</xref>] or isolation in sputum within the last 12 months [<xref rid="ppul71710-bib-0015" ref-type="bibr">15</xref>, <xref rid="ppul71710-bib-0016" ref-type="bibr">16</xref>] correlated positively with a higher number of PEx. Whether chronic colonization of other microorganisms in the airways increases the risk for PEx remains unknown, and further research is warranted in this direction. Furthermore, there are no published data so far on the association between upper airway exacerbations and PEx. In practice, it is often difficult to distinguish between the two conditions, which share common features and anatomically refer to the same system in a continuum. The recently published definition of upper airway exacerbations will enable future studies in this field [<xref rid="ppul71710-bib-0044" ref-type="bibr">44</xref>].</p><p>Of the lung function metrics, lung clearance index (LCI), as calculated by the multiple breath washout method, appears to be sensitive enough to detect early lung damage and also to predict future PEx [<xref rid="ppul71710-bib-0045" ref-type="bibr">45</xref>]. In a prospective study, individuals with abnormal LCI were found to have an increased risk of future PEx. When LCI values changed from normal to abnormal at the individual level, the risk was higher. In contrast to LCI, FEV1 was often normal, suggesting a weaker predictive value of spirometry compared to MBW [<xref rid="ppul71710-bib-0011" ref-type="bibr">11</xref>].</p><p>Although several PCD genotypes have been associated with more severe lung disease [<xref rid="ppul71710-bib-0023" ref-type="bibr">23</xref>], existing data do not show an association between PCD genetics and PEx frequency [<xref rid="ppul71710-bib-0016" ref-type="bibr">16</xref>]. Considering the high number of genes implicated in the causation of the disease, only a few studies among patients with genetically confirmed disease have been performed, while subgrouping in gene categories is not feasible due to low numbers. To investigate in depth a potential association between PCD genetics and PEx, it is important to expand international collaborations in that direction.</p><p>Interestingly, although PEx events are recorded throughout the year, a seasonal pattern has been observed. An international study conducted in the northern hemisphere showed increased PEx frequency in autumn, especially during the months of October and November. PEx events were less frequent during summer [<xref rid="ppul71710-bib-0016" ref-type="bibr">16</xref>]. To our knowledge, this is the first study to report a seasonal distribution. We assume that the high incidence of PEx during autumn coincides with the increased frequency of respiratory viral infections in autumn, although further studies are needed to shed light on the pathophysiological aspects related to this observation.</p><p>Environmental factors such as lifestyle practices may also trigger PEx. During the COVID‐19 pandemic, patients with chronic respiratory diseases were advised to keep social distancing for safety reasons. This led to reduced frequency of PEx during that period, which later increased after lifting of the social distancing measures [<xref rid="ppul71710-bib-0015" ref-type="bibr">15</xref>, <xref rid="ppul71710-bib-0019" ref-type="bibr">19</xref>]. Exposure to air pollution or to cigarette smoke/vaping products could also initiate an acute inflammatory response and lead to PEx, although these factors have not been studied yet in PCD.</p></sec><sec id="ppul71710-sec-0060"><label>2.4</label><title>Diagnosis</title><p>Beyond the clinical symptoms and the decline in FEV1 that are used in the definition of a PEx, there is limited evidence on other metrics that could be assessed in order to support the PEx diagnosis. In a recent study, apart from FEV1, LCI also deteriorated by 14.5% during a PEx [<xref rid="ppul71710-bib-0011" ref-type="bibr">11</xref>]. Innovative non‐invasive diagnostic tools using breath analysis techniques have also been proposed in this direction, but they have not been integrated in clinical practice yet [<xref rid="ppul71710-bib-0046" ref-type="bibr">46</xref>].</p><p>New findings in chest radiography or chest computed tomography [<xref rid="ppul71710-bib-0047" ref-type="bibr">47</xref>] constitute a common reason to initiate antibiotic treatment for a PEx in clinical practice, and have been included in definitions for PEx in bronchiectasis [<xref rid="ppul71710-bib-0048" ref-type="bibr">48</xref>] and CF [<xref rid="ppul71710-bib-0049" ref-type="bibr">49</xref>, <xref rid="ppul71710-bib-0050" ref-type="bibr">50</xref>]. To date, there are no studies that have used imaging data to define a PEx in PCD. The expert consensus did not include imaging findings in the PEx definition criteria, although this item initially received 75% agreement within the expert panel [<xref rid="ppul71710-bib-0014" ref-type="bibr">14</xref>]. Of note, its clinical significance was acknowledged, but the consensus primarily focused on a research‐oriented PEx definition, therefore criteria involving imaging or other examinations were not prioritized. Further, other imaging modalities, like lung MRI and lung ultrasound, have been used in patients with PCD [<xref rid="ppul71710-bib-0051" ref-type="bibr">51</xref>, <xref rid="ppul71710-bib-0052" ref-type="bibr">52</xref>], but their role in PEx diagnosis remains unexplored.</p></sec><sec id="ppul71710-sec-0070"><label>2.5</label><title>Treatment</title><p>Clinical trials on the management of PEx in PCD are scarce. As a result, current treatment strategies (Table <xref rid="ppul71710-tbl-0002" ref-type="table">2</xref>) are based on disease‐specific consensus recommendations and expert opinions, as well as on evidence from other muco‐obstructive diseases, particularly CF or non‐CF bronchiectasis.</p><table-wrap position="float" id="ppul71710-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Summary of treatments used during a PEx in PCD patients.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" colspan="2" valign="bottom" rowspan="1">Type of therapy</th><th align="center" valign="bottom" rowspan="1" colspan="1">Use</th><th align="center" valign="bottom" rowspan="1" colspan="1">Comments</th></tr></thead><tbody valign="top"><tr><td align="left" colspan="2" valign="top" rowspan="1">Airway clearance techniques</td><td align="center" valign="top" rowspan="1" colspan="1">Recommended [<xref rid="ppul71710-bib-0053" ref-type="bibr">53</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">No studies during a PEx in PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">Mucoactive medications</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Hypertonic Saline</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Safe, not regularly used</td><td align="center" valign="top" rowspan="1" colspan="1">No effect on reducing PEx rate [<xref rid="ppul71710-bib-0013" ref-type="bibr">13</xref>]; no studies during a PEx in PCD</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Recombinant human DNase</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Not part of standard therapy</td><td align="center" valign="top" rowspan="1" colspan="1">A pilot study showed no increase in PEx rate [<xref rid="ppul71710-bib-0054" ref-type="bibr">54</xref>]; no studies have been conducted during a PEx in PCD</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Antibiotics</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>
+<list list-type="bullet"><list-item><p>
+<italic toggle="yes">oral</italic> (for mild PEx)</p></list-item><list-item><p>
+<italic toggle="yes">systemic</italic> (for severe PEx)</p></list-item><list-item><p>
+<italic toggle="yes">inhaled</italic> (commonly in combination with oral/systemic antibiotics)</p></list-item></list>
+</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Recommended [<xref rid="ppul71710-bib-0053" ref-type="bibr">53</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">Variation of treatment strategies</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">Anti‐inflammatory agents</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Glucocorticoids</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Not part of standard therapy</td><td align="center" valign="top" rowspan="1" colspan="1">Studies in CF show no benefit; no studies in PCD</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Azithromycin</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Recommended as a prevention therapy [<xref rid="ppul71710-bib-0007" ref-type="bibr">7</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">No studies during a PEx in PCD</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">Other</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Bronchodilators</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">According to clinical needs</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">O<sub>2</sub> therapy/ventilation support</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">According to clinical needs</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><sec id="ppul71710-sec-0080"><label>2.5.1</label><title>Airway Clearance Techniques</title><p>Airway clearance techniques form a mainstay in the management of PCD [<xref rid="ppul71710-bib-0001" ref-type="bibr">1</xref>, <xref rid="ppul71710-bib-0055" ref-type="bibr">55</xref>], although there is no consensus on the most effective physiotherapy approach [<xref rid="ppul71710-bib-0053" ref-type="bibr">53</xref>]. Evidence on physiotherapy use in PEx is also limited, but it is reasonable to consider airway clearance as a central component of PEx management. However, airway inflammation, the high risk of bronchial obstruction, and reduced exercise capacity may all influence their safety and effectiveness. In people with CF, current recommendations advise intensifying airway clearance techniques during PEx, although robust studies to support evidence‐based guidance are lacking [<xref rid="ppul71710-bib-0056" ref-type="bibr">56</xref>].</p></sec><sec id="ppul71710-sec-0090"><label>2.5.2</label><title>Mucoactive Medications</title><p>Mucoactive medications like hypertonic saline (HS) aim to increase airway surface liquid and stimulate coughing, thereby facilitating sputum expectoration. A randomized controlled trial on the effect of inhaled HS in patients with PCD did not show a substantial benefit on PEx rate [<xref rid="ppul71710-bib-0013" ref-type="bibr">13</xref>]. Similarly, in the recently published CLEAR study on the use of mucoactive therapies in bronchiectasis, including PCD patients, HS was found to be safe but did not reduce the occurrence of PEx. The proportion of patients with PCD included in the study was not reported in the manuscript [<xref rid="ppul71710-bib-0057" ref-type="bibr">57</xref>]. Additional evidence on the use of HS is expected from an ongoing multicenter study in patients with PCD (HELP‐PCD, DRKS00034293 HELP‐PCD – Capnetz).</p><p>The use of recombinant human DNase, an enzyme that promotes extracellular DNA degradation and reduces mucus viscosity, remains controversial in PCD. Although it has been clearly shown to reduce the PEx frequency in CF [<xref rid="ppul71710-bib-0049" ref-type="bibr">49</xref>], clinical trials in non‐CF bronchiectasis did not show a similar benefit [<xref rid="ppul71710-bib-0058" ref-type="bibr">58</xref>, <xref rid="ppul71710-bib-0059" ref-type="bibr">59</xref>]. Instead, there was evidence that it causes more frequent PEx and leads to FEV1 deterioration. Limited data exist for its use in PCD. A recent pilot study in eight adults with PCD showed that its use was safe and was not associated with increased PEx frequency or lung function decline [<xref rid="ppul71710-bib-0054" ref-type="bibr">54</xref>], but further clinical trials are needed to confirm these findings.</p></sec><sec id="ppul71710-sec-0100"><label>2.5.3</label><title>Antibiotics</title><p>Antibiotics are generally recommended to treat PEx in patients with PCD [<xref rid="ppul71710-bib-0001" ref-type="bibr">1</xref>, <xref rid="ppul71710-bib-0055" ref-type="bibr">55</xref>]. Mild PEx can be treated with oral broad‐spectrum antibiotics, considering the most common pathogens isolated in sputum. For patients with more severe PEx or when treatment with oral antibiotics fails, systemic antibiotics should be administered based on previous sputum/cough swab cultures [<xref rid="ppul71710-bib-0001" ref-type="bibr">1</xref>]. The standard duration of antibiotic treatment, either oral or systemic, is 2 to 3 weeks, although this is based on very limited evidence from people with CF and non‐CF bronchiectasis [<xref rid="ppul71710-bib-0060" ref-type="bibr">60</xref>, <xref rid="ppul71710-bib-0061" ref-type="bibr">61</xref>]. In CF, the STOP2 trial provided evidence that patients who showed an early clinical response within the first days of therapy could safely receive a shorter course of antibiotics (10 days instead of 14 days), while those who showed less response did not profit from a prolonged antibiotic duration (21 vs 14 days) [<xref rid="ppul71710-bib-0062" ref-type="bibr">62</xref>]. No data exist in PCD.</p><p>
+<italic toggle="yes">PA</italic> infections are aggressively treated in CF due to their detrimental effect on lung function decline [<xref rid="ppul71710-bib-0056" ref-type="bibr">56</xref>, <xref rid="ppul71710-bib-0060" ref-type="bibr">60</xref>]. And yet, it is currently being questioned whether routine dual therapy is necessary or whether monotherapy with a β‐lactam antibiotic would be sufficient. A large international trial has been initiated to address this question (STOP 360 trial, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:clinical-trial" xlink:href="NCT05548283">NCT05548283</ext-link>). For PCD, the role of <italic toggle="yes">PA</italic> in the long‐term disease progression is less clear [<xref rid="ppul71710-bib-0018" ref-type="bibr">18</xref>, <xref rid="ppul71710-bib-0029" ref-type="bibr">29</xref>, <xref rid="ppul71710-bib-0043" ref-type="bibr">43</xref>], and this uncertainty is reflected in the considerable variation in the treatment strategies of these infections in PCD [<xref rid="ppul71710-bib-0063" ref-type="bibr">63</xref>]. Inhaled antibiotics are usually included in antibiotic regimens with highly variable treatment duration, commonly combined with oral or systemic antibiotics. Current practices for managing new infections include combinations of oral ciprofloxacin and inhaled colistimethate sodium or inhaled tobramycin, monotherapy with oral ciprofloxacin, or inhaled tobramycin. To treat PEx in patients with chronic <italic toggle="yes">PA</italic> infection, many centers combine continuous inhaled antibiotics with oral ciprofloxacin or with systemic antibiotics (carbapenem or ceftazidime as monotherapy, or in combination with tobramycin).</p><p>Due to altered pharmacokinetics in CF, often higher doses or adjustment of dosing intervals are required. Whether this applies to people with PCD is unknown. In a small study of seven PCD patients receiving intravenous tobramycin, no differences in the elimination rate constant were observed between PCD and CF patients; however, the study was underpowered to detect a meaningful difference in median values [<xref rid="ppul71710-bib-0064" ref-type="bibr">64</xref>].</p><p>Few retrospective studies provided evidence on the short‐term treatment effects on spirometric indices [<xref rid="ppul71710-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71710-bib-0010" ref-type="bibr">10</xref>, <xref rid="ppul71710-bib-0065" ref-type="bibr">65</xref>]. Two of these trials reported effects of intravenous antibiotics in children with PCD who were hospitalized for a PEx. Antibiotic selection was guided by previous microbiology results. Second‐ or third‐generation cephalosporins were used in 77%–88% of cases, in some cases with an additional aminoglycoside administered to patients infected with <italic toggle="yes">PA</italic>. While most children recovered, nearly one quarter did not regain more than 90% of their baseline FEV1 values at the end of therapy or during a 3‐month follow‐up. Lower body mass index, a history of prior PEx treated with intravenous antibiotics, and younger age at the time of PEx were identified as risk factors for non‐response, while underlying PCD mutations or baseline lung function were not [<xref rid="ppul71710-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71710-bib-0010" ref-type="bibr">10</xref>]. A further retrospective cohort study evaluated lung function recovery from PEx treated with oral antibiotics. Baseline lung function was higher in children treated with oral antibiotics compared with those treated with intravenous antibiotics from the same cohort (FEV1 85.1% <italic toggle="yes">vs.</italic> 69.4%), and the decline in lung function was slightly milder, with an absolute change in FEV1 of −10.4% compared to −12.0%. Again, approximately a quarter of patients did not return to 90% or more of their baseline FEV1 at the 3‐month follow up [<xref rid="ppul71710-bib-0065" ref-type="bibr">65</xref>]. Given the considerable proportion of non‐responders during PEx at a young age, the question arises as to how the antibiotic regimen, treatment duration, and dosing can be optimized.</p></sec><sec id="ppul71710-sec-0110"><label>2.5.4</label><title>Other Medication</title><p>When needed, additional modalities such as bronchodilation, oxygen therapy, or ventilation support might be considered. Data on the use of anti‐inflammatory agents during a PEx do not exist for PCD. The role of azithromycin, a macrolide that exhibits beneficial anti‐inflammatory properties, has not been studied during a PEx. Glucocorticoids represent a widely used and well‐known anti‐inflammatory therapy. In patients with CF, the addition of glucocorticoids during an exacerbation did not demonstrate clinical benefit, and comparable studies in PCD are currently lacking [<xref rid="ppul71710-bib-0066" ref-type="bibr">66</xref>].</p></sec></sec><sec id="ppul71710-sec-0120"><label>2.6</label><title>Burden of PEx</title><p>The severity of PEx has not been studied so far in PCD, and the current definitions do not provide any classification system to indicate the degree of PEx severity. Ratjen et al used the CF Akron pulmonary exacerbation score as a measure of exacerbation severity in a group of pediatric PCD patients and showed improvement after antibiotic therapy similar to CF [<xref rid="ppul71710-bib-0008" ref-type="bibr">8</xref>]. The need for systemic antibiotic treatment and/or hospitalization could be considered as an indirect indicator of PEx severity. Two studies have shown that a small percentage (~ 12%) of patients needed hospitalization for systemic antibiotics due to a PEx [<xref rid="ppul71710-bib-0016" ref-type="bibr">16</xref>, <xref rid="ppul71710-bib-0065" ref-type="bibr">65</xref>]. However, these data cannot be generalized, as the decision for hospitalization may be affected by other factors, e.g., the patient's age, other comorbidities, socioeconomic and health system/insurance specificities, etc. So far, no data on mortality due to PEx in PCD exist.</p><p>PEx are considered to be a risk factor in lung disease progression, but PCD‐specific data to support this are scarce. The long‐term follow‐up of children after a PEx treated with oral antibiotics showed that 15.8% did not show FEV1 recovery within the first year [<xref rid="ppul71710-bib-0065" ref-type="bibr">65</xref>]. Singer et al report that LCI values did not systematically recover 4 months after PEx, despite the improvement of FEV1 [<xref rid="ppul71710-bib-0011" ref-type="bibr">11</xref>]. Also, Piatti et al showed that patients with more than two PEx per year showed a strong correlation with worse lung structural damage, as deduced from chest CT scores and more severe lung function impairment [<xref rid="ppul71710-bib-0018" ref-type="bibr">18</xref>].</p><p>PCD impairs significantly physical, emotional, and social functioning [<xref rid="ppul71710-bib-0067" ref-type="bibr">67</xref>], but the influence of PEx on the quality of life is largely understudied. A lower exacerbation rate recorded during the quarantine due to the COVID‐19 pandemic (February‐May 2020) was associated with better psychological well‐being and lower rates of stress perception [<xref rid="ppul71710-bib-0019" ref-type="bibr">19</xref>].</p></sec><sec id="ppul71710-sec-0130"><label>2.7</label><title>Prevention</title><p>One of the main aims of maintenance therapy is to prevent PEx. To this end, airway clearance techniques have been integrated into the daily routine of patients. A randomized controlled crossover trial compared the effects of conventional chest physiotherapy to the oscillatory positive expiratory pressure therapy. The study did not show differences between the two techniques in terms of PEx rate and time to first PEx [<xref rid="ppul71710-bib-0017" ref-type="bibr">17</xref>].</p><p>In addition, the use of pharmaceutical agents that target chronic inflammation has been recommended. The BESTCILIA study, one of the very few randomized controlled pharmacotherapy trials in PCD, demonstrated that the use of azithromycin three times per week for a 6‐month period was well tolerated and significantly reduced the PEx frequency over this period [<xref rid="ppul71710-bib-0007" ref-type="bibr">7</xref>]. Furthermore, the recently introduced dipeptidyl peptidase 1 inhibitors have been shown to reduce neutrophil‐mediated lung damage and the occurrence of PEx in bronchiectasis [<xref rid="ppul71710-bib-0068" ref-type="bibr">68</xref>, <xref rid="ppul71710-bib-0069" ref-type="bibr">69</xref>].</p><p>Patients colonized with <italic toggle="yes">PA</italic> are usually prescribed chronic inhaled antibiotics to suppress chronic infection and prevent exacerbations, but targeted trials in PCD patients have not been performed [<xref rid="ppul71710-bib-0063" ref-type="bibr">63</xref>].</p><p>Efficient management of the upper airway disease is expected to ease patients' symptoms but may also have favorable outcomes in lower airways' disease. Endoscopic sinus surgery and adjuvant therapy seem to reverse chronic colonization with <italic toggle="yes">PA</italic> in selected PCD patients with severe chronic rhinosinusitis. Although the study did not target PEx, we assume that the demonstrated improvement may reduce the risk of exacerbations [<xref rid="ppul71710-bib-0070" ref-type="bibr">70</xref>].</p><p>A strong recommendation for vaccinations in patients with PCD aims to prevent PEx and disease progression [<xref rid="ppul71710-bib-0001" ref-type="bibr">1</xref>]. This includes standard vaccinations per local schedule, the annual Influenza vaccine, as well as the pneumococcus vaccine. Recently, the COVID‐19 vaccination has also been recommended by several bodies. Respiratory syncytial virus (RSV) immunoprophylaxis should be considered for the winter season in infants and toddlers diagnosed with PCD.</p><p>Lifestyle factors should also be monitored and, where appropriate, changes should be proposed in order to maintain good health and diminish the risk of PEx. Nevertheless, there are no studies so far to support this practise. Such recommendations include smoking/vaping cessation, regular physical exercise, maintenance of good nutrition and BMI, and avoidance of inhaled environmental irritants and pollutants [<xref rid="ppul71710-bib-0001" ref-type="bibr">1</xref>].</p><p>Finally, regular patient monitoring with clinical visits that include lung function and microbiology testing intends to identify early enough signs of disease deterioration, initiate appropriate treatments, and thus, prevent PEx [<xref rid="ppul71710-bib-0055" ref-type="bibr">55</xref>].</p></sec><sec id="ppul71710-sec-0140"><label>2.8</label><title>Future Perspectives</title><p>Although significant progress has been made in the direction of recognition and management of PEx in PCD, this review identified several areas that require further research, and thus, it is not intended to provide recommendations for the definition, diagnosis, and clinical management of PEx in this condition. Our current knowledge gaps refer to the pathophysiology of PEx, the underlying risk factors, and the understanding of the long‐term consequences of these events. As demonstrated above, open questions regarding the optimization of therapeutic strategies need to be answered. Due to the rarity of the disease and the phenotypical heterogeneity of PCD, large numbers of participants are required to conduct adequately powered prospective trials. One strategy to overcome this challenge is to focus on international cohorts and patient registries and design targeted prospective multicenter studies. Also, taking advantage of the shared pathogenic mechanisms across bronchiectasis of different etiologies (rather than the differences), there is space for inclusive studies that enroll patients from these various groups, including patients with PCD [<xref rid="ppul71710-bib-0071" ref-type="bibr">71</xref>].</p></sec></sec><sec id="ppul71710-sec-0150"><title>Author Contributions</title><p>
+<bold>Pinelopi Anagnostopoulou:</bold> conceptualization, investigation, writing – original draft, methodology, formal analysis. <bold>Stephanie Thee:</bold> investigation, writing – original draft, formal analysis. <bold>Panayiotis Kouis:</bold> project administration, investigation, writing – review and editing. <bold>Panayiotis Yiallouros:</bold> conceptualization, supervision, resources, writing – review and editing.</p></sec><sec id="ppul71710-sec-0170"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="ppul71710-sec-0180"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="ppul71710-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting File:</bold> ppul71710‐sup‐0001‐supplementary_material.docx.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-61-0-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="ppul71710-sec-0160"><title>Acknowledgments</title><p>The authors would like to thank Dr. Stavroula Louka for her contribution to the extraction of information.</p></ack><sec sec-type="data-availability" id="ppul71710-sec-0200"><title>Data Availability Statement</title><p>Data sharing not applicable to this article as no datasets were generated or analyzed during the current study.</p></sec><ref-list content-type="cited-references" id="ppul71710-bibl-0001"><title>References</title><ref id="ppul71710-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul71710-cit-0001">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Zariwala</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ferkol</surname>
+</string-name>, et al., “<article-title>Diagnosis, Monitoring, and Treatment of Primary Ciliary Dyskinesia: PCD Foundation Consensus Recommendations Based on State of the Art Review</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>51</volume>, no. <issue>2</issue> (February <year>2016</year>): <fpage>115</fpage>–<lpage>132</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.23304</pub-id>.<pub-id pub-id-type="pmid">26418604</pub-id>
+<pub-id pub-id-type="pmcid">PMC4912005</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul71710-cit-0002">
+<string-name name-style="western">
+<given-names>W. B.</given-names>
+<surname>Hannah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. A.</given-names>
+<surname>Seifert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Truty</surname>
+</string-name>, et al., “<article-title>The Global Prevalence and Ethnic Heterogeneity of Primary Ciliary Dyskinesia Gene Variants: A Genetic Database Analysis</article-title>,” <source>Lancet Respiratory Medicine</source>
+<volume>10</volume>, no. <issue>5</issue> (May <year>2022</year>): <fpage>459</fpage>–<lpage>468</lpage>, <pub-id pub-id-type="doi">10.1016/S2213-2600(21)00453-7</pub-id>.<pub-id pub-id-type="pmid">35051411</pub-id>
+<pub-id pub-id-type="pmcid">PMC9064931</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul71710-cit-0003">
+<string-name name-style="western">
+<given-names>R. C.</given-names>
+<surname>Boucher</surname>
+</string-name>, “<article-title>Muco‐Obstructive Lung Diseases. Drazen JM, Editor</article-title>,” <source>New England Journal of Medicine</source>
+<volume>380</volume>, no. <issue>20</issue> (<year>2019</year>): <fpage>1941</fpage>–<lpage>1953</lpage>, <pub-id pub-id-type="doi">10.1056/NEJMra1813799</pub-id>.<pub-id pub-id-type="pmid">31091375</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul71710-cit-0004">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Barbato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Collins</surname>
+</string-name>, et al., “<article-title>European Respiratory Society Guidelines for the Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>49</volume>, no. <issue>1</issue> (January <year>2017</year>): <elocation-id>1601090</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.01090-2016</pub-id>.<pub-id pub-id-type="pmid">27836958</pub-id>
+<pub-id pub-id-type="pmcid">PMC6054534</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul71710-cit-0005">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>Meier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Halbeisen</surname>
+</string-name>, et al., “<article-title>Clinical Manifestations in Primary Ciliary Dyskinesia: Systematic Review and Meta‐Analysis</article-title>,” <source>European Respiratory Journal</source>
+<volume>48</volume>, no. <issue>4</issue> (October <year>2016</year>): <fpage>1081</fpage>–<lpage>1095</lpage>, <pub-id pub-id-type="doi">10.1183/13993003.00736-2016</pub-id>.<pub-id pub-id-type="pmid">27492829</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul71710-cit-0006">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bilton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Canny</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Conway</surname>
+</string-name>, et al., “<article-title>Pulmonary Exacerbation: Towards a Definition for Use in Clinical Trials. Report From the Eurocarecf Working Group on Outcome Parameters in Clinical Trials</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>10</volume> (June <year>2011</year>): <fpage>S79</fpage>–<lpage>S81</lpage>, <pub-id pub-id-type="doi">10.1016/S1569-1993(11)60012-X</pub-id>.<pub-id pub-id-type="pmid">21658647</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul71710-cit-0007">
+<string-name name-style="western">
+<given-names>H. E.</given-names>
+<surname>Kobbernagel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. F.</given-names>
+<surname>Buchvald</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. G.</given-names>
+<surname>Haarman</surname>
+</string-name>, et al., “<article-title>Efficacy and Safety of Azithromycin Maintenance Therapy in Primary Ciliary Dyskinesia (BESTCILIA): A Multicentre, Double‐Blind, Randomised, Placebo‐Controlled Phase 3 Trial</article-title>,” <source>Lancet Respiratory Medicine</source>
+<volume>8</volume>, no. <issue>5</issue> (May <year>2020</year>): <fpage>493</fpage>–<lpage>505</lpage>, <pub-id pub-id-type="doi">10.1016/S2213-2600(20)30058-8</pub-id>.<pub-id pub-id-type="pmid">32380069</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul71710-cit-0008">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ratjen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Waters</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Klingel</surname>
+</string-name>, et al., “<article-title>Changes in Airway Inflammation During Pulmonary Exacerbations in Patients With Cystic Fibrosis and Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>47</volume>, no. <issue>3</issue> (March <year>2016</year>): <fpage>829</fpage>–<lpage>836</lpage>, <pub-id pub-id-type="doi">10.1183/13993003.01390-2015</pub-id>.<pub-id pub-id-type="pmid">26585432</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul71710-cit-0009">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Sunther</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Hogg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>McCann</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. B.</given-names>
+<surname>Carr</surname>
+</string-name>, “<article-title>Recovery of Baseline Lung Function After Pulmonary Exacerbation in Children With Primary Ciliary Dyskinesia: Recovery of Lung Function in Children With PCD</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>51</volume>, no. <issue>12</issue> (December <year>2016</year>): <fpage>1362</fpage>–<lpage>1366</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.23479</pub-id>.<pub-id pub-id-type="pmid">27273679</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul71710-cit-0010">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gatt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shaw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Waters</surname>
+</string-name>, et al., “<article-title>Treatment Response to Pulmonary Exacerbation in Primary Ciliary Dyskinesia</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>58</volume>, no. <issue>10</issue> (October <year>2023</year>): <fpage>2857</fpage>–<lpage>2864</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.26599</pub-id>.<pub-id pub-id-type="pmid">37449771</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul71710-cit-0011">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Singer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Schlegtendal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Nyilas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Vermeulen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boon</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Koerner‐Rettberg</surname>
+</string-name>, “<article-title>Lung Clearance Index Predicts Pulmonary Exacerbations in Individuals With Primary Ciliary Dyskinesia: A Multicentre Cohort Study</article-title>,” <source>Thorax</source>
+<volume>76</volume>, no. <issue>7</issue> (July <year>2021</year>): <fpage>681</fpage>–<lpage>688</lpage>, <pub-id pub-id-type="doi">10.1136/thoraxjnl-2020-215504</pub-id>.<pub-id pub-id-type="pmid">33504569</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul71710-cit-0012">
+<string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. C.</given-names>
+<surname>Morgan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. L.</given-names>
+<surname>Duncan</surname>
+</string-name>, et al., “<article-title>Reducing Exacerbations in Children and Adults With Primary Ciliary Dyskinesia Using Erdosteine and/or Azithromycin Therapy (Repeat Trial): Study Protocol for a Multicentre, Double‐Blind, Double‐Dummy, 2×2 Partial Factorial, Randomised Controlled Trial</article-title>,” <source>BMJ Open Respiratory Research</source>
+<volume>9</volume>, no. <issue>1</issue> (May <year>2022</year>): <elocation-id>e001236</elocation-id>, <pub-id pub-id-type="doi">10.1136/bmjresp-2022-001236</pub-id>.<pub-id pub-id-type="pmcid">PMC9086630</pub-id><pub-id pub-id-type="pmid">35534039</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul71710-cit-0013">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Paff</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M. A.</given-names>
+<surname>Daniels</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. J.</given-names>
+<surname>Weersink</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Lutter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Vonk Noordegraaf</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. G.</given-names>
+<surname>Haarman</surname>
+</string-name>, “<article-title>A Randomised Controlled Trial on the Effect of Inhaled Hypertonic Saline on Quality of Life in Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>49</volume>, no. <issue>2</issue> (February <year>2017</year>): <elocation-id>1601770</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.01770-2016</pub-id>.<pub-id pub-id-type="pmid">28232410</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul71710-cit-0014">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Gahleitner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Amorim</surname>
+</string-name>, et al., “<article-title>Pulmonary Exacerbations in Patients With Primary Ciliary Dyskinesia: An Expert Consensus Definition for Use in Clinical Trials</article-title>,” <source>ERJ Open Research</source>
+<volume>5</volume>, no. <issue>1</issue> (February <year>2019</year>): <elocation-id>00147‐2018</elocation-id>, <pub-id pub-id-type="doi">10.1183/23120541.00147-2018</pub-id>.<pub-id pub-id-type="pmid">30723730</pub-id>
+<pub-id pub-id-type="pmcid">PMC6355979</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul71710-cit-0015">
+<string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Schreck</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. S. L.</given-names>
+<surname>Pedersen</surname>
+</string-name>, et al., “<article-title>Incidence and Predictors of Self‐Reported Pulmonary Exacerbations in Primary Ciliary Dyskinesia: An International Prospective Cohort Study</article-title>,” <source>ERJ Open Research</source>
+<volume>12</volume>, no. <issue>1</issue> (<year>2025</year>): <fpage>00686</fpage>–<lpage>02025</lpage>, <pub-id pub-id-type="doi">10.1183/23120541.00686-2025</pub-id>.<pub-id pub-id-type="pmcid">PMC12813679</pub-id><pub-id pub-id-type="pmid">41561100</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul71710-cit-0016">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Anagnostopoulou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Kouis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Tural</surname>
+</string-name>, et al., “<article-title>Pulmonary Exacerbations in Patients With Genetically Confirmed PCD: A Prospective Observational Multicentre Study</article-title>,” <source>Frontiers in Molecular Biosciencies</source>
+<volume>13</volume> (<year>2026</year>): <elocation-id>1767533</elocation-id>, <pub-id pub-id-type="doi">10.3389/fmolb.2026.1767533</pub-id>.<pub-id pub-id-type="pmcid">PMC13345937</pub-id><pub-id pub-id-type="pmid">42427487</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul71710-cit-0017">
+<string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Bingol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Gokdemir</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Yilmaz‐Yegit</surname>
+</string-name>, et al., “<article-title>Comparison of Conventional Chest Physiotherapy and Oscillatory Positive Expiratory Pressure Therapy in Primary Ciliary Dyskinesia</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>55</volume>, no. <issue>12</issue> (December <year>2020</year>): <fpage>3414</fpage>–<lpage>3420</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.25099</pub-id>.<pub-id pub-id-type="pmid">32997437</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul71710-cit-0018">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Piatti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>De Santi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Farolfi</surname>
+</string-name>, et al., “<article-title>Exacerbations and Pseudomonas Aeruginosa Colonization Are Associated With Altered Lung Structure and Function in Primary Ciliary Dyskinesia</article-title>,” <source>BMC Pediatrics</source>
+<volume>20</volume>, no. <issue>1</issue> (December <year>2020</year>): <fpage>158</fpage>, <pub-id pub-id-type="doi">10.1186/s12887-020-02062-4</pub-id>.<pub-id pub-id-type="pmid">32284045</pub-id>
+<pub-id pub-id-type="pmcid">PMC7153224</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul71710-cit-0019">
+<string-name name-style="western">
+<given-names>M. P.</given-names>
+<surname>Riccio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Borrelli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. T.</given-names>
+<surname>Fioretti</surname>
+</string-name>, et al., “<article-title>Is Quarantine for COVID‐19 Pandemic Associated With Psychological Burden in Primary Ciliary Dyskinesia?</article-title>,” <source>International Journal of Environmental Research and Public Health</source>
+<volume>17</volume>, no. <issue>21</issue> (November <year>2020</year>): <elocation-id>8099</elocation-id>, <pub-id pub-id-type="doi">10.3390/ijerph17218099</pub-id>.<pub-id pub-id-type="pmid">33153080</pub-id>
+<pub-id pub-id-type="pmcid">PMC7663033</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul71710-cit-0020">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Haughney</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Partridge</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Vogelmeier</surname>
+</string-name>, et al., “<article-title>Exacerbations of COPD: Quantifying the Patient's Perspective Using Discrete Choice Modelling</article-title>,” <source>European Respiratory Journal</source>
+<volume>26</volume>, no. <issue>4</issue> (October <year>2005</year>): <fpage>623</fpage>–<lpage>629</lpage>, <pub-id pub-id-type="doi">10.1183/09031936.05.00142704</pub-id>.<pub-id pub-id-type="pmid">16204592</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul71710-cit-0021">
+<string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Pasteur</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bilton</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Hill</surname>
+</string-name>, “<article-title>British Thoracic Society Guideline for Non‐Cfbronchiectasis</article-title>,” <source>Thorax</source>
+<volume>65</volume>, no. <issue>Suppl 1</issue> (July <year>2010</year>): <fpage>i1</fpage>–<lpage>i58</lpage>, <pub-id pub-id-type="doi">10.1136/thx.2010.136119</pub-id>.<pub-id pub-id-type="pmid">20627931</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul71710-cit-0022">
+<string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Hill</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>Haworth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Aliberti</surname>
+</string-name>, et al., “<article-title>Pulmonary Exacerbation in Adults With Bronchiectasis: A Consensus Definition for Clinical Research</article-title>,” <source>European Respiratory Journal</source>
+<volume>49</volume>, no. <issue>6</issue> (June <year>2017</year>): <elocation-id>1700051</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.00051-2017</pub-id>.<pub-id pub-id-type="pmid">28596426</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul71710-cit-0023">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Raidt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Riepenhausen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Pennekamp</surname>
+</string-name>, et al., “<article-title>Analyses of 1236 Genotyped Primary Ciliary Dyskinesia Individuals Identify Regional Clusters of Distinct DNA Variants and Significant Genotype–Phenotype Correlations</article-title>,” <source>European Respiratory Journal</source>
+<volume>64</volume>, no. <issue>2</issue> (August <year>2024</year>): <elocation-id>2301769</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.01769-2023</pub-id>.<pub-id pub-id-type="pmid">38871375</pub-id>
+<pub-id pub-id-type="pmcid">PMC11306806</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul71710-cit-0024">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Eden</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Choate</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Barker</surname>
+</string-name>, et al., “<article-title>The Clinical Features of Bronchiectasis Associated With Alpha‐1 Antitrypsin Deficiency, Common Variable Immunodeficiency and Primary Ciliary Dyskinesia‐‐Results From the U.S. Bronchiectasis Research Registry</article-title>,” <source>Chronic Obstructive Pulmonary Diseases: Journal of the COPD Foundation</source>
+<volume>6</volume>, no. <issue>2</issue> (<year>2019</year>): <fpage>145</fpage>–<lpage>153</lpage>, <pub-id pub-id-type="doi">10.15326/jcopdf.6.2.2018.0156</pub-id>.<pub-id pub-id-type="pmid">30974050</pub-id>
+<pub-id pub-id-type="pmcid">PMC6596432</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul71710-cit-0025">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ewen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Pink</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sutharsan</surname>
+</string-name>, et al., “<article-title>Primary Ciliary Dyskinesia in Adult Bronchiectasis</article-title>,” <source>Chest</source>
+<volume>166</volume>, no. <issue>5</issue> (November <year>2024</year>): <fpage>938</fpage>–<lpage>950</lpage>, <pub-id pub-id-type="doi">10.1016/j.chest.2024.05.023</pub-id>.<pub-id pub-id-type="pmid">38880279</pub-id>
+<pub-id pub-id-type="pmcid">PMC11562653</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="ppul71710-cit-0026">
+<string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Nielsen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Holgersen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Crowley</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Marthin</surname>
+</string-name>, “<article-title>Chronic Airway Disease in Primary Ciliary Dyskinesia—Spiced With Geno–Phenotype Associations</article-title>,” <source>American Journal of Medical Genetics, Part C: Seminars in Medical Genetics</source>
+<volume>190</volume>, no. <issue>1</issue> (March <year>2022</year>): <fpage>20</fpage>–<lpage>35</lpage>, <pub-id pub-id-type="doi">10.1002/ajmg.c.31967</pub-id>.<pub-id pub-id-type="pmid">35352480</pub-id>
+<pub-id pub-id-type="pmcid">PMC9314966</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="ppul71710-cit-0027">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Frohlich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Prentice</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Owens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Waters</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Morgan</surname>
+</string-name>, “<article-title>Beyond the Present: Current and Future Perspectives on the Role of Infections in Pediatric PCD</article-title>,” <source>Frontiers in Pediatrics</source>
+<volume>13</volume> (March <year>2025</year>): <elocation-id>1564156</elocation-id>, <pub-id pub-id-type="doi">10.3389/fped.2025.1564156</pub-id>.<pub-id pub-id-type="pmid">40171169</pub-id>
+<pub-id pub-id-type="pmcid">PMC11958984</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="ppul71710-cit-0028">
+<string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Alanin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Nielsen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Von Buchwald</surname>
+</string-name>, et al., “<article-title>A Longitudinal Study of Lung Bacterial Pathogens in Patients With Primary Ciliary Dyskinesia</article-title>,” <source>Clinical Microbiology and Infection</source>
+<volume>21</volume>, no. <issue>12</issue> (December <year>2015</year>): <fpage>1093.e1</fpage>–<lpage>1093.e7</lpage>, <pub-id pub-id-type="doi">10.1016/j.cmi.2015.08.020</pub-id>.<pub-id pub-id-type="pmid">26341913</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="ppul71710-cit-0029">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Frija‐Masson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Bassinet</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Honoré</surname>
+</string-name>, et al., “<article-title>Clinical Characteristics, Functional Respiratory Decline and Follow‐Up in Adult Patients With Primary Ciliary Dyskinesia</article-title>,” <source>Thorax</source>
+<volume>72</volume>, no. <issue>2</issue> (February <year>2017</year>): <fpage>154</fpage>–<lpage>160</lpage>, <pub-id pub-id-type="doi">10.1136/thoraxjnl-2015-207891</pub-id>.<pub-id pub-id-type="pmid">27382041</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="ppul71710-cit-0030">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chen</surname>
+</string-name>, et al., “<article-title>Airway Microbiota Correlated With Pulmonary Exacerbation in Primary Ciliary Dyskinesia Patients. Faucher SP, Editor</article-title>,” <source>Microbiol Spectr</source>
+<volume>11</volume>, no. <issue>6</issue> (December <year>2023</year>): <fpage>e02213</fpage>–<lpage>e02223</lpage>, <pub-id pub-id-type="doi">10.1128/spectrum02213-23</pub-id>.<pub-id pub-id-type="pmid">37796006</pub-id>
+<pub-id pub-id-type="pmcid">PMC10715216</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="ppul71710-cit-0031">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Allaer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lejeune</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Mordacq</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Deschildre</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Thumerelle</surname>
+</string-name>, “<article-title>Primary Ciliary Dyskinesia and Fungal Infections: Two Cases of Allergic Bronchopulmonary Aspergillosis in Children</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>57</volume>, no. <issue>7</issue> (July <year>2022</year>): <fpage>1809</fpage>–<lpage>1813</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.25945</pub-id>.<pub-id pub-id-type="pmid">35475304</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="ppul71710-cit-0032">
+<string-name name-style="western">
+<given-names>I. S.</given-names>
+<surname>Sehgal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dhooria</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bal</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Agarwal</surname>
+</string-name>, “<article-title>Allergic Bronchopulmonary Aspergillosis in an Adult With Kartagener Syndrome</article-title>,” <source>BMJ Case Reports</source>
+<volume>2015</volume> (August <year>2015</year>): <fpage>bcr2015211493</fpage>, <pub-id pub-id-type="doi">10.1136/bcr-2015-211493</pub-id>.<pub-id pub-id-type="pmcid">PMC4533605</pub-id><pub-id pub-id-type="pmid">26250371</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="ppul71710-cit-0033">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Pollock</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. C.</given-names>
+<surname>Goeminne</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Aliberti</surname>
+</string-name>, et al., “<article-title>Aspergillus Serologic Findings and Clinical Outcomes in Patients With Bronchiectasis</article-title>,” <source>Chest</source>
+<volume>167</volume>, no. <issue>4</issue> (April <year>2025</year>): <fpage>975</fpage>–<lpage>992</lpage>, <pub-id pub-id-type="doi">10.1016/j.chest.2024.06.3843</pub-id>.<pub-id pub-id-type="pmid">39461553</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="ppul71710-cit-0034">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pifferi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Caramella</surname>
+</string-name>, et al., “<article-title>Matrix Metalloproteinases and Airway Remodeling and Function in Primary Ciliary Dyskinesia</article-title>,” <source>Respiratory Medicine</source>
+<volume>124</volume> (March <year>2017</year>): <fpage>49</fpage>–<lpage>56</lpage>, <pub-id pub-id-type="doi">10.1016/j.rmed.2017.02.001</pub-id>.<pub-id pub-id-type="pmid">28284321</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="ppul71710-cit-0035">
+<string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Sagel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Kupfer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>Wagner</surname>
+</string-name>, et al., “<article-title>Airway Inflammation in Children With Primary Ciliary Dyskinesia</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>20</volume>, no. <issue>1</issue> (January <year>2023</year>): <fpage>67</fpage>–<lpage>74</lpage>, <pub-id pub-id-type="doi">10.1513/AnnalsATS.202204-314OC</pub-id>.<pub-id pub-id-type="pmid">35984413</pub-id>
+<pub-id pub-id-type="pmcid">PMC9819265</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="ppul71710-cit-0036">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Grasemann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>McDonald</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. Z.</given-names>
+<surname>Yuan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Waters</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ratjen</surname>
+</string-name>, “<article-title>Lower Airway Nitrogen Oxide Levels in Children With Primary Ciliary Dyskinesia Is Linked to Neutrophilic Inflammation</article-title>,” <source>Journal of Pediatrics</source>
+<volume>244</volume> (May <year>2022</year>): <fpage>230</fpage>–<lpage>233</lpage>, <pub-id pub-id-type="doi">10.1016/j.jpeds.2022.01.040</pub-id>.<pub-id pub-id-type="pmid">35120987</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="ppul71710-cit-0037">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bal Topçu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tugcu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ozcan</surname>
+</string-name>, et al., “<article-title>Plasma Ceramides and Sphingomyelins of Pediatric Patients Increase in Primary Ciliary Dyskinesia but Decrease in Cystic Fibrosis</article-title>,” <source>Lipids</source>
+<volume>55</volume>, no. <issue>3</issue> (May <year>2020</year>): <fpage>213</fpage>–<lpage>223</lpage>, <pub-id pub-id-type="doi">10.1002/lipd.12230</pub-id>.<pub-id pub-id-type="pmid">32120452</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="ppul71710-cit-0038">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>De Boer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Vandemheen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Tullis</surname>
+</string-name>, et al., “<article-title>Exacerbation Frequency and Clinical Outcomes in Adult Patients With Cystic Fibrosis</article-title>,” <source>Thorax</source>
+<volume>66</volume>, no. <issue>8</issue> (August <year>2011</year>): <fpage>680</fpage>–<lpage>685</lpage>, <pub-id pub-id-type="doi">10.1136/thx.2011.161117</pub-id>.<pub-id pub-id-type="pmid">21680566</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="ppul71710-cit-0039">
+<string-name name-style="western">
+<given-names>B. J.</given-names>
+<surname>Harvey</surname>
+</string-name> and <string-name name-style="western">
+<given-names>N. G.</given-names>
+<surname>McElvaney</surname>
+</string-name>, “<article-title>Sex Differences in Airway Disease: Estrogen and Airway Surface Liquid Dynamics</article-title>,” <source>Biology of Sex Differences</source>
+<volume>15</volume>, no. <issue>1</issue> (July <year>2024</year>): <fpage>56</fpage>, <pub-id pub-id-type="doi">10.1186/s13293-024-00633-z</pub-id>.<pub-id pub-id-type="pmid">39026347</pub-id>
+<pub-id pub-id-type="pmcid">PMC11264786</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="ppul71710-cit-0040">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gatt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shaw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Kritzinger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Solomon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dell</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ratjen</surname>
+</string-name>, “<article-title>The Impact of Age of Diagnosis in Children With Primary Ciliary Dyskinesia</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>22</volume>, no. <issue>2</issue> (February <year>2025</year>): <fpage>208</fpage>–<lpage>215</lpage>, <pub-id pub-id-type="doi">10.1513/AnnalsATS.202403-230OC</pub-id>.<pub-id pub-id-type="pmid">39269367</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="ppul71710-cit-0041">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Halbeisen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>Spycher</surname>
+</string-name>, et al., “<article-title>Growth and Nutritional Status, and Their Association With Lung Function: A Study From the International Primary Ciliary Dyskinesia Cohort</article-title>,” <source>European Respiratory Journal</source>
+<volume>50</volume>, no. <issue>6</issue> (December <year>2017</year>): <elocation-id>1701659</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.01659-2017</pub-id>.<pub-id pub-id-type="pmid">29269581</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="ppul71710-cit-0042">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Rubbo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kant</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>Associations Between Respiratory Pathogens and Lung Function in Primary Ciliary Dyskinesia: Cross‐Sectional Analysis From the PROVALF‐PCD Cohort</article-title>,” <source>ERJ Open Research</source>
+<volume>10</volume>, no. <issue>5</issue> (September <year>2024</year>): <elocation-id>00253‐2024</elocation-id>, <pub-id pub-id-type="doi">10.1183/23120541.00253-2024</pub-id>.<pub-id pub-id-type="pmid">39351386</pub-id>
+<pub-id pub-id-type="pmcid">PMC11440376</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="ppul71710-cit-0043">
+<string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Holgersen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Marthin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Raidt</surname>
+</string-name>, et al., “<article-title>Long‐Term Lung Function and <italic toggle="yes">Pseudomonas aeruginosa</italic> Infection in Genotyped Primary Ciliary Dyskinesia</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>22</volume>, no. <issue>2</issue> (February <year>2025</year>): <fpage>216</fpage>–<lpage>225</lpage>, <pub-id pub-id-type="doi">10.1513/AnnalsATS.202404-340OC</pub-id>.<pub-id pub-id-type="pmid">39447114</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="ppul71710-cit-0044">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. T.</given-names>
+<surname>Lam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Anagiotos</surname>
+</string-name>, et al., “<article-title>Definition of Sinonasal and Otological Exacerbation in Patients With Primary Ciliary Dyskinesia: An Expert Consensus</article-title>,” <source>ERJ Open Research</source>
+<volume>10</volume>, no. <issue>6</issue> (November <year>2024</year>): <elocation-id>00218‐2024</elocation-id>, <pub-id pub-id-type="doi">10.1183/23120541.00218-2024</pub-id>.<pub-id pub-id-type="pmid">39698064</pub-id>
+<pub-id pub-id-type="pmcid">PMC11655021</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="ppul71710-cit-0045">
+<string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Matthaiou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Demetropoulou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Kouis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Douros</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Yiallouros</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Anagnostopoulou</surname>
+</string-name>, “<article-title>Multiple Breath Washout in Primary Ciliary Dyskinesia: A Systematic Review of the Literature</article-title>,” <source>European Respiratory Review</source>
+<volume>34</volume>, no. <issue>176</issue> (April <year>2025</year>): <elocation-id>250002</elocation-id>, <pub-id pub-id-type="doi">10.1183/16000617.0002-2025</pub-id>.<pub-id pub-id-type="pmid">40533103</pub-id>
+<pub-id pub-id-type="pmcid">PMC12175072</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="ppul71710-cit-0046">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Nessen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Toussaint</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Israëls</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Brinkman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. H.</given-names>
+<surname>Maitland‐van Der Zee</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Haarman</surname>
+</string-name>, “<article-title>The Non‐Invasive Detection of Pulmonary Exacerbations in Disorders of Mucociliary Clearance With Breath Analysis: A Systematic Review</article-title>,” <source>Journal of Clinical Medicine</source>
+<volume>13</volume>, no. <issue>12</issue> (June <year>2024</year>): <elocation-id>3372</elocation-id>, <pub-id pub-id-type="doi">10.3390/jcm13123372</pub-id>.<pub-id pub-id-type="pmid">38929901</pub-id>
+<pub-id pub-id-type="pmcid">PMC11203742</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="ppul71710-cit-0047">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Robinson</surname>
+</string-name> and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Morgan</surname>
+</string-name>, “<article-title>Bronchiectasis in Pcd Looks Different to CF on CT Scan</article-title>,” <source>Multidisciplinary Respiratory Medicine</source>
+<volume>13</volume>, no. <issue>S1</issue> (August <year>2018</year>): <fpage>24</fpage>, <pub-id pub-id-type="doi">10.1186/s40248-018-0139-2</pub-id>.<pub-id pub-id-type="pmid">30151187</pub-id>
+<pub-id pub-id-type="pmcid">PMC6101071</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="ppul71710-cit-0048">
+<string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Zacharasiewicz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Goyal</surname>
+</string-name>, et al., “<article-title>European Respiratory Society Statement for Defining Respiratory Exacerbations in Children and Adolescents With Bronchiectasis for Clinical Trials</article-title>,” <source>European Respiratory Journal</source>
+<volume>60</volume>, no. <issue>5</issue> (November <year>2022</year>): <elocation-id>2200300</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.00300-2022</pub-id>.<pub-id pub-id-type="pmid">35728974</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="ppul71710-cit-0049">
+<string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Fuchs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Borowitz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Christiansen</surname>
+</string-name>, et al., “<article-title>Effect of Aerosolized Recombinant Human DNase on Exacerbations of Respiratory Symptoms and on Pulmonary Function in Patients With Cystic Fibrosis</article-title>,” <source>New England Journal of Medicine</source>
+<volume>331</volume>, no. <issue>10</issue> (September <year>1994</year>): <fpage>637</fpage>–<lpage>642</lpage>, <pub-id pub-id-type="doi">10.1056/NEJM199409083311003</pub-id>.<pub-id pub-id-type="pmid">7503821</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="ppul71710-cit-0050">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Landini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Ciet</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. M.</given-names>
+<surname>Janssens</surname>
+</string-name>, et al., “<article-title>Management of Respiratory Tract Exacerbations in People With Cystic Fibrosis: Focus on Imaging</article-title>,” <source>Frontiers in Pediatrics</source>
+<volume>10</volume> (February <year>2023</year>): <elocation-id>1084313</elocation-id>, <pub-id pub-id-type="doi">10.3389/fped.2022.1084313</pub-id>.<pub-id pub-id-type="pmid">36814432</pub-id>
+<pub-id pub-id-type="pmcid">PMC9940849</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="ppul71710-cit-0051">
+<string-name name-style="western">
+<given-names>W. B.</given-names>
+<surname>Wee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Zanette</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Munidasa</surname>
+</string-name>, et al., “<article-title>Utility of Hyperpolarised xenon‐129 Magnetic Resonance Imaging in Primary Ciliary Dyskinesia</article-title>,” <source>ERJ Open Research</source>
+<volume>12</volume>, no. <issue>2</issue> (March <year>2026</year>): <elocation-id>01105‐2025</elocation-id>, <pub-id pub-id-type="doi">10.1183/23120541.01105-2025</pub-id>.<pub-id pub-id-type="pmid">41846691</pub-id>
+<pub-id pub-id-type="pmcid">PMC12990999</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="ppul71710-cit-0052">
+<string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Bilgiç</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. K.</given-names>
+<surname>Çakar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. A.</given-names>
+<surname>Dinç</surname>
+</string-name>, et al., “<article-title>Lung Ultrasound in Children With Primary Ciliary Dyskinesia: Is It Able to Detect Structural and Functional Impairments?</article-title>,” <source>European Journal of Pediatrics</source>
+<volume>185</volume>, no. <issue>5</issue> (April <year>2026</year>): <fpage>265</fpage>, <pub-id pub-id-type="doi">10.1007/s00431-026-06923-5</pub-id>.<pub-id pub-id-type="pmid">41981340</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="ppul71710-cit-0053">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Barbato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Frischer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. E.</given-names>
+<surname>Kuehni</surname>
+</string-name>, et al., “<article-title>Primary Ciliary Dyskinesia: A Consensus Statement on Diagnostic and Treatment Approaches in Children</article-title>,” <source>European Respiratory Journal</source>
+<volume>34</volume>, no. <issue>6</issue> (December <year>2009</year>): <fpage>1264</fpage>–<lpage>1276</lpage>, <pub-id pub-id-type="doi">10.1183/09031936.00176608</pub-id>.<pub-id pub-id-type="pmid">19948909</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="ppul71710-cit-0054">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Heching</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Slomianksy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Naamany</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Weinberg</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Kramer</surname>
+</string-name>, “<article-title>Use of Recombinant Human Deoxyribonuclease I in Primary Ciliary Dyskinesia Bronchiectasis—A Real Life Pilot Study</article-title>,” <source>Medical Sciences</source>
+<volume>14</volume>, no. <issue>1</issue> (March <year>2026</year>): <elocation-id>133</elocation-id>, <pub-id pub-id-type="doi">10.3390/medsci14010133</pub-id>.<pub-id pub-id-type="pmid">41892848</pub-id>
+<pub-id pub-id-type="pmcid">PMC13027975</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="ppul71710-cit-0055">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Alanin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Collins</surname>
+</string-name>, et al., “<article-title>Clinical Care of Children With Primary Ciliary Dyskinesia</article-title>,” <source>Expert Review of Respiratory Medicine</source>
+<volume>11</volume>, no. <issue>10</issue> (October <year>2017</year>): <fpage>779</fpage>–<lpage>790</lpage>, <pub-id pub-id-type="doi">10.1080/17476348.2017.1360770</pub-id>.<pub-id pub-id-type="pmid">28745925</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="ppul71710-cit-0056">
+<string-name name-style="western">
+<given-names>P. A.</given-names>
+<surname>Flume</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Mogayzel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Robinson</surname>
+</string-name>, et al., “<article-title>Cystic Fibrosis Pulmonary Guidelines: Treatment of Pulmonary Exacerbations</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>180</volume>, no. <issue>9</issue> (November <year>2009</year>): <fpage>802</fpage>–<lpage>808</lpage>, <pub-id pub-id-type="doi">10.1164/rccm.200812-1845PP</pub-id>.<pub-id pub-id-type="pmid">19729669</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="ppul71710-cit-0057">
+<string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Bradley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>O'Neill</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. F.</given-names>
+<surname>McAuley</surname>
+</string-name>, et al., “<article-title>Hypertonic Saline or Carbocisteine in Bronchiectasis</article-title>,” <source>New England Journal of Medicine</source>
+<volume>393</volume>, no. <issue>16</issue> (October <year>2025</year>): <fpage>1565</fpage>–<lpage>1577</lpage>, <pub-id pub-id-type="doi">10.1056/NEJMoa2510095</pub-id>.<pub-id pub-id-type="pmid">41020514</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="ppul71710-cit-0058">
+<string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Wills</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Wodehouse</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Corkery</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Mallon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Wilson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Cole</surname>
+</string-name>, “<article-title>Short‐Term Recombinant Human DNase in Bronchiectasis. Effect on Clinical State and In Vitro Sputum Transportability</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>154</volume>, no. <issue>2</issue> (August <year>1996</year>): <fpage>413</fpage>–<lpage>417</lpage>, <pub-id pub-id-type="doi">10.1164/ajrccm.154.2.8756815</pub-id>.<pub-id pub-id-type="pmid">8756815</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="ppul71710-cit-0059">
+<string-name name-style="western">
+<given-names>A. E.</given-names>
+<surname>O'Donnell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. F.</given-names>
+<surname>Barker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Ilowite</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. B.</given-names>
+<surname>Fick</surname>
+</string-name>, “<article-title>Treatment of Idiopathic Bronchiectasis With Aerosolized Recombinant Human DNase I</article-title>,” <source>Chest</source>
+<volume>113</volume>, no. <issue>5</issue> (May <year>1998</year>): <fpage>1329</fpage>–<lpage>1334</lpage>, <pub-id pub-id-type="doi">10.1378/chest.113.5.1329</pub-id>.<pub-id pub-id-type="pmid">9596315</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="ppul71710-cit-0060">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Castellani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J. A.</given-names>
+<surname>Duff</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. C.</given-names>
+<surname>Bell</surname>
+</string-name>, et al., “<article-title>ECFS Best Practice Guidelines: The 2018 Revision</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>17</volume>, no. <issue>2</issue> (March <year>2018</year>): <fpage>153</fpage>–<lpage>178</lpage>, <pub-id pub-id-type="doi">10.1016/j.jcf.2018.02.006</pub-id>.<pub-id pub-id-type="pmid">29506920</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0061"><label>61</label><mixed-citation publication-type="journal" id="ppul71710-cit-0061">
+<string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Chalmers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>Haworth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Flume</surname>
+</string-name>, et al., “<article-title>European Respiratory Society Clinical Practice Guideline for the Management of Adult Bronchiectasis</article-title>,” <source>European Respiratory Journal</source>
+<volume>66</volume>, (September <year>2025</year>): <elocation-id>2501126</elocation-id>. <pub-id pub-id-type="doi">10.1183/13993003.01126-2025</pub-id>.<pub-id pub-id-type="pmid">41016738</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0062"><label>62</label><mixed-citation publication-type="journal" id="ppul71710-cit-0062">
+<string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Goss</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Heltshe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. E.</given-names>
+<surname>West</surname>
+</string-name>, et al., “<article-title>A Randomized Clinical Trial of Antimicrobial Duration for Cystic Fibrosis Pulmonary Exacerbation Treatment</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>204</volume>, no. <issue>11</issue> (December <year>2021</year>): <fpage>1295</fpage>–<lpage>1305</lpage>, <pub-id pub-id-type="doi">10.1164/rccm.202102-0461OC</pub-id>.<pub-id pub-id-type="pmid">34469706</pub-id>
+<pub-id pub-id-type="pmcid">PMC8786075</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0063"><label>63</label><mixed-citation publication-type="journal" id="ppul71710-cit-0063">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Crowley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Holgersen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Nielsen</surname>
+</string-name>, “<article-title>Variation in Treatment Strategies for the Eradication of <italic toggle="yes">Pseudomonas aeruginosa</italic> in Primary Ciliary Dyskinesia Across European Centers</article-title>,” <source>Chronic Respiratory Disease</source>
+<volume>16</volume> (January <year>2019</year>): <elocation-id>1479972318787919</elocation-id>, <pub-id pub-id-type="doi">10.1177/1479972318787919</pub-id>.<pub-id pub-id-type="pmid">30021461</pub-id>
+<pub-id pub-id-type="pmcid">PMC6302970</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0064"><label>64</label><mixed-citation publication-type="journal" id="ppul71710-cit-0064">
+<string-name name-style="western">
+<given-names>N. J.</given-names>
+<surname>Macatangay</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Engdahl</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Pettit</surname>
+</string-name>, “<article-title>Tobramycin Pharmacokinetics in Pediatric Patients With Primary Ciliary Dyskinesia</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>60</volume>, no. <issue>2</issue> (February <year>2025</year>): <elocation-id>e71018</elocation-id>, <pub-id pub-id-type="doi">10.1002/ppul.71018</pub-id>.<pub-id pub-id-type="pmid">39998853</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0065"><label>65</label><mixed-citation publication-type="journal" id="ppul71710-cit-0065">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gatt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shaw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Waters</surname>
+</string-name>, et al., “<article-title>Lung Function Recovery From Pulmonary Exacerbations Treated With Oral Antibiotics in Primary Ciliary Dyskinesia</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>22</volume>, no. <issue>5</issue> (May <year>2025</year>): <fpage>724</fpage>–<lpage>731</lpage>, <pub-id pub-id-type="doi">10.1513/AnnalsATS.202407-771OC</pub-id>.<pub-id pub-id-type="pmid">39700507</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0066"><label>66</label><mixed-citation publication-type="journal" id="ppul71710-cit-0066">
+<string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Waters</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shaw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Perrem</surname>
+</string-name>, et al., “<article-title>A Randomised Trial of Oral Prednisone for Cystic Fibrosis Pulmonary Exacerbation Treatment</article-title>,” <source>European Respiratory Journal</source>
+<volume>63</volume>, no. <issue>6</issue> (June <year>2024</year>): <elocation-id>2302278</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.02278-2023</pub-id>.<pub-id pub-id-type="pmid">38697648</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0067"><label>67</label><mixed-citation publication-type="journal" id="ppul71710-cit-0067">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Behan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Rubbo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Dunn Galvin</surname>
+</string-name>, “<article-title>The Patient's Experience of Primary Ciliary Dyskinesia: A Systematic Review</article-title>,” <source>Quality of Life Research</source>
+<volume>26</volume>, no. <issue>9</issue> (September <year>2017</year>): <fpage>2265</fpage>–<lpage>2285</lpage>, <pub-id pub-id-type="doi">10.1007/s11136-017-1564-y</pub-id>.<pub-id pub-id-type="pmid">28361274</pub-id>
+<pub-id pub-id-type="pmcid">PMC5548843</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0068"><label>68</label><mixed-citation publication-type="journal" id="ppul71710-cit-0068">
+<string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Chalmers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. R.</given-names>
+<surname>Burgel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Daley</surname>
+</string-name>, et al., “<article-title>Phase 3 Trial of the DPP‐1 Inhibitor Brensocatib in Bronchiectasis</article-title>,” <source>New England Journal of Medicine</source>
+<volume>392</volume>, no. <issue>16</issue> (April <year>2025</year>): <fpage>1569</fpage>–<lpage>1581</lpage>, <pub-id pub-id-type="doi">10.1056/NEJMoa2411664</pub-id>.<pub-id pub-id-type="pmid">40267423</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0069"><label>69</label><mixed-citation publication-type="journal" id="ppul71710-cit-0069">
+<string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Chalmers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shteinberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Mall</surname>
+</string-name>, et al., “<article-title>Cathepsin C (Dipeptidyl Peptidase 1) Inhibition in Adults With Bronchiectasis: Airleaf, a Phase II Randomised, Double‐Blind, Placebo‐Controlled, Dose‐Finding Study</article-title>,” <source>European Respiratory Journal</source>
+<volume>65</volume>, no. <issue>1</issue> (January <year>2025</year>): <elocation-id>2401551</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.01551-2024</pub-id>.<pub-id pub-id-type="pmid">39255990</pub-id>
+<pub-id pub-id-type="pmcid">PMC11694546</pub-id></mixed-citation></ref><ref id="ppul71710-bib-0070"><label>70</label><mixed-citation publication-type="journal" id="ppul71710-cit-0070">
+<string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Alanin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Aanaes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Høiby</surname>
+</string-name>, et al., “<article-title>Sinus Surgery Can Improve Quality of Life, Lung Infections, and Lung Function in Patients With Primary Ciliary Dyskinesia</article-title>,” <source>International Forum of Allergy &amp; Rhinology</source>
+<volume>7</volume>, no. <issue>3</issue> (March <year>2017</year>): <fpage>240</fpage>–<lpage>247</lpage>, <pub-id pub-id-type="doi">10.1002/alr.21873</pub-id>.<pub-id pub-id-type="pmid">27879058</pub-id>
+</mixed-citation></ref><ref id="ppul71710-bib-0071"><label>71</label><mixed-citation publication-type="journal" id="ppul71710-cit-0071">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. T.</given-names>
+<surname>Lam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Rubbo</surname>
+</string-name>, et al., “<article-title>Priorities and Barriers for Research Related to Primary Ciliary Dyskinesia</article-title>,” <source>ERJ Open Research</source>
+<volume>10</volume>, no. <issue>5</issue> (September <year>2024</year>): <elocation-id>00026‐2024</elocation-id>, <pub-id pub-id-type="doi">10.1183/23120541.00026-2024</pub-id>.<pub-id pub-id-type="pmid">39351388</pub-id>
+<pub-id pub-id-type="pmcid">PMC11440378</pub-id></mixed-citation></ref></ref-list></back></article>

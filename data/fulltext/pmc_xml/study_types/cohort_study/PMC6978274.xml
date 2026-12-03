@@ -1,0 +1,602 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">Mol Genet Genomic Med</journal-id><journal-id journal-id-type="iso-abbrev">Mol Genet Genomic Med</journal-id><journal-id journal-id-type="pmc-domain-id">2232</journal-id><journal-id journal-id-type="pmc-domain">mggmopen</journal-id><journal-id journal-id-type="nlm-id">101603758</journal-id><journal-id journal-id-type="publisher-id">MGG3</journal-id><journal-title-group><journal-title>Molecular Genetics &amp; Genomic Medicine</journal-title></journal-title-group><issn pub-type="epub">2324-9269</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC6978274</article-id><article-id pub-id-type="pmcid-ver">PMC6978274.1</article-id><article-id pub-id-type="pmcaid">6978274</article-id><article-id pub-id-type="pmcaiid">6978274</article-id><article-id pub-id-type="pmid">31701675</article-id><article-id pub-id-type="doi">10.1002/mgg3.1033</article-id><article-id pub-id-type="publisher-id">MGG31033</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Articles</subject></subj-group></article-categories><title-group><article-title>Primary ciliary dyskinesia caused by a large homozygous deletion including exons 1–4 of <italic toggle="yes">DRC1</italic> in Japanese patients with recurrent sinopulmonary infection</article-title><alt-title alt-title-type="left-running-head">KEICHO et al.</alt-title></title-group><contrib-group><contrib id="mgg31033-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Keicho</surname><given-names initials="N">Naoto</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8232-9448</contrib-id><xref ref-type="aff" rid="mgg31033-aff-0001">
+<sup>1</sup>
+</xref><address><email>nkeicho-tky@umin.ac.jp</email></address></contrib><contrib id="mgg31033-cr-0002" contrib-type="author"><name name-style="western"><surname>Hijikata</surname><given-names initials="M">Minako</given-names></name><xref ref-type="aff" rid="mgg31033-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="mgg31033-cr-0003" contrib-type="author"><name name-style="western"><surname>Morimoto</surname><given-names initials="K">Kozo</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8239-9275</contrib-id><xref ref-type="aff" rid="mgg31033-aff-0003">
+<sup>3</sup>
+</xref></contrib><contrib id="mgg31033-cr-0004" contrib-type="author"><name name-style="western"><surname>Homma</surname><given-names initials="S">Sakae</given-names></name><xref ref-type="aff" rid="mgg31033-aff-0004">
+<sup>4</sup>
+</xref></contrib><contrib id="mgg31033-cr-0005" contrib-type="author"><name name-style="western"><surname>Taguchi</surname><given-names initials="Y">Yoshio</given-names></name><xref ref-type="aff" rid="mgg31033-aff-0005">
+<sup>5</sup>
+</xref></contrib><contrib id="mgg31033-cr-0006" contrib-type="author"><name name-style="western"><surname>Azuma</surname><given-names initials="A">Arata</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0506-9966</contrib-id><xref ref-type="aff" rid="mgg31033-aff-0006">
+<sup>6</sup>
+</xref></contrib><contrib id="mgg31033-cr-0007" contrib-type="author"><name name-style="western"><surname>Kudoh</surname><given-names initials="S">Shoji</given-names></name><xref ref-type="aff" rid="mgg31033-aff-0007">
+<sup>7</sup>
+</xref></contrib></contrib-group><aff id="mgg31033-aff-0001">
+<label><sup>1</sup></label>
+<named-content content-type="organisation-division">The Research Institute of Tuberculosis</named-content>
+<institution>Japan Anti‐Tuberculosis Association</institution>
+<city>Tokyo</city>
+<country country="JP">Japan</country>
+</aff><aff id="mgg31033-aff-0002">
+<label><sup>2</sup></label>
+<named-content content-type="organisation-division">Department of Pathophysiology and Host Defense</named-content>
+<named-content content-type="organisation-division">the Research Institute of Tuberculosis</named-content>
+<institution>Japan Anti‐Tuberculosis Association</institution>
+<city>Tokyo</city>
+<country country="JP">Japan</country>
+</aff><aff id="mgg31033-aff-0003">
+<label><sup>3</sup></label>
+<named-content content-type="organisation-division">Respiratory Disease Center</named-content>
+<institution>Fukujuji Hospital</institution>
+<institution>Japan Anti‐Tuberculosis Association</institution>
+<city>Tokyo</city>
+<country country="JP">Japan</country>
+</aff><aff id="mgg31033-aff-0004">
+<label><sup>4</sup></label>
+<named-content content-type="organisation-division">Department of Advanced and Integrated Interstitial Lung Diseases Research</named-content>
+<named-content content-type="organisation-division">School of Medicine</named-content>
+<institution>Toho University</institution>
+<city>Tokyo</city>
+<country country="JP">Japan</country>
+</aff><aff id="mgg31033-aff-0005">
+<label><sup>5</sup></label>
+<named-content content-type="organisation-division">Department of Respiratory Medicine</named-content>
+<institution>Tenri Hospital</institution>
+<city>Nara</city>
+<country country="JP">Japan</country>
+</aff><aff id="mgg31033-aff-0006">
+<label><sup>6</sup></label>
+<named-content content-type="organisation-division">Division of Pulmonary Medicine and Oncology, Graduate School of Medicine</named-content>
+<institution>Nippon Medical School</institution>
+<city>Tokyo</city>
+<country country="JP">Japan</country>
+</aff><aff id="mgg31033-aff-0007">
+<label><sup>7</sup></label>
+<institution>Japan Anti‐Tuberculosis Association</institution>
+<city>Tokyo</city>
+<country country="JP">Japan</country>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label><bold>Correspondence</bold><break/>
+Naoto Keicho, The Research Institute of Tuberculosis, Japan Anti‐tuberculosis Association, 3‐1‐24 Matsuyama, Kiyose, Tokyo 204‐8533, Japan.<break/>
+Email: <email>nkeicho-tky@umin.ac.jp</email><break/></corresp></author-notes><pub-date pub-type="epub"><day>08</day><month>11</month><year>2019</year></pub-date><pub-date pub-type="collection"><month>1</month><year>2020</year></pub-date><volume>8</volume><issue>1</issue><issue-id pub-id-type="pmc-issue-id">350741</issue-id><issue-id pub-id-type="doi">10.1002/mgg3.v8.1</issue-id><elocation-id>e1033</elocation-id><history><date date-type="received"><day>18</day><month>6</month><year>2019</year></date><date date-type="rev-recd"><day>26</day><month>9</month><year>2019</year></date><date date-type="accepted"><day>16</day><month>10</month><year>2019</year></date></history><pub-history><event event-type="pmc-release"><date><day>08</day><month>11</month><year>2019</year></date></event><event event-type="pmc-live"><date><day>28</day><month>01</month><year>2020</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-04-21 22:25:12.587"><day>21</day><month>04</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2019 The Authors. <italic toggle="yes">Molecular Genetics &amp; Genomic Medicine</italic> published by Wiley Periodicals, Inc.</copyright-statement><license license-type="creativeCommonsBy"><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="MGG3-8-e1033.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:MGG3-8-e1033.pdf"/><abstract id="mgg31033-abs-0001"><title>Abstract</title><sec id="mgg31033-sec-0001"><title>Background</title><p>Diffuse panbronchiolitis (DPB) is a sinopulmonary disease mainly affecting Asian populations. Primary ciliary dyskinesia (PCD) is a genetically heterogeneous disorder impairing ciliary structure and function. These two disorders are not easily distinguished by clinical signs and symptoms.</p></sec><sec id="mgg31033-sec-0002"><title>Methods</title><p>In 105 Japanese patients with recurrent sinopulmonary infection, initially diagnosed with DPB, and 37 patients with recurrent airway infection diagnosed in adulthood, the deletion allele of <italic toggle="yes">DRC1</italic> or <italic toggle="yes">CCDC164</italic>, recently recognized as a pathogenic PCD gene variant, was searched using a multiplexed PCR‐based method, and the deletion breakpoints and other variants around the gene were determined by Sanger sequencing and targeted resequencing.</p></sec><sec id="mgg31033-sec-0003"><title>Results</title><p>A large homozygous deletion in <italic toggle="yes">DRC1</italic> was identified in three of the 142 patients. Furthermore, heterozygous carriers of the deletion with the same breakpoint were found with the allele frequency of 0.002 in the healthy Japanese population, indicating that this loss‐of‐function variant may be acting as a common mutation causing PCD in Japanese.</p></sec><sec id="mgg31033-sec-0004"><title>Conclusion</title><p>PCD caused by the <italic toggle="yes">DRC1</italic> defect is not readily identified by either high‐speed video‐microscopy or ciliary ultrastructure analysis, posing significant difficulties in reaching a correct diagnosis without the aid of genetic tests. Careful investigation of the causes of sinopulmonary diseases is warranted in Asian populations.</p></sec></abstract><abstract abstract-type="graphical" id="mgg31033-abs-0002"><p>A large homozygous deletion in <italic toggle="yes">DRC1</italic> was identified in three patients with recurrent sinopulmonary infection. Furthermore, heterozygous carriers of the <italic toggle="yes">DRC1</italic> deletion with the same break point were found with the allele frequency of 0.002 in the healthy Japanese population, indicating that this loss‐of‐function variant may be acting as a common mutation causing PCD in Japanese.<boxed-text position="anchor" content-type="graphic" id="mgg31033-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="nlm-graphic-1" orientation="portrait" xlink:href="MGG3-8-e1033-g003.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="mgg31033-kwd-0001">diffuse panbronchiolitis</kwd><kwd id="mgg31033-kwd-0002">founder mutation</kwd><kwd id="mgg31033-kwd-0003">loss‐of‐function variant</kwd><kwd id="mgg31033-kwd-0004">nexin‐dynein regulatory complex</kwd><kwd id="mgg31033-kwd-0005">primary ciliary dyskinesia</kwd><kwd id="mgg31033-kwd-0006">sinopulmonary disease</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Ministry of Health, Labour and Welfare of Japan</funding-source></award-group><award-group id="funding-0002"><funding-source><institution-wrap><institution>Japan Society for the Promotion of Science </institution><institution-id institution-id-type="open-funder-registry">10.13039/501100001691</institution-id></institution-wrap></funding-source><award-id>JP18K08163</award-id></award-group></funding-group><counts><fig-count count="2"/><table-count count="2"/><page-count count="8"/><word-count count="5749"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>January 2020</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:5.7.5 mode:remove_FC converted:23.01.2020</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="mgg31033-cit-1001">
+<string-name name-style="western">
+<surname>Keicho</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hijikata</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morimoto</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Primary ciliary dyskinesia caused by a large homozygous deletion including exons 1–4 of <italic toggle="yes">DRC1</italic> in Japanese patients with recurrent sinopulmonary infection</article-title>. <source xml:lang="en">Mol Genet Genomic Med</source>. <year>2020</year>;<volume>8</volume>:<elocation-id>e1033</elocation-id>
+<pub-id pub-id-type="doi">10.1002/mgg3.1033</pub-id>
+<pub-id pub-id-type="pmcid">PMC6978274</pub-id><pub-id pub-id-type="pmid">31701675</pub-id></mixed-citation>
+</p></notes></front><body id="mgg31033-body-0001"><sec id="mgg31033-sec-0005"><label>1</label><title>INTRODUCTION</title><p>Diffuse panbronchiolitis (DPB) is a clinical entity characterized by sinopulmonary infection with a large amount of sputum production, and small inflammatory nodular lesions around the respiratory bronchioles in the lung (Homma et al., <xref rid="mgg31033-bib-0009" ref-type="ref">1983</xref>). In a survey, the prevalence of DPB was estimated to be 13.8 and 6.6 in 100,000 in the 1980s and 1990s, respectively (Kono et al., <xref rid="mgg31033-bib-0021" ref-type="ref">2012</xref>). DPB, a multifactorial disease, is associated with human leukocyte antigen (HLA) class‐I alleles. It affects mainly Asian populations, including Japan, Korea, and China (Ding et al., <xref rid="mgg31033-bib-0007" ref-type="ref">2007</xref>; Keicho &amp; Hijikata, <xref rid="mgg31033-bib-0014" ref-type="ref">2011</xref>; Park et al., <xref rid="mgg31033-bib-0031" ref-type="ref">1999</xref>), and is distinct from cystic fibrosis (CF) in encountered European descents.</p><p>Primary ciliary dyskinesia (PCD) is a genetically heterogeneous disorder of the ciliary structure and function (Afzelius, <xref rid="mgg31033-bib-0001" ref-type="ref">1976</xref>; Lucas et al., <xref rid="mgg31033-bib-0024" ref-type="ref">2017</xref>; Shapiro et al., <xref rid="mgg31033-bib-0033" ref-type="ref">2016</xref>), and follows both autosomal recessive and X‐linked inheritance (Olcese et al., <xref rid="mgg31033-bib-0030" ref-type="ref">2017</xref>). It is estimated to affect one in 15,000–30,000 individuals in the world (Bush et al., <xref rid="mgg31033-bib-0005" ref-type="ref">2007</xref>). Approximately 40 genes that cause PCD have been identified so far. Its classical form with a triad of situs inversus, chronic sinusitis, and bronchiectasis, is known as Kartagener syndrome. Sinopulmonary diseases including PCD, DPB and CF, are characterized by leading symptoms such as productive cough, chronic rhinosinusitis, and recurrent infections of the upper and lower respiratory tract; these diseases are not easily distinguished clinically from each other in case of situs solitus, the normal position of organs (Amitani, Tomioka, Kurasawa, Ishida, &amp; Kuze, <xref rid="mgg31033-bib-0002" ref-type="ref">1990</xref>; Knowles, Zariwala, &amp; Leigh, <xref rid="mgg31033-bib-0020" ref-type="ref">2016</xref>).</p><p>Recently, we experienced an adult patient, who was followed based on initial diagnosis, as DPB. However, eventually, a homozygous loss‐of‐function mutation within <italic toggle="yes">DRC1</italic> (<italic toggle="yes">CCDC164</italic>, MIM 615288), one of the PCD causative genes, was identified in the patient, who was re‐diagnosed with PCD (Morimoto et al., <xref rid="mgg31033-bib-0025" ref-type="ref">2019</xref>). The first case of PCD caused by a <italic toggle="yes">DRC1</italic> mutation was reported only six years ago (Wirschell et al., <xref rid="mgg31033-bib-0036" ref-type="ref">2013</xref>). These findings prompted us to search for the same variants in DNA samples obtained from patients previously diagnosed as having DPB in Japan.</p></sec><sec sec-type="materials-and-methods" id="mgg31033-sec-0006"><label>2</label><title>MATERIALS AND METHODS</title><p>The ethical committee approved the study protocol (RIT/IRB 29–28) at the Research Institute of Tuberculosis of the Japanese Anti‐Tuberculosis Association, and written informed consent was obtained from each individual for the purpose of disease gene research. Demographic and clinical information of the patients has been extracted from the metadata, retrospectively (Hijikata et al., <xref rid="mgg31033-bib-0008" ref-type="ref">2011</xref>).</p><sec id="mgg31033-sec-0007"><label>2.1</label><title>DNA and clinical information about patients</title><p>DNA samples were available from 105 of 108 unrelated Japanese patients previously reported by Hijikata et al. (Hijikata et al., <xref rid="mgg31033-bib-0008" ref-type="ref">2011</xref>). All fulfilled the following diagnostic criteria for DPB proposed in 1995 by a working group of the Ministry of Health and Welfare of Japan: persistent cough, sputum, and exertional dyspnea; history of, or current chronic sinusitis; bilateral diffuse small nodular shadows on a plain chest X‐ray film or centrilobular micronodules on chest computed tomography (CT) images; coarse crackles; FEV<sub>1.0</sub>/FVC less than 70% and PaO<sub>2</sub> less than 80 Torr; and titer of cold hemagglutinin equal to or higher than 64 ×. Definite cases should fulfill the first three criteria and at least two other remaining criteria, excluding other chronic respiratory diseases (Keicho &amp; Kudoh, <xref rid="mgg31033-bib-0015" ref-type="ref">2002</xref>). Our screening was extended to 37 patients with recurrent infections of the upper and lower airways, recruited in the same period (mainly from 1997 to 1999), but not meeting the DPB criteria. The DNA panel of the healthy anonymous Japanese population, consisting of 499 samples was obtained from the Health Science Research Resources Bank (Japan Health Sciences Foundation).</p></sec><sec id="mgg31033-sec-0008"><label>2.2</label><title>PCR to detect a large deletion spanning exons 1–4 in <italic toggle="yes">DRC1</italic>
+</title><p>Genomic DNA was tested for the presence or absence of the <italic toggle="yes">DRC1</italic> deletion allele using the multiplexed PCR‐based method as described recently (Morimoto et al., <xref rid="mgg31033-bib-0025" ref-type="ref">2019</xref>). Briefly, the deletion allele was detected in a 515‐bp fragment using primers located outside the deletion, and the wild type allele was amplified in 600‐bp, 376‐bp, and 849‐bp fragments with primer pairs from flanking regions of exons 2, 3, and 4, respectively. PCR products were electrophoresed in 2% agarose gel and stained with GelRed (Biotium).</p></sec><sec id="mgg31033-sec-0009"><label>2.3</label><title>Sanger sequencing to confirm nucleotide positions of deletion junctions</title><p>The genomic region encompassing the deletion in <italic toggle="yes">DRC1</italic> was amplified with primers 5′‐CAGTGGACTAAGGTAGGTGCTTGG‐3′ and 5′‐ACCAAATGGCTTTGACAAGGGTCA‐3′, with Tks Gflex DNA polymerase (TaKaRa) as recommended by the manufacturer, and the PCR conditions were 94ºC for 1 min followed by 35 cycles of 98ºC for 10 s, 60ºC for 15 s, and 68ºC for 1 min 30 s. The PCR product of 1,215 bp was purified with QIAquick PCR purification kit (QIAGEN) and sequenced bidirectionally with primers 5′‐GGCAGTCAGTCCTACATATCAAGG‐3′ or 5′‐TAAGAAGGCAATATACGGAATAGG‐3′, using BigDye terminator v3.1 cycle sequencing kit and SeqStudio Genetic Analyzer (Thermo Fisher Scientific).</p></sec><sec id="mgg31033-sec-0010"><label>2.4</label><title>Targeted resequencing for all exons of <italic toggle="yes">DRC1</italic> and <italic toggle="yes">SELENOI</italic> genes</title><p>Seventeen exons of <italic toggle="yes">DRC1</italic> and adjacent 10 exons of <italic toggle="yes">SELENOI</italic> were amplified by PCR using 15 primer sets (Table <xref rid="mgg31033-sup-0002" ref-type="supplementary-material">S1</xref>). In each analyzed patient or control, the PCR products were mixed, purified with QIAquick PCR purification kit and subjected to library preparation using QIAseq FX DNA Library Kit (QIAGEN). The appropriate library size was selected with AMPure XP beads (Beckman Coulter), and 2 × 150 bp paired‐end sequencing run was performed using MiSeq Reagent Kit Nano v2 (300 Cycle) and MiSeq Next‐Generation Sequencing System (Illumina). The sequence reads were trimmed, aligned to the human genome (hg38), and variants were called and listed using CLC Genomics Workbench version 11.0 (QIAGEN). Genotype data of Japanese in Tokyo (JPT) and Northern and Western European Ancestry (CEU) populations were downloaded from the 1,000 genomes project (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://www.1000genomes.org">http://www.1000genomes.org</ext-link>). Haplotypes consisting of the variants in exon regions of <italic toggle="yes">DRC1</italic> and <italic toggle="yes">SELENOI</italic> were estimated using Haploview 4.2 (Barrett, Fry, Maller, &amp; Daly, <xref rid="mgg31033-bib-0004" ref-type="ref">2005</xref>).</p></sec></sec><sec sec-type="results" id="mgg31033-sec-0011"><label>3</label><title>RESULTS</title><sec id="mgg31033-sec-0012"><label>3.1</label><title>Characteristics of the patients meeting the clinical diagnostic criteria for DPB</title><p>Demographic data are shown in Table <xref rid="mgg31033-tbl-0001" ref-type="table">1</xref>. All of the 105 patients, reported previously (Hijikata et al., <xref rid="mgg31033-bib-0008" ref-type="ref">2011</xref>), fulfilled the clinical diagnostic criteria for DPB described in the Materials and Methods. Raw data of clinical and demographic information about all the patients are shown in Table <xref rid="mgg31033-sup-0002" ref-type="supplementary-material">S2</xref>.</p><table-wrap id="mgg31033-tbl-0001" xml:lang="en" orientation="portrait" position="float"><label>Table 1</label><caption><p>Characteristics of the patients meeting the clinical diagnostic criteria for DPB</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Patients</th><th align="left" valign="top" rowspan="1" colspan="1">(<italic toggle="yes">N</italic> = 105)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Male/Female (<italic toggle="yes">n</italic>)</td><td align="left" rowspan="1" colspan="1">58/46<xref ref-type="fn" rid="mgg31033-note-0001">a</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Age at diagnosis (year)</td><td align="left" rowspan="1" colspan="1">52 (41–62)<xref ref-type="fn" rid="mgg31033-note-0002">b</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Duration from diagnosis to recruitment (year)</td><td align="left" rowspan="1" colspan="1">6 (2–11)<xref ref-type="fn" rid="mgg31033-note-0002">b</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Persistent cough, sputum, and exertional dyspnea (<italic toggle="yes">n</italic>)</td><td align="left" rowspan="1" colspan="1">105</td></tr><tr><td align="left" rowspan="1" colspan="1">History of or current chronic sinusitis (<italic toggle="yes">n</italic>)</td><td align="left" rowspan="1" colspan="1">105</td></tr><tr><td align="left" rowspan="1" colspan="1">Bilateral diffuse small nodular shadows (<italic toggle="yes">n</italic>)</td><td align="left" rowspan="1" colspan="1">105 (only on CT images = 10)</td></tr><tr><td align="left" rowspan="1" colspan="1">FEV<sub>1.0</sub>/FVC (%)</td><td align="left" rowspan="1" colspan="1">60.0 (46.7–66.7)<xref ref-type="fn" rid="mgg31033-note-0002">b</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">PaO<sub>2</sub> (Torr)</td><td align="left" rowspan="1" colspan="1">68.0 (60.2–74.0)<xref ref-type="fn" rid="mgg31033-note-0002">b</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Cold hemagglutinin (titer)</td><td align="left" rowspan="1" colspan="1">512 × (128 × −1,024 ×)<xref ref-type="fn" rid="mgg31033-note-0002">b</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">HLA‐B*5401 (<italic toggle="yes">n</italic>)</td><td align="left" rowspan="1" colspan="1">39 (monoallelic = 35, biallelic = 4)</td></tr><tr><td align="left" rowspan="1" colspan="1">HLA‐B*5504 (<italic toggle="yes">n</italic>)</td><td align="left" rowspan="1" colspan="1">4 (monoallelic = 4)</td></tr></tbody></table><table-wrap-foot id="mgg31033-ntgp-0001"><fn id="mgg31033-note-0001"><label>a</label><p>one missing.</p></fn><fn id="mgg31033-note-0002"><label>b</label><p>Median and 25 to 75 percentiles in parenthesis.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap></sec><sec id="mgg31033-sec-0013"><label>3.2</label><title>Detection of loss‐of‐function mutations of the <italic toggle="yes">DRC1</italic> gene in patients</title><p>Using a multiplexed PCR‐based method, the presence or absence of a large homozygous deletion spanning exons 1–4 of <italic toggle="yes">DRC1</italic> was detected. Of the 105 patients with DPB, two were homozygous for the deletion allele (Figure <xref rid="mgg31033-fig-0001" ref-type="fig">1</xref>: DPB002 and DPB023), and two others had heterozygous deletion alleles (Figure <xref rid="mgg31033-fig-0001" ref-type="fig">1</xref>: DPB058 and DPB132). For these four patients, no other pathogenic or likely pathogenic variants were found in any exons and exon‐intron boundaries of <italic toggle="yes">DRC1</italic> by targeted resequencing and Sanger sequencing (Table <xref rid="mgg31033-sup-0002" ref-type="supplementary-material">S3</xref>).</p><fig fig-type="Figure" xml:lang="en" id="mgg31033-fig-0001" orientation="portrait" position="float"><label>Figure 1</label><caption><p>Detection of PCR products from the multiplexed PCR‐based method by agarose gel electrophoresis. Only deletion alleles were amplified from genomic DNA samples of two DPB patients (DPB002 and DPB023) and of a patient with recurrent airway infections (dd071). Both wild type and deletion alleles were amplified from those of two other DPB patients (DPB058 and DPB132) and two healthy individuals (HS032 and HS107). One reference sample showing homozygous insertion (wild type) and PCR products with no genomic DNA (No template) were also shown as positive and negative controls, respectively</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-3" position="float" orientation="portrait" xlink:href="MGG3-8-e1033-g001.jpg"/></fig></sec><sec id="mgg31033-sec-0014"><label>3.3</label><title>Clinical signs and symptoms of the patients carrying the large deletion in the <italic toggle="yes">DRC1</italic> gene</title><p>As shown in Table <xref rid="mgg31033-tbl-0002" ref-type="table">2</xref>, all of the patients had typical signs and symptoms as sinopulmonary disease, and the former two patients' age at diagnosis was 43 and 29 years old. The two patients did not have the <italic toggle="yes">HLA‐B*5401</italic> or <italic toggle="yes">HLA‐B*5504</italic> alleles, known as DPB susceptibility alleles (Keicho et al., <xref rid="mgg31033-bib-0017" ref-type="ref">1998</xref>). These <italic toggle="yes">HLA‐B</italic> alleles are known to be disease markers for DPB, and a major disease susceptibility gene is suspected to be located near the <italic toggle="yes">HLA‐B</italic> locus on human chromosome 6 (Hijikata et al., <xref rid="mgg31033-bib-0008" ref-type="ref">2011</xref>; Keicho et al., <xref rid="mgg31033-bib-0016" ref-type="ref">2000</xref>). In addition, a cold hemagglutinin test that often shows high titers in DPB (Sugiyama, Kudoh, Maeda, Suzaki, &amp; Takaku, <xref rid="mgg31033-bib-0034" ref-type="ref">1990</xref>) was low or borderline in these patients. Consanguinity was not described. Situs inversus was not recorded. Although a long‐term macrolide treatment was effective in most of the 105 patients, according to the description by doctors‐in‐charge, the treatment effect such as an improvement in signs and symptoms, including sputum production, was not substantial in the second homozygous patient (DPB023), showing diffuse centrilobular micronodules with focal bronchiectasis.</p><table-wrap id="mgg31033-tbl-0002" xml:lang="en" orientation="portrait" position="float"><label>Table 2</label><caption><p>Clinical signs and symptoms of the patients homozygous (DPB002 and DPB023) and heterozygous (DPB058 and DPB132) for the large deletion in the <italic toggle="yes">DRC1</italic> gene</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1"> </th><th align="left" valign="top" rowspan="1" colspan="1">DPB002</th><th align="left" valign="top" rowspan="1" colspan="1">DPB023</th><th align="left" valign="top" rowspan="1" colspan="1">DPB058</th><th align="left" valign="top" rowspan="1" colspan="1">DPB132</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Male/Female</td><td align="left" rowspan="1" colspan="1">Female</td><td align="left" rowspan="1" colspan="1">Female</td><td align="left" rowspan="1" colspan="1">Female</td><td align="left" rowspan="1" colspan="1">Male</td></tr><tr><td align="left" rowspan="1" colspan="1">Age at diagnosis (year)</td><td align="left" rowspan="1" colspan="1">43</td><td align="left" rowspan="1" colspan="1">29</td><td align="left" rowspan="1" colspan="1">43</td><td align="left" rowspan="1" colspan="1">62</td></tr><tr><td align="left" rowspan="1" colspan="1">Duration from diagnosis to recruitment (year)</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">26</td><td align="left" rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">Persistent cough, sputum, and exertional dyspnea</td><td align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" rowspan="1" colspan="1">History of or current chronic sinusitis</td><td align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" rowspan="1" colspan="1">Bilateral diffuse small nodular shadows</td><td align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" rowspan="1" colspan="1">FEV<sub>1.0</sub>/FVC (%) (normal range ≥70%)</td><td align="left" rowspan="1" colspan="1">43.0</td><td align="left" rowspan="1" colspan="1">69.1</td><td align="left" rowspan="1" colspan="1">53.0</td><td align="left" rowspan="1" colspan="1">70.9</td></tr><tr><td align="left" rowspan="1" colspan="1">PaO<sub>2</sub> (Torr) (normal range ≥80 Torr)</td><td align="left" rowspan="1" colspan="1">71</td><td align="left" rowspan="1" colspan="1">NA</td><td align="left" rowspan="1" colspan="1">64</td><td align="left" rowspan="1" colspan="1">82</td></tr><tr><td align="left" rowspan="1" colspan="1">Cold hemagglutinin (titer) (normal range &lt;64 ×)</td><td align="left" rowspan="1" colspan="1">4 ×</td><td align="left" rowspan="1" colspan="1">64 ×</td><td align="left" rowspan="1" colspan="1">NA</td><td align="left" rowspan="1" colspan="1">128 ×</td></tr><tr><td align="left" rowspan="1" colspan="1">HLA‐B alleles</td><td align="left" rowspan="1" colspan="1">HLA‐B*4801/HLA‐B*5101</td><td align="left" rowspan="1" colspan="1">HLA‐B*4801/HLA‐B*5201</td><td align="left" rowspan="1" colspan="1">HLA‐B*0702/HLA‐B*5401</td><td align="left" rowspan="1" colspan="1">HLA‐B*0701/HLA‐B*5401</td></tr><tr><td align="left" rowspan="1" colspan="1">Large <italic toggle="yes">DRC1</italic> deletion</td><td align="left" rowspan="1" colspan="1">homozygous</td><td align="left" rowspan="1" colspan="1">homozygous</td><td align="left" rowspan="1" colspan="1">heterozygous</td><td align="left" rowspan="1" colspan="1">heterozygous</td></tr></tbody></table><table-wrap-foot id="mgg31033-ntgp-0002"><fn id="mgg31033-note-0003"><p>Abbreviations: NA, not available.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap><p>Of the 37 patients with recurrent infections of the upper and lower airways recruited in the same period but not meeting the DPB criteria, another 41‐year‐old male patient also had the homozygous deletion in <italic toggle="yes">DRC1</italic> (Figure <xref rid="mgg31033-fig-0001" ref-type="fig">1</xref>: dd071); however, detailed information about this patient was not obtained.</p></sec><sec id="mgg31033-sec-0015"><label>3.4</label><title>Allele frequency distribution of the large <italic toggle="yes">DRC1</italic> deletion in healthy Japanese, and confirmation of the deletion junctions</title><p>Carriers of the identical genetic deletion were found in two of 499 healthy Japanese (Figure <xref rid="mgg31033-fig-0001" ref-type="fig">1</xref>: HS032 and HS107). An estimated allele frequency in the Japanese population of the large deletion in <italic toggle="yes">DRC1</italic> was, thus, 0.002.</p><p>To identify the 27,748 bp deletion, the PCR products encompassing the deletion were directly sequenced by the Sanger sequencing method, with breakpoints in <italic toggle="yes">SELENOI</italic>‐<italic toggle="yes">DRC1</italic> intergenic region and intron 4 of <italic toggle="yes">DRC1</italic>, identical to the deletion found in our initially reported cases (Morimoto et al., <xref rid="mgg31033-bib-0025" ref-type="ref">2019</xref>), and shared among all deletion alleles, including those of two healthy carriers (Figure <xref rid="mgg31033-sup-0001" ref-type="supplementary-material">S1</xref>). An overall profile of targeted resequencing of the above seven cases is illustrated in Figure <xref rid="mgg31033-fig-0002" ref-type="fig">2</xref>a, and observed variations are summarized in Table <xref rid="mgg31033-sup-0002" ref-type="supplementary-material">S4</xref>. Three patients with the homozygous deletions (six alleles in total) carried the same homozygous genotypes for all the variations listed in Table <xref rid="mgg31033-sup-0002" ref-type="supplementary-material">S4</xref>; therefore, only one haplotype could be estimated from them. The haplotype estimation using JPT data of the listed positions in Table <xref rid="mgg31033-sup-0002" ref-type="supplementary-material">S4</xref> revealed that the deletion was carried by a major haplotype of the JPT population, as shown in Figure <xref rid="mgg31033-fig-0002" ref-type="fig">2</xref>b. The same haplotype was also expected in the CEU population. However, the estimated frequency (9.1%) in this population was much lower than that observed in the JPT (60.1%).</p><fig fig-type="Figure" xml:lang="en" id="mgg31033-fig-0002" orientation="portrait" position="float"><label>Figure 2</label><caption><p>Recurring large deletions in <italic toggle="yes">DRC1</italic> (a) A targeted resequencing profile around <italic toggle="yes">SELENOI</italic> and <italic toggle="yes">DRC1</italic>. The first three lanes (DPB002, DPB023, and dd071) indicate large homozygous deletions spanning exons 1–4 of <italic toggle="yes">DRC1</italic>. The rest (DPB058, DPB132, HS032, and HS107) had heterozygous deletions, and PCR products were thus mapped to all exons because of the presence of the insertion allele. Deletion breakpoints are illustrated as dotted lines within the <italic toggle="yes">SELENOI‐DRC1</italic> intergenic region and within intron 4 of <italic toggle="yes">DRC1.</italic> The deletion size between the dotted lines was 27,848 bp, according to hg38. (b) The D', r<sup>2</sup> values and haplotype estimation using JPT (left) and CEU (right) data of the positions listed in Table <xref rid="mgg31033-sup-0002" ref-type="supplementary-material">S4</xref>. The deletion in <italic toggle="yes">DRC1</italic> was carried by the major haplotype (in the red box) of JPT. The same haplotype was also found in the CEU population but with a reduced frequency than in the JPT</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-5" position="float" orientation="portrait" xlink:href="MGG3-8-e1033-g002.jpg"/></fig></sec></sec><sec sec-type="discussion" id="mgg31033-sec-0016"><label>4</label><title>DISCUSSION</title><p>We identified a large homozygous deletion in <italic toggle="yes">DRC1</italic> in two (1.9%) of 105 Japanese adult patients clinically diagnosed as having DPB in the past and a heterozygous deletion in two other patients, in which other loss‐of‐function mutations have not yet been found within our search. During the same period, another Japanese patient with recurrent airway infection was also found to have the homozygous deletion in <italic toggle="yes">DRC1</italic>. Surprisingly, carriers of the large deletion with the same breakpoint were found with the allele frequency of 0.002, which was observed in a major haplotype in the Japanese population. However, the same deletions were not found in more than 20,000 non‐Asians (Morimoto et al., <xref rid="mgg31033-bib-0025" ref-type="ref">2019</xref>), indicating that this loss‐of‐function variant may be a major cause of PCD in Japan, presumably acting as a founder mutation. Clinical features of these patients are hardly distinguishable from those of classical DPB, posing significant difficulties in reaching a correct diagnosis without the aid of genetic tests (Morimoto et al., <xref rid="mgg31033-bib-0025" ref-type="ref">2019</xref>; Wirschell et al., <xref rid="mgg31033-bib-0036" ref-type="ref">2013</xref>).</p><p>It is known that episodes of neonatal respiratory distress at full‐term birth are common in PCD (Knowles et al., <xref rid="mgg31033-bib-0020" ref-type="ref">2016</xref>; Mullowney et al., <xref rid="mgg31033-bib-0026" ref-type="ref">2014</xref>), but are less frequent in Japanese PCD patients as a whole. In addition, congenital heart disease and otitis media are also not commonly observed in Japan (Amitani et al., <xref rid="mgg31033-bib-0002" ref-type="ref">1990</xref>; Inaba et al., <xref rid="mgg31033-bib-0012" ref-type="ref">2019</xref>). This may indicate two possibilities: first, pediatricians are mostly unaware of PCD until adulthood; or second, alternatively, signs and symptoms of PCD in Japanese are relatively mild and somewhat controllable by early treatment with antibiotics in infancy or childhood. Mild clinical signs and symptoms depending on a particular genotype have recently been reported in PCD caused by <italic toggle="yes">RSPH1</italic> mutations (Knowles et al., <xref rid="mgg31033-bib-0019" ref-type="ref">2014</xref>).</p><p>In the present study, using a multiplexed PCR‐based method, we found a large homozygous deletion spanning exons 1–4 of <italic toggle="yes">DRC1</italic> in two of 105 patients with definite DPB according to the current clinical criteria, and another patient with recurrent airway infections not fulfilling the criteria. In the subsequent analysis of the healthy Japanese population, 0.2% of alleles had a large deletion with identical breakpoints, expecting 0.0004% as homozygotes by the Hardy‐Weinberg principle. If prevalence of Japanese PCD is estimated at 1:20,000 ( = 0.005%) (Takeuchi et al., <xref rid="mgg31033-bib-0035" ref-type="ref">2018</xref>), PCD caused by this deletion in <italic toggle="yes">DRC1</italic> accounts for 8% ( = 0.0004/0.005), indicating that this <italic toggle="yes">DRC1</italic> mutation may be the most common cause of PCD in Japan, since, so far, no mutation hotspots of known PCD genes have been identified in Japan (Takeuchi et al., <xref rid="mgg31033-bib-0035" ref-type="ref">2018</xref>). In the two patients heterozygous for the same deletion, no other pathogenic or likely pathogenic variants were found in any exons and exon‐intron boundaries of <italic toggle="yes">DRC1</italic>. Further investigation would be necessary to determine whether pathogenic variants for compound heterozygosity are hidden in unscreened regions of the gene.</p><p>So far, ciliary defects in PCD can be classified into five main ultrastructural and other phenotypes as follows: the absence of outer dynein arms (ODAs), due to mutations in genes encoding ODA subunits; the absence of both ODAs and inner dynein arms (IDAs), caused by mutations related to dynein arm assembly; the absence of IDAs with microtubule disorganization, related to <italic toggle="yes">CCDC39</italic> and <italic toggle="yes">CCDC40</italic>, essential to the docking of IDAs; an intermittent absence of the central pair and radial spoke defects in mutations of the radial spoke proteins; and an apparent absence of nexin link or even no detectable abnormalities on electron microscopy (EM) analysis but related to mutations of a subunit of nexin‐dynein regulatory complexes (N‐DRCs), involved in the connection between the IDA, radial spokes, and outer doublets (Shapiro &amp; Leigh, <xref rid="mgg31033-bib-0032" ref-type="ref">2017</xref>). PCD causative mutations in this fifth category have recently been reported in three human genes, <italic toggle="yes">DRC1</italic>, <italic toggle="yes">CCDC65</italic> (<italic toggle="yes">DRC2</italic>), and <italic toggle="yes">GAS8</italic> (<italic toggle="yes">DRC4</italic>) of the N‐DRC subunits (Austin‐Tse et al., <xref rid="mgg31033-bib-0003" ref-type="ref">2013</xref>; Horani et al., <xref rid="mgg31033-bib-0011" ref-type="ref">2013</xref>; Jeanson et al., <xref rid="mgg31033-bib-0013" ref-type="ref">2016</xref>; Morimoto et al., <xref rid="mgg31033-bib-0025" ref-type="ref">2019</xref>; Olbrich et al., <xref rid="mgg31033-bib-0029" ref-type="ref">2015</xref>; Wirschell et al., <xref rid="mgg31033-bib-0036" ref-type="ref">2013</xref>).</p><p>Although homozygous nonsense mutations in the human <italic toggle="yes">DRC1</italic> gene were clearly demonstrated in 2013 with immunofluorescence staining results of N‐DRC subunits in four patients as one type of PCD (Wirschell et al., <xref rid="mgg31033-bib-0036" ref-type="ref">2013</xref>), the subsequent case report has not yet been published. Strikingly, all of the 13 patients with N‐DRC subunit defects (<italic toggle="yes">DRC1</italic>, <italic toggle="yes">CCDC65</italic>, and <italic toggle="yes">GAS8</italic>) reported previously had situs solitus, presumably because subtle beating pattern abnormalities caused by these defects would be efficient enough to propel the extra‐embryonic fluid toward the left side of the embryo (Jeanson et al., <xref rid="mgg31033-bib-0013" ref-type="ref">2016</xref>; Shapiro &amp; Leigh, <xref rid="mgg31033-bib-0032" ref-type="ref">2017</xref>). All of our cases without situs inversus may support the above possibility, though more case studies have been awaited (Morimoto et al., <xref rid="mgg31033-bib-0025" ref-type="ref">2019</xref>). Furthermore, as compared with other forms of the disease, including those with <italic toggle="yes">CCDC39</italic> and <italic toggle="yes">CCDC40</italic> mutations (Davis et al., <xref rid="mgg31033-bib-0006" ref-type="ref">2015</xref>), <italic toggle="yes">DRC1</italic> mutations may have a mild clinical phenotype, at least in Japanese, with a delayed onset of symptoms and long survival presented in our report, considering a seemingly adult onset of the disease. It is not known yet whether the frequency of infertility caused by such subtle beating pattern defect is lower than that of other structural defects with ciliary immotility.</p><p>This type of PCD is not readily identified by either high‐speed video‐microscopy or EM analysis (Olbrich et al., <xref rid="mgg31033-bib-0029" ref-type="ref">2015</xref>; Shapiro &amp; Leigh, <xref rid="mgg31033-bib-0032" ref-type="ref">2017</xref>) but rather associated with a secondary IDA defect due to inflammatory changes or artifact (O'Callaghan, Rutman, Williams, &amp; Hirst, <xref rid="mgg31033-bib-0028" ref-type="ref">2011</xref>). Nasal nitric oxide (NO) levels have been reported to be low for all N‐DRC defects, including <italic toggle="yes">DRC1</italic> mutations (Morimoto et al., <xref rid="mgg31033-bib-0025" ref-type="ref">2019</xref>; Wirschell et al., <xref rid="mgg31033-bib-0036" ref-type="ref">2013</xref>). This finding is worthwhile because nasal NO is a useful noninvasive test in suspecting PCD (Leigh et al., <xref rid="mgg31033-bib-0023" ref-type="ref">2013</xref>), even though the patients do not reveal any specific findings clinically. DPB also shows relatively low nasal NO levels in one report (Nakano et al., <xref rid="mgg31033-bib-0027" ref-type="ref">2000</xref>), but a future comparison study may determine whether an appropriate cutoff value distinguishes most PCD types from classical DPB, after excluding extremely rare CF in Asia (Yamashiro et al., <xref rid="mgg31033-bib-0037" ref-type="ref">1997</xref>).</p><p>Based on the references (Amitani et al., <xref rid="mgg31033-bib-0002" ref-type="ref">1990</xref>; Austin‐Tse et al., <xref rid="mgg31033-bib-0003" ref-type="ref">2013</xref>; Homma et al., <xref rid="mgg31033-bib-0009" ref-type="ref">1983</xref>; Horani et al., <xref rid="mgg31033-bib-0011" ref-type="ref">2013</xref>; Jeanson et al., <xref rid="mgg31033-bib-0013" ref-type="ref">2016</xref>; Keicho &amp; Kudoh, <xref rid="mgg31033-bib-0015" ref-type="ref">2002</xref>; Olbrich et al., <xref rid="mgg31033-bib-0029" ref-type="ref">2015</xref>; Wirschell et al., <xref rid="mgg31033-bib-0036" ref-type="ref">2013</xref>), we summarized clinical similarities and possible differences between classical DPB and PCD with N‐DRC mutations in Table <xref rid="mgg31033-sup-0002" ref-type="supplementary-material">S5</xref>. Clinical signs and symptoms are similar to each other, but classical DPB has been regarded as an adult disease; lower respiratory symptoms are commonly observed in people in their 40s or 50s, even though chronic rhinosinusitis is experienced often from childhood, and abnormalities at birth have not been reported yet.</p><p>Pulmonary lesions on CT images are not easily distinguished between the two diseases when bilateral centrilobular nodules are observed. It is not known whether bronchiectasis predominantly affecting the middle lobe or lingula is more common in PCD than DPB (Kennedy et al., <xref rid="mgg31033-bib-0018" ref-type="ref">2007</xref>). Pathologically, Homma previously reported that main pulmonary lesions shown as diffuse centrilobular nodules on chest CT (Amitani et al., <xref rid="mgg31033-bib-0002" ref-type="ref">1990</xref>) are membranous bronchiolitis in PCD with Kartagener triad, distinct from respiratory bronchiolitis in classical DPB (Homma et al., <xref rid="mgg31033-bib-0010" ref-type="ref">1999</xref>); however, no pathological reports on PCD caused by mutations of an N‐DRC subunit have been published yet. In classical DPB, cilia function may be secondarily affected by chronic airway inflammation (Amitani et al., <xref rid="mgg31033-bib-0002" ref-type="ref">1990</xref>), but the motion of sperm is not affected, and consequently, infertility is usually not observed.</p><p>In the treatment of DPB, long‐term macrolide therapy has strikingly improved the prognosis (Kudoh, Azuma, Yamamoto, Izumi, &amp; Ando, <xref rid="mgg31033-bib-0022" ref-type="ref">1998</xref>), whereas, in PCD, the effect seems to be variable (Knowles et al., <xref rid="mgg31033-bib-0020" ref-type="ref">2016</xref>). In the present study, treatment effects were hardly observed in one of the two patients. Considering similarities and differences of the two diseases and impaired mucociliary clearance, pathogenesis including disease susceptibility genes of DPB should also be revisited. This is also important because a major disease susceptibility gene of DPB has been hypothesized in a mucin gene cluster between the HLA‐A and HLA‐B loci (Hijikata et al., <xref rid="mgg31033-bib-0008" ref-type="ref">2011</xref>; Keicho &amp; Hijikata, <xref rid="mgg31033-bib-0014" ref-type="ref">2011</xref>; Keicho et al., <xref rid="mgg31033-bib-0016" ref-type="ref">2000</xref>), but has not been specified yet.</p><p>Since this was a retrospective analysis, we used a panel of DNA samples and their corresponding data records, and could not access patients' detailed information or other test results, which limited our study. No parents' or sibling's DNA was, thus, obtained. Although a major JPT haplotype that carries the deletion in <italic toggle="yes">DRC1</italic> was a minor haplotype in the CEU population, a disease‐specific haplotype exclusively in Asians was not determined. To characterize patients with PCD in Asia further, prospective studies on sinopulmonary diseases including nasal NO, genetic tests, and ideally, immunofluorescence staining of cilia subunits, should be conducted.</p><p>We identified the same homozygous deletions in <italic toggle="yes">DRC1</italic> in Japanese patients initially diagnosed as having DPB and demonstrated that this mutation may be one of the common causes of PCD in Japan. Since this type of PCD is not readily identified by high‐speed video‐microscopy or EM analysis, nasal NO measurement with appropriate genetic testing would be useful in differential diagnosis. Investigation on sinopulmonary diseases including search for founder genetic mutations that cause ethnic variants of PCD may be worth considering in Asian populations.</p></sec><sec sec-type="COI-statement" id="mgg31033-sec-0017"><title>CONFLICT OF INTEREST</title><p>There are no conflicts of interest to declare.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material content-type="local-data" id="mgg31033-sup-0001" position="float" orientation="portrait"><caption><p> </p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="MGG3-8-e1033-s001.TIF" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="mgg31033-sup-0002" position="float" orientation="portrait"><caption><p> </p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="MGG3-8-e1033-s002.xlsx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="mgg31033-sec-0020"><title>ACKNOWLEDGMENT</title><p>We thank Keiko Wakabayashi and Akiko Miyabayashi for their technical assistance in the study. The authors also thank Drs. Atsushi Inaba and Masanori Furuhata for their helpful discussions. This study was supported by a grant from the Ministry of Health, Labour and Welfare of Japan awarded to the Study Group on Diffuse Pulmonary Disorders, Scientific Research/Research on intractable diseases, and JSPS KAKENHI Grant Number JP18K08163.</p></ack><sec sec-type="data-availability" id="mgg31033-sec-0019"><title>DATA AVAILABILITY STATEMENT</title><p>Data available on request from the authors.</p></sec><ref-list content-type="cited-references" id="mgg31033-bibl-0001"><title>REFERENCES</title><ref id="mgg31033-bib-0001"><mixed-citation publication-type="journal" id="mgg31033-cit-0001">
+<string-name name-style="western">
+<surname>Afzelius</surname>, <given-names>B. A.</given-names>
+</string-name> (<year>1976</year>). <article-title>A human syndrome caused by immotile cilia</article-title>. <source xml:lang="en">Science</source>, <volume>193</volume>(<issue>4250</issue>), <fpage>317</fpage>–<lpage>319</lpage>. <pub-id pub-id-type="doi">10.1126/science.1084576</pub-id>
+<pub-id pub-id-type="pmid">1084576</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0002"><mixed-citation publication-type="journal" id="mgg31033-cit-0002">
+<string-name name-style="western">
+<surname>Amitani</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tomioka</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kurasawa</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ishida</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kuze</surname>, <given-names>F.</given-names>
+</string-name> (<year>1990</year>). <article-title>Clinical and ultrastructural study on primary ciliary dyskinesia</article-title>. <source xml:lang="en">Nihon Kyobu Shikkan Gakkai Zasshi</source>, <volume>28</volume>(<issue>2</issue>), <fpage>300</fpage>–<lpage>307</lpage>.<pub-id pub-id-type="pmid">2355699</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0003"><mixed-citation publication-type="journal" id="mgg31033-cit-0003">
+<string-name name-style="western">
+<surname>Austin‐Tse</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Halbritter</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gilberti</surname>, <given-names>R. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gee</surname>, <given-names>H. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hellman</surname>, <given-names>N.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Hildebrandt</surname>, <given-names>F.</given-names>
+</string-name> (<year>2013</year>). <article-title>Zebrafish ciliopathy screen plus human mutational analysis identifies C21orf59 and CCDC65 defects as causing primary ciliary dyskinesia</article-title>. <source xml:lang="en">American Journal of Human Genetics</source>, <volume>93</volume>(<issue>4</issue>), <fpage>672</fpage>–<lpage>686</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajhg.2013.08.015</pub-id>
+<pub-id pub-id-type="pmid">24094744</pub-id><pub-id pub-id-type="pmcid">PMC3791264</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0004"><mixed-citation publication-type="journal" id="mgg31033-cit-0004">
+<string-name name-style="western">
+<surname>Barrett</surname>, <given-names>J. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fry</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maller</surname>, <given-names>J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Daly</surname>, <given-names>M. J.</given-names>
+</string-name> (<year>2005</year>). <article-title>Haploview: Analysis and visualization of LD and haplotype maps</article-title>. <source xml:lang="en">Bioinformatics</source>, <volume>21</volume>(<issue>2</issue>), <fpage>263</fpage>–<lpage>265</lpage>. <pub-id pub-id-type="doi">10.1093/bioinformatics/bth457</pub-id>
+<pub-id pub-id-type="pmid">15297300</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0005"><mixed-citation publication-type="journal" id="mgg31033-cit-0005">
+<string-name name-style="western">
+<surname>Bush</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chodhari</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collins</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Copeland</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hall</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harcourt</surname>, <given-names>J.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Phillips</surname>, <given-names>G.</given-names>
+</string-name> (<year>2007</year>). <article-title>Primary ciliary dyskinesia: Current state of the art</article-title>. <source xml:lang="en">Archives of Disease in Childhood</source>, <volume>92</volume>(<issue>12</issue>), <fpage>1136</fpage>–<lpage>1140</lpage>. <pub-id pub-id-type="doi">10.1136/adc.2006.096958</pub-id>
+<pub-id pub-id-type="pmid">17634184</pub-id><pub-id pub-id-type="pmcid">PMC2066071</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0006"><mixed-citation publication-type="journal" id="mgg31033-cit-0006">
+<string-name name-style="western">
+<surname>Davis</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>, <given-names>T. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenfeld</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>, <given-names>H.‐S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sagel</surname>, <given-names>S. D.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name> (<year>2015</year>). <article-title>Clinical features of childhood primary ciliary dyskinesia by genotype and ultrastructural phenotype</article-title>. <source xml:lang="en">American Journal of Respiratory and Critical Care Medicine</source>, <volume>191</volume>(<issue>3</issue>), <fpage>316</fpage>–<lpage>324</lpage>. <pub-id pub-id-type="doi">10.1164/rccm.201409-1672OC</pub-id>
+<pub-id pub-id-type="pmid">25493340</pub-id><pub-id pub-id-type="pmcid">PMC4351577</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0007"><mixed-citation publication-type="journal" id="mgg31033-cit-0007">
+<string-name name-style="western">
+<surname>Ding</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>M. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ma</surname>, <given-names>H. Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fang</surname>, <given-names>X. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miao</surname>, <given-names>G. B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>L.</given-names>
+</string-name> (<year>2007</year>). <article-title>Diffuse panbronchiolitis in China: Analysis of 45 cases</article-title>. <source xml:lang="en">Chinese Medical Journal</source>, <volume>120</volume>(<issue>22</issue>), <fpage>2046</fpage>–<lpage>2048</lpage>. <pub-id pub-id-type="doi">10.1097/00029330-200711020-00021</pub-id>
+<pub-id pub-id-type="pmid">18067795</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0008"><mixed-citation publication-type="journal" id="mgg31033-cit-0008">
+<string-name name-style="western">
+<surname>Hijikata</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matsushita</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tanaka</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsuchiya</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ito</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tokunaga</surname>, <given-names>K.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Keicho</surname>, <given-names>N.</given-names>
+</string-name> (<year>2011</year>). <article-title>Molecular cloning of two novel mucin‐like genes in the disease‐susceptibility locus for diffuse panbronchiolitis</article-title>. <source xml:lang="en">Human Genetics</source>, <volume>129</volume>(<issue>2</issue>), <fpage>117</fpage>–<lpage>128</lpage>. <pub-id pub-id-type="doi">10.1007/s00439-010-0906-4</pub-id>
+<pub-id pub-id-type="pmid">20981447</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0009"><mixed-citation publication-type="journal" id="mgg31033-cit-0009">
+<string-name name-style="western">
+<surname>Homma</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamanaka</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tanimoto</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tamura</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chijimatsu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kira</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Izumi</surname>, <given-names>T.</given-names>
+</string-name> (<year>1983</year>). <article-title>Diffuse panbronchiolitis. A disease of the transitional zone of the lung</article-title>. <source xml:lang="en">Chest</source>, <volume>83</volume>(<issue>1</issue>), <fpage>63</fpage>–<lpage>69</lpage>. <pub-id pub-id-type="doi">10.1378/chest.83.1.63</pub-id>
+<pub-id pub-id-type="pmid">6848335</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0010"><mixed-citation publication-type="journal" id="mgg31033-cit-0010">
+<string-name name-style="western">
+<surname>Homma</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kawabata</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kishi</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsuboi</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Narui</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakatani</surname>, <given-names>T.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Nakata</surname>, <given-names>K.</given-names>
+</string-name> (<year>1999</year>). <article-title>Bronchiolitis in Kartagener's syndrome</article-title>. <source xml:lang="en">European Respiratory Journal</source>, <volume>14</volume>(<issue>6</issue>), <fpage>1332</fpage>–<lpage>1339</lpage>. <pub-id pub-id-type="doi">10.1183/09031936.99.14613329</pub-id>
+<pub-id pub-id-type="pmid">10624763</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0011"><mixed-citation publication-type="journal" id="mgg31033-cit-0011">
+<string-name name-style="western">
+<surname>Horani</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brody</surname>, <given-names>S. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>, <given-names>T. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoseyov</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wasserman</surname>, <given-names>M. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ta‐shma</surname>, <given-names>A.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Kerem</surname>, <given-names>E.</given-names>
+</string-name> (<year>2013</year>). <article-title>CCDC65 mutation causes primary ciliary dyskinesia with normal ultrastructure and hyperkinetic cilia</article-title>. <source xml:lang="en">PLoS ONE</source>, <volume>8</volume>(<issue>8</issue>), <elocation-id>e72299</elocation-id>
+<pub-id pub-id-type="doi">10.1371/journal.pone.0072299</pub-id>
+<pub-id pub-id-type="pmid">23991085</pub-id><pub-id pub-id-type="pmcid">PMC3753302</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0012"><mixed-citation publication-type="journal" id="mgg31033-cit-0012">
+<string-name name-style="western">
+<surname>Inaba</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Furuhata</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morimoto</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rahman</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Takahashi</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hijikata</surname>, <given-names>M.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Keicho</surname>, <given-names>N.</given-names>
+</string-name> (<year>2019</year>). <article-title>Primary ciliary dyskinesia in Japan: Systematic review and meta‐analysis</article-title>. <source xml:lang="en">BMC Pulmonary Medicine</source>, <volume>19</volume>(<issue>1</issue>), <fpage>135</fpage>
+<pub-id pub-id-type="doi">10.1186/s12890-019-0897-4</pub-id>
+<pub-id pub-id-type="pmid">31345208</pub-id><pub-id pub-id-type="pmcid">PMC6659197</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0013"><mixed-citation publication-type="journal" id="mgg31033-cit-0013">
+<string-name name-style="western">
+<surname>Jeanson</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomas</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Copin</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coste</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sermet‐Gaudelus</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dastot‐Le Moal</surname>, <given-names>F.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Legendre</surname>, <given-names>M.</given-names>
+</string-name> (<year>2016</year>). <article-title>Mutations in <italic toggle="yes">GAS8</italic>, a gene encoding a nexin‐dynein regulatory complex subunit, cause primary ciliary dyskinesia with axonemal disorganization</article-title>. <source xml:lang="en">Human Mutation</source>, <volume>37</volume>(<issue>8</issue>), <fpage>776</fpage>–<lpage>785</lpage>. <pub-id pub-id-type="doi">10.1002/humu.23005</pub-id>
+<pub-id pub-id-type="pmid">27120127</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0014"><mixed-citation publication-type="journal" id="mgg31033-cit-0014">
+<string-name name-style="western">
+<surname>Keicho</surname>, <given-names>N.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hijikata</surname>, <given-names>M.</given-names>
+</string-name> (<year>2011</year>). <article-title>Genetic predisposition to diffuse panbronchiolitis</article-title>. <source xml:lang="en">Respirology</source>, <volume>16</volume>(<issue>4</issue>), <fpage>581</fpage>–<lpage>588</lpage>. <pub-id pub-id-type="doi">10.1111/j.1440-1843.2011.01946.x</pub-id>
+<pub-id pub-id-type="pmid">21303426</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0015"><mixed-citation publication-type="journal" id="mgg31033-cit-0015">
+<string-name name-style="western">
+<surname>Keicho</surname>, <given-names>N.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kudoh</surname>, <given-names>S.</given-names>
+</string-name> (<year>2002</year>). <article-title>Diffuse panbronchiolitis: Role of macrolides in therapy</article-title>. <source xml:lang="en">American Journal of Respiratory Medicine</source>, <volume>1</volume>(<issue>2</issue>), <fpage>119</fpage>–<lpage>131</lpage>. <pub-id pub-id-type="doi">10.1007/BF03256601</pub-id>
+<pub-id pub-id-type="pmid">14720066</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0016"><mixed-citation publication-type="journal" id="mgg31033-cit-0016">
+<string-name name-style="western">
+<surname>Keicho</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ohashi</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tamiya</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakata</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taguchi</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Azuma</surname>, <given-names>A.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Kudoh</surname>, <given-names>S.</given-names>
+</string-name> (<year>2000</year>). <article-title>Fine localization of a major disease‐susceptibility locus for diffuse panbronchiolitis</article-title>. <source xml:lang="en">American Journal of Human Genetics</source>, <volume>66</volume>(<issue>2</issue>), <fpage>501</fpage>–<lpage>507</lpage>. <pub-id pub-id-type="doi">10.1086/302786</pub-id>
+<pub-id pub-id-type="pmid">10677310</pub-id><pub-id pub-id-type="pmcid">PMC1288103</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0017"><mixed-citation publication-type="journal" id="mgg31033-cit-0017">
+<string-name name-style="western">
+<surname>Keicho</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tokunaga</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakata</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taguchi</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Azuma</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bannai</surname>, <given-names>M.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Kudoh</surname>, <given-names>S.</given-names>
+</string-name> (<year>1998</year>). <article-title>Contribution of HLA genes to genetic predisposition in diffuse panbronchiolitis</article-title>. <source xml:lang="en">American Journal of Respiratory and Critical Care Medicine</source>, <volume>158</volume>(<issue>3</issue>), <fpage>846</fpage>–<lpage>850</lpage>. <pub-id pub-id-type="doi">10.1164/ajrccm.158.3.9712125</pub-id>
+<pub-id pub-id-type="pmid">9731015</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0018"><mixed-citation publication-type="journal" id="mgg31033-cit-0018">
+<string-name name-style="western">
+<surname>Kennedy</surname>, <given-names>M. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noone</surname>, <given-names>P. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Minnix</surname>, <given-names>S. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knowles</surname>, <given-names>M. R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Molina</surname>, <given-names>P. L.</given-names>
+</string-name> (<year>2007</year>). <article-title>High‐resolution CT of patients with primary ciliary dyskinesia</article-title>. <source xml:lang="en">American Journal of Roentgenology</source>, <volume>188</volume>(<issue>5</issue>), <fpage>1232</fpage>–<lpage>1238</lpage>. <pub-id pub-id-type="doi">10.2214/ajr.06.0965</pub-id>
+<pub-id pub-id-type="pmid">17449765</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0019"><mixed-citation publication-type="journal" id="mgg31033-cit-0019">
+<string-name name-style="western">
+<surname>Knowles</surname>, <given-names>M. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ostrowski</surname>, <given-names>L. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sears</surname>, <given-names>P. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wolf</surname>, <given-names>W. E.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name> (<year>2014</year>). <article-title>Mutations in RSPH1 cause primary ciliary dyskinesia with a unique clinical and ciliary phenotype</article-title>. <source xml:lang="en">American Journal of Respiratory and Critical Care Medicine</source>, <volume>189</volume>(<issue>6</issue>), <fpage>707</fpage>–<lpage>717</lpage>. <pub-id pub-id-type="doi">10.1164/rccm.201311-2047OC</pub-id>
+<pub-id pub-id-type="pmid">24568568</pub-id><pub-id pub-id-type="pmcid">PMC3983840</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0020"><mixed-citation publication-type="journal" id="mgg31033-cit-0020">
+<string-name name-style="western">
+<surname>Knowles</surname>, <given-names>M. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M.</given-names>
+</string-name> (<year>2016</year>). <article-title>Primary ciliary dyskinesia</article-title>. <source xml:lang="en">Clinics in Chest Medicine</source>, <volume>37</volume>(<issue>3</issue>), <fpage>449</fpage>–<lpage>461</lpage>. <pub-id pub-id-type="doi">10.1016/j.ccm.2016.04.008</pub-id>
+<pub-id pub-id-type="pmid">27514592</pub-id><pub-id pub-id-type="pmcid">PMC4988337</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0021"><mixed-citation publication-type="journal" id="mgg31033-cit-0021">
+<string-name name-style="western">
+<surname>Kono</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamaguchi</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamada</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uchiyama</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kono</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Takeuchi</surname>, <given-names>M.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Tatsumi</surname>, <given-names>K.</given-names>
+</string-name> (<year>2012</year>). <article-title>Historical changes in epidemiology of diffuse panbronchiolitis</article-title>. <source xml:lang="en">Sarcoidosis Vasc Diffuse Lung Dis</source>, <volume>29</volume>(<issue>1</issue>), <fpage>19</fpage>–<lpage>25</lpage>.<pub-id pub-id-type="pmid">23311119</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0022"><mixed-citation publication-type="journal" id="mgg31033-cit-0022">
+<string-name name-style="western">
+<surname>Kudoh</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Azuma</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamamoto</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Izumi</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ando</surname>, <given-names>M.</given-names>
+</string-name> (<year>1998</year>). <article-title>Improvement of survival in patients with diffuse panbronchiolitis treated with low‐dose erythromycin</article-title>. <source xml:lang="en">American Journal of Respiratory and Critical Care Medicine</source>, <volume>157</volume>(<issue>6 Pt 1</issue>), <fpage>1829</fpage>–<lpage>1832</lpage>. <pub-id pub-id-type="doi">10.1164/ajrccm.157.6.9710075</pub-id>
+<pub-id pub-id-type="pmid">9620913</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0023"><mixed-citation publication-type="journal" id="mgg31033-cit-0023">
+<string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hazucha</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chawla</surname>, <given-names>K. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baker</surname>, <given-names>B. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>, <given-names>D. E.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Knowles</surname>, <given-names>M. R.</given-names>
+</string-name> (<year>2013</year>). <article-title>Standardizing nasal nitric oxide measurement as a test for primary ciliary dyskinesia</article-title>. <source xml:lang="en">Annals of the American Thoracic Society</source>, <volume>10</volume>(<issue>6</issue>), <fpage>574</fpage>–<lpage>581</lpage>. <pub-id pub-id-type="doi">10.1513/AnnalsATS.201305-110OC</pub-id>
+<pub-id pub-id-type="pmid">24024753</pub-id><pub-id pub-id-type="pmcid">PMC3960971</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0024"><mixed-citation publication-type="journal" id="mgg31033-cit-0024">
+<string-name name-style="western">
+<surname>Lucas</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barbato</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collins</surname>, <given-names>S. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goutaki</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Behan</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caudri</surname>, <given-names>D.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Kuehni</surname>, <given-names>C. E.</given-names>
+</string-name> (<year>2017</year>). <article-title>European Respiratory Society guidelines for the diagnosis of primary ciliary dyskinesia</article-title>. <source xml:lang="en">European Respiratory Journal</source>, <volume>49</volume>(<issue>1</issue>), <pub-id pub-id-type="doi">10.1183/13993003.01090-2016</pub-id>
+<pub-id pub-id-type="pmcid">PMC6054534</pub-id><pub-id pub-id-type="pmid">27836958</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0025"><mixed-citation publication-type="journal" id="mgg31033-cit-0025">
+<string-name name-style="western">
+<surname>Morimoto</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hijikata</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nykamp</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Inaba</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guo</surname>, <given-names>T. C.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Keicho</surname>, <given-names>N.</given-names>
+</string-name> (<year>2019</year>). <article-title>Recurring large deletion in DRC1 (<italic toggle="yes">CCDC164</italic>) identified as causing primary ciliary dyskinesia in two Asian patients</article-title>. <source xml:lang="en">Molecular Genetics &amp; Genomic Medicine</source>, <volume>7</volume>(<issue>8</issue>), <fpage>e838</fpage>
+<pub-id pub-id-type="doi">10.1002/mgg3.838</pub-id>
+<pub-id pub-id-type="pmid">31270959</pub-id><pub-id pub-id-type="pmcid">PMC6687623</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0026"><mixed-citation publication-type="journal" id="mgg31033-cit-0026">
+<string-name name-style="western">
+<surname>Mullowney</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manson</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stephens</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shah</surname>, <given-names>V.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Dell</surname>, <given-names>S.</given-names>
+</string-name> (<year>2014</year>). <article-title>Primary ciliary dyskinesia and neonatal respiratory distress</article-title>. <source xml:lang="en">Pediatrics</source>, <volume>134</volume>(<issue>6</issue>), <fpage>1160</fpage>–<lpage>1166</lpage>. <pub-id pub-id-type="doi">10.1542/peds.2014-0808</pub-id>
+<pub-id pub-id-type="pmid">25422025</pub-id><pub-id pub-id-type="pmcid">PMC4243067</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0027"><mixed-citation publication-type="journal" id="mgg31033-cit-0027">
+<string-name name-style="western">
+<surname>Nakano</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ide</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Imada</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Osanai</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Takahashi</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kikuchi</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Iwamoto</surname>, <given-names>J.</given-names>
+</string-name> (<year>2000</year>). <article-title>Reduced nasal nitric oxide in diffuse panbronchiolitis</article-title>. <source xml:lang="en">American Journal of Respiratory and Critical Care Medicine</source>, <volume>162</volume>(<issue>6</issue>), <fpage>2218</fpage>–<lpage>2220</lpage>. <pub-id pub-id-type="doi">10.1164/ajrccm.162.6.2003051</pub-id>
+<pub-id pub-id-type="pmid">11112141</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0028"><mixed-citation publication-type="journal" id="mgg31033-cit-0028">
+<string-name name-style="western">
+<surname>O'Callaghan</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rutman</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>, <given-names>G. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hirst</surname>, <given-names>R. A.</given-names>
+</string-name> (<year>2011</year>). <article-title>Inner dynein arm defects causing primary ciliary dyskinesia: Repeat testing required</article-title>. <source xml:lang="en">European Respiratory Journal</source>, <volume>38</volume>(<issue>3</issue>), <fpage>603</fpage>–<lpage>607</lpage>. <pub-id pub-id-type="doi">10.1183/09031936.00108410</pub-id>
+<pub-id pub-id-type="pmid">21406509</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0029"><mixed-citation publication-type="journal" id="mgg31033-cit-0029">
+<string-name name-style="western">
+<surname>Olbrich</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cremers</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loges</surname>, <given-names>N. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Werner</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>, <given-names>K. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marthin</surname>, <given-names>J. K.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Omran</surname>, <given-names>H.</given-names>
+</string-name> (<year>2015</year>). <article-title>Loss‐of‐function GAS8 mutations cause primary ciliary dyskinesia and disrupt the nexin‐dynein regulatory complex</article-title>. <source xml:lang="en">American Journal of Human Genetics</source>, <volume>97</volume>(<issue>4</issue>), <fpage>546</fpage>–<lpage>554</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajhg.2015.08.012</pub-id>
+<pub-id pub-id-type="pmid">26387594</pub-id><pub-id pub-id-type="pmcid">PMC4596893</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0030"><mixed-citation publication-type="journal" id="mgg31033-cit-0030">
+<string-name name-style="western">
+<surname>Olcese</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patel</surname>, <given-names>M. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoemark</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kiviluoto</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Legendre</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>, <given-names>H. J.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Mitchison</surname>, <given-names>H. M.</given-names>
+</string-name> (<year>2017</year>). <article-title>X‐linked primary ciliary dyskinesia due to mutations in the cytoplasmic axonemal dynein assembly factor PIH1D3</article-title>. <source xml:lang="en">Nature Communications</source>, <volume>8</volume>, <fpage>14279</fpage>
+<pub-id pub-id-type="doi">10.1038/ncomms14279</pub-id>
+<pub-id pub-id-type="pmcid">PMC5309803</pub-id><pub-id pub-id-type="pmid">28176794</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0031"><mixed-citation publication-type="journal" id="mgg31033-cit-0031">
+<string-name name-style="western">
+<surname>Park</surname>, <given-names>M. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>, <given-names>Y. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yoon</surname>, <given-names>H. I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yoo</surname>, <given-names>C. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Han</surname>, <given-names>S. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shim</surname>, <given-names>Y. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kim</surname>, <given-names>W. D.</given-names>
+</string-name> (<year>1999</year>). <article-title>Association of HLA class I antigens with diffuse panbronchiolitis in Korean patients</article-title>. <source xml:lang="en">American Journal of Respiratory and Critical Care Medicine</source>, <volume>159</volume>(<issue>2</issue>), <fpage>526</fpage>–<lpage>529</lpage>. <pub-id pub-id-type="doi">10.1164/ajrccm.159.2.9805047</pub-id>
+<pub-id pub-id-type="pmid">9927368</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0032"><mixed-citation publication-type="journal" id="mgg31033-cit-0032">
+<string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>A. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name> (<year>2017</year>). <article-title>Value of transmission electron microscopy for primary ciliary dyskinesia diagnosis in the era of molecular medicine: Genetic defects with normal and non‐diagnostic ciliary ultrastructure</article-title>. <source xml:lang="en">Ultrastructural Pathology</source>, <volume>41</volume>(<issue>6</issue>), <fpage>373</fpage>–<lpage>385</lpage>. <pub-id pub-id-type="doi">10.1080/01913123.2017.1362088</pub-id>
+<pub-id pub-id-type="pmid">28915070</pub-id><pub-id pub-id-type="pmcid">PMC6047068</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0033"><mixed-citation publication-type="journal" id="mgg31033-cit-0033">
+<string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sagel</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>, <given-names>S. D.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name> (<year>2016</year>). <article-title>Diagnosis, monitoring, and treatment of primary ciliary dyskinesia: PCD foundation consensus recommendations based on state of the art review</article-title>. <source xml:lang="en">Pediatric Pulmonology</source>, <volume>51</volume>(<issue>2</issue>), <fpage>115</fpage>–<lpage>132</lpage>. <pub-id pub-id-type="doi">10.1002/ppul.23304</pub-id>
+<pub-id pub-id-type="pmid">26418604</pub-id><pub-id pub-id-type="pmcid">PMC4912005</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0034"><mixed-citation publication-type="journal" id="mgg31033-cit-0034">
+<string-name name-style="western">
+<surname>Sugiyama</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kudoh</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maeda</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suzaki</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Takaku</surname>, <given-names>F.</given-names>
+</string-name> (<year>1990</year>). <article-title>Analysis of HLA antigens in patients with diffuse panbronchiolitis</article-title>. <source xml:lang="en">American Review of Respiratory Disease</source>, <volume>141</volume>(<issue>6</issue>), <fpage>1459</fpage>–<lpage>1462</lpage>. <pub-id pub-id-type="doi">10.1164/ajrccm/141.6.1459</pub-id>
+<pub-id pub-id-type="pmid">2350086</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0035"><mixed-citation publication-type="journal" id="mgg31033-cit-0035">
+<string-name name-style="western">
+<surname>Takeuchi</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kitano</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kiyotoshi</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ikegami</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ogawa</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ikejiri</surname>, <given-names>M.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Nakatani</surname>, <given-names>K.</given-names>
+</string-name> (<year>2018</year>). <article-title>A targeted next‐generation sequencing panel reveals novel mutations in Japanese patients with primary ciliary dyskinesia</article-title>. <source xml:lang="en">Auris, Nasus, Larynx</source>, <volume>45</volume>(<issue>3</issue>), <fpage>585</fpage>–<lpage>591</lpage>. <pub-id pub-id-type="doi">10.1016/j.anl.2017.09.007</pub-id>
+<pub-id pub-id-type="pmid">28939216</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0036"><mixed-citation publication-type="journal" id="mgg31033-cit-0036">
+<string-name name-style="western">
+<surname>Wirschell</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olbrich</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Werner</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tritschler</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bower</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sale</surname>, <given-names>W. S.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Omran</surname>, <given-names>H.</given-names>
+</string-name> (<year>2013</year>). <article-title>The nexin‐dynein regulatory complex subunit DRC1 is essential for motile cilia function in algae and humans</article-title>. <source xml:lang="en">Nature Genetics</source>, <volume>45</volume>(<issue>3</issue>), <fpage>262</fpage>–<lpage>268</lpage>. <pub-id pub-id-type="doi">10.1038/ng.2533</pub-id>
+<pub-id pub-id-type="pmid">23354437</pub-id><pub-id pub-id-type="pmcid">PMC3818796</pub-id></mixed-citation></ref><ref id="mgg31033-bib-0037"><mixed-citation publication-type="journal" id="mgg31033-cit-0037">
+<string-name name-style="western">
+<surname>Yamashiro</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shimizu</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oguchi</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shioya</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nagata</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ohtsuka</surname>, <given-names>Y.</given-names>
+</string-name> (<year>1997</year>). <article-title>The estimated incidence of cystic fibrosis in Japan</article-title>. <source xml:lang="en">Journal of Pediatric Gastroenterology and Nutrition</source>, <volume>24</volume>(<issue>5</issue>), <fpage>544</fpage>–<lpage>547</lpage>. <pub-id pub-id-type="doi">10.1097/00005176-199705000-00010</pub-id>
+<pub-id pub-id-type="pmid">9161949</pub-id></mixed-citation></ref></ref-list></back></article>

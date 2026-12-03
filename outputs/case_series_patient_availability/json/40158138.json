@@ -1,0 +1,152 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Broadening the ARMC2 mutational phenotype: linking multiple morphological abnormalities of the Flagella to Pulmonary Manifestations in Primary Ciliary Dyskinesia |\n| PMID                       | 40158138 |\n| DOI                        | 10.1186/s12958-025-01385-0 |\n| Publication year           | 2025 |\n| Country                    | China |\n| Study design               | Case series / Genetic study |\n| Total study population     | 2 (P1, P2) |\n| PCD population             | 1 (P2 explicitly described with PCD symptoms; P1 excluded from PCD diagnosis based on text) |\n| Non-PCD/control population | 1 (P1, though primarily an MMAF case without reported pulmonary symptoms) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides individual patient-level data for two patients (P1 and P2). Patient P2 has explicit clinical phenotypes (recurrent airway infections, bronchitis, rhinosinusitis, otitis media), diagnostic findings (chest CT showing bronchiectasis, genetic variants), and demographic information (age 25). These are clearly linked to the specific patient identifier 'P2'. Patient P1 also has linked genetic and semen analysis data, but lacks pulmonary phenotypes. The presence of at least one fully characterized patient with linked clinical and diagnostic data qualifies this as A1. |\n| Main limitation               | Small sample size (n=2). Lack of nasal nitric oxide (nNO) measurements and respiratory cilia TEM/HSVM for both patients. Limited temporal history (e.g., age at symptom onset not explicitly detailed beyond general descriptions). |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Table 1, Results section |\n| Age                 | Partial      | Individual | 1                                       | Table 2 (P2 only) |\n| Sex                 | Yes          | Individual | 2                                       | Methods (46, XY karyotype), Table 1 context |\n| Birth history       | No           | Not reported | 0                                     | - |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Table 1, Results section |\n| Neonatal history    | Unclear      | Not reported | 0                                     | - |\n| Situs abnormalities | Yes          | Individual | 2                                       | Table 1, Fig 2C caption |\n| nNO                 | No           | Not reported | 0                                     | Discussion (explicitly stated as absent) |\n| TEM                 | Partial      | Individual | 2                                       | Fig 2B (Sperm TEM only; Respiratory TEM absent) |\n| HSVM                | No           | Not reported | 0                                     | - |\n| IF                  | Partial      | Individual | 1                                       | Fig 3A, Fig 4 (P2 only for some markers; P1 WB only) |\n| Genetic variants    | Yes          | Individual | 2                                       | Abstract, Results, Fig 1 |\n| Final diagnosis     | Yes          | Individual | 2                                       | Results (MMAF for both; PCD suspected/described for P2) |\n| Symptom onset       | Unclear      | Not reported | 0                                     | - |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 2.\n2. Number of individually identifiable patients: 2 (P1, P2).\n3. Number of patients with individual clinical phenotype information: 2 (Table 1 lists specific symptoms for each).\n4. Number of patients with individual diagnostic information: 2 (Genetic variants for both; Chest CT for P2; Semen analysis for both).\n5. Number of patients with both individual clinical and diagnostic information: 2 (P1 has MMAF phenotype + genetics/semen; P2 has PCD/MMAF phenotype + genetics/semen/CT).\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 1 (P2 has clear respiratory symptoms linked to genetic diagnosis; P1 is primarily reproductive).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"We identified two compound heterozygous ARMC2 variants and one homozygous variant... in two unrelated individuals.\" | Abstract | Two distinct patients are analyzed. |\n| Clinical Phenotype (P2) | \"Notably, in addition to MMAF, individual P2 exhibited classic symptoms of PCD in the lungs, including recurrent airway infections, bronchitis, and rhinosinusitis.\" | Abstract | Explicit link between patient P2 and PCD respiratory symptoms. |\n| Diagnostic Imaging (P2) | \"A chest CT scan of P2 showed bilateral lower lung bronchiectasis and typical imaging manifestations like signet ring sign\" | Results | Confirms structural lung disease in P2. |\n| Genetic Data (P1) | \"P1: c.1030_1042del, p.T344fs/c.1331G > A, p.R444H\" | Abstract | Specific variants attributed to P1. |\n| Genetic Data (P2) | \"P2:c.1264C > T, p.R422X\" | Abstract | Specific variant attributed to P2. |\n| Negative Findings (P1) | \"The P1 individual exhibited no other symptoms associated with PCD\" | Results | Distinguishes P1 from P2 regarding pulmonary status. |\n| Missing Data | \"the absence of nasal nitric oxide (NO) measurements and TEM analysis of respiratory cilia\" | Discussion | Limits completeness of PCD diagnostic workup. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Information section mentions Additional file 1 and 2; Table S1, S2 referenced in text).\n- **Content included in Markdown:** No. The actual content of supplementary tables/files is not provided in the input markdown.\n- **Potential additional patient data:** Likely contains primer sequences (Table S1) and allele frequency/bioinformatic predictions (Table S2). Unlikely to contain new patient-level clinical data given the small cohort size described in the main text.\n- **Requires further review:** No, for the purpose of identifying extractable patient records, the main text provides sufficient detail for the 2 patients. However, full validation of variant pathogenicity might require S2.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides a clear, linked dataset for two patients. Patient P2 is particularly valuable as it links specific ARMC2 genetic variants with a comprehensive set of PCD-related clinical phenotypes (respiratory infections, sinusitis, otitis) and diagnostic evidence (bronchiectasis on CT). Although standard PCD tests like nNO and respiratory cilia TEM are missing, the genetic and clinical correlation is strong enough for high-priority inclusion in a screening dataset, especially for expanding the genotype-phenotype spectrum of ARMC2.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Broadening the ARMC2 mutational phenotype: linking multiple morphological abnormalities of the Flagella to Pulmonary Manifestations in Primary Ciliary Dyskinesia",
+    "doi": "10.1186/s12958-025-01385-0",
+    "pmid": "40158138",
+    "publication_year": 2025,
+    "country": "China",
+    "study_design": "Case series",
+    "study_population": {
+      "total_population": 2,
+      "pcd_population": 1,
+      "non_pcd_population": 1,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Individual patients (P1, P2) are identifiable. Patient P2 has explicitly linked clinical phenotypes (recurrent airway infections, bronchitis, rhinosinusitis, otitis media), diagnostic findings (chest CT showing bronchiectasis), and genetic variants. Patient P1 has linked genetic and semen analysis data. The relationship between identity, clinical info, and diagnostics is clear.",
+      "main_limitation": "Small sample size (n=2). Absence of key PCD diagnostic tests like nNO and respiratory cilia TEM/HSVM. Limited temporal data on symptom onset.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 1
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Unclear",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Patient P2 presented with recurrent airway infections, bronchitis, and rhinosinusitis prior to or concurrent with the genetic diagnosis. Table 1 lists these as 'Yes' for P2.",
+      "limitations": "Specific ages at symptom onset are not reported. Diagnosis was made in adulthood (age 25) via infertility workup."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient P2 has PCD symptoms",
+        "original_text": "individual P2 exhibited classic symptoms of PCD in the lungs, including recurrent airway infections, bronchitis, and rhinosinusitis",
+        "section_or_table": "Abstract",
+        "interpretation": "Explicit attribution of clinical phenotype to patient P2."
+      },
+      {
+        "judgment": "Patient P2 has diagnostic imaging confirmation",
+        "original_text": "A chest CT scan of P2 showed bilateral lower lung bronchiectasis",
+        "section_or_table": "Results",
+        "interpretation": "Diagnostic finding linked to patient P2."
+      },
+      {
+        "judgment": "Patient P1 does not have PCD symptoms",
+        "original_text": "The P1 individual exhibited no other symptoms associated with PCD",
+        "section_or_table": "Results",
+        "interpretation": "Negative finding linked to patient P1."
+      },
+      {
+        "judgment": "Genetic variants are patient-specific",
+        "original_text": "P1: c.1030_1042del, p.T344fs/c.1331G > A, p.R444H; P2:c.1264C > T, p.R422X",
+        "section_or_table": "Abstract",
+        "interpretation": "Variants are clearly assigned to P1 and P2 respectively."
+      },
+      {
+        "judgment": "Missing standard PCD tests",
+        "original_text": "the absence of nasal nitric oxide (NO) measurements and TEM analysis of respiratory cilia",
+        "section_or_table": "Discussion",
+        "interpretation": "Confirms that key diagnostic modalities were not performed, limiting the completeness of the PCD diagnostic record."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains high-quality, linked patient-level data for two individuals. Patient P2 serves as a confirmed case linking ARMC2 mutations to a multi-system PCD phenotype (respiratory + reproductive) with supporting radiological evidence. This is highly relevant for expanding the known phenotypic spectrum of PCD genes."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "40158138",
+    "model": "qwen3.8-flash",
+    "content_sha256": "61aa6763f2eb84d609dd1029e50f0de7564d0cd1fded408681cedcb4d2e4922c",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:22.430101+00:00"
+  }
+}

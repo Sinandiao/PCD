@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Variants in the DNAH11 gene responsible for primary ciliary dyskinesia or probably atypical primary ciliary dyskinesia presenting left-right asymmetry disorder |\n| PMID                       | 42102130 |\n| DOI                        | 10.1371/journal.pone.0348352 |\n| Publication year           | 2026 |\n| Country                    | China (Han-Chinese patients, Central South China) |\n| Study design               | Case series / Genetic study |\n| Total study population     | 3 probands (plus family members for segregation analysis) |\n| PCD population             | 3 (Patient 1 diagnosed with PCD; Patients 2 and 3 diagnosed with LR asymmetry disorder/PCD) |\n| Non-PCD/control population | Not applicable (controls were database references) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article explicitly describes three individual patients (Patient 1, Patient 2, Patient 3). For each patient, specific demographic data (age, sex), detailed clinical phenotypes (respiratory symptoms, situs status, hearing loss), diagnostic imaging results, and specific genetic variants are reported and clearly linked to that individual. This meets the criteria for explicitly extractable patient-level clinical data. |\n| Main limitation               | Functional validation of variants is pending; all identified variants are classified as VUS (Variant of Uncertain Significance) by ACMG guidelines, though they are proposed as pathogenic based on segregation and prediction tools. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 3                                       | Results: Clinical findings |\n| Age                 | Yes          | Individual | 3                                       | Results: Clinical findings |\n| Sex                 | Yes          | Individual | 3                                       | Results: Clinical findings |\n| Birth history       | No           | Not reported | 0                                     | Not mentioned |\n| Clinical phenotypes | Yes          | Individual | 3                                       | Results: Clinical findings |\n| Neonatal history    | Partial      | Individual | 1 (Patient 1 had early childhood onset) | Results: Clinical findings |\n| Situs abnormalities | Yes          | Individual | 3                                       | Results: Clinical findings, Fig 2 |\n| nNO                 | No           | Not reported | 0                                     | Not mentioned |\n| TEM                 | No           | Not reported | 0                                     | Not mentioned for these patients |\n| HSVM                | No           | Not reported | 0                                     | Not mentioned |\n| IF                  | No           | Not reported | 0                                     | Not mentioned |\n| Genetic variants    | Yes          | Individual | 3                                       | Results: Molecular genetic analysis, Table 2 |\n| Final diagnosis     | Yes          | Individual | 3                                       | Results: Clinical findings |\n| Symptom onset       | Partial      | Individual | 1 (Patient 1: early childhood)          | Results: Clinical findings |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 3 probands.\n2. **Number of individually identifiable patients:** 3 (Patient 1, Patient 2, Patient 3).\n3. **Number of patients with individual clinical phenotype information:** 3.\n4. **Number of patients with individual diagnostic information:** 3 (Imaging and Genetic testing).\n5. **Number of patients with both individual clinical and diagnostic information:** 3.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 3 (All have documented symptoms/signs prior to or leading to diagnosis, though exact age at diagnosis is not always specified, symptom onset is described).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"From Central South China, three probands belonging to separate Han-Chinese families (patient 1, I:1, Fig 1A; patient 2, II:1, Fig 1B; patient 3, II:1, Fig 1C) were included...\" | Methods: Participants | Explicit identification of 3 distinct patients. |\n| Demographics & Phenotype (Pt 1) | \"Patient 1, a 33-year-old man... Symptoms including chronic rhinitis and frequent pneumonia presented in early childhood, as well as the consequent sinusitis and bronchiectasis, and impaired hearing relating to chronic otitis media...\" | Results: Clinical findings | Individual age, sex, and detailed respiratory/ENT phenotypes linked to Patient 1. |\n| Demographics & Phenotype (Pt 2) | \"Patient 2 was a 26-year-old female diagnosed with SI and secondary pulmonary tuberculosis by CT scan... Patient 2 and 3 denied PCD-related symptoms like bronchiectasis, respiratory distress, and chronic oto-sino-pulmonary disorder.\" | Results: Clinical findings | Individual age, sex, and situs status linked to Patient 2. Absence of typical PCD symptoms noted. |\n| Demographics & Phenotype (Pt 3) | \"Patient 3, a 42-year-old woman, was diagnosed with SI... Patient 2 and 3 denied PCD-related symptoms...\" | Results: Clinical findings | Individual age, sex, and situs status linked to Patient 3. |\n| Genetic Linkage (Pt 1) | \"In patient 1, three variants in compound heterozygotes, c.[3541A > G];[4334G > A;12428T > C]... were confirmed.\" | Abstract / Results | Specific variants linked to Patient 1. |\n| Genetic Linkage (Pt 2) | \"In patient 2, two variants in potential compound heterozygotes, c.2912A > G(;)7980A > T... were detected.\" | Abstract / Results | Specific variants linked to Patient 2. |\n| Genetic Linkage (Pt 3) | \"In patient 3, two variants in compound heterozygotes, c.[845T > C];[11402C > G]... were confirmed.\" | Abstract / Results | Specific variants linked to Patient 3. |\n| Diagnostic Imaging | \"Fig 2 Radiology imaging of the three patients.(A) Chest X-ray of the patient 1... (B) Computed tomography of the patient 2... (C) Chest X-ray of the patient 3...\" | Results: Clinical findings | Imaging results explicitly linked to each patient ID. |\n\n### Section 6. Supplementary materials\n\n- **Whether supplementary materials are mentioned:** Yes.\n- **Whether their actual contents are included in the Markdown:** No (Only titles/descriptions provided: \"Information for the selected DNAH11 benign variants...\", \"Comparison of ΔΔG...\", \"Changes in hydrogen bonds...\").\n- **Whether additional patient-level information may be available:** Unlikely to contain new *clinical* patient-level data for the 3 probands, as the main text covers them comprehensively. They likely contain bioinformatics control data.\n- **Whether the current classification may need revision after supplementary material review:** No, the main text provides sufficient patient-level data for A1 classification.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides clear, unambiguous linkage between individual patient identifiers (Patient 1, 2, 3), their demographics, specific clinical phenotypes (including situs inversus/solitus status and respiratory symptoms), and their genetic profiles. This allows for the construction of high-quality patient-level records for a PCD screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Variants in the DNAH11 gene responsible for primary ciliary dyskinesia or probably atypical primary ciliary dyskinesia presenting left-right asymmetry disorder",
+    "doi": "10.1371/journal.pone.0348352",
+    "pmid": "42102130",
+    "publication_year": 2026,
+    "country": "China",
+    "study_design": "Case series",
+    "study_population": {
+      "total_population": 3,
+      "pcd_population": 3,
+      "non_pcd_population": 0,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article explicitly describes three individual patients with distinct identifiers (Patient 1, 2, 3). For each patient, demographic data (age, sex), clinical phenotypes (respiratory symptoms, situs status), diagnostic imaging, and specific genetic variants are reported and reliably linked to the individual patient.",
+      "main_limitation": "Genetic variants are classified as VUS by ACMG standards, although proposed as pathogenic based on segregation and prediction. Functional validation is absent.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 3,
+      "patients_with_individual_phenotypes": 3,
+      "patients_with_individual_diagnostic_data": 3,
+      "patients_with_linked_clinical_and_diagnostic_data": 3,
+      "patients_with_pre_diagnostic_information": 3
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Patient 1: 'Symptoms including chronic rhinitis and frequent pneumonia presented in early childhood'. Patients 2 and 3: Diagnosed with Situs Inversus via imaging, which is often detected pre-natally or in infancy, though specific age of detection not stated beyond current age.",
+      "limitations": "Exact age at first medical consultation or PCD suspicion is not reported for any patient."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "From Central South China, three probands belonging to separate Han-Chinese families (patient 1, I:1, Fig 1A; patient 2, II:1, Fig 1B; patient 3, II:1, Fig 1C) were included...",
+        "section_or_table": "Methods: Participants and clinical evaluations",
+        "interpretation": "Three distinct patients are explicitly identified."
+      },
+      {
+        "judgment": "Clinical Phenotype Linkage",
+        "original_text": "Patient 1, a 33-year-old man... Symptoms including chronic rhinitis and frequent pneumonia presented in early childhood, as well as the consequent sinusitis and bronchiectasis, and impaired hearing relating to chronic otitis media...",
+        "section_or_table": "Results: Clinical findings",
+        "interpretation": "Detailed clinical symptoms are attributed specifically to Patient 1."
+      },
+      {
+        "judgment": "Situs Status Linkage",
+        "original_text": "Patient 2 was a 26-year-old female diagnosed with SI... Patient 3, a 42-year-old woman, was diagnosed with SI...",
+        "section_or_table": "Results: Clinical findings",
+        "interpretation": "Situs inversus status is explicitly linked to Patients 2 and 3."
+      },
+      {
+        "judgment": "Genetic Variant Linkage",
+        "original_text": "In patient 1, three variants in compound heterozygotes, c.[3541A > G];[4334G > A;12428T > C]... In patient 2, two variants... In patient 3, two variants...",
+        "section_or_table": "Abstract / Results: Molecular genetic analysis",
+        "interpretation": "Specific genetic variants are directly linked to each patient identifier."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "Suitable for detailed patient-level clinical data extraction due to clear linkage of demographics, phenotypes, diagnostics, and genetics for 3 individual patients."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "42102130",
+    "model": "qwen3.8-flash",
+    "content_sha256": "ad0f507012f2e50c7dfaa356e94d6bbf4fe1418770ea89d7778b37bfe2f6c10d",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:56:14.208674+00:00"
+  }
+}

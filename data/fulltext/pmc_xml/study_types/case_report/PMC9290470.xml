@@ -1,0 +1,293 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ajmga62093" xml:lang="en" article-type="case-report" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Am J Med Genet A</journal-id><journal-id journal-id-type="iso-abbrev">Am J Med Genet A</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">101235741</journal-id><journal-id journal-id-type="publisher-id">AJMG</journal-id><journal-title-group><journal-title>American Journal of Medical Genetics. Part a</journal-title></journal-title-group><issn pub-type="ppub">1552-4825</issn><issn pub-type="epub">1552-4833</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9290470</article-id><article-id pub-id-type="pmcid-ver">PMC9290470.1</article-id><article-id pub-id-type="pmcaid">9290470</article-id><article-id pub-id-type="pmcaiid">9290470</article-id><article-id pub-id-type="pmid">33547761</article-id><article-id pub-id-type="doi">10.1002/ajmg.a.62093</article-id><article-id pub-id-type="publisher-id">AJMGA62093</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Clinical Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Clinical Reports</subject></subj-group></article-categories><title-group><article-title>A novel heterotaxy gene: Expansion of the phenotype of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">TTC21B</italic>‐spectrum</styled-content> disease</article-title><alt-title alt-title-type="left-running-head">Strong et al.</alt-title></title-group><contrib-group><contrib id="ajmga62093-cr-0001" contrib-type="author"><name name-style="western"><surname>Strong</surname><given-names initials="A">Alanna</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9261-244X</contrib-id><xref rid="ajmga62093-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ajmga62093-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ajmga62093-cr-0002" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="D">Dong</given-names></name><xref rid="ajmga62093-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ajmga62093-cr-0003" contrib-type="author"><name name-style="western"><surname>Mentch</surname><given-names initials="F">Frank</given-names></name><xref rid="ajmga62093-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ajmga62093-cr-0004" contrib-type="author" corresp="yes"><name name-style="western"><surname>Hakonarson</surname><given-names initials="H">Hakon</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2814-7461</contrib-id><xref rid="ajmga62093-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ajmga62093-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="ajmga62093-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="ajmga62093-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><address><email>hakonarson@email.chop.edu</email></address></contrib></contrib-group><aff id="ajmga62093-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Division of Human Genetics</named-content>
+<institution>Children's Hospital of Philadelphia</institution>
+<city>Philadelphia</city>
+<named-content content-type="country-part">Pennsylvania</named-content>
+<country country="US">USA</country>
+</aff><aff id="ajmga62093-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">The Center for Applied Genomics</named-content>
+<institution>Children's Hospital of Philadelphia</institution>
+<city>Philadelphia</city>
+<named-content content-type="country-part">Pennsylvania</named-content>
+<country country="US">USA</country>
+</aff><aff id="ajmga62093-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics, Perelman School of Medicine</named-content>
+<institution>University of Pennsylvania</institution>
+<city>Philadelphia</city>
+<named-content content-type="country-part">Pennsylvania</named-content>
+<country country="US">USA</country>
+</aff><aff id="ajmga62093-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Division of Pulmonary Medicine</named-content>
+<institution>Children's Hospital of Philadelphia</institution>
+<city>Philadelphia</city>
+<named-content content-type="country-part">Pennsylvania</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Hakon Hakonarson, MD PhD, Director, Center for Applied Genomics, Investigator, The Joseph Stokes, Jr. Research Institute, Children's Hospital of Philadelphia Endowed Chair in Genomic Research, Professor of Pediatrics, Perelman School of Medicine at the University of Pennsylvania, 3615 Civic Center Blvd, Philadelphia, PA 19104.<break/>
+Email: <email>hakonarson@email.chop.edu</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>05</day><month>2</month><year>2021</year></pub-date><pub-date pub-type="ppub"><month>4</month><year>2021</year></pub-date><volume>185</volume><issue seq="400">4</issue><issue-id pub-id-type="pmc-issue-id">412625</issue-id><issue-id pub-id-type="doi">10.1002/ajmg.a.v185.4</issue-id><fpage>1266</fpage><lpage>1269</lpage><history><date date-type="rev-recd"><day>16</day><month>12</month><year>2020</year></date><date date-type="received"><day>27</day><month>10</month><year>2020</year></date><date date-type="accepted"><day>12</day><month>1</month><year>2021</year></date></history><pub-history><event event-type="pmc-release"><date><day>18</day><month>07</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>20</day><month>07</month><year>2022</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2022-07-29 09:16:44.547"><day>29</day><month>07</month><year>2022</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2021 The Authors. American Journal of Medical Genetics Part A published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="AJMG-185-1266.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:AJMG-185-1266.pdf"/><abstract><title>Abstract</title><p>
+<italic toggle="no">TTC21B</italic> encodes the protein IFT139, a critical component of the retrograde transport system within the primary cilium. Biallelic, pathogenic <italic toggle="no">TTC21B</italic> variants are associated with classic ciliopathy syndromes, including nephronophthisis, Jeune asphyxiating thoracic dystrophy, and Joubert Syndrome, with ciliopathy‐spectrum traits such as biliary dysgenesis, primary ciliary dyskinesia, and situs inversus, and also with focal segmental glomerulosclerosis. We report a 9‐year‐old male with focal segmental glomerulosclerosis requiring kidney transplant, primary ciliary dyskinesia, and biliary dysgenesis, found by research‐based exome sequencing to have biallelic pathogenic <italic toggle="no">TTC21B</italic> variants. A sibling with isolated heterotaxy was found to harbor the same variants. This case highlights the phenotypic spectrum and unpredictable manifestations of <italic toggle="no">TTC21B</italic>‐related disease, and also reports the first association between <italic toggle="no">TTC21B</italic> and heterotaxy, nominating <italic toggle="no">TTC21B</italic> as an important new heterotaxy gene.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="ajmga62093-kwd-0005">cilia</kwd><kwd id="ajmga62093-kwd-0004">ciliopathy</kwd><kwd id="ajmga62093-kwd-0001">heterotaxy</kwd><kwd id="ajmga62093-kwd-0003">IFT139</kwd><kwd id="ajmga62093-kwd-0002">TTC21B</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Institutional Development Fund</funding-source></award-group><award-group id="funding-0002"><funding-source>Medical Genetics Research Training Grant</funding-source><award-id>T32GM008638</award-id></award-group></funding-group><counts><fig-count count="1"/><table-count count="0"/><page-count count="4"/><word-count count="3023"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>April 2021</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.1.7 mode:remove_FC converted:18.07.2022</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ajmga62093-cit-9001">
+<string-name name-style="western">
+<surname>Strong</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mentch</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hakonarson</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>A novel heterotaxy gene: Expansion of the phenotype of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">TTC21B</italic>‐spectrum</styled-content> disease</article-title>. <source>Am J Med Genet Part A</source>. <year>2021</year>;<volume>185</volume>A:<fpage>1266</fpage>–<lpage>1269</lpage>. <pub-id pub-id-type="doi">10.1002/ajmg.a.62093</pub-id>
+<pub-id pub-id-type="pmid">33547761</pub-id><pub-id pub-id-type="pmcid">PMC9290470</pub-id></mixed-citation>
+</p><fn-group id="ajmga62093-ntgp-0001"><fn id="ajmga62093-note-0001" fn-type="equal"><p>Alanna Strong and Dong Li contributed equally to this study.</p></fn><fn id="ajmga62093-note-1002"><p>
+<bold>Funding information</bold> Institutional Development Fund; Medical Genetics Research Training Grant, Grant/Award Number: T32GM008638</p></fn></fn-group></notes></front><body id="ajmga62093-body-0001"><sec id="ajmga62093-sec-0001"><label>1</label><title>INTRODUCTION</title><p>The primary cilium is a solitary organelle that exists atop most cell types and coordinates organ growth and patterning through its role as a chemosensory organelle and signaling hub. Dysfunction of the primary cilium is associated with ciliopathy syndromes, a group of disorders characterized by severe developmental defects of the brain, eye, heart, lungs, liver, kidney, and skeleton. Over 100 genes have been implicated in ciliopathies, including genes involved in ciliogenesis, ciliary signaling, ciliary transport, and ciliary maintenance (Badano, Mitsuma, Beales, &amp; Katsanis, <xref rid="ajmga62093-bib-0001" ref-type="bibr">2006</xref>; Shaheen et al., <xref rid="ajmga62093-bib-0012" ref-type="bibr">2016</xref>). One such gene, tetratricopeptide repeat domain 21B (<italic toggle="yes">TTC21B</italic>), maps to chromosome 2q24.3, and encodes the protein intraflagellar transport protein 139 (IFT139), a critical component of ciliary retrograde transport (Tran et al., <xref rid="ajmga62093-bib-0015" ref-type="bibr">2008</xref>). Biallelic variants in <italic toggle="yes">TTC21B</italic> are associated with classical ciliopathy syndromes including nephronophthisis, Jeune asphyxiating thoracic dystrophy, and Joubert Syndrome, with ciliopathy spectrum traits such as biliary dysgenesis, primary ciliary dyskinesia, and situs inversus, and also with focal segmental glomerulosclerosis (FSGS) (Davis et al., <xref rid="ajmga62093-bib-0005" ref-type="bibr">2011</xref>; Huynh Cong et al., <xref rid="ajmga62093-bib-0008" ref-type="bibr">2014</xref>; Zhang, Su, et al., <xref rid="ajmga62093-bib-0018" ref-type="bibr">2018</xref>; Zhang, Taylor, et al., <xref rid="ajmga62093-bib-0017" ref-type="bibr">2018</xref>). <italic toggle="yes">TTC21B</italic> is also a modifier gene for other ciliopathy syndromes, with heterozygous <italic toggle="yes">TTC21B</italic> variants exacerbating disease severity in human and animal models of ciliary disease (Davis et al., <xref rid="ajmga62093-bib-0005" ref-type="bibr">2011</xref>).</p><p>More than 50 disease‐causing variants have been reported in <italic toggle="yes">TTC21B</italic>, including a founder variant (c.626C&gt;T; p.(Pro209Leu)), which has been reported in the homozygous state in isolated FSGS and also in FSGS with extrarenal manifestations (Huynh Cong et al., <xref rid="ajmga62093-bib-0008" ref-type="bibr">2014</xref>; Zhang, Su, et al., <xref rid="ajmga62093-bib-0017" ref-type="bibr">2018</xref>). The recurrent p.(Pro209Leu) allele is a well‐studied hypomorphic allele; however, many reported <italic toggle="yes">TTC21B</italic> variants are true null alleles and can cause severe syndromic ciliopathies (Davis et al., <xref rid="ajmga62093-bib-0005" ref-type="bibr">2011</xref>; Zhang, Su, et al., <xref rid="ajmga62093-bib-0017" ref-type="bibr">2018</xref>).</p><p>Another class of ciliopathy syndromes, heterotaxy‐spectrum disease, is characterized by defects in organ placement and orientation due to impaired left–right patterning during embryogenesis (Sempou &amp; Khokha, <xref rid="ajmga62093-bib-0011" ref-type="bibr">2019</xref>; Shinohara &amp; Hamada, <xref rid="ajmga62093-bib-0014" ref-type="bibr">2017</xref>). Common associations include intestinal malrotation, asplenia or polysplenia, midline liver and stomach, and complex congenital heart disease with misplacement of the great vessels and abnormal ventricle morphology (Belmont, Mohapatra, Towbin, &amp; Ware, <xref rid="ajmga62093-bib-0002" ref-type="bibr">2004</xref>; Wallmeier et al., <xref rid="ajmga62093-bib-0016" ref-type="bibr">2020</xref>). Additional comorbidities can include primary ciliary dyskinesia, biliary dysgenesis, cystic kidney disease, and nephronophthisis (Liu et al., <xref rid="ajmga62093-bib-0010" ref-type="bibr">2020</xref>; Shapiro, Tolleson‐Rinehart, Zariwala, Knowles, &amp; Leigh, <xref rid="ajmga62093-bib-0013" ref-type="bibr">2015</xref>; Wallmeier et al., <xref rid="ajmga62093-bib-0016" ref-type="bibr">2020</xref>). Genes implicated in heterotaxy‐spectrum disease typically encode proteins of the motile or moving cilia of the embryonic node, which beat in a rotary fashion to facilitate the distribution of developmental morphogens and the establishment of the left–right axis (Desgrange, Le Garrec, &amp; Meilhac, <xref rid="ajmga62093-bib-0006" ref-type="bibr">2018</xref>; Li et al., <xref rid="ajmga62093-bib-0009" ref-type="bibr">2015</xref>; Shinohara &amp; Hamada, <xref rid="ajmga62093-bib-0014" ref-type="bibr">2017</xref>). Point mutations in established heterotaxy genes as well as copy number variations have both been described in heterotaxy‐spectrum disease (Belmont et al., <xref rid="ajmga62093-bib-0002" ref-type="bibr">2004</xref>; Cowan et al., <xref rid="ajmga62093-bib-0004" ref-type="bibr">2016</xref>; Gabriel, Young, &amp; Lo, <xref rid="ajmga62093-bib-0007" ref-type="bibr">2020</xref>; Sempou &amp; Khokha, <xref rid="ajmga62093-bib-0011" ref-type="bibr">2019</xref>). Although many genes have been implicated in left–right patterning and heterotaxy‐spectrum disease, the genetic landscape of these disorders is incompletely understood.</p><p>We report a family identified through research testing with multiple family members affected by ciliopathy‐spectrum disease found by research‐based exome sequencing to harbor biallelic <italic toggle="yes">TTC21B</italic> variants. These cases highlight the phenotypic diversity of <italic toggle="yes">TTC21B</italic>‐spectrum disease and report a novel association between <italic toggle="yes">TTC21B</italic> gene variants and heterotaxy.</p><sec id="ajmga62093-sec-0002"><label>1.1</label><title>Patient presentation</title><p>Patient is a 9‐year‐old male with a history of FSGS status post kidney transplantation, biliary dysgenesis, and primary ciliary dyskinesia. He was born full term via vaginal delivery to a 26‐year‐old G5P2➔3 mother after an uncomplicated pregnancy. He did well until 3 years of age when he presented to his Pediatrician for persistent cough and was noted to have an elevated blood pressure, which persisted with follow‐up. A comprehensive metabolic panel was notable for an elevated creatinine and elevated aminotransferases. Renal ultrasound was notable for bilaterally small kidneys with increased cortical echogenicity. Echocardiogram showed a structurally normal heart with no evidence of left ventricular hypertrophy. Kidney biopsy showed tubular atrophy with interstitial fibrosis and inflammation as well as C1q deposits, consistent with a diagnosis of FSGS and C1q nephropathy. Liver biopsy showed mild portal fibrosis and biliary dysgenesis. Liver function and aminotransferases remained stable; however, renal function rapidly worsened, and he ultimately required kidney transplantation at 4 years of age. Other complications included myopia and hypertension managed with monotherapy. At 7‐years of age he was evaluated by Pulmonology for persistent cough. A chest X‐ray showed no skeletal abnormalities, but was notable for right middle and lower lobe atelectasis, and a chest CT was notable for right middle and lower lobe bronchiectasis with mucus plugging. He was formally diagnosed with primary ciliary dyskinesia and was started on a pulmonary clearance regimen with resolution of his cough. There have been no developmental concerns. Family history was notable for a stillborn male infant, an early termination for anencephaly, a brother with total anomalous pulmonary venous return, unbalanced atrioventricular canal, midline liver, hepatomegaly, dilated renal pelvis, and polysplenia with nondiagnostic microarray and overgrowth panel results who died at 5‐weeks of age, a 17‐month‐old sister with right atrial isomerism, hypoplastic left ventricle, pulmonary atresia, bilateral superior vena cavas, asplenia, heterotaxy‐spectrum and developmental delay with normal microarray and heterotaxy gene panel results, and a 7‐year‐old brother with a history of Wilms tumor (Figure <xref rid="ajmga62093-fig-0001" ref-type="fig">1</xref>). Of note, though both parents are of Ashkenazi‐Jewish descent, there is no known history of consanguinity, and microarray performed on the deceased brother with heterotaxy did not report any regions of homozygosity.</p><fig position="float" fig-type="FIGURE" id="ajmga62093-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Pedigree for proband's family. Note stillborn male sibling, sibling with anencephaly, male sibling with total anomalous pulmonary venous return, unbalanced atrioventricular canal, midline liver, hepatomegaly, dilated renal pelvis, and polysplenia, and a female sibling with right atrial isomerism, hypoplastic left ventricle, pulmonary atresia, bilateral superior vena cavas, asplenia, heterotaxy‐spectrum, and developmental delay</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="AJMG-185-1266-g001.jpg"/></fig><p>Patient was enrolled in a gene discovery research study through the Center for Applied Genomics (CAG) at The Children's Hospital of Philadelphia (IRB protocol # 16‐013278). Exome sequencing was performed, and revealed biallelic variants in <italic toggle="yes">TTC21B</italic>: a likely pathogenic splice variant (c.1088‐1G&gt;C) and the founder pathogenic missense variant (c.626C&gt;T; p.(Pro209Leu)). Patient's 17‐month‐old sister was subsequently evaluated clinically and was confirmed to carry the same pathogenic variants. Comprehensive metabolic panel and abdominal ultrasound were performed and were normal. There are no respiratory symptoms at this time. DNA could not be obtained for genetic testing for the deceased brother with heterotaxy‐spectrum disease nor from the sibling with anencephaly. All living siblings were tested for both familial variants and found to carry only the splice variant (unaffected brother and sister) or neither familial variant (brother with Wilms tumor).</p></sec></sec><sec id="ajmga62093-sec-0003"><label>2</label><title>DISCUSSION</title><p>
+<italic toggle="yes">TTC21B</italic> encodes the protein IFT139, a critical component of the retrograde ciliary transport system required for proper formation and function of the primary cilium. Its deficiency is associated with ciliopathy‐spectrum disease as well as FSGS (Davis et al., <xref rid="ajmga62093-bib-0005" ref-type="bibr">2011</xref>; Huynh Cong et al., <xref rid="ajmga62093-bib-0008" ref-type="bibr">2014</xref>; Zhang, Taylor, et al., <xref rid="ajmga62093-bib-0018" ref-type="bibr">2018</xref>; Zhang, Su, et al., <xref rid="ajmga62093-bib-0017" ref-type="bibr">2018</xref>). The extrarenal phenotype of <italic toggle="yes">TTC21B</italic>‐related disease is broad, most commonly including hypertension and myopia; however, other systemic features have been reported, including developmental delay, cerebral aneurysm, neural tube defect, hearing loss, situs inversus, recurrent pulmonary infections, restrictive lung disease, hepatic fibrosis, elevated aminotransferases, thoracic dystrophy, brachydactyly, and neutropenia (Davis et al., <xref rid="ajmga62093-bib-0005" ref-type="bibr">2011</xref>; Zhang, Su, et al., <xref rid="ajmga62093-bib-0017" ref-type="bibr">2018</xref>). Interestingly, though <italic toggle="yes">TTC21B</italic> is expressed in the retina and ciliopathy‐spectrum disease is often associated with retinal disease, there is inconsistent evidence of a retinal phenotype with <italic toggle="yes">TTC21B</italic> gene variants (Davis et al., <xref rid="ajmga62093-bib-0005" ref-type="bibr">2011</xref>).</p><p>More than 50 disease‐causing <italic toggle="yes">TTC21B</italic> variants have been reported, including a common founder allele p.(Pro209Leu) in European and North African populations (Davis et al., <xref rid="ajmga62093-bib-0005" ref-type="bibr">2011</xref>; Huynh Cong et al., <xref rid="ajmga62093-bib-0008" ref-type="bibr">2014</xref>). Functional studies in human and cellular models suggest that the p.(Pro209Leu) variant is a hypomorphic allele, likely explaining why its homozygosity is typically associated with isolated FSGS or nephronophthisis, and not with syndromic ciliopathy (Huynh Cong et al., <xref rid="ajmga62093-bib-0008" ref-type="bibr">2014</xref>). Additional genotype–phenotype correlations have emerged, suggesting that the p.(Pro209Leu) allele <italic toggle="yes">in trans</italic> with a nonsense or frameshift null allele is sufficient to cause a syndromic ciliopathy, and that the combination of nonsense and splice variants invariably produces severe disease such as Jeune asphyxiating thoracic dystrophy or early nephronophthisis with prominent extrarenal manifestations (Davis et al., <xref rid="ajmga62093-bib-0005" ref-type="bibr">2011</xref>). Cellular and animal models also support a correlation between more deleterious <italic toggle="yes">TTC21B</italic> variants and increasing disease severity: siRNA‐mediated <italic toggle="yes">TTC21B</italic> knockdown in mIMCD3 cells results in severe structural ciliary differences, and morpholino‐mediated <italic toggle="yes">ttc21b</italic> knockdown in zebrafish causes gastrulation defects (Davis et al., <xref rid="ajmga62093-bib-0005" ref-type="bibr">2011</xref>). The combination of the common hypomorphic p.(Pro209Leu) variant in our patient and his sister <italic toggle="yes">in trans</italic> with a splice‐altering variant likely explains their disease severity and prominent extrarenal manifestations.</p><p>Though situs inversus has been reported in <italic toggle="yes">TTC21B‐</italic>related disease, heterotaxy‐spectrum disease is a new association, and <italic toggle="yes">TTC21B</italic> is not included in commercial heterotaxy gene panels. Interestingly, heterozygous copy number variations involving <italic toggle="yes">TTC21B</italic> have been identified in a cohort of heterotaxy and congenital heart disease patients, supporting a role for this gene in the pathogenesis of heterotaxy (Cowan, <xref rid="ajmga62093-bib-0003" ref-type="bibr">2015</xref>). It is tempting to speculate that <italic toggle="yes">TTC21B</italic> is a novel component of the nodal cilium that facilitates left–right patterning during embryogenesis.</p><p>The etiology for the phenotypic diversity in this family is unclear. Although not able to be genetically confirmed, it is likely that the fetus affected by anencephaly carried the familial biallelic <italic toggle="yes">TTC21B</italic> variants, as <italic toggle="yes">TTC21B</italic> is associated with neural tube defects. Additionally, the infant who died at 5‐weeks of age with complex congenital heart disease, midline liver, and polysplenia also likely carried both familial variants. Our proband has a structurally normal heart, but has kidney, liver, and lung disease, whereas his sister has no evidence of liver, kidney, or lung disease but has severe cardiac malformations. It is possible that she will go on to develop these extracardiac manifestations, and that her heart disease is related to additional variants in other ciliary genes exacerbating her phenotype, which is a well‐described feature of ciliopathy syndromes (Shaheen et al., <xref rid="ajmga62093-bib-0012" ref-type="bibr">2016</xref>). In reference to our proband, careful interrogation of 101 known ciliopathy genes (Table <xref rid="ajmga62093-supitem-0001" ref-type="supplementary-material">S1</xref>) revealed no variants capable of explaining the severity of the proband's extracardiac manifestations compared with his siblings.</p><p>Here we present a novel association between biallelic <italic toggle="yes">TTC21B</italic> variants and heterotaxy‐spectrum disease as well as an example of extremely divergent ciliopathy phenotypes within a single family ranging from anencephaly to heterotaxy to multiorgan syndromic ciliopathy, and suggest that <italic toggle="yes">TTC21B</italic> be considered on the differential for children presenting with heterotaxy‐spectrum disease and situs abnormalities.</p></sec><sec sec-type="COI-statement" id="ajmga62093-sec-0005"><title>CONFLICT OF INTEREST</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="ajmga62093-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1</bold> Ciliopathy genes specifically interrogated in proband on exome sequencing</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="AJMG-185-1266-s001.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="ajmga62093-sec-0004"><title>ACKNOWLEDGMENTS</title><p>The authors would like to thank the family for their participation in this study. Medical Genetics Research Training Grant 5T32GM008638‐22 (AS), Institutional Development Fund (HH).</p></ack><sec sec-type="data-availability" id="ajmga62093-sec-0007"><title>DATA AVAILABILITY STATEMENT</title><p>Data sharing is not applicable to this article as no new data were created or analyzed in this study.</p></sec><ref-list id="ajmga62093-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="ajmga62093-bib-0001"><mixed-citation publication-type="journal" id="ajmga62093-cit-0001">
+<string-name name-style="western">
+<surname>Badano</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mitsuma</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beales</surname>, <given-names>P. L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Katsanis</surname>, <given-names>N.</given-names>
+</string-name> (<year>2006</year>). <article-title>The ciliopathies: an emerging class of human genetic disorders</article-title>. <source>Annual Review of Genomics and Human Genetics</source>, <volume>7</volume>, <fpage>125</fpage>–<lpage>148</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev.genom.7.080505.115610</pub-id><pub-id pub-id-type="pmid">16722803</pub-id></mixed-citation></ref><ref id="ajmga62093-bib-0002"><mixed-citation publication-type="journal" id="ajmga62093-cit-0002">
+<string-name name-style="western">
+<surname>Belmont</surname>, <given-names>J. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mohapatra</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Towbin</surname>, <given-names>J. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ware</surname>, <given-names>S. M.</given-names>
+</string-name> (<year>2004</year>). <article-title>Molecular genetics of heterotaxy syndromes</article-title>. <source>Current Opinion in Cardiology</source>, <volume>19</volume>(<issue>3</issue>), <fpage>216</fpage>–<lpage>220</lpage>.<pub-id pub-id-type="pmid">15096953</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/00001573-200405000-00005</pub-id></mixed-citation></ref><ref id="ajmga62093-bib-0003"><mixed-citation publication-type="miscellaneous" id="ajmga62093-cit-0003">
+<string-name name-style="western">
+<surname>Cowan</surname>, <given-names>J. R.</given-names>
+</string-name> (<year>2015</year>). <article-title>
+<italic toggle="yes">The genetics of heterotaxy syndrome</italic> (dissertation). University of Cincinnati, Cincinnati</article-title>. Retrieved from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://etd.ohiolink.edu/apexprod/rws_etd/send_file/send?accession=ucin1447689122&amp;disposition=inline" ext-link-type="uri">https://etd.ohiolink.edu/apexprod/rws_etd/send_file/send?accession=ucin1447689122&amp;disposition=inline</ext-link>
+</mixed-citation></ref><ref id="ajmga62093-bib-0004"><mixed-citation publication-type="journal" id="ajmga62093-cit-0004">
+<string-name name-style="western">
+<surname>Cowan</surname>, <given-names>J. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tariq</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaw</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rao</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Belmont</surname>, <given-names>J. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lalani</surname>, <given-names>S. R.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Ware</surname>, <given-names>S. M.</given-names>
+</string-name> (<year>2016</year>). <article-title>Copy number variation as a genetic basis for heterotaxy and heterotaxy‐spectrum congenital heart defects</article-title>. <source>Philosophical transactions of the Royal Society of London Series B, Biological Sciences</source>, <volume>371</volume>(<issue>1710</issue>), <elocation-id>20150406</elocation-id>.<pub-id pub-id-type="pmid">27821535</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1098/rstb.2015.0406</pub-id><pub-id pub-id-type="pmcid">PMC5104505</pub-id></mixed-citation></ref><ref id="ajmga62093-bib-0005"><mixed-citation publication-type="journal" id="ajmga62093-cit-0005">
+<string-name name-style="western">
+<surname>Davis</surname>, <given-names>E. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Diplas</surname>, <given-names>B. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hartley</surname>, <given-names>J.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Katsanis</surname>, <given-names>N.</given-names>
+</string-name> (<year>2011</year>). <article-title>TTC21B contributes both causal and modifying alleles across the ciliopathy spectrum</article-title>. <source>Nature genetics</source>, <volume>43</volume>(<issue>3</issue>), <fpage>189</fpage>–<lpage>196</lpage>.<pub-id pub-id-type="pmid">21258341</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ng.756</pub-id><pub-id pub-id-type="pmcid">PMC3071301</pub-id></mixed-citation></ref><ref id="ajmga62093-bib-0006"><mixed-citation publication-type="journal" id="ajmga62093-cit-0006">
+<string-name name-style="western">
+<surname>Desgrange</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Le Garrec</surname>, <given-names>J. F.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Meilhac</surname>, <given-names>S. M.</given-names>
+</string-name> (<year>2018</year>). <article-title>Left‐right asymmetry in heart development and disease: forming the right loop</article-title>. <source>Development (Cambridge, England)</source>, <volume>145</volume>(<issue>22</issue>)<fpage>, dev162776.</fpage>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1242/dev.162776</pub-id><pub-id pub-id-type="pmid">30467108</pub-id></mixed-citation></ref><ref id="ajmga62093-bib-0007"><mixed-citation publication-type="journal" id="ajmga62093-cit-0007">
+<string-name name-style="western">
+<surname>Gabriel</surname>, <given-names>G. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Young</surname>, <given-names>C. B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lo</surname>, <given-names>C. W.</given-names>
+</string-name> (<year>2020</year>). <article-title>Role of cilia in the pathogenesis of congenital heart disease</article-title>. <source>Seminars in Cell &amp; Developmental Biology</source>. <pub-id pub-id-type="doi">10.1016/j.semcdb.2020.04.017</pub-id>.<pub-id pub-id-type="pmcid">PMC7906359</pub-id><pub-id pub-id-type="pmid">32418658</pub-id></mixed-citation></ref><ref id="ajmga62093-bib-0008"><mixed-citation publication-type="journal" id="ajmga62093-cit-0008">
+<string-name name-style="western">
+<surname>Huynh Cong</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bizet</surname>, <given-names>A. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boyer</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Woerner</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gribouval</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Filhol</surname>, <given-names>E.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Antignac</surname>, <given-names>C.</given-names>
+</string-name> (<year>2014</year>). <article-title>A homozygous missense mutation in the ciliary gene TTC21B causes familial FSGS</article-title>. <source>Journal of the American Society of Nephrology: JASN</source>, <volume>25</volume>(<issue>11</issue>), <fpage>2435</fpage>–<lpage>2443</lpage>.<pub-id pub-id-type="pmid">24876116</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1681/ASN.2013101126</pub-id><pub-id pub-id-type="pmcid">PMC4214529</pub-id></mixed-citation></ref><ref id="ajmga62093-bib-0009"><mixed-citation publication-type="journal" id="ajmga62093-cit-0009">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klena</surname>, <given-names>N. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gabriel</surname>, <given-names>G. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lemke</surname>, <given-names>K.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Lo</surname>, <given-names>C. W.</given-names>
+</string-name> (<year>2015</year>). <article-title>Global genetic analysis in mice unveils central role for cilia in congenital heart disease</article-title>. <source>Nature</source>, <volume>521</volume>(<issue>7553</issue>), <fpage>520</fpage>–<lpage>524</lpage>.<pub-id pub-id-type="pmid">25807483</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature14269</pub-id><pub-id pub-id-type="pmcid">PMC4617540</pub-id></mixed-citation></ref><ref id="ajmga62093-bib-0010"><mixed-citation publication-type="journal" id="ajmga62093-cit-0010">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giguet‐Valard</surname>, <given-names>A. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simonet</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Szenker‐Ravi</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lambert</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vincent‐Delorme</surname>, <given-names>C.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Bouvagnet</surname>, <given-names>P.</given-names>
+</string-name> (<year>2020</year>). <article-title>Next‐generation sequencing in a series of 80 fetuses with complex cardiac malformations and/or heterotaxy</article-title>. <source>Human Mutation</source>, <volume>41</volume>(<issue>12</issue>), <fpage>2167</fpage>–<lpage>2178</lpage>.<pub-id pub-id-type="pmid">33131162</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/humu.24132</pub-id></mixed-citation></ref><ref id="ajmga62093-bib-0011"><mixed-citation publication-type="journal" id="ajmga62093-cit-0011">
+<string-name name-style="western">
+<surname>Sempou</surname>, <given-names>E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Khokha</surname>, <given-names>M. K.</given-names>
+</string-name> (<year>2019</year>). <article-title>Genes and mechanisms of heterotaxy: patients drive the search</article-title>. <source>Current Opinion in Genetics &amp; Development</source>, <volume>56</volume>, <fpage>34</fpage>–<lpage>40</lpage>.<pub-id pub-id-type="pmid">31234044</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.gde.2019.05.003</pub-id></mixed-citation></ref><ref id="ajmga62093-bib-0012"><mixed-citation publication-type="journal" id="ajmga62093-cit-0012">
+<string-name name-style="western">
+<surname>Shaheen</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Szymanska</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Basu</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patel</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ewida</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Faqeih</surname>, <given-names>E.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Alkuraya</surname>, <given-names>F. S.</given-names>
+</string-name> (<year>2016</year>). <article-title>Characterizing the morbid genome of ciliopathies</article-title>. <source>Genome Biology</source>, <volume>17</volume>(<issue>1</issue>), <fpage>242</fpage>.<pub-id pub-id-type="pmid">27894351</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13059-016-1099-5</pub-id><pub-id pub-id-type="pmcid">PMC5126998</pub-id></mixed-citation></ref><ref id="ajmga62093-bib-0013"><mixed-citation publication-type="journal" id="ajmga62093-cit-0013">
+<string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tolleson‐Rinehart</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knowles</surname>, <given-names>M. R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name> (<year>2015</year>). <article-title>The prevalence of clinical features associated with primary ciliary dyskinesia in a heterotaxy population: results of a web‐based survey</article-title>. <source>Cardiology in the Young</source>, <volume>25</volume>(<issue>4</issue>), <fpage>752</fpage>–<lpage>759</lpage>.<pub-id pub-id-type="pmid">24905662</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S1047951114000912</pub-id><pub-id pub-id-type="pmcid">PMC4369774</pub-id></mixed-citation></ref><ref id="ajmga62093-bib-0014"><mixed-citation publication-type="journal" id="ajmga62093-cit-0014">
+<string-name name-style="western">
+<surname>Shinohara</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hamada</surname>, <given-names>H.</given-names>
+</string-name> (<year>2017</year>). <article-title>Cilia in left‐right symmetry breaking</article-title>. <source>Cold Spring Harbor Perspectives in Biology</source>, <volume>9</volume>(<issue>10</issue>)<fpage>, a028282.</fpage>
+<pub-id pub-id-type="pmid">28213464</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1101/cshperspect.a028282</pub-id><pub-id pub-id-type="pmcid">PMC5629998</pub-id></mixed-citation></ref><ref id="ajmga62093-bib-0015"><mixed-citation publication-type="journal" id="ajmga62093-cit-0015">
+<string-name name-style="western">
+<surname>Tran</surname>, <given-names>P. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haycraft</surname>, <given-names>C. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Besschetnova</surname>, <given-names>T. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Turbe‐Doan</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stottmann</surname>, <given-names>R. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Herron</surname>, <given-names>B. J.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Beier</surname>, <given-names>D. R.</given-names>
+</string-name> (<year>2008</year>). <article-title>THM1 negatively modulates mouse sonic hedgehog signal transduction and affects retrograde intraflagellar transport in cilia</article-title>. <source>Nature Genetics</source>, <volume>40</volume>(<issue>4</issue>), <fpage>403</fpage>–<lpage>410</lpage>.<pub-id pub-id-type="pmid">18327258</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ng.105</pub-id><pub-id pub-id-type="pmcid">PMC4817720</pub-id></mixed-citation></ref><ref id="ajmga62093-bib-0016"><mixed-citation publication-type="journal" id="ajmga62093-cit-0016">
+<string-name name-style="western">
+<surname>Wallmeier</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>, <given-names>K. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuehni</surname>, <given-names>C. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lucas</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>, <given-names>M. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>, <given-names>M. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Omran</surname>, <given-names>H.</given-names>
+</string-name> (<year>2020</year>). <article-title>Motile ciliopathies</article-title>. <source>Nature Reviews Disease Primers</source>, <volume>6</volume>(<issue>1</issue>), <fpage>77</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41572-020-0209-6</pub-id><pub-id pub-id-type="pmid">32943623</pub-id></mixed-citation></ref><ref id="ajmga62093-bib-0017"><mixed-citation publication-type="journal" id="ajmga62093-cit-0017">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Su</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xiao</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ding</surname>, <given-names>J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Yao</surname>, <given-names>Y.</given-names>
+</string-name> (<year>2018</year>). <article-title>Mutations in TTC21B cause different phenotypes in two childhood cases in China</article-title>. <source>Nephrology (Carlton, Vic.)</source>, <volume>23</volume>(<issue>4</issue>), <fpage>371</fpage>–<lpage>376</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/nep.13008</pub-id><pub-id pub-id-type="pmid">28124483</pub-id></mixed-citation></ref><ref id="ajmga62093-bib-0018"><mixed-citation publication-type="journal" id="ajmga62093-cit-0018">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taylor</surname>, <given-names>S. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ennis</surname>, <given-names>H. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Forlenza</surname>, <given-names>K. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Duran</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>B.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Cohn</surname>, <given-names>D. H.</given-names>
+</string-name> (<year>2018</year>). <article-title>Expanding the genetic architecture and phenotypic spectrum in the skeletal ciliopathies</article-title>. <source>Human Mutation</source>, <volume>39</volume>(<issue>1</issue>), <fpage>152</fpage>–<lpage>166</lpage>.<pub-id pub-id-type="pmid">29068549</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/humu.23362</pub-id><pub-id pub-id-type="pmcid">PMC6198324</pub-id></mixed-citation></ref></ref-list></back></article>

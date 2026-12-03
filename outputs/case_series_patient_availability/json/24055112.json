@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Mutations in SPAG1 Cause Primary Ciliary Dyskinesia Associated with Defective Outer and Inner Dynein Arms |\n| PMID                       | 24055112 |\n| DOI                        | Not reported |\n| Publication year           | 2013 |\n| Country                    | USA (UNC, Seattle) / Germany (Munster) - Multi-site |\n| Study design               | Genetic study / Case series |\n| Total study population     | 101 screened individuals (3 exome + 98 targeted screening) + family members |\n| PCD population             | 14 affected individuals with SPAG1 mutations identified |\n| Non-PCD/control population | Unaffected parents/siblings mentioned; healthy subjects for nNO reference |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides a detailed table (Table 1) listing 14 individual patients with unique identifiers, demographic data, specific clinical phenotypes (situs, neonatal RDS, bronchiectasis, sinusitis, otitis media), diagnostic results (nNO values, ciliary ultrastructure), and genetic variants. All these data points are explicitly linked to the same patient rows. |\n| Main limitation               | Some fields contain 'NA' (Not Available) or missing data for certain patients (e.g., nNO for OP-94). Detailed respiratory symptom severity scores are not provided, only binary presence/absence of conditions. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 14                                      | Table 1           |\n| Age                 | Yes          | Individual | 14                                      | Table 1           |\n| Sex                 | Yes          | Individual | 14                                      | Table 1           |\n| Birth history       | Partial      | Individual | 14 (Neonatal RDS status)                | Table 1           |\n| Clinical phenotypes | Yes          | Individual | 14                                      | Table 1           |\n| Neonatal history    | Yes          | Individual | 14                                      | Table 1           |\n| Situs abnormalities | Yes          | Individual | 14                                      | Table 1           |\n| nNO                 | Partial      | Individual | 7                                       | Table 1           |\n| TEM                 | Yes          | Individual | 13                                      | Table 1           |\n| HSVM                | Partial      | Individual | 2                                       | Text              |\n| IF                  | Partial      | Individual | 1                                       | Figure 3          |\n| Genetic variants    | Yes          | Individual | 14                                      | Table 1           |\n| Final diagnosis     | Yes          | Individual | 14                                      | Table 1           |\n| Symptom onset       | No           | Not reported | 0                                     |                   |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 14 (SPAG1-mutated PCD cases).\n2. Number of individually identifiable patients: 14.\n3. Number of patients with individual clinical phenotype information: 14.\n4. Number of patients with individual diagnostic information: 14 (all have genetic and ultrastructural data; most have situs/neonatal data).\n5. Number of patients with both individual clinical and diagnostic information: 14.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 14 (Clinical symptoms like chronic cough/sinusitis/otitis are reported as present/absent, though exact onset ages are missing).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Subject # ... Family # ... Sex ... Age in Years\" | Table 1 | Explicit unique identifiers for each patient row. |\n| Clinical Phenotype Linkage | \"OP-94 (II-2) ... F ... 17 ... SS ... ODA+IDA ... yes [Sinusitis] ... yes [Otitis Media]\" | Table 1 | Clinical features are directly associated with the specific subject ID in the same row. |\n| Diagnostic Linkage | \"#1854 (II-1) ... SI ... ODA+IDA ... 9.4 [nNO]\" | Table 1 | nNO value is linked to the specific patient. |\n| Genetic Linkage | \"Allele 1 ... Exon # ... Base Change ... Allele 2 ... Base Change\" | Table 1 | Specific mutations are listed for each patient. |\n| Ultrastructure | \"All 13 subjects with defined ciliary ultrastructure had ODA IDA defects\" | Text | Confirms TEM findings for most patients. |\n| HSVM | \"Videomicroscopy was carried out... on two affected individuals (#712 [III-3] UNC-121 and #1391 [II-1] UNC-372)\" | Text | HSVM data available for 2 specific patients. |\n| IF | \"immunofluorescence (IF) analysis in respiratory epithelia from the PCD individual (OP-94 [II-2])\" | Text/Figure 3 | IF data available for 1 specific patient. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Tables S1-S8, Figures S1-S5, Movies S1-S3).\n- **Content included in Markdown:** No. Only references to them are present.\n- **Potential additional patient data:** Tables S1 and S6 likely contain more detailed demographic and clinical data for the broader cohort (98 screened individuals), including those without SPAG1 mutations. Movies S1-S3 contain raw HSVM footage.\n- **Requires further review:** Yes, if data on non-SPAG1 PCD patients or more granular clinical details (e.g., lung function, specific age of onset) are needed. However, for SPAG1-positive patients, Table 1 is highly comprehensive.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\nThe article provides a high-quality, structured table linking individual patient IDs to demographics, key clinical phenotypes (situs, neonatal distress, chronic sinusitis/otitis), diagnostic biomarkers (nNO), ultrastructural findings (TEM), and genetic variants. This allows for robust construction of patient-level records for the 14 SPAG1-mutated individuals.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Mutations in SPAG1 Cause Primary Ciliary Dyskinesia Associated with Defective Outer and Inner Dynein Arms",
+    "doi": null,
+    "pmid": "24055112",
+    "publication_year": 2013,
+    "country": "USA/Germany",
+    "study_design": "Genetic study / Case series",
+    "study_population": {
+      "total_population": 101,
+      "pcd_population": 14,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Table 1 provides explicit patient-level data for 14 individuals, linking unique identifiers to demographics, clinical phenotypes (situs, neonatal RDS, sinusitis, otitis), diagnostic results (nNO, TEM), and genetic variants.",
+      "main_limitation": "Some clinical data points are marked NA; detailed quantitative respiratory metrics (FEV1) and exact age of symptom onset are not provided in the main text/table.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 14,
+      "patients_with_individual_phenotypes": 14,
+      "patients_with_individual_diagnostic_data": 14,
+      "patients_with_linked_clinical_and_diagnostic_data": 14,
+      "patients_with_pre_diagnostic_information": 14
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 14
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 14
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 14
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 14
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "HSVM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "IF": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 14
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 14
+      },
+      "temporal_information": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 lists presence of chronic sinusitis, otitis media, and neonatal respiratory distress for each patient, which are key pre-diagnostic indicators.",
+      "limitations": "Exact age of onset for chronic symptoms is not reported."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": true
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Subject # ... Family # ... Sex ... Age in Years",
+        "section_or_table": "Table 1",
+        "interpretation": "Unique identifiers allow tracking of individual patients."
+      },
+      {
+        "judgment": "Clinical phenotype linkage",
+        "original_text": "OP-94 (II-2) ... F ... 17 ... SS ... ODA+IDA ... yes [Sinusitis] ... yes [Otitis Media]",
+        "section_or_table": "Table 1",
+        "interpretation": "Clinical features are explicitly assigned to the patient row."
+      },
+      {
+        "judgment": "Diagnostic linkage",
+        "original_text": "#1854 (II-1) ... SI ... ODA+IDA ... 9.4 [nNO]",
+        "section_or_table": "Table 1",
+        "interpretation": "nNO value is linked to the specific patient."
+      },
+      {
+        "judgment": "Genetic linkage",
+        "original_text": "Allele 1 ... Exon # ... Base Change ... Allele 2 ... Base Change",
+        "section_or_table": "Table 1",
+        "interpretation": "Specific mutations are listed for each patient."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality patient-level data with clear linkage between clinical phenotypes, diagnostics, and genetics for 14 individuals."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "24055112",
+    "model": "qwen3.8-flash",
+    "content_sha256": "f74ef4e79f6613c237c9a32cc0dd7df1473b5e85e53936c63de74d254ff39f88",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:09.884889+00:00"
+  }
+}

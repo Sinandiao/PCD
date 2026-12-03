@@ -1,0 +1,574 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul71780" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13470829</article-id><article-id pub-id-type="pmcid-ver">PMC13470829.1</article-id><article-id pub-id-type="pmcaid">13470829</article-id><article-id pub-id-type="pmcaiid">13470829</article-id><article-id pub-id-type="pmid">42592871</article-id><article-id pub-id-type="doi">10.1002/ppul.71780</article-id><article-id pub-id-type="publisher-id">PPUL71780</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review</subject></subj-group><subj-group subj-group-type="heading"><subject>Review</subject></subj-group></article-categories><title-group><article-title>Primary Ciliary Dyskinesia: A Suggested Pathway to Transition From Pediatric to Adult Care</article-title></title-group><contrib-group><contrib id="ppul71780-cr-0001" contrib-type="author"><name name-style="western"><surname>Castro</surname><given-names initials="AD">Abel De</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0001-4300-2773</contrib-id><xref rid="ppul71780-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71780-cr-0002" contrib-type="author"><name name-style="western"><surname>Collins</surname><given-names initials="MS">Melanie Sue</given-names></name><xref rid="ppul71780-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul71780-cr-0003" contrib-type="author"><name name-style="western"><surname>Jain</surname><given-names initials="R">Raksha</given-names></name><xref rid="ppul71780-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71780-cr-0004" contrib-type="author"><name name-style="western"><surname>Walsh</surname><given-names initials="JB">Jennifer B.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-6861-8331</contrib-id><xref rid="ppul71780-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71780-cr-0005" contrib-type="author"><name name-style="western"><surname>Alba‐Suárez</surname><given-names initials="J">Juliana</given-names></name><xref rid="ppul71780-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul71780-cr-0006" contrib-type="author" corresp="yes"><name name-style="western"><surname>Rivera‐Sánchez</surname><given-names initials="YM">Yadira M.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0625-4741</contrib-id><xref rid="ppul71780-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>Yadira.rivera-sanchez@utsouthwestern.edu</email></address></contrib></contrib-group><aff id="ppul71780-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>University of Texas Southwestern Medical Center</institution>
+<city>Dallas</city>
+<named-content content-type="country-part">Texas</named-content>
+<country country="US">USA</country>
+</aff><aff id="ppul71780-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>University of Connecticut School of Medicine/Connecticut Children's</institution>
+<city>Hartford</city>
+<named-content content-type="country-part">Connecticut</named-content>
+<country country="US">USA</country>
+</aff><aff id="ppul71780-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>University of Texas Southwestern Medical Center/Dallas Children's Health</institution>
+<city>Dallas</city>
+<named-content content-type="country-part">Texas</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Yadira M. Rivera‐Sánchez (<email>Yadira.rivera-sanchez@utsouthwestern.edu</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>13</day><month>8</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>8</month><year>2026</year></pub-date><volume>61</volume><issue seq="20">8</issue><issue-id pub-id-type="pmc-issue-id">519577</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v61.8</issue-id><elocation-id>e71780</elocation-id><history><date date-type="rev-recd"><day>03</day><month>7</month><year>2026</year></date><date date-type="received"><day>15</day><month>2</month><year>2026</year></date><date date-type="accepted"><day>08</day><month>7</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>13</day><month>08</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>14</day><month>08</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-08-25 14:25:17.233"><day>25</day><month>08</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-61-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-61-0.pdf"/><abstract><title>ABSTRACT</title><p>Primary ciliary dyskinesia (PCD) is a rare, genetically heterogeneous disorder characterized by motile ciliary dysfunction that impairs mucociliary clearance. Symptoms of PCD can include unexplained neonatal respiratory issues, chronic sino‐otopulmonary symptoms, recurrent infections, bronchiectasis, and subfertility. It is expected that the number of adult patients with PCD is four times higher than the number of pediatric patients. There are no established guidelines for transitioning individuals with PCD from pediatric to adult clinics. Although the exact prevalence is difficult to determine, it is estimated that up to 13% of adults with non‐CF bronchiectasis have PCD. The Six Core Elements of Health Care Transition, developed by Got Transition, funded by the National Alliance to Advance Adolescent Health, and endorsed by the American Academy of Pediatrics, the American Academy of Family Physicians, and the American College of Physicians, can serve as a framework for transitioning PCD patients to adult care. Programs implementing the Six Core Elements have significantly reduced care dropouts during adolescence and early adulthood and increased engagement in care in early adulthood. PCD has been the subject of growing research aimed at improving diagnostic methods, treatments, and awareness, leading to earlier and more accurate diagnoses in both children and adults. Additionally, more adult PCD centers are seeking accreditation from the PCD Foundation and collaborating with pediatric centers to ensure continuity of care. Although many chronic diseases, such as cystic fibrosis (CF), inflammatory bowel disease (IBD), and, more recently, sickle cell disease, have established transition guidelines, PCD presents unique challenges that affect the transition process, as discussed in this work. We outline a pathway for transitioning pediatric patients with PCD to adult care.</p></abstract><counts><fig-count count="1"/><table-count count="1"/><page-count count="10"/><word-count count="7343"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>August 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.6 mode:remove_FC converted:13.08.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="ppul71780-sec-0010"><label>1</label><title>Introduction</title><p>Over the past decade, there has been a significant increase in the identification and diagnosis of patients with primary ciliary dyskinesia (PCD). The estimated global prevalence, as reported in recent 2022 studies and confirmed in 2025 research, is approximately 1:7500 [<xref rid="ppul71780-bib-0001" ref-type="bibr">1</xref>, <xref rid="ppul71780-bib-0002" ref-type="bibr">2</xref>]. With these estimates, 25,000 to 50,000 people in North America are expected to be affected by PCD; however, according to the PCD Registry, only 1000 individuals in North America have received an accurate diagnosis [<xref rid="ppul71780-bib-0003" ref-type="bibr">3</xref>]. Bronchiectasis is the third leading cause of lung disease in adults worldwide, and 13% of those cases are thought to be from PCD, though it is still underdiagnosed [<xref rid="ppul71780-bib-0004" ref-type="bibr">4</xref>]. More recently, there has been an increased awareness and understanding of PCD in both the pediatric and the adult population, where patients previously diagnosed with idiopathic bronchiectasis are being diagnosed with PCD. This is partly due to the publication of diagnostic guidelines, the recognition of nasal nitric oxide as a screening test, and the increase in the identification of PCD‐causing genes, which has expanded from the first identified PCD‐causing gene (DNAI1) in 1999 [<xref rid="ppul71780-bib-0005" ref-type="bibr">5</xref>] to over 55 PCD‐causing genes today [<xref rid="ppul71780-bib-0001" ref-type="bibr">1</xref>]. In addition, with the prospect of disease‐specific therapy for certain PCD variants, adult providers may be more inclined to pursue a definitive diagnosis for PCD [<xref rid="ppul71780-bib-0006" ref-type="bibr">6</xref>]. Lastly, clinical and research foundations/groups, such as BEAT‐PCD and the PCD Foundation clinical and research network, support clinical and research centers and provide clinical information on PCD worldwide.</p><p>The development of transformative genetic modulators for people with CF(pwCF) has led to increasing interest in understanding and managing PCD. There is a paucity of outcome data for pediatric patients with PCD after they reach adulthood and no longer receive treatment at Pediatric Centers. As demonstrated in other chronic illnesses, patients who participate in a PCD transition program are expected to achieve better clinical outcomes and, consequently, better quality of life. Using previously described tools adapted to the unique needs and challenges of patients with PCD, we outline a standardized transition program for implementation across PCDF‐accredited centers. After reviewing several tools, we found the information in a review article by Menon and Lanzkron suitable for adaptation into a process for patients with PC [<xref rid="ppul71780-bib-0007" ref-type="bibr">7</xref>, <xref rid="ppul71780-bib-0008" ref-type="bibr">8</xref>].</p><sec id="ppul71780-sec-0020"><label>1.1</label><title>Methods</title><p>This transition pathway was developed following a thorough review of the literature on pediatric chronic diseases that either have a well‐established transition‐to‐care pathway or are in the early stages of one. The six core elements of transition served as the backbone and were adapted to account for PCD‐specific clinical, social, and psychological differences and challenges. To ensure a comprehensive approach, the authors comprise pediatric and adult pulmonology faculty, psychology faculty (all of whom provide direct clinical care to patients with PCD and practice in a PCD Foundation‐accredited center), Med‐Peds faculty, and a Med‐Peds trainee. The parent of a 17‐year‐old patient with PCD reviewed the guidelines and provided feedback, which was incorporated into the final iteration presented in this work.</p></sec></sec><sec id="ppul71780-sec-0030"><label>2</label><title>Differences Between Pediatric and Adult PCD</title><sec id="ppul71780-sec-0040"><label>2.1</label><title>Adult and Pediatric PCD Centers in North America</title><p>The PCD Foundation website provides information on the Clinical and Research Network, which has increased to 36 accredited Pediatric PCDF clinical centers and 24 Adult PCDF clinical centers, with 15 of these serving as counterparts to the Pediatric PCDF centers [<xref rid="ppul71780-bib-0009" ref-type="bibr">9</xref>]. There is no set guideline for the transition from pediatric to adult care for PCD; thus, each center currently follows an individualized transition process. This lack of standardization creates variability and limits the study of outcomes and the optimization of processes for the transition to adult care. Currently, the PCD Foundation is accepting new centers only if they have both pediatric and adult sites to improve transition and access to adult care. Legally, an individual is considered an adult at age 18 in the United States and at 18 or 19 in Canada, depending on the province or territory. For purposes of this transition pathway, adulthood will not be defined by a specific age but rather by a developmental continuum that accounts for cognitive, psychological, and financial circumstances.</p></sec><sec id="ppul71780-sec-0050"><label>2.2</label><title>Clinical Presentation in Adults With PCD</title><p>The prevalence of adult‐diagnosed PCD is unknown. Epidemiologic data on bronchiectasis indicate that 20%–60% of cases are classified as idiopathic; however, it is hypothesized that, in many of these cases, a thorough workup for underlying causes was not completed [<xref rid="ppul71780-bib-0010" ref-type="bibr">10</xref>]. In a 2022 study by Shoemark et al., which examined genetic data in patients with severe bronchiectasis, 12% were diagnosed with PCD [<xref rid="ppul71780-bib-0004" ref-type="bibr">4</xref>]. Recognizing PCD can be difficult because its presentation may overlap with that of other forms of bronchiectasis, and one of the key diagnostic factors, a history of distress in the newborn period, is unknown in many adult patients. Additionally, accurate diagnostic testing using electron microscopy and genetics can be costly, difficult to access, and carry limited sensitivity. should be. Due to limited diagnostic test sensitivity, supplementary testing such as HSVM, nNO, and IF is necessary but also requires access to specialized centers with significant diagnostic expertise [<xref rid="ppul71780-bib-0011" ref-type="bibr">11</xref>]. Clinicians should suspect PCD in adults who have at least two of the following symptoms: unexplained bronchiectasis with chronic rhinosinusitis or ongoing otitis, organ laterality defects, male or female infertility or subfertility, or chronic respiratory symptoms since early childhood [<xref rid="ppul71780-bib-0012" ref-type="bibr">12</xref>]. The distribution of bronchiectasis is typically bilateral, affecting the mid and lower lung fields. The prevalence of bacteria such as Pseudomonas aeruginosa and nontuberculous mycobacteria increases with age, potentially requiring more aggressive respiratory therapies. Fertility challenges often present in adulthood when individuals with PCD attempt to have children. Most males are infertile due to sperm immotility (a ciliary structure) or luminal obstruction due to sperm aggregation [<xref rid="ppul71780-bib-0013" ref-type="bibr">13</xref>, <xref rid="ppul71780-bib-0014" ref-type="bibr">14</xref>]. Some females with PCD may be infertile or subfertile, though the prevalence is unknown and can be difficult to characterize. Etiologies for female subfertility in PCD are not fully understood, but some hypothesize that limited fallopian tube or endometrial fimbriae motion potentially affects the movement of the egg through the fallopian tubes and uterus [<xref rid="ppul71780-bib-0015" ref-type="bibr">15</xref>, <xref rid="ppul71780-bib-0016" ref-type="bibr">16</xref>, <xref rid="ppul71780-bib-0017" ref-type="bibr">17</xref>, <xref rid="ppul71780-bib-0018" ref-type="bibr">18</xref>]. There are reports that ectopic pregnancies may also be more common in females with PCD, but the frequency of this is unclear [<xref rid="ppul71780-bib-0019" ref-type="bibr">19</xref>]. Additional data in both males and females with PCD suggest that infertility and/or subfertility correlate with relative gene variant expression in different locations in the body [<xref rid="ppul71780-bib-0015" ref-type="bibr">15</xref>].</p></sec><sec id="ppul71780-sec-0060"><label>2.3</label><title>Mental Health</title><p>Despite increasing research to better understand PCD, little is known about the possible mental health co‐morbidities faced by children and adolescents with PCD. Given the similar treatment burden to cystic fibrosis (CF), such as frequent clinic visits with multiple subspecialists, inhaled medications and airway clearance therapy, sinopulmonary exacerbations and hospitalizations, and surgeries, it can be hypothesized that children and adolescents with PCD may experience similar increases in depression and anxiety symptoms as those with CF [<xref rid="ppul71780-bib-0020" ref-type="bibr">20</xref>]. A few international studies have examined mental health symptoms in people with PCD (pwPCD). In 2021, a study investigated rates of anxiety and depression in children and adolescents with PCD. The results showed elevated levels of both depression and anxiety symptoms in these groups, as well as their caregivers [<xref rid="ppul71780-bib-0021" ref-type="bibr">21</xref>]. These symptoms were associated with poorer health‐related quality of life among pwPCD [<xref rid="ppul71780-bib-0021" ref-type="bibr">21</xref>]. A more recent study by Graziano et al. compared mental health outcomes of individuals 12–34 years of age with PCD to those with CF [<xref rid="ppul71780-bib-0022" ref-type="bibr">22</xref>]. The study found that people with PCD scored higher on the GAD‐7 and PHQ‐9 assessments, at rates comparable to pwCF [<xref rid="ppul71780-bib-0022" ref-type="bibr">22</xref>].</p><p>Additionally, people with PCD had higher rates of suicidality compared to those with CF, 9.5% versus 5% [<xref rid="ppul71780-bib-0022" ref-type="bibr">22</xref>]. Another Dutch study compared symptoms of depression and anxiety in adolescents with PCD and CF before and after the COVID‐19 pandemic [<xref rid="ppul71780-bib-0023" ref-type="bibr">23</xref>]. They found that adolescents with PCD exhibited higher rates of anxiety and depressive symptoms before the pandemic and experienced increased depressive symptoms during it [<xref rid="ppul71780-bib-0023" ref-type="bibr">23</xref>]. These findings were similar to those observed in adolescents with CF. Notably, an Italian study conducted during the COVID‐19 pandemic found no significant difference in reported stress among pwPCD parents or care providers compared with controls [<xref rid="ppul71780-bib-0024" ref-type="bibr">24</xref>]. The authors concluded that this could be related to the significant decrease in exacerbation rate. While further research is needed to understand the mental health needs of pwPCD, early studies suggest that these individuals experience similar elevations in mental health symptoms as other populations with chronic illnesses, highlighting the importance of incorporating mental health screening and management by mental health professionals into the PCD transition model to adult care.</p></sec></sec><sec id="ppul71780-sec-0070"><label>3</label><title>The Need for a Transition Process in PCD</title><p>A study by Dore et al. examined the experiences of transitioning to adult care among pwPCD aged 18–25 years. This study underscored the need for personalized, integrated support services for people with PCD and for the implementation of healthcare transition frameworks. Additionally, it advocates for repeated assessment of social, educational, and financial support to address changing circumstances during the transition process [<xref rid="ppul71780-bib-0025" ref-type="bibr">25</xref>].</p><p>Studies of pwCF have shown improved outcomes, including a slower decline in lung function, among patients aged 18 years and older who transition to adult care compared with those who remain under pediatric care [<xref rid="ppul71780-bib-0026" ref-type="bibr">26</xref>]. Among more than 10,000 adolescents and young adults, transitions from centers with high participation in the CF RISE program—a structured self‐education and transition program for patients with CF—were associated with better lung function and weight at their first adult clinic visit. Gaps in care exceeding 3 months were associated with reduced lung function [<xref rid="ppul71780-bib-0026" ref-type="bibr">26</xref>]. There is limited outcome data for adult patients with PCD who have transitioned from pediatric care.</p><p>A pathway to guide PCD centers in transitioning to adult care could enhance readiness across medical, financial, and social domains and establish a framework for research on long‐term outcomes for PCD patients. This would support the development of standardized transition pathways across centers. Figure <xref rid="ppul71780-fig-0001" ref-type="fig">1</xref>. Illustrates a proposed transition timeline for patients with PCD.</p><fig position="float" fig-type="Figure" id="ppul71780-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Proposed transition timeline for patients with primary ciliary dyskinesia (PCD).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PPUL-61-0-g001.jpg"/></fig></sec><sec id="ppul71780-sec-0080"><label>4</label><title>Barriers to Transition</title><p>Barriers to transitioning from pediatric PCD to adult care in the United States include limitations in understanding regarding pathophysiology, therapies, and disease management in general among providers, patients, and caregivers, enabling behaviors among caretakers, and a lack of processes or ability for health care teams to effectively prepare patients and/or caretakers for the transition. Furthermore, challenges with insurance coverage and mental health issues due to chronic disease can also present as barriers to transition.</p><p>In addition, there is a paradigm shift between pediatric care models, which tend to be more “concierge‐like,” and adult care models, which require the ability to self‐advocate and direct care. The number of adult pulmonologists specializing in bronchiectasis, especially PCD, is growing but remains relatively limited. Furthermore, pulmonary outpatient clinics typically serve a diagnostically diverse patient population. It is important to recognize that individuals with PCD often require more than pulmonary care; they also need the involvement of otolaryngologists, infectious disease specialists, primary care providers, and, frequently, reproductive specialists. Although nutritional issues impact PCD patients, there is less centralized support compared to patients with CF and pediatric patients with PCD. As lung function declines and respiratory insufficiency increases during adulthood, access to nutritional management represents another area where disparities exist. These circumstances can pose difficulties for pediatric pulmonologists in identifying adult counterparts, thereby ensuring a seamless transition to a team with multidisciplinary expertise in PCD. Establishing the necessary network of healthcare providers can be both challenging and financially burdensome.</p><sec id="ppul71780-sec-0090"><label>4.1</label><title>Specific Issues With Insurance Coverage in PCD</title><p>Insurance coverage from pediatric to adult centers remains a challenge in the United States. Most large pediatric hospitals accept almost all insurance, including state‐sponsored insurance. In contrast, adult hospitals often have narrower insurance networks that do not include state‐sponsored insurance.</p><p>For pwPCD, insurance coverage remains an even more complex issue. The diagnostic and treatment guidelines outlined by Shoemark and Shapiro have improved recognition of PCD's phenotype and emphasized the advantages of specific interventions, such as airway clearance [<xref rid="ppul71780-bib-0001" ref-type="bibr">1</xref>]. Nevertheless, overall management primarily relies on guidelines derived from other diseases, including cystic fibrosis (CF) and non‐CF bronchiectasis [<xref rid="ppul71780-bib-0027" ref-type="bibr">27</xref>]. Currently, there are no United States Food and Drug Administration (FDA)‐approved disease‐modifying medications specifically for PCD, which creates challenges for patients in accessing these medications due to availability, cost, and insurance coverage. Many inhaled antibiotics and mucolytics used in PCD management lack specific indications or supporting studies. Consequently, medication access often involves appeals, which can delay care, increase patients’ disease burden, and lead to burnout among healthcare workers. Patients with CF benefit from comprehensive financial assistance programs supported by a robust research and patient advocacy infrastructure (cff. org), which is not yet accessible to patients with PCD. Furthermore, while patients with CF and other chronic illnesses are automatically eligible for Supplemental Security Income (SSI) or Social Security Disability Insurance (SSDI) in the United States, a diagnosis of PCD, despite being a chronic and disabling condition, does not automatically qualify and necessitates meeting the criteria established by the Social Security Administration (SSA).</p><p>A recent study examining the influence of insurance on adolescents' transition to adult healthcare among adolescents with special healthcare needs found that many youths were inadequately prepared to manage insurance matters, including comprehending coverage, networks, copayments, and prior authorizations. Furthermore, gaps in coverage or changes to insurance plans were associated with delays in establishing care and missed appointments [<xref rid="ppul71780-bib-0028" ref-type="bibr">28</xref>]. The Journal of Pediatrics recently published research demonstrating that youth with public insurance and those from racial and ethnic minority groups are less likely to have received the recommended transition preparation [<xref rid="ppul71780-bib-0029" ref-type="bibr">29</xref>]. Guidelines published for the transition from pediatric to adult care in Sickle Cell disease include key recommendations that could help bridge care gaps, particularly for marginalized populations [<xref rid="ppul71780-bib-0030" ref-type="bibr">30</xref>]. Some of the recommendations include assigning a care coordinator or community health worker to help navigate the adult health system and establishing closed‐loop communication between pediatric and adult teams to ensure that patients make their first appointment.</p><p>Position statements on healthcare transitions emphasize the importance of incorporating insurance counseling into transition readiness, addressing topics such as understanding coverage and benefits, and ensuring insurance continuity [<xref rid="ppul71780-bib-0031" ref-type="bibr">31</xref>]. The Policy Brief on Medicaid &amp; CHIP: Recommendations to Assist Youth and Young Adults with Disabilities Aging Out of Medicaid &amp; CHIP, updated by Got Transition in 2024, recommends that programs develop state Medicaid guidance on outreach and informing Medicaid‐insured youth, their families, and caregivers 12–24 months prior to Medicaid eligibility expiration [<xref rid="ppul71780-bib-0002" ref-type="bibr">2</xref>]. Outreach should include informing individuals of the benefit changes that will occur when they no longer qualify for Medicaid as children, along with case management services to connect them with insurance, medical, social, and other support systems in anticipation of aging out. Such guidance should promote coordination among agencies to ensure that accommodations under the Americans with Disabilities Act (ADA) and Section 504 are discussed and implemented prior to aging out, and that continuity of care is maintained following the termination of EPSDT. Moreover, recommendations have been added to ensure that Medicaid members receive educational materials and resources that explicitly communicate the age cutoff, the implications of transitioning out of the child's Medicaid eligibility category, and the availability of alternative Medicaid coverage pathways [<xref rid="ppul71780-bib-0002" ref-type="bibr">2</xref>].</p></sec></sec><sec id="ppul71780-sec-0100"><label>5</label><title>Transition of Care</title><sec id="ppul71780-sec-0110"><label>5.1</label><title>Roles and Responsibilities</title><p>When discussing avenues to help patients with PCD transition from pediatric to adult care, it is essential to first define the roles and responsibilities of everyone involved: the clinical team, the patient, and the caregiver.
+<list list-type="simple"><list-item><label>1.</label><p>
+<italic toggle="yes">The Clinical Team</italic>
+</p><p>It is the responsibility of the pediatric provider and care team to guide the transition process by regularly evaluating readiness and referring the patient and family to suitable resources to address concerns. Using standardized transition checklists and readiness assessments helps the team identify knowledge gaps [<xref rid="ppul71780-bib-0007" ref-type="bibr">7</xref>]. In addition to providing the medical background (the ‘what’) of the disease, it is also important for the provider to help foster a sense of self‐efficacy in navigating the healthcare system (the ‘how’). Referrals to mental health providers, care coordinators, and social workers support addressing contributing factors such as mental health issues, career goals, and stressors. Given the limited number of physicians caring for adult patients with PCD, it is crucial to identify an adult provider and team to work with if the pediatric PCD center is not associated with an adult center.</p><p>Given that the clinical presentation of pediatric patients with Primary Ciliary Dyskinesia (PCD) often involves ear and sinus disease, these patients often follow up with Otolaryngology (ENT) specialists in addition to pulmonologists. A recent study has demonstrated that ear disease remains prevalent among adult patients with PCD [<xref rid="ppul71780-bib-0027" ref-type="bibr">27</xref>]. Consequently, involving the ENT physician in the transition process for these patients is imperative.</p><p>The adult healthcare provider and their team also play a significant role, particularly during the later stages of transition, when concerns and apprehensions regarding the initial appointments with the adult healthcare provider may increase. Implementing transition‐specific clinics and designated coordinators, along with maintaining consistent, transparent communication, facilitates a seamless transition to the new clinic and the adult healthcare environment.</p><p>Another suggestion to improve the successful transition to adult care is for combined centers to take the time to develop consistent guidelines across centers. When consistency is not possible, advising patients about differences in care models can help them better advocate for and self‐direct their care. One of the greatest challenges of transition is starting over with a new provider and health system; having both clinical teams acknowledge similarities and differences can help set expectations for patients and families.</p></list-item><list-item><label>2.</label><p>
+<italic toggle="yes">The Caregiver</italic>
+</p><p>Parents or caregivers are responsible for fostering independent behavior in their adolescents, including decision‐making and active involvement throughout the process. A recent study on how parents and caregivers perceive the transition to adulthood for adolescents and young adults with special health care needs found that “my child taking their medications as prescribed” was their top priority. They also preferred to remain actively engaged during their child's shift to adult care [<xref rid="ppul71780-bib-0032" ref-type="bibr">32</xref>].</p></list-item><list-item><label>3.</label><p>
+<italic toggle="yes">The Patient (disease knowledge, self‐efficacy, adherence, and health literacy)</italic>
+</p><p>
+<italic toggle="yes">Disease Knowledge</italic>: Patients need a clear understanding of their diagnosis, the benefits of their current therapies, and the importance of adherence. Lack of knowledge about their disease and treatment is a significant barrier to a successful transition.</p><p>
+<italic toggle="yes">Self‐Efficacy and Advocacy</italic>: Refers to the patient's confidence in their ability to manage their condition, communicate with the healthcare team, and navigate the healthcare and insurance systems. In PCD, fragmented care occurs across multiple specialties. Variable insurance coverage and the additional requirement of durable medical equipment companies for airway clearance therapies contribute to challenges with self‐efficacy and advocacy.</p><p>
+<italic toggle="yes">Adherence and Health Literacy</italic>: Patients need to remain adherent to medical treatment despite competing academic, work, and social demands. Due to the burdens of care, as patients pursue normalcy independently, adherence can become more difficult. In addition, the transition to healthcare occurs at a time when many young adults are struggling with the transition to a more independent lifestyle (college, demanding new careers, moving away from home). Health literacy involves the ability to obtain, process, and understand health information to make informed decisions. In PCD, some challenges include the disease's genetic basis and variability, which lead to complex diagnostic language.</p></list-item></list>
+</p></sec><sec id="ppul71780-sec-0150"><label>5.2</label><title>The 6 Core Elements of Transition</title><p>Got Transition's Six Core Elements of Health Care Transition 3.0 is the widely adopted approach recommended in the 2018 Clinical Report on Health Care Transition from the American Academy of Pediatrics, the American Academy of Family Physicians, and the American College of Physicians [<xref rid="ppul71780-bib-0033" ref-type="bibr">33</xref>]. In this case, for patients with PCD, the Six Core Elements may serve as a framework for a structured, patient‐centered transition. The elements are: 1. Transition and Care Policy, 2. Tracking and Monitoring, 3. Transition Readiness, 4. Transition Planning, 5. Transfer of Care, 6. Transfer Completion [<xref rid="ppul71780-bib-0034" ref-type="bibr">34</xref>, <xref rid="ppul71780-bib-0035" ref-type="bibr">35</xref>]. Table <xref rid="ppul71780-tbl-0001" ref-type="table">1</xref> presents a quick‐reference suggested guide to the 6 core elements of transition for patients with PCD. A checklist adapted from established transition readiness frameworks (CF RISE, TRAQ, and national transition guidelines), designed for longitudinal use with progressive skill acquisition across adolescence and tailored to the multisystem needs of patients with Primary Ciliary Dyskinesia (PCD), is available in the Table <xref rid="ppul71780-suppl-0001" ref-type="supplementary-material">S1</xref>.
+<list list-type="simple"><list-item><label>1.</label><p>
+<italic toggle="yes">Transition and Care Policy</italic>
+</p><p>Develop a written transition policy for the PCD clinic that explains the practice's approach to transition and outlines how the care team will support patients and families during this process, assigning specific roles to the youth, the caregiver, and the pediatric and adult healthcare teams.
+<list list-type="simple"><list-item><label>a.</label><p>Describe who will lead the transition process (pediatric pulmonologist, care coordinator, nurse)</p></list-item><list-item><label>b.</label><p>Include in the policy a description of how PCD‐specific needs will be addressed (needs for regular chest physiotherapy, ENT and audiology care, fertility counseling, sinus and lung imaging, microbiology, etc.). During this time, it is helpful to map out all the steps for transitioning from pediatric to adult care and to institute a standardized progression for each patient. Okumura and Kleinhenz developed a 10‐step checklist of minimal requirements that a patient and family should be able to meet by the time of transition in the setting of Cystic Fibrosis care [<xref rid="ppul71780-bib-0043" ref-type="bibr">43</xref>]. We have modified this checklist to apply to the transition model of patients with PCD.</p></list-item><list-item><label>c.</label><p>Share the policy starting between ages 12 and 14 with patients, caregivers, and prospective adult care providers to ensure clear communication and transparency.</p></list-item></list>
+</p></list-item></list>
+</p><table-wrap position="float" id="ppul71780-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>6 Core elements of transition‐ Quick reference guide.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Transition element</th><th align="center" valign="bottom" rowspan="1" colspan="1">Key actions</th><th align="center" valign="bottom" rowspan="1" colspan="1">PCD‐Specific considerations</th><th align="center" valign="bottom" rowspan="1" colspan="1">Examples of metrics/Outputs</th><th align="center" valign="bottom" rowspan="1" colspan="1">Roles and responsibilities</th><th align="center" valign="bottom" rowspan="1" colspan="1">References</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Transition &amp; Care policy</td><td align="left" valign="top" rowspan="1" colspan="1">Written transition policy; define roles; identify transition lead; share policy ages 12–14</td><td align="left" valign="top" rowspan="1" colspan="1">Airway clearance, ENT/audiology, fertility counseling, imaging, microbiology</td><td align="left" valign="top" rowspan="1" colspan="1">Policy document; standardized checklist; early dissemination</td><td align="left" valign="top" rowspan="1" colspan="1">Clinical care team</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71780-bib-0034" ref-type="bibr">34</xref>]</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Tracking &amp; Monitoring</td><td align="left" valign="top" rowspan="1" colspan="1">Registry of transition‐aged youth; EMR tracking; milestone monitoring</td><td align="left" valign="top" rowspan="1" colspan="1">FEV1, exacerbations, sputum cultures, ENT/audiology, fertility, multispecialty care</td><td align="left" valign="top" rowspan="1" colspan="1">Registry completion; time to adult visit; continuity metrics</td><td align="left" valign="top" rowspan="1" colspan="1">Clinical care team</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71780-bib-0025" ref-type="bibr">25</xref>]</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Transition readiness</td><td align="left" valign="top" rowspan="1" colspan="1">Assess readiness ages 14–16; evaluate self‐management and advocacy; targeted education</td><td align="left" valign="top" rowspan="1" colspan="1">PCD knowledge; airway clearance devices; infection recognition; medication management</td><td align="left" valign="top" rowspan="1" colspan="1">TRAQ scores; milestone checklists; education documentation</td><td align="left" valign="top" rowspan="1" colspan="1">Clinical care team‐ facilitator</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71780-bib-0007" ref-type="bibr">7</xref>, <xref rid="ppul71780-bib-0036" ref-type="bibr">36</xref>, <xref rid="ppul71780-bib-0037" ref-type="bibr">37</xref>, <xref rid="ppul71780-bib-0038" ref-type="bibr">38</xref>, <xref rid="ppul71780-bib-0039" ref-type="bibr">39</xref>, <xref rid="ppul71780-bib-0040" ref-type="bibr">40</xref>, <xref rid="ppul71780-bib-0041" ref-type="bibr">41</xref>]</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Patient‐ Primary participant</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Caregiver‐ Supportive role</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Transition planning</td><td align="left" valign="top" rowspan="1" colspan="1">Individualized plan; goal setting; legal/insurance planning</td><td align="left" valign="top" rowspan="1" colspan="1">Adult pulmonology, ENT, fertility care; Medicaid/DME planning; college transitions</td><td align="left" valign="top" rowspan="1" colspan="1">Medical summary; emergency plan; insurance counseling</td><td align="left" valign="top" rowspan="1" colspan="1">Clinical care team‐ Developer</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71780-bib-0007" ref-type="bibr">7</xref>, <xref rid="ppul71780-bib-0042" ref-type="bibr">42</xref>]</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Patient‐ Co‐Developer</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Caregiver‐ Advisor</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Transfer of care</td><td align="left" valign="top" rowspan="1" colspan="1">Direct pediatric–adult communication; transfer summaries; promote independence</td><td align="left" valign="top" rowspan="1" colspan="1">Adult providers with PCD or non‐CF bronchiectasis expertise; social supports</td><td align="left" valign="top" rowspan="1" colspan="1">Confirmed adult appointment; transfer letter acknowledged</td><td align="left" valign="top" rowspan="1" colspan="1">Clinical care teams (Pediatric and Adult)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71780-bib-0007" ref-type="bibr">7</xref>]</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Patient‐ Primary role (leads)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Caregiver‐ Supportive role</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Transfer completion</td><td align="left" valign="top" rowspan="1" colspan="1">Confirm adult engagement; pediatric follow‐up 3–6 months; collect feedback</td><td align="left" valign="top" rowspan="1" colspan="1">Ongoing adult pulmonology, ENT, audiology care</td><td align="left" valign="top" rowspan="1" colspan="1">Follow‐up confirmation; satisfaction surveys</td><td align="left" valign="top" rowspan="1" colspan="1">Clinical care team Adult (primary role)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71780-bib-0007" ref-type="bibr">7</xref>, <xref rid="ppul71780-bib-0025" ref-type="bibr">25</xref>]</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Clinical Care team Pediatric (safety check)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Patient and Caregiver (completers)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>
+<list list-type="simple"><list-item><label>2.</label><p>
+<italic toggle="yes">Tracking and Monitoring</italic>
+</p><p>Once the policy is established, tracking and monitoring are essential throughout the process. Identifying transition‐aged youth allows for tracking receipt of the process. For PCD, where disease management is complex and individualized, this step helps maintain continuity and prevent lapses in care [<xref rid="ppul71780-bib-0025" ref-type="bibr">25</xref>].
+<list list-type="simple"><list-item><label>a.</label><p>Maintain a registry or list of all patients approaching transition age, systematically tracking their progress and, ideally, integrating these data into the electronic medical record (EMR).</p></list-item><list-item><label>b.</label><p>Track key milestones such as when transition conversations were initiated, whether a clinical summary and passport summary have been created, the first adult care referral, and the first adult care visit.</p></list-item><list-item><label>c.</label><p>Track PCD‐specific clinical information: lung function (FEV1), frequency of pulmonary exacerbations, adherence, sputum culture results, ENT/audiology status, fertility counseling, and any other specialties involved in care, such as GI.</p></list-item><list-item><label>d.</label><p>Use data over time to determine if transition interventions improve continuity and outcomes.</p></list-item></list>
+</p></list-item><list-item><label>3.</label><p>
+<italic toggle="yes">Transition Readiness</italic>
+</p><p>Assessing readiness is an essential step in the transition process. Narrative reviews of transitioning from chronic illnesses highlight that transition is a process, not a one‐time event, and that early, repeated preparation helps prevent poor outcomes [<xref rid="ppul71780-bib-0036" ref-type="bibr">36</xref>].</p><p>The transition team provides education and resources on the necessary skills identified through transition readiness assessments. Few assessments of readiness exist, with the most well‐known being the Transition Readiness Assessment Questionnaire (TRAQ) [<xref rid="ppul71780-bib-0038" ref-type="bibr">38</xref>]. By systematically evaluating key areas such as self‐management (e.g., understanding medications, making appointments) and self‐advocacy (e.g., communicating with providers), the TRAQ identifies both strengths and gaps in a patient's readiness for transition [<xref rid="ppul71780-bib-0038" ref-type="bibr">38</xref>]. This allows healthcare providers, patients, and families to tailor education and interventions to meet specific needs, rather than using a one‐size‐fits‐all approach.</p><p>Other iterations of transition readiness involve the patient maintaining a continuous checklist of responsibility milestones they should complete (e.g., ‘I can describe how my disability or health condition affects my daily life’) [<xref rid="ppul71780-bib-0039" ref-type="bibr">39</xref>]. The fundamental principles of transition readiness have been adapted for other chronic disease populations, such as IBD [<xref rid="ppul71780-bib-0040" ref-type="bibr">40</xref>]. The North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition (NASPGHAN) has issued recommendations for providers on evaluating transition readiness based on expert consensus. Their guidelines include seeing adolescent patients without their caregivers to promote independence, providing all relevant medical records to the adult provider to ensure a smoother transfer of medical information, and allowing flexibility in transition timing tailored to the patient's readiness [<xref rid="ppul71780-bib-0041" ref-type="bibr">41</xref>]. As outlined by Menon and Afzali, many other efforts aim to facilitate the pediatric‐to‐adult transition, including the American College of Physicians' “Pediatric to Adult Care Transitions Initiative,” which is developing disease‐specific transition toolkits. However, a specific one for PCD does not yet exist [<xref rid="ppul71780-bib-0007" ref-type="bibr">7</xref>].
+<list list-type="simple"><list-item><label>a.</label><p>Starting between the ages of 14 and 16, consider the patient's developmental stage and begin assessing the patient's knowledge of PCD and self‐management skills. For example, evaluate their understanding of their diagnosis and the long‐term disease implications, such as progression of oto‐sino‐pulmonary disease and fertility.</p></list-item><list-item><label>b.</label><p>Assess psychosocial readiness, including awareness of differences in adult care.</p></list-item><list-item><label>c.</label><p>Evaluate the patient's competence in medication management, including the rationale of therapies, airway clearance routine, including different options for chest physiotherapy (high frequency chest wall oscillation, oscillating Positive Expiratory Pressure (PEP) devices, etc.), handling symptoms, scheduling appointments, calling the provider's office for guidance, symptom management, questions, and refill requests. Provide ongoing targeted education (airway clearance, use of nebulizers, understanding microbiology results and importance, immunizations, sinus care.</p><p>and how to discuss with youth and caregivers their self‐care needs, and how to utilize healthcare services.</p></list-item><list-item><label>d.</label><p>Identify and address potential barriers to transition, recognize disease‐related knowledge gaps (such as developmental and psychosocial obstacles), and review the complexities of an individual's disease burden. For PCD patients, this might include learning airway clearance techniques, recognizing signs of infection, and understanding the importance of routine monitoring. [<xref rid="ppul71780-bib-0007" ref-type="bibr">7</xref>, <xref rid="ppul71780-bib-0025" ref-type="bibr">25</xref>],</p></list-item></list>
+</p></list-item></list>
+</p><p>
+<list list-type="simple"><list-item><label>4.</label><p>
+<italic toggle="yes">Transition Planning</italic>
+</p><p>Transition planning involves developing a comprehensive, personalized plan that includes the youth's goals and prioritized actions, as well as legal changes in decision‐making, privacy, consent, self‐advocacy, and access to information. Proper goal setting, outlining specific actions, delegating responsibilities between youth and caregiver, and setting a timeline for each goal are essential components of this stage. Planning with youths and caregivers to optimize the timing of transfer is also ongoing. It is also an opportunity to transfer medical summaries, emergency care instructions, and discussions about legal and insurance issues. For PCD, this plan should address the need for ongoing respiratory, ENT, and fertility care, and identify adult providers with expertise in PCD or related disorders. Menon and Afzali also comment in their work that they use a patient navigator to help organize the adult transition, and other studies have reported the utility of having a designated transition coordinator. [<xref rid="ppul71780-bib-0007" ref-type="bibr">7</xref>, <xref rid="ppul71780-bib-0042" ref-type="bibr">42</xref>],
+<list list-type="simple"><list-item><label>a.</label><p>Create a PCD‐specific medical care summary and an emergency care plan to accompany the patient during transfer to adult care. It should include diagnosis details when available, genetic variants, ciliary transmission electron microscopy (TEM) results, high speed video microscopy results, lung function trends, history of pulmonary exacerbations/hospitalizations, airway clearance regimen (frequency, type of physiotherapy, devices), immunization history, respiratory cultures (including organisms and sensitivities), ENT disease history, audiology results, fertility counseling, current medications and doses, allergy and surgical history. Diagnostic confirmation makes it easier for adult clinicians and new plans to justify ongoing coverage.</p></list-item><list-item><label>b.</label><p>Include complications, side effects of any therapies, or less common associated co‐morbidities, such as bleeding with certain mucolytics, a history of pneumothorax, cholesteatoma, or hydrocephalus.</p></list-item><list-item><label>c.</label><p>Start insurance literacy and benefits counseling early. For example, what is Medicaid versus CHIP versus commercial, how to find in‐network adult pulmonologists and ENTs, how prior authorization works for airway clearance devices, nebulized medications, and surgeries.</p></list-item><list-item><label>d.</label><p>Flag PCD patients who are on Medicaid by ages 17‐18 and work with social work and benefits staff to map out when EPSDT and child eligibility end in your state. Identify adult eligibility pathways (SSI, waiver expansion) applicable to that family. Initiate redetermination applications before aging out to avoid a coverage gap.</p></list-item><list-item><label>e.</label><p>For patients going to college out of state or moving, check the new state's adult Medicaid coverage for respiratory durable medical equipment (DME), ENT, hearing, and preferred drug lists, anticipate which therapies will need a new prior authorization or may not be covered, and when possible, plan for a bridge to include extra supplies.</p></list-item><list-item><label>f.</label><p>Define a transition plan of care with goals and guidelines. For example, by age 17, schedule the patient's first adult pulmonology visit; by age 18, establish ENT/audiology care; and by age 20, provide fertility counseling.</p></list-item></list>
+</p></list-item><list-item><label>5.</label><p>
+<italic toggle="yes">Transfer of Care</italic>
+</p><p>The actual transfer of care is carefully coordinated. Pediatric and adult providers communicate directly, sharing detailed medical histories and treatment plans. The patient and family are supported in establishing new relationships with adult providers and in arranging pre‐transfer visits to ensure a smooth handoff rather than an abrupt break.
+<list list-type="simple"><list-item><label>a.</label><p>Ensure that the adult care team has access to clinicians experienced with PCD. When an adult PCD‐accredited center is not available, identify adult pulmonologists with experience in non‐CF bronchiectasis and/or rare lung diseases, as well as adult ENT, audiology, and fertility providers. PCD is a rare disease, so this may require referral to a specialized center rather than general adult pulmonary practices</p></list-item><list-item><label>b.</label><p>In addition to the medical summary, transfer patient and caregiver contact information, proffered airway clearance regimen, social challenges in care such as transportation, support system, etc.</p></list-item><list-item><label>c.</label><p>Confirm the date for the first adult clinician appointment with the transition team. Best practices recommend preparing a letter with the transfer package, sending it to the adult clinician, and confirming receipt. It is also a good opportunity to let the patient schedule their own appointment and to hold some initial appointments without the caregiver, if possible. Ideally, the patient should be able to pick up their own medications from the pharmacy and request refills.</p></list-item></list>
+</p></list-item><list-item><label>6.</label><p>
+<italic toggle="yes">Transfer Completion</italic>
+</p><p>Finally, after the first visit with the adult provider, verify that the transfer is complete, ensuring that follow‐up has been established with the adult pulmonologist, ENT, and other required specialists.
+<list list-type="simple"><list-item><label>a.</label><p>The pediatric team follows up within 3 to 6 months to confirm that the young adult has successfully engaged with their new care team and to address any lingering questions or barriers. It is also helpful for the pediatric team to hold multidisciplinary meetings to assess progress and to discuss medical changes with the patient and family.</p></list-item><list-item><label>b.</label><p>Feedback from patients and families is used to improve the process for future transitions. To do this, a survey can be sent to both the patient and their family to assess how well the transition went. Some areas to consider include the helpfulness of medical surveys, communication gaps, gaps in adult care, and any other additional support.</p></list-item></list>
+</p></list-item></list>
+</p><p>For PCD patients, applying these six elements helps address the unique challenges of living with a rare, multisystem disease. It supports identity development, encourages independence, and creates a dependable support network as they transition into adulthood—factors shown to be essential for a successful transition and continued health.</p><p>An ideal longitudinal transition process begins in early childhood with introduction to specialty care and early transition planning, incorporating progressively increasing responsibility across developmental stages. Although many patients experience delayed diagnosis and may establish care with a PCD provider at older ages, this framework remains adaptable and can be flexibly applied to meet each patient's developmental level and individual needs.</p></sec></sec><sec id="ppul71780-sec-0160"><label>6</label><title>Future Directions</title><p>To the best of our knowledge, this is one of two articles to explore barriers and limitations to pediatric PCD transition care and the first to propose a transition model for pediatric PCD patients transitioning to adult care. The appropriate transition model for this population should be established through future research that examines the outcomes of this process and ensures that input from pediatric and adult patients and their families is considered when implementing generalized transition models. Given the limited number of adult centers, transition processes will need to account for community and local resources. Pediatric providers caring for this population will need to play an active role in educating and engaging the adult health care team to develop these transition models in ways that are sustainable, acceptable to the health care team, and, most importantly, to the patient population.</p></sec><sec id="ppul71780-sec-0170"><title>Author Contributions</title><p>
+<bold>Abel De Castro:</bold> investigation, writing – original draft, writing – review and editing, formal analysis, data curation. <bold>Melanie Sue Collins:</bold> writing – review and editing, data curation, formal analysis. <bold>Raksha Jain:</bold> conceptualization, writing – review and editing, data curation, formal analysis, investigation. <bold>Jennifer B. Walsh:</bold> writing – review and editing. <bold>Juliana Alba‐Suárez:</bold> writing – review and editing, data curation, formal analysis, investigation. <bold>Yadira M. Rivera‐Sánchez:</bold> conceptualization, investigation, writing – review and editing, writing – original draft, formal analysis, supervision, data curation, project administration.</p></sec><sec id="ppul71780-sec-0190"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="ppul71780-sec-0280"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="ppul71780-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Supporting File 1
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-61-0-s002.docx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="ppul71780-suppl-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Supporting File 2
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-61-0-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="ppul71780-sec-0180"><title>Acknowledgments</title><p>The authors would like to thank the nurses, respiratory therapists, coordinators, social workers, and ancillary staff for their excellence and compassion in patient care. Most importantly, we would like to thank our patients, who allow us the privilege of caring for them. A special thanks to Ms. Monique Purdon for her invaluable caretaker perspective.</p></ack><sec sec-type="data-availability" id="ppul71780-sec-0210"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="ppul71780-bibl-0001"><title>References</title><ref id="ppul71780-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul71780-cit-0001">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kinghorn</surname>
+</string-name>, et al., “<article-title>European Respiratory Society and American Thoracic Society Guidelines for the Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>66</volume>, no. <issue>6</issue> (<year>2025</year>): <elocation-id>2500745</elocation-id>.<pub-id pub-id-type="pmid">41005984</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00745-2025</pub-id><pub-id pub-id-type="pmcid">PMC13101888</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0002"><label>2</label><mixed-citation publication-type="miscellaneous" id="ppul71780-cit-0002">
+<string-name name-style="western">
+<given-names>T. N. A. A. A. H. G.</given-names>
+<surname>Transition</surname>
+</string-name>. <article-title>Policy Brief on Medicaid &amp; CHIP: Recommendations to Assist Youth and Young Adults With Disabilities Aging Out of Medicaid &amp; CHIP</article-title>. In:May 2024; Updated July <year>2024</year>.</mixed-citation></ref><ref id="ppul71780-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul71780-cit-0003">
+<string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>O'Connor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Horani</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, “<article-title>Progress in Diagnosing Primary Ciliary Dyskinesia: The North American Perspective</article-title>,” <source>Diagnostics</source>
+<volume>11</volume>, no. <issue>7</issue> (<year>2021</year>): <fpage>1278</fpage>.<pub-id pub-id-type="pmid">34359360</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/diagnostics11071278</pub-id><pub-id pub-id-type="pmcid">PMC8304305</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul71780-cit-0004">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Griffin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wheway</surname>
+</string-name>, et al., “<article-title>Genome Sequencing Reveals Underdiagnosis of Primary Ciliary Dyskinesia in Bronchiectasis</article-title>,” <source>European Respiratory Journal</source>
+<volume>60</volume>, no. <issue>5</issue> (<year>2022</year>): <elocation-id>2200176</elocation-id>.<pub-id pub-id-type="pmid">35728977</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00176-2022</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul71780-cit-0005">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Pennarun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Escudier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Chapelin</surname>
+</string-name>, et al., “<article-title>Loss‐of‐Function Mutations in a Human Gene Related to Chlamydomonas Reinhardtii Dynein IC78 Result in Primary Ciliary Dyskinesia</article-title>,” <source>American Journal of Human Genetics</source>
+<volume>65</volume>, no. <issue>6</issue> (<year>1999</year>): <fpage>1508</fpage>–<lpage>1519</lpage>.<pub-id pub-id-type="pmid">10577904</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1086/302683</pub-id><pub-id pub-id-type="pmcid">PMC1288361</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul71780-cit-0006">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Paff</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Omran</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Nielsen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. G.</given-names>
+<surname>Haarman</surname>
+</string-name>, “<article-title>Current and Future Treatments in Primary Ciliary Dyskinesia</article-title>,” <source>International Journal of Molecular Sciences</source>
+<volume>22</volume>, no. <issue>18</issue> (<year>2021</year>): <elocation-id>9834</elocation-id>.<pub-id pub-id-type="pmid">34575997</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ijms22189834</pub-id><pub-id pub-id-type="pmcid">PMC8470068</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul71780-cit-0007">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Menon</surname>
+</string-name> and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Afzali</surname>
+</string-name>, “<article-title>Inflammatory Bowel Disease: A Practical Path to Transitioning From Pediatric to Adult Care</article-title>,” <source>American Journal of Gastroenterology</source>
+<volume>114</volume>, no. <issue>9</issue> (<year>2019</year>): <fpage>1432</fpage>–<lpage>1440</lpage>.<pub-id pub-id-type="pmid">30985298</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.14309/ajg.0000000000000222</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul71780-cit-0008">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lanzkron</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. S.</given-names>
+<surname>Sawicki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Hassell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Konstan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. I.</given-names>
+<surname>Liem</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>McColley</surname>
+</string-name>, “<article-title>Transition to Adulthood and Adult Health Care for Patients With Sickle Cell Disease or Cystic Fibrosis: Current Practices and Research Priorities</article-title>,” <source>Journal of Clinical and Translational Science</source>
+<volume>2</volume>, no. <issue>5</issue> (<year>2018</year>): <fpage>334</fpage>–<lpage>342</lpage>.<pub-id pub-id-type="pmid">30828476</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/cts.2018.338</pub-id><pub-id pub-id-type="pmcid">PMC6390387</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0009"><label>9</label><mixed-citation publication-type="miscellaneous" id="ppul71780-cit-0009">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Foundation</surname>
+</string-name> PCD Foundation: What Are Clinical Centers. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.pcdfoundation.org/what-are-clinical-centers" ext-link-type="uri">https://www.pcdfoundation.org/what-are-clinical-centers</ext-link>.</mixed-citation></ref><ref id="ppul71780-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul71780-cit-0010">
+<string-name name-style="western">
+<given-names>A. P. R.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Dixon</surname>
+</string-name>, et al., “<article-title>Primary Ciliary Dyskinesia</article-title>,” <source>Seminars in Respiratory and Critical Care Medicine</source>
+<volume>37</volume>, no. <issue>3</issue> (<year>2016</year>): <fpage>343</fpage>–<lpage>356</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1055/s-0041-1730919</pub-id><pub-id pub-id-type="pmid">34261178</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul71780-cit-0011">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Ortiz‐Farìas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Rodríguez‐Guzmán</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cortes‐Telles</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Figueroa‐Hurtado</surname>
+</string-name>, “<article-title>Delayed Diagnosis of Primary Ciliary Dyskinesia in Low‐Middle‐Income Countries: The Clinical Value of Nasal Nitric Oxide</article-title>,” <source>Cureus</source>
+<volume>16</volume>, no. <issue>10</issue> (<year>2024</year>): <elocation-id>e71888</elocation-id>.<pub-id pub-id-type="pmid">39564026</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.7759/cureus.71888</pub-id><pub-id pub-id-type="pmcid">PMC11576054</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul71780-cit-0012">
+<string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>O'Connor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Mosquera</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Metjian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Marmor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. N.</given-names>
+<surname>Olivier</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, “<article-title>Primary Ciliary Dyskinesia</article-title>,” <source>CHEST Pulmonary</source>
+<volume>1</volume>, no. <issue>1</issue> (<year>2023</year>): <elocation-id>1000004</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.chpulm.2023.100004</pub-id><pub-id pub-id-type="pmcid">PMC13417580</pub-id><pub-id pub-id-type="pmid">42548335</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul71780-cit-0013">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Newman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chopra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Dossett</surname>
+</string-name>, et al., “<article-title>The Impact of Primary Ciliary Dyskinesia on Female and Male Fertility: A Narrative Review</article-title>,” <source>Human Reproduction Update</source>
+<volume>29</volume>, no. <issue>3</issue> (<year>2023</year>): <fpage>347</fpage>–<lpage>367</lpage>.<pub-id pub-id-type="pmid">36721921</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/humupd/dmad003</pub-id><pub-id pub-id-type="pmcid">PMC10152180</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul71780-cit-0014">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Yuan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Peng</surname>
+</string-name>, et al., “<article-title>Motile Cilia of the Male Reproductive System Require miR‐34/miR‐449 for Development and Function to Generate Luminal Turbulence</article-title>,” <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<volume>116</volume>, no. <issue>9</issue> (<year>2019</year>): <fpage>3584</fpage>–<lpage>3593</lpage>.<pub-id pub-id-type="pmid">30659149</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1817018116</pub-id><pub-id pub-id-type="pmcid">PMC6397547</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul71780-cit-0015">
+<string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Vanaken</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Bassinet</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boon</surname>
+</string-name>, et al., “<article-title>Infertility in an Adult Cohort With Primary Ciliary Dyskinesia: Phenotype‐Gene Association</article-title>,” <source>European Respiratory Journal</source>
+<volume>50</volume>, no. <issue>5</issue> (<year>2017</year>): <elocation-id>1700314</elocation-id>.<pub-id pub-id-type="pmid">29122913</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00314-2017</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul71780-cit-0016">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Bleau</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Richer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bousquet</surname>
+</string-name>, “<article-title>Absence of Dynein Arms in Cilia of Endocervical Cells in a Fertile Woman</article-title>,” <source>Fertility and Sterility</source>
+<volume>30</volume>, no. <issue>3</issue> (<year>1978</year>): <fpage>362</fpage>–<lpage>363</lpage>.<pub-id pub-id-type="pmid">152208</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0015-0282(16)43526-0</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul71780-cit-0017">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Raidt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Werner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Menchen</surname>
+</string-name>, et al., “<article-title>Ciliary Function and Motor Protein Composition of Human Fallopian Tubes</article-title>,” <source>Human Reproduction</source>
+<volume>30</volume>, no. <issue>12</issue> (<year>2015</year>): <fpage>2871</fpage>–<lpage>2880</lpage>.<pub-id pub-id-type="pmid">26373788</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/humrep/dev227</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul71780-cit-0018">
+<string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Halbert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Patton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. W.</given-names>
+<surname>Zarutskie</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Soules</surname>
+</string-name>, “<article-title>Function and Structure of Cilia in the Fallopian Tube of an Infertile Woman With Kartagener's Syndrome</article-title>,” <source>Human Reproduction</source>
+<volume>12</volume>, no. <issue>1</issue> (<year>1997</year>): <fpage>55</fpage>–<lpage>58</lpage>.<pub-id pub-id-type="pmid">9043902</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/humrep/12.1.55</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul71780-cit-0019">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Blyth</surname>
+</string-name> and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Wellesley</surname>
+</string-name>, “<article-title>Ectopic Pregnancy in Primary Ciliary Dyskinesia</article-title>,” <source>Journal of Obstetrics and Gynaecology</source>
+<volume>28</volume>, no. <issue>3</issue> (<year>2008</year>): <fpage>358</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/01443610802058742</pub-id><pub-id pub-id-type="pmid">18569496</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul71780-cit-0020">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Duff</surname>
+</string-name>, “<article-title>Depression in Cystic Fibrosis; Implications of The International Depression/Anxiety Epidemiological Study (TIDES) in Cystic Fibrosis</article-title>,” <source>Paediatric Respiratory Reviews</source>
+<volume>16 Suppl 1</volume> (<year>2015</year>): <fpage>2</fpage>–<lpage>5</lpage>.<pub-id pub-id-type="pmid">26410281</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.prrv.2015.07.006</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul71780-cit-0021">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Verkleij</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Appelman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Altenburg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Twisk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Quittner</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Haarman</surname>
+</string-name>, “<article-title>Anxiety and Depression in Dutch Patients With Primary Ciliary Dyskinesia and Their Caregivers: Associations With Health‐Related Quality of Life</article-title>,” <source>ERJ Open Research</source>
+<volume>7</volume>, no. <issue>4</issue> (<year>2021</year>): <elocation-id>00274‐2021</elocation-id>.<pub-id pub-id-type="pmid">34708110</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/23120541.00274-2021</pub-id><pub-id pub-id-type="pmcid">PMC8542938</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul71780-cit-0022">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Graziano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Ullmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Rusciano</surname>
+</string-name>, et al., “<article-title>Comparison of Mental Health in Individuals With Primary Ciliary Dyskinesia, Cystic Fibrosis, and Parent Caregivers</article-title>,” <source>Respiratory Medicine</source>
+<volume>207</volume> (<year>2023</year>): <elocation-id>107095</elocation-id>.<pub-id pub-id-type="pmid">36572068</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rmed.2022.107095</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul71780-cit-0023">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Noij</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Haarman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hashimoto</surname>
+</string-name>, et al., “<article-title>Depression, Anxiety, and Resilience During COVID‐19 in Dutch Patients With Cystic Fibrosis or Primary Ciliary Dyskinesia and Their Caregivers</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>58</volume>, no. <issue>7</issue> (<year>2023</year>): <fpage>2025</fpage>–<lpage>2034</lpage>.<pub-id pub-id-type="pmid">37083207</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.26427</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul71780-cit-0024">
+<string-name name-style="western">
+<given-names>M. P.</given-names>
+<surname>Riccio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Borrelli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. T.</given-names>
+<surname>Fioretti</surname>
+</string-name>, et al., “<article-title>Is Quarantine for COVID‐19 Pandemic Associated With Psychological Burden in Primary Ciliary Dyskinesia?</article-title>,” <source>International Journal of Environmental Research and Public Health</source>
+<volume>17</volume>, no. <issue>21</issue> (<year>2020</year>): <elocation-id>8099</elocation-id>.<pub-id pub-id-type="pmid">33153080</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ijerph17218099</pub-id><pub-id pub-id-type="pmcid">PMC7663033</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul71780-cit-0025">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Dore</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. E.</given-names>
+<surname>Nizza</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. M.</given-names>
+<surname>Mitchison</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Lewis</surname>
+</string-name>, “<article-title>Don't Let It Hold You Back' ‐ The Experience of Transition to Adulthood in Young People With Primary Ciliary Dyskinesia: An Interpretative Phenomenological Analysis</article-title>,” <source>Journal of Health Psychology</source>
+<volume>29</volume>, no. <issue>9</issue> (<year>2024</year>): <fpage>1029</fpage>–<lpage>1045</lpage>.<pub-id pub-id-type="pmid">38282372</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/13591053231223912</pub-id><pub-id pub-id-type="pmcid">PMC11301960</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="ppul71780-cit-0026">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Tuchman</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Schwartz</surname>
+</string-name>, “<article-title>Health Outcomes Associated With Transition From Pediatric to Adult Cystic Fibrosis Care</article-title>,” <source>Pediatrics</source>
+<volume>132</volume>, no. <issue>5</issue> (<year>2013</year>): <fpage>847</fpage>–<lpage>853</lpage>.<pub-id pub-id-type="pmid">24144711</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1542/peds.2013-1463</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="ppul71780-cit-0027">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. T.</given-names>
+<surname>Lam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Alexandru</surname>
+</string-name>, et al., “<article-title>Characteristics of Otologic Disease Among Patients With Primary Ciliary Dyskinesia</article-title>,” <source>JAMA Otolaryngology–Head &amp; Neck Surgery</source>
+<volume>149</volume>, no. <issue>7</issue> (<year>2023</year>): <fpage>587</fpage>–<lpage>596</lpage>.<pub-id pub-id-type="pmid">37166807</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jamaoto.2023.0841</pub-id><pub-id pub-id-type="pmcid">PMC10176184</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="ppul71780-cit-0028">
+<string-name name-style="western">
+<given-names>D. V.</given-names>
+<surname>Murrell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>Enzler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Bretz</surname>
+</string-name>, et al., “<article-title>The Impact of Insurance on Adolescent Transition to Adult Care</article-title>,” <source>Health Care Transit</source>
+<volume>3</volume> (<year>2025</year>): <elocation-id>100108</elocation-id>.<pub-id pub-id-type="pmid">40613028</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.hctj.2025.100108</pub-id><pub-id pub-id-type="pmcid">PMC12226033</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="ppul71780-cit-0029">
+<string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Ilango</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O. R.</given-names>
+<surname>Sappenfield</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Lebrun‐Harris</surname>
+</string-name>, et al., “<article-title>Disparities in Health Care Transition Preparation Among US Youth</article-title>,” <source>Pediatrics</source>
+<volume>156</volume>, no. <issue>4</issue> (<year>2025</year>): <elocation-id>2024066905</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1542/peds.2024-066905</pub-id><pub-id pub-id-type="pmid">40953840</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="ppul71780-cit-0030">
+<string-name name-style="western">
+<given-names>B. P. D.</given-names>
+<surname>Inusa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. E.</given-names>
+<surname>Stewart</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mathurin‐Charles</surname>
+</string-name>, et al., “<article-title>Paediatric to Adult Transition Care for Patients With Sickle Cell Disease: A Global Perspective</article-title>,” <source>Lancet Haematology</source>
+<volume>7</volume>, no. <issue>4</issue> (<year>2020</year>): <fpage>e329</fpage>–<lpage>e341</lpage>.<pub-id pub-id-type="pmid">32220342</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2352-3026(20)30036-3</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0031"><label>31</label><mixed-citation publication-type="miscellaneous" id="ppul71780-cit-0031">
+<collab collab-type="authors">Corporate Author: Society for Adolescent Health and Medicine</collab>
+, Transition to Adulthood for Youth With Chronic Conditions and Special Health Care Needs. <italic toggle="yes">Journal of Adolescent Health</italic>. <year>2020</year>;66(5):631‐634.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jadohealth.2020.02.006</pub-id><pub-id pub-id-type="pmid">32331627</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="ppul71780-cit-0032">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Dave</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Betz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Munce</surname>
+</string-name>, et al., “<article-title>Caregivers' Perspective on Successful Health Care Transition Outcomes for Adolescents and Young Adults With Special Health Care Needs</article-title>,” <source>Journal of Adolescent Health</source>
+<volume>75</volume>, no. <issue>4</issue> (<year>2024</year>): <fpage>635</fpage>–<lpage>641</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jadohealth.2024.05.007</pub-id><pub-id pub-id-type="pmcid">PMC11410537</pub-id><pub-id pub-id-type="pmid">39007791</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="ppul71780-cit-0033">
+<string-name name-style="western">
+<given-names>P. H.</given-names>
+<surname>White</surname>
+</string-name> and <string-name name-style="western">
+<given-names>W. C.</given-names>
+<surname>Cooley</surname>
+</string-name>
+<collab collab-type="authors">Transitions Clinical Report Authoring Group AAOP, American Academy of Family Physicians, American College Of Physicians</collab>
+<article-title>Supporting the Health Care Transition From Adolescence to Adulthood in the Medical Home</article-title>,” <source>Pediatrics</source>
+<volume>142</volume>, no. <issue>5</issue> (<year>2018</year>): <elocation-id>e20182587</elocation-id>.<pub-id pub-id-type="pmid">30348754</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1542/peds.2018-2587</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0034"><label>34</label><mixed-citation publication-type="miscellaneous" id="ppul71780-cit-0034">
+<collab collab-type="authors">Six Core Elements of Health Care Transition</collab>
+. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.gottransition.org/six-core-elements/" ext-link-type="uri">https://www.gottransition.org/six-core-elements/</ext-link>.</mixed-citation></ref><ref id="ppul71780-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="ppul71780-cit-0035">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Cuomo</surname>
+</string-name> and <string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Rome</surname>
+</string-name>, “<article-title>Translation of the Six Core Elements of Healthcare Transition: A Primary Care Approach</article-title>,” <source>Journal of Adolescent Health</source>
+<volume>60</volume>, no. <issue>2</issue> (<year>2017</year>): <fpage>S77</fpage>–<lpage>S78</lpage>.</mixed-citation></ref><ref id="ppul71780-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="ppul71780-cit-0036">
+<string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Willis</surname>
+</string-name>, “<article-title>Transition From Pediatric to Adult Care for Young Adults With Chronic Respiratory Disease</article-title>,” <source>Respiratory Care</source>
+<volume>65</volume>, no. <issue>12</issue> (<year>2020</year>): <fpage>1916</fpage>–<lpage>1922</lpage>.<pub-id pub-id-type="pmid">32873753</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.4187/respcare.08260</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="ppul71780-cit-0037">
+<string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Wood</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. S.</given-names>
+<surname>Sawicki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Miller</surname>
+</string-name>, et al., “<article-title>The Transition Readiness Assessment Questionnaire (TRAQ): Its Factor Structure, Reliability, and Validity</article-title>,” <source>Acad Pediatr</source>
+<volume>14</volume>, no. <issue>4</issue> (<year>2014</year>): <fpage>415</fpage>–<lpage>422</lpage>.<pub-id pub-id-type="pmid">24976354</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.acap.2014.03.008</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="ppul71780-cit-0038">
+<string-name name-style="western">
+<given-names>G. S.</given-names>
+<surname>Sawicki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Lukens‐Bull</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Yin</surname>
+</string-name>, et al., “<article-title>Measuring the Transition Readiness of Youth With Special Healthcare Needs: Validation of the TRAQ—Transition Readiness Assessment Questionnaire</article-title>,” <source>Journal of Pediatric Psychology</source>
+<volume>36</volume>, no. <issue>2</issue> (<year>2011</year>): <fpage>160</fpage>–<lpage>171</lpage>.<pub-id pub-id-type="pmid">20040605</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jpepsy/jsp128</pub-id><pub-id pub-id-type="pmcid">PMC3415980</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0039"><label>39</label><mixed-citation publication-type="miscellaneous" id="ppul71780-cit-0039">
+<string-name name-style="western">
+<given-names>R. W. R. J.</given-names>
+<surname>Gibson</surname>
+</string-name> and <string-name name-style="western">
+<given-names>N. D.</given-names>
+<surname>Raum</surname>
+</string-name>, “Envisioning my Future,” A Young Person's Guide to Healthcare Transition., ICHP at the University of Florida (<year>2005</year>).</mixed-citation></ref><ref id="ppul71780-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="ppul71780-cit-0040">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tobin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Tompane</surname>
+</string-name>, “<article-title>Clinicians Poorly Assess Health Literacy‐Related Readiness for Transition to Adult Care in Adolescents With Inflammatory Bowel Disease</article-title>,” <source>Clinical Gastroenterology and Hepatology</source>
+<volume>10</volume>, no. <issue>6</issue> (<year>2012</year>): <fpage>626</fpage>–<lpage>632</lpage>.<pub-id pub-id-type="pmid">22387250</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cgh.2012.02.017</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="ppul71780-cit-0041">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Baldassano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Ferry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Griffiths</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Mack</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Markowitz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Winter</surname>
+</string-name>, “<article-title>Transition of the Patient With Inflammatory Bowel Disease From Pediatric to Adult Care: Recommendations of the North American Society for Pediatric Gastroenterology, Hepatology and Nutrition</article-title>,” <source>Journal of Pediatrics Gastroenterology and Nutrition</source>
+<volume>34</volume>, no. <issue>3</issue> (<year>2002</year>): <fpage>245</fpage>–<lpage>248</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/00005176-200203000-00001</pub-id><pub-id pub-id-type="pmid">11964946</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="ppul71780-cit-0042">
+<string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Annunziato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Baisley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Arrato</surname>
+</string-name>, et al., “<article-title>Strangers Headed to a Strange Land? A Pilot Study of Using a Transition Coordinator to Improve Transfer From Pediatric to Adult Services</article-title>,” <source>Journal of Pediatrics</source>
+<volume>163</volume>, no. <issue>6</issue> (<year>2013</year>): <fpage>1628</fpage>–<lpage>1633</lpage>.<pub-id pub-id-type="pmid">23993138</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpeds.2013.07.031</pub-id></mixed-citation></ref><ref id="ppul71780-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="ppul71780-cit-0043">
+<string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Okumura</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Kleinhenz</surname>
+</string-name>, “<article-title>Cystic Fibrosis Transitions of Care: Lessons Learned and Future Directions for Cystic Fibrosis</article-title>,” <source>Clinics in Chest Medicine</source>
+<volume>37</volume>, no. <issue>1</issue> (<year>2016</year>): <fpage>119</fpage>–<lpage>126</lpage>.<pub-id pub-id-type="pmid">26857773</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ccm.2015.11.007</pub-id></mixed-citation></ref></ref-list></back></article>

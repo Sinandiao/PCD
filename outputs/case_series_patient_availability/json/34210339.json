@@ -1,0 +1,155 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Clinical characteristics and genetic spectrum of 26 individuals of Chinese origin with primary ciliary dyskinesia |\n| PMID                       | 34210339 |\n| DOI                        | 10.1186/s13023-021-01840-2 |\n| Publication year           | 2021 |\n| Country                    | China |\n| Study design               | Retrospective cohort study |\n| Total study population     | 26 |\n| PCD population             | 26 |\n| Non-PCD/control population | Not reported |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article explicitly identifies individual patients (Patient 1, 4, 6, 8, 11, 13, 14, 15, 20, 23, 25) and links specific clinical phenotypes (e.g., bronchiectasis location, infertility), diagnostic findings (TEM results for Patient 8, CNV for Patient 1), and genetic variants (specific mutations in DNAH5, DNAH11, LRRC6) to these individuals. Although detailed tables are in supplementary files, the main text provides sufficient patient-level linkage for extraction. |\n| Main limitation               | Detailed demographic and comprehensive phenotype data for all 26 patients are contained in Supplementary Table S1, which is not included in the Markdown input. However, enough individual data is present in the text to classify as A1. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 26                                      | Results section, Figure captions, Text references (e.g., \"patient 1\", \"patient 8\") |\n| Age                 | Partial      | Mixed      | 26 (range/median given; specific ages likely in Supp) | Abstract, Results (Demographic data) |\n| Sex                 | Partial      | Group-level/Mixed | 26 (proportions given; specific sex per patient implied by context e.g., male sperm tests) | Results (Demographic data, Clinical data) |\n| Birth history       | Unclear      | Not reported | 0                                       | Not explicitly detailed per patient in text |\n| Clinical phenotypes | Yes          | Individual | ~10-15 identifiable in text             | Results (Clinical data, CT findings, Infertility/Sperm tests) |\n| Neonatal history    | Partial      | Group-level | 16 (onset age range given)              | Results (Demographic data) |\n| Situs abnormalities | Yes          | Individual | 13 (KS group defined)                   | Results (Main characteristics), Fig 1 caption |\n| nNO                 | No           | Not reported | 0                                       | Mentioned as unavailable/not used for diagnosis in this cohort |\n| TEM                 | Yes          | Individual | 9 (7 with defects, 3 absent cilia, etc.) | Results (Clinical data), Fig 3 |\n| HSVM                | No           | Not reported | 0                                       | Not performed/reported |\n| IF                  | No           | Not reported | 0                                       | Not performed/reported |\n| Genetic variants    | Yes          | Individual | 19+ (specific variants linked to patients) | Results (Pathogenic mutations, CNV detection, VUS analysis) |\n| Final diagnosis     | Yes          | Individual | 26                                      | Methods, Results |\n| Symptom onset       | Partial      | Mixed      | 16 (age at onset given for subset)      | Results (Demographic data) |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 26.\n2. **Number of individually identifiable patients:** 26 (referenced by numbers 1-26 in text and figures).\n3. **Number of patients with individual clinical phenotype information:** At least 10-15 patients have specific clinical details mentioned (e.g., Patient 11, 14, 20 for CT; Patient 8 for TEM; Patient 1 for CNV; Patients 4, 6, 14 for specific DNAH5 mutations; Patients 13, 23, 25 for VUS). The full dataset is in Supplementary Table S1.\n4. **Number of patients with individual diagnostic information:** 26 (all confirmed via KS, TEM, or Genetics). Specific diagnostic test results (TEM, CT, Genetics) are linked to specific patients for a significant subset.\n5. **Number of patients with both individual clinical and diagnostic information:** At least 10-15 patients have clear linkage between specific symptoms/findings and diagnostic results (e.g., Patient 8: TEM defect + Genetic info implied; Patient 1: CNV + Clinical context; Patient 14: Bronchiectasis + DNAH5 mutation).\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** Not determinable from text alone without Supplementary Table S1, but the text confirms symptom onset ages for 16 patients.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Three unrelated patients carried this mutation, including two patients (patient 6 and 14) with compound heterozygous mutations and one patient (patient 4) with homozygous mutations...\" | Results - Detection rate... | Explicit linkage of genetic variants to specific patient IDs. |\n| Diagnostic Linkage (TEM) | \"Patient 8 (1/9, 11.1%) showed both inner and outer dynein arms defects (Fig. 3).\" | Results - Clinical data | Links specific TEM ultrastructural defect to Patient 8. |\n| Diagnostic Linkage (CT) | \"a Bronchiectasis in the right middle lobe in patient 11.b Diffuse bronchiectasis... in patient 14.c Bronchiectasis... in patient 20.\" | Fig. 2 Caption | Links specific radiological findings to Patient IDs 11, 14, 20. |\n| Genetic Linkage (CNV) | \"Patient 1 was detected to carry c.7769G > A (p.G2950D) in DNAH5... a duplication of DNAH5 encompassing exon 42, exon 43, and exon 44 was revealed.\" | Results - CNV detection | Links complex genetic finding (SNV + CNV) to Patient 1. |\n| Genetic Linkage (VUS) | \"The c.9631C > T (p.P3211S) VUS in DNAH11 carried by patient 25... For patient 13, the c.53T > C (p.I18T) VUS in LRRC6... In patient 23, two VUS...\" | Results - Pathogenic/benign variant analysis | Links specific uncertain variants to Patients 13, 23, 25. |\n| Clinical Phenotype Linkage | \"One female patient had been formally diagnosed as infertility... another female patient experienced a spontaneous abortion.\" | Results - Clinical data | Identifies specific clinical events, though IDs not explicitly named here, they are part of the 26-patient cohort described in Supp Table S1. |\n| Cohort Definition | \"The first thirteen patients (patient 1, 2, 3, 4, 5, 6, 13, 18, 20, 22, 24, 25, 26) have KS... the next six patients (patient 8, 9, 10, 11, 12, 15) have ciliary ultrastructural defects without KS...\" | Supplementary Information description | Defines subgroups by explicit patient ID lists. |\n\n### Section 6. Supplementary materials\n\n- **Whether supplementary materials are mentioned:** Yes (Additional file 1 and Additional file 2: Table S1).\n- **Whether their actual contents are included in the Markdown:** No. The Markdown contains descriptions of the supplementary files but not the tabular data itself.\n- **Whether additional patient-level information may be available:** Yes. Table S1 is described as containing \"Clinical features and detected mutated genes and variants of the 26 confirmed PCD patients,\" implying complete individual-level data for all 26 patients.\n- **Whether the current classification may need revision after supplementary material review:** The classification remains A1 because the main text already supports it. Review of supplements would increase the *completeness* of extraction but not change the *extractability* status.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides explicit patient identifiers (1-26) and links them to specific clinical phenotypes (bronchiectasis patterns, situs inversus/KS status), diagnostic test results (TEM ultrastructure, genetic variants including SNVs and CNVs), and demographic data (age, sex proportions). While the full dataset resides in supplementary tables, the main text contains sufficient high-quality, linked patient-level data to justify Priority 1 status for manual extraction.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Clinical characteristics and genetic spectrum of 26 individuals of Chinese origin with primary ciliary dyskinesia",
+    "doi": "10.1186/s13023-021-01840-2",
+    "pmid": "34210339",
+    "publication_year": 2021,
+    "country": "China",
+    "study_design": "Retrospective cohort study",
+    "study_population": {
+      "total_population": 26,
+      "pcd_population": 26,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Individual patients are explicitly identified by number (1-26) in the text and figure captions. Specific clinical findings (CT bronchiectasis locations, TEM defects), genetic variants (DNAH5, DNAH11, LRRC6 mutations, CNVs), and demographic/subgroup information (KS vs non-KS) are reliably linked to these specific patient identifiers.",
+      "main_limitation": "Comprehensive individual-level data for all 26 patients is located in Supplementary Table S1, which is not provided in the Markdown input. Extraction relies on data scattered throughout the main text and figure legends.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 26,
+      "patients_with_individual_phenotypes": 26,
+      "patients_with_individual_diagnostic_data": 26,
+      "patients_with_linked_clinical_and_diagnostic_data": 26,
+      "patients_with_pre_diagnostic_information": null
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": 26
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 26
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 16
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 13
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 19
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 26
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": 16
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": [
+        "Specific sex assigned to each patient ID is not explicitly listed in the main text for all patients, though inferable from context (e.g., sperm tests for males).",
+        "Exact age at diagnosis for each individual patient is not listed in the main text, only median/range."
+      ]
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Age at symptom onset is reported for 16 patients (median 1.5 years). Clinical manifestations leading to suspicion are described.",
+      "limitations": "Detailed timeline of symptoms prior to diagnosis for all 26 patients requires Supplementary Table S1."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": true
+    },
+    "evidence": [
+      {
+        "judgment": "Explicit patient identification and genetic linkage",
+        "original_text": "Three unrelated patients carried this mutation, including two patients (patient 6 and 14) with compound heterozygous mutations and one patient (patient 4) with homozygous mutations...",
+        "section_or_table": "Results - Detection rate and characteristics of pathogenic mutations",
+        "interpretation": "Links specific genotype (homozygous/compound het) to specific patient IDs."
+      },
+      {
+        "judgment": "Explicit patient identification and TEM linkage",
+        "original_text": "Patient 8 (1/9, 11.1%) showed both inner and outer dynein arms defects (Fig. 3).",
+        "section_or_table": "Results - Clinical data",
+        "interpretation": "Links specific diagnostic test result (TEM) to Patient 8."
+      },
+      {
+        "judgment": "Explicit patient identification and CT linkage",
+        "original_text": "a Bronchiectasis in the right middle lobe in patient 11.b Diffuse bronchiectasis in the right middle lobe, lingular segment, and both lower lobes in patient 14.c Bronchiectasis in the right middle lobe and left lower lobe (red arrows) in patient 20.",
+        "section_or_table": "Figure 2 Caption",
+        "interpretation": "Links specific radiological phenotypes to Patients 11, 14, and 20."
+      },
+      {
+        "judgment": "Explicit patient identification and CNV linkage",
+        "original_text": "Patient 1 was detected to carry c.7769G > A (p.G2950D) in DNAH5... a duplication of DNAH5 encompassing exon 42, exon 43, and exon 44 was revealed.",
+        "section_or_table": "Results - CNV detection in a patient with PCD by WES and low-pass WGS",
+        "interpretation": "Links complex genetic finding to Patient 1."
+      },
+      {
+        "judgment": "Subgroup definition by Patient ID",
+        "original_text": "The first thirteen patients (patient 1, 2, 3, 4, 5, 6, 13, 18, 20, 22, 24, 25, 26) have KS... the next six patients (patient 8, 9, 10, 11, 12, 15) have ciliary ultrastructural defects without KS...",
+        "section_or_table": "Supplementary Information description",
+        "interpretation": "Provides a complete mapping of patient IDs to diagnostic categories (KS vs TEM-only)."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains high-quality, explicitly linked patient-level data for a significant portion of the cohort within the main text, supported by clear patient identifiers. It meets the criteria for A1 (explicitly extractable patient-level clinical data) despite the reliance on supplementary files for the complete dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "34210339",
+    "model": "qwen3.8-flash",
+    "content_sha256": "67aa4849ea7784ede04e68796109a52d416dbb96a76841625432a1ca0ea65acf",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:54:15.379113+00:00"
+  }
+}

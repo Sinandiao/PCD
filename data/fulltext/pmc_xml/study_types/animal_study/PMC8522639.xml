@@ -1,0 +1,1698 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Hum Mol Genet</journal-id><journal-id journal-id-type="iso-abbrev">Hum Mol Genet</journal-id><journal-id journal-id-type="pmc-domain-id">740</journal-id><journal-id journal-id-type="pmc-domain">hmg</journal-id><journal-id journal-id-type="nlm-id">9208958</journal-id><journal-id journal-id-type="publisher-id">hmg</journal-id><journal-title-group><journal-title>Human Molecular Genetics</journal-title></journal-title-group><issn pub-type="ppub">0964-6906</issn><issn pub-type="epub">1460-2083</issn><publisher><publisher-name>Oxford University Press</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC8522639</article-id><article-id pub-id-type="pmcid-ver">PMC8522639.1</article-id><article-id pub-id-type="pmcaid">8522639</article-id><article-id pub-id-type="pmcaiid">8522639</article-id><article-id pub-id-type="pmid">34169321</article-id><article-id pub-id-type="doi">10.1093/hmg/ddab171</article-id><article-id pub-id-type="publisher-id">ddab171</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>General Article</subject></subj-group><subj-group subj-group-type="category-taxonomy-collection"><subject>AcademicSubjects/SCI01140</subject></subj-group></article-categories><title-group><article-title>Loss of DRC1 function leads to multiple morphological abnormalities of the
+sperm flagella and male infertility in human and mouse</article-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="J">Jintao</given-names></name><aff>
+<institution>State Key Laboratory of Reproductive Medicine</institution>, Department of
+Histology and Embryology, School of Basic Medical Sciences, Nanjing Medical University,
+Nanjing 211166, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>He</surname><given-names initials="X">Xiaojin</given-names></name><aff>
+<institution>Reproductive Medicine Center</institution>, Department of Obstetrics and
+Gynecology, the First Affiliated Hospital of Anhui Medical University, Hefei 230022,
+<country country="CN">China</country></aff><aff>
+<institution>NHC Key Laboratory of Study on Abnormal Gametes and Reproductive
+Tract</institution>, Anhui Medical University, Hefei 230032, <country country="CN">China</country></aff><xref rid="afn1" ref-type="author-notes"/></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0009-3839</contrib-id><name name-style="western"><surname>Wu</surname><given-names initials="H">Huan</given-names></name><aff>
+<institution>Reproductive Medicine Center</institution>, Department of Obstetrics and
+Gynecology, the First Affiliated Hospital of Anhui Medical University, Hefei 230022,
+<country country="CN">China</country></aff><aff>
+<institution>NHC Key Laboratory of Study on Abnormal Gametes and Reproductive
+Tract</institution>, Anhui Medical University, Hefei 230032, <country country="CN">China</country></aff><xref rid="afn1" ref-type="author-notes"/></contrib><contrib contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="X">Xin</given-names></name><aff>
+<institution>State Key Laboratory of Reproductive Medicine</institution>, Department of
+Histology and Embryology, School of Basic Medical Sciences, Nanjing Medical University,
+Nanjing 211166, <country country="CN">China</country></aff><xref rid="afn1" ref-type="author-notes"/></contrib><contrib contrib-type="author"><name name-style="western"><surname>Yang</surname><given-names initials="S">Shenmin</given-names></name><aff>
+<institution>State Key Laboratory of Reproductive Medicine</institution>, Center for
+Reproduction and Genetics, Suzhou Hospital Affiliated to Nanjing Medical University,
+Suzhou 215002, <country country="CN">China</country></aff><xref rid="afn1" ref-type="author-notes"/></contrib><contrib contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="C">Chunyu</given-names></name><aff>
+<institution>Obstetrics and Gynecology Hospital</institution>, NHC Key Laboratory of
+Reproduction Regulation (Shanghai Institute for Biomedical and Pharmaceutical
+Technologies), State Key Laboratory of Genetic Engineering at School of Life Sciences,
+Fudan University, Shanghai 200011, <country country="CN">China</country></aff><aff>
+<institution>Shanghai Key Laboratory of Female Reproductive Endocrine Related
+Diseases</institution>, Shanghai 200011, <country country="CN">China</country></aff><xref rid="afn1" ref-type="author-notes"/></contrib><contrib contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="S">Siyu</given-names></name><aff>
+<institution>State Key Laboratory of Reproductive Medicine</institution>, Department of
+Histology and Embryology, School of Basic Medical Sciences, Nanjing Medical University,
+Nanjing 211166, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>Hua</surname><given-names initials="R">Rong</given-names></name><aff>
+<institution>State Key Laboratory of Reproductive Medicine</institution>, Department of
+Histology and Embryology, School of Basic Medical Sciences, Nanjing Medical University,
+Nanjing 211166, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>Zhou</surname><given-names initials="S">Shushu</given-names></name><aff>
+<institution>State Key Laboratory of Reproductive Medicine</institution>, Department of
+Histology and Embryology, School of Basic Medical Sciences, Nanjing Medical University,
+Nanjing 211166, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>Zhao</surname><given-names initials="S">Shuqin</given-names></name><aff>
+<institution>State Key Laboratory of Reproductive Medicine</institution>, Animal Core
+Facility of Nanjing Medical University, Nanjing 211166, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>Hu</surname><given-names initials="F">Fan</given-names></name><aff>
+<institution>State Key Laboratory of Reproductive Medicine</institution>, Nanjing
+Medical University, Nanjing 211166, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="J">Junqiang</given-names></name><aff>
+<institution>NHC Key Laboratory of Study on Abnormal Gametes and Reproductive
+Tract</institution>, Anhui Medical University, Hefei 230032, <country country="CN">China</country></aff><aff>
+<institution>Key Laboratory of Population Health Across Life Cycle</institution>, Anhui
+Medical University, Ministry of Education of the People’s Republic of China, Hefei
+230032, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="W">Wangjie</given-names></name><aff>
+<institution>Obstetrics and Gynecology Hospital</institution>, NHC Key Laboratory of
+Reproduction Regulation (Shanghai Institute for Biomedical and Pharmaceutical
+Technologies), State Key Laboratory of Genetic Engineering at School of Life Sciences,
+Fudan University, Shanghai 200011, <country country="CN">China</country></aff><aff>
+<institution>Shanghai Key Laboratory of Female Reproductive Endocrine Related
+Diseases</institution>, Shanghai 200011, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>Cheng</surname><given-names initials="H">Huiru</given-names></name><aff>
+<institution>NHC Key Laboratory of Study on Abnormal Gametes and Reproductive
+Tract</institution>, Anhui Medical University, Hefei 230032, <country country="CN">China</country></aff><aff>
+<institution>Key Laboratory of Population Health Across Life Cycle</institution>, Anhui
+Medical University, Ministry of Education of the People’s Republic of China, Hefei
+230032, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>Gao</surname><given-names initials="Y">Yang</given-names></name><aff>
+<institution>Reproductive Medicine Center</institution>, Department of Obstetrics and
+Gynecology, the First Affiliated Hospital of Anhui Medical University, Hefei 230022,
+<country country="CN">China</country></aff><aff>
+<institution>NHC Key Laboratory of Study on Abnormal Gametes and Reproductive
+Tract</institution>, Anhui Medical University, Hefei 230032, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4556-8276</contrib-id><name name-style="western"><surname>Zhang</surname><given-names initials="F">Feng</given-names></name><aff>
+<institution>Obstetrics and Gynecology Hospital</institution>, NHC Key Laboratory of
+Reproduction Regulation (Shanghai Institute for Biomedical and Pharmaceutical
+Technologies), State Key Laboratory of Genetic Engineering at School of Life Sciences,
+Fudan University, Shanghai 200011, <country country="CN">China</country></aff><aff>
+<institution>Shanghai Key Laboratory of Female Reproductive Endocrine Related
+Diseases</institution>, Shanghai 200011, <country country="CN">China</country></aff><xref rid="cor1" ref-type="corresp"/></contrib><contrib contrib-type="author"><name name-style="western"><surname>Cao</surname><given-names initials="Y">Yunxia</given-names></name><aff>
+<institution>Reproductive Medicine Center</institution>, Department of Obstetrics and
+Gynecology, the First Affiliated Hospital of Anhui Medical University, Hefei 230022,
+<country country="CN">China</country></aff><aff>
+<institution>NHC Key Laboratory of Study on Abnormal Gametes and Reproductive
+Tract</institution>, Anhui Medical University, Hefei 230032, <country country="CN">China</country></aff><aff>
+<institution>Key Laboratory of Population Health Across Life Cycle</institution>, Anhui
+Medical University, Ministry of Education of the People’s Republic of China, Hefei
+230032, <country country="CN">China</country></aff><xref rid="cor1" ref-type="corresp"/></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6499-7899</contrib-id><name name-style="western"><surname>Liu</surname><given-names initials="M">Mingxi</given-names></name><aff>
+<institution>State Key Laboratory of Reproductive Medicine</institution>, Department of
+Histology and Embryology, School of Basic Medical Sciences, Nanjing Medical University,
+Nanjing 211166, <country country="CN">China</country></aff><xref rid="cor1" ref-type="corresp"/></contrib></contrib-group><author-notes><corresp id="cor1">To whom correspondence should be addressed at: Feng Zhang, Obstetrics and
+Gynecology Hospital, Fudan University, 419 Fangxie Road, Shanghai 200011, China. Tel: +86
+2131246783; Email: <email>zhangfeng@fudan.edu.cn</email>; Yunxia Cao, Reproductive
+Medicine Center, Department of Obstetrics and Gynecology, the First Affiliated Hospital of
+Anhui Medical University, 218 Jixi Road, Hefei 230022, China. Tel: +86 55165908442; Email:
+<email>caoyunxia6@126.com</email>; Mingxi Liu, State Key Laboratory of Reproductive
+Medicine, Nanjing Medical University, 101 Longmian Avenue, Nanjing 211166, China. Tel: +86
+2586869387; Email: <email>mingxi.liu@njmu.edu.cn</email></corresp><fn id="afn1"><p>Contributed equally to this work.</p></fn></author-notes><pub-date pub-type="collection"><day>01</day><month>11</month><year>2021</year></pub-date><pub-date pub-type="epub" iso-8601-date="2021-06-24"><day>24</day><month>6</month><year>2021</year></pub-date><volume>30</volume><issue>21</issue><issue-id pub-id-type="pmc-issue-id">392072</issue-id><fpage>1996</fpage><lpage>2011</lpage><history><date date-type="received"><day>21</day><month>5</month><year>2021</year></date><date date-type="rev-recd"><day>18</day><month>6</month><year>2021</year></date><date date-type="accepted"><day>21</day><month>6</month><year>2021</year></date><date date-type="corrected-typeset"><day>06</day><month>8</month><year>2021</year></date></history><pub-history><event event-type="pmc-release"><date><day>24</day><month>06</month><year>2021</year></date></event><event event-type="pmc-live"><date><day>19</day><month>10</month><year>2021</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-05-09 13:25:12.780"><day>09</day><month>05</month><year>2024</year></date></event></pub-history><permissions><copyright-statement>© The Author(s) 2021. Published by Oxford University
+Press.</copyright-statement><copyright-year>2021</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an Open Access article distributed under the terms of the Creative
+Commons Attribution License (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link>), which permits unrestricted
+reuse, distribution, and reproduction in any medium, provided the original work is
+properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ddab171.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ddab171.pdf"/><abstract><title>Abstract</title><p>Motile cilia and flagellar defects can result in primary ciliary dyskinesia, which is a
+multisystemic genetic disorder that affects roughly 1:10 000 individuals. The nexin-dynein
+regulatory complex (N-DRC) links neighboring doublet microtubules within flagella, serving
+as a central regulatory hub for motility in Chlamydomonas. Herein, we identified two
+homozygous <italic toggle="yes">DRC1</italic> variants in human patients that were associated with
+multiple morphological abnormalities of the sperm flagella (MMAF) and male infertility.
+<italic toggle="yes">Drc1</italic><sup>−/−</sup>, <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice on the C57BL/6 background suffered from
+pre-pubertal mortality. However, when the ICR background was introduced, some of these
+mice were able to survive and recapitulate the MMAF phenotypes detected in human patients.
+By analyzing these animals, we determined that DRC1 is an essential regulator of N-DRC
+assembly in cilia and flagella. When DRC1 is absent, this results in the shortening of
+cilia and consequent impairment of their motility. Damage associated with DRC1 deficiency
+in sperm flagella was more pronounced than in cilia, as manifested by complete axoneme
+structural disorder in addition to the loss of the DRC structure. Altogether, these
+findings suggest that DRC1 is required for the structural stability of flagella but not
+cilia, emphasizing the key role of this protein in mammalian species.</p></abstract><funding-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>Qing Lan Project</institution><institution-id institution-id-type="DOI">10.13039/501100013088</institution-id></institution-wrap>
+
+</funding-source></award-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>Government of Inner Mongolia Autonomous Region</institution><institution-id institution-id-type="DOI">10.13039/501100002797</institution-id></institution-wrap>
+
+</funding-source><award-id>zdzx2018065</award-id></award-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>Shanghai Municipal Science and Technology Commission</institution><institution-id institution-id-type="DOI">10.13039/501100003399</institution-id></institution-wrap>
+
+</funding-source><award-id>2017SHZDZX01</award-id></award-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>Natural Science Foundation of Jiangsu Province</institution><institution-id institution-id-type="DOI">10.13039/501100004608</institution-id></institution-wrap>
+
+</funding-source><award-id>BK20190081</award-id></award-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>Natural Science Foundation of China</institution><institution-id institution-id-type="DOI">10.13039/501100001809</institution-id></institution-wrap>
+
+</funding-source><award-id>31530047</award-id><award-id>31521003</award-id><award-id>31625015</award-id><award-id>81901541</award-id><award-id>81971441</award-id><award-id>31771654</award-id><award-id>32070842</award-id></award-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>National Key Research and Development Program of China</institution><institution-id institution-id-type="DOI">10.13039/501100012166</institution-id></institution-wrap>
+
+</funding-source><award-id>2016YFA0500902</award-id></award-group></funding-group><counts><page-count count="16"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec1"><title>Introduction</title><p>Flagella and motile cilia are evolutionarily ancient structures present in prokaryotic and
+eukaryotic cells that are involved in sensation and movement (<xref rid="ref1" ref-type="bibr">1</xref>). These organelles also play essential roles in the development and
+functionality of key systems including the respiratory, nervous and reproductive systems
+(<xref rid="ref2" ref-type="bibr">2</xref>). Genetic defects in the motility of flagella
+and cilia can cause a multisystem disorder known as primary ciliary dyskinesia (PCD) (<xref rid="ref3" ref-type="bibr">3</xref>,<xref rid="ref4" ref-type="bibr">4</xref>), which
+affects roughly 1:10 000 individuals globally (<xref rid="ref5" ref-type="bibr">5</xref>,<xref rid="ref6" ref-type="bibr">6</xref>). The nexin-dynein regulatory complex
+(N-DRC) functions by linking neighboring doublet microtubules within motile cilia and
+flagella, stabilizing the axonemal core structure and thereby regulating ciliary motility
+(<xref rid="ref7" ref-type="bibr">7–13</xref>). In the
+flagella of Chlamydomonas cells, at least 11 subunit proteins compose the N-DRC (<xref rid="ref7" ref-type="bibr">7</xref>,<xref rid="ref14" ref-type="bibr">14</xref>), and many
+homologs of these proteins are present in humans and mice. The deletion of DRC genes in mice
+can result in an array of distinct phenotypes. For example, <italic toggle="yes">Drc7</italic> (<xref rid="ref15" ref-type="bibr">15</xref>) and <italic toggle="yes">Drc9</italic> (<xref rid="ref16" ref-type="bibr">16</xref>) knockout mice exhibit multiple morphological abnormalities of the
+sperm flagella (MMAF) and male infertility, whereas <italic toggle="yes">Drc5</italic> deletion (<xref rid="ref17" ref-type="bibr">17</xref>) causes asthenospermia and the deletion of
+<italic toggle="yes">Drc6</italic> (<xref rid="ref15" ref-type="bibr">15</xref>) does not induce
+significant flagellar abnormalities. A single mutation at amino acid position 89 (Leu89Pro)
+in <italic toggle="yes">DRC3</italic> (<italic toggle="yes">LRRC48</italic>) can result in classical symptoms of PCD
+such as mucus accumulation, male sterility and an increased risk of postnatal death (<xref rid="ref18" ref-type="bibr">18</xref>).</p><p>Analyses of Chlamydomonas have identified DRC1, DRC2 and DRC4 as core N-DRC structural
+components (<xref rid="ref11" ref-type="bibr">11</xref>). In mice, the loss of DRC4
+expression is associated with severe hydrocephaly and lethality within 14–21 days after
+birth (<xref rid="ref19" ref-type="bibr">19</xref>). This suggests that this core N-DRC
+protein is essential for murine survival. No mice harboring knockout mutations for core DRC
+genes that survive into adulthood have been described to date. However, one case report
+published in 2013 described the case of a PCD patient exhibiting a homozygous nonsense
+mutation (c.2056A &gt; T) in <italic toggle="yes">DRC1</italic> that was predicted to cause the
+pre-mature translational arrest of the nascent DRC1 peptide (p.Lys686*) (<xref rid="ref20" ref-type="bibr">20</xref>). That patient suffered from symptoms including
+chronic otitis media, sinusitis, recurrent pneumonia and neonatal respiratory distress, all
+of which are consistent with the diagnosis of PCD. In another recent study, a patient with
+diffuse panbronchiolitis was found to harbor a large homozygous deletion spanning exons 1–4
+of <italic toggle="yes">DRC1</italic> (<xref rid="ref21" ref-type="bibr">21</xref>). In both of these
+cases, the patients survived to adulthood. No <italic toggle="yes">Drc1</italic> knockout mice have yet
+been developed to explore the functional role of this protein in mammals to
+date.</p><p>Herein, we found that two homozygous <italic toggle="yes">DRC1</italic> mutations resulted in MMAF and
+male infertility phenotypes in humans without causing any concomitant respiratory symptoms.
+While <italic toggle="yes">Drc1</italic><sup>−/−</sup>, <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice on the C57BL/6 background suffered from
+pre-pubertal death in all cases, the introduction of the ICR background into these strains
+enabled some of the mice to survive and to exhibit development and behavior similar to that
+of wild-type (WT) control mice. The surviving mice recapitulated the MMAF phenotypes
+observed in the context of human DRC1 deficiency. Interestingly, we further found that
+damage to sperm flagellum was more severe than ciliary damage in
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice, resulting in damage beyond just the loss
+of the DRC structure. Altogether, our data suggest that <italic toggle="yes">DRC1</italic> mutations can
+result in dysregulated cilia and flagella formation in humans and mice while also indicating
+that this protein regulates the structural homeostasis of sperm flagella.</p></sec><sec id="sec2"><title>Results</title><sec id="sec3"><title>Exome sequencing reveals the presence of homozygous <italic toggle="yes">DRC1</italic> variants in
+MMAF patients</title><p>Exome sequencing represents a powerful approach to exploring the genetic basis for
+flagellar defects in sperm, and at least 19 genes associated with MMAF phenotypes have
+been identified to date (<xref rid="ref22" ref-type="bibr">22–40</xref>). Of our overall 100 MMAF patient cohort, we identified 76 patients with
+harmful variants in known MMAF-related genes. After re-analyzing exome data from the
+remaining patients, we detected two unrelated patients harboring homozygous variants in
+<italic toggle="yes">DRC1</italic>. Patient aIV-1 harbored a stop codon gain variant c.C1660T:
+p.R554X (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_145038.5">NM_145038.5</ext-link>) (<xref rid="f1" ref-type="fig">Fig. 1A</xref>;
+<italic toggle="yes">DRC1</italic><sup>R554X/R554X</sup>) not recorded in the Genome Aggregation
+Database, while patient bIV-1 harbored a distinct stop-gain variant c.C238T: p.R80X
+(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_145038.5">NM_145038.5</ext-link>) (<xref rid="f1" ref-type="fig">Fig. 1B</xref>;
+<italic toggle="yes">DRC1</italic><sup>R80X/R80X</sup>) with a minor allele frequency of
+3.19e<sup>−5</sup> in the Genome Aggregation Database. Morphological analyses confirmed
+that sperm from both patients exhibited characteristic MMAF features (<xref rid="f1" ref-type="fig">Fig. 1C and D</xref>, <xref rid="TB1" ref-type="table">Table
+1</xref>).</p><fig position="float" id="f1" orientation="portrait"><label>
+Figure 1
+</label><caption><p>Biallelic mutations in <italic toggle="yes">DRC1</italic> were identified in probands with MMAF.
+(<bold>A</bold> and <bold>B</bold>) Biallelic mutations in DRC1 were identified in
+the probands from two families. The mutations identified by WES were further verified
+by Sanger sequencing. Red arrows indicate the positions of point mutations.
+(<bold>C</bold>) Light microscopy revealed a spermatozoon with normal morphology
+from a healthy male. (<bold>D</bold> and <bold>E</bold>) Most spermatozoa of
+DRC1-mutated probands (D: <italic toggle="yes">DRC1</italic><sup>R554X/R554X</sup>; <bold>F</bold>:
+<italic toggle="yes">DRC1</italic><sup>R80X/R80X</sup>) exhibited flagellar morphological
+abnormalities.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="ddab171f1.jpg"/></fig><table-wrap position="float" id="TB1" orientation="portrait"><label>Table 1</label><caption><p>Clinical characteristics of the subjects carrying homozygous stop-gain mutation in
+<italic toggle="yes">DRC1</italic></p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th align="left" rowspan="1" colspan="1">Clinical characteristics</th><th align="left" rowspan="1" colspan="1">aIV-1</th><th align="left" rowspan="1" colspan="1">bIV-1</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Semen parameters</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"> Ejaculated sperm volume (ml)</td><td align="left" rowspan="1" colspan="1">2.3</td><td align="left" rowspan="1" colspan="1">2.8</td></tr><tr><td align="left" rowspan="1" colspan="1"> Seminal PH</td><td align="left" rowspan="1" colspan="1">7.3</td><td align="left" rowspan="1" colspan="1">7.4</td></tr><tr><td align="left" rowspan="1" colspan="1"> Ejaculated sperm concentration (million/ml)</td><td align="left" rowspan="1" colspan="1">11.3</td><td align="left" rowspan="1" colspan="1">8.84</td></tr><tr><td align="left" rowspan="1" colspan="1"> Progressive motility</td><td align="left" rowspan="1" colspan="1">0.5%</td><td align="left" rowspan="1" colspan="1">0%</td></tr><tr><td align="left" rowspan="1" colspan="1">Sperm morphology</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"> Abnormal head</td><td align="left" rowspan="1" colspan="1">87%</td><td align="left" rowspan="1" colspan="1">100%</td></tr><tr><td align="left" rowspan="1" colspan="1"> Abnormal flagella</td><td align="left" rowspan="1" colspan="1">99%</td><td align="left" rowspan="1" colspan="1">99%</td></tr><tr><td align="left" rowspan="1" colspan="1">Serum sex hormone levels</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"> FSH (mIU/ml)</td><td align="left" rowspan="1" colspan="1">4.01</td><td align="left" rowspan="1" colspan="1">ND</td></tr><tr><td align="left" rowspan="1" colspan="1"> LH (mIU/ml)</td><td align="left" rowspan="1" colspan="1">4.39</td><td align="left" rowspan="1" colspan="1">ND</td></tr><tr><td align="left" rowspan="1" colspan="1"> T (nmol/l)</td><td align="left" rowspan="1" colspan="1">8.41</td><td align="left" rowspan="1" colspan="1">ND</td></tr><tr><td align="left" rowspan="1" colspan="1"> PRL (ng/ml)</td><td align="left" rowspan="1" colspan="1">7.53</td><td align="left" rowspan="1" colspan="1">ND</td></tr><tr><td align="left" rowspan="1" colspan="1">Karyotype</td><td align="left" rowspan="1" colspan="1">46XY 46XX</td><td align="left" rowspan="1" colspan="1">ND</td></tr><tr><td align="left" rowspan="1" colspan="1">AZFs deletion</td><td align="left" rowspan="1" colspan="1">Undetectable</td><td align="left" rowspan="1" colspan="1">Undetectable</td></tr></tbody></table></table-wrap><p>We next generated antisera specific for the homologous N-terminal (1–146 aa) region of
+human and murine DRC1, which we used to determine that no DRC1 protein was detectable in
+the sperm of patient aIV-1 (<xref rid="f2" ref-type="fig">Fig. 2A</xref>), consistent with
+nonsense-mediated mRNA decay (NMD) (<xref rid="ref41" ref-type="bibr">41–43</xref>). Immunofluorescence analyses similarly confirmed the absence of DRC1 in
+sperm from this patient, while Ac-tubulin staining revealed that
+<italic toggle="yes">DRC1</italic><sup>R554X/R554X</sup> sperm presented with short, coiled, absent
+or irregular flagella (<xref rid="f2" ref-type="fig">Fig. 2B and C</xref>, <xref rid="sup1" ref-type="supplementary-material">Supplementary Material, Fig. S1A and
+B</xref>). The sperm of patient bIV-1 exhibited a phenotype similar to that of Patient
+aIV-1 (<xref rid="sup1" ref-type="supplementary-material">Supplementary Material, Fig.
+S1C</xref>). TEM analyses revealed the disordered structure of the flagellar axoneme in
+<italic toggle="yes">DRC1</italic><sup>R554X/R554X</sup> sperm, with microtubules being scattered in
+the cytoplasm and with normal centriole implantation and implantation nest formation
+(<xref rid="f2" ref-type="fig">Fig. 2D–I</xref>). Axoneme structural disorder was also
+evident in <italic toggle="yes">DRC1</italic><sup>R80X/R80X</sup> sperm (<xref rid="sup1" ref-type="supplementary-material">Supplementary Material, Fig. S1C</xref>).
+Following ICSI treatment, Patient aIV-1 was able to obtain fertilized embryos, and one of
+which was successfully implanted (<xref rid="TB2" ref-type="table">Table 2</xref>), while
+Patient bIV-1 did not undergo further treatment. The parents of both of these patients
+were closely related to one another, and the genetic characteristics of the observed
+<italic toggle="yes">DRC1</italic> mutations were consistent with a recessive genetic model,
+suggesting that a loss of human DRC1 functionality results in MMAF and male
+infertility.</p><fig position="float" id="f2" orientation="portrait"><label>
+Figure 2
+</label><caption><p>The <italic toggle="yes">DRC1</italic><sup>R554X/R554X</sup> mutation causes multiple
+morphological abnormalities and ultrastructural disorder in sperm flagella.
+(<bold>A</bold>) DRC1 is missing in spermatozoa from a
+<italic toggle="yes">DRC1</italic><sup>R554X/R554X</sup> mutant individual. (<bold>B</bold>)
+Spermatozoa from a fertile control individual and from a
+<italic toggle="yes">DRC1</italic><sup>R554X/R554X</sup> mutant individual were stained with
+anti-DRC1 and anti-Ac-Tubulin. (<bold>C</bold>) Spermatozoa from a fertile control
+individual and from a <italic toggle="yes">DRC1</italic><sup>R554X/R554X</sup> mutant individual
+were stained with anti-Centrin-1, anti-Ac-Tubulin and PNA.
+(<bold>D</bold>–<bold>F</bold>) The normal axoneme is composed of nine doublets of
+microtubules circularly arranged around a central-pair complex of microtubules (9 + 2
+organization). (<bold>G</bold>–<bold>I</bold>) The
+<italic toggle="yes">DRC1</italic><sup>R554X/R554X</sup> mutation is associated with severe
+axonemal disorganization and evidence of unassembled microtubule doublets.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="ddab171f2.jpg"/></fig><table-wrap position="float" id="TB2" orientation="portrait"><label>Table 2</label><caption><p>Clinical outcomes of the <italic toggle="yes">DRC1</italic>-mutated patients following ICSI</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th align="left" rowspan="1" colspan="1">Clinical characteristics</th><th rowspan="1" colspan="1"/></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Male age (years)</td><td align="left" rowspan="1" colspan="1">35</td></tr><tr><td align="left" rowspan="1" colspan="1">Female age (years)</td><td align="left" rowspan="1" colspan="1">28</td></tr><tr><td align="left" rowspan="1" colspan="1">No. of ICSI cycles</td><td align="left" rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">No. of oocytes injected</td><td align="left" rowspan="1" colspan="1">7</td></tr><tr><td align="left" rowspan="1" colspan="1">Fertilization rate</td><td align="left" rowspan="1" colspan="1">4/7 (57.14%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Cleavage rate</td><td align="left" rowspan="1" colspan="1">2/4 (50.0%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Eight cells embryo development rate</td><td align="left" rowspan="1" colspan="1">2/4 (50.0%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Blastocyst development rate</td><td align="left" rowspan="1" colspan="1">2/4 (50.0%)</td></tr><tr><td align="left" rowspan="1" colspan="1">No. of frozen–thawed embryos transfer cycles</td><td align="left" rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">Number of embryos transferred</td><td align="left" rowspan="1" colspan="1">2</td></tr><tr><td align="left" rowspan="1" colspan="1">Implantation rate (%)</td><td align="left" rowspan="1" colspan="1">1/2 (50%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Clinical pregnancy</td><td align="left" rowspan="1" colspan="1">Y</td></tr><tr><td align="left" rowspan="1" colspan="1">Miscarriage</td><td align="left" rowspan="1" colspan="1">N</td></tr></tbody></table></table-wrap></sec><sec id="sec4"><title>
+<italic toggle="yes">Drc1</italic> knockout mice on a C57BL/6 background suffer from hydrocephaly and
+postnatal death</title><p>We next evaluated DRC1 sequence conservation among species, revealing DRC1 sequences to
+be relatively conserved in <italic toggle="yes">Chlamydomonas reinhardtii</italic>, <italic toggle="yes">Drosophila
+melanogaster</italic>, <italic toggle="yes">Gallus gallus</italic>, <italic toggle="yes">Homo sapiens</italic>,
+<italic toggle="yes">Macaca fascicularis</italic>, <italic toggle="yes">Mus musculus</italic>, <italic toggle="yes">Rattus
+norvegicus</italic> and <italic toggle="yes">Xenopus laevis</italic>. DRC1 R80 and R554 were both
+conserved in mice (<xref rid="sup1" ref-type="supplementary-material">Supplementary
+Material, Fig. S2</xref>). To understand the functional role of DRC1 <italic toggle="yes">in
+vivo</italic>, we then employed a CRISPR/Cas9 approach to generate two
+<italic toggle="yes">Drc1</italic> mutant mouse strains (<xref rid="sup1" ref-type="supplementary-material">Supplementary Material, Fig. S3</xref>). A stable <italic toggle="yes">Drc1</italic>
+mutant mouse line carrying a 1 bp deletion within exon 13 of this gene (<xref rid="sup1" ref-type="supplementary-material">Supplementary Material, Fig. S3A</xref>)
+was established (<italic toggle="yes">Drc1<sup>−/−</sup></italic>). In addition, a mouse model
+harboring the R554 mutation observed in MMAF patients
+(<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup>, <xref rid="sup1" ref-type="supplementary-material">Supplementary Material, Fig. S3B</xref>) was generated. Unexpectedly, mice
+harboring both of these mutations experienced pre-puberal death, usually before postnatal
+day 12 (<xref rid="TB3" ref-type="table">Table 3</xref>). These mice exhibited clear signs
+of growth retardation and hydrocephaly (<xref rid="sup1" ref-type="supplementary-material">Supplementary Material, Fig. S4</xref>).</p><table-wrap position="float" id="TB3" orientation="portrait"><label>Table 3</label><caption><p>Survival rate after puberty of Drc1 mutant mice in different genetic background</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th rowspan="2" align="left" colspan="1">Genotype</th><th rowspan="2" align="left" colspan="1">Background</th><th colspan="3" align="left" rowspan="1">No. of mice with indicated genotype
+(Hydrocephalus)</th><th rowspan="2" align="left" colspan="1">Total</th><th rowspan="2" align="left" colspan="1">Alive after puberty</th></tr><tr><th align="left" rowspan="1" colspan="1">+/+</th><th align="left" rowspan="1" colspan="1">+/−</th><th align="left" rowspan="1" colspan="1">−/−</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Drc1</italic>
+<sup>+/−</sup>
+<italic toggle="yes">X Drc1</italic>
+<sup>+/−</sup>
+</td><td align="left" rowspan="1" colspan="1">B6</td><td align="left" rowspan="1" colspan="1">45</td><td align="left" rowspan="1" colspan="1">85</td><td align="left" rowspan="1" colspan="1">25(25)</td><td align="left" rowspan="1" colspan="1">155</td><td align="left" rowspan="1" colspan="1">0(0)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Drc1</italic>
+<sup>+/−</sup>
+<italic toggle="yes">X Drc1</italic>
+<sup>+/−</sup>
+</td><td align="left" rowspan="1" colspan="1">B6(ICR)</td><td align="left" rowspan="1" colspan="1">43</td><td align="left" rowspan="1" colspan="1">81</td><td align="left" rowspan="1" colspan="1">32(27)</td><td align="left" rowspan="1" colspan="1">156</td><td align="left" rowspan="1" colspan="1">5(15.6%)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Drc1</italic>
+<sup>+/W244X</sup>
+<italic toggle="yes">X Drc1</italic>
+<sup>+/W244X</sup>
+</td><td align="left" rowspan="1" colspan="1">B6</td><td align="left" rowspan="1" colspan="1">22</td><td align="left" rowspan="1" colspan="1">29</td><td align="left" rowspan="1" colspan="1">12(12)</td><td align="left" rowspan="1" colspan="1">63</td><td align="left" rowspan="1" colspan="1">0(0)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Drc1</italic>
+<sup>+/W244X</sup>
+<italic toggle="yes">X Drc1</italic>
+<sup>+/W244X</sup>
+</td><td align="left" rowspan="1" colspan="1">B6(ICR)</td><td align="left" rowspan="1" colspan="1">76</td><td align="left" rowspan="1" colspan="1">215</td><td align="left" rowspan="1" colspan="1">62(22)</td><td align="left" rowspan="1" colspan="1">353</td><td align="left" rowspan="1" colspan="1">40(64.5%)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Drc1</italic>
+<sup>+/R554X</sup>
+<italic toggle="yes">X Drc1</italic>
+<sup>+/R554X</sup>
+</td><td align="left" rowspan="1" colspan="1">B6</td><td align="left" rowspan="1" colspan="1">37</td><td align="left" rowspan="1" colspan="1">54</td><td align="left" rowspan="1" colspan="1">26(26)</td><td align="left" rowspan="1" colspan="1">117</td><td align="left" rowspan="1" colspan="1">0(0)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Drc1</italic>
+<sup>+/R554X</sup>
+<italic toggle="yes">X Drc1</italic>
+<sup>+/R554X</sup>
+</td><td align="left" rowspan="1" colspan="1">B6(ICR)</td><td align="left" rowspan="1" colspan="1">92</td><td align="left" rowspan="1" colspan="1">202</td><td align="left" rowspan="1" colspan="1">58(35)</td><td align="left" rowspan="1" colspan="1">352</td><td align="left" rowspan="1" colspan="1">23(39.7%)</td></tr></tbody></table></table-wrap><p>As the Cas9 system has the potential to introduce off-target genetic changes and these
+two murine lines were constructed using the same sgRNA, we additionally attempted to
+generate an additional murine line simulating human DRC1 mutations using base editing
+technology. After selecting mutation sites in the gnomAD database capable of causing a
+loss of DRC1 function and analyzing potential sgRNA designs and conserved residues, we
+determined that the W244X model would be well-suited to this base editing approach (<xref rid="sup3" ref-type="supplementary-material">Supplementary Material, Fig. S3</xref>).
+However, as with these first two mouse models, all
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice died before puberty (<xref rid="TB3" ref-type="table">Table 3</xref>).</p></sec><sec id="sec5"><title>
+<italic toggle="yes">Drc1</italic> is necessary for male fertility and sperm flagellum formation in
+C57BL/6 × ICR mice</title><p>Neither patient harboring DRC1 stop-gain mutations identified in this study exhibited
+respiratory symptoms or evidence of hydrocephaly. While humans exhibit a complex genetic
+background, inbred C57BL/6 mice present with a simplified background that may influence
+the penetrance of particular mutations. We noted that the knockout of other PCD-related
+genes including <italic toggle="yes">Pcdp1</italic> (<xref rid="ref44" ref-type="bibr">44</xref>),
+<italic toggle="yes">Camsap3</italic> (<xref rid="ref45" ref-type="bibr">45</xref>) and
+<italic toggle="yes">Cep290</italic> (<xref rid="ref46" ref-type="bibr">46</xref>) in mice was lethal
+in inbred strains, whereas survival rates rose when the underlying genetic background was
+altered. We therefore speculated that the observed lethality associated with our
+<italic toggle="yes">Drc1</italic> mutant lines may have been attributable to the underlying genetic
+background of these animals. We thus hybridized <italic toggle="yes">Drc1</italic> mutant mice onto the
+C57BL/6 × ICR background and found that this significantly ameliorated the post-natal
+survival of these animals (<xref rid="TB3" ref-type="table">Table 3</xref>). Mice that
+survived to adulthood did not exhibit hydrocephaly or decreased size (<xref rid="f3" ref-type="fig">Fig. 3A</xref>). The fertility of individual male mice from these
+different strains (<italic toggle="yes">Drc1<sup>+/+</sup></italic>,
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup>) was assessed by housing these animals with
+<italic toggle="yes">Drc1<sup>+/+</sup></italic> (WT) females and recording the number of offspring
+per litter. Both <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> males failed to sire any offspring despite
+copulation with females (<xref rid="f3" ref-type="fig">Fig. 3B and C</xref>). No DRC1
+protein expression was detected in the testes of
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice, with no truncated protein being
+evident therein (<xref rid="f3" ref-type="fig">Fig. 3D</xref>). Levels of
+<italic toggle="yes">Drc1</italic> mRNA were also significantly lower in these tissue samples,
+consistent with an NMD phenotype associated with these mutations mRNA (<xref rid="f3" ref-type="fig">Fig. 3E and F</xref>). No differences in gross testis appearance or
+weight were noted when comparing <italic toggle="yes">Drc1<sup>+/+</sup></italic> and
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> littermates (<xref rid="f3" ref-type="fig">Fig. 3G and H</xref>), and the same was true when comparing
+<italic toggle="yes">Drc1<sup>+/+</sup></italic> and <italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup>
+samples (<xref rid="f3" ref-type="fig">Fig. 3I and J</xref>). Following PAS staining, we
+found that both <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> lacked flagella of normal length within the
+lumen of seminiferous tubules (<xref rid="f3" ref-type="fig">Fig. 3K–M</xref>). Decreased
+sperm counts and the presence of short or absent flagella were also observed in cauda
+epididymis sections from <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice (<xref rid="sup5" ref-type="supplementary-material">Supplementary Material, Fig. S5</xref>).
+<italic toggle="yes">Drc1</italic><sup>−/−</sup> testis (<xref rid="sup6" ref-type="supplementary-material">Supplementary Material, Fig. S6</xref>) and epididymis (<xref rid="sup5" ref-type="supplementary-material">Supplementary Material, Fig. S5</xref>)
+tissues exhibited phenotypes similar to those of mice harboring the two base mutations
+detailed above, and as such <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice were the focus of subsequent
+experiments.</p><fig position="float" id="f3" orientation="portrait"><label>
+Figure 3
+</label><caption><p>The DRC1 mutation results in male infertility in mice of the C57BL/6 × ICR
+background. (<bold>A</bold>) <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> adult mice did not exhibit any
+significant hydrocephaly relative to WT controls. (<bold>B</bold> and <bold>C</bold>)
+Average numbers of pups per litter when crossing WT,
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> males with WT females,
+<italic toggle="yes">n</italic> = 3, <italic toggle="yes">P</italic> &lt; 0.01. Data are represented as the
+mean ± SEM. (<bold>D</bold>) DRC1 was not detected in
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> testis samples by western blotting.
+(<bold>E</bold> and <bold>F</bold>) qRT-PCR analyses of Drc1 levels in WT,
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X,</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> testis, <italic toggle="yes">n</italic> = 3,
+<italic toggle="yes">P</italic> &lt; 0.001. Data are represented as the mean ± SEM.
+(<bold>G</bold>, <bold>I</bold>) Testis from WT,
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> adult mice and (<bold>H</bold>,
+<bold>J</bold>) average testis weight/body weight did not differ significantly
+between groups, <italic toggle="yes">n</italic> = 4. Data are represented as the mean ± SEM.
+(<bold>K</bold>–<bold>M</bold>) Sections of periodic acid Schiff-stained testis,
+with asterisks being used to denote the lumen of seminiferous tubules, indicating a
+lack of sperm flagella of normal length.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="ddab171f3.jpg"/></fig><p>Almost all spermatozoa collected from the epididymal cauda in
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice exhibited abnormalities including
+short, bent, curled, thick or absent flagella (<xref rid="sup7" ref-type="supplementary-material">Supplementary Material, Fig. S7</xref>). Immunofluorescent staining confirmed
+DRC1 to be completely absent in these <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> spermatozoa (<xref rid="sup8" ref-type="supplementary-material">Supplementary Material, Fig. S9</xref>).
+Normal sperm acrosome morphology was detected in
+<italic toggle="yes">Drc</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice, whereas sperm tails were clearly
+disordered (<xref rid="sup8" ref-type="supplementary-material">Supplementary Material,
+Fig. S8</xref>). These serious tail defects coincided with a complete absence of sperm
+motility for both murine strains (<xref rid="sup1" ref-type="supplementary-material">Supplementary Material, Movies S1</xref>–<xref rid="sup3" ref-type="supplementary-material">S3</xref>). Altogether, these findings indicate that
+DRC1 is essential for sperm flagellum formation and male fertility.</p></sec><sec id="sec6"><title>DRC1 is an essential N-DRC assembly mediator in both flagella and cilia</title><p>We next conducted a co-IP experiment confirming the ability of DRC1 to interact with
+DRC2–5 (<xref rid="f4" ref-type="fig">Fig. 4A</xref>). We then evaluated the expression of
+other DRC proteins in sperm to understand the impact of DRC1 knockout on N-DRC assembly.
+While β-Tubulin signals were largely unchanged, DRC1–4 could not be detected in
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> mature sperm (<xref rid="f4" ref-type="fig">Fig. 4B</xref>). The radial spoke (RS) component RSPH9 was also not detectable in these
+cells (<xref rid="f4" ref-type="fig">Fig. 4B</xref>). Immunofluorescent staining similarly
+indicated that CCDC65 (DRC2), GAS8 (DRC4) and RSPH9 signals were largely absent in
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> spermatozoa (<xref rid="f4" ref-type="fig">Fig. 4C–K</xref>). The same was true for <italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup>
+spermatozoa (<xref rid="sup8" ref-type="supplementary-material">Supplementary Material,
+Fig. S10</xref>). Scanning electron microscope (SEM) analyses revealed clear distortion
+of the flagella of <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> sperm (<xref rid="f5" ref-type="fig">Fig.
+5A–H</xref>). Transmission electron microscope (TEM) further indicated that
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> sperm exhibited flagellum appendices such as
+outer dense fibers separated by microtubules, whereas N-DRC, RSs and dynein arms were not
+detectable (<xref rid="f5" ref-type="fig">Fig. 5I–L</xref>).</p><fig position="float" id="f4" orientation="portrait"><label>
+Figure 4
+</label><caption><p>DRC1 is an essential component of N-DRC assembly in sperm flagella. (<bold>A</bold>)
+Individual DRC components were coexpressed in HEK293T cells. Interaction model of DRCs
+according to the structure of N-DRC in Chlamydomonas (<xref rid="ref11" ref-type="bibr">11</xref>) (left) and immunoprecipitation of HA-DRC1 resulted in the
+co-precipitation of Flag-DRC2, Flag-DRC3, Flag-DRC4 and Flag-DRC5 (right).
+(<bold>B</bold>) Western blotting indicated that DRC1, CCDC65 (DRC2), LRRC48 (DRC3),
+GAS8 (DRC4) and RSPH9 could not be detected in mature
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> sperm. (<bold>C</bold>–<bold>E</bold>)
+Immunofluorescence analysis of acetylated-tubulin (green) and CCDC65 (red) in WT and
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> samples. (<bold>F</bold>–<bold>H</bold>)
+Immunofluorescence analysis of acetylated-tubulin (green) and GAS8 (red) in WT and
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> samples. (<bold>I</bold>–<bold>K</bold>)
+Immunofluorescence analysis of acetylated-tubulin (red) and RSPH9 (green) in WT and
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> samples.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="ddab171f4.jpg"/></fig><fig position="float" id="f5" orientation="portrait"><label>
+Figure 5
+</label><caption><p>Sperm from Drc1 mutant mice exhibit distinct ultrastructural characteristics.
+(<bold>A</bold>–<bold>C</bold>) SEM revealed a mature sperm with a normal flagellum.
+(<bold>D</bold>–<bold>H</bold>) SEM revealed that the flagella of
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> (<bold>D</bold>–<bold>F</bold>) and
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> (<bold>G</bold> and <bold>H</bold>)
+sperm were distorted, exhibiting reticular, coiled and short phenotypes.
+(<bold>I</bold> and <bold>J</bold>) Transmission electron microscopy (TEM) was used
+to evaluate flagellar cross-sections for WT (I),
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> (J) and
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> (<bold>K</bold> and <bold>L</bold>)
+samples. The typical ‘9 + 2’ microtubule structure was evident for WT samples (I),
+while in <italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> (<bold>J</bold>) and
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> (K and L) samples a disorganized axoneme
+with outer dense fibers separated by microtubules was evident, with an absence of
+N-DRC, RSs and dynein arms being evident.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="ddab171f5.jpg"/></fig><p>We additionally assessed respiratory cilia changes in
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> (<xref rid="f6" ref-type="fig">Fig.
+6</xref>) and <italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice (<xref rid="sup8" ref-type="supplementary-material">Supplementary Material, Fig. S12</xref>),
+revealing them to be significantly shortened (<xref rid="f6" ref-type="fig">Fig.
+6A–E</xref>, <xref rid="sup8" ref-type="supplementary-material">Supplementary Material,
+Fig. S12</xref>). While these respiratory cilia from
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice lacked N-DRC structure formation, they
+still maintained the 9 + 2 microtubule, RS and dynein arm structural arrangements in
+contrast to findings in sperm flagella (<xref rid="f6" ref-type="fig">Fig. 6F–I</xref>).
+In B6 background, respiratory cilia were found no obvious different from mix background by
+light microscopy (<xref rid="sup7" ref-type="supplementary-material">Supplementary
+Material, Movie S7</xref>), while <italic toggle="yes">TEM</italic> analyses further indicated that
+the 9 + 2 microtubule was also maintained normally in <italic toggle="yes">Drc1</italic><sup>−/−</sup>
+(<xref rid="sup8" ref-type="supplementary-material">Supplementary Material, Fig.
+S11</xref>). Immunofluorescent staining confirmed the absence of DRC1, DRC2 and DRC4 in
+respiratory tract cilia from <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice (<xref rid="f7" ref-type="fig">Fig.
+7</xref> and <xref rid="sup8" ref-type="supplementary-material">Supplementary Material,
+Fig. S13</xref>), whereas RSPH9 signal intensity was unchanged in these cilia,
+suggesting that the RS structure was unaffected by DRC1 deletion in respiratory tract
+cilia. Cilia lacking the N-DRC structure exhibited abnormal motility (<xref rid="sup4" ref-type="supplementary-material">Supplementary Material, Movies
+S4</xref>–<xref rid="sup6" ref-type="supplementary-material">S6</xref>). These data
+indicate that DRC1 is necessary for N-DRC complex assembly in both flagella and cilia.</p><fig position="float" id="f6" orientation="portrait"><label>
+Figure 6
+</label><caption><p>DRC1 is an essential component of N-DRC assembly in respiratory cilia.
+(<bold>A</bold> and <bold>B</bold>) Immunofluorescence analysis of
+acetylated-tubulin (green) in WT (A) and <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup>
+(B). (<bold>C</bold>) Analysis of cilia length in isolated respiratory cilia from WT
+and <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> subjects. Each dot represents the
+average cilia length of one analyzed specimen (<italic toggle="yes">n</italic> = 3). Data are
+represented as the mean ± SEM. (<bold>D</bold> and <bold>E</bold>) SEM analyses of
+respiratory cilia from WT (D) and <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> (E)
+subjects. (<bold>F</bold>–<bold>I</bold>) TEM was used to assess respiratory ciliary
+cross-sections for WT (F and G) and <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> (H and
+I) subjects. The yellow solid line represents the N-DRC structure in WT samples,
+whereas it was not evident (yellow dotted line) in
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> samples.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="ddab171f6.jpg"/></fig><fig position="float" id="f7" orientation="portrait"><label>
+Figure 7
+</label><caption><p>Immunofluorescence analysis of <italic toggle="yes">Drc1<sup>R554X/R554X</sup></italic>
+respiratory cilia. (<bold>A</bold>–<bold>R</bold>) WT and
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> respiratory epithelial cells were
+dual-stained with an antibody marker specific for the ciliary axoneme
+(acetylated-tubulin, green) and N-DRC antibody markers (DRC1, CCDC65 or GAS8, red). No
+N-DRC signal was evident in <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> samples.
+(<bold>S–X</bold>) WT and <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> respiratory
+epithelial cells were dual-stained with an antibody specific for the ciliary axoneme
+(acetylated-tubulin, green) and for the RS (RSPH9, red). RSPH9 signal did not differ
+between WT and <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> samples.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="ddab171f7.jpg"/></fig></sec><sec id="sec7"><title>The loss of DRC1 disrupts flagellar axoneme assembly and causes nuclear deformation
+during spermiogenesis</title><p>While DRC1-deficient sperm exhibited disordered microtubular arrangement and RS
+formation, this was not observed in cilia. We therefore hypothesized that DRC1 plays a
+specific role in the context of sperm flagellum assembly or stabilization. To test this
+possibility, we examined flagellum formation during spermiogenesis (<xref rid="f8" ref-type="fig">Fig. 8A–T</xref>), revealing that axoneme assembly occurred normally in
+early-stage spermatids from <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice (<xref rid="f8" ref-type="fig">Fig. 8G
+and N</xref>), but that with spermatid differentiation, the microtubules within these
+cells became increasingly disordered such that a normal axoneme structure was no longer
+present (<xref rid="f8" ref-type="fig">Fig. 8H–L and O–T</xref>). Flagellum lacking DRC1
+appeared disordered, whereas the 9 + 2 microtubule structure was still evident in
+respiratory cilia from these animals, emphasizing that DRC1 plays a key role in regulating
+the structural stability of sperm flagellar axonemes.</p><fig position="float" id="f8" orientation="portrait"><label>
+Figure 8
+</label><caption><p>The absence of DRC1 results in a failure of flagellar axoneme assembly.
+(<bold>A</bold>–<bold>T</bold>) Immunofluorescence analysis of acetylated-tubulin
+(green) and PNA (red) from WT (A–E), <italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> (F–L)
+and <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> (M–T) samples. (A–E) The axonemes were
+assembled normally to form a stable flagellar structure during spermiogenesis. (F–T)
+Axonemes were assembled normally in the early stage spermatids (G, N). Microtubule
+structures were disordered during spermatid differentiation (H–L, O–T).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="ddab171f8.jpg"/></fig><p>Sperm from patients aIV-1 and bIV-1 exhibited a high frequency of head deformities in
+addition to the aforementioned tail deformities, and such head deformities were also
+common in sperm from <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice (<xref rid="sup8" ref-type="supplementary-material">Supplementary Material, Fig. S8</xref>).
+This may be attributable to the microtubular structural disorder observed in the cytoplasm
+of spermatids during spermiogenesis. When we further analyzed dynamic changes in the
+perinuclear manchette microtubule structure during spermiogenesis, we observed a long and
+narrow manchette distribution around the nucleus in the sperm of
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice (<xref rid="sup8" ref-type="supplementary-material">Supplementary Material, Fig.
+S14A–O</xref>), resulting in the amorphous head phenotypes of these cells. Overall, these
+data suggest that sperm flagellar microtubule disorder as a consequence of DRC1 deletion
+can additionally impact dynamic cytoplasmic microtubule changes in spermatids, thereby
+causing complex head and tail defects.</p></sec></sec><sec id="sec8"><title>Discussion</title><p>PCD is a multisystem disease that typically arises due to mutations in abnormal genes
+associated with ciliary movement, with dynein arms, RS, N-DRC and related
+motility-associated structural defects having been linked to this condition in humans. PCD
+patients often exhibit a range of genetic defects in genes such as <italic toggle="yes">DNAH1</italic>
+(<xref rid="ref22" ref-type="bibr">22</xref>), <italic toggle="yes">CCDC114</italic> (<xref rid="ref47" ref-type="bibr">47</xref>) and <italic toggle="yes">RSPH4A</italic> (<xref rid="ref48" ref-type="bibr">48</xref>), but phenotypic differences still exist even among individuals that
+share a given mutation. For example, <italic toggle="yes">CEP290</italic> mutations can cause a spectrum
+of phenotypes that range from retinal degeneration (Leber congenital amaurosis) to embryonic
+lethality (Meckel–Gruber syndrome) (<xref rid="ref49" ref-type="bibr">49–55</xref>), and there are often no
+clear correlations between patient genotype and phenotype (<xref rid="ref46" ref-type="bibr">46</xref>). Studies of knockout mice have similarly shown that the phenotypes of mice
+harboring mutations in different PCD-related genes vary depending on the parental background
+strain (<xref rid="ref44" ref-type="bibr">44–46</xref>,<xref rid="ref56" ref-type="bibr">56</xref>). In the present report, we detected no respiratory symptoms
+harboring <italic toggle="yes">DRC1</italic> mutations, but we did identify a previously unreported MMAF
+phenotype in these patients. To confirm the relationship between <italic toggle="yes">DRC1</italic>
+mutations and these phenotypes, we generated three <italic toggle="yes">Drc1</italic> mutant mouse
+strains. The phenotypic manifestations of this mutation were dependent upon murine genetic
+background such that <italic toggle="yes">Drc1<sup>−/−</sup></italic> and
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> mice on the C57BL/6 background exhibited
+postnatal death. To determine whether this mutation was mutation-specific, we also assessed
+an additional <italic toggle="yes">DRC1</italic> mutation recorded in gnomAD predicted to cause premature
+stop codon generation. Prepubertal death was also observed for
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice on the C57BL/6 background and as such we
+not able to use these mice to model male infertility. When we instead introduced the ICR
+background into these <italic toggle="yes">Drc1<sup>−/−</sup></italic>,
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> strains, we found that some of these mice
+survived and exhibited weight and behaviors comparable to those of WT control mice.
+Importantly, these mice recapitulated the MMAF phenotypes detected in humans with a
+<italic toggle="yes">DRC1</italic> deficiency. These results confirmed the ability of
+<italic toggle="yes">DRC1</italic> mutations to directly cause MMAF while also reaffirming the fact
+that genetic background is a key determinant of PCD pathogenesis. While we did not explore
+the genomic basis for this finding, it nonetheless underscores the contribution of
+individual genetic background to PCD patient phenotypes.</p><p>Few prior studies have explored spermiogenesis in the context of MMAF pathogenesis. We
+found that sperm flagellum damage was more severe than ciliary damage in the present study,
+as evidenced by axoneme structural disorder in addition to DRC structural loss. During the
+early stages of spermiogenesis, axonemes appeared similar in
+<italic toggle="yes">Drc1<sup>+/+</sup></italic>, <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> round spermatids. However, axoneme structural
+disorder was evident in <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> and
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> elongating spermatids and spermatozoa, and
+these phenotypic changes cannot be explained by the known functional role of DRC, suggesting
+that DRC1 to additionally be necessary for flagellar structural stability. We simultaneously
+detected manchette structural abnormalities in elongating spermatids from mice harboring
+these DRC1 mutations, further contributing to sperm nuclear transformation and disorder.
+Similar findings have also been observed in mice exhibiting sperm flagellar dysplasia
+including <italic toggle="yes">Drc7</italic><sup>−/−</sup>, <italic toggle="yes">Rsph6a</italic><sup>−/−</sup> and
+<italic toggle="yes">Cfap43</italic><sup>−/−</sup> animals (<xref rid="ref15" ref-type="bibr">15</xref>,<xref rid="ref57" ref-type="bibr">57</xref>,<xref rid="ref58" ref-type="bibr">58</xref>). These data suggest that abnormal microtubule organization in sperm flagella
+is associated with abnormal microtubule organization in the elongating spermatid manchette,
+potentially explaining the mixed head and tail malformations observed in the context of
+teratospermia.</p><p>In summary, we herein identified a novel <italic toggle="yes">DRC1</italic> mutation that causes MMAF
+and male infertility, and we found that genetic background profoundly influences the
+phenotypic manifestation of this mutation. These data offer new insights regarding the
+genetic basis for phenotypic diversity in PCD patients, emphasizing the fact that
+differences in genetic background can influence the penetrance of different PCD-related
+mutations. We also found that DRC1 mutations resulted in decreased flagellum axoneme
+stability, thereby causing flagellar structural disorder while also affecting the manchette
+of spermatids. These DRC1 mutations also led to distinct phenotypic manifestations in cilia
+and flagella, providing a foundation for the future study of flagellar and ciliary
+structural stability (<xref rid="f9" ref-type="fig">Fig. 9</xref>). Overall, our data
+emphasize the important functions of the N-DRC core component DRC1 in mammals.</p><fig position="float" id="f9" orientation="portrait"><label>
+Figure 9
+</label><caption><p>A model of distinct phenotypic manifestations in cilia and flagella of DRC1
+deficiency.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="ddab171f9.jpg"/></fig></sec><sec id="sec9"><title>Materials and Methods</title><sec id="sec10"><title>Study participants</title><p>A cohort of 100 Han Chinese men with MMAF-related male infertility were enrolled from the
+First Affiliated Hospital of Anhui Medical University and the Affiliated Suzhou Hospital
+of Nanjing Medical University in China. All enrolled patients exhibited primary
+infertility, and patients with PCD were excluded. To be eligible for enrollment, patients
+had to present with a standard MMAF phenotype characterized by severe asthenozoospermia
+(total sperm motility &lt; 10%; normal: 40%) with &gt;40% of spermatozoa exhibiting the
+following flagella abnormality: short, absent, coiled, bent or irregular flagella.
+Karyotypic analyses for all enrolled patients were normal (46, XY), as were hormone
+levels, bilateral testicular size distributions and secondary sex characteristics. The
+samples of parental DNA were obtained from 84 of the 100 enrolled MMAF patients. An EX20
+kit (AGCU ScienTech Incorporation, Wuxi, China) was used to confirm parental relationships
+for the enrolled patients. The Institutional review boards of the School of Basic Medical
+Sciences, Nanjing Medical University, School of Life Sciences at Fudan University, the
+First Affiliated Hospital of Anhui Medical University and the Affiliated Suzhou Hospital
+of Nanjing Medical University approved this study. All patients provided informed consent
+to participate, and the study was performed as per the Declaration of Helsinki.</p></sec><sec id="sec11"><title>Whole-exome sequencing</title><p>Whole-exome sequencing (WES) was conducted for the 100 enrolled MMAF patients using gDNA
+isolated from peripheral blood with a DNeasy Blood and Tissue kit (QIAGEN, Duesseldorf,
+Germany). An Agilent SureSelectXT Human All Exon Kit was utilized to isolate and enrich
+exonic sequences, after which sequencing was performed on the Illumina HiSeq X-TEN
+platform. Standard assembly (Burrows-Wheeler Aligner), calling (Genome Analysis Toolkit)
+and annotation (ANNOVAR) were performed for sequencing analyses as detailed previously
+(<xref rid="ref37" ref-type="bibr">37</xref>), and DRC1 mutations identified via this
+approach were confirmed via Sanger sequencing using primers listed in <xref rid="sup1" ref-type="supplementary-material">Supplementary Material, Table
+S1</xref>.</p></sec><sec id="sec12"><title>Animals</title><p>Mice were housed in a standard animal facility (20–22°C; 50–70% humidity; 12 h light/dark
+cycle) with free food and water access. The Institutional Animal Care and Use Committees
+of Nanjing Medical University approved this study (Approval No. IACUC-1810020), and all
+experiments were performed as per the Guide for the Care and Use of Laboratory Animals and
+institutional guidelines.</p></sec><sec id="sec13"><title>qPCR</title><p>Trizol (Thermo Fisher, Waltham, MA, USA) was used to extract RNA samples, after which
+1 μg of total RNA was used to prepare cDNA with a HiScriptIII RT SuperMix (Vazyme, R323,
+Nanjing, China) as per the manufacturer’s instructions. These cDNA samples were then
+diluted 1:4 and analyzed via qPCR in a 20 μl volume containing 250 nmol/l of each
+appropriate primer, 1 μl of cDNA and AceQ qPCR SYBR Green Master Mix (Vazyme, Q131,
+Nanjing, China). Thermocycler settings were as follows: 50°C for 2 min; 95°C for 5 min;
+40 cycles of 95°C for 10 s and 60°C for 30 s. The 18 s rRNA was utilized as a
+normalization control, and all primer sequences are compiled in <xref rid="sup1" ref-type="supplementary-material">Supplementary Material, Table
+S2</xref>.</p></sec><sec id="sec14"><title>Antibodies</title><p>Rabbit anti-RSPH9 (23253-1-AP) and anti-CENTRIN1 (12794-1-AP) were obtained from
+Proteintech (Wuhan, China). Rabbit anti-β-Actin (AC026) and mouse anti-β-Tubulin (AC021)
+were from Abclonal (Wuhan, China). Rabbit anti-Acetylated Tubulin was purchased from Cell
+Signaling Technology (MA, USA). Mouse anti-FLAG M2 (F3165), anti-Acetylated Tubulin
+(T6793) and anti-α-Tubulin (T9026) were from Sigma-Aldrich (St. Louis, MO,USA). Mouse
+anti-HA-tag (M180–3) and mouse anti-DDDDK-tag (PM020) were from Medical &amp; Biological
+Laboratories (Nagoya, JP).</p><p>Antibodies specific for DRC1, CCDC65, LRRC48 and GAS8 were prepared as per previously
+published protocols (<xref rid="ref59" ref-type="bibr">59</xref>). Briefly, murine DRC1
+(aa 1–146), CCDC65 (aa 1–126), LRRC48 (aa 182–300) and GAS8 (aa 1–478) were expressed as
+His fusion proteins in <italic toggle="yes">Escherichia coli</italic> using the pET-28a (+) vector,
+after which the Ni-NTA His Bind Resin was used to affinity purify these proteins. For mice
+were then immunized with the resultant fusion proteins, yielding the four following
+antiserum preparations: anti-DRC1, anti-CCDC65, anti-LRRC48 and anti-GAS8.</p></sec><sec id="sec15"><title>
+<italic toggle="yes">Drc1</italic> mutant mouse generation</title><p>
+<italic toggle="yes">Drc1<sup>−/−</sup></italic> and <italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> mice
+were prepared via CRISPR/Cas9 genome editing, while
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> mice were generated using Cytosine base
+editors and BE3. For Drc1<sup>R554X/R554X</sup> and Drc1 knock-out mice, appropriate PM
+sgRNA and donor target sequences were selected to achieve the nonsense mutations and
+consequent deletion of <italic toggle="yes">Drc1</italic> exon 13. For
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup>, the BE3 sgRNA was chosen to introduce a
+<italic toggle="yes">Drc1</italic> nonsense mutation. The PM sgRNA, BE3 sgRNA and Donor sequences
+used herein were 5′-GACGGTGGGCTCGGTATCGAAGG-3′, 5′-CTCCCATTTCTTCTTATTGCTGG-3′ and
+5′-CTTATACAAGCTGGTAAACTTCTTCCTCCGATACTGAGCCCACCGTCTATCCTCTGCCCAGGTGAGACGGGCAGCTGGGGAGAGCATTTCCTTTCGTTC-3′,
+respectively. The two complementary DNA oligos of these sgRNAs were separately annealed
+and ligated to the BsaI-digested pUC57-T7-sgRNA vector. The sgRNA templates were obtained
+from sgRNA plasmids by PCR amplification with Trans PCR F (5′-GAAATTAATACGACTCACTATAGG-3′)
+and Trans PCR R (5′-AAAAGCACCGACTCGGTGCCA-3′) primers. A MinElute PCR Purification Kit
+(28004, QIAGEN, Duesseldorf, Germany) was then used to purify these PCR products. A
+MEGAshortscript Kit (AM1354, Ambion, Austin, TX, USA) was used for sgRNA preparation,
+followed by purification based on directions provided with the MEGAclear Kit (AM1908,
+Ambion, Austin, TX, USA). Cas9 (Addgene No. 44758) and BE3 (Addgene No. 73021) plasmids
+were linearized using AgeI and PmeI and were purified with the MinElute PCR Purification
+Kit (28004, QIAGEN, Duesseldorf, Germany). BE3 and Cas9 mRNA were generated via <italic toggle="yes">in
+vitro</italic> transcription with the mMESSAGE mMACHINE T7 Ultra Kit (AM1345, Ambion,
+Austin, TX, USA), after which an RNeasy Mini Kit (74104, QIAGEN, Duesseldorf, Germany) was
+used for purification based upon provided directions. One group of murine zygotes were
+coinjected with Cas9 mRNA (50 ng/μl), PM sgRNA (20 ng/μl) and Donor (50 ng/ul), while
+another group was coinjected with BE3 mRNA (50 ng/μl) and BE3 sgRNA (20 ng/μl). After
+injection, these zygotes were transferred into pseudo-pregnant recipients. At 7 days of
+age, toe-cutting was used to tag newborn mice, and DNA from these excised tissue samples
+was assessed with the Mouse Direct PCR Kit (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="B40013">B40013</ext-link>, Biotool, Houston, TX,USA). PCR was
+conducted using model-appropriate primers (<italic toggle="yes">Drc1<sup>−/−</sup></italic> and
+<italic toggle="yes">Drc1<sup>R554X/R554X</sup></italic> mice: F 5′-TTGGTGTCATGTTCTGTGT-3′, R
+5′-CTATAAGCCGATGGTATTAGC-3′; <italic toggle="yes">Drc1<sup>W244X/W244X</sup></italic> mice: F
+5′-GCAGTTATGAAGTAGCAAGT-3′, R 5′-GGTCGTCCTGAACATAGAA-3′) with the PrimeSTAR HS DNA
+Polymerase (DR010A, Takara, Tokyo, Japan) and the following thermocycler conditions: 95°C
+for 5 min; 35 cycles of 95°C for 30 s, 62°C (−0.2°/Cycle) for 30 s and 72°C for 30 s; 72°C
+for 5 min. Sanger sequencing of PCR products was then performed.</p></sec><sec id="sec16"><title>Fertility test</title><p>Fertility tests were conducted for adult mice of each genotype. Males were mated with
+three WT ICR mice, with vaginal plug inspections being conducted every morning. Dates of
+birth and number of pups per litter were recorded.</p></sec><sec id="sec17"><title>Sperm analysis</title><p>Sperm were collected from the cauda epididymis, extruded and suspended in modified HTF
+Medium (Irvine Scientific, CA, USA) containing 10% FBS. After a 5 min incubation at 37°C,
+sperm samples (10 μl) were subjected to computer-assisted semen analysis (Hamilton-Thorne
+Research, Inc., MA, USA). Remaining sperm samples were fixed for 30 min with and spread
+onto slides, after which H&amp;E staining was performed as per standard methods to assess
+sperm morphology.</p></sec><sec id="sec18"><title>Histological analysis</title><p>Mouse testes, epididymal and tracheal tissues were collected from a minimum of three mice
+per genotype. Modified Davidson’s fluid was used to fix testis and epididymis samples for
+up to 24 h, whereas 4% PFA was used to fix tracheal samples overnight followed by storage
+in 70% ethanol. Samples were then dehydrated via ethanol gradient, paraffin-embedded and
+5 μm thick tissue sections were mounted on glass slides. H&amp;E staining was conducted as
+per standard protocols while Periodic Acid-Schiff (PAS) staining was conducted with the
+PAS staining kit (395B, Sigma-Aldrich, St. Louis, MO, USA).</p></sec><sec id="sec19"><title>Murine tracheal epithelial cell isolation</title><p>A tracheal brushing approach was used to isolate murine tracheal epithelial cell (mTECs)
+as in prior studies (<xref rid="ref60" ref-type="bibr">60</xref>). Briefly, tracheal
+brushing was conducted to isolate multiciliated airway cells, which were fixed for 30 min
+with 4% PFA, spread on glass slides and allowed to air-dry.</p></sec><sec id="sec20"><title>Western blotting</title><p>A lysis buffer (50 mM Tris–HCl pH 8.2, 75 Mm NaCl, 8 M urea) containing a 1× cOmplete™
+EDTA-free Protease Inhibitor Cocktail (Roche, Basel, Switzerland) was used to extract
+proteins, which were then separated via SDS-PAGE and transferred onto PVDF membranes that
+were blocked for 2 h with 5% non-fat milk in TBS at room temperature, followed by
+overnight incubation with appropriate primary antibodies at 4°C. Blots were then washed
+thrice with TBST, probed for 2 h at room temperature with appropriate secondary antibodies
+and protein bands were then detected with the high-sig ECL western blotting substrate
+(Tanon, Shanghai, China).</p></sec><sec id="sec21"><title>Cell culture</title><p>HEK293T cells were grown in high-glucose DMEM containing 10% FBS (Gibco, Grand Island,
+NY,USA) and penicillin/streptomycin (100 U/ml, Thermo Fisher, Waltham, MA, USA).
+Lipofectamine 2000 (11 668 019, Thermo Fisher) was used for cellular transfection based
+upon provided directions.</p></sec><sec id="sec22"><title>Immunoprecipitation</title><p>Lipofectamine 2000 was used to transfect HEK293T cells with DRC expression plasmids. At 2
+days post-transfection, cells were lysed for 40 min using RIPA buffer (P0013C, Beyotime,
+Shanghai, China) containing 1× cOmplete EDTA-free Protease Inhibitor Cocktail (Roche,
+Basel, Switzerland) at 4°C, after which samples were spun down for 20 min at 12000 × g.
+Supernatants from these lysates were then precleared for 1 h with 10 μl Protein G magnetic
+beads (10004D, ThermoFisher, Waltham, MA, USA) at 4°C, after which they were combined with
+anti-HA-tag antibodies overnight at 4°C. They were then mixed with 50 μl of Protein G
+magnetic beads for 3 h at 4°C. Beads were washed thrice with RIPA buffer, boiled for
+10 min in 1× SDS loading buffer and proteins were then subjected to SDS-PAGE analysis.</p></sec><sec id="sec23"><title>Immunofluorescence</title><p>Immunofluorescent staining of testis and tracheal tissue sections was conducted as
+detailed previously (<xref rid="ref61" ref-type="bibr">61</xref>). Spermatozoa and mTECs
+were obtained as detailed above. Samples were washed thrice with PBS (10 min/wash), and
+antigen retrieval was conducted for 10 min in 10 mM citrate buffer (pH 6.0) in a microwave
+oven. Following three additional PBS washes, 5% BSA was used to block slides for 2 h,
+after which they were stained overnight with appropriate primary antibodies at 4°C.
+Following secondary antibody staining for 2 h at room temperature, Hoechst 33342
+counterstaining was performed for 5 min. Slides were then rinsed with PBS and mounted
+using glycerol prior to imaging with an LSM800 confocal microscope (Carl Zeiss AG, Jena,
+Germany) or a TCS SP8X confocal microscope (Leica Microsystems, Wetzlar, Germany).</p></sec><sec id="sec24"><title>Analysis of tracheal ciliary length</title><p>Tracheas were excised from three 12-day-old <italic toggle="yes">Drc1</italic><sup>+/+</sup>,
+<italic toggle="yes">Drc1</italic><sup>W244X/W244X</sup> and
+<italic toggle="yes">Drc1</italic><sup>R554X/R554X</sup> mice, and isolated mTECs were stained with
+anti-acetylated α-tubulin as above. Cells were then imaged via confocal microscope (Leica
+TCS SP8X), and LAS X was used to measure cilia length by assessing the ciliary tuft length
+for each cell, with 20 cells being analyzed per animal.</p></sec><sec id="sec25"><title>Assessment of tracheal ciliary motility</title><p>Murine tracheal tissues were dissected, added to high-glucose DMEM containing 10% FBS
+(Gibco, Grand Island, NY,USA), opened on the dorsal side and minced under stereoscopic
+magnification to yield ~5 mm tissue fragments. These tissues were then transferred to a
+confocal dish (BDD012035, BIOFIL, Guangzhou, China) and a scotch tape spacer was used to
+facilitate their imaging under a 40× objective (CFI S Plan Flour ELWD NAMC) with an
+inverted microscope (Eclipse Ti2-U, Nikon, Tokyo, Japan).</p></sec><sec id="sec26"><title>Transmission electron microscopy</title><p>For ultrastructural analyses, 2.5% glutaraldehyde was used to fix tracheal and epididymal
+tissue samples overnight followed by 2% OsO4 post-fixing and embedding in Araldite.
+Ultrathin 80 nm sections were then stained using uranyl acetate and lead citrate, followed
+by analysis with an electron microscope (JEM.1010, JEOL, Tokyo, Japan).</p></sec><sec id="sec27"><title>Scanning electron microscopy</title><p>Spermatozoa and tracheal samples were fixed for 2 h with 2.5% phosphate-buffered
+glutaraldehyde at 4°C. Spermatazoa were then allowed to attach to coverslips coated with
+poly-L-lysine. Both sample types were then washed with PBS, dehydrated with a chilled
+ethanol gradient (30, 50, 70, 80, 90 and 100%) and subjected to critical point drying with
+a Lecia EM CPD300 Critical Point Dryer (Wetzlar, Germany). Samples were then attached to
+appropriate specimen holders and coated with gold particles via the use of an ion sputter
+coater (EM ACE200, Leica, Wetzlar, Germany). A Helios G4 CX scanning electron microscopy
+(SEM) (Thermo Scientific, Waltham, MA, USA) was then used to image samples.</p></sec><sec id="sec28"><title>Statistical analysis</title><p>Experiments were conducted in triplicate. Data are given as means ± standard error and
+were compared by one-way ANOVAs and unpaired two-tailed <italic toggle="yes">t</italic>-tests.
+<italic toggle="yes">P</italic> &lt; 0.05 was the significance threshold. Microsoft Excel and
+GraphPad Prism 6.0 were utilized for all statistical testing.</p></sec></sec><sec id="sec32"><title>Web Resources</title><p>The URLs for data presented herein are as follows:</p><p>1000 Genomes Project, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.internationalgenome.org" ext-link-type="uri">http://www.internationalgenome.org</ext-link></p><p>
+<underline>gnomAD,</underline>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://gnomad.broadinstitute.org" ext-link-type="uri">http://gnomad.broadinstitute.org</ext-link>
+</p><p>GTEx, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.gtexportal.org" ext-link-type="uri">http://www.gtexportal.org</ext-link></p><p>Human Protein Atlas, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.proteinatlas.org" ext-link-type="uri">https://www.proteinatlas.org</ext-link></p><p>NCBI, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/" ext-link-type="uri">https://www.ncbi.nlm.nih.gov/</ext-link></p><p>OMIM, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.omim.org" ext-link-type="uri">http://www.omim.org</ext-link></p><p>Picard, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/broadinstitute/picard" ext-link-type="uri">https://github.com/broadinstitute/picard</ext-link></p><p>PolyPhen-2, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://genetics.bwh.harvard.edu/pph2/" ext-link-type="uri">http://genetics.bwh.harvard.edu/pph2/</ext-link></p><p>SIFT, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://sift.bii.a-star.edu.sg" ext-link-type="uri">https://sift.bii.a-star.edu.sg</ext-link></p><p>UCSC Genome Browser, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://genome.ucsc.edu" ext-link-type="uri">http://genome.ucsc.edu</ext-link></p></sec><sec sec-type="data-availability" id="sec30"><title>Data and code availability</title><p>The NCBI reference sequence numbers for human <italic toggle="yes">DRC1</italic> transcript, DRC1, mouse
+<italic toggle="yes">Drc1</italic> transcript and DRC1 are GenBank: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="NM_145038.5" ext-link-type="gen">NM_145038.5</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="NP_659475.2" ext-link-type="gen">NP_659475.2</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="NM_001033460.4" ext-link-type="gen">NM_001033460.4</ext-link> and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="NP_001028632.1" ext-link-type="gen">NP_001028632.1</ext-link>, respectively.</p></sec><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material id="sup1" position="float" content-type="local-data" orientation="portrait"><label>Movie_S1_ddab171</label><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="movie_s1_ddab171.zip" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="sup2" position="float" content-type="local-data" orientation="portrait"><label>Movie_S2_ddab171</label><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="movie_s2_ddab171.zip" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="sup3" position="float" content-type="local-data" orientation="portrait"><label>Movie_S3_ddab171</label><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="movie_s3_ddab171.zip" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="sup4" position="float" content-type="local-data" orientation="portrait"><label>Movie_S4_ddab171</label><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="movie_s4_ddab171.zip" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="sup5" position="float" content-type="local-data" orientation="portrait"><label>Movie_S5_ddab171</label><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="movie_s5_ddab171.zip" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="sup6" position="float" content-type="local-data" orientation="portrait"><label>Movie_S6_ddab171</label><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="movie_s6_ddab171.zip" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="sup7" position="float" content-type="local-data" orientation="portrait"><label>Movie_S7_ddab171</label><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="movie_s7_ddab171.zip" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="sup8" position="float" content-type="local-data" orientation="portrait"><label>Supporting_Information_ddab171</label><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="supporting_information_ddab171.zip" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="ddab171-ack"><title>Acknowledgements</title><p>We would like to thank the families for participating and supporting this study and Dr
+Xingxu Huang for his help on single base editing.</p><p>
+<italic toggle="yes">
+<bold>Conflict of Interest statement</bold>
+</italic>. The authors declare no competing interests.</p></ack><sec id="sec33"><title>Funding</title><p>This work was supported by the National Key Research and Development Program of China
+2016YFA0500902 (to M.L.); Natural Science Foundation of China (32070842, 31771654, 81971441,
+81901541, 31625015, 31521003 and 31530047); the Natural Science Foundation of Jiangsu
+Province (Grants No. BK20190081 to M.L.); Shanghai Municipal Science and Technology Major
+Project (2017SHZDZX01); Science and Technology Major Project of Inner Mongolia Autonomous
+Region of China (zdzx2018065); and Qing Lan Project (to M.L.).</p></sec><sec id="sec29"><title>Authors’ contributions</title><p>F.Z., Y.C. and M.L. initiated the project and designed the experiments; F.Z., Y.C. and M.L.
+wrote the paper. J.Z., X.H., H.W., X.Z., S.Y. and C.L. performed most of the experiments and
+analysis; S.L., R.H., S.Z., S.Z., F.H., J.Z., W.L., H.C. and Y.G. performed some of the
+experiments and analysis; all authors read and approved the final manuscript.</p></sec><ref-list id="bib1"><title>References</title><ref id="ref1"><label>1</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Carvalho-Santos</surname>, <given-names>Z.</given-names></string-name>,
+<string-name name-style="western"><surname>Azimzadeh</surname>,
+<given-names>J.</given-names></string-name>,
+<string-name name-style="western"><surname>Pereira-Leal</surname>,
+<given-names>J.B.</given-names></string-name> and
+<string-name name-style="western"><surname>Bettencourt-Dias</surname>,
+<given-names>M.</given-names></string-name></person-group> (<year>2011</year>)
+<article-title>Tracing the origins of centrioles, cilia, and flagella</article-title>.
+<source>J. Cell Biol.</source>, <volume>194</volume>,
+<fpage>165</fpage>–<lpage>175</lpage>.<pub-id pub-id-type="pmid">21788366</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1083/jcb.201011152</pub-id><pub-id pub-id-type="pmcid">PMC3144413</pub-id></mixed-citation></ref><ref id="ref2"><label>2</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ibanez-Tallon</surname>, <given-names>I.</given-names></string-name>,
+<string-name name-style="western"><surname>Heintz</surname>, <given-names>N.</given-names></string-name>
+and <string-name name-style="western"><surname>Omran</surname>,
+<given-names>H.</given-names></string-name></person-group> (<year>2003</year>)
+<article-title>To beat or not to beat: roles of cilia in development and
+disease</article-title>. <source>Hum. Mol. Genet.</source>, <volume>12 Spec No
+1</volume>, <fpage>R27</fpage>–<lpage>R35</lpage>.<pub-id pub-id-type="pmid">12668594</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/hmg/ddg061</pub-id></mixed-citation></ref><ref id="ref3"><label>3</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Afzelius</surname>, <given-names>B.A.</given-names></string-name> and
+<string-name name-style="western"><surname>Eliasson</surname>,
+<given-names>R.</given-names></string-name></person-group> (<year>1983</year>)
+<article-title>Male and female infertility problems in the immotile-cilia
+syndrome</article-title>. <source>Eur. J. Respir. Dis. Suppl.</source>,
+<volume>127</volume>, <fpage>144</fpage>–<lpage>147</lpage>.<pub-id pub-id-type="pmid">6604647</pub-id></mixed-citation></ref><ref id="ref4"><label>4</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Munro</surname>, <given-names>N.C.</given-names></string-name>,
+<string-name name-style="western"><surname>Currie</surname>,
+<given-names>D.C.</given-names></string-name>,
+<string-name name-style="western"><surname>Lindsay</surname>,
+<given-names>K.S.</given-names></string-name>, <string-name name-style="western"><surname>Ryder</surname>,
+<given-names>T.A.</given-names></string-name>,
+<string-name name-style="western"><surname>Rutman</surname>, <given-names>A.</given-names></string-name>,
+<string-name name-style="western"><surname>Dewar</surname>, <given-names>A.</given-names></string-name>,
+<string-name name-style="western"><surname>Greenstone</surname>,
+<given-names>M.A.</given-names></string-name>, <string-name name-style="western"><surname>Hendry</surname>,
+<given-names>W.F.</given-names></string-name> and
+<string-name name-style="western"><surname>Cole</surname>,
+<given-names>P.J.</given-names></string-name></person-group> (<year>1994</year>)
+<article-title>Fertility in men with primary ciliary dyskinesia presenting with
+respiratory infection</article-title>. <source>Thorax</source>, <volume>49</volume>,
+<fpage>684</fpage>–<lpage>687</lpage>.<pub-id pub-id-type="pmid">8066563</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thx.49.7.684</pub-id><pub-id pub-id-type="pmcid">PMC475057</pub-id></mixed-citation></ref><ref id="ref5"><label>5</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Rubbo</surname>, <given-names>B.</given-names></string-name> and
+<string-name name-style="western"><surname>Lucas</surname>,
+<given-names>J.S.</given-names></string-name></person-group> (<year>2017</year>)
+<article-title>Clinical care for primary ciliary dyskinesia: current challenges and
+future directions</article-title>. <source>Eur. Respir. Rev.</source>,
+<volume>26</volume>, <fpage>170023</fpage>.<pub-id pub-id-type="pmid">28877972</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/16000617.0023-2017</pub-id><pub-id pub-id-type="pmcid">PMC9489029</pub-id></mixed-citation></ref><ref id="ref6"><label>6</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lucas</surname>, <given-names>J.S.</given-names></string-name>,
+<string-name name-style="western"><surname>Burgess</surname>,
+<given-names>A.</given-names></string-name>, <string-name name-style="western"><surname>Mitchison</surname>,
+<given-names>H.M.</given-names></string-name>, <string-name name-style="western"><surname>Moya</surname>,
+<given-names>E.</given-names></string-name>,
+<string-name name-style="western"><surname>Williamson</surname>,
+<given-names>M.</given-names></string-name>, <string-name name-style="western"><surname>Hogg</surname>,
+<given-names>C.</given-names></string-name> and <collab>National Pcd Service,
+U.K.</collab></person-group> (<year>2014</year>) <article-title>Diagnosis and
+management of primary ciliary dyskinesia</article-title>. <source>Arch. Dis.
+Child.</source>, <volume>99</volume>,
+<fpage>850</fpage>–<lpage>856</lpage>.<pub-id pub-id-type="pmid">24771309</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/archdischild-2013-304831</pub-id><pub-id pub-id-type="pmcid">PMC4145427</pub-id></mixed-citation></ref><ref id="ref7"><label>7</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Bower</surname>, <given-names>R.</given-names></string-name>,
+<string-name name-style="western"><surname>Tritschler</surname>,
+<given-names>D.</given-names></string-name>,
+<string-name name-style="western"><surname>Vanderwaal</surname>,
+<given-names>K.</given-names></string-name>, <string-name name-style="western"><surname>Perrone</surname>,
+<given-names>C.A.</given-names></string-name>,
+<string-name name-style="western"><surname>Mueller</surname>,
+<given-names>J.</given-names></string-name>, <string-name name-style="western"><surname>Fox</surname>,
+<given-names>L.</given-names></string-name>, <string-name name-style="western"><surname>Sale</surname>,
+<given-names>W.S.</given-names></string-name> and
+<string-name name-style="western"><surname>Porter</surname>,
+<given-names>M.E.</given-names></string-name></person-group> (<year>2013</year>)
+<article-title>The N-DRC forms a conserved biochemical complex that maintains outer
+doublet alignment and limits microtubule sliding in motile axonemes</article-title>.
+<source>Mol. Biol. Cell</source>, <volume>24</volume>,
+<fpage>1134</fpage>–<lpage>1152</lpage>.<pub-id pub-id-type="pmid">23427265</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1091/mbc.E12-11-0801</pub-id><pub-id pub-id-type="pmcid">PMC3623635</pub-id></mixed-citation></ref><ref id="ref8"><label>8</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Satir</surname>, <given-names>P.</given-names></string-name>
+</person-group> (<year>1968</year>) <article-title>Studies on cilia. 3. Further studies on
+the cilium tip and a "sliding filament" model of ciliary motility</article-title>.
+<source>J. Cell Biol.</source>, <volume>39</volume>,
+<fpage>77</fpage>–<lpage>94</lpage>.<pub-id pub-id-type="pmid">5678451</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1083/jcb.39.1.77</pub-id><pub-id pub-id-type="pmcid">PMC2107504</pub-id></mixed-citation></ref><ref id="ref9"><label>9</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Summers</surname>, <given-names>K.E.</given-names></string-name> and
+<string-name name-style="western"><surname>Gibbons</surname>,
+<given-names>I.R.</given-names></string-name></person-group> (<year>1971</year>)
+<article-title>Adenosine triphosphate-induced sliding of tubules in trypsin-treated
+flagella of sea-urchin sperm</article-title>. <source>Proc. Natl. Acad. Sci. U. S.
+A.</source>, <volume>68</volume>,
+<fpage>3092</fpage>–<lpage>3096</lpage>.<pub-id pub-id-type="pmid">5289252</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.68.12.3092</pub-id><pub-id pub-id-type="pmcid">PMC389597</pub-id></mixed-citation></ref><ref id="ref10"><label>10</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Woolley</surname>, <given-names>D.M.</given-names></string-name>
+</person-group> (<year>1997</year>) <article-title>Studies on the eel sperm flagellum. I.
+The structure of the inner dynein arm complex</article-title>. <source>J. Cell
+Sci.</source>, <volume>110</volume>,
+<fpage>85</fpage>–<lpage>94</lpage>.<pub-id pub-id-type="pmid">9010787</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1242/jcs.110.1.85</pub-id></mixed-citation></ref><ref id="ref11"><label>11</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Gui</surname>, <given-names>L.</given-names></string-name>,
+<string-name name-style="western"><surname>Song</surname>, <given-names>K.</given-names></string-name>,
+<string-name name-style="western"><surname>Tritschler</surname>,
+<given-names>D.</given-names></string-name>, <string-name name-style="western"><surname>Bower</surname>,
+<given-names>R.</given-names></string-name>, <string-name name-style="western"><surname>Yan</surname>,
+<given-names>S.</given-names></string-name>, <string-name name-style="western"><surname>Dai</surname>,
+<given-names>A.</given-names></string-name>,
+<string-name name-style="western"><surname>Augspurger</surname>,
+<given-names>K.</given-names></string-name>,
+<string-name name-style="western"><surname>Sakizadeh</surname>,
+<given-names>J.</given-names></string-name>, <string-name name-style="western"><surname>Grzemska</surname>,
+<given-names>M.</given-names></string-name>, <string-name name-style="western"><surname>Ni</surname>,
+<given-names>T.</given-names></string-name>, <string-name name-style="western"><surname>Porter</surname>,
+<given-names>M.E.</given-names></string-name> and
+<string-name name-style="western"><surname>Nicastro</surname>,
+<given-names>D.</given-names></string-name></person-group> (<year>2019</year>)
+<article-title>Scaffold subunits support associated subunit assembly in
+theChlamydomonasciliary nexin–dynein regulatory complex</article-title>. <source>Proc.
+Natl. Acad. Sci.</source>, <volume>116</volume>,
+<fpage>23152</fpage>–<lpage>23162</lpage>.<pub-id pub-id-type="pmid">31659045</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1910960116</pub-id><pub-id pub-id-type="pmcid">PMC6859327</pub-id></mixed-citation></ref><ref id="ref12"><label>12</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Gui</surname>, <given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Ma</surname>, <given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Sze-Tu</surname>, <given-names>E.</given-names></string-name>,
+<string-name name-style="western"><surname>Wang</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Koh</surname>, <given-names>F.</given-names></string-name>,
+<string-name name-style="western"><surname>Zhong</surname>,
+<given-names>E.D.</given-names></string-name>, <string-name name-style="western"><surname>Berger</surname>,
+<given-names>B.</given-names></string-name>, <string-name name-style="western"><surname>Davis</surname>,
+<given-names>J.H.</given-names></string-name>,
+<string-name name-style="western"><surname>Dutcher</surname>,
+<given-names>S.K.</given-names></string-name>, <string-name name-style="western"><surname>Zhang</surname>,
+<given-names>R.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2020</year>) <article-title>Structures of radial spokes and associated complexes
+important for ciliary motility</article-title>. <source>Nat. Struct. Mol.
+Biol.</source>, <volume>28</volume>, <fpage>29</fpage>–<lpage>37</lpage>.<pub-id pub-id-type="pmid">33318703</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41594-020-00530-0</pub-id><pub-id pub-id-type="pmcid">PMC7855293</pub-id></mixed-citation></ref><ref id="ref13"><label>13</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Heuser</surname>, <given-names>T.</given-names></string-name>,
+<string-name name-style="western"><surname>Raytchev</surname>,
+<given-names>M.</given-names></string-name>, <string-name name-style="western"><surname>Krell</surname>,
+<given-names>J.</given-names></string-name>, <string-name name-style="western"><surname>Porter</surname>,
+<given-names>M.E.</given-names></string-name> and
+<string-name name-style="western"><surname>Nicastro</surname>,
+<given-names>D.</given-names></string-name></person-group> (<year>2009</year>)
+<article-title>The dynein regulatory complex is the nexin link and a major regulatory
+node in cilia and flagella</article-title>. <source>J. Cell Biol.</source>,
+<volume>187</volume>, <fpage>921</fpage>–<lpage>933</lpage>.<pub-id pub-id-type="pmid">20008568</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1083/jcb.200908067</pub-id><pub-id pub-id-type="pmcid">PMC2806320</pub-id></mixed-citation></ref><ref id="ref14"><label>14</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lin</surname>, <given-names>J.</given-names></string-name>,
+<string-name name-style="western"><surname>Tritschler</surname>,
+<given-names>D.</given-names></string-name>, <string-name name-style="western"><surname>Song</surname>,
+<given-names>K.</given-names></string-name>, <string-name name-style="western"><surname>Barber</surname>,
+<given-names>C.F.</given-names></string-name>, <string-name name-style="western"><surname>Cobb</surname>,
+<given-names>J.S.</given-names></string-name>,
+<string-name name-style="western"><surname>Porter</surname>,
+<given-names>M.E.</given-names></string-name> and
+<string-name name-style="western"><surname>Nicastro</surname>,
+<given-names>D.</given-names></string-name></person-group> (<year>2011</year>)
+<article-title>Building blocks of the nexin-dynein regulatory complex in Chlamydomonas
+flagella</article-title>. <source>J. Biol. Chem.</source>, <volume>286</volume>,
+<fpage>29175</fpage>–<lpage>29191</lpage>.<pub-id pub-id-type="pmid">21700706</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.M111.241760</pub-id><pub-id pub-id-type="pmcid">PMC3190725</pub-id></mixed-citation></ref><ref id="ref15"><label>15</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Dutcher</surname>, <given-names>S.K.</given-names></string-name>,
+<string-name name-style="western"><surname>Morohoshi</surname>,
+<given-names>A.</given-names></string-name>, <string-name name-style="western"><surname>Miyata</surname>,
+<given-names>H.</given-names></string-name>,
+<string-name name-style="western"><surname>Shimada</surname>, <given-names>K.</given-names></string-name>,
+<string-name name-style="western"><surname>Nozawa</surname>, <given-names>K.</given-names></string-name>,
+<string-name name-style="western"><surname>Matsumura</surname>,
+<given-names>T.</given-names></string-name>, <string-name name-style="western"><surname>Yanase</surname>,
+<given-names>R.</given-names></string-name>, <string-name name-style="western"><surname>Shiba</surname>,
+<given-names>K.</given-names></string-name>, <string-name name-style="western"><surname>Inaba</surname>,
+<given-names>K.</given-names></string-name> and
+<string-name name-style="western"><surname>Ikawa</surname>,
+<given-names>M.</given-names></string-name></person-group> (<year>2020</year>)
+<article-title>Nexin-dynein regulatory complex component DRC7 but not FBXL13 is required
+for sperm flagellum formation and male fertility in mice</article-title>. <source>PLoS
+Genet.</source>, <volume>16</volume>, e1008585.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pgen.1008585</pub-id><pub-id pub-id-type="pmcid">PMC6994161</pub-id><pub-id pub-id-type="pmid">31961863</pub-id></mixed-citation></ref><ref id="ref16"><label>16</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wood</surname>, <given-names>C.D.</given-names></string-name>,
+<string-name name-style="western"><surname>Li</surname>, <given-names>R.-K.</given-names></string-name>,
+<string-name name-style="western"><surname>Tan</surname>, <given-names>J.-L.</given-names></string-name>,
+<string-name name-style="western"><surname>Chen</surname>,
+<given-names>L.-T.</given-names></string-name>, <string-name name-style="western"><surname>Feng</surname>,
+<given-names>J.-S.</given-names></string-name>,
+<string-name name-style="western"><surname>Liang</surname>,
+<given-names>W.-X.</given-names></string-name>, <string-name name-style="western"><surname>Guo</surname>,
+<given-names>X.-J.</given-names></string-name>, <string-name name-style="western"><surname>Liu</surname>,
+<given-names>P.</given-names></string-name>, <string-name name-style="western"><surname>Chen</surname>,
+<given-names>Z.</given-names></string-name>, <string-name name-style="western"><surname>Sha</surname>,
+<given-names>J.-H.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2014</year>) <article-title>Iqcg is essential for sperm flagellum formation in
+mice</article-title>. <source>PLoS One</source>, <volume>9</volume>,
+e98053.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0098053</pub-id><pub-id pub-id-type="pmcid">PMC4029791</pub-id><pub-id pub-id-type="pmid">24849454</pub-id></mixed-citation></ref><ref id="ref17"><label>17</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Castaneda</surname>, <given-names>J.M.</given-names></string-name>,
+<string-name name-style="western"><surname>Hua</surname>, <given-names>R.</given-names></string-name>,
+<string-name name-style="western"><surname>Miyata</surname>, <given-names>H.</given-names></string-name>,
+<string-name name-style="western"><surname>Oji</surname>, <given-names>A.</given-names></string-name>,
+<string-name name-style="western"><surname>Guo</surname>, <given-names>Y.</given-names></string-name>,
+<string-name name-style="western"><surname>Cheng</surname>, <given-names>Y.</given-names></string-name>,
+<string-name name-style="western"><surname>Zhou</surname>, <given-names>T.</given-names></string-name>,
+<string-name name-style="western"><surname>Guo</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Cui</surname>, <given-names>Y.</given-names></string-name>,
+<string-name name-style="western"><surname>Shen</surname>,
+<given-names>B.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2017</year>) <article-title>TCTE1 is a conserved component of the dynein
+regulatory complex and is required for motility and metabolism in mouse
+spermatozoa</article-title>. <source>Proc. Natl. Acad. Sci. U. S. A.</source>,
+<volume>114</volume>, <fpage>E5370</fpage>–<lpage>E5378</lpage>.<pub-id pub-id-type="pmid">28630322</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1621279114</pub-id><pub-id pub-id-type="pmcid">PMC5502601</pub-id></mixed-citation></ref><ref id="ref18"><label>18</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ha</surname>, <given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Lindsay</surname>,
+<given-names>A.M.</given-names></string-name>, <string-name name-style="western"><surname>Timms</surname>,
+<given-names>A.E.</given-names></string-name> and
+<string-name name-style="western"><surname>Beier</surname>,
+<given-names>D.R.</given-names></string-name></person-group> (<year>2016</year>)
+<article-title>Mutations in Dnaaf1 and Lrrc48 cause hydrocephalus, laterality defects,
+and sinusitis in mice</article-title>. <source>G3</source>, <volume>6</volume>,
+<fpage>2479</fpage>–<lpage>2487</lpage>.<pub-id pub-id-type="pmid">27261005</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1534/g3.116.030791</pub-id><pub-id pub-id-type="pmcid">PMC4978901</pub-id></mixed-citation></ref><ref id="ref19"><label>19</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lewis</surname>, <given-names>W.R.</given-names></string-name>,
+<string-name name-style="western"><surname>Malarkey</surname>,
+<given-names>E.B.</given-names></string-name>,
+<string-name name-style="western"><surname>Tritschler</surname>,
+<given-names>D.</given-names></string-name>, <string-name name-style="western"><surname>Bower</surname>,
+<given-names>R.</given-names></string-name>, <string-name name-style="western"><surname>Pasek</surname>,
+<given-names>R.C.</given-names></string-name>,
+<string-name name-style="western"><surname>Porath</surname>,
+<given-names>J.D.</given-names></string-name>, <string-name name-style="western"><surname>Birket</surname>,
+<given-names>S.E.</given-names></string-name>,
+<string-name name-style="western"><surname>Saunier</surname>,
+<given-names>S.</given-names></string-name>, <string-name name-style="western"><surname>Antignac</surname>,
+<given-names>C.</given-names></string-name>,
+<string-name name-style="western"><surname>Knowles</surname>,
+<given-names>M.R.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2016</year>) <article-title>Mutation of growth arrest specific 8 reveals a role
+in motile cilia function and human disease</article-title>. <source>PLoS
+Genet.</source>, <volume>12</volume>, <fpage>e1006220</fpage>.<pub-id pub-id-type="pmid">27472056</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pgen.1006220</pub-id><pub-id pub-id-type="pmcid">PMC4966937</pub-id></mixed-citation></ref><ref id="ref20"><label>20</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wirschell</surname>, <given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Olbrich</surname>,
+<given-names>H.</given-names></string-name>, <string-name name-style="western"><surname>Werner</surname>,
+<given-names>C.</given-names></string-name>,
+<string-name name-style="western"><surname>Tritschler</surname>,
+<given-names>D.</given-names></string-name>, <string-name name-style="western"><surname>Bower</surname>,
+<given-names>R.</given-names></string-name>, <string-name name-style="western"><surname>Sale</surname>,
+<given-names>W.S.</given-names></string-name>,
+<string-name name-style="western"><surname>Loges</surname>, <given-names>N.T.</given-names></string-name>,
+<string-name name-style="western"><surname>Pennekamp</surname>,
+<given-names>P.</given-names></string-name>, <string-name name-style="western"><surname>Lindberg</surname>,
+<given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Stenram</surname>,
+<given-names>U.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2013</year>) <article-title>The nexin-dynein regulatory complex subunit DRC1 is
+essential for motile cilia function in algae and humans</article-title>. <source>Nat.
+Genet.</source>, <volume>45</volume>,
+<fpage>262</fpage>–<lpage>268</lpage>.<pub-id pub-id-type="pmid">23354437</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ng.2533</pub-id><pub-id pub-id-type="pmcid">PMC3818796</pub-id></mixed-citation></ref><ref id="ref21"><label>21</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Morimoto</surname>, <given-names>K.</given-names></string-name>,
+<string-name name-style="western"><surname>Hijikata</surname>,
+<given-names>M.</given-names></string-name>, <string-name name-style="western"><surname>Zariwala</surname>,
+<given-names>M.A.</given-names></string-name>,
+<string-name name-style="western"><surname>Nykamp</surname>, <given-names>K.</given-names></string-name>,
+<string-name name-style="western"><surname>Inaba</surname>, <given-names>A.</given-names></string-name>,
+<string-name name-style="western"><surname>Guo</surname>, <given-names>T.C.</given-names></string-name>,
+<string-name name-style="western"><surname>Yamada</surname>, <given-names>H.</given-names></string-name>,
+<string-name name-style="western"><surname>Truty</surname>, <given-names>R.</given-names></string-name>,
+<string-name name-style="western"><surname>Sasaki</surname>, <given-names>Y.</given-names></string-name>
+and <string-name name-style="western"><surname>Ohta</surname>,
+<given-names>K.</given-names></string-name></person-group> (<year>2019</year>)
+<article-title>Recurring large deletion in DRC1 (CCDC164) identified as causing primary
+ciliary dyskinesia in two Asian patients</article-title>. <source>Mol. Genet. Genomic
+Med.</source>, <volume>7</volume>, <fpage>e838</fpage>.<pub-id pub-id-type="pmid">31270959</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/mgg3.838</pub-id><pub-id pub-id-type="pmcid">PMC6687623</pub-id></mixed-citation></ref><ref id="ref22"><label>22</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ben Khelifa</surname>, <given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Coutton</surname>,
+<given-names>C.</given-names></string-name>, <string-name name-style="western"><surname>Zouari</surname>,
+<given-names>R.</given-names></string-name>,
+<string-name name-style="western"><surname>Karaouzene</surname>,
+<given-names>T.</given-names></string-name>, <string-name name-style="western"><surname>Rendu</surname>,
+<given-names>J.</given-names></string-name>, <string-name name-style="western"><surname>Bidart</surname>,
+<given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Yassine</surname>, <given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Pierre</surname>, <given-names>V.</given-names></string-name>,
+<string-name name-style="western"><surname>Delaroche</surname>,
+<given-names>J.</given-names></string-name>,
+<string-name name-style="western"><surname>Hennebicq</surname>,
+<given-names>S.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2014</year>) <article-title>Mutations in DNAH1, which encodes an inner arm heavy
+chain dynein, lead to male infertility from multiple morphological abnormalities of the
+sperm flagella</article-title>. <source>Am. J. Hum. Genet.</source>,
+<volume>94</volume>, <fpage>95</fpage>–<lpage>104</lpage>.<pub-id pub-id-type="pmid">24360805</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2013.11.017</pub-id><pub-id pub-id-type="pmcid">PMC3882734</pub-id></mixed-citation></ref><ref id="ref23"><label>23</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Beurois</surname>, <given-names>J.</given-names></string-name>,
+<string-name name-style="western"><surname>Martinez</surname>,
+<given-names>G.</given-names></string-name>, <string-name name-style="western"><surname>Cazin</surname>,
+<given-names>C.</given-names></string-name>,
+<string-name name-style="western"><surname>Kherraf</surname>,
+<given-names>Z.E.</given-names></string-name>,
+<string-name name-style="western"><surname>Amiri-Yekta</surname>,
+<given-names>A.</given-names></string-name>,
+<string-name name-style="western"><surname>Thierry-Mieg</surname>,
+<given-names>N.</given-names></string-name>, <string-name name-style="western"><surname>Bidart</surname>,
+<given-names>M.</given-names></string-name>, <string-name name-style="western"><surname>Petre</surname>,
+<given-names>G.</given-names></string-name>, <string-name name-style="western"><surname>Satre</surname>,
+<given-names>V.</given-names></string-name>,
+<string-name name-style="western"><surname>Brouillet</surname>,
+<given-names>S.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2019</year>) <article-title>CFAP70 mutations lead to male infertility due to
+severe astheno-teratozoospermia. A case report</article-title>. <source>Hum.
+Reprod.</source>, <volume>34</volume>,
+<fpage>2071</fpage>–<lpage>2079</lpage>.<pub-id pub-id-type="pmid">31621862</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/humrep/dez166</pub-id></mixed-citation></ref><ref id="ref24"><label>24</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Coutton</surname>, <given-names>C.</given-names></string-name>,
+<string-name name-style="western"><surname>Martinez</surname>,
+<given-names>G.</given-names></string-name>, <string-name name-style="western"><surname>Kherraf</surname>,
+<given-names>Z.E.</given-names></string-name>,
+<string-name name-style="western"><surname>Amiri-Yekta</surname>,
+<given-names>A.</given-names></string-name>, <string-name name-style="western"><surname>Boguenet</surname>,
+<given-names>M.</given-names></string-name>, <string-name name-style="western"><surname>Saut</surname>,
+<given-names>A.</given-names></string-name>, <string-name name-style="western"><surname>He</surname>,
+<given-names>X.</given-names></string-name>, <string-name name-style="western"><surname>Zhang</surname>,
+<given-names>F.</given-names></string-name>,
+<string-name name-style="western"><surname>Cristou-Kent</surname>,
+<given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Escoffier</surname>,
+<given-names>J.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2019</year>) <article-title>Bi-allelic mutations in ARMC2 lead to severe
+astheno-teratozoospermia due to sperm flagellum malformations in humans and
+mice</article-title>. <source>Am. J. Hum. Genet.</source>, <volume>104</volume>,
+<fpage>331</fpage>–<lpage>340</lpage>.<pub-id pub-id-type="pmid">30686508</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2018.12.013</pub-id><pub-id pub-id-type="pmcid">PMC6372258</pub-id></mixed-citation></ref><ref id="ref25"><label>25</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>He</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Li</surname>, <given-names>W.</given-names></string-name>,
+<string-name name-style="western"><surname>Wu</surname>, <given-names>H.</given-names></string-name>,
+<string-name name-style="western"><surname>Lv</surname>, <given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Liu</surname>, <given-names>W.</given-names></string-name>,
+<string-name name-style="western"><surname>Liu</surname>, <given-names>C.</given-names></string-name>,
+<string-name name-style="western"><surname>Zhu</surname>, <given-names>F.</given-names></string-name>,
+<string-name name-style="western"><surname>Li</surname>, <given-names>C.</given-names></string-name>,
+<string-name name-style="western"><surname>Fang</surname>, <given-names>Y.</given-names></string-name>,
+<string-name name-style="western"><surname>Yang</surname>,
+<given-names>C.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2019</year>) <article-title>Novel homozygous CFAP69 mutations in humans and mice
+cause severe asthenoteratospermia with multiple morphological abnormalities of the sperm
+flagella</article-title>. <source>J. Med. Genet.</source>, <volume>56</volume>,
+<fpage>96</fpage>–<lpage>103</lpage>.<pub-id pub-id-type="pmid">30415212</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jmedgenet-2018-105486</pub-id></mixed-citation></ref><ref id="ref26"><label>26</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>He</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Liu</surname>, <given-names>C.</given-names></string-name>,
+<string-name name-style="western"><surname>Yang</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Lv</surname>, <given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Ni</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Li</surname>, <given-names>Q.</given-names></string-name>,
+<string-name name-style="western"><surname>Cheng</surname>, <given-names>H.</given-names></string-name>,
+<string-name name-style="western"><surname>Liu</surname>, <given-names>W.</given-names></string-name>,
+<string-name name-style="western"><surname>Tian</surname>, <given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Wu</surname>,
+<given-names>H.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2020</year>) <article-title>Bi-allelic loss-of-function variants in CFAP58 cause
+flagellar axoneme and mitochondrial sheath defects and asthenoteratozoospermia in humans
+and mice</article-title>. <source>Am. J. Hum. Genet.</source>, <volume>107</volume>,
+<fpage>514</fpage>–<lpage>526</lpage>.<pub-id pub-id-type="pmid">32791035</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2020.07.010</pub-id><pub-id pub-id-type="pmcid">PMC7477015</pub-id></mixed-citation></ref><ref id="ref27"><label>27</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>W.</given-names></string-name>,
+<string-name name-style="western"><surname>Wu</surname>, <given-names>H.</given-names></string-name>,
+<string-name name-style="western"><surname>Li</surname>, <given-names>F.</given-names></string-name>,
+<string-name name-style="western"><surname>Tian</surname>, <given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Kherraf</surname>,
+<given-names>Z.E.</given-names></string-name>, <string-name name-style="western"><surname>Zhang</surname>,
+<given-names>J.</given-names></string-name>, <string-name name-style="western"><surname>Ni</surname>,
+<given-names>X.</given-names></string-name>, <string-name name-style="western"><surname>Lv</surname>,
+<given-names>M.</given-names></string-name>, <string-name name-style="western"><surname>Liu</surname>,
+<given-names>C.</given-names></string-name>, <string-name name-style="western"><surname>Tan</surname>,
+<given-names>Q.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2020</year>) <article-title>Biallelic mutations inCFAP65cause male infertility
+with multiple morphological abnormalities of the sperm flagella in humans and
+mice</article-title>. <source>J. Med. Genet.</source>, <volume>57</volume>,
+<fpage>89</fpage>–<lpage>95</lpage>.<pub-id pub-id-type="pmid">31501240</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jmedgenet-2019-106344</pub-id></mixed-citation></ref><ref id="ref28"><label>28</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>C.</given-names></string-name>,
+<string-name name-style="western"><surname>He</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Liu</surname>, <given-names>W.</given-names></string-name>,
+<string-name name-style="western"><surname>Yang</surname>, <given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Wang</surname>, <given-names>L.</given-names></string-name>,
+<string-name name-style="western"><surname>Li</surname>, <given-names>W.</given-names></string-name>,
+<string-name name-style="western"><surname>Wu</surname>, <given-names>H.</given-names></string-name>,
+<string-name name-style="western"><surname>Tang</surname>, <given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Ni</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Wang</surname>,
+<given-names>J.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2019</year>) <article-title>Bi-allelic mutations in TTC29 cause male subfertility
+with asthenoteratospermia in humans and mice</article-title>. <source>Am. J. Hum.
+Genet.</source>, <volume>105</volume>,
+<fpage>1168</fpage>–<lpage>1181</lpage>.<pub-id pub-id-type="pmid">31735294</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2019.10.010</pub-id><pub-id pub-id-type="pmcid">PMC6904824</pub-id></mixed-citation></ref><ref id="ref29"><label>29</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>C.</given-names></string-name>,
+<string-name name-style="western"><surname>Miyata</surname>, <given-names>H.</given-names></string-name>,
+<string-name name-style="western"><surname>Gao</surname>, <given-names>Y.</given-names></string-name>,
+<string-name name-style="western"><surname>Sha</surname>, <given-names>Y.</given-names></string-name>,
+<string-name name-style="western"><surname>Tang</surname>, <given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Xu</surname>, <given-names>Z.</given-names></string-name>,
+<string-name name-style="western"><surname>Whitfield</surname>,
+<given-names>M.</given-names></string-name>, <string-name name-style="western"><surname>Patrat</surname>,
+<given-names>C.</given-names></string-name>, <string-name name-style="western"><surname>Wu</surname>,
+<given-names>H.</given-names></string-name>,
+<string-name name-style="western"><surname>Dulioust</surname>,
+<given-names>E.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2020</year>) <article-title>Bi-allelic DNAH8 variants lead to multiple
+morphological abnormalities of the sperm flagella and primary male
+infertility</article-title>. <source>Am. J. Hum. Genet.</source>, <volume>107</volume>,
+<fpage>330</fpage>–<lpage>341</lpage>.<pub-id pub-id-type="pmid">32619401</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2020.06.004</pub-id><pub-id pub-id-type="pmcid">PMC7413861</pub-id></mixed-citation></ref><ref id="ref30"><label>30</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>W.</given-names></string-name>,
+<string-name name-style="western"><surname>He</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Yang</surname>, <given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Zouari</surname>, <given-names>R.</given-names></string-name>,
+<string-name name-style="western"><surname>Wang</surname>, <given-names>J.</given-names></string-name>,
+<string-name name-style="western"><surname>Wu</surname>, <given-names>H.</given-names></string-name>,
+<string-name name-style="western"><surname>Kherraf</surname>,
+<given-names>Z.E.</given-names></string-name>, <string-name name-style="western"><surname>Liu</surname>,
+<given-names>C.</given-names></string-name>,
+<string-name name-style="western"><surname>Coutton</surname>, <given-names>C.</given-names></string-name>,
+<string-name name-style="western"><surname>Zhao</surname>,
+<given-names>R.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2019</year>) <article-title>Bi-allelic mutations in TTC21A induce
+asthenoteratospermia in humans and mice</article-title>. <source>Am. J. Hum.
+Genet.</source>, <volume>104</volume>,
+<fpage>738</fpage>–<lpage>748</lpage>.<pub-id pub-id-type="pmid">30929735</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2019.02.020</pub-id><pub-id pub-id-type="pmcid">PMC6451729</pub-id></mixed-citation></ref><ref id="ref31"><label>31</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>W.</given-names></string-name>,
+<string-name name-style="western"><surname>Sha</surname>, <given-names>Y.</given-names></string-name>,
+<string-name name-style="western"><surname>Li</surname>, <given-names>Y.</given-names></string-name>,
+<string-name name-style="western"><surname>Mei</surname>, <given-names>L.</given-names></string-name>,
+<string-name name-style="western"><surname>Lin</surname>, <given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Huang</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Lu</surname>, <given-names>J.</given-names></string-name>,
+<string-name name-style="western"><surname>Ding</surname>, <given-names>L.</given-names></string-name>,
+<string-name name-style="western"><surname>Kong</surname>, <given-names>S.</given-names></string-name>
+and <string-name name-style="western"><surname>Lu</surname>,
+<given-names>Z.</given-names></string-name></person-group> (<year>2019</year>)
+<article-title>Loss-of-function mutations in SPEF2 cause multiple morphological
+abnormalities of the sperm flagella (MMAF)</article-title>. <source>J. Med.
+Genet.</source>, <volume>56</volume>,
+<fpage>678</fpage>–<lpage>684</lpage>.<pub-id pub-id-type="pmid">31151990</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jmedgenet-2018-105952</pub-id></mixed-citation></ref><ref id="ref32"><label>32</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lorès</surname>, <given-names>P.</given-names></string-name>,
+<string-name name-style="western"><surname>Coutton</surname>,
+<given-names>C.</given-names></string-name>, <string-name name-style="western"><surname>El Khouri</surname>,
+<given-names>E.</given-names></string-name>,
+<string-name name-style="western"><surname>Stouvenel</surname>,
+<given-names>L.</given-names></string-name>, <string-name name-style="western"><surname>Givelet</surname>,
+<given-names>M.</given-names></string-name>, <string-name name-style="western"><surname>Thomas</surname>,
+<given-names>L.</given-names></string-name>, <string-name name-style="western"><surname>Rode</surname>,
+<given-names>B.</given-names></string-name>,
+<string-name name-style="western"><surname>Schmitt</surname>, <given-names>A.</given-names></string-name>,
+<string-name name-style="western"><surname>Louis</surname>, <given-names>B.</given-names></string-name>,
+<string-name name-style="western"><surname>Sakheli</surname>,
+<given-names>Z.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2018</year>) <article-title>Homozygous missense mutation L673P in adenylate
+kinase 7 (AK7) leads to primary male infertility and multiple morphological anomalies of
+the flagella but not to primary ciliary dyskinesia</article-title>. <source>Hum. Mol.
+Genet.</source>, <volume>27</volume>,
+<fpage>1196</fpage>–<lpage>1211</lpage>.<pub-id pub-id-type="pmid">29365104</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/hmg/ddy034</pub-id></mixed-citation></ref><ref id="ref33"><label>33</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lv</surname>, <given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Liu</surname>, <given-names>W.</given-names></string-name>,
+<string-name name-style="western"><surname>Chi</surname>, <given-names>W.</given-names></string-name>,
+<string-name name-style="western"><surname>Ni</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Wang</surname>, <given-names>J.</given-names></string-name>,
+<string-name name-style="western"><surname>Cheng</surname>, <given-names>H.</given-names></string-name>,
+<string-name name-style="western"><surname>Li</surname>, <given-names>W.-Y.</given-names></string-name>,
+<string-name name-style="western"><surname>Yang</surname>, <given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Wu</surname>, <given-names>H.</given-names></string-name>,
+<string-name name-style="western"><surname>Zhang</surname>,
+<given-names>J.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2020</year>) <article-title>Homozygous mutations in DZIP1 can induce
+asthenoteratospermia with severe MMAF</article-title>. <source>J. Med. Genet.</source>,
+<volume>57</volume>, <fpage>445</fpage>–<lpage>453</lpage>.<pub-id pub-id-type="pmid">32051257</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jmedgenet-2019-106479</pub-id><pub-id pub-id-type="pmcid">PMC7361034</pub-id></mixed-citation></ref><ref id="ref34"><label>34</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Martinez</surname>, <given-names>G.</given-names></string-name>,
+<string-name name-style="western"><surname>Kherraf</surname>,
+<given-names>Z.E.</given-names></string-name>, <string-name name-style="western"><surname>Zouari</surname>,
+<given-names>R.</given-names></string-name>, <string-name name-style="western"><surname>Fourati Ben
+Mustapha</surname>, <given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Saut</surname>, <given-names>A.</given-names></string-name>,
+<string-name name-style="western"><surname>Pernet-Gallay</surname>,
+<given-names>K.</given-names></string-name>, <string-name name-style="western"><surname>Bertrand</surname>,
+<given-names>A.</given-names></string-name>, <string-name name-style="western"><surname>Bidart</surname>,
+<given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Hograindleur</surname>,
+<given-names>J.P.</given-names></string-name>,
+<string-name name-style="western"><surname>Amiri-Yekta</surname>,
+<given-names>A.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2018</year>) <article-title>Whole-exome sequencing identifies mutations in FSIP2
+as a recurrent cause of multiple morphological abnormalities of the sperm
+flagella</article-title>. <source>Hum. Reprod.</source>, <volume>33</volume>,
+<fpage>1973</fpage>–<lpage>1984</lpage>.<pub-id pub-id-type="pmid">30137358</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/humrep/dey264</pub-id></mixed-citation></ref><ref id="ref35"><label>35</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Sha</surname>, <given-names>Y.W.</given-names></string-name>,
+<string-name name-style="western"><surname>Xu</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Mei</surname>, <given-names>L.B.</given-names></string-name>,
+<string-name name-style="western"><surname>Li</surname>, <given-names>P.</given-names></string-name>,
+<string-name name-style="western"><surname>Su</surname>, <given-names>Z.Y.</given-names></string-name>,
+<string-name name-style="western"><surname>He</surname>, <given-names>X.Q.</given-names></string-name>
+and <string-name name-style="western"><surname>Li</surname>,
+<given-names>L.</given-names></string-name></person-group> (<year>2017</year>)
+<article-title>A homozygous CEP135 mutation is associated with multiple morphological
+abnormalities of the sperm flagella (MMAF)</article-title>. <source>Gene</source>,
+<volume>633</volume>, <fpage>48</fpage>–<lpage>53</lpage>.<pub-id pub-id-type="pmid">28866084</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.gene.2017.08.033</pub-id></mixed-citation></ref><ref id="ref36"><label>36</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Shen</surname>, <given-names>Y.</given-names></string-name>,
+<string-name name-style="western"><surname>Zhang</surname>, <given-names>F.</given-names></string-name>,
+<string-name name-style="western"><surname>Li</surname>, <given-names>F.</given-names></string-name>,
+<string-name name-style="western"><surname>Jiang</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Yang</surname>, <given-names>Y.</given-names></string-name>,
+<string-name name-style="western"><surname>Li</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Li</surname>, <given-names>W.</given-names></string-name>,
+<string-name name-style="western"><surname>Wang</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Cheng</surname>, <given-names>J.</given-names></string-name>,
+<string-name name-style="western"><surname>Liu</surname>,
+<given-names>M.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2019</year>) <article-title>Loss-of-function mutations in QRICH2 cause male
+infertility with multiple morphological abnormalities of the sperm
+flagella</article-title>. <source>Nat. Commun.</source>, <volume>10</volume>,
+433.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-018-08182-x</pub-id><pub-id pub-id-type="pmcid">PMC6347614</pub-id><pub-id pub-id-type="pmid">30683861</pub-id></mixed-citation></ref><ref id="ref37"><label>37</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Tang</surname>, <given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Wang</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Li</surname>, <given-names>W.</given-names></string-name>,
+<string-name name-style="western"><surname>Yang</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Li</surname>, <given-names>Z.</given-names></string-name>,
+<string-name name-style="western"><surname>Liu</surname>, <given-names>W.</given-names></string-name>,
+<string-name name-style="western"><surname>Li</surname>, <given-names>C.</given-names></string-name>,
+<string-name name-style="western"><surname>Zhu</surname>, <given-names>Z.</given-names></string-name>,
+<string-name name-style="western"><surname>Wang</surname>, <given-names>L.</given-names></string-name>,
+<string-name name-style="western"><surname>Wang</surname>,
+<given-names>J.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2017</year>) <article-title>Biallelic mutations in CFAP43 and CFAP44 cause male
+infertility with multiple morphological abnormalities of the sperm
+flagella</article-title>. <source>Am. J. Hum. Genet.</source>, <volume>100</volume>,
+<fpage>854</fpage>–<lpage>864</lpage>.<pub-id pub-id-type="pmid">28552195</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2017.04.012</pub-id><pub-id pub-id-type="pmcid">PMC5473723</pub-id></mixed-citation></ref><ref id="ref38"><label>38</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Auguste</surname>, <given-names>Y.</given-names></string-name>,
+<string-name name-style="western"><surname>Delague</surname>,
+<given-names>V.</given-names></string-name>, <string-name name-style="western"><surname>Desvignes</surname>,
+<given-names>J.-P.</given-names></string-name>,
+<string-name name-style="western"><surname>Longepied</surname>,
+<given-names>G.</given-names></string-name>, <string-name name-style="western"><surname>Gnisci</surname>,
+<given-names>A.</given-names></string-name>,
+<string-name name-style="western"><surname>Besnier</surname>, <given-names>P.</given-names></string-name>,
+<string-name name-style="western"><surname>Levy</surname>, <given-names>N.</given-names></string-name>,
+<string-name name-style="western"><surname>Beroud</surname>, <given-names>C.</given-names></string-name>,
+<string-name name-style="western"><surname>Megarbane</surname>,
+<given-names>A.</given-names></string-name>,
+<string-name name-style="western"><surname>Metzler-Guillemain</surname>,
+<given-names>C.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2018</year>) <article-title>Loss of calmodulin- and radial-spoke-associated
+complex protein CFAP251 leads to immotile spermatozoa lacking mitochondria and
+infertility in men</article-title>. <source>Am. J. Hum. Genet.</source>,
+<volume>103</volume>, <fpage>413</fpage>–<lpage>420</lpage>.<pub-id pub-id-type="pmid">30122541</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2018.07.013</pub-id><pub-id pub-id-type="pmcid">PMC6128251</pub-id></mixed-citation></ref><ref id="ref39"><label>39</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>W.</given-names></string-name>,
+<string-name name-style="western"><surname>He</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Yang</surname>, <given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Liu</surname>, <given-names>C.</given-names></string-name>,
+<string-name name-style="western"><surname>Wu</surname>, <given-names>H.</given-names></string-name>,
+<string-name name-style="western"><surname>Liu</surname>, <given-names>W.</given-names></string-name>,
+<string-name name-style="western"><surname>Lv</surname>, <given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Tang</surname>, <given-names>D.</given-names></string-name>,
+<string-name name-style="western"><surname>Tan</surname>, <given-names>J.</given-names></string-name>,
+<string-name name-style="western"><surname>Tang</surname>,
+<given-names>S.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2019</year>) <article-title>Biallelic mutations of CFAP251 cause sperm flagellar
+defects and human male infertility</article-title>. <source>J. Hum. Genet.</source>,
+<volume>64</volume>, <fpage>49</fpage>–<lpage>54</lpage>.<pub-id pub-id-type="pmid">30310178</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s10038-018-0520-1</pub-id></mixed-citation></ref><ref id="ref40"><label>40</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Martinez</surname>, <given-names>G.</given-names></string-name>,
+<string-name name-style="western"><surname>Beurois</surname>,
+<given-names>J.</given-names></string-name>, <string-name name-style="western"><surname>Dacheux</surname>,
+<given-names>D.</given-names></string-name>, <string-name name-style="western"><surname>Cazin</surname>,
+<given-names>C.</given-names></string-name>, <string-name name-style="western"><surname>Bidart</surname>,
+<given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Kherraf</surname>,
+<given-names>Z.-E.</given-names></string-name>,
+<string-name name-style="western"><surname>Robinson</surname>,
+<given-names>D.R.</given-names></string-name>, <string-name name-style="western"><surname>Satre</surname>,
+<given-names>V.</given-names></string-name>, <string-name name-style="western"><surname>Le Gac</surname>,
+<given-names>G.</given-names></string-name> and <string-name name-style="western"><surname>Ka</surname>,
+<given-names>C.</given-names></string-name></person-group> (<year>2020</year>)
+<article-title>Biallelic variants in MAATS1 encoding CFAP91, a calmodulin-associated and
+spoke-associated complex protein, cause severe astheno-teratozoospermia and male
+infertility</article-title>. <source>J. Med. Genet.</source>, <volume>57</volume>,
+<fpage>708</fpage>–<lpage>716</lpage>.<pub-id pub-id-type="pmid">32161152</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jmedgenet-2019-106775</pub-id></mixed-citation></ref><ref id="ref41"><label>41</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Chang</surname>, <given-names>Y.F.</given-names></string-name>,
+<string-name name-style="western"><surname>Imam</surname>, <given-names>J.S.</given-names></string-name>
+and <string-name name-style="western"><surname>Wilkinson</surname>,
+<given-names>M.F.</given-names></string-name></person-group> (<year>2007</year>)
+<article-title>The nonsense-mediated decay RNA surveillance pathway</article-title>.
+<source>Annu. Rev. Biochem.</source>, <volume>76</volume>,
+<fpage>51</fpage>–<lpage>74</lpage>.<pub-id pub-id-type="pmid">17352659</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev.biochem.76.050106.093909</pub-id></mixed-citation></ref><ref id="ref42"><label>42</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Fanourgakis</surname>, <given-names>G.</given-names></string-name>,
+<string-name name-style="western"><surname>Lesche</surname>, <given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Akpinar</surname>,
+<given-names>M.</given-names></string-name>, <string-name name-style="western"><surname>Dahl</surname>,
+<given-names>A.</given-names></string-name> and
+<string-name name-style="western"><surname>Jessberger</surname>,
+<given-names>R.</given-names></string-name></person-group> (<year>2016</year>)
+<article-title>Chromatoid body protein TDRD6 supports long 3' UTR triggered nonsense
+mediated mRNA decay</article-title>. <source>PLoS Genet.</source>, <volume>12</volume>,
+<fpage>e1005857</fpage>.<pub-id pub-id-type="pmid">27149095</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pgen.1005857</pub-id><pub-id pub-id-type="pmcid">PMC4858158</pub-id></mixed-citation></ref><ref id="ref43"><label>43</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Mühlemann</surname>, <given-names>O.</given-names></string-name>
+</person-group> (<year>2016</year>) <article-title>Spermatogenesis studies reveal a
+distinct nonsense-mediated mRNA decay (NMD) mechanism for mRNAs with long
+3'UTRs</article-title>. <source>PLoS Genet.</source>, <volume>12</volume>,
+<fpage>e1005979</fpage>.<pub-id pub-id-type="pmid">27149371</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pgen.1005979</pub-id><pub-id pub-id-type="pmcid">PMC4858265</pub-id></mixed-citation></ref><ref id="ref44"><label>44</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lee</surname>, <given-names>L.</given-names></string-name>,
+<string-name name-style="western"><surname>Campagna</surname>,
+<given-names>D.R.</given-names></string-name>, <string-name name-style="western"><surname>Pinkus</surname>,
+<given-names>J.L.</given-names></string-name>,
+<string-name name-style="western"><surname>Mulhern</surname>,
+<given-names>H.</given-names></string-name>, <string-name name-style="western"><surname>Wyatt</surname>,
+<given-names>T.A.</given-names></string-name>,
+<string-name name-style="western"><surname>Sisson</surname>,
+<given-names>J.H.</given-names></string-name>, <string-name name-style="western"><surname>Pavlik</surname>,
+<given-names>J.A.</given-names></string-name>,
+<string-name name-style="western"><surname>Pinkus</surname>,
+<given-names>G.S.</given-names></string-name> and
+<string-name name-style="western"><surname>Fleming</surname>,
+<given-names>M.D.</given-names></string-name></person-group> (<year>2008</year>)
+<article-title>Primary ciliary dyskinesia in mice lacking the novel ciliary protein
+Pcdp1</article-title>. <source>Mol. Cell. Biol.</source>, <volume>28</volume>,
+<fpage>949</fpage>–<lpage>957</lpage>.<pub-id pub-id-type="pmid">18039845</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/MCB.00354-07</pub-id><pub-id pub-id-type="pmcid">PMC2223405</pub-id></mixed-citation></ref><ref id="ref45"><label>45</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Robinson</surname>, <given-names>A.M.</given-names></string-name>,
+<string-name name-style="western"><surname>Takahashi</surname>,
+<given-names>S.</given-names></string-name>, <string-name name-style="western"><surname>Brotslaw</surname>,
+<given-names>E.J.</given-names></string-name>,
+<string-name name-style="western"><surname>Ahmad</surname>, <given-names>A.</given-names></string-name>,
+<string-name name-style="western"><surname>Ferrer</surname>, <given-names>E.</given-names></string-name>,
+<string-name name-style="western"><surname>Procissi</surname>,
+<given-names>D.</given-names></string-name>, <string-name name-style="western"><surname>Richter</surname>,
+<given-names>C.-P.</given-names></string-name>,
+<string-name name-style="western"><surname>Cheatham</surname>,
+<given-names>M.A.</given-names></string-name>,
+<string-name name-style="western"><surname>Mitchell</surname>,
+<given-names>B.J.</given-names></string-name> and
+<string-name name-style="western"><surname>Zheng</surname>,
+<given-names>J.</given-names></string-name></person-group> (<year>2020</year>)
+<article-title>CAMSAP3 facilitates basal body polarity and the formation of the central
+pair of microtubules in motile cilia</article-title>. <source>Proc. Natl. Acad.
+Sci.</source>, <volume>117</volume>,
+<fpage>13571</fpage>–<lpage>13579</lpage>.<pub-id pub-id-type="pmid">32482850</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1907335117</pub-id><pub-id pub-id-type="pmcid">PMC7306751</pub-id></mixed-citation></ref><ref id="ref46"><label>46</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Rachel</surname>, <given-names>R.A.</given-names></string-name>,
+<string-name name-style="western"><surname>Yamamoto</surname>,
+<given-names>E.A.</given-names></string-name>,
+<string-name name-style="western"><surname>Dewanjee</surname>,
+<given-names>M.K.</given-names></string-name>,
+<string-name name-style="western"><surname>May-Simera</surname>,
+<given-names>H.L.</given-names></string-name>,
+<string-name name-style="western"><surname>Sergeev</surname>,
+<given-names>Y.V.</given-names></string-name>, <string-name name-style="western"><surname>Hackett</surname>,
+<given-names>A.N.</given-names></string-name>,
+<string-name name-style="western"><surname>Pohida</surname>, <given-names>K.</given-names></string-name>,
+<string-name name-style="western"><surname>Munasinghe</surname>,
+<given-names>J.</given-names></string-name>, <string-name name-style="western"><surname>Gotoh</surname>,
+<given-names>N.</given-names></string-name>,
+<string-name name-style="western"><surname>Wickstead</surname>,
+<given-names>B.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2015</year>) <article-title>CEP290 alleles in mice disrupt tissue-specific cilia
+biogenesis and recapitulate features of syndromic ciliopathies</article-title>.
+<source>Hum. Mol. Genet.</source>, <volume>24</volume>,
+<fpage>3775</fpage>–<lpage>3791</lpage>.<pub-id pub-id-type="pmid">25859007</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/hmg/ddv123</pub-id><pub-id pub-id-type="pmcid">PMC4459394</pub-id></mixed-citation></ref><ref id="ref47"><label>47</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Onoufriadis</surname>, <given-names>A.</given-names></string-name>,
+<string-name name-style="western"><surname>Paff</surname>, <given-names>T.</given-names></string-name>,
+<string-name name-style="western"><surname>Antony</surname>, <given-names>D.</given-names></string-name>,
+<string-name name-style="western"><surname>Shoemark</surname>,
+<given-names>A.</given-names></string-name>, <string-name name-style="western"><surname>Micha</surname>,
+<given-names>D.</given-names></string-name>, <string-name name-style="western"><surname>Kuyt</surname>,
+<given-names>B.</given-names></string-name>,
+<string-name name-style="western"><surname>Schmidts</surname>,
+<given-names>M.</given-names></string-name>, <string-name name-style="western"><surname>Petridi</surname>,
+<given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Dankert-Roelse</surname>,
+<given-names>J.E.</given-names></string-name>,
+<string-name name-style="western"><surname>Haarman</surname>,
+<given-names>E.G.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2013</year>) <article-title>Splice-site mutations in the axonemal outer dynein
+arm docking complex gene CCDC114 cause primary ciliary dyskinesia</article-title>.
+<source>Am. J. Hum. Genet.</source>, <volume>92</volume>,
+<fpage>88</fpage>–<lpage>98</lpage>.<pub-id pub-id-type="pmid">23261303</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2012.11.002</pub-id><pub-id pub-id-type="pmcid">PMC3542455</pub-id></mixed-citation></ref><ref id="ref48"><label>48</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Moryan</surname>, <given-names>A.</given-names></string-name>,
+<string-name name-style="western"><surname>Guay</surname>, <given-names>A.T.</given-names></string-name>,
+<string-name name-style="western"><surname>Kurtz</surname>, <given-names>S.</given-names></string-name>
+and <string-name name-style="western"><surname>Nowak</surname>,
+<given-names>P.J.</given-names></string-name></person-group> (<year>1985</year>)
+<article-title>Familial ciliary dyskinesis: a cause of infertility without respiratory
+disease</article-title>. <source>Fertil. Steril.</source>, <volume>44</volume>,
+<fpage>539</fpage>–<lpage>542</lpage>.<pub-id pub-id-type="pmid">4054329</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0015-0282(16)48929-6</pub-id></mixed-citation></ref><ref id="ref49"><label>49</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Baala</surname>, <given-names>L.</given-names></string-name>,
+<string-name name-style="western"><surname>Audollent</surname>,
+<given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Martinovic</surname>,
+<given-names>J.</given-names></string-name>, <string-name name-style="western"><surname>Ozilou</surname>,
+<given-names>C.</given-names></string-name>, <string-name name-style="western"><surname>Babron</surname>,
+<given-names>M.C.</given-names></string-name>,
+<string-name name-style="western"><surname>Sivanandamoorthy</surname>,
+<given-names>S.</given-names></string-name>, <string-name name-style="western"><surname>Saunier</surname>,
+<given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Salomon</surname>, <given-names>R.</given-names></string-name>,
+<string-name name-style="western"><surname>Gonzales</surname>,
+<given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Rattenberry</surname>,
+<given-names>E.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2007</year>) <article-title>Pleiotropic effects of CEP290 (NPHP6) mutations
+extend to Meckel syndrome</article-title>. <source>Am. J. Hum. Genet.</source>,
+<volume>81</volume>, <fpage>170</fpage>–<lpage>179</lpage>.<pub-id pub-id-type="pmid">17564974</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1086/519494</pub-id><pub-id pub-id-type="pmcid">PMC1950929</pub-id></mixed-citation></ref><ref id="ref50"><label>50</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Coppieters</surname>, <given-names>F.</given-names></string-name>,
+<string-name name-style="western"><surname>Lefever</surname>,
+<given-names>S.</given-names></string-name>, <string-name name-style="western"><surname>Leroy</surname>,
+<given-names>B.P.</given-names></string-name> and <string-name name-style="western"><surname>De
+Baere</surname>, <given-names>E.</given-names></string-name></person-group>
+(<year>2010</year>) <article-title>CEP290, a gene with many faces: mutation overview and
+presentation of CEP290base</article-title>. <source>Hum. Mutat.</source>,
+<volume>31</volume>, <fpage>1097</fpage>–<lpage>1108</lpage>.<pub-id pub-id-type="pmid">20690115</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/humu.21337</pub-id></mixed-citation></ref><ref id="ref51"><label>51</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<prefix>den</prefix>
+<surname>Hollander</surname>, <given-names>A.I.</given-names></string-name>,
+<string-name name-style="western"><surname>Koenekoop</surname>,
+<given-names>R.K.</given-names></string-name>, <string-name name-style="western"><surname>Yzer</surname>,
+<given-names>S.</given-names></string-name>, <string-name name-style="western"><surname>Lopez</surname>,
+<given-names>I.</given-names></string-name>, <string-name name-style="western"><surname>Arends</surname>,
+<given-names>M.L.</given-names></string-name>,
+<string-name name-style="western"><surname>Voesenek</surname>,
+<given-names>K.E.</given-names></string-name>,
+<string-name name-style="western"><surname>Zonneveld</surname>,
+<given-names>M.N.</given-names></string-name>, <string-name name-style="western"><surname>Strom</surname>,
+<given-names>T.M.</given-names></string-name>,
+<string-name name-style="western"><surname>Meitinger</surname>,
+<given-names>T.</given-names></string-name>, <string-name name-style="western"><surname>Brunner</surname>,
+<given-names>H.G.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2006</year>) <article-title>Mutations in the CEP290 (NPHP6) gene are a frequent
+cause of Leber congenital amaurosis</article-title>. <source>Am. J. Hum.
+Genet.</source>, <volume>79</volume>,
+<fpage>556</fpage>–<lpage>561</lpage>.<pub-id pub-id-type="pmid">16909394</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1086/507318</pub-id><pub-id pub-id-type="pmcid">PMC1559533</pub-id></mixed-citation></ref><ref id="ref52"><label>52</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Drivas</surname>, <given-names>T.G.</given-names></string-name>,
+<string-name name-style="western"><surname>Wojno</surname>,
+<given-names>A.P.</given-names></string-name>, <string-name name-style="western"><surname>Tucker</surname>,
+<given-names>B.A.</given-names></string-name>,
+<string-name name-style="western"><surname>Stone</surname>, <given-names>E.M.</given-names></string-name>
+and <string-name name-style="western"><surname>Bennett</surname>,
+<given-names>J.</given-names></string-name></person-group> (<year>2015</year>)
+<article-title>Basal exon skipping and genetic pleiotropy: a predictive model of disease
+pathogenesis</article-title>. <source>Sci. Transl. Med.</source>, <volume>7</volume>,
+<fpage>291ra297</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/scitranslmed.aaa5370</pub-id><pub-id pub-id-type="pmcid">PMC4486480</pub-id><pub-id pub-id-type="pmid">26062849</pub-id></mixed-citation></ref><ref id="ref53"><label>53</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Leitch</surname>, <given-names>C.C.</given-names></string-name>,
+<string-name name-style="western"><surname>Zaghloul</surname>,
+<given-names>N.A.</given-names></string-name>, <string-name name-style="western"><surname>Davis</surname>,
+<given-names>E.E.</given-names></string-name>,
+<string-name name-style="western"><surname>Stoetzel</surname>,
+<given-names>C.</given-names></string-name>,
+<string-name name-style="western"><surname>Diaz-Font</surname>,
+<given-names>A.</given-names></string-name>, <string-name name-style="western"><surname>Rix</surname>,
+<given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Alfadhel</surname>,
+<given-names>M.</given-names></string-name>, <string-name name-style="western"><surname>Lewis</surname>,
+<given-names>R.A.</given-names></string-name>,
+<string-name name-style="western"><surname>Eyaid</surname>, <given-names>W.</given-names></string-name>,
+<string-name name-style="western"><surname>Banin</surname>,
+<given-names>E.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2008</year>) <article-title>Hypomorphic mutations in syndromic encephalocele
+genes are associated with Bardet-Biedl syndrome</article-title>. <source>Nat.
+Genet.</source>, <volume>40</volume>,
+<fpage>443</fpage>–<lpage>448</lpage>.<pub-id pub-id-type="pmid">18327255</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ng.97</pub-id></mixed-citation></ref><ref id="ref54"><label>54</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Sayer</surname>, <given-names>J.A.</given-names></string-name>,
+<string-name name-style="western"><surname>Otto</surname>, <given-names>E.A.</given-names></string-name>,
+<string-name name-style="western"><surname>O'Toole</surname>,
+<given-names>J.F.</given-names></string-name>,
+<string-name name-style="western"><surname>Nurnberg</surname>,
+<given-names>G.</given-names></string-name>, <string-name name-style="western"><surname>Kennedy</surname>,
+<given-names>M.A.</given-names></string-name>,
+<string-name name-style="western"><surname>Becker</surname>, <given-names>C.</given-names></string-name>,
+<string-name name-style="western"><surname>Hennies</surname>,
+<given-names>H.C.</given-names></string-name>, <string-name name-style="western"><surname>Helou</surname>,
+<given-names>J.</given-names></string-name>,
+<string-name name-style="western"><surname>Attanasio</surname>,
+<given-names>M.</given-names></string-name>, <string-name name-style="western"><surname>Fausett</surname>,
+<given-names>B.V.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2006</year>) <article-title>The centrosomal protein nephrocystin-6 is mutated in
+Joubert syndrome and activates transcription factor ATF4</article-title>. <source>Nat.
+Genet.</source>, <volume>38</volume>,
+<fpage>674</fpage>–<lpage>681</lpage>.<pub-id pub-id-type="pmid">16682973</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ng1786</pub-id></mixed-citation></ref><ref id="ref55"><label>55</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Valente</surname>, <given-names>E.M.</given-names></string-name>,
+<string-name name-style="western"><surname>Silhavy</surname>,
+<given-names>J.L.</given-names></string-name>,
+<string-name name-style="western"><surname>Brancati</surname>,
+<given-names>F.</given-names></string-name>, <string-name name-style="western"><surname>Barrano</surname>,
+<given-names>G.</given-names></string-name>,
+<string-name name-style="western"><surname>Krishnaswami</surname>,
+<given-names>S.R.</given-names></string-name>,
+<string-name name-style="western"><surname>Castori</surname>, <given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Lancaster</surname>,
+<given-names>M.A.</given-names></string-name>,
+<string-name name-style="western"><surname>Boltshauser</surname>,
+<given-names>E.</given-names></string-name>, <string-name name-style="western"><surname>Boccone</surname>,
+<given-names>L.</given-names></string-name>,
+<string-name name-style="western"><surname>Al-Gazali</surname>,
+<given-names>L.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2006</year>) <article-title>Mutations in CEP290, which encodes a centrosomal
+protein, cause pleiotropic forms of Joubert syndrome</article-title>. <source>Nat.
+Genet.</source>, <volume>38</volume>,
+<fpage>623</fpage>–<lpage>625</lpage>.<pub-id pub-id-type="pmid">16682970</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ng1805</pub-id></mixed-citation></ref><ref id="ref56"><label>56</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ramsbottom</surname>, <given-names>S.A.</given-names></string-name>,
+<string-name name-style="western"><surname>Thelwall</surname>,
+<given-names>P.E.</given-names></string-name>, <string-name name-style="western"><surname>Wood</surname>,
+<given-names>K.M.</given-names></string-name>,
+<string-name name-style="western"><surname>Clowry</surname>,
+<given-names>G.J.</given-names></string-name>, <string-name name-style="western"><surname>Devlin</surname>,
+<given-names>L.A.</given-names></string-name>,
+<string-name name-style="western"><surname>Silbermann</surname>,
+<given-names>F.</given-names></string-name>, <string-name name-style="western"><surname>Spiewak</surname>,
+<given-names>H.L.</given-names></string-name>,
+<string-name name-style="western"><surname>Shril</surname>, <given-names>S.</given-names></string-name>,
+<string-name name-style="western"><surname>Molinari</surname>,
+<given-names>E.</given-names></string-name>,
+<string-name name-style="western"><surname>Hildebrandt</surname>,
+<given-names>F.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2020</year>) <article-title>Mouse genetics reveals Barttin as a genetic modifier
+of Joubert syndrome</article-title>. <source>Proc. Natl. Acad. Sci.</source>,
+<volume>117</volume>, <fpage>1113</fpage>–<lpage>1118</lpage>.<pub-id pub-id-type="pmid">31879347</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1912602117</pub-id><pub-id pub-id-type="pmcid">PMC6969532</pub-id></mixed-citation></ref><ref id="ref57"><label>57</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Abbasi</surname>, <given-names>F.</given-names></string-name>,
+<string-name name-style="western"><surname>Miyata</surname>, <given-names>H.</given-names></string-name>,
+<string-name name-style="western"><surname>Shimada</surname>,
+<given-names>K.</given-names></string-name>, <string-name name-style="western"><surname>Morohoshi</surname>,
+<given-names>A.</given-names></string-name>, <string-name name-style="western"><surname>Nozawa</surname>,
+<given-names>K.</given-names></string-name>,
+<string-name name-style="western"><surname>Matsumura</surname>,
+<given-names>T.</given-names></string-name>, <string-name name-style="western"><surname>Xu</surname>,
+<given-names>Z.</given-names></string-name>,
+<string-name name-style="western"><surname>Pratiwi</surname>, <given-names>P.</given-names></string-name>
+and <string-name name-style="western"><surname>Ikawa</surname>,
+<given-names>M.</given-names></string-name></person-group> (<year>2018</year>)
+<article-title>RSPH6A is required for sperm flagellum formation and male fertility in
+mice</article-title>. <source>J. Cell Sci.</source>, <volume>131</volume>,
+jcs221648.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1242/jcs.221648</pub-id><pub-id pub-id-type="pmcid">PMC6198453</pub-id><pub-id pub-id-type="pmid">30185526</pub-id></mixed-citation></ref><ref id="ref58"><label>58</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Yu</surname>, <given-names>Y.</given-names></string-name>,
+<string-name name-style="western"><surname>Wang</surname>, <given-names>J.</given-names></string-name>,
+<string-name name-style="western"><surname>Zhou</surname>, <given-names>L.</given-names></string-name>,
+<string-name name-style="western"><surname>Li</surname>, <given-names>H.</given-names></string-name>,
+<string-name name-style="western"><surname>Zheng</surname>, <given-names>B.</given-names></string-name>
+and <string-name name-style="western"><surname>Yang</surname>,
+<given-names>S.</given-names></string-name></person-group> (<year>2020</year>)
+<article-title>CFAP43-mediated intra-manchette transport is required for sperm head
+shaping and flagella formation</article-title>. <source>Zygote.</source>,
+<volume>29</volume>, <fpage>75</fpage>–<lpage>81</lpage>.<pub-id pub-id-type="pmid">33046149</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S0967199420000556</pub-id></mixed-citation></ref><ref id="ref59"><label>59</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Shi</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Bi</surname>, <given-names>Y.</given-names></string-name>,
+<string-name name-style="western"><surname>Qi</surname>, <given-names>L.</given-names></string-name>,
+<string-name name-style="western"><surname>Guo</surname>, <given-names>X.</given-names></string-name>,
+<string-name name-style="western"><surname>Wang</surname>, <given-names>L.</given-names></string-name>,
+<string-name name-style="western"><surname>Zhou</surname>, <given-names>Z.</given-names></string-name>
+and <string-name name-style="western"><surname>Sha</surname>,
+<given-names>J.</given-names></string-name></person-group> (<year>2014</year>)
+<article-title>SHCBP1L, a conserved protein in mammals, is predominantly expressed in
+male germ cells and maintains spindle stability during meiosis in
+testis</article-title>. <source>Mol. Hum. Reprod.</source>, <volume>20</volume>,
+<fpage>463</fpage>–<lpage>475</lpage>.<pub-id pub-id-type="pmid">24557841</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/molehr/gau014</pub-id></mixed-citation></ref><ref id="ref60"><label>60</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Rachev</surname>, <given-names>E.</given-names></string-name>,
+<string-name name-style="western"><surname>Schuster-Gossler</surname>,
+<given-names>K.</given-names></string-name>, <string-name name-style="western"><surname>Fuhl</surname>,
+<given-names>F.</given-names></string-name>, <string-name name-style="western"><surname>Ott</surname>,
+<given-names>T.</given-names></string-name>,
+<string-name name-style="western"><surname>Tveriakhina</surname>,
+<given-names>L.</given-names></string-name>, <string-name name-style="western"><surname>Beckers</surname>,
+<given-names>A.</given-names></string-name>,
+<string-name name-style="western"><surname>Hegermann</surname>,
+<given-names>J.</given-names></string-name>, <string-name name-style="western"><surname>Boldt</surname>,
+<given-names>K.</given-names></string-name>, <string-name name-style="western"><surname>Mai</surname>,
+<given-names>M.</given-names></string-name>,
+<string-name name-style="western"><surname>Kremmer</surname>,
+<given-names>E.</given-names></string-name><etal>et al.</etal></person-group>
+(<year>2020</year>) <article-title>CFAP43 modulates ciliary beating in mouse and
+Xenopus</article-title>. <source>Dev. Biol.</source>, <volume>459</volume>,
+<fpage>109</fpage>–<lpage>125</lpage>.<pub-id pub-id-type="pmid">31884020</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ydbio.2019.12.010</pub-id></mixed-citation></ref><ref id="ref61"><label>61</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Castañeda</surname>, <given-names>J.</given-names></string-name>,
+<string-name name-style="western"><surname>Genzor</surname>, <given-names>P.</given-names></string-name>,
+<string-name name-style="western"><prefix>van der</prefix><surname>Heijden</surname>,
+<given-names>G.W.</given-names></string-name>,
+<string-name name-style="western"><surname>Sarkeshik</surname>,
+<given-names>A.</given-names></string-name>, <string-name name-style="western"><surname>Yates</surname>,
+<given-names>J.R.</given-names>, <suffix>III</suffix></string-name>,
+<string-name name-style="western"><surname>Ingolia</surname>,
+<given-names>N.T.</given-names></string-name> and
+<string-name name-style="western"><surname>Bortvin</surname>,
+<given-names>A.</given-names></string-name></person-group> (<year>2014</year>)
+<article-title>Reduced pachytene piRNAs and translation underlie spermiogenic arrest
+inMaelstrom mutant mice</article-title>. <source>EMBO J.</source>, <volume>33</volume>,
+<fpage>1999</fpage>–<lpage>2019</lpage>.<pub-id pub-id-type="pmid">25063675</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.15252/embj.201386855</pub-id><pub-id pub-id-type="pmcid">PMC4195769</pub-id></mixed-citation></ref></ref-list></back></article>

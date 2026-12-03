@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Mutations in PIH1D3 Cause X-Linked Primary Ciliary Dyskinesia with Outer and Inner Dynein Arm Defects |\n| PMID                       | 28041644 |\n| DOI                        | 10.1016/j.ajhg.2016.11.019 |\n| Publication year           | 2017 |\n| Country                    | Netherlands / Germany (based on affiliations: VU University Medical Center, Amsterdam; University of Muenster) |\n| Study design               | Genetic study / Case series within a cohort |\n| Total study population     | 75 PCD-affected individuals screened; 4 specific patients detailed |\n| PCD population             | 4 (PCD-10 I-1, PCD-10 II-1, PCD-10 II-2, OP-1899 II-1) |\n| Non-PCD/control population | Not explicitly numbered in text, but healthy controls mentioned for comparison |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides explicit patient identifiers (e.g., PCD-10 II-1, OP-1899 II-1), individual clinical phenotypes (situs inversus, chronic sinusitis, otitis media, bronchiectasis), diagnostic results (low nNO, immotile cilia/sperm, TEM defects), and genetic variants linked to these specific individuals. |\n| Main limitation               | Detailed demographic data (exact age, birth weight) are not provided in the main text for all patients, though Table 1 is referenced as containing this data. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 4                                       | Text, Figure 1A   |\n| Age                 | Partial      | Individual | 4 (referenced in Table 1)               | Text mentions Table 1 |\n| Sex                 | Yes          | Individual | 4                                       | Text (all male)   |\n| Birth history       | Partial      | Individual | 4                                       | Text (neonatal distress) |\n| Clinical phenotypes | Yes          | Individual | 4                                       | Text              |\n| Neonatal history    | Yes          | Individual | 4                                       | Text              |\n| Situs abnormalities | Yes          | Individual | 4                                       | Text              |\n| nNO                 | Yes          | Individual | 4                                       | Text, Table 1     |\n| TEM                 | Yes          | Individual | 4                                       | Text, Figure 2A   |\n| HSVM                | Yes          | Individual | 4                                       | Text, Movies S1-S5|\n| IF                  | Yes          | Individual | 4                                       | Text, Figures 2-3 |\n| Genetic variants    | Yes          | Individual | 4                                       | Text, Figure 1A   |\n| Final diagnosis     | Yes          | Individual | 4                                       | Text              |\n| Symptom onset       | Partial      | Individual | 4                                       | Text (chronic symptoms) |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 75 screened, 4 detailed.\n2. Number of individually identifiable patients: 4.\n3. Number of patients with individual clinical phenotype information: 4.\n4. Number of patients with individual diagnostic information: 4.\n5. Number of patients with both individual clinical and diagnostic information: 4.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 4.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"This approach revealed a hemizygous mutation in PIH1D3 ... in PCD-10 II-1 ... and ... within exon 6 of PIH1D3 OP-1899 II-1\" | Results | Explicit IDs for two probands. |\n| Family Members | \"Individual PCD-10 II-1 has a brother (PCD-10 II-2) and uncle (PCD-10 I-1)... Sanger sequencing confirmed the mutation in PCD-10 I-1, PCD-10 II-1, and PCD-10 II-2\" | Results | Identifies 3 additional affected males in family PCD-10. |\n| Clinical Phenotype | \"Both affected individuals show classical PCD symptoms such as chronic sinusitis, chronic otitis media, and chronic lower respiratory tract infections as well as bronchiectasis... In addition, both have situs inversus totalis... and neonatal respiratory distress syndrome\" | Results | Links specific symptoms to PCD-10 II-1 and OP-1899 II-1. |\n| Diagnostic Findings | \"Nasal NO production rate was measured... and was low in all affected individuals (Table 1). Careful analysis of cilia from PCD-10 I-1, PCD-10 II-1, PCD-10 II-2, and OP-1899 II-1 showed complete immotilite respiratory cilia\" | Results | Links nNO and HSVM results to specific patients. |\n| Genetic Linkage | \"PIH1D3 mouse and zebrafish orthologs... The mutations we identified in both families lie in the crucial PIH1 domain\" | Discussion | Confirms genetic cause for the described phenotypes. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Document S1, Tables S1-S3, Movies S1-S6).\n- **Content included in Markdown:** No, only titles/captions are present.\n- **Potential additional patient data:** Table 1 likely contains detailed demographics (age, sex, etc.) and quantitative nNO values for the 4 patients. Table S1 contains qPCR data. Movies contain raw HSVM footage.\n- **Requires further review:** Yes, to extract exact ages and quantitative nNO values from Table 1 if available in full text.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article clearly distinguishes four male patients with PIH1D3 mutations, providing their clinical history, diagnostic test results (TEM, HSVM, nNO), and genetic variants. This allows for robust construction of patient records.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Mutations in PIH1D3 Cause X-Linked Primary Ciliary Dyskinesia with Outer and Inner Dynein Arm Defects",
+    "doi": "10.1016/j.ajhg.2016.11.019",
+    "pmid": "28041644",
+    "publication_year": 2017,
+    "country": "Netherlands/Germany",
+    "study_design": "Genetic study / Case series",
+    "study_population": {
+      "total_population": 75,
+      "pcd_population": 4,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Explicit patient identifiers (PCD-10 I-1, II-1, II-2, OP-1899 II-1) are used. Individual clinical phenotypes (situs inversus, chronic sinusitis, otitis media, bronchiectasis, neonatal distress) and diagnostic results (low nNO, immotile cilia, TEM defects, genetic variants) are reliably linked to these specific patients.",
+      "main_limitation": "Exact ages and some demographic details are referenced in Table 1 which is not fully rendered in the markdown, requiring supplementary file access for complete demographic extraction.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 4,
+      "patients_with_individual_phenotypes": 4,
+      "patients_with_individual_diagnostic_data": 4,
+      "patients_with_linked_clinical_and_diagnostic_data": 4,
+      "patients_with_pre_diagnostic_information": 4
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 4
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Text describes chronic sinusitis, otitis media, lower respiratory tract infections, bronchiectasis, and neonatal respiratory distress preceding or leading to diagnosis.",
+      "limitations": "Specific dates of symptom onset vs diagnosis are not explicitly tabulated in the main text."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": true
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "This approach revealed a hemizygous mutation in PIH1D3 ... in PCD-10 II-1 ... and ... within exon 6 of PIH1D3 OP-1899 II-1",
+        "section_or_table": "Results",
+        "interpretation": "Two probands are explicitly named."
+      },
+      {
+        "judgment": "Family Members Identified",
+        "original_text": "Individual PCD-10 II-1 has a brother (PCD-10 II-2) and uncle (PCD-10 I-1)... Sanger sequencing confirmed the mutation in PCD-10 I-1, PCD-10 II-1, and PCD-10 II-2",
+        "section_or_table": "Results",
+        "interpretation": "Three additional affected males are identified by ID."
+      },
+      {
+        "judgment": "Clinical Phenotype Linkage",
+        "original_text": "Both affected individuals show classical PCD symptoms such as chronic sinusitis, chronic otitis media, and chronic lower respiratory tract infections as well as bronchiectasis... In addition, both have situs inversus totalis... and neonatal respiratory distress syndrome",
+        "section_or_table": "Results",
+        "interpretation": "Symptoms are attributed to PCD-10 II-1 and OP-1899 II-1."
+      },
+      {
+        "judgment": "Diagnostic Test Linkage",
+        "original_text": "Careful analysis of cilia from PCD-10 I-1, PCD-10 II-1, PCD-10 II-2, and OP-1899 II-1 showed complete immotilite respiratory cilia",
+        "section_or_table": "Results",
+        "interpretation": "HSVM results are linked to all four specific patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article provides high-quality, linked patient-level data for 4 individuals, including genetics, ultrastructure, function, and clinical history."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "28041644",
+    "model": "qwen3.8-flash",
+    "content_sha256": "4c8b127f30bee03d4547b0c6c486dbf59d06dd9c7d9bfe38a87a4086f68f8edc",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:14.271137+00:00"
+  }
+}

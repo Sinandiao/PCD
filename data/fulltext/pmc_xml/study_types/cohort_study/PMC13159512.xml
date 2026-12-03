@@ -1,0 +1,608 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul71658" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13159512</article-id><article-id pub-id-type="pmcid-ver">PMC13159512.1</article-id><article-id pub-id-type="pmcaid">13159512</article-id><article-id pub-id-type="pmcaiid">13159512</article-id><article-id pub-id-type="pmid">42112810</article-id><article-id pub-id-type="doi">10.1002/ppul.71658</article-id><article-id pub-id-type="publisher-id">PPUL71658</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Early Life Disease Burden and Outcomes in Children Diagnosed With Primary Ciliary Dyskinesia in Infancy</article-title></title-group><contrib-group><contrib id="ppul71658-cr-0001" contrib-type="author"><name name-style="western"><surname>Kumar</surname><given-names initials="M">Madhan</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0435-8902</contrib-id><xref rid="ppul71658-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71658-cr-0002" contrib-type="author"><name name-style="western"><surname>Gatt</surname><given-names initials="D">Dvir</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8666-5115</contrib-id><xref rid="ppul71658-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="ppul71658-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul71658-cr-0003" contrib-type="author"><name name-style="western"><surname>Zysman‐Colman</surname><given-names initials="Z">Zofia</given-names></name><xref rid="ppul71658-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71658-cr-0004" contrib-type="author"><name name-style="western"><surname>Fontoura‐Matias</surname><given-names initials="J">José</given-names></name><xref rid="ppul71658-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul71658-cr-0005" contrib-type="author"><name name-style="western"><surname>Fertuck</surname><given-names initials="D">Deborah</given-names></name><xref rid="ppul71658-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71658-cr-0006" contrib-type="author"><name name-style="western"><surname>Dell</surname><given-names initials="SD">Sharon D.</given-names></name><xref rid="ppul71658-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="ppul71658-cr-0007" contrib-type="author"><name name-style="western"><surname>Kritzinger</surname><given-names initials="FE">Fiona E.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0004-0155-7377</contrib-id><xref rid="ppul71658-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul71658-cr-0008" contrib-type="author" corresp="yes"><name name-style="western"><surname>Shapiro</surname><given-names initials="AJ">Adam J.</given-names></name><xref rid="ppul71658-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>adam.shapiro.med@ssss.gouv.qc.ca</email></address></contrib></contrib-group><aff id="ppul71658-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Montreal Children's Hospital</named-content>
+<institution>McGill University Health Centre</institution>
+<city>Montreal</city>
+<named-content content-type="country-part">Quebec</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="ppul71658-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Pediatric Pulmonary Unit</named-content>
+<institution>Soroka University Medical Center</institution>
+<city>Be'er Sheva</city>
+<country country="IL">Israel</country>
+</aff><aff id="ppul71658-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">The Hospital for Sick Children</named-content>
+<institution>University of Toronto</institution>
+<city>Toronto</city>
+<named-content content-type="country-part">Ontario</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="ppul71658-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">BC Children's Hospital, Department of Pediatrics</named-content>
+<institution>University of British Columbia</institution>
+<city>Vancouver</city>
+<named-content content-type="country-part">British Columbia</named-content>
+<country country="CA">Canada</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Adam J. Shapiro (<email>adam.shapiro.med@ssss.gouv.qc.ca</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>11</day><month>5</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>5</month><year>2026</year></pub-date><volume>61</volume><issue-id pub-id-type="pmc-issue-id">513392</issue-id><elocation-id>e71658</elocation-id><history><date date-type="rev-recd"><day>08</day><month>4</month><year>2026</year></date><date date-type="received"><day>08</day><month>12</month><year>2025</year></date><date date-type="accepted"><day>05</day><month>5</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>11</day><month>05</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>12</day><month>05</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-25 11:01:17.833"><day>25</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-61-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-61-0.pdf"/><abstract><title>ABSTRACT</title><sec id="ppul71658-sec-0010"><title>Background</title><p>Primary ciliary dyskinesia (PCD) is a genetically heterogeneous disorder causing chronic oto‐sino‐pulmonary disease from birth. Since diagnosis is often delayed into childhood or adulthood, early‐life disease burdens remain poorly described.</p></sec><sec id="ppul71658-sec-0020"><title>Methods</title><p>This retrospective study analyzed disease burdens until 2 years of age and outcomes at 6‐7 years of age in children diagnosed with PCD near birth at two Canadian PCD centers.</p></sec><sec id="ppul71658-sec-0030"><title>Results</title><p>Thirty‐five infants (median diagnostic age 34 days) were included. All received daily chest physiotherapy, while 52% received daily inhaled hypertonic saline therapy (IHS) from diagnosis. By 2 years of age, 66% experienced outpatient respiratory exacerbations, 29% had inpatient respiratory exacerbations, 60% required emergency room visits for respiratory illness, and 14% had <italic toggle="yes">Pseudomonas aeruginosa</italic> in sputum cultures. Abnormal audiology occurred in 91% screened, and 49% required tympanostomy tubes. Despite early diagnosis and therapy, spirometry showed a trend towards obstruction (mean FEV₁/FVC ratio Z‐score ‐1.43) by 7 years of age. Infants on daily IHS from birth (n = 18, mostly at one center) had significantly fewer <italic toggle="yes">Pseudomonas aeruginosa</italic> sputum isolates (0% <italic toggle="yes">vs.</italic> 29%, <italic toggle="yes">p</italic> = 0.02) but significantly increased inpatient respiratory exacerbations (44% <italic toggle="yes">vs.</italic> 12%, <italic toggle="yes">p</italic> = 0.04) compared to infants not on regular IHS (<italic toggle="yes">n</italic> = 17).</p></sec><sec id="ppul71658-sec-0040"><title>Conclusion</title><p>Despite early diagnosis, ongoing respiratory surveillance, and regular airway clearance, infants with PCD develop frequent respiratory infections and have high clinical care burdens. Infants have markedly increased risk of hearing loss, warranting universal screening and close follow‐up. Inhaled hypertonic saline may influence early <italic toggle="yes">Pseudomonas</italic> acquisition and hospitalization risk, warranting prospective study of this commonly prescribed therapy.</p></sec></abstract><kwd-group><kwd id="ppul71658-kwd-0001">early outcomes</kwd><kwd id="ppul71658-kwd-0002">hypertonic saline</kwd><kwd id="ppul71658-kwd-0003">infancy</kwd><kwd id="ppul71658-kwd-0004">neonatal respiratory distress</kwd><kwd id="ppul71658-kwd-0005">primary ciliary dyskinesia</kwd></kwd-group><counts><fig-count count="0"/><table-count count="4"/><page-count count="8"/><word-count count="6326"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.6 mode:remove_FC converted:11.05.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ppul71658-cit-0035">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kumar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gatt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zysman‐Colman</surname>
+</string-name>, et al., “<article-title>Early Life Disease Burden and Outcomes in Children Diagnosed With Primary Ciliary Dyskinesia in Infancy</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>61</volume> (<year>2026</year>): <elocation-id>e71658</elocation-id>, <pub-id pub-id-type="doi">10.1002/ppul.71658</pub-id>.<pub-id pub-id-type="pmcid">PMC13159512</pub-id><pub-id pub-id-type="pmid">42112810</pub-id></mixed-citation>
+</p><fn-group><fn id="ppul71658-note-0001"><p>This data has been previously presented as an abstract at the American Thoracic Society Conference in 2024: Kumar M, Zysman‐Colman Z, Lands L, Shapiro AJ. Frequency and Antibiotic Use for Sino‐pulmonary Infections in Children With Primary Ciliary Dyskinesia and Cystic Fibrosis Diagnosed During the Neonatal Period ‐ A Case‐control Study. Am J Respir Crit Care Med, 2024; 209:A4138.</p></fn><fn id="ppul71658-note-0002"><p>All authors participated in data collection, data analysis, and writing and editing of this manuscript. All authors agree with the presentation of this manuscript.</p></fn></fn-group></notes></front><body><sec id="ppul71658-sec-0050"><label>1</label><title>Introduction</title><p>Primary ciliary dyskinesia (PCD) is a rare, heterogenous disorder caused by pathogenic variants in genes encoding components of motile cilia, leading to impaired ciliary movement or formation [<xref rid="ppul71658-bib-0001" ref-type="bibr">1</xref>]. Over 50 genes have been implicated in PCD, resulting in organ laterality defects, neonatal respiratory distress, chronic respiratory infections with progressive lung damage, otorhinolaryngology complications, and subfertility [<xref rid="ppul71658-bib-0001" ref-type="bibr">1</xref>, <xref rid="ppul71658-bib-0002" ref-type="bibr">2</xref>]. Although the estimated global prevalence of PCD is between 1 in 7,600 and 1 in 20,000 [<xref rid="ppul71658-bib-0003" ref-type="bibr">3</xref>, <xref rid="ppul71658-bib-0004" ref-type="bibr">4</xref>], the true prevalence may be higher from under‐recognition and diagnostic challenges, especially in newborns and infants who have not had ample time to develop the characteristic phenotype of chronic cough and nasal congestion with recurrent respiratory infections [<xref rid="ppul71658-bib-0005" ref-type="bibr">5</xref>].</p><p>Delayed PCD diagnosis is associated with worse clinical outcomes, including lower pulmonary function, poor nutritional parameters, and increased respiratory exacerbations [<xref rid="ppul71658-bib-0006" ref-type="bibr">6</xref>, <xref rid="ppul71658-bib-0007" ref-type="bibr">7</xref>]. Infants with PCD also display early signs of airway disease, with chronic lobar atelectasis on radiography and obstruction on infant pulmonary function testing [<xref rid="ppul71658-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71658-bib-0009" ref-type="bibr">9</xref>]. Despite these associations, wide variability persists in mean diagnostic ages of PCD, ranging from 2.6 to 8.3 years [<xref rid="ppul71658-bib-0003" ref-type="bibr">3</xref>, <xref rid="ppul71658-bib-0010" ref-type="bibr">10</xref>, <xref rid="ppul71658-bib-0011" ref-type="bibr">11</xref>]. As a result, very little is known about PCD disease burdens in early infancy, and there is scant data on treatments, complications, or outcomes in this initial period of life. This multicenter study is the first to investigate clinical care burdens and outcomes in the first 2 years of life for infants diagnosed with PCD near birth.</p></sec><sec sec-type="methods" id="ppul71658-sec-0060"><label>2</label><title>Methods</title><p>This retrospective study was conducted in the PCD clinics of the Montreal Children's Hospital (MCH), in Montreal, Quebec, Canada and The Hospital for Sick Children (SickKids), in Toronto, Ontario, Canada. Ethical approval was obtained from the institutional review boards at both centers (MCH 2023‐9523, Sickkids 1000080423) and families provided written informed consent for inclusion of their clinical data in internal PCD databases at each site. These internal databases were searched for patients diagnosed with PCD within 3 months of birth and with at least 2 years of regular clinical follow up, during the time period of 2000–2023 at SickKids and 2011–2023 at MCH. Inclusion in the study required confirmation of diagnosis by transmission electron microscopy (TEM) demonstrating a Class 1 ultrastructural defect [<xref rid="ppul71658-bib-0012" ref-type="bibr">12</xref>] and/or identification of biallelic, pathogenic or likely pathogenic variants in a gene associated with PCD (or a hemizygous pathogenic/likely pathogenic variant in a known X‐linked or autosomal dominant PCD gene).</p><p>Various clinical parameters and results were abstracted at one and 2 years of life, including demographics, clinical history, visits in respiratory medicine clinics, chronic therapies, respiratory exacerbations (defined by the treating physician) with number of antibiotic days per year for respiratory illness, sputum microbiology, spirometry, and hospitalization or emergency events. We also collected information on numbers of acute otitis media events treated within our institutions, audiology testing, presence of serous effusions, and pressure equalization tube placement, but we did not collect data on routine or acute visits in otolaryngology clinics or on community‐based clinic visits for acute otitis media. Diagnostic age for PCD was defined as the age when clinicians first suspected PCD and began appropriate PCD therapies. Nutritional status was assessed using World Health Organization (WHO) Z‐scores for weight and height [<xref rid="ppul71658-bib-0013" ref-type="bibr">13</xref>]. Spirometry results, using Global Lung Initiative (GLI) race neutral values [<xref rid="ppul71658-bib-0014" ref-type="bibr">14</xref>], were also collected at age 6 and 7 years, when children were at their clinical baseline, if they had achieved those ages by the time of database review. All patients were followed and treated per PCD Foundation consensus recommendations [<xref rid="ppul71658-bib-0015" ref-type="bibr">15</xref>]. Clinical outcomes were compared between two cohorts: those who received regular inhaled hypertonic saline therapy (IHS) and controls receiving standard care without regular IHS. Statistical analyses were performed using SPSS software. Descriptive statistics were used to summarize the population, while Fisher's exact testing and the Mann–Whitney U test were applied for categorical and continuous data analysis, respectively. Statistical significance was set at <italic toggle="yes">p</italic> &lt; 0.05.</p></sec><sec sec-type="results" id="ppul71658-sec-0070"><label>3</label><title>Results</title><p>The study included 35 infants diagnosed with PCD within 3 months of birth: 17 (49%) from MCH and 18 (51%) from SickKids. The median age at PCD diagnosis was 34 days (IQR 61 days), and females represented 49% of the cohort. The median age at PCD diagnosis was significantly earlier in the MCH cohort (5 days, IQR 15.5) than in the SickKids cohort (52 days, IQR 40, <italic toggle="yes">p</italic> = 0.0003). Premature birth (before 37 weeks gestational age) was present in 7 (20%) patients, and 3 (8.6%) met the National Institutes of Health definition of bronchopulmonary dysplasia [<xref rid="ppul71658-bib-0016" ref-type="bibr">16</xref>]. A family history of PCD was known in 13 (37%) children. All infants had a history of neonatal respiratory distress. Organ situs included 16 (46%) with situs inversus totalis, 14 (40%) with situs solitus, and 5 (14%) with situs ambiguus. Congenital cardiac disease was identified in 12 (34%) infants. (Table <xref rid="ppul71658-tbl-0001" ref-type="table">1</xref>, Supplemental Table <xref rid="ppul71658-suppl-0001" ref-type="supplementary-material">1</xref>).</p><table-wrap position="float" id="ppul71658-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Demographic and baseline clinical characteristics of children with PCD diagnosed within the first three months of life.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Characteristic <italic toggle="yes">N</italic> (%) or median (IQR)</th><th align="center" valign="bottom" rowspan="1" colspan="1">All patients (<italic toggle="yes">N</italic> = 35)</th><th align="center" valign="bottom" rowspan="1" colspan="1">MCH group (<italic toggle="yes">N</italic> = 17)</th><th align="center" valign="bottom" rowspan="1" colspan="1">SickKids group (<italic toggle="yes">N</italic> = 18)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Median age at diagnosis (days)<xref rid="ppul71658-tbl1-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">34 (61)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (16]</td><td align="center" valign="top" rowspan="1" colspan="1">52 (40)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Neonatal respiratory distress</td><td align="center" valign="top" rowspan="1" colspan="1">35 (100%)</td><td align="center" valign="top" rowspan="1" colspan="1">17 (100%)</td><td align="center" valign="top" rowspan="1" colspan="1">18 (100%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Neonatal admission length (days)</td><td align="center" valign="top" rowspan="1" colspan="1">21 (16)</td><td align="center" valign="top" rowspan="1" colspan="1">21 (23)</td><td align="center" valign="top" rowspan="1" colspan="1">20 (16)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Premature birth<xref rid="ppul71658-tbl1-note-0003" ref-type="table-fn">b</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">7 (20%)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (18%)<xref rid="ppul71658-tbl1-note-0004" ref-type="table-fn">c</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">4 (22%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Female sex</td><td align="center" valign="top" rowspan="1" colspan="1">17 (49%)</td><td align="center" valign="top" rowspan="1" colspan="1">11 (65%)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (33%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Patients with TEM performed</td><td align="center" valign="top" rowspan="1" colspan="1">22 (63%)</td><td align="center" valign="top" rowspan="1" colspan="1">8 (47%)</td><td align="center" valign="top" rowspan="1" colspan="1">14 (78%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Class 1 TEM defect</td><td align="center" valign="top" rowspan="1" colspan="1">18 (51%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (29%)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (73%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">‐ ODA defect</td><td align="center" valign="top" rowspan="1" colspan="1">7 (39%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (40%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (38%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">‐ ODA + IDA defect</td><td align="center" valign="top" rowspan="1" colspan="1">8 (44%)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (60%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (38%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">‐ IDA + MTD defect</td><td align="center" valign="top" rowspan="1" colspan="1">3 (17%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">3 (23%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Diagnostic genotype</td><td align="center" valign="top" rowspan="1" colspan="1">31 (89%)</td><td align="center" valign="top" rowspan="1" colspan="1">17 (100%)</td><td align="center" valign="top" rowspan="1" colspan="1">14 (78%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">‐ <italic toggle="yes">DNAH5</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">11 (36%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (30%)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (43%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">‐ <italic toggle="yes">HYDIN</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">4 (13%)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (18%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (7%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">‐ <italic toggle="yes">CCDC40</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2 (7%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">2 (14%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">‐ <italic toggle="yes">CCDC39</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2 (7%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">2 (14%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">‐ <italic toggle="yes">CCDC114</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2 (7%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (6%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (7%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">‐ <italic toggle="yes">DNAH11</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2 (7%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (12%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">‐ <italic toggle="yes">SPAG1</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2 (7%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (12%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">‐ <italic toggle="yes">FOXJ1</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1 (3%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (6%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">‐ <italic toggle="yes">CCNO</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1 (3%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (6%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">‐ <italic toggle="yes">DNAAF2</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1 (3%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (6%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">‐ <italic toggle="yes">LRRC6</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1 (3%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">1 (7%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">‐ <italic toggle="yes">DRC2</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1 (3%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">1 (7%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">‐ <italic toggle="yes">DNAL1</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1 (3%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (6%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr></tbody></table><table-wrap-foot><fn id="ppul71658-tbl1-note-0001"><p>Abbreviations: IDA + MTD, inner dynein arm defect with microtubule disorganization; ODA, outer dynein arm defect; ODA + IDA, outer dynein arm plus inner dynein arm defect; TEM, transmission electron microscopy.</p></fn><fn id="ppul71658-tbl1-note-0002"><label>
+<sup>a</sup>
+</label><p>
+<italic toggle="yes">p</italic> = 0.003 for inter‐site comparison.</p></fn><fn id="ppul71658-tbl1-note-0003"><label>
+<sup>b</sup>
+</label><p>Before 37 weeks gestational age.</p></fn><fn id="ppul71658-tbl1-note-0004"><label>
+<sup>c</sup>
+</label><p>Three diagnosed with bronchopulmonary dysplasia.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Transmission electron microscopy (TEM) was performed in 22 (63%) patients, revealing a class 1 TEM defect in 18 (51%). Genetic diagnosis was established in 31 (89%) patients, with the most common diagnostic variants found in <italic toggle="yes">DNAH5</italic> (<italic toggle="yes">N</italic> = 11, 36%) and <italic toggle="yes">HYDIN</italic> (<italic toggle="yes">N</italic> = 4, 13%). There were more TEM diagnoses at SickKids than at the MCH (72% <italic toggle="yes">vs.</italic> 29%, <italic toggle="yes">p</italic> = 0.18), but genetic diagnoses were similar between the sites (78% <italic toggle="yes">vs.</italic> 100%, <italic toggle="yes">p</italic> = 0.10). Genotypes associated with more severe respiratory and nutritional outcomes [<xref rid="ppul71658-bib-0017" ref-type="bibr">17</xref>], including variants in <italic toggle="yes">CCDC39</italic> (<italic toggle="yes">N</italic> = 2), <italic toggle="yes">CCDC40</italic> (<italic toggle="yes">N</italic> = 2), or <italic toggle="yes">CCNO</italic> (<italic toggle="yes">N</italic> = 1), occurred found in 14% of participants. (Table <xref rid="ppul71658-tbl-0001" ref-type="table">1</xref>, Supplemental Table <xref rid="ppul71658-suppl-0001" ref-type="supplementary-material">1</xref>).</p><p>By 2 years of life, all of infants were receiving daily airway clearance with manual chest percussion, and 34 (97%) received this twice daily. Daily inhaled hypertonic saline (IHS) therapy (ranging from 3% to 7% concentration) was given to 18 (52%) infants (16 of 17 infants in the MCH center and 2 of 18 infants in the SickKids center), while 17 (48%) infants did not receive regular IHS therapy. With IHS therapy, pre‐medication with two puffs of an albuterol metered dose inhaler was frequently used. For those regularly using IHS, 16 (89%) used this twice daily, while 2 (11%) used this only once daily. Median age at start of IHS was 35 (IQR 120) days. Most of the infants receiving IHS were followed at the MCH clinic, and all patients on IHS were instructed to perform equipment sterilization after each treatment session. Prophylactic antibiotics were used in one infant with chronic amoxicillin for functional asplenia.</p><p>At 1 year of age, the mean Z‐score for weight was 0.3 (SD 1.11), which falls within the normal range for age. By the end of year two, the mean Z‐score for weight remained normal at 0.2 (SD 1.08). Height was also stable, with the mean Z‐score for height being −0.10 (SD 1.20) and −0.23 (SD 1.03) at one and 2 years of age, respectively (Table <xref rid="ppul71658-tbl-0002" ref-type="table">2</xref>). However, height was significantly lower in the 3 patients with bronchopulmonary dysplasia (BPD, mean height Z‐score −1.15, SD 0.54) compared to those without BPD (−0.13, SD 1.03, <italic toggle="yes">p</italic> = 0.019).</p><table-wrap position="float" id="ppul71658-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Clinical outcomes in the first two years of life for children diagnosed with PCD within the first 3 months of life.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Outcome <italic toggle="yes">N</italic> (%) or mean (SD)</th><th align="center" valign="bottom" rowspan="1" colspan="1">In first year of life (<italic toggle="yes">N</italic> = 35)</th><th align="center" valign="bottom" rowspan="1" colspan="1">In first 2 years of life (<italic toggle="yes">N</italic> = 35)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Patients with ≥ 1 outpatient respiratory exacerbation</td><td align="center" valign="top" rowspan="1" colspan="1">15 (43%)</td><td align="center" valign="top" rowspan="1" colspan="1">23 (66%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mean antibiotic days for outpatient respiratory exacerbations</td><td align="center" valign="top" rowspan="1" colspan="1">20.1 (10.8)</td><td align="center" valign="top" rowspan="1" colspan="1">25 (13.9)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Patients with ≥ 1 inpatient respiratory exacerbation<xref rid="ppul71658-tbl2-note-0004" ref-type="table-fn">c</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">7 (20%)</td><td align="center" valign="top" rowspan="1" colspan="1">10 (29%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mean antibiotic days for inpatient respiratory exacerbation</td><td align="center" valign="top" rowspan="1" colspan="1">4.5 (7.1)</td><td align="center" valign="top" rowspan="1" colspan="1">14.7 (5.9)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mean scheduled respiratory clinic visits per patient</td><td align="center" valign="top" rowspan="1" colspan="1">3.6</td><td align="center" valign="top" rowspan="1" colspan="1">6.5</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">≥ 1 episode of acute otitis media</td><td align="center" valign="top" rowspan="1" colspan="1">10 (29%)</td><td align="center" valign="top" rowspan="1" colspan="1">14 (40%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Serous otitis media on ≥ 1 examination</td><td align="center" valign="top" rowspan="1" colspan="1">NA<xref rid="ppul71658-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">30 (86%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Audiology performed</td><td align="center" valign="top" rowspan="1" colspan="1">NA<xref rid="ppul71658-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">23 (66%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Abnormal audiology result</td><td align="center" valign="top" rowspan="1" colspan="1">NA<xref rid="ppul71658-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">21 (91%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pressure equalization ear tube (PET) placement</td><td align="center" valign="top" rowspan="1" colspan="1">NA<xref rid="ppul71658-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">17 (49%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mean age PET placement (months)</td><td align="center" valign="top" rowspan="1" colspan="1">NA<xref rid="ppul71658-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">15.4 (5.1)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Repeat PET placement</td><td align="center" valign="top" rowspan="1" colspan="1">NA<xref rid="ppul71658-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2 (6%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mean Z‐score for weight<xref rid="ppul71658-tbl2-note-0003" ref-type="table-fn">b</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.3 (1.11)</td><td align="center" valign="top" rowspan="1" colspan="1">0.20 (1.1)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mean Z‐score for height<xref rid="ppul71658-tbl2-note-0003" ref-type="table-fn">b</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">−0.10 (1.20)</td><td align="center" valign="top" rowspan="1" colspan="1">‐0.23 (1)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Pseudomonas aeruginosa</italic> sputum isolation<xref rid="ppul71658-tbl2-note-0005" ref-type="table-fn">d</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">NA<xref rid="ppul71658-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">5 (14.3%)</td></tr></tbody></table><table-wrap-foot><fn id="ppul71658-tbl2-note-0001"><p>Abbreviations: NA, not applicable; PET, pressure equalization tubes.</p></fn><fn id="ppul71658-tbl2-note-0002"><label>
+<sup>a</sup>
+</label><p>Data not available at year one of life.</p></fn><fn id="ppul71658-tbl2-note-0003"><label>
+<sup>b</sup>
+</label><p>Per World Health Organization controls.</p></fn><fn id="ppul71658-tbl2-note-0004"><label>
+<sup>c</sup>
+</label><p>4 (40%) inpatient exacerbations occurred at SickKids and 6 (60%) at MCH in the first 2 years of life. Diagnoses at inpatient hospitalizations included viral infection, bronchiolitis, pneumonia, PCD respiratory exacerbation, and atelectasis.</p></fn><fn id="ppul71658-tbl2-note-0005"><label>
+<sup>d</sup>
+</label><p>All 5 <italic toggle="yes">pseudomonas aeruginosa</italic> sputum cultures occurred at the SickKids site.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Healthcare utilization was substantial, with a mean of 6.5 (SD 2) outpatient respiratory clinic visits per patient across the first 2 years of life. Emergency room visits for respiratory illness occurred in 21 (60%) children in the first 2 years of life, with a mean of 1.3 (SD 1.4) emergent visits per child (Table <xref rid="ppul71658-tbl-0002" ref-type="table">2</xref>). Emergency room diagnoses included 28 with viral bronchiolitis or “respiratory infection” per emergency physicians, 7 with pneumonia, 3 with respiratory distress, 5 with acute otitis media, 1 with periorbital cellulitis, and 3 with fever. Excluding pressure equalization tube placement, surgical procedures were required in one child for hydrocephalus and obstructive sleep apnea, in one infant with pyloric stenosis, and in one infant for drainage of a periorbital abscess. One infant required thickened feeds for chronic aspiration.</p><p>During the first year of life, 15 (43%) children experienced at least one outpatient respiratory exacerbation, resulting in a mean of 20.1 (SD 10.8) days of outpatient antibiotics. By the end of the second year, this increased to 23 (66%) children experiencing an outpatient respiratory exacerbation, with mean oral antibiotic exposure for outpatient respiratory exacerbations rising to 25 days (SD 13.9). The mean number of outpatient respiratory exacerbations per patient was 1.7 (SD 0.7) in year one, and 1.9 (SD 1) by 2 years of life, with 13 (37%) of infants having &gt; 1 outpatient exacerbation. Inpatient respiratory exacerbations were less common overall, with 7 (20%) children requiring at least one hospital admission during the first year of life, increasing to 10 (29%) children over the 2‐year period. Among those admitted, the mean duration of inpatient antibiotic therapy over 2 years was 14.7 (SD 5.9) days, and no patients required intensive care support during their inpatient admissions (Table <xref rid="ppul71658-tbl-0002" ref-type="table">2</xref>).</p><p>Ear‐related outcomes were also burdensome. Acute otitis media affected 10 (29%) children during the first year and increased to 14 (40%) children over the 2 year follow‐up. Serous ear effusions were documented on examination at least once in 30 (86%) children. Audiology testing was performed in 23 (66%) children overall, including 13 of the 21 who never had acute otitis media. Median age at audiology testing was 14 (SD 6.3) months. Audiology was abnormal in 21 (91%) children tested, including 11 (52%) infants who did not have documented acute otitis media by 2 years of age. Conductive hearing deficits were mild in 13 (76%) and moderate in 4 (24%), and none had sensorineural deficits. Tympanostomy tube (PET) placement was performed in 17 (49%) children, at a mean age of 15.4 (SD 5.1) months. Two children (6%) required more than one set of PET placement during the 2‐year period (Table <xref rid="ppul71658-tbl-0002" ref-type="table">2</xref>).</p><p>Sputum surveillance cultures were routinely performed in this population, mainly with deep pharyngeal swab samples. The mean number of sputum cultures performed over the first 2 years was 3.6 (SD 1.9) per patient. By 2 years of age, <italic toggle="yes">Pseudomonas aeruginosa</italic> was isolated in the sputum of 5 (14%) patients, with a mean age at first isolation of 44 (SD 29.5) days. <italic toggle="yes">Pseudomonas aeruginosa</italic> was eradicated with 1 month of inhaled tobramycin in three cases, but this infection became chronic in two other cases despite inhaled and intravenous eradication attempts. The other most commonly isolated sputum organisms were <italic toggle="yes">Staphylococcus aureus</italic> and <italic toggle="yes">Haemophilus influenzae</italic> in 45% and 38% of samples, respectively. [Table <xref rid="ppul71658-tbl-0002" ref-type="table">2</xref>]</p><p>Spirometry data were available for 14 (40%) patients by 6 and 7 years of age. At 6 years, the mean FEV₁ Z‐score was −0.51 (SD 1.31), the mean FVC Z‐score was 0.32 (SD 1.21), and the mean FEV₁/FVC ratio Z‐score was −1.47 (SD 0.90). At 7 years, spirometry showed a mean FEV₁ Z‐score of −0.66 (SD 0.78), a mean FVC Z‐score of 0.14 (SD 0.76), and a mean FEV₁/FVC ratio Z‐score of −1.43 (SD 0.59) (Table <xref rid="ppul71658-tbl-0003" ref-type="table">3</xref>).</p><table-wrap position="float" id="ppul71658-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Pulmonary function outcomes at 6 and 7 years of age in patients diagnosed with PCD within the first 3 months of life.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Outcome</th><th align="center" valign="bottom" rowspan="1" colspan="1">At 6 years (<italic toggle="yes">n</italic> = 35)</th><th align="center" valign="bottom" rowspan="1" colspan="1">At 7 years (<italic toggle="yes">n</italic> = 35)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Number of patients with spirometry performed [%]</td><td align="center" valign="top" rowspan="1" colspan="1">14 (40%)</td><td align="center" valign="top" rowspan="1" colspan="1">14 (40%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">FEV₁ Z‐score [mean (SD)]<xref rid="ppul71658-tbl3-note-0001" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">−0.51 (1.31)</td><td align="center" valign="top" rowspan="1" colspan="1">−0.66 (0.78)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">FVC Z‐score [mean (SD)]<xref rid="ppul71658-tbl3-note-0001" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.32 (1.21)</td><td align="center" valign="top" rowspan="1" colspan="1">0.14 (0.76)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">FEV₁/FVC Z‐score [mean (SD)]<xref rid="ppul71658-tbl3-note-0001" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">−1.47 (0.9)</td><td align="center" valign="top" rowspan="1" colspan="1">−1.43 (0.59)</td></tr></tbody></table><table-wrap-foot><fn id="ppul71658-tbl3-note-0001"><label>
+<sup>a</sup>
+</label><p>Per Global Lung Initiative, race neutral controls.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Comparison of outcomes for the 18 infants on regular IHS to the 17 infants not on IHS showed overall similar growth parameters, except for a significant decrease in mean height Z‐score at 2 years in children on regular IHS therapy (IHS grou<italic toggle="yes">p</italic> −0.62 (SD 0.96); non‐IHS group 0.22 (SD 0.95); <italic toggle="yes">p</italic> = 0.02). <italic toggle="yes">Pseudomonas aeruginosa</italic> isolates from sputum were significantly more prevalent in infants not receiving IHS therapy (<italic toggle="yes">Pseudomonas aeruginosa</italic> positive in IHS group 0 (0%); in non‐IHS group 5 (29%); <italic toggle="yes">p</italic> = 0.02). Children with positive <italic toggle="yes">Pseudomonas aeruginosa</italic> sputum cultures had various PCD genotypes, including <italic toggle="yes">DNAH5</italic> (<italic toggle="yes">N</italic> = 3), <italic toggle="yes">CCDC39</italic> (<italic toggle="yes">N</italic> = 1), and <italic toggle="yes">CCDC40</italic> (<italic toggle="yes">N</italic> = 1). Children receiving regular IHS therapy required significantly more inpatient hospitalizations for respiratory exacerbations over the first 2 years of life (inpatient respiratory exacerbation in IHS group 8 (44%); in non‐IHS group 2 (12%); <italic toggle="yes">p</italic> = 0.04). There were no other significant outcome differences per IHS therapy in scheduled respiratory clinic visits, outpatient respiratory exacerbations, or otolaryngology complications. Too few children on regular IHS therapy were old enough to analyse spirometry results at age 6 and 7 years. There were no significant differences in congenital heart disease status or inhaled/systemic corticosteroid exposure between the IHS and non‐IHS groups (Table <xref rid="ppul71658-tbl-0004" ref-type="table">4</xref>).</p><table-wrap position="float" id="ppul71658-tbl-0004" content-type="Table" orientation="portrait"><label>Table 4</label><caption><p>Clinical outcomes per inhaled hypertonic saline (IHS) usage in patients diagnosed with PCD within the first 3 months of life.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Characteristic <italic toggle="yes">N</italic> (%) or mean (SD)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Daily IHS therapy <italic toggle="yes">N</italic> = 18<xref rid="ppul71658-tbl4-note-0002" ref-type="table-fn">a</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Non‐HIS <italic toggle="yes">N</italic> = 17</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Anthropometry</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Weight Z‐score at 1 year</td><td align="center" valign="top" rowspan="1" colspan="1">0.07 (1.1)</td><td align="center" valign="top" rowspan="1" colspan="1">0.52 (1.1)</td><td align="center" valign="top" rowspan="1" colspan="1">0.25</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Height Z‐score at 1 year</td><td align="center" valign="top" rowspan="1" colspan="1">−0.41 (1.3)</td><td align="center" valign="top" rowspan="1" colspan="1">0.25 (1)</td><td align="center" valign="top" rowspan="1" colspan="1">0.12</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Weight Z‐score at 2 years</td><td align="center" valign="top" rowspan="1" colspan="1">0.06 (1.1)</td><td align="center" valign="top" rowspan="1" colspan="1">0.34 (1.1)</td><td align="center" valign="top" rowspan="1" colspan="1">0.46</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Height Z‐score at 2 years</td><td align="center" valign="top" rowspan="1" colspan="1">−0.62 (1)<xref rid="ppul71658-tbl4-note-0003" ref-type="table-fn">b</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.22 (1)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.02</bold>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Congenital heart disease<xref rid="ppul71658-tbl4-note-0004" ref-type="table-fn">c</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">8 (44%)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (24%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.29</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Sputum Culture</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Patients with <italic toggle="yes">Pseudomonas aeruginosa</italic> in sputum</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">5 (29%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.02</bold>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Age at first <italic toggle="yes">Pseudomonas aeruginosa</italic> isolation (days)</td><td align="center" valign="top" rowspan="1" colspan="1">NA</td><td align="center" valign="top" rowspan="1" colspan="1">44 (30)</td><td align="center" valign="top" rowspan="1" colspan="1">n/a</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pulmonary Exacerbations &amp; Therapies</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Patients with an outpatient respiratory exacerbation by 1 year of life</td><td align="center" valign="top" rowspan="1" colspan="1">9 (50%)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (35%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.37</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Patients with an outpatient respiratory exacerbation by 2 years of life</td><td align="center" valign="top" rowspan="1" colspan="1">12 (67%)</td><td align="center" valign="top" rowspan="1" colspan="1">11 (65%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.9</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Antibiotic days for outpatient respiratory exacerbations by 1 year of life</td><td align="center" valign="top" rowspan="1" colspan="1">19.2 (9)</td><td align="center" valign="top" rowspan="1" colspan="1">21.3 (13.8)</td><td align="center" valign="top" rowspan="1" colspan="1">0.59</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Antibiotic days for outpatient respiratory exacerbations by 2 years of life</td><td align="center" valign="top" rowspan="1" colspan="1">26.8 (13.7)</td><td align="center" valign="top" rowspan="1" colspan="1">22.7 (14.5)</td><td align="center" valign="top" rowspan="1" colspan="1">0.39</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Patients with an inpatient respiratory exacerbation by 1 year of life</td><td align="center" valign="top" rowspan="1" colspan="1">6 (33%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (6%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.05</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Patients with an inpatient respiratory exacerbation by 2 years of life</td><td align="center" valign="top" rowspan="1" colspan="1">8 (44%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (12%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.04</bold>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Antibiotic days for inpatient respiratory exacerbations by 2 years of life</td><td align="center" valign="top" rowspan="1" colspan="1">15.1 (6.6)</td><td align="center" valign="top" rowspan="1" colspan="1">11.5 (2.1)</td><td align="center" valign="top" rowspan="1" colspan="1">0.48</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Patients receiving systemic corticosteroids for exacerbation</td><td align="center" valign="top" rowspan="1" colspan="1">2 (11%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.49</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Patients receiving daily inhaled corticosteroids</td><td align="center" valign="top" rowspan="1" colspan="1">1 (6%)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (18%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.34</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">ENT Manifestations</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Patients with otitis media by 1 year of life</td><td align="center" valign="top" rowspan="1" colspan="1">3 (17%)</td><td align="center" valign="top" rowspan="1" colspan="1">7 (41%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.17</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Patients with otitis media by 2 years of life</td><td align="center" valign="top" rowspan="1" colspan="1">5 (28%)</td><td align="center" valign="top" rowspan="1" colspan="1">9 (53%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.13</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Patients with abnormal audiology by 2 years of life<xref rid="ppul71658-tbl4-note-0005" ref-type="table-fn">d</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">14 (93%)</td><td align="center" valign="top" rowspan="1" colspan="1">7 (88%)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Patients with PE tube placement by 2 years of life</td><td align="center" valign="top" rowspan="1" colspan="1">9 (50%)</td><td align="center" valign="top" rowspan="1" colspan="1">8 (47%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.86</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Age at first PE tube placement (months)</td><td align="center" valign="top" rowspan="1" colspan="1">16.7 (4.2)</td><td align="center" valign="top" rowspan="1" colspan="1">14 (6)</td><td align="center" valign="top" rowspan="1" colspan="1">0.3</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">&gt; 1 set of PE tubes placement by 2 years of life</td><td align="center" valign="top" rowspan="1" colspan="1">1 (6%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (6%)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td></tr></tbody></table><table-wrap-foot><fn id="ppul71658-tbl4-note-0001"><p>
+<italic toggle="yes">Note:</italic> Boldface values are statistically significant.</p></fn><fn id="ppul71658-tbl4-note-0008"><p>Abbreviations: IHS, inhaled hypertonic saline; NA, not applicable; PE tubes, pressure equalization tubes; PFT, pulmonary function testing.</p></fn><fn id="ppul71658-tbl4-note-0002"><label>
+<sup>a</sup>
+</label><p>16 of 18 patients on IHS were followed in one center.</p></fn><fn id="ppul71658-tbl4-note-0003"><label>
+<sup>b</sup>
+</label><p>Three patients had bronchopulmonary dysplasia (BPD) in the IHS group, compared to 0 in the non‐IHS group (<italic toggle="yes">p</italic> = 0.10), with a significant decrease in mean Z‐score for height in patients with BPD.</p></fn><fn id="ppul71658-tbl4-note-0004"><label>
+<sup>c</sup>
+</label><p>Congenital heart defects included ASD (<italic toggle="yes">N</italic> = 7), ASD + VSD (<italic toggle="yes">N</italic> = 1), VSD (<italic toggle="yes">N</italic> = 1), interrupted aortic arch (<italic toggle="yes">N</italic> = 1), and congenitally corrected transposition of the great arteries (<sc>l</sc>‐TGA, <italic toggle="yes">N</italic> = 2).</p></fn><fn id="ppul71658-tbl4-note-0005"><label>
+<sup>d</sup>
+</label><p>Audiology performed in 15 patients on daily IHS therapy and in 8 patients not on IHS therapy.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec sec-type="discussion" id="ppul71658-sec-0080"><label>4</label><title>Discussion</title><p>This multicenter analysis of infants diagnosed with PCD in the first 3 months of life reveals important insights into clinical heterogeneity and early‐life treatment burdens. Despite all patients being started on daily chest physiotherapy and approximately half receiving daily inhaled hypertonic saline, infants with PCD still have frequent respiratory complications. Outpatient respiratory exacerbations are commonplace, with two‐thirds requiring oral antibiotics for respiratory illness over the first 2 years of life, and recurrent exacerbations occurred in 37% of infants. These results are consistent with an observational study reporting an average of two oral antibiotic courses annually in older children with PCD [<xref rid="ppul71658-bib-0018" ref-type="bibr">18</xref>]. Emergency room visits are also widespread in infants with PCD, as 60% of patients presented emergently for respiratory illness by 2 years of age. More severe respiratory exacerbations, necessitating hospitalization with intravenous antibiotics, occurred in nearly 30% by 2 years of life.</p><p>Ear disease is also widespread in this cohort of infants with PCD, including 40% with acute otitis media by 2 years of age. Despite most infants not having acute otitis media, two‐thirds were screened for hearing loss, per PCD Foundation recommendations. Alarmingly, 91% of children screened had abnormal audiology results, including half of the children who never had an episode of acute otitis media. This highlights the need for universal audiology testing in infants with PCD, regardless of their clinical otitis history, as chronic middle ear effusions are commonplace (found in nearly 90% of this population) and seem to underlie hearing loss outside of acute infections.</p><p>Nutrition is often adversely affected in infants with chronic respiratory disease, and direct consequences of poor nutrition have been linked to worsened pulmonary outcomes in bronchopulmonary dysplasia, cystic fibrosis, and more recently in PCD [<xref rid="ppul71658-bib-0007" ref-type="bibr">7</xref>, <xref rid="ppul71658-bib-0019" ref-type="bibr">19</xref>, <xref rid="ppul71658-bib-0020" ref-type="bibr">20</xref>]. Outside of the <italic toggle="yes">CCDC39</italic> and <italic toggle="yes">CCDC40</italic> severe genotypes, children with PCD generally maintain weight and body mass index Z‐scores within normal ranges. Importantly, children diagnosed with PCD earlier in life may have slightly better growth trajectories compared to those diagnosed later, likely due to earlier optimization of clinical care and nutritional support [<xref rid="ppul71658-bib-0007" ref-type="bibr">7</xref>, <xref rid="ppul71658-bib-0021" ref-type="bibr">21</xref>]. Our data showing normal growth is maintained in this early‐life cohort supports the benefits of early PCD diagnosis on nutritional outcomes. However, linear growth seemed slightly more limited than weight in our cohort, and this may result from 20% of our population being born prematurely, which is higher than the 10% prevalence of prematurity in the general population but similar to another PCD cohort diagnosed in infancy [<xref rid="ppul71658-bib-0022" ref-type="bibr">22</xref>, <xref rid="ppul71658-bib-0023" ref-type="bibr">23</xref>]. In particular, patients with bronchopulmonary dysplasia (BPD) had significantly lower Z‐scores for height at 2 years of age compared to patients without BPD. One patient with the <italic toggle="yes">FOXJ1</italic> genotype and severe obstructive sleep plus hydrocephalus had height restriction, while another patient with the <italic toggle="yes">CCDC39</italic> genotype had both height and weight restriction by 2 years of age.</p><p>In our cohort, acceptable spirometry was available in approximately 40% of patients at 6 and 7 years of age. Mean FEV₁ Z‐scores were in the lower range of normal at both time points (− 0.51 and −0.66, respectively), while mean FVC Z‐scores remained normal. Notably, FEV₁/FVC ratio Z‐scores demonstrated a more pronounced reduction (−1.47 and −1.43), indicating a tendency toward airway obstruction with age, despite early PCD diagnosis and appropriate therapy. Past multi‐center studies and meta‐analyses have reported similar patterns, with the greatest deficit often observed in the FEV₁/FVC ratio, reflecting underlying obstructive physiology [<xref rid="ppul71658-bib-0024" ref-type="bibr">24</xref>, <xref rid="ppul71658-bib-0025" ref-type="bibr">25</xref>]. In this cohort, the lower FEV<sub>1</sub> and FEV<sub>1</sub>/FVC values suggest that early diagnosis, close clinical surveillance, and standard therapies fail to preserve long‐term pulmonary function and underscore the need for closer monitoring and novel treatments in children with PCD [<xref rid="ppul71658-bib-0026" ref-type="bibr">26</xref>, <xref rid="ppul71658-bib-0027" ref-type="bibr">27</xref>].</p><p>Lower airway bacterial colonization is common in PCD, and infants in this cohort showed repeatedly positive sputum cultures with organisms commonly expected in PCD, including <italic toggle="yes">Haemophilus influenzae</italic> and <italic toggle="yes">Staphylococcus aureus</italic>. However, <italic toggle="yes">Pseudomonas aeruginosa</italic> was isolated in 5 patients (14%) within the first 2 years of life. Though some of these early <italic toggle="yes">Pseudomonas</italic> infections were quickly eradicated with inhaled antibiotics, progression to chronic colonization in two cases underlies the persistent lower airway infection and inflammation occurring in infants with PCD. This finding supports obtaining surveillance sputum cultures multiple times annually in all infants with PCD, as suggested by the PCD Foundation [<xref rid="ppul71658-bib-0015" ref-type="bibr">15</xref>]. As chronic <italic toggle="yes">Pseudomonas</italic> colonization in patients with PCD is associated with worse pulmonary function and disease progression, early eradication seems prudent in infants with PCD [<xref rid="ppul71658-bib-0028" ref-type="bibr">28</xref>, <xref rid="ppul71658-bib-0029" ref-type="bibr">29</xref>, <xref rid="ppul71658-bib-0030" ref-type="bibr">30</xref>]. Fortunately, when <italic toggle="yes">Pseudomonas aeruginosa</italic> respiratory colonization is treated appropriately in PCD, children often achieve eradication, and adults maintain overall stable pulmonary function [<xref rid="ppul71658-bib-0031" ref-type="bibr">31</xref>, <xref rid="ppul71658-bib-0032" ref-type="bibr">32</xref>].</p><p>The therapeutic role of inhaled hypertonic saline (IHS) in PCD remains unclear, and currently, there are no guidelines recommending its routine use in this population. A past randomized controlled trial of IHS in adults with PCD demonstrated statistically significant improvement in the QoL‐B Health Perception scale but no other significant clinical effects [<xref rid="ppul71658-bib-0033" ref-type="bibr">33</xref>]. Despite this, daily IHS therapy is frequently used in children and adults with PCD, and it is usually well tolerated (with short‐acting beta‐agonists beforehand), even in the neonatal period [<xref rid="ppul71658-bib-0018" ref-type="bibr">18</xref>, <xref rid="ppul71658-bib-0034" ref-type="bibr">34</xref>]. Approximately half of the infants in this cohort received regular IHS, and these patients showed a significant decrease in <italic toggle="yes">Pseudomonas aeruginosa</italic> isolation in sputum cultures, suggesting a potential benefit from IHS. However, infants on IHS also showed a significant increase in inpatient hospitalizations for respiratory exacerbations and a decrease in linear growth in our cohort. The reasons behind these dichotomous IHS associations are unclear, but they may represent differences in overall clinical cares between the two institutions, with 16 of 18 children on IHS being followed in the MCH center. In addition, the IHS cohort included three patients born at &lt; 32 weeks' gestation who demonstrated abnormal height Z‐scores, which are expected during the first 2 years of life before catch‐up growth occurs. Overall, these results highlight the urgent need for further analysis of IHS efficacy in PCD. Unfortunately, spirometry data at ages 6 and 7 years were not available for enough patients on IHS therapy to allow for analysis.</p><p>Despite all patients being diagnosed early in life, the median age at PCD diagnosis was significantly younger at the MCH site compared to SickKids (median age of diagnosis at MCH 5 days (IQR 15.5) <italic toggle="yes">vs.</italic> SickKids 52 days (IQR 40), <italic toggle="yes">p</italic> = 0.0003). This difference is likely explained by the lack of an obstetric unit at SickKids, meaning patients born in a maternal care setting require external referrals for PCD investigations. In contrast, the MCH site hosts maternal deliveries and a neonatal intensive care unit within the same campus. Significantly fewer patients were diagnosed via TEM at MCH compared to SickKids (MCH 29% <italic toggle="yes">vs.</italic> SickKids 72%, <italic toggle="yes">p</italic> = 0.02), likely due to the earlier time period of PCD investigations at SickKids, when TEM was a first‐line test for PCD, and widespread genetic testing was less available. Despite these differences, genetic diagnoses remain similar between the two sites (MCH 100% <italic toggle="yes">vs.</italic> SickKids 78%, <italic toggle="yes">p</italic> = 0.10).</p><p>There are several limitations to this study. First, we present a small number of patients, who were definitively diagnosed with PCD in the first 3 months of life. Despite our multi‐center approach, results are limited by this. Our retrospective analysis cannot prove cause and effect between interventions and outcomes, and our findings of decreased <italic toggle="yes">Pseudomonas aeruginosa</italic> cultures and increased inpatient hospitalizations for infants on IHS may not be solely due to IHS administration. Indeed, more severe genotypes, including <italic toggle="yes">CCDC39</italic>, <italic toggle="yes">CCDC40</italic>, and <italic toggle="yes">CCNO</italic>, often contribute to worse clinical outcomes and faster disease progression, and 80% of these genotypes occurred at the SickKids site in our study. With our small population, these severe genotypes could not be factored into analyses, and some infants with P<italic toggle="yes">seudomonas aeruginosa</italic> infection were also affected by these more severe genotypes. Additionally, most children receiving IHS therapy were followed at a single site (MCH), and other clinical practices at this site may have influenced outcomes. We did not collect granular information on other otolaryngology outcomes, including records of scheduled or emergent otolaryngology clinic visits, tympanometry reports, or middle ear microbiology. As many patients are followed in otolaryngology clinics exterior to the two academic centers, this data was not available in hospital records. Thus, our reported annual days of systemic antibiotics per infant with PCD are also likely underestimated, as these only include treatments for respiratory exacerbations and fail to capture antibiotic courses for acute otitis media in the community. Since many infants in our cohort remain young at the time of data analysis, they could not perform reliable spirometry for inclusion in this study, and lack of pulmonary function data, especially in patients on IHS therapy, may have altered our results at ages 6 and 7 years.</p></sec><sec sec-type="conclusions" id="ppul71658-sec-0090"><label>5</label><title>Conclusion</title><p>This is the first cohort to explore early‐life outcomes in infants with PCD diagnosed near birth. With regular clinical surveillance and therapies, infants with PCD maintain normal growth but have mild airway obstruction at school age despite these early interventions. Respiratory and ear disease are burdensome in the first 2 years of life, with many experiencing respiratory exacerbations and chronic otitis media with hearing loss, while some show early sputum colonization with <italic toggle="yes">Pseudomonas aeruginosa</italic>. In addition to standard cares, inhaled hypertonic saline therapy may play a role in early acquisition of <italic toggle="yes">Pseudomonas aeruginosa</italic> and respiratory‐related hospitalizations in infancy. Rigorous, prospective, multicenter, controlled trials in neonatal and infant populations are warranted to further explore early‐life outcomes in PCD.</p></sec><sec id="ppul71658-sec-0100"><title>Author Contributions</title><p>
+<bold>Madhan Kumar:</bold> conceptualization, methodology, data curation, formal analysis, writing – original draft, writing – review and editing. <bold>Dvir Gatt:</bold> conceptualization, methodology, data curation, formal analysis, writing – original draft, writing – review and editing. <bold>Zofia Zysman‐Colman:</bold> conceptualization, methodology, writing – original draft, writing – review and editing. <bold>José Fontoura‐Matias:</bold> methodology, data curation, writing – original draft, writing – review and editing. <bold>Deborah Fertuck:</bold> methodology, investigation, resources, writing – original draft, writing – review and editing. <bold>Sharon D. Dell:</bold> methodology, data curation, writing – original draft, writing – review and editing. <bold>Fiona E. Kritzinger:</bold> conceptualization, methodology, data curation, investigation, supervision, formal analysis, writing – original draft, writing – review and editing. <bold>Adam J. Shapiro:</bold> conceptualization, methodology, data curation, investigation, supervision, formal analysis, writing – original draft, writing – review and editing.</p></sec><sec id="ppul71658-sec-0110"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="ppul71658-sec-0120"><title>Conflicts of Interest</title><p>AJS receives salary support from the PCD Foundation and grant support from the National Institutes of Health and The Chest Foundation.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="ppul71658-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting File</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-61-0-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><sec sec-type="data-availability" id="ppul71658-sec-0140"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="ppul71658-bibl-0001"><title>References</title><ref id="ppul71658-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul71658-cit-0001">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Horani</surname>
+</string-name> and <string-name name-style="western">
+<given-names>T. W.</given-names>
+<surname>Ferkol</surname>
+</string-name>, “<article-title>Understanding Primary Ciliary Dyskinesia and Other Ciliopathies</article-title>,” <source>Journal of Pediatrics</source>
+<volume>230</volume> (March <year>2021</year>): <fpage>15</fpage>–<lpage>22.e1</lpage>.<pub-id pub-id-type="pmid">33242470</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpeds.2020.11.040</pub-id><pub-id pub-id-type="pmcid">PMC8690631</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul71658-cit-0002">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ferkol</surname>
+</string-name>, et al., “<article-title>Laterality Defects Other Than Situs Inversus Totalis in Primary Ciliary Dyskinesia</article-title>,” <source>Chest</source>
+<volume>146</volume>, no. <issue>5</issue> (November <year>2014</year>): <fpage>1176</fpage>–<lpage>1186</lpage>.<pub-id pub-id-type="pmid">24577564</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1378/chest.13-1704</pub-id><pub-id pub-id-type="pmcid">PMC4219335</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul71658-cit-0003">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Asfuroglu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ramasli Gursoy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Sismanlar Eyuboglu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Aslan</surname>
+</string-name>, “<article-title>Evaluation of Age at Diagnosis and Clinical Findings of Children With Primary Ciliary Dyskinesia</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>56</volume>, no. <issue>8</issue> (August <year>2021</year>): <fpage>2717</fpage>–<lpage>2723</lpage>.<pub-id pub-id-type="pmid">34133086</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.25533</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul71658-cit-0004">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Ardura‐Garcia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. B.</given-names>
+<surname>Carr</surname>
+</string-name>, et al., “<article-title>Registries and Collaborative Studies for Primary Ciliary Dyskinesia in Europe</article-title>,” <source>ERJ Open Research</source>
+<volume>6</volume>, no. <issue>2</issue> (April <year>2020</year>): <elocation-id>00005‐2020</elocation-id>.<pub-id pub-id-type="pmid">32494577</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/23120541.00005-2020</pub-id><pub-id pub-id-type="pmcid">PMC7248350</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul71658-cit-0005">
+<string-name name-style="western">
+<given-names>C. E.</given-names>
+<surname>Kuehni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Frischer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. P. F.</given-names>
+<surname>Strippoli</surname>
+</string-name>, et al., “<article-title>Factors Influencing Age at Diagnosis of Primary Ciliary Dyskinesia in European Children</article-title>,” <source>European Respiratory Journal</source>
+<volume>36</volume>, no. <issue>6</issue> (December <year>2010</year>): <fpage>1248</fpage>–<lpage>1258</lpage>.<pub-id pub-id-type="pmid">20530032</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00001010</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul71658-cit-0006">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gatt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shaw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Kritzinger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Solomon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dell</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ratjen</surname>
+</string-name>, “<article-title>The Impact of Age of Diagnosis in Children With Primary Ciliary Dyskinesia</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>22</volume>, no. <issue>2</issue> (February <year>2025</year>): <fpage>208</fpage>–<lpage>215</lpage>.<pub-id pub-id-type="pmid">39269367</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.202403-230OC</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul71658-cit-0007">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Halbeisen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>Spycher</surname>
+</string-name>, et al., “<article-title>Growth and Nutritional Status, and Their Association With Lung Function: A Study From the International Primary Ciliary Dyskinesia Cohort</article-title>,” <source>European Respiratory Journal</source>
+<volume>50</volume>, no. <issue>6</issue> (December <year>2017</year>): <elocation-id>1701659</elocation-id>.<pub-id pub-id-type="pmid">29269581</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01659-2017</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul71658-cit-0008">
+<string-name name-style="western">
+<given-names>D. E.</given-names>
+<surname>Brown</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Pittman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Fordham</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, “<article-title>Early Lung Disease in Young Children With Primary Ciliary Dyskinesia</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>43</volume>, no. <issue>5</issue> (May <year>2008</year>): <fpage>514</fpage>–<lpage>516</lpage>.<pub-id pub-id-type="pmid">18383332</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.20792</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul71658-cit-0009">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Fabri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Shanthikumar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Tadd</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Morgan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Schultz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Robinson</surname>
+</string-name>, “<article-title>Fissure Adjacent Partial Lobe Atelectasis in Primary Ciliary Dyskinesia</article-title>,” <source>Journal of Paediatrics and Child Health</source>
+<volume>58</volume>, no. <issue>4</issue> (April <year>2022</year>): <fpage>683</fpage>–<lpage>686</lpage>.<pub-id pub-id-type="pmid">34786797</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jpc.15818</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul71658-cit-0010">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Mullowney</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Manson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Stephens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Shah</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dell</surname>
+</string-name>, “<article-title>Primary Ciliary Dyskinesia and Neonatal Respiratory Distress</article-title>,” <source>Pediatrics</source>
+<volume>134</volume>, no. <issue>6</issue> (December <year>2014</year>): <fpage>1160</fpage>–<lpage>1166</lpage>.<pub-id pub-id-type="pmid">25422025</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1542/peds.2014-0808</pub-id><pub-id pub-id-type="pmcid">PMC4243067</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0011"><label>11</label><mixed-citation publication-type="miscellaneous" id="ppul71658-cit-0011">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Rubbo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Best</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Hirst</surname>
+</string-name>, et al. Clinical Features and Management of Children With Primary Ciliary Dyskinesia in England. 2020 Aug 1 [cited 2025 May 27], <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://adc.bmj.com/content/105/8/724.long" ext-link-type="uri">https://adc.bmj.com/content/105/8/724.long</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/archdischild-2019-317687</pub-id><pub-id pub-id-type="pmid">32156696</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul71658-cit-0012">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Brochhausen</surname>
+</string-name>, et al., “<article-title>International Consensus Guideline for Reporting Transmission Electron Microscopy Results in the Diagnosis of Primary Ciliary Dyskinesia (BEAT PCD TEM Criteria)</article-title>,” <source>Eur Respir J [Internet]</source>
+<volume>55</volume>, no. <issue>4</issue> (April <year>2020</year>): <fpage>1900725</fpage>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://publications.ersnet.org/content/erj/55/4/1900725" ext-link-type="uri">https://publications.ersnet.org/content/erj/55/4/1900725</ext-link>.<pub-id pub-id-type="pmid">32060067</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00725-2019</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0013"><label>13</label><mixed-citation publication-type="miscellaneous" id="ppul71658-cit-0013">The WHO Child Growth Standards [Internet]. [cited 2025 Oct 15], <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.who.int/tools/child-growth-standards/standards" ext-link-type="uri">https://www.who.int/tools/child-growth-standards/standards</ext-link>.</mixed-citation></ref><ref id="ppul71658-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul71658-cit-0014">
+<string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Moffett</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Bowerman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Stanojevic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. D.</given-names>
+<surname>Eneanya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Halpern</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. E.</given-names>
+<surname>Weissman</surname>
+</string-name>, “<article-title>Global, Race‐Neutral Reference Equations and Pulmonary Function Test Interpretation</article-title>,” <source>JAMA Network Open</source>
+<volume>6</volume>, no. <issue>6</issue> (<year>2023</year> June 1): <elocation-id>e2316174</elocation-id>.<pub-id pub-id-type="pmid">37261830</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jamanetworkopen.2023.16174</pub-id><pub-id pub-id-type="pmcid">PMC10236239</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul71658-cit-0015">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Zariwala</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ferkol</surname>
+</string-name>, et al., “<article-title>Diagnosis, Monitoring, and Treatment of Primary Ciliary Dyskinesia: PCD Foundation Consensus Recommendations Based on State of the Art Review</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>51</volume>, no. <issue>2</issue> (February <year>2016</year>): <fpage>115</fpage>–<lpage>132</lpage>.<pub-id pub-id-type="pmid">26418604</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.23304</pub-id><pub-id pub-id-type="pmcid">PMC4912005</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul71658-cit-0016">
+<string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Ehrenkranz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Walsh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. R.</given-names>
+<surname>Vohr</surname>
+</string-name>, et al., “<article-title>Validation of the National Institutes of Health Consensus Definition of Bronchopulmonary Dysplasia</article-title>,” <source>Pediatrics</source>
+<volume>116</volume>, no. <issue>6</issue> (December <year>2005</year>): <fpage>1353</fpage>–<lpage>1360</lpage>.<pub-id pub-id-type="pmid">16322158</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1542/peds.2005-0249</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul71658-cit-0017">
+<string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rosenfeld</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Lee</surname>
+</string-name>, et al., “<article-title>Primary Ciliary Dyskinesia: Longitudinal Study of Lung Disease by Ultrastructure Defect and Genotype</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>199</volume>, no. <issue>2</issue> (January <year>2019</year>): <fpage>190</fpage>–<lpage>198</lpage>.<pub-id pub-id-type="pmid">30067075</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201803-0548OC</pub-id><pub-id pub-id-type="pmcid">PMC6353004</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul71658-cit-0018">
+<string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Gardner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. W.</given-names>
+<surname>Ferkol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, et al., “<article-title>Therapies Used by Children With Primary Ciliary Dyskinesia: A Natural History Study</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>60</volume>, no. <issue>1</issue> (January <year>2025</year>): <elocation-id>e27412</elocation-id>.<pub-id pub-id-type="pmid">39575633</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.27412</pub-id><pub-id pub-id-type="pmcid">PMC11750599</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul71658-cit-0019">
+<string-name name-style="western">
+<given-names>A. G.</given-names>
+<surname>Filbrun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. P.</given-names>
+<surname>Popova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Linn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. A.</given-names>
+<surname>McIntosh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. B.</given-names>
+<surname>Hershenson</surname>
+</string-name>, “<article-title>Longitudinal Measures of Lung Function in Infants With Bronchopulmonary Dysplasia</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>46</volume>, no. <issue>4</issue> (April <year>2011</year>): <fpage>369</fpage>–<lpage>375</lpage>.<pub-id pub-id-type="pmid">21438170</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.21378</pub-id><pub-id pub-id-type="pmcid">PMC3801101</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul71658-cit-0020">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Corey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. J.</given-names>
+<surname>McLaughlin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Williams</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Levison</surname>
+</string-name>, “<article-title>A Comparison of Survival, Growth, and Pulmonary Function in Patients With Cystic Fibrosis in Boston and Toronto</article-title>,” <source>Journal of Clinical Epidemiology</source>
+<volume>41</volume>, no. <issue>6</issue> (<year>1988</year>): <fpage>583</fpage>–<lpage>591</lpage>.<pub-id pub-id-type="pmid">3260274</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0895-4356(88)90063-7</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0021"><label>21</label><mixed-citation publication-type="miscellaneous" id="ppul71658-cit-0021">P69 A Retrospective Study Exploring Nutritional Status of Children With Bronchiectasis and Primary Ciliary Dyskinesia | Thorax [Internet]. [cited 2025 Sept 18], <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://thorax.bmj.com/content/78/Suppl_4/A147" ext-link-type="uri">https://thorax.bmj.com/content/78/Suppl_4/A147</ext-link>.</mixed-citation></ref><ref id="ppul71658-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul71658-cit-0022">
+<string-name name-style="western">
+<given-names>E. O.</given-names>
+<surname>Ohuma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>Moller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Bradley</surname>
+</string-name>, et al., “<article-title>National, Regional, and Global Estimates of Preterm Birth in 2020, With Trends From 2010: a Systematic Analysis</article-title>,” <source>Lancet</source>
+<volume>402</volume>, no. <issue>10409</issue> (<year>2023</year> Oct 7): <fpage>1261</fpage>–<lpage>1271</lpage>.<pub-id pub-id-type="pmid">37805217</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(23)00878-4</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul71658-cit-0023">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Arwas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gatt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Aviram</surname>
+</string-name>, et al., “<article-title>Neonatal Diagnosis of Primary Ciliary Dyskinesia in a High Consanguinity Population: A Single Tertiary Center Experience</article-title>,” <source>European Journal of Pediatrics</source>
+<volume>183</volume>, no. <issue>8</issue> (August <year>2024</year>): <fpage>3193</fpage>–<lpage>3197</lpage>.<pub-id pub-id-type="pmid">38679661</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00431-024-05574-8</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul71658-cit-0024">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kinghorn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rosenfeld</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Sullivan</surname>
+</string-name>, et al., “<article-title>Comparison of Longitudinal Outcomes in Children With Primary Ciliary Dyskinesia and Cystic Fibrosis</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>21</volume>, no. <issue>12</issue> (December <year>2024</year>): <fpage>1723</fpage>–<lpage>1732</lpage>.<pub-id pub-id-type="pmid">39383539</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.202311-1008OC</pub-id><pub-id pub-id-type="pmcid">PMC12042960</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul71658-cit-0025">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pifferi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Mariani</surname>
+</string-name>, et al., “<article-title>Lung Function Longitudinal Study by Phenotype and Genotype in Primary Ciliary Dyskinesia</article-title>,” <source>Chest</source>
+<volume>158</volume>, no. <issue>1</issue> (July <year>2020</year>): <fpage>117</fpage>–<lpage>120</lpage>.<pub-id pub-id-type="pmid">32059959</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.chest.2020.02.001</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="ppul71658-cit-0026">
+<string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Halbeisen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Jose</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>de Jong</surname>
+</string-name>, et al., “<article-title>Spirometric Indices in Primary Ciliary Dyskinesia: Systematic Review and Meta‐Analysis</article-title>,” <source>ERJ Open Research</source>
+<volume>5</volume>, no. <issue>2</issue> (May <year>2019</year>): <elocation-id>00231‐2018</elocation-id>.<pub-id pub-id-type="pmid">31111042</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/23120541.00231-2018</pub-id><pub-id pub-id-type="pmcid">PMC6513038</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="ppul71658-cit-0027">
+<string-name name-style="western">
+<given-names>V. A.</given-names>
+<surname>Ferraro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Castaldo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Tonazzo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zanconato</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Carraro</surname>
+</string-name>, “<article-title>Lung Function in Children With Primary Ciliary Dyskinesia</article-title>,” <source>Children</source>
+<volume>10</volume>, no. <issue>2</issue> (February <year>2023</year>): <fpage>290</fpage>.<pub-id pub-id-type="pmid">36832419</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/children10020290</pub-id><pub-id pub-id-type="pmcid">PMC9955480</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="ppul71658-cit-0028">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Rubbo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kant</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>Associations Between Respiratory Pathogens and Lung Function in Primary Ciliary Dyskinesia: Cross‐Sectional Analysis From the PROVALF‐PCD Cohort</article-title>,” <source>ERJ Open Research</source>
+<volume>10</volume>, no. <issue>5</issue> (September <year>2024</year>): <elocation-id>00253‐2024</elocation-id>.<pub-id pub-id-type="pmid">39351386</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/23120541.00253-2024</pub-id><pub-id pub-id-type="pmcid">PMC11440376</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="ppul71658-cit-0029">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Cohen‐Cymberknoh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Weigert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Gileles‐Hillel</surname>
+</string-name>, et al., “<article-title>Clinical Impact of Pseudomonas Aeruginosa Colonization in Patients With Primary Ciliary Dyskinesia</article-title>,” <source>Respiratory Medicine</source>
+<volume>131</volume> (<year>2017</year> Oct): <fpage>241</fpage>–<lpage>246</lpage>.<pub-id pub-id-type="pmid">28947038</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rmed.2017.08.028</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="ppul71658-cit-0030">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Piatti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>De Santi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Farolfi</surname>
+</string-name>, et al., “<article-title>Exacerbations and Pseudomonas Aeruginosa Colonization Are Associated With Altered Lung Structure and Function in Primary Ciliary Dyskinesia</article-title>,” <source>BMC Pediatrics</source>
+<volume>20</volume>, no. <issue>1</issue> (April <year>2020</year>): <fpage>158</fpage>.<pub-id pub-id-type="pmid">32284045</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12887-020-02062-4</pub-id><pub-id pub-id-type="pmcid">PMC7153224</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="ppul71658-cit-0031">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gatt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shaw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Wee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Solomon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Dell</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ratjen</surname>
+</string-name>, “<article-title>Efficacy of Antibiotic Eradication Therapy of Early Pseudomonas Aeruginosa Infection in Children With Primary Ciliary Dyskinesia</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>20</volume>, no. <issue>6</issue> (<year>2023</year> June): <fpage>854</fpage>–<lpage>860</lpage>.<pub-id pub-id-type="pmid">36753426</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.202210-858OC</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="ppul71658-cit-0032">
+<string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Holgersen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Marthin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Raidt</surname>
+</string-name>, et al., “<article-title>Long‐Term Lung Function and Pseudomonas Aeruginosa Infection in Genotyped Primary Ciliary Dyskinesia</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>22</volume>, no. <issue>2</issue> (February <year>2025</year>): <fpage>216</fpage>–<lpage>225</lpage>.<pub-id pub-id-type="pmid">39447114</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.202404-340OC</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="ppul71658-cit-0033">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Paff</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M. A.</given-names>
+<surname>Daniels</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. J.</given-names>
+<surname>Weersink</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Lutter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Vonk Noordegraaf</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. G.</given-names>
+<surname>Haarman</surname>
+</string-name>, “<article-title>A Randomised Controlled Trial on the Effect of Inhaled Hypertonic Saline on Quality of Life in Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>49</volume>, no. <issue>2</issue> (February <year>2017</year>): <elocation-id>1601770</elocation-id>.<pub-id pub-id-type="pmid">28232410</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01770-2016</pub-id></mixed-citation></ref><ref id="ppul71658-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="ppul71658-cit-0034">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Mapala</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kumar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Canakis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Hailu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. S.</given-names>
+<surname>Kopel</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, “<article-title>Recognizing Clinical Features of Primary Ciliary Dyskinesia in the Perinatal Period</article-title>,” <source>Journal of Perinatology Official Journal of the California Perinatal Association</source>
+<volume>44</volume>, no. <issue>11</issue> (November<year>2024</year>): <fpage>1700</fpage>–<lpage>1706</lpage>.<pub-id pub-id-type="pmid">39048631</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41372-024-02068-1</pub-id></mixed-citation></ref></ref-list></back></article>

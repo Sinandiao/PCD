@@ -1,0 +1,152 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Identification of Two Novel DNAAF2 Variants in Two Consanguineous Families with Primary Ciliary Dyskinesia |\n| PMID                       | 34785929 |\n| DOI                        | 10.2147/PGPM.S338981 |\n| Publication year           | 2021 |\n| Country                    | China |\n| Study design               | Case series / Genetic study |\n| Total study population     | 2 probands (plus family members for segregation) |\n| PCD population             | 2 |\n| Non-PCD/control population | Not explicitly defined as a separate cohort, but normal controls mentioned for microscopy |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed individual clinical phenotypes, diagnostic test results (nNO, CT, IF, HSVM), and genetic variants for two distinct patients (Proband 1 and Proband 2). All data points are clearly linked to specific individuals via Table 1 and narrative text. |\n| Main limitation               | Small sample size (N=2). Some temporal details (exact age at onset vs diagnosis) are vague ('Childhood', 'Unknown'). |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Abstract, Results, Table 1 |\n| Age                 | Yes          | Individual | 2                                       | Table 1, Abstract |\n| Sex                 | Yes          | Individual | 2                                       | Table 1, Abstract |\n| Birth history       | Partial      | Individual | 2 (Consanguinity only)                  | Table 1 |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Table 1, Abstract, Results |\n| Neonatal history    | Unclear      | Group-level| 0                                       | Discussion mentions general PCD symptoms, not specific patient neonatal history |\n| Situs abnormalities | Yes          | Individual | 1 (Proband 1: Situs inversus; Proband 2: Not reported/NA) | Table 1, Abstract |\n| nNO                 | Yes          | Individual | 2                                       | Table 1, Results |\n| TEM                 | No           | Not reported| 0                                       | Not performed/reported |\n| HSVM                | Yes          | Individual | 1 (Proband 1)                           | Results, Figure 4 caption implies analysis, text says 'most of the cilia are static' for Proband 1 |\n| IF                  | Yes          | Individual | 1 (Proband 1)                           | Results, Figure 4 |\n| Genetic variants    | Yes          | Individual | 2                                       | Table 2, Abstract, Results |\n| Final diagnosis     | Yes          | Individual | 2                                       | Abstract, Results |\n| Symptom onset       | Partial      | Individual | 1 (Proband 1: Childhood; Proband 2: Unknown) | Table 1 |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 2.\n2. Number of individually identifiable patients: 2.\n3. Number of patients with individual clinical phenotype information: 2.\n4. Number of patients with individual diagnostic information: 2 (both have nNO and CT; one has IF/HSVM).\n5. Number of patients with both individual clinical and diagnostic information: 2.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 2 (Clinical features like bronchiectasis, sinusitis, infertility are present; however, exact timeline of symptom progression is limited).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient ID & Demographics | \"Proband 1, a 26-year-old female... Proband 2, a 53-year-old female\" | Abstract, Table 1 | Two distinct patients identified by age and sex. |\n| Clinical Phenotype | \"exhibited scoliosis, bronchiectasis, sinusitis, situs inversus, and infertility\" (P1); \"presented with bronchiectasis, sinusitis, and infertility\" (P2) | Abstract, Table 1 | Specific respiratory and extra-respiratory phenotypes linked to each patient. |\n| Diagnostic - nNO | \"Her nasal NO output level was 25.2 nL/min... The nasal NO output level was 2.4 nL/min\" | Results, Table 1 | Quantitative diagnostic values provided for each patient. |\n| Diagnostic - Imaging | \"HRCT revealed diffuse bronchiectasis and situs inversus... HRCT revealed diffuse bronchiectasis\" | Results | Radiological findings linked to specific patients. |\n| Genetic Data | \"novel homozygous missense variant in DNAAF2, c.491T>C... new homozygous frameshift variant DNAAF2, c.822del\" | Abstract, Table 2 | Specific variants identified for each proband. |\n| Functional Assays | \"Immunofluorescence... indicated the absence of outer dynein arm... high-speed microscopy analysis showed that the most of the cilia are static\" | Abstract, Results | Functional validation provided specifically for Proband 1. |\n| Linkage | Table 1 columns \"Proband 1\" and \"Proband 2\" contain all clinical and diagnostic data. | Table 1 | Clear row/column structure ensures unambiguous linkage of data to patients. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Figure 1, Supplementary Video 1, Supplementary Video 2).\n- **Content included in Markdown:** No (only references to them exist).\n- **Potential additional patient data:** Segregation data for healthy sisters of Proband 1 is mentioned in text but likely detailed in Supp Fig 1. Videos might show ciliary beating patterns.\n- **Classification revision needed:** Unlikely to change A1 status, as core patient-level data is already present in the main text and tables.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\nReason: The article provides comprehensive, individually linked clinical, radiological, biochemical (nNO), functional (IF/HSVM), and genetic data for two PCD patients. This allows for the creation of high-quality patient records suitable for a clinical screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Identification of Two Novel DNAAF2 Variants in Two Consanguineous Families with Primary Ciliary Dyskinesia",
+    "doi": "10.2147/PGPM.S338981",
+    "pmid": "34785929",
+    "publication_year": 2021,
+    "country": "China",
+    "study_design": "Case series / Genetic study",
+    "study_population": {
+      "total_population": 2,
+      "pcd_population": 2,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article contains explicitly extractable patient-level clinical data for two distinct probands. Individual demographics, clinical phenotypes (respiratory, ENT, fertility, skeletal), diagnostic test results (nNO, CT, IF, HSVM), and genetic variants are clearly attributed to specific patients via structured tables and narrative descriptions.",
+      "main_limitation": "Small sample size (N=2). Detailed neonatal history and precise temporal sequence of symptom onset relative to diagnosis are partially missing or vague.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Unclear",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "IF": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 lists 'Onset' as 'Childhood' for Proband 1 and 'Unknown' for Proband 2. Clinical features such as chronic sinusitis and bronchiectasis are described as presenting conditions.",
+      "limitations": "Exact age at first symptom or medical consultation is not specified numerically for either patient."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification and demographics",
+        "original_text": "Proband 1, a 26-year-old female... Proband 2, a 53-year-old female",
+        "section_or_table": "Abstract",
+        "interpretation": "Two distinct patients are identified by unique labels, ages, and sexes."
+      },
+      {
+        "judgment": "Clinical phenotypes linked to patients",
+        "original_text": "Proband 1... exhibited scoliosis, bronchiectasis, sinusitis, situs inversus, and infertility... Proband 2... presented with bronchiectasis, sinusitis, and infertility",
+        "section_or_table": "Abstract",
+        "interpretation": "Specific clinical manifestations are attributed to each individual patient."
+      },
+      {
+        "judgment": "Diagnostic data (nNO) linked to patients",
+        "original_text": "Her nasal NO output level was 25.2 nL/min... The nasal NO output level was 2.4 nL/min",
+        "section_or_table": "Results",
+        "interpretation": "Quantitative diagnostic test results are provided for each patient."
+      },
+      {
+        "judgment": "Genetic data linked to patients",
+        "original_text": "We found a novel homozygous missense variant in DNAAF2, c.491T>C... in this patient [Proband 1]... a new homozygous frameshift variant DNAAF2, c.822del... was identified [in Proband 2]",
+        "section_or_table": "Abstract",
+        "interpretation": "Specific genetic variants are identified for each patient."
+      },
+      {
+        "judgment": "Structured table linking all data",
+        "original_text": "Table 1 Summary of the Clinical Features of Two Patients with PCD",
+        "section_or_table": "Table 1",
+        "interpretation": "The table provides a clear matrix of patient-specific data including sex, age, onset, consanguinity, CT findings, fertility, smell, hearing, comorbidities, lung function, Cobb angle, and nNO."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article offers high-quality, fully linked patient-level data for two cases, covering demographics, extensive clinical phenotypes, multiple diagnostic modalities (imaging, biochemical, functional, genetic), making it highly suitable for building a robust PCD clinical screening dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "34785929",
+    "model": "qwen3.8-flash",
+    "content_sha256": "27b8a1d03fd9d99f227108748d2bec58cd1e05794a67ad3990815b7a06f762c8",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:53:41.640657+00:00"
+  }
+}

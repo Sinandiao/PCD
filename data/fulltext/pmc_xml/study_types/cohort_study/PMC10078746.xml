@@ -1,0 +1,669 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="lary30112" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Laryngoscope</journal-id><journal-id journal-id-type="iso-abbrev">Laryngoscope</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8607378</journal-id><journal-id journal-id-type="publisher-id">LARY</journal-id><journal-title-group><journal-title>The Laryngoscope</journal-title></journal-title-group><issn pub-type="ppub">0023-852X</issn><issn pub-type="epub">1531-4995</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10078746</article-id><article-id pub-id-type="pmcid-ver">PMC10078746.1</article-id><article-id pub-id-type="pmcaid">10078746</article-id><article-id pub-id-type="pmcaiid">10078746</article-id><article-id pub-id-type="pmid">35312075</article-id><article-id pub-id-type="doi">10.1002/lary.30112</article-id><article-id pub-id-type="publisher-id">LARY30112</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Allergy, Rhinology, and Immunology</subject><subj-group subj-group-type="heading"><subject>Original Reports</subject></subj-group></subj-group></article-categories><title-group><article-title>Chronic Rhinosinusitis: <italic toggle="no">T2r38</italic> Genotyping and Nasal Cytology in Primary Ciliary Dyskinesia</article-title><alt-title alt-title-type="right-running-head">Chronic Rhinosinusitis in Primary Ciliary Dyskinesia</alt-title><alt-title alt-title-type="left-running-head">Piatti et al.</alt-title></title-group><contrib-group><contrib id="lary30112-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Piatti</surname><given-names initials="G">Gioia</given-names></name><degrees>MD, PhD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5986-7117</contrib-id><xref rid="lary30112-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>gioia.piatti@unimi.it</email></address></contrib><contrib id="lary30112-cr-0002" contrib-type="author"><name name-style="western"><surname>Ambrosetti</surname><given-names initials="U">Umberto</given-names></name><degrees>MD</degrees><xref rid="lary30112-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="lary30112-cr-0003" contrib-type="author"><name name-style="western"><surname>Aldè</surname><given-names initials="M">Mirko</given-names></name><degrees>MD</degrees><xref rid="lary30112-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="lary30112-cr-0004" contrib-type="author"><name name-style="western"><surname>Girotto</surname><given-names initials="G">Giorgia</given-names></name><degrees>PhD</degrees><xref rid="lary30112-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="lary30112-cr-0005" contrib-type="author"><name name-style="western"><surname>Concas</surname><given-names initials="MP">Maria P.</given-names></name><degrees>PhD</degrees><xref rid="lary30112-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="lary30112-cr-0006" contrib-type="author"><name name-style="western"><surname>Torretta</surname><given-names initials="S">Sara</given-names></name><degrees>MD</degrees><xref rid="lary30112-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib></contrib-group><aff id="lary30112-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pathophysiology and Transplantation</named-content>
+<institution>University of Milan and Unit of Bronchopneumology, Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico</institution>
+<city>Milan</city>
+<country country="IT">Italy</country>
+</aff><aff id="lary30112-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Clinical Sciences and Community Health</named-content>
+<institution>University of Milan and Division of Otolaryngology, Fondazione IRCCS Ca' Granda, Ospedale Maggiore Policlinico</institution>
+<city>Milan</city>
+<country country="IT">Italy</country>
+</aff><aff id="lary30112-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine, Surgery and Health Sciences</named-content>
+<institution>University of Trieste, Institute for Maternal and Child Health‐IRCCS “Burlo Garofolo”</institution>
+<city>Trieste</city>
+<country country="IT">Italy</country>
+</aff><aff id="lary30112-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<institution>Institute for Maternal and Child Health‐IRCCS “Burlo Garofolo”</institution>
+<city>Trieste</city>
+<country country="IT">Italy</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+Send correspondence to Gioia Piatti, MD, PhD, Department of Pathophysiology and Transplantation, University of Milan and Unit of Bronchopneumology, Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico, Via Francesco Sforza 35, 20122 Milan, Italy. E‐mail: <email>gioia.piatti@unimi.it</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>21</day><month>3</month><year>2022</year></pub-date><pub-date pub-type="ppub"><month>2</month><year>2023</year></pub-date><volume>133</volume><issue seq="110">2</issue><issue-id pub-id-type="pmc-issue-id">432946</issue-id><issue-id pub-id-type="doi">10.1002/lary.v133.2</issue-id><fpage>248</fpage><lpage>254</lpage><history><date date-type="rev-recd"><day>04</day><month>3</month><year>2022</year></date><date date-type="received"><day>06</day><month>2</month><year>2022</year></date><date date-type="accepted"><day>11</day><month>3</month><year>2022</year></date></history><pub-history><event event-type="pmc-release"><date><day>06</day><month>04</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>07</day><month>04</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-09-16 12:25:23.860"><day>16</day><month>09</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2022 The Authors. <italic toggle="yes">The Laryngoscope</italic> published by Wiley Periodicals LLC on behalf of The American Laryngological, Rhinological and Otological Society, Inc.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="LARY-133-248.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:LARY-133-248.pdf"/><abstract><sec id="lary30112-sec-0001"><title>Objectives</title><p>Chronic rhinosinusitis (CRS) is a major hallmark of primary ciliary dyskinesia (PCD). We investigated the possible correlation between some severity markers of CRS and several clinical features of the disease. We further studied the bitter taste receptor <italic toggle="no">TAS2R38</italic> polymorphisms to identify the genotypes associated with more severe disease.</p></sec><sec id="lary30112-sec-0002"><title>Methods</title><p>We included 39 adult PCD patients with (CRSwNP) and without nasal polyposis (CRSsNP); a sample for nasal cytology was obtained and clinical cytological grading (CCG) was determined. The SNOT‐22 and Lund‐Mackay scores were recorded. A sample of DNA was extracted from peripheral blood to investigate <italic toggle="no">TAS2R38</italic> polymorphisms.</p></sec><sec id="lary30112-sec-0003"><title>Results</title><p>CRSwNP patients had features of more severe disease: indeed, they had statistically significantly higher frequency of previous sinus surgery, higher SNOT‐22, LM scores, and CCG than CRSsNP patients. Upon genotyping of <italic toggle="no">TAS2R38</italic> polymorphisms, we observed that the AVI–AVI genotype, associated to homozygous nonfunctional bitter TAS2R38 receptor, was more prevalent among CRSwNP (100%) than in CRSsNP patients (0%); furthermore, AVI–AVI subjects showed statistically significantly worse SNOT‐22 and CCG scores than PAV–PAV and PAV–AVI subjects. The group of AVI–AVI patients also had more frequent respiratory exacerbations, Gram‐negative infections, and <italic toggle="no">Pseudomonas aeruginosa</italic> colonization than PAV–PAV and PAV–AVI patients.</p></sec><sec id="lary30112-sec-0004"><title>Conclusion</title><p>Our findings indicate for the first time that PCD patients with CRSwNP display a more severe disease than those with CRSsNP. Genotyping of <italic toggle="no">TAS2R38</italic> polymorphisms demonstrated that in PCD patients, the AVI–AVI genotype is strikingly more prevalent among CRSwNP than in CRSsNP, while the PAV–PAV genotype might be protective against Gram‐negative infections and respiratory exacerbations.</p></sec><sec id="lary30112-sec-0005"><title>Level of Evidence</title><p>3 <italic toggle="no">Laryngoscope</italic>, 133:248–254, 2023</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="lary30112-kwd-0001">bitter taste receptors</kwd><kwd id="lary30112-kwd-0002">chronic rhinosinusitis</kwd><kwd id="lary30112-kwd-0003">nasal cytology</kwd><kwd id="lary30112-kwd-0004">primary ciliary dyskinesia</kwd><kwd id="lary30112-kwd-0005">TAS2R38</kwd></kwd-group><counts><fig-count count="2"/><table-count count="3"/><page-count count="7"/><word-count count="5588"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>February 2023</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.2.7 mode:remove_FC converted:06.04.2023</meta-value></custom-meta></custom-meta-group></article-meta><notes><fn-group id="lary30112-ntgp-0001"><fn id="lary30112-note-0001"><p>The authors have no other funding, financial relationships, or conflicts of interest to disclose.</p></fn></fn-group></notes></front><body id="lary30112-body-0001"><sec id="lary30112-sec-0006"><title>INTRODUCTION</title><p>Primary ciliary dyskinesia (PCD) is a rare (about 1:10,000 individuals) inherited ciliopathy (MIM 242650) characterized by recurrent upper and lower respiratory tract infections due to ciliary dysfunction. Impaired mucociliary clearance leads to oto–sino–pulmonary diseases and organ laterality defects in ~50% of cases. Symptoms usually begin early in life and include neonatal respiratory distress (NRD) (with &gt;80% frequency in full‐term neonates), chronic nasal discharge, and wet cough. The disease typically worsens with aging and recurrent lung infections and inflammation lead to bronchiectasis and progressively decreased lung function.</p><p>Chronic rhinosinusitis (CRS) is a major hallmark of PCD, especially in adulthood, affecting more than 70% of patients, in comparison to approximately 10% in the general population. Opacified paranasal sinus on computed tomography (CT) and sinus hypoplasia or aplasia are common features.<xref rid="lary30112-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> CRS has a negative impact on the quality of life,<xref rid="lary30112-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="lary30112-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> particularly because PCD patients experience more common olfactory impairment than those with non‐PCD sinusitis.<xref rid="lary30112-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Therefore, paranasal sinuses represent a crucial zone that may constitute a potential bacterial reservoir for recurrent bacterial lung infections as demonstrated by a high prevalence of simultaneous sinus and lung colonization with identical pathogens.<xref rid="lary30112-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+</p><p>The bacterial flora of PCD sinuses has been poorly investigated but <italic toggle="yes">Haemophilus influenzae</italic> seems to be the most frequent pathogen in the nasal cavity, followed by <italic toggle="yes">Streptococcus pneumoniae</italic>, <italic toggle="yes">Staphylococcus aureus</italic>, and <italic toggle="yes">Pseudomonas aeruginosa</italic>.<xref rid="lary30112-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> The same pathogens can contribute to lung disease in PCD and particular attention must be paid to <italic toggle="yes">P. aeruginosa</italic> because of its ability to cause lung inflammation and destruction; its presence seems indeed to correlate with increased frequency of respiratory exacerbations, poorer respiratory function, and globally with more severe disease.<xref rid="lary30112-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+</p><p>Whenever medical therapy fails in PCD patients with CRS (sinonasal irrigation with saline, topical steroids, and long‐term antibiotics), functional endoscopic sinus surgery (FESS) with adjuvant therapy improves the quality of life; can eradicate bacteria from sinuses and lungs and ultimately stabilize lung function.<xref rid="lary30112-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+</p><p>CRS is usually subdivided into two types, that is, CRS without nasal polyps (CRSsNP) and CRS with nasal polyps (CRSwNP). CRSwNP is clinically more challenging, as it tends to be more severe, recurrent, and associated with other comorbidities.</p><p>Besides to phenotypic distinction between CRSsNP and CRSwNP, the importance of endotyping eosinophilic and noneosinophilic mediated CRS was recently recognized because eosinophilic CRS generally shows a poor response to medical and surgical treatments in comparison to noneosinophilic mediated CRS.<xref rid="lary30112-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> Although nasal cytology is an easy method to assess nasal inflammation and disease‐specific cellular features, limited studies on CRS are available. While in PCD, airway inflammations are dominated by neutrophils infiltration,<xref rid="lary30112-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> nasal cytology in these patients was never carried out previously.</p><p>In patients with CRSwNP, frequent olfactory and smell impairment occur. Nasal polyps are a physical barrier to odorant molecules reaching the olfactory epithelium, whereas edematous mucosa also contributes to nasal obstruction.<xref rid="lary30112-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Adult PCD patients have nasal polyps in 15%–56% of cases.<xref rid="lary30112-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+</p><p>In addition to an olfactory defect, patients with CRS show decreased gustatory function, particularly pronounced for bitter taste.<xref rid="lary30112-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="lary30112-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> In the CRS, T2R38 is the best‐studied extraoral bitter taste receptor that seems to be involved in the regulation of innate immunity responses.<xref rid="lary30112-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+</p><p>The <italic toggle="yes">TAS2R38</italic> gene encoding T2R38 has two common haplotypes, one encoding a functional receptor and another encoding a nonfunctional receptor. The functional T2R38 receptor contains proline (P), alanine (A), and valine (V) residues, while nonfunctional T2R38 contains alanine (A), valine (V), and isoleucine (I). Loss of the valine in the AVI variant is responsible for the impairment of receptor activation. The following haplotypes influence the perception of bitter taste: PAV–PAV are “supertasters,” PAV–AVI have variable intermediate levels of taste, while AVI–AVI are “nontasters.”</p><p>Recent reports suggest that the genetic variability of the <italic toggle="yes">TAS2R38</italic> bitter taste receptor, which is expressed in the cilia of epithelial cells of the nasal–sinus mucosa, is associated with susceptibility to upper respiratory tract infections and the development of CRS.<xref rid="lary30112-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+<italic toggle="yes">TAS2R38</italic> receptor expression in tissues of patients with CRS is increased and single nucleotide polymorphisms (SNPs) in <italic toggle="yes">TAS2R38</italic> gene have been shown to correlate with Gram‐negative sinusitis.<xref rid="lary30112-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> Other lines of evidence<xref rid="lary30112-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> also suggested that <italic toggle="yes">TAS2R38</italic> genotyping may predict surgical FESS outcomes in CRS.</p><p>The present study aimed at evaluating several clinical features and markers of CRS severity in a group of PCD subjects suffering from CRS with and without nasal polyposis. Based on the hypothesis that <italic toggle="yes">TAS2R38</italic> genotype correlates with CRS disease severity, we further studied the possible correlation between <italic toggle="yes">TAS2R38</italic> genotype and CRS‐related factors (comorbidities, bacterial infections and colonization, number of surgeries, nasal cytology, etc.), as well as markers of CRS severity, such as SNOT‐22 and LM score, in a group of PCD subjects suffering from CRS.</p></sec><sec id="lary30112-sec-0007"><title>PATIENTS AND METHODS</title><p>We recruited adult PCD patients that were followed at the Center for Rare Diseases, Unit of Respiratory Diseases of the Policlinico Hospital, Milan. The cohort had a definitive PCD diagnosis based on the characteristic clinical phenotype and ciliary ultrastructural defects, abnormal ciliary function, or a genetic mutation recognized to cause PCD.</p><p>All patients were subjected to otolaryngological evaluation with nasal endoscopy; CRS was diagnosed according to the last European guidelines.<xref rid="lary30112-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+</p><p>On the basis of clinical examination, medical history, nasal endoscopy, and sinus CT (Lund‐Mackay [LM] score), we included in our study two subgroups of CRS patients: CRSwNP (<italic toggle="yes">n</italic> = 23) and CRSsNP (<italic toggle="yes">n</italic> = 16).</p><p>Medical history was focused on symptoms indicative of CRS (nasal discharge–postnasal drip, nasal congestion, and/or decreased sense of smell, with or without facial pain.<xref rid="lary30112-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> Previous sinonasal surgical procedures, allergic status, and bronchial asthma, the presence of bronchiectasis and the recurrence of infections (number of respiratory exacerbations: &lt;2 exacerbations per year or ≥2 per year) were also evaluated. Data were recorded in clinically stable patients, free from acute respiratory infections for at least 30 days.</p><sec id="lary30112-sec-0008"><title>CRS disease severity</title><p>The more recent TC or nuclear magnetic resonance exam available were considered for LM staging; each sinus group is graded between 0 and 2 (0: no abnormality, 1: partial opacification, 2: total opacification). The ostiomeatal complex is scored as: 0 (not obstructed) or 2 (obstructed). A total score of 0–24 is possible and each side can be considered separately (0–12).<xref rid="lary30112-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</p><p>Patients filled out SNOT‐22 questionnaire that is the commonly used instrument for patient‐reported CRS outcomes. It rates 22 different symptoms from 0 (no problem) to 5 (problem as bad as it can be) related to rhinological, ear, facial, general, physical, and psychological domains. The scores range from 0 to 110 with high scores indicating greater symptoms.<xref rid="lary30112-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+</p><p>A sampling for nasal cytology was performed out of respiratory exacerbations by anterior rhinoscopy using a speculum and adequate lighting. Sampling was carried out at the average portion of the lower turbinate. Samples were immediately swiped on the central area of a slide, air‐dried, and smeared with May Grunwald‐Giemsa.<xref rid="lary30112-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Slides were observed at different magnification under optical microscope and not less than 50 fields were evaluated at high magnification (×1000), in order to find neutrophils, eosinophils, mast cells, bacteria, etc. Moreover, a clinical cytological grading (CCG), which is a score based on both nasal cytological findings and comorbidities, including asthma, allergy, and acetyilsalicylic acid sensitivity<xref rid="lary30112-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> was calculated. A global score between 1 and 3 is considered low grade, 4 and 6 moderate, and &gt;7 severe.<xref rid="lary30112-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>
+</p></sec><sec id="lary30112-sec-0209"><title>TAS2R38 genotyping</title><p>
+<italic toggle="yes">TAS2R38</italic> polymorphisms were investigated on DNA extracted from peripheral blood. Briefly, DNA was obtained using the Isohelix extraction protocol‐DNA isolation kit (Cell Projects, Kent, UK); genotypes of three <italic toggle="yes">TAS2R38</italic> SNPs (rs1726866, rs713598, and rs10246939) were performed using the TaqMan probe‐based assays (Applied Biosystems, Foster City, CA). Participants were classified as heterozygous PAV–AVI, homozygous PAV–PAV, and homozygous AVI–AVI.</p></sec><sec id="lary30112-sec-0009"><title>Lung Infection Status</title><p>We considered the modified Leeds criteria to define chronic colonization when &gt;50% sputum cultures of the preceding 12 months were positive for a specific pathogen, intermittent colonization when ≤50% sputum cultures of the preceding 12 months were positive for a specific pathogen, or free of colonization and infection when no growth occurred in the previous 12 months.<xref rid="lary30112-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+</p><p>All recruited patients signed an informed consent and the Ethical Committee of the Hospital approved the protocol.</p></sec><sec id="lary30112-sec-0010"><title>Statistical Analysis</title><p>Demographic and clinical characteristics were described by mean values with SDs for normally distributed continuous data or as absolute frequency and percentages for categorical data. Differences between percentages were tested by Fisher test while those between mean values by analysis of variance analysis; correlation analyses were performed with the Pearson's test; statistical significance was estimated for <italic toggle="yes">p</italic> &lt; 0.05. Statistical analysis was performed using the R software.</p></sec></sec><sec sec-type="results" id="lary30112-sec-0011"><title>RESULTS</title><p>Thirty‐nine PCD patients suffering from CRS were enrolled in the present study, subdivided into 23 cases with nasal polyposis (CRSwNP) and 16 without nasal polyposis (CRSsNP). Patients' age ranged from 19 to 70 years.</p><p>Relevant clinical data are reported in Table <xref rid="lary30112-tbl-0001" ref-type="table">I</xref>. Allergic sensitization was diagnosed in 11/39 (28.2%) cases, asthma in 10/39 (25.6%), and aspirin intolerance in 2/39 (5.1%). Nineteen PCD with CRS patients (48.7%) had undergone previous sinus surgery.</p><table-wrap position="float" id="lary30112-tbl-0001" content-type="Table" orientation="portrait"><label>Table I</label><caption><p>Demographic and Clinical Characteristics in PCD Subjects With CRSwNP and CRSsNP.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="char" char="(" span="1"/><col align="char" char="(" span="1"/><col align="char" char="." span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1">CRSwNP <italic toggle="yes">n</italic> = 23</th><th align="left" valign="bottom" rowspan="1" colspan="1">CRSsNP <italic toggle="yes">n</italic> = 16</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p‐</italic>Value</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Male gender, <italic toggle="yes">n</italic> (%)</td><td align="char" valign="top" rowspan="1" colspan="1">11 (47.8)</td><td align="char" valign="top" rowspan="1" colspan="1">9 (56.2)</td><td align="char" valign="top" rowspan="1" colspan="1">0.74</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age (years, mean [SD])</td><td align="char" valign="top" rowspan="1" colspan="1">39.4 (14.2)</td><td align="char" valign="top" rowspan="1" colspan="1">36.9 (15.8)</td><td align="char" valign="top" rowspan="1" colspan="1">0.60</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Situs inversus, <italic toggle="yes">n</italic> (%)</td><td align="char" valign="top" rowspan="1" colspan="1">13 (56.5)</td><td align="char" valign="top" rowspan="1" colspan="1">10 (62.5)</td><td align="char" valign="top" rowspan="1" colspan="1">0.75</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Neonatal respiratory distress, <italic toggle="yes">n</italic> (%)</td><td align="char" valign="top" rowspan="1" colspan="1">5 (21.7)</td><td align="char" valign="top" rowspan="1" colspan="1">5 (31.2)</td><td align="char" valign="top" rowspan="1" colspan="1">0.71</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Consanguinity, <italic toggle="yes">n</italic> (%)</td><td align="char" valign="top" rowspan="1" colspan="1">4 (17.4)</td><td align="char" valign="top" rowspan="1" colspan="1">2 (12.5)</td><td align="char" valign="top" rowspan="1" colspan="1">1.00</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Allergy, <italic toggle="yes">n</italic> (%)</td><td align="char" valign="top" rowspan="1" colspan="1">7 (30.4)</td><td align="char" valign="top" rowspan="1" colspan="1">4 (25)</td><td align="char" valign="top" rowspan="1" colspan="1">1.00</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Asthma, <italic toggle="yes">n</italic> (%)</td><td align="char" valign="top" rowspan="1" colspan="1">4 (17.4)</td><td align="char" valign="top" rowspan="1" colspan="1">6 (37.5)</td><td align="char" valign="top" rowspan="1" colspan="1">0.26</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Previous sinus surgery, <italic toggle="yes">n</italic> (%)</td><td align="char" valign="top" rowspan="1" colspan="1">17 (73.9)</td><td align="char" valign="top" rowspan="1" colspan="1">2 (12.5)</td><td align="char" valign="top" rowspan="1" colspan="1">&lt;0.01<xref rid="lary30112-note-0002" ref-type="table-fn">*</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">SNOT‐22 score, mean (SD)</td><td align="char" valign="top" rowspan="1" colspan="1">55.7 (19.1)</td><td align="char" valign="top" rowspan="1" colspan="1">35.5 (17.7)</td><td align="char" valign="top" rowspan="1" colspan="1">&lt;0.01<xref rid="lary30112-note-0002" ref-type="table-fn">*</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">LM score, mean (SD)</td><td align="char" valign="top" rowspan="1" colspan="1">18.9 (6.1)</td><td align="char" valign="top" rowspan="1" colspan="1">13 (9.9)</td><td align="char" valign="top" rowspan="1" colspan="1">0.03<xref rid="lary30112-note-0002" ref-type="table-fn">*</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Clinical cytological grading, mean (SD)</td><td align="char" valign="top" rowspan="1" colspan="1">4.8 (1.3)</td><td align="char" valign="top" rowspan="1" colspan="1">2.7 (1.2)</td><td align="char" valign="top" rowspan="1" colspan="1">&lt;0.01<xref rid="lary30112-note-0002" ref-type="table-fn">*</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Respiratory exacerbations ≥2/year, <italic toggle="yes">n</italic> (%)</td><td align="char" valign="top" rowspan="1" colspan="1">15 (65.2)</td><td align="char" valign="top" rowspan="1" colspan="1">13 (81.2)</td><td align="char" valign="top" rowspan="1" colspan="1">0.47</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Gram‐negative infections</td><td align="char" valign="top" rowspan="1" colspan="1">15 (65.2)</td><td align="char" valign="top" rowspan="1" colspan="1">6 (37.5)</td><td align="char" valign="top" rowspan="1" colspan="1">0.11</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">PA colonization, <italic toggle="yes">n</italic> (%)</td><td align="char" valign="top" rowspan="1" colspan="1">9 (39.1)</td><td align="char" valign="top" rowspan="1" colspan="1">3 (18.7)</td><td align="char" valign="top" rowspan="1" colspan="1">0.29</td></tr></tbody></table><table-wrap-foot id="lary30112-ntgp-0002"><fn id="lary30112-note-0002"><label>*</label><p>Statistically significant results.</p></fn><fn id="lary30112-note-0003"><p>CRSsNP = chronic rhinosinusitis without nasal polyps; CRSwNP = chronic rhinosinusitis with nasal polyps; LM = Lund‐Mackay; PA = <italic toggle="yes">Pseudomonas aeruginosa</italic>; PCD = primary ciliary dyskinesia.</p></fn></table-wrap-foot></table-wrap><p>No significant differences were observed between the two groups for what concerns the age and the prevalence of situs inversus, NRD, consanguinity, allergy, or asthma, but the CRSwNP group was characterized by a significant increase in the frequency of previous sinus surgery in comparison to CRSsNP group (73.9% vs. 12.5%, respectively, <italic toggle="yes">p</italic> &lt; 0.01).</p><p>CRSwNP patients had features of more severe disease: indeed, mean SNOT‐22 score was significantly higher in CRSwNP relative to CRSsNP patients (55.7 ± 19.1 vs. 35.5 ± 17.7, <italic toggle="yes">p</italic> &lt; 0.01), mean LM score was 18.9 ± 6.1 and 13 ± 9.9 in CRSwNP and CRSsNP (<italic toggle="yes">p</italic> = 0.03), respectively.</p><p>Figure <xref rid="lary30112-fig-0001" ref-type="fig">1</xref> shows a typical picture of nasal endoscopy and sinus CT in an adult patient with PCD.</p><fig position="float" fig-type="Fig." id="lary30112-fig-0001" orientation="portrait"><label>Fig. 1</label><caption><p>(A) Typical nasal endoscopy of a PCD patient with relapsing CRSwNP where it can be observed a complete obliteration of the left middle meatus by nasal polyps covered with dense purulent secretions; (B) axial CT scan of a patient with relapsing CRSwNP documenting complete maxillary and middle meatus opacification on both sides. CT = computed tomography; CRSwNP = chronic rhinosinusitis with nasal polyps; PCD = primary ciliary dyskinesia.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="LARY-133-248-g002.jpg"/></fig><p>Nasal cytology also showed a statistically significant difference between CRSwNP and CRSsNP: CCG was 4.8 ± 1.3 in CRSwNP versus 2.7 ± 1.2 in CRSsNP, <italic toggle="yes">p</italic> &lt; 0.01. Altogether, the predominant inflammatory cells at nasal cytology were neutrophils (38/39 patients corresponding to 97.4%); eosinophils were observed in 11/39 patients (28.2%), while in some cases (10/39, corresponding to 25.6%), a mixed inflammation (neutrophils and eosinophils) was found; bacteria were also frequently observed in association to neutrophils (15/39, corresponding to 38.5%).</p><p>Most CRSsNP patients had low‐grade CCG, while CRSwNP had medium or high CCG score (see Table <xref rid="lary30112-tbl-0002" ref-type="table">II</xref>).</p><table-wrap position="float" id="lary30112-tbl-0002" content-type="Table" orientation="portrait"><label>Table II</label><caption><p>Clinical Cytological Grading (CCG) Distribution in PCD Patients With CRSwNP and CRSsNP.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="char" char="(" span="1"/><col align="char" char="(" span="1"/><col align="char" char="." span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1">CRSwNP <italic toggle="yes">n</italic> = 23</th><th align="left" valign="bottom" rowspan="1" colspan="1">CRSsNP <italic toggle="yes">n</italic> = 16</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p‐</italic>Value</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">CCG, mean ± SD</td><td char="±" align="char" valign="top" rowspan="1" colspan="1">4.8 ± 1.3</td><td char="±" align="char" valign="top" rowspan="1" colspan="1">2.7 ± 1.2</td><td align="char" valign="top" rowspan="1" colspan="1">&lt;0.01<xref rid="lary30112-note-0004" ref-type="table-fn">*</xref>
+</td></tr><tr><td colspan="4" align="left" valign="top" rowspan="1">CCG score</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Low (≤3)</td><td align="char" valign="top" rowspan="1" colspan="1">5 (33.3)</td><td align="char" valign="top" rowspan="1" colspan="1">10 (66.7)</td><td align="char" valign="top" rowspan="1" colspan="1">0.02<xref rid="lary30112-note-0004" ref-type="table-fn">*</xref>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Medium<xref rid="lary30112-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="lary30112-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="lary30112-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+</td><td align="char" valign="top" rowspan="1" colspan="1">16 (76.2)</td><td align="char" valign="top" rowspan="1" colspan="1">5 (23.8)</td><td align="char" valign="top" rowspan="1" colspan="1">&lt;0.01<xref rid="lary30112-note-0004" ref-type="table-fn">*</xref>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">High (≥7)</td><td align="char" valign="top" rowspan="1" colspan="1">2 (100)</td><td align="char" valign="top" rowspan="1" colspan="1">0 (0)</td><td align="char" valign="top" rowspan="1" colspan="1">0.5</td></tr></tbody></table><table-wrap-foot id="lary30112-ntgp-0003"><fn id="lary30112-note-0004"><label>*</label><p>Statistically significant results.</p></fn><fn id="lary30112-note-0005"><p>CRSsNP = chronic rhinosinusitis without nasal polyps; CRSwNP = chronic rhinosinusitis with nasal polyps; PCD = primary ciliary dyskinesia.</p></fn></table-wrap-foot></table-wrap><p>Figure <xref rid="lary30112-fig-0002" ref-type="fig">2</xref> shows an example of nasal cytology in a patient with PCD.</p><fig position="float" fig-type="Fig" id="lary30112-fig-0002" orientation="portrait"><label>Fig 2</label><caption><p>Examples of nasal cytology in PCD: (A) the inflammatory picture is dominated by neutrophils; (B) a mixed inflammation with neutrophils and eosinophils; (C) neutrophils and associated bacteria. PCD = primary ciliary dyskinesia.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="LARY-133-248-g001.jpg"/></fig><p>Concerning the prevalence of frequent respiratory exacerbations (≥2/year), Gram‐negative infections or PA colonization, no statistical differences between CRSwNP and CRSsNP subjects were found, albeit a trend of greater prevalence of Gram‐negative infections and PA colonization was observed in CRSwNP compared to CRSsNP (65.2% vs. 37.5% and 39.1% vs. 18.7%, respectively).</p><p>Genetic data on <italic toggle="yes">TAS2R38</italic> polymorphisms were available for 27 PCD patients. Upon genotyping of <italic toggle="yes">TAS2R38</italic> polymorphisms, the prevalence of PAV–PAV subjects with PCD was 25.9%, while that of PAV–AVI and AVI–AVI was 51.9% and 22.2%, respectively. The AVI–AVI genotype was strikingly more prevalent among CRSwNP (100%) than among CRSsNP patients (0%).</p><p>Table <xref rid="lary30112-tbl-0003" ref-type="table">III</xref> shows the prevalence of clinical characteristics within the three groups: PAV–PAV patients were less likely to need surgical intervention for CRS compared to AVI–AVI and PAV–AVI: indeed, 83.3% of AVI–AVI and 50% of PAV–AVI underwent previous sinus surgery, compared to 42.8% only of PAV–PAV subjects, although these values did not reach statistical significance (<italic toggle="yes">p</italic> = 0.35).</p><table-wrap position="float" id="lary30112-tbl-0003" content-type="Table" orientation="portrait"><label>Table III</label><caption><p>Distribution of <italic toggle="no">TAS2R38</italic> Haplotypes Polymorphisms in PCD Patients, <italic toggle="no">n</italic> (%).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="char" char="(" span="1"/><col align="char" char="(" span="1"/><col align="char" char="(" span="1"/><col align="char" char="." span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1">PAV/PAV <italic toggle="yes">n</italic> = 7</th><th align="left" valign="bottom" rowspan="1" colspan="1">PAV/AVI <italic toggle="yes">n</italic> = 14</th><th align="left" valign="bottom" rowspan="1" colspan="1">AVI/AVI <italic toggle="yes">n</italic> = 6</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p‐</italic>Value</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">CRSwNP</td><td align="char" valign="top" rowspan="1" colspan="1">5 (71.4)</td><td align="char" valign="top" rowspan="1" colspan="1">5 (35.7)</td><td align="char" valign="top" rowspan="1" colspan="1">6 (100)</td><td align="char" valign="top" rowspan="1" colspan="1">0.02<xref rid="lary30112-note-0006" ref-type="table-fn">*</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CRSsNP</td><td align="char" valign="top" rowspan="1" colspan="1">2 (28.6)</td><td align="char" valign="top" rowspan="1" colspan="1">9 (64.3)</td><td align="char" valign="top" rowspan="1" colspan="1">0 (0)</td><td align="char" valign="top" rowspan="1" colspan="1">0.02<xref rid="lary30112-note-0006" ref-type="table-fn">*</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Situs inversus</td><td align="char" valign="top" rowspan="1" colspan="1">5 (71.4)</td><td align="char" valign="top" rowspan="1" colspan="1">9 (64.3)</td><td align="char" valign="top" rowspan="1" colspan="1">2 (33.3)</td><td align="char" valign="top" rowspan="1" colspan="1">0.4</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Neonatal respiratory distress</td><td align="char" valign="top" rowspan="1" colspan="1">0 (0)</td><td align="char" valign="top" rowspan="1" colspan="1">4 (28.6)</td><td align="char" valign="top" rowspan="1" colspan="1">3 (50)</td><td align="char" valign="top" rowspan="1" colspan="1">0.13</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Previous sinus surgery</td><td align="char" valign="top" rowspan="1" colspan="1">3 (42.8)</td><td align="char" valign="top" rowspan="1" colspan="1">7 (50)</td><td align="char" valign="top" rowspan="1" colspan="1">5 (83.3)</td><td align="char" valign="top" rowspan="1" colspan="1">0.35</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">SNOT‐22 score, mean (SD)</td><td char="±" align="char" valign="top" rowspan="1" colspan="1">44.3 ± 14.5</td><td char="±" align="char" valign="top" rowspan="1" colspan="1">44.5 ± 19.7</td><td char="±" align="char" valign="top" rowspan="1" colspan="1">67.7 ± 17.2</td><td align="char" valign="top" rowspan="1" colspan="1">0.03<xref rid="lary30112-note-0006" ref-type="table-fn">*</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">LM score, mean (SD)</td><td char="±" align="char" valign="top" rowspan="1" colspan="1">14.9 ± 7.4</td><td char="±" align="char" valign="top" rowspan="1" colspan="1">15.2 ± 7.9</td><td char="±" align="char" valign="top" rowspan="1" colspan="1">18.2 ± 6.8</td><td align="char" valign="top" rowspan="1" colspan="1">0.68</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Clinical cytological grading, mean (SD)</td><td char="±" align="char" valign="top" rowspan="1" colspan="1">3.4 ± 1.5</td><td char="±" align="char" valign="top" rowspan="1" colspan="1">3.6 ± 1.6</td><td char="±" align="char" valign="top" rowspan="1" colspan="1">5.7 ± 1.4</td><td align="char" valign="top" rowspan="1" colspan="1">0.02<xref rid="lary30112-note-0006" ref-type="table-fn">*</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Respiratory exacerbations ≥2/year</td><td align="char" valign="top" rowspan="1" colspan="1">4 (57.1)</td><td align="char" valign="top" rowspan="1" colspan="1">9 (64.3)</td><td align="char" valign="top" rowspan="1" colspan="1">6 (100)</td><td align="char" valign="top" rowspan="1" colspan="1">0.24</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Gram‐negative infections</td><td align="char" valign="top" rowspan="1" colspan="1">2 (28.6)</td><td align="char" valign="top" rowspan="1" colspan="1">7 (50)</td><td align="char" valign="top" rowspan="1" colspan="1">5 (83.3)</td><td align="char" valign="top" rowspan="1" colspan="1">0.2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">PA colonization</td><td align="char" valign="top" rowspan="1" colspan="1">0 (0)</td><td align="char" valign="top" rowspan="1" colspan="1">4 (28.6)</td><td align="char" valign="top" rowspan="1" colspan="1">2 (33.3)</td><td align="char" valign="top" rowspan="1" colspan="1">0.34</td></tr></tbody></table><table-wrap-foot id="lary30112-ntgp-0004"><fn id="lary30112-note-0006"><label>*</label><p>Statistically significant results.</p></fn><fn id="lary30112-note-0007"><p>CRSsNP = chronic rhinosinusitis without nasal polyps; CRSwNP = chronic rhinosinusitis with nasal polyps; LM = Lund‐Mackay; PA = <italic toggle="yes">Pseudomonas aeruginosa</italic>; PCD = primary ciliary dyskinesia.</p></fn></table-wrap-foot></table-wrap><p>Significant statistical differences were observed concerning SNOT‐22 and CCG (<italic toggle="yes">p</italic> = 0.03 and <italic toggle="yes">p</italic> = 0.02, respectively), with homozygotes for the functional TAS2R38 having a significantly better rhinological quality of life as assessed by SNOT‐22 than PAV–AVI or AVI–AVI individuals. In addition, AVI–AVI subjects showed worse CCG than PAV–PAV and PAV–AVI.</p><p>The whole group of AVI–AVI patients (100%) had more than two respiratory exacerbations–year.</p><p>Similarly, Gram‐negative infections were mainly associated with AVI–AVI or PAV–AVI genotypes: only 2 out of 14 patients (14.3%) were PAV–PAV homozygous; the remaining 12 patients were AVI homo‐ and heterozygous (85.7%).</p><p>None of the patients with the PAV–PAV genotype had PA colonization.</p><p>Through correlation analyses, a significant relationship was found between SNOT‐22 and LM score (<italic toggle="yes">p</italic> &lt; 0.01, <italic toggle="yes">r</italic> = 0.59), between SNOT‐22 and nasal CCG (<italic toggle="yes">p</italic> &lt; 0.01, <italic toggle="yes">r</italic> = 0.74), and between LM score and nasal CCG (<italic toggle="yes">p</italic> &lt; 0.001, <italic toggle="yes">r</italic> = 0.57).</p><p>CRS severity was not correlated to any characteristics of PCD (i.e., nNO, CBF, and ultrastructural phenotype).</p><p>We did not find any correlations between parameters of CRS severity, such as SNOT‐22 or LM score, and age (<italic toggle="yes">p</italic> = 0.75 and <italic toggle="yes">p</italic> = 0.17, respectively), or between frequent respiratory exacerbations and age (<italic toggle="yes">p</italic> = 0.16). Frequent respiratory exacerbations correlated neither with SNOT‐22 nor with LM score (<italic toggle="yes">p</italic> = 0.43 and <italic toggle="yes">p</italic> = 0.5, respectively).</p></sec><sec sec-type="discussion" id="lary30112-sec-0012"><title>DISCUSSION</title><p>CRS is recognized as a multifactorial disorder where several factors, such as mucociliary function, anatomical features, immune response to infections, and respiratory allergies may be involved.</p><p>Several well‐characterized genetic syndromes are associated with CRS, including the PCD,<xref rid="lary30112-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="lary30112-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> a rare hereditary disease due to a malfunctioning of respiratory ciliated cells. Impaired mucociliary clearance in paranasal sinuses leads to bacterial colonization, recurrent infections, inflammation, and development of CRS. Inflammation of the upper airways may facilitate infections of the lower airways as well, with development of bronchiectasis and decreased lung function.</p><p>Nearly all PCD patients have otorhinolaryngological symptoms since childhood: a rhinitis with chronic nasal congestion can be observed in almost 100% of patients, out of which ≥70% are affected by CRS. Nasal polyposis in patients with PCD is more common compared with the general population; it is rare in childhood (approximately 15%),<xref rid="lary30112-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> but in adulthood, it ramps up to 56% of subjects.<xref rid="lary30112-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Sinonasal disease may persist and worsen in adulthood.<xref rid="lary30112-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> A recent study<xref rid="lary30112-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> identifies sinonasal disease as a primary cause of decreased quality of life in these patients. Effective treatment of CRS starting from childhood is crucial to delay lung disease.</p><p>The present study reveals that CRSwNP patients with PCD have significantly higher SNOT‐22 and LM scores than CRSsNP patients, in agreement with the idea that inflammatory nasal polyps are seen as an end point of inflammation.<xref rid="lary30112-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> The CRSwNP group had also undergone an elevated number of previous sinus surgery in comparison to the CRSsNP group. Altogether, these findings indicate that in PCD CRwNP is a more severe disease than CRSsNP.</p><p>Other Authors<xref rid="lary30112-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="lary30112-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> have already emphasized that CRSwNP is clinically more severe than CRSsNP, unresponsive to currently established treatments or endoscopic sinus surgery and is associated with other comorbidities. However, here we demonstrate, for the first time that clinical CCG, which is a composite score based on nasal cytology and comorbidities, is higher in PCD patients with CRSwNP than in CRSsNP patients.</p><p>Although nasal cytology is not performed routinely to study cellular profiling of CRS because of its overall low estimated accuracy,<xref rid="lary30112-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> it represents a useful tool to assess the CRS endotypes (eosinophilc and noneosinophilic CRS). In fact, in addition to the phenotypic distinction between CRSwNP and CRSsNP, it is currently important to distinguish between eosinophilic and noneosinophilic mediated CRS, because eosinophilic CRS is generally associated with a poor response to medical and surgical therapies. The CCG has been proposed to better define the management strategy, identify a prognostic index of relapse, and adopt a personalized medical approach.<xref rid="lary30112-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> A CCG threshold &gt;4 has been proposed to suspect an olfactory impairment in CRSwNP patients.<xref rid="lary30112-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> In PCD patients the most frequently inflammatory cells found in nasal cytology were neutrophils, but a considerable percentage of patients showed eosinophils or a mixed inflammation with both eosinophils and neutrophils. These endotypes could have different responses toward drugs (e.g., new biological drugs) and to surgery for CRS, so nasal cytology could be a useful easy method to personalize treatments.</p><p>In agreement with other studies,<xref rid="lary30112-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> the most frequently found bacteria in sputum samples were <italic toggle="yes">Haemophilus influenzae</italic> and <italic toggle="yes">Staphylococcus aureus</italic>, followed by <italic toggle="yes">Streptococcus pneumoniae</italic> and <italic toggle="yes">Escherichia coli</italic>. PA colonization was found in 30.8% of subjects; this prevalence is similar to that found by Wijers et al.<xref rid="lary30112-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> A trend of greater prevalence of Gram‐negative infections and <italic toggle="yes">Pseudomonas aeruginosa</italic> colonization has emerged in CRSwNP in comparison to CRSsNP patients, even if it did not reach statistical significance.</p><p>Furthermore, similarly to previously reported by Barbato et al.,<xref rid="lary30112-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> the severity of CRS symptoms did not correlate with ultrastructural defects in PCD, nasal nitric oxide, or genotype.</p><p>The taste is frequently compromised in CRS; recent evidences showed that extraoral bitter taste receptors (T2R) may play a role in the pathophysiology of chronic airway inflammation, such as CRSwNP and CRSsNP. Genetic differences and individual's sensitivity to bitter taste may affect development of CRS and susceptibility to infections. Immunochemical analyses using anti‐TAS2R38 antibodies showed statistically significantly higher <italic toggle="yes">TAS2R38</italic> expression in nasal mucosa of patients with CRS in comparison to control subjects, as well as its close correlation with the severity of LM score.<xref rid="lary30112-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>
+</p><p>The TAS2R38 bitter taste receptors are not only expressed within the cilia of the respiratory epithelium but they are also present on the extracellular membrane of peripheral blood neutrophils, monocytes, and lymphocytes.<xref rid="lary30112-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="lary30112-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref> TAS2R38 would act as an immune sentinel active in detecting pathogens, in modulating immune mechanisms and in regulating the balance between commensalism and pathogenicity of bacteria.</p><p>An SNP in the <italic toggle="yes">TAS2R38</italic> gene has been recently shown to correlate with Gram‐negative sinusitis<xref rid="lary30112-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>: in particular, <italic toggle="yes">TAS2R38</italic> AVI–AVI patients in which the receptor is nonfunctional are more susceptible to Gram‐negative bacterial infections and have a higher prevalence of biofilm‐forming sinonasal bacteria.<xref rid="lary30112-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="lary30112-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> Gram‐negative bacteria quorum sensing molecules, such as <italic toggle="yes">N</italic>‐(3‐oxododecanoyl)‐<sc>l</sc>‐homoserine lactone (AHL‐12), activate TAS2R38 receptors and PAV–PAV receptor responds to <italic toggle="yes">Pseudomonas</italic> quorum sensing molecules more efficiently than PAV–AVI or AVI–AVI in an in vitro study.<xref rid="lary30112-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> These genotypic differences in the bitter taste receptors that influences the response toward bacterial infections may have a crucial importance, particularly in PCD patients, who are already prone to recurrent respiratory infections because of deficient–absent mucociliary clearance as a protective mechanism.</p><p>In the present study, genotyping of <italic toggle="yes">TAS2R38</italic> polymorphisms in PCD patients demonstrated a distribution of prevalence comparable to the literature data, showing that in Caucasian populations the known distribution of PAV–PAV, PAV–AVI, and AVI–AVI genotypes is approximately 20%, 50%, and 30%, respectively.<xref rid="lary30112-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>
+</p><p>The AVI–AVI genotype turns out to be more prevalent among CRSwNP than in CRSsNP patients. PAV–AVI and AVI–AVI patients previously underwent more frequent sinus surgery than PAV–PAV subjects and showed higher SNOT‐22 and CCG scores than PAV–PAV, thus demonstrating that these genotypes are associated with more severe CRS.</p><p>The whole group of AVI–AVI patients had more than two exacerbations–year and underwent more frequent Gram‐negative infections and PA colonization than PAV–PAV, demonstrating that PAV–PAV genotype might be protective against Gram‐negative infections, in agreement with previous studies.<xref rid="lary30112-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="lary30112-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</p><p>A limitation of our study is the small number of patients that were able to recruit; failure to correlate sinus disease severity with PCD features (ciliary ultrastructure, nasal nitric oxide, and genotype) also likely reflects our small sample size. Another limitation of our study is the lack of a control group. Nevertheless, it can be considered that PCD is a rare disease. Thus, only large‐scale, multicenter studies may allow further information on the possible correlations between clinical features of CRS and phenotypes–genotypes of PCD.</p></sec><sec sec-type="conclusions" id="lary30112-sec-0013"><title>CONCLUSION</title><p>Our study emphasizes the need for better stratification of patients with PCD that could allow direct efforts and intensive care toward individuals that require more intensive treatments.</p></sec></body><back><ack id="lary30112-sec-0014"><title>ACKNOWLEDGMENTS</title><p>The authors are grateful to Luigi Flaminio Ghilardini for the technical assistance.</p></ack><ref-list id="lary30112-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="lary30112-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="lary30112-cit-0001">
+<string-name name-style="western">
+<surname>Pappa</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kelly</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lopez</surname>
+<given-names>EM</given-names>
+</string-name>, et al. <article-title>Sinus development and pneumatisation in a primary ciliary dyskinesia cohort</article-title>. <source>Am J Rhinol Allergy</source>
+<year>2021</year>;<volume>35</volume>(<issue>1</issue>):<fpage>72</fpage>–<lpage>76</lpage>.<pub-id pub-id-type="pmid">32551925</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1945892420933175</pub-id><pub-id pub-id-type="pmcid">PMC7750665</pub-id></mixed-citation></ref><ref id="lary30112-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="lary30112-cit-0002">
+<string-name name-style="western">
+<surname>Maniu</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Perde‐Schrepler</surname>
+<given-names>MI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tatomir</surname>
+<given-names>CB</given-names>
+</string-name>, et al. <article-title>Latest advances in chronic rhinosinusitis with nasal polyps endotyping and biomarkers, and their significance for daily practice</article-title>. <source>Rom J Morphol Embryol</source>
+<year>2020</year>;<volume>61</volume>(<issue>2</issue>):<fpage>309</fpage>–<lpage>320</lpage>.<pub-id pub-id-type="pmid">33544783</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.47162/RJME.61.2.01</pub-id><pub-id pub-id-type="pmcid">PMC7864319</pub-id></mixed-citation></ref><ref id="lary30112-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="lary30112-cit-0003">
+<string-name name-style="western">
+<surname>Yoo</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schlosser</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Storck</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ganjaei</surname>
+<given-names>KG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rowan</surname>
+<given-names>NR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soler</surname>
+<given-names>ZM</given-names>
+</string-name>. <article-title>Effects of endoscopic sinus surgery on objective and subjective measures of cognitive dysfunction in chronic rhinosinusitis</article-title>. <source>Int Forum Allergy Rhinol</source>
+<year>2019</year>;<volume>9</volume>(<issue>10</issue>):<fpage>1135</fpage>–<lpage>1143</lpage>.<pub-id pub-id-type="pmid">31449738</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/alr.22406</pub-id></mixed-citation></ref><ref id="lary30112-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="lary30112-cit-0004">
+<string-name name-style="western">
+<surname>Pifferi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bush</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rizzo</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Olfactory dysfunction is worse in primary ciliary dyskinesia compared with other causes of chronic sinusitis in children</article-title>. <source>Thorax</source>
+<year>2018</year>;<volume>73</volume>(<issue>10</issue>):<fpage>980</fpage>–<lpage>982</lpage>.<pub-id pub-id-type="pmid">29490941</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2017-210661</pub-id></mixed-citation></ref><ref id="lary30112-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="lary30112-cit-0005">
+<string-name name-style="western">
+<surname>Alanin</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johansen</surname>
+<given-names>HK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aanaes</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Simultaneous sinus and lung infections in patients with primary ciliary dyskinesia</article-title>. <source>Acta Otolaryngol</source>
+<year>2015</year>;<volume>135</volume>:<fpage>58</fpage>–<lpage>63</lpage>.<pub-id pub-id-type="pmid">25370419</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3109/00016489.2014.962185</pub-id></mixed-citation></ref><ref id="lary30112-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="lary30112-cit-0006">
+<string-name name-style="western">
+<surname>Pedersen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mygind</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Rhinitis, sinusitis and otitis media in Kartagener's syndrome (primary ciliary dyskinesia)</article-title>. <source>Clin Otolaryngol Allied Sci</source>
+<year>1982</year>;<volume>7</volume>(<issue>6</issue>):<fpage>373</fpage>–<lpage>380</lpage>.<pub-id pub-id-type="pmid">6984375</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-2273.1982.tb01400.x</pub-id></mixed-citation></ref><ref id="lary30112-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="lary30112-cit-0007">
+<string-name name-style="western">
+<surname>Piatti</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Santi</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farolfi</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Exacerbations and <italic toggle="yes">Pseudomonas aeruginosa</italic> colonization are associated with altered lung structure and function in primary ciliary dyskinesia</article-title>. <source>BMC Pediatr</source>
+<year>2020</year>;<volume>20</volume>:<fpage>158</fpage>–<lpage>168</lpage>.<pub-id pub-id-type="pmid">32284045</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12887-020-02062-4</pub-id><pub-id pub-id-type="pmcid">PMC7153224</pub-id></mixed-citation></ref><ref id="lary30112-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="lary30112-cit-0008">
+<string-name name-style="western">
+<surname>Alanin</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aanaes</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoiby</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>Sinus surgery can improve quality of life, lung infections, and lung function in patients with primary with primary ciliary dyskinesia</article-title>. <source>Int Forum Allergy Rhinol</source>
+<year>2017</year>;<volume>7</volume>(<issue>3</issue>):<fpage>240</fpage>–<lpage>247</lpage>.<pub-id pub-id-type="pmid">27879058</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/alr.21873</pub-id></mixed-citation></ref><ref id="lary30112-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="lary30112-cit-0009">
+<string-name name-style="western">
+<surname>Soler</surname>
+<given-names>ZM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sauer</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mace</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>TL</given-names>
+</string-name>. <article-title>Impact of mucosal eosinophilia and nasal polyposis on quality of life outcomes after sinus surgery</article-title>. <source>Otolaryngol Head Neck Surg</source>
+<year>2010</year>;<volume>142</volume>:<fpage>64</fpage>–<lpage>71</lpage>.<pub-id pub-id-type="pmid">20096225</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.otohns.2009.10.005</pub-id><pub-id pub-id-type="pmcid">PMC2811855</pub-id></mixed-citation></ref><ref id="lary30112-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="lary30112-cit-0010">
+<string-name name-style="western">
+<surname>Ratjen</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Waters</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klingel</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Changes in airway inflammation during pulmonary exacerbations in patients with cystic fibrosis and primary ciliary dyskinesia</article-title>. <source>Eur Resp J</source>
+<year>2016</year>;<volume>47</volume>(<issue>3</issue>):<fpage>829</fpage>–<lpage>836</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01390-2015</pub-id><pub-id pub-id-type="pmid">26585432</pub-id></mixed-citation></ref><ref id="lary30112-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="lary30112-cit-0011">
+<string-name name-style="western">
+<surname>Rimmer</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>The sense of smell in primary ciliary dyskinesia</article-title>. <source>Thorax</source>
+<year>2018</year>;<volume>73</volume>(<issue>10</issue>):<fpage>897</fpage>.<pub-id pub-id-type="pmid">29627801</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2018-211620</pub-id></mixed-citation></ref><ref id="lary30112-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="lary30112-cit-0012">
+<string-name name-style="western">
+<surname>Alanin</surname>
+<given-names>MC</given-names>
+</string-name>. <article-title>Bacteriology and treatment of infections in the upper and lower airways in patients with primary ciliary dyskinesia: addressing the paranasal sinuses</article-title>. <source>Dan Med J</source>
+<year>2017</year>;<volume>64</volume>(<issue>5</issue>):<elocation-id>B5361</elocation-id>.<pub-id pub-id-type="pmid">28552099</pub-id></mixed-citation></ref><ref id="lary30112-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="lary30112-cit-0013">
+<string-name name-style="western">
+<surname>Rowan</surname>
+<given-names>NR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soler</surname>
+<given-names>ZM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Othieno</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Storck</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>TL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schlosser</surname>
+<given-names>RJ</given-names>
+</string-name>. <article-title>Impact of bitter taste receptor phenotype upon clinical presentation in chronic rhinosinusitis</article-title>. <source>Int Forum Allergy Rhinol</source>
+<year>2018</year>;<volume>8</volume>:<fpage>1013</fpage>–<lpage>1020</lpage>.<pub-id pub-id-type="pmid">29972727</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/alr.22138</pub-id><pub-id pub-id-type="pmcid">PMC6538280</pub-id></mixed-citation></ref><ref id="lary30112-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="lary30112-cit-0014">
+<string-name name-style="western">
+<surname>Wolf</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Renner</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tomazic</surname>
+<given-names>PV</given-names>
+</string-name>. <article-title>Mueller CA gustatory function in patients with chronic rhinosinusitis</article-title>. <source>Ann Otol Rhinol Laryngol</source>
+<year>2018</year>;<volume>127</volume>(<issue>4</issue>):<fpage>229</fpage>–<lpage>234</lpage>.<pub-id pub-id-type="pmid">29383951</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0003489418754583</pub-id></mixed-citation></ref><ref id="lary30112-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="lary30112-cit-0015">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xiong</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kofonow</surname>
+<given-names>JM</given-names>
+</string-name>, et al. <article-title>T2R38 taste receptor polymorphisms underlie susceptibility to upper respiratory infection</article-title>. <source>J Clin Investig</source>
+<year>2012</year>;<volume>122</volume>(<issue>11</issue>):<fpage>4145</fpage>–<lpage>4159</lpage>.<pub-id pub-id-type="pmid">23041624</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/JCI64240</pub-id><pub-id pub-id-type="pmcid">PMC3484455</pub-id></mixed-citation></ref><ref id="lary30112-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="lary30112-cit-0016">
+<string-name name-style="western">
+<surname>Cantone</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Negri</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roscetto</surname>
+<given-names>EM</given-names>
+</string-name>, et al. <article-title>In vivo biofilm formation, gram‐negative infections and TAS2R38 polymorphisms in CRSwNP patients</article-title>. <source>Laryngoscope</source>
+<year>2018</year>;<volume>128</volume>:<fpage>E339</fpage>–<lpage>E345</lpage>.<pub-id pub-id-type="pmid">29570813</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/lary.27175</pub-id></mixed-citation></ref><ref id="lary30112-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="lary30112-cit-0017">
+<string-name name-style="western">
+<surname>Adappa</surname>
+<given-names>ND</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farquhar</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palmer</surname>
+<given-names>JN</given-names>
+</string-name>, et al. <article-title>TAS2R38 genotype predicts surgical outcome in nonpolypoid chronic rhinosinusitis</article-title>. <source>Int Forum Allergy Rhinol</source>
+<year>2016</year>;<volume>6</volume>(<issue>4</issue>):<fpage>25</fpage>–<lpage>33</lpage>.<pub-id pub-id-type="pmid">26562612</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/alr.21666</pub-id><pub-id pub-id-type="pmcid">PMC4830631</pub-id></mixed-citation></ref><ref id="lary30112-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="lary30112-cit-0018">
+<string-name name-style="western">
+<surname>Fokkens</surname>
+<given-names>WJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lund</surname>
+<given-names>VJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hopkins</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>European position paper on rhinosinusitis and nasal polyps 2020</article-title>. <source>Rhinology</source>
+<year>2020</year>;<volume>58</volume>(<issue>Suppl. S29</issue>):<fpage>1</fpage>–<lpage>464</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4193/Rhin20.600</pub-id><pub-id pub-id-type="pmid">32077450</pub-id></mixed-citation></ref><ref id="lary30112-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="lary30112-cit-0019">
+<string-name name-style="western">
+<surname>Fokkens</surname>
+<given-names>WJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lund</surname>
+<given-names>VJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mullol</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>European position paper on rhinosinusitis and nasal polyps 2012</article-title>. <source>Rhinology</source>
+<year>2012</year>;<volume>50</volume>:<fpage>1</fpage>–<lpage>12</lpage>.<pub-id pub-id-type="pmid">22469599</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.4193/Rhino12.000</pub-id></mixed-citation></ref><ref id="lary30112-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="lary30112-cit-0020">
+<string-name name-style="western">
+<surname>Lund</surname>
+<given-names>VJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>MacKay</surname>
+<given-names>IS</given-names>
+</string-name>. <article-title>Staging in rhinosinusitis</article-title>. <source>Rhinology</source>
+<year>1993</year>;<volume>31</volume>:<fpage>183</fpage>–<lpage>184</lpage>.<pub-id pub-id-type="pmid">8140385</pub-id></mixed-citation></ref><ref id="lary30112-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="lary30112-cit-0021">
+<string-name name-style="western">
+<surname>Hopkins</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gillett</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Slack</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lund</surname>
+<given-names>VJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Browne</surname>
+<given-names>JP</given-names>
+</string-name>. <article-title>Psychometric validity of the 22‐item Sinonasal outcome test</article-title>. <source>Clin Otolaryngol</source>
+<year>2009</year>;<volume>34</volume>:<fpage>447</fpage>–<lpage>454</lpage>.<pub-id pub-id-type="pmid">19793277</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1749-4486.2009.01995.x</pub-id></mixed-citation></ref><ref id="lary30112-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="lary30112-cit-0022">
+<string-name name-style="western">
+<surname>Heffler</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Landi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caruso</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Nasal cytology: methodology with application to clinical practice and research</article-title>. <source>Clin Exp Allergy</source>
+<year>2018</year>;<volume>48</volume>:<fpage>1092</fpage>–<lpage>1106</lpage>.<pub-id pub-id-type="pmid">29904978</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/cea.13207</pub-id></mixed-citation></ref><ref id="lary30112-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="lary30112-cit-0023">
+<string-name name-style="western">
+<surname>Gelardi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Piccininni</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Quaranta</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>Olfactory dysfunction in patients with chronic rhinosinusitis with nasal polyps is associated with clinical‐cytological grading severity</article-title>. <source>Acta Otolaryngol Ital</source>
+<year>2019</year>;<volume>39</volume>:<fpage>329</fpage>–<lpage>335</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.14639/0392-100X-2426</pub-id><pub-id pub-id-type="pmcid">PMC6843581</pub-id><pub-id pub-id-type="pmid">31708579</pub-id></mixed-citation></ref><ref id="lary30112-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="lary30112-cit-0024">
+<string-name name-style="western">
+<surname>Gelardi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iannuzzi</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Giosa</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Non‐surgical management of chronic rhinosinusitis with nasal polyps based on clinical cytological grading: a precision medicine‐based approach</article-title>. <source>Acta Otorhinolaryngol Ital</source>
+<year>2017</year>;<volume>37</volume>:<fpage>38</fpage>–<lpage>45</lpage>.<pub-id pub-id-type="pmid">28374869</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.14639/0392-100X-1417</pub-id><pub-id pub-id-type="pmcid">PMC5384308</pub-id></mixed-citation></ref><ref id="lary30112-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="lary30112-cit-0025">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>TW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brownlee</surname>
+<given-names>KG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Conway</surname>
+<given-names>SP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Denton</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Littlewood</surname>
+<given-names>JM</given-names>
+</string-name>. <article-title>Evaluation of a new definition for chronic Pseudomonas aeruginosa infection in cystic fibrosis patients</article-title>. <source>J Cystic Fibrosis</source>
+<year>2003</year>;<volume>2</volume>:<fpage>29</fpage>–<lpage>34</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S1569-1993(02)00141-8</pub-id><pub-id pub-id-type="pmid">15463843</pub-id></mixed-citation></ref><ref id="lary30112-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="lary30112-cit-0026">
+<string-name name-style="western">
+<surname>Noone</surname>
+<given-names>PG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>
+<given-names>MW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sannuti</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Primary ciliary dyskinesia: diagnostic and phenotypic features</article-title>. <source>Am J Resp Crit Care Med</source>
+<year>2004</year>;<volume>169</volume>(<issue>4</issue>):<fpage>459</fpage>–<lpage>467</lpage>.<pub-id pub-id-type="pmid">14656747</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.200303-365OC</pub-id></mixed-citation></ref><ref id="lary30112-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="lary30112-cit-0027">
+<string-name name-style="western">
+<surname>Yoo</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suh</surname>
+<given-names>JD</given-names>
+</string-name>. <article-title>What is the evidence for genetics in chronic rhinosinusitis?</article-title>
+<source>Curr Opin Otolaryngol Head Neck Surg</source>
+<year>2017</year>;<volume>25</volume>:<fpage>54</fpage>–<lpage>63</lpage>.<pub-id pub-id-type="pmid">27841768</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/MOO.0000000000000329</pub-id></mixed-citation></ref><ref id="lary30112-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="lary30112-cit-0028">
+<string-name name-style="western">
+<surname>Rollin</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seymour</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hariri</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harcourt</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Rhinosinusitis, symptomatology and absence of polyposis in children with PCD</article-title>. <source>Rhinology</source>
+<year>2009</year>;<volume>47</volume>(<issue>1</issue>):<fpage>75</fpage>–<lpage>78</lpage>.<pub-id pub-id-type="pmid">19382500</pub-id></mixed-citation></ref><ref id="lary30112-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="lary30112-cit-0029">
+<string-name name-style="western">
+<surname>Bequignon</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dupuy</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zerah‐Lancner</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Critical evaluation of sinonasal disease in 64 adults with primary ciliary dyskinesia</article-title>. <source>J Clin Med</source>
+<year>2019</year>;<volume>8</volume>(<issue>5</issue>):<fpage>619</fpage>–<lpage>631</lpage>.<pub-id pub-id-type="pmid">31067752</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jcm8050619</pub-id><pub-id pub-id-type="pmcid">PMC6571605</pub-id></mixed-citation></ref><ref id="lary30112-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="lary30112-cit-0030">
+<string-name name-style="western">
+<surname>Zawawi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Otolaryngology manifestations of PCD: a multicentre study</article-title>. <source>Otolaryngol Head Neck Surg</source>
+<year>2022</year>;<volume>166</volume>(<issue>3</issue>):<fpage>540</fpage>–<lpage>547</lpage>.<pub-id pub-id-type="pmid">34154450</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/01945998211019320</pub-id><pub-id pub-id-type="pmcid">PMC9194911</pub-id></mixed-citation></ref><ref id="lary30112-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="lary30112-cit-0031">
+<string-name name-style="western">
+<surname>Grayson</surname>
+<given-names>JW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hopkins</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mori</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Senior</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harvey</surname>
+<given-names>RJ</given-names>
+</string-name>. <article-title>Contemporary classification of chronic rhinosinusitis beyond polyps vs no polyps: A review</article-title>. <source>JAMA Otolaryngol Head Neck Surg</source>
+<year>2020</year>;<volume>146</volume>(<issue>9</issue>):<fpage>831</fpage>–<lpage>838</lpage>.<pub-id pub-id-type="pmid">32644117</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jamaoto.2020.1453</pub-id></mixed-citation></ref><ref id="lary30112-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="lary30112-cit-0032">
+<string-name name-style="western">
+<surname>Le</surname>
+<given-names>PT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soler</surname>
+<given-names>ZM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jones</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mattos</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schlosser</surname>
+<given-names>RJ</given-names>
+</string-name>. <article-title>Systematic review and meta‐analysis of SNOT‐22 outcomes after surgery for chronic rhinosinusitis with nasal polyposis</article-title>. <source>Otolaryngol Head Neck Surg</source>
+<year>2018</year>;<volume>159</volume>(<issue>3</issue>):<fpage>414</fpage>–<lpage>423</lpage>.<pub-id pub-id-type="pmid">29712509</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0194599818773065</pub-id></mixed-citation></ref><ref id="lary30112-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="lary30112-cit-0033">
+<string-name name-style="western">
+<surname>Gallo</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bandi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Preti</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Exploring the role of nasal cytology in chronic rhinosinusitis</article-title>. <source>Acta Otolaryngol Ital</source>
+<year>2020</year>;<volume>40</volume>:<fpage>368</fpage>–<lpage>376</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.14639/0392-100X-N0711</pub-id><pub-id pub-id-type="pmcid">PMC7726644</pub-id><pub-id pub-id-type="pmid">33299227</pub-id></mixed-citation></ref><ref id="lary30112-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="lary30112-cit-0034">
+<string-name name-style="western">
+<surname>Wijers</surname>
+<given-names>CDM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chmiel</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gaston</surname>
+<given-names>BM</given-names>
+</string-name>. <article-title>Bacterial infections in patients with primary ciliary dyskinesia: comparison with cystic fibrosis</article-title>. <source>Chronic Resp Dis</source>
+<year>2017</year>;<volume>14</volume>(<issue>4</issue>):<fpage>392</fpage>–<lpage>406</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1479972317694621</pub-id><pub-id pub-id-type="pmcid">PMC5729729</pub-id><pub-id pub-id-type="pmid">29081265</pub-id></mixed-citation></ref><ref id="lary30112-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="lary30112-cit-0035">
+<string-name name-style="western">
+<surname>Barbato</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frisher</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuehni</surname>
+<given-names>CE</given-names>
+</string-name>, et al. <article-title>Primary ciliary dyskinesia: a consensus statement on diagnostic and treatment approaches in children</article-title>. <source>Eur Respir J</source>
+<year>2009</year>;<volume>34</volume>(<issue>6</issue>):<fpage>1264</fpage>–<lpage>1276</lpage>.<pub-id pub-id-type="pmid">19948909</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00176608</pub-id></mixed-citation></ref><ref id="lary30112-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="lary30112-cit-0036">
+<string-name name-style="western">
+<surname>Piskadto‐Zborowska</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stachowiak</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sarnowska</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jowik</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dżaman</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Assessment of inflammatory changes and allergic reaction on TAS2R38 receptor expression in patients with chronic rhinosinusitis</article-title>. <source>Otolaryngol Pol</source>
+<year>2020</year>;<volume>74</volume>(<issue>5</issue>):<fpage>17</fpage>–<lpage>23</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.5604/01.3001.0014.1474</pub-id><pub-id pub-id-type="pmid">34550090</pub-id></mixed-citation></ref><ref id="lary30112-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="lary30112-cit-0037">
+<string-name name-style="western">
+<surname>Maurer</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wabnitz</surname>
+<given-names>GH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kahle</surname>
+<given-names>NA</given-names>
+</string-name>, et al. <article-title>Tasting <italic toggle="yes">Pseudomonas aeruginosa</italic> biofilms: human neutrophils express the bitter receptor T2R38 as sensor for the quorum sensing molecule <italic toggle="yes">N</italic>‐(3‐oxododecanoiyl)‐<sc>l</sc>‐homoserine lactone</article-title>. <source>Front Immunol</source>
+<year>2015</year>;<volume>6</volume>:<fpage>369</fpage>–<lpage>378</lpage>.<pub-id pub-id-type="pmid">26257736</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fimmu.2015.00369</pub-id><pub-id pub-id-type="pmcid">PMC4513437</pub-id></mixed-citation></ref><ref id="lary30112-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="lary30112-cit-0038">
+<string-name name-style="western">
+<surname>Tran</surname>
+<given-names>HTT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Herz</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ruf</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stetter</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lamy</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Human T2R38 bitter taste receptor expression in resting and activated lymphocytes</article-title>. <source>Front Immunol</source>
+<year>2018</year>;<volume>9</volume>:<fpage>2949</fpage>–<lpage>2959</lpage>.<pub-id pub-id-type="pmid">30619309</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fimmu.2018.02949</pub-id><pub-id pub-id-type="pmcid">PMC6297872</pub-id></mixed-citation></ref><ref id="lary30112-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="lary30112-cit-0039">
+<string-name name-style="western">
+<surname>Gaida</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dapunt</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hänsch</surname>
+<given-names>GM</given-names>
+</string-name>. <article-title>Sensing developing biofilms: the bitter receptor T2R38 on myeloid cells</article-title>. <source>Pathogens Dis</source>
+<year>2016</year>;<volume>74</volume>(<issue>3</issue>):<fpage>1</fpage>–<lpage>10</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/femspd/ftw004</pub-id><pub-id pub-id-type="pmcid">PMC4748947</pub-id><pub-id pub-id-type="pmid">26782143</pub-id></mixed-citation></ref><ref id="lary30112-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="lary30112-cit-0040">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>UK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drayna</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Genetics of individual differences in bitter taste perception: lesson from the PTC gene</article-title>. <source>Clin Genet</source>
+<year>2005</year>;<volume>67</volume>:<fpage>275</fpage>–<lpage>280</lpage>.<pub-id pub-id-type="pmid">15733260</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1399-0004.2004.00361.x</pub-id></mixed-citation></ref></ref-list></back></article>

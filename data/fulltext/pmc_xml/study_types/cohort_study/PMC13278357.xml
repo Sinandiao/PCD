@@ -1,0 +1,541 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul71705" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13278357</article-id><article-id pub-id-type="pmcid-ver">PMC13278357.1</article-id><article-id pub-id-type="pmcaid">13278357</article-id><article-id pub-id-type="pmcaiid">13278357</article-id><article-id pub-id-type="pmid">42313717</article-id><article-id pub-id-type="doi">10.1002/ppul.71705</article-id><article-id pub-id-type="publisher-id">PPUL71705</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>The Relationship Between Structural and Functional Pulmonary Status and Quality of Life in Children With Primary Ciliary Dyskinesia</article-title></title-group><contrib-group><contrib id="ppul71705-cr-0001" contrib-type="author"><name name-style="western"><surname>Sarıhan</surname><given-names initials="NH">Nesibe Hatun</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0007-8946-0239</contrib-id><xref rid="ppul71705-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71705-cr-0002" contrib-type="author"><name name-style="western"><surname>Oksay</surname><given-names initials="SC">Sinem Can</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9801-3181</contrib-id><xref rid="ppul71705-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul71705-cr-0003" contrib-type="author"><name name-style="western"><surname>Bozbeyoğlu</surname><given-names initials="SG">Sabriye Gülçin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1593-4351</contrib-id><xref rid="ppul71705-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul71705-cr-0004" contrib-type="author" corresp="yes"><name name-style="western"><surname>Girit</surname><given-names initials="S">Saniye</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7556-6568</contrib-id><xref rid="ppul71705-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>saniyegirit@gmail.com</email></address></contrib></contrib-group><aff id="ppul71705-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics, Faculty of Medicine</named-content>
+<institution>Istanbul Medeniyet University</institution>
+<city>Istanbul</city>
+<country country="TR">Turkey</country>
+</aff><aff id="ppul71705-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics, Division of Pediatric Pulmonology, Faculty of Medicine</named-content>
+<institution>Istanbul Medeniyet University</institution>
+<city>Istanbul</city>
+<country country="TR">Turkey</country>
+</aff><aff id="ppul71705-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Radiology, Faculty of Medicine</named-content>
+<institution>Istanbul Medeniyet University</institution>
+<city>Istanbul</city>
+<country country="TR">Turkey</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Saniye Girit (<email>saniyegirit@gmail.com</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>18</day><month>6</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>6</month><year>2026</year></pub-date><volume>61</volume><issue seq="20">6</issue><issue-id pub-id-type="pmc-issue-id">515825</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v61.6</issue-id><elocation-id>e71705</elocation-id><history><date date-type="rev-recd"><day>17</day><month>5</month><year>2026</year></date><date date-type="received"><day>24</day><month>6</month><year>2025</year></date><date date-type="accepted"><day>04</day><month>6</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>18</day><month>06</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>19</day><month>06</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-06-28 17:25:18.380"><day>28</day><month>06</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-61-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-61-0.pdf"/><abstract><title>ABSTRACT</title><sec id="ppul71705-sec-0010"><title>Introduction</title><p>Primary ciliary dyskinesia (PCD) is a genetic disorder characterized by impaired mucociliary clearance, leading to recurrent airway infections and bronchiectasis. Monitoring disease progression requires both functional and structural assessments of the lungs. This study aims to investigate the relationship between lung function, structural abnormalities, and quality of life in patients with PCD.</p></sec><sec id="ppul71705-sec-0020"><title>Materials and Methods</title><p>The study included 30 genetically confirmed PCD patients under routine follow‐up and had no active infection at the time of evaluation. Demographic and clinical data were recorded. Pulmonary function tests (PFT), including spirometry, plethysmography, and diffusion capacity for carbon monoxide, performed within the past year, were analyzed. Chest computed tomography (CT) scans were evaluated using the modified Bhalla scoring system. The St. George's Respiratory Questionnaire (SGRQ) was administered during the most recent follow‐up.</p></sec><sec id="ppul71705-sec-0030"><title>Results</title><p>The median age of the 30 PCD patients (male‐to‐female ratio: 17:13) was 11.6 years. The median FEV<sub>1</sub> z‐score was −1.6, with mild, moderate, and severe obstruction observed in 48%, 24%, and 20% of the patients, respectively. FEV<sub>1</sub>, FVC, and FEF<sub>25‐75</sub> values decreased with age, while TLC was increased. High‐resolution computed tomography (HRCT) revealed mild lung damage in 80% and moderate damage in 20% of the cohort. SGRQ scores showed a positive correlation with exacerbations and a negative correlation with spirometric parameters.</p></sec><sec id="ppul71705-sec-0040"><title>Conclusions</title><p>Pulmonary functional impairment and reduced health‐related quality of life in children with PCD are closely related to the perceived burden of disease. Although structural abnormalities on HRCT do not directly affect quality‐of‐life scores, they correlate with functional impairment.</p></sec></abstract><kwd-group><kwd id="ppul71705-kwd-0001">Bhalla scoring</kwd><kwd id="ppul71705-kwd-0002">primary ciliary dyskinesia</kwd><kwd id="ppul71705-kwd-0003">pulmonary function test</kwd><kwd id="ppul71705-kwd-0004">St. George's respiratory questionnaire</kwd></kwd-group><counts><fig-count count="2"/><table-count count="3"/><page-count count="10"/><word-count count="5765"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>June 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.0 mode:remove_FC converted:18.06.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="ppul71705-sec-0050"><label>1</label><title>Introduction</title><p>Primary ciliary dyskinesia (PCD), characterized by congenital mucociliary transport dysfunction, is a genetically, functionally, and ultrastructurally heterogeneous disorder. Recurrent infections and mucus accumulation contribute to airway remodeling through the development of pulmonary abnormalities such as bronchiectasis, peribronchial thickening, atelectasis, or obstruction due to mucus plugging [<xref rid="ppul71705-bib-0001" ref-type="bibr">1</xref>]. This process leads to impaired pulmonary function test (PFT) results and an increased respiratory burden, which may negatively impact quality of life (QoL) [<xref rid="ppul71705-bib-0002" ref-type="bibr">2</xref>, <xref rid="ppul71705-bib-0003" ref-type="bibr">3</xref>]. Follow‐up evaluations include routine physical examinations, PFT, analysis of sputum or nasopharyngeal aspirates, and, when necessary, chest radiographs or high‐resolution computed tomography (HRCT) scans [<xref rid="ppul71705-bib-0004" ref-type="bibr">4</xref>].</p><p>In this context, health‐related QoL (HRQOL) enables multidimensional, systematic assessment by evaluating individuals' physical, social, and emotional states, as well as the impact of disease‐related symptoms and treatment on patient functioning [<xref rid="ppul71705-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71705-bib-0006" ref-type="bibr">6</xref>]. Disease‐specific questionnaires focus on relevant functional areas. The QOL‐PCD not only assesses the impact of lower respiratory tract symptoms but also evaluates the effects of nasal symptoms and hearing problems on daily functionality [<xref rid="ppul71705-bib-0007" ref-type="bibr">7</xref>]. The consistency of different measurement parameters is crucial in the follow‐up of children and adolescents with PCD. If a specific test cannot be performed for any reason, another test that provides consistent results can offer insight into the patient's condition.</p><p>Our study aimed to investigate how structural and functional pulmonary involvement over the past year affects the QoL in patients with PCD and whether there is a relationship between these factors.</p></sec><sec sec-type="materials-and-methods" id="ppul71705-sec-0060"><label>2</label><title>Materials and Methods</title><sec id="ppul71705-sec-0070"><label>2.1</label><title>Study Design and Participants</title><p>This retrospective study was conducted on children with PCD from 1 July 2023 to 31 December 2023 in the Pediatric Pulmonology Department of a tertiary hospital. Inclusion criteria for the study were as follows:
+<list list-type="simple"><list-item><label>−</label><p>Participants had a confirmed PCD diagnosis.</p></list-item><list-item><label>−</label><p>Had been under regular follow‐up in our clinic for at least 12 months.</p></list-item><list-item><label>−</label><p>Showed no signs or symptoms of active infection at the time the questionnaire was applied.</p></list-item><list-item><label>−</label><p>Had undergone HRCT and PFT during a non‐infection period within the last year.</p></list-item></list>
+</p><p>According to the PCD guidelines, patients are classified into three diagnostic categories: low likelihood of PCD, high likelihood of PCD, and confirmed PCD. In our center, diagnostic modalities such as nasal nitric oxide, high‐speed video microscopy, and transmission electron microscopy are not routinely available. Therefore, patients with clinical suspicion and a compatible history were first evaluated, and alternative diagnoses such as cystic fibrosis and immunodeficiency were excluded. Genetic testing was performed, and only those who fulfilled the criteria for “confirmed PCD” were included in the study.</p><p>A definite diagnosis required the identification of a pathogenic PCD‐causing defect, demonstrated by biallelic (homozygous or compound heterozygous) pathogenic or likely pathogenic variants in established PCD‐associated genes. Patients with only variants of uncertain significance or with clinical suspicion not supported by confirmatory genetic findings were excluded [<xref rid="ppul71705-bib-0008" ref-type="bibr">8</xref>].</p><p>Informed consent was obtained from parents or legal guardians, and age‐appropriate consent was obtained from the patients.</p><p>Figure <xref rid="ppul71705-fig-0001" ref-type="fig">1</xref> presents the flow diagram of the patient selection process.</p><fig position="float" fig-type="Figure" id="ppul71705-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Flow diagram. PCD, primary ciliary dyskinesia; HRCT, high‐resolution computed tomography.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PPUL-61-0-g001.jpg"/></fig></sec><sec id="ppul71705-sec-0080"><label>2.2</label><title>Data Collection and Clinical Assessment</title><p>The patients' clinical records were analysed retrospectively. Patients' clinical files and medical records were reviewed to document age at diagnosis, age at symptom onset, number of exacerbations in the last year, number of hospitalisations in the last year, and current symptoms (cough, wheezing, sputum production, fatigue, and dyspnea) and clinical findings (rales, rhonchi, dyspnea, chest deformity, and digital clubbing). Exacerbations were defined as episodes of worsening respiratory symptoms (including increased cough, decreased FEV<sub>1</sub>, sputum production, or dyspnoea) requiring medical evaluation and/or antibiotic treatment. Data were obtained from hospital records and supplemented by review of the national electronic health record system (e‐Nabız), which includes all healthcare visits, diagnoses, and prescriptions across the country.</p></sec><sec id="ppul71705-sec-0090"><label>2.3</label><title>Functional Assessment</title><p>PFT results—including spirometry and flow‐based plethysmography obtained within the last year during non‐infectious periods were analyzed. All measurements were performed using the same device, the MiniBox+ system (PulmOne Advanced Medical Devices, Ra'ananna, Israel), in accordance with the guidelines [<xref rid="ppul71705-bib-0009" ref-type="bibr">9</xref>]. When more than one PFT measurement was available within the same year, the mean value was used for analysis.</p><p>Forced expiratory volume in 1 s (FEV<sub>1</sub>), forced vital capacity (FVC), forced expiratory flow at 25%–75% of FVC (FEF<sub>25‐75</sub>), FEV<sub>1</sub>/FVC ratio, total lung capacity (TLC), residual volume (RV), RV/TLC ratio were evaluated. All spirometry measurements were expressed as the percentage of predicted values, and values &gt; 80% were considered normal for all parameters. In addition, airflow obstruction was identified using z‐scores derived from Global Lung Function Initiative reference equations. The severity of airflow obstruction was graded using FEV<sub>1</sub> z‐scores (mild: −1.65 to −2.50; moderate: −2.51 to −4.00; severe: &lt; −4.10) [<xref rid="ppul71705-bib-0010" ref-type="bibr">10</xref>, <xref rid="ppul71705-bib-0011" ref-type="bibr">11</xref>, <xref rid="ppul71705-bib-0012" ref-type="bibr">12</xref>].</p></sec><sec id="ppul71705-sec-0100"><label>2.4</label><title>Structural Assessment</title><p>In our study, an independent paediatric radiologist blinded to clinical data reviewed HRCT images obtained in the last year during a non‐infectious period.</p><p>HRCT images were evaluated using the modified Bhalla scoring system, which assesses the presence, severity, and extent of bronchiectasis, peribronchial thickening, mucus obstruction, sacculations and abscesses, number of bullae, emphysema, collapse, consolidation, mosaic perfusion, and air trapping. The total score was calculated by summing the individual scores. The highest possible score is 31, with higher scores indicating more severe bronchiectasis: 0 is normal, 1–10 is mild, 11–21 is moderate, and 22–31 is severe [<xref rid="ppul71705-bib-0011" ref-type="bibr">11</xref>].</p></sec><sec id="ppul71705-sec-0110"><label>2.5</label><title>Quality of Life Assessment</title><p>QoL was assessed using the St George's Respiratory Questionnaire (SGRQ). The SGRQ is a validated, has a 50‐item tool designed to assess long‐term respiratory health across three subscales; Symptoms (8 items evaluating cough, sputum production, wheezing, dyspnoea, and symptom severity), Activity (16 items assessing limitations in daily physical activities due to breathlessness), and Impacts (26 items evaluating the social and psychological burden of chronic respiratory disease) [<xref rid="ppul71705-bib-0012" ref-type="bibr">12</xref>, <xref rid="ppul71705-bib-0013" ref-type="bibr">13</xref>, <xref rid="ppul71705-bib-0014" ref-type="bibr">14</xref>]. Each subscale is scored from 0 to 100, with higher scores indicating poorer QoL. The total score summarizes responses to all items [<xref rid="ppul71705-bib-0012" ref-type="bibr">12</xref>, <xref rid="ppul71705-bib-0013" ref-type="bibr">13</xref>, <xref rid="ppul71705-bib-0014" ref-type="bibr">14</xref>].</p><p>Patients aged ≥ 14 years completed the questionnaire independently, while younger children completed it with parental assistance. The SGRQ has been previously used in pediatric patients with non‐cystic fibrosis bronchiectasis, including those with primary ciliary dyskinesia (PCD), as well as in Turkish‐speaking children [<xref rid="ppul71705-bib-0015" ref-type="bibr">15</xref>].</p><p>The St. George's Respiratory Questionnaire (SGRQ) was developed to assess the impact of Chronic Obstructive Pulmonary Disease (COPD) on daily life and well‐being. It has since been adapted for other obstructive lung diseases, including non‐cystic fibrosis bronchiectasis (NCFB) and PCD, and has been used to evaluate patients' conditions over the past year [<xref rid="ppul71705-bib-0014" ref-type="bibr">14</xref>, <xref rid="ppul71705-bib-0016" ref-type="bibr">16</xref>]. Due to the retrospective nature of our study, we analyzed PFT and structural assessments performed within the past year; therefore, we used a QoL questionnaire that likewise evaluates the same time frame and covers the same 1‐year period. Since our aim was not to conduct a cross‐sectional or point‐in‐time assessment but to evaluate patients' condition over the preceding year, we chose the SGRQ. QoL‐PCD, a contemporary and well‐validated questionnaire, evaluates not only lower respiratory tract symptoms but also upper airway and hearing‐related issues, and it focuses on events occurring within a relatively short time frame (1–2 months) [<xref rid="ppul71705-bib-0017" ref-type="bibr">17</xref>]. We chose not to use it, as assessing rhinosinusitis and hearing factors not directly related to structural and functional lung tests could influence the overall questionnaire score.</p></sec><sec id="ppul71705-sec-0120"><label>2.6</label><title>Ethical Approval</title><p>This study was approved by the Ethics Committee of Istanbul Medeniyet University, Faculty of Medicine, Istanbul, Turkey (Approval No: 2023/0406, Date: 21.06.2023). Written informed consent was obtained from parents/legal guardians and consent was obtained from participants when appropriate.</p></sec><sec id="ppul71705-sec-0130"><label>2.7</label><title>Statistical Analysis</title><p>Normality of continuous variables was assessed using the Shapiro–Wilk tests. Since the data were not normally distributed, descriptive statistics were presented as medians (min–max) for continuous variables and frequencies (percentages) for categorical variables. For comparisons of continuous variables between two independent groups, the Mann–Whitney <italic toggle="yes">U</italic> test was applied. Associations between continuous variables were evaluated using Spearman's rank correlation analysis, given the non‐parametric distribution of the data. To account for multiple comparisons in correlation analyses, adjusted <italic toggle="yes">p</italic> values were calculated using the Benjamini–Hochberg false discovery rate (FDR) procedure [<xref rid="ppul71705-bib-0018" ref-type="bibr">18</xref>]. A <italic toggle="yes">p</italic>‐value &lt; 0.05 was considered statistically significant. All analyses were conducted using IBM SPSS Statistics version 20.0 (IBM Corp., Armonk, NY, USA).</p></sec></sec><sec sec-type="results" id="ppul71705-sec-0140"><label>3</label><title>Results</title><sec id="ppul71705-sec-0150"><label>3.1</label><title>Demographic and Clinical Characteristics</title><p>The study included 30 patients with genetically confirmed PCD (including: DNAH11 (n:6), DNA1 (n:1), ARMC4 (n:2), DNAAF1 (n:1), DNAAF4 (n:2), CFAP300 (n:1), CCNO (n:1), RSPH4A (n:6), DRC1 (n:1), CCDC39 (n:4), CCDC40 (n:4), DNAH5 (n:1). The male‐female ratio was 17:13. Table <xref rid="ppul71705-tbl-0001" ref-type="table">1</xref> presents demographic and clinical characteristics. Pulmonary function impairment severity, based on FEV<sub>1</sub> z‐score categories, and structural lung disturbance assessed using the Modified Bhalla score were summarized in Table <xref rid="ppul71705-tbl-0001" ref-type="table">1</xref>. As this was a cross‐sectional study evaluating data from a 1‐year period, disease severity was compared between patients based on PFT results rather than longitudinal changes.</p><table-wrap position="float" id="ppul71705-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Demographic and clinical characteristics.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">Median</th><th align="center" valign="bottom" rowspan="1" colspan="1">Min‐Max</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Age, (years)</td><td align="center" valign="top" rowspan="1" colspan="1">11.6</td><td align="center" valign="top" rowspan="1" colspan="1">2.8–19.0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age at diagnosis, (years)</td><td align="center" valign="top" rowspan="1" colspan="1">6.5</td><td align="center" valign="top" rowspan="1" colspan="1">0.0–16.0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age at symptom onset, (years)</td><td align="center" valign="top" rowspan="1" colspan="1">0.3</td><td align="center" valign="top" rowspan="1" colspan="1">0.08–6.6</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pulmonary exacerbations in the last year</td><td align="center" valign="top" rowspan="1" colspan="1">1.5</td><td align="center" valign="top" rowspan="1" colspan="1">0.0–10.0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Number of hospitalizations in the last year</td><td align="center" valign="top" rowspan="1" colspan="1">0.0</td><td align="center" valign="top" rowspan="1" colspan="1">0.0–3.0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Body mass index</td><td align="center" valign="top" rowspan="1" colspan="1">18.1</td><td align="center" valign="top" rowspan="1" colspan="1">14.3–30.1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pre‐diagnostic symptoms (%/<italic toggle="yes">n</italic>)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Sputum</td><td align="center" valign="top" rowspan="1" colspan="1">73.3</td><td align="center" valign="top" rowspan="1" colspan="1">22</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Cough</td><td align="center" valign="top" rowspan="1" colspan="1">63.3</td><td align="center" valign="top" rowspan="1" colspan="1">19</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Dyspnea during exercise</td><td align="center" valign="top" rowspan="1" colspan="1">20</td><td align="center" valign="top" rowspan="1" colspan="1">6</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Physical examination (%/<italic toggle="yes">n</italic>)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Ralles</td><td align="center" valign="top" rowspan="1" colspan="1">26.7</td><td align="center" valign="top" rowspan="1" colspan="1">8</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Ronchi/wheezing</td><td align="center" valign="top" rowspan="1" colspan="1">10</td><td align="center" valign="top" rowspan="1" colspan="1">3</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Pectus deformity</td><td align="center" valign="top" rowspan="1" colspan="1">3.3</td><td align="center" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Clubbing</td><td align="center" valign="top" rowspan="1" colspan="1">6.7</td><td align="center" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pulmonary function test</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">FEV1%</td><td align="center" valign="top" rowspan="1" colspan="1">81.6</td><td align="center" valign="top" rowspan="1" colspan="1">42.6–122</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">FVC %</td><td align="center" valign="top" rowspan="1" colspan="1">91.0</td><td align="center" valign="top" rowspan="1" colspan="1">49.3–121</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">FEF25‐75%</td><td align="center" valign="top" rowspan="1" colspan="1">77.8</td><td align="center" valign="top" rowspan="1" colspan="1">28.6–123</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">FEV1/FVC</td><td align="center" valign="top" rowspan="1" colspan="1">95.5</td><td align="center" valign="top" rowspan="1" colspan="1">70–112</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">TLC %</td><td align="center" valign="top" rowspan="1" colspan="1">112</td><td align="center" valign="top" rowspan="1" colspan="1">62–142</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">RV %</td><td align="center" valign="top" rowspan="1" colspan="1">143</td><td align="center" valign="top" rowspan="1" colspan="1">33–227</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">RV/TLC</td><td align="center" valign="top" rowspan="1" colspan="1">126</td><td align="center" valign="top" rowspan="1" colspan="1">43–180</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Assessment of functional impairment (%/<italic toggle="yes">n</italic>)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">(FEV<sub>1</sub> z‐score)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Normal</td><td align="center" valign="top" rowspan="1" colspan="1">8</td><td align="center" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Mild obstruction</td><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">12</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Moderate obstruction</td><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">6</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Severe obstruction</td><td align="center" valign="top" rowspan="1" colspan="1">20</td><td align="center" valign="top" rowspan="1" colspan="1">5</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Modified Bhalla score</td><td align="center" valign="top" rowspan="1" colspan="1">7.0</td><td align="center" valign="top" rowspan="1" colspan="1">2–20</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Assessment of structural disturbance (%/<italic toggle="yes">n</italic>)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">(Modified Bhalla score)</td><td align="center" valign="top" rowspan="1" colspan="1">80</td><td align="center" valign="top" rowspan="1" colspan="1">24</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Mild</td><td align="center" valign="top" rowspan="1" colspan="1">20</td><td align="center" valign="top" rowspan="1" colspan="1">6</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Moderate</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">SGRQ score</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Total score</td><td align="center" valign="top" rowspan="1" colspan="1">24.9</td><td align="center" valign="top" rowspan="1" colspan="1">0.75–65.2</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Symptom score</td><td align="center" valign="top" rowspan="1" colspan="1">45.8</td><td align="center" valign="top" rowspan="1" colspan="1">5.1–90.6</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Impact score</td><td align="center" valign="top" rowspan="1" colspan="1">14.6</td><td align="center" valign="top" rowspan="1" colspan="1">0–61.4</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Event score</td><td align="center" valign="top" rowspan="1" colspan="1">15.5</td><td align="center" valign="top" rowspan="1" colspan="1">0–67.2</td></tr></tbody></table><table-wrap-foot><fn id="ppul71705-tbl1-note-0001"><p>Abbreviations: FEF(25–75), Forced expiratory flow at 25%–75% of FVC; FEV1, Forced expiratory volume in 1 second; FEV1/FVC, FEV1/FVC ratio; FVC, Forced vital capacity; RV, Residual volume; RV/TLC, RV/TLC ratio; SGRQ, St George Respiratory Questionnaire; TLC, Total lung capacity.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="ppul71705-sec-0160"><label>3.2</label><title>Pulmonary Function Test Results</title><p>In the past year, spirometric measurements could not be performed in five patients due to young age or non‐compliance with the test. Similarly, plethysmography was not conducted in eight patients. The median values for PFT were as follows: FEV<sub>1</sub> 81%, FVC 91%, FEF<sub>(25‐75)</sub> 77%, FEV<sub>1</sub>/FVC 95%, TLC 111%, RV 143%, and RV/TLC 125. Based on FEV<sub>1</sub> z‐scores, 8% of the patients had normal lung function, 48% had mild obstruction, 24% had moderate obstruction, and 20% had severe obstruction. According to TLC values, 77.3% of the patients had normal lung volumes, 13.6% had mild, and 9.1% had moderate restriction.</p></sec><sec id="ppul71705-sec-0170"><label>3.3</label><title>Structural Lung Evaluation</title><p>HRCT was performed on all patients, and bronchiectasis was detected in 90% (<italic toggle="yes">n</italic> = 27) and situs inversus in 53.3% (<italic toggle="yes">n</italic> = 16). The median modified Bhalla score was 7 (min‐max: 2–20). The modified Bhalla score revealed that 80% of the patients had mild damage, while 20% exhibited moderate damage (Table <xref rid="ppul71705-tbl-0001" ref-type="table">1</xref>).</p></sec><sec id="ppul71705-sec-0180"><label>3.4</label><title>St. George Respiratory Questionnaire</title><p>The median total symptom score for all patients was 45.8 (min‐max: 5.1–90.6). The activity score was 15.5 (min‐max: 0.0–67.2), the impact score was 14.6 (min‐max: 0.0–61.4), and the total score was 24.9 (min‐max: 0.75–65.2) (Table <xref rid="ppul71705-tbl-0001" ref-type="table">1</xref>).</p></sec><sec id="ppul71705-sec-0190"><label>3.5</label><title>Correlation Analysis</title><p>A negative correlation was found between age at symptom onset and RV (%). Furthermore, the decrease in FEV<sub>1</sub>/FVC was associated with an increase in the number of exacerbations in the previous year (Table <xref rid="ppul71705-tbl-0002" ref-type="table">2</xref>). An increase in exacerbations in the last year was associated with an increase in all SGRQ scores (Table <xref rid="ppul71705-tbl-0002" ref-type="table">2</xref>).</p><table-wrap position="float" id="ppul71705-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Association between age groups, exacerbations, hospitalizations, and PFT and SGRQ scores.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th valign="middle" rowspan="2" align="left" colspan="1">PFT</th><th colspan="2" align="center" valign="bottom" rowspan="1">Age</th><th colspan="2" align="center" valign="bottom" rowspan="1">Age at diagnosis</th><th colspan="2" align="center" valign="bottom" rowspan="1">Age at symptom onset</th><th align="center" colspan="2" valign="bottom" rowspan="1">Pulmonary exacerbations in the last year</th><th align="center" colspan="2" valign="bottom" rowspan="1">Number of hospitalizations in the last year</th></tr><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">p (rho)</th><th align="center" valign="bottom" rowspan="1" colspan="1">adj. p (FDR)</th><th align="center" valign="bottom" rowspan="1" colspan="1">p (rho)</th><th align="center" valign="bottom" rowspan="1" colspan="1">adj. p (FDR)</th><th align="center" valign="bottom" rowspan="1" colspan="1">p (rho)</th><th align="center" valign="bottom" rowspan="1" colspan="1">adj. p (FDR)</th><th align="center" valign="bottom" rowspan="1" colspan="1">p (rho)</th><th align="center" valign="bottom" rowspan="1" colspan="1">adj. p (FDR)</th><th align="center" valign="bottom" rowspan="1" colspan="1">p (rho)</th><th align="center" valign="bottom" rowspan="1" colspan="1">adj. p (FDR)</th></tr></thead><tbody valign="top"><tr><td colspan="11" align="left" valign="top" rowspan="1">PFT</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">FEV<sub>1</sub>(%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0</bold>.<bold>001</bold> (−0.729)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.008</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>029</bold> (−0.437)</td><td align="center" valign="top" rowspan="1" colspan="1">0.232</td><td align="center" valign="top" rowspan="1" colspan="1">0.623 (0.111)</td><td align="center" valign="top" rowspan="1" colspan="1">0.712</td><td align="center" valign="top" rowspan="1" colspan="1">0.203 (−0.264)</td><td align="center" valign="top" rowspan="1" colspan="1">0.541</td><td align="center" valign="top" rowspan="1" colspan="1">0.199 (−0.266)</td><td align="center" valign="top" rowspan="1" colspan="1">0.796</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">FVC (%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0</bold>.<bold>001</bold> (−0.746)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.008</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.079 (−0.358)</td><td align="center" valign="top" rowspan="1" colspan="1">0.316</td><td align="center" valign="top" rowspan="1" colspan="1">0.700 (0.087)</td><td align="center" valign="top" rowspan="1" colspan="1">0.712</td><td align="center" valign="top" rowspan="1" colspan="1">0.295 (−0.218)</td><td align="center" valign="top" rowspan="1" colspan="1">0.590</td><td align="center" valign="top" rowspan="1" colspan="1">0.500 (−0.141)</td><td align="center" valign="top" rowspan="1" colspan="1">1.000</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">FEF<sub>25‐75</sub>(%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>009</bold> (−0.509)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.018</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.184 (−0.275)</td><td align="center" valign="top" rowspan="1" colspan="1">0.368</td><td align="center" valign="top" rowspan="1" colspan="1">0.150 (0.317)</td><td align="center" valign="top" rowspan="1" colspan="1">0.240</td><td align="center" valign="top" rowspan="1" colspan="1">0.304 (−0.214)</td><td align="center" valign="top" rowspan="1" colspan="1">0.541</td><td align="center" valign="top" rowspan="1" colspan="1">0.302 (−0.215)</td><td align="center" valign="top" rowspan="1" colspan="1">0.805</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">FEV<sub>1</sub>/FVC</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>020</bold> (−0.472)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.032</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.120 (−0.326)</td><td align="center" valign="top" rowspan="1" colspan="1">0.320</td><td align="center" valign="top" rowspan="1" colspan="1">0.196 (0.294)</td><td align="center" valign="top" rowspan="1" colspan="1">0.261</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>032</bold> (−0.439)</td><td align="center" valign="top" rowspan="1" colspan="1">0.256</td><td align="center" valign="top" rowspan="1" colspan="1">0.098 (−0.346)</td><td align="center" valign="top" rowspan="1" colspan="1">0.784</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">TLC (%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>001</bold> (−0.656)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.008</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.324 (−0.221)</td><td align="center" valign="top" rowspan="1" colspan="1">0.432</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>025</bold> (−0.513)</td><td align="center" valign="top" rowspan="1" colspan="1">0.068</td><td align="center" valign="top" rowspan="1" colspan="1">0.617 (0.113)</td><td align="center" valign="top" rowspan="1" colspan="1">0.995</td><td align="center" valign="top" rowspan="1" colspan="1">0.830 (0.049)</td><td align="center" valign="top" rowspan="1" colspan="1">0.948</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">RV (%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>042</bold> (−0.436)</td><td align="center" valign="top" rowspan="1" colspan="1">0.056</td><td align="center" valign="top" rowspan="1" colspan="1">0.815 (−0.053)</td><td align="center" valign="top" rowspan="1" colspan="1">0.815</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>006</bold> (−0.602)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.048</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.427 (0.179)</td><td align="center" valign="top" rowspan="1" colspan="1">0.569</td><td align="center" valign="top" rowspan="1" colspan="1">0.995 (−0.001)</td><td align="center" valign="top" rowspan="1" colspan="1">0.995</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">RV/TLC</td><td align="center" valign="top" rowspan="1" colspan="1">0.796 (−0.058)</td><td align="center" valign="top" rowspan="1" colspan="1">0.796</td><td align="center" valign="top" rowspan="1" colspan="1">0.552 (0.134)</td><td align="center" valign="top" rowspan="1" colspan="1">0.631</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>017</bold> (−0.539)</td><td align="center" valign="top" rowspan="1" colspan="1">0.068</td><td align="center" valign="top" rowspan="1" colspan="1">0.093 (0.367)</td><td align="center" valign="top" rowspan="1" colspan="1">0.372</td><td align="center" valign="top" rowspan="1" colspan="1">0.813 (0.054)</td><td align="center" valign="top" rowspan="1" colspan="1">1.000</td></tr><tr><td colspan="11" align="left" valign="top" rowspan="1">SGRQ</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Symptom score</td><td align="center" valign="top" rowspan="1" colspan="1">0.099 (0.307)</td><td align="center" valign="top" rowspan="1" colspan="1">0.099</td><td align="center" valign="top" rowspan="1" colspan="1">0.478 (0.135)</td><td align="center" valign="top" rowspan="1" colspan="1">1.000</td><td align="center" valign="top" rowspan="1" colspan="1">0.157 (−0.286)</td><td align="center" valign="top" rowspan="1" colspan="1">0.628</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0</bold>.<bold>001</bold> (0.636)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.004</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>003</bold> (0.518)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.012</bold>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Activity score</td><td align="center" valign="top" rowspan="1" colspan="1">0.088 (0.317)</td><td align="center" valign="top" rowspan="1" colspan="1">0.117</td><td align="center" valign="top" rowspan="1" colspan="1">0.599 (0.100)</td><td align="center" valign="top" rowspan="1" colspan="1">1.000</td><td align="center" valign="top" rowspan="1" colspan="1">0.734 (0.070)</td><td align="center" valign="top" rowspan="1" colspan="1">1.000</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>008</bold> (0.478)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.008</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.435 (0.148)</td><td align="center" valign="top" rowspan="1" colspan="1">0.435</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Impact score</td><td align="center" valign="top" rowspan="1" colspan="1">0.073 (0.332)</td><td align="center" valign="top" rowspan="1" colspan="1">0.117</td><td align="center" valign="top" rowspan="1" colspan="1">0.756 (0.059)</td><td align="center" valign="top" rowspan="1" colspan="1">1.000</td><td align="center" valign="top" rowspan="1" colspan="1">0.953 (−0.012)</td><td align="center" valign="top" rowspan="1" colspan="1">1.000</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>003</bold> (0.523)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.004</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.130 (0.283)</td><td align="center" valign="top" rowspan="1" colspan="1">0.260</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Total points</td><td align="center" valign="top" rowspan="1" colspan="1">0.087 (0.318)</td><td align="center" valign="top" rowspan="1" colspan="1">0.117</td><td align="center" valign="top" rowspan="1" colspan="1">0.734 (0.065)</td><td align="center" valign="top" rowspan="1" colspan="1">1.000</td><td align="center" valign="top" rowspan="1" colspan="1">0.858 (−0.037)</td><td align="center" valign="top" rowspan="1" colspan="1">1.000</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>001</bold> (0.586)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.004</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.138 (0.277)</td><td align="center" valign="top" rowspan="1" colspan="1">0.260</td></tr></tbody></table><table-wrap-foot><fn id="ppul71705-tbl2-note-0001"><p>
+<italic toggle="yes">Note:</italic> Spearman correlation analysis adjusted p‐values were calculated using the Benjamini–Hochberg procedure for multiple comparison correction. Values with <italic toggle="yes">p</italic> &lt; 0.05 are shown in bold.</p></fn><fn id="ppul71705-tbl2-note-0002"><p>Abbreviations: adj. p (FDR), Adjusted p value (false discovery rate); FEF25–75, Forced expiratory flow at 25%–75% of FVC, FEV1, Forced expiratory volume in 1 second; FEV1/FVC, FEV1/FVC ratio; FVC, Forced vital capacity; PFT, Pulmonary function test; RV, Residual volume; RV/TLC, RV/TLC ratio; SGRQ, St George Respiratory Questionnaire; TLC, Total lung capacity.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>The significant negative correlations were observed between the Modified Bhalla Score and several spirometry parameters. Higher Modified Bhalla Scores were correlated with lower FEV<sub>1</sub> (r = –0.637, <italic toggle="yes">p</italic> = 0.008), FVC (r = –0.524, <italic toggle="yes">p</italic> = 0.016), FEF<sub>(25–75)</sub> (r = –0.543, <italic toggle="yes">p</italic> = 0.016), and FEV<sub>1</sub>/FVC (r = –0.525, <italic toggle="yes">p</italic> = 0.016). These correlation graphics are shown in Figure <xref rid="ppul71705-fig-0002" ref-type="fig">2</xref>. No significant correlations were found between the Modified Bhalla Score and TLC, RV, or RV/TLC (<italic toggle="yes">p</italic> = 0.104, <italic toggle="yes">p</italic> = 0.357, and <italic toggle="yes">p</italic> = 0.954, respectively).</p><fig position="float" fig-type="Figure" id="ppul71705-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Correlation graphics illustrating the relationship between Modified Bhalla scores and spirometric parameters. Graphic A shows the correlation with FEV<sub>1</sub>% (<italic toggle="yes">p</italic> = 0.001, r = −0.637), graphic B with FVC% (p: 0.007, r: −0.524) graphic C with FEV<sub>1</sub>/FVC (p: 0.008, r: −0.525), and graphic D with FEF<sub>25–75</sub>% (<italic toggle="yes">p</italic> = 0.005, r = −0.543). r: Spearman's correlation coefficient. [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PPUL-61-0-g002.jpg"/></fig></sec><sec id="ppul71705-sec-0200"><label>3.6</label><title>Respiratory Function and Quality of Life</title><p>PFT and QoL questionnaire scores were evaluated. We identified several correlations between SGRQ Total and subscale scores and pulmonary function parameters. A decrease in FEV<sub>1</sub> % was correlated with an increase in Symptom score (r = –0.494, <italic toggle="yes">p</italic> = 0.048). FEV<sub>1</sub>/FVC demonstrated the strongest associations, showing significant negative correlations with Symptom score (r = –0.701, <italic toggle="yes">p</italic> = 0.004), Event score (r = –0.476, <italic toggle="yes">p</italic> = 0.025), and Total score (r = –0.502, <italic toggle="yes">p</italic> = 0.025). FEF<sub>(25–75)</sub> % was also significantly correlated with all SGRQ scores, including Symptom score (r = –0.620, <italic toggle="yes">p</italic> = 0.004), Event score (r = –0.435, <italic toggle="yes">p</italic> = 0.030), Impact score (r = –0.450, <italic toggle="yes">p</italic> = 0.030), and Total score (r = –0.519, <italic toggle="yes">p</italic> = 0.016) (Table <xref rid="ppul71705-tbl-0003" ref-type="table">3</xref>).</p><table-wrap position="float" id="ppul71705-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>The relationship between St. George Respiratory Questionnaire results and spirometry and plethysmography parameters.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th rowspan="2" align="left" valign="bottom" colspan="1"/><th colspan="2" align="center" valign="bottom" rowspan="1">Symptom Score</th><th colspan="2" align="center" valign="bottom" rowspan="1">Event Score</th><th align="center" colspan="2" valign="bottom" rowspan="1">Impact Score</th><th align="center" colspan="2" valign="bottom" rowspan="1">Total Score</th></tr><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">p (rho)</th><th align="center" valign="bottom" rowspan="1" colspan="1">adjusted P* (FDR)</th><th align="center" valign="bottom" rowspan="1" colspan="1">p (rho)</th><th align="center" valign="bottom" rowspan="1" colspan="1">adjusted P (FDR)</th><th align="center" valign="bottom" rowspan="1" colspan="1">p (rho)</th><th align="center" valign="bottom" rowspan="1" colspan="1">adjusted P (FDR)</th><th align="center" valign="bottom" rowspan="1" colspan="1">p (rho)</th><th align="center" valign="bottom" rowspan="1" colspan="1">adjusted P (FDR)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">FEV<sub>1</sub> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>012</bold> (−0.494)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.048</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>037</bold> (−0.418)</td><td align="center" valign="top" rowspan="1" colspan="1">0.074</td><td align="center" valign="top" rowspan="1" colspan="1">0.123 (−0.317)</td><td align="center" valign="top" rowspan="1" colspan="1">0.123</td><td align="center" valign="top" rowspan="1" colspan="1">0.065 (−0.375)</td><td align="center" valign="top" rowspan="1" colspan="1">0.086</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">FVC (%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.227 (−0.250)</td><td align="center" valign="top" rowspan="1" colspan="1">0.302</td><td align="center" valign="top" rowspan="1" colspan="1">0.155 (−0.293)</td><td align="center" valign="top" rowspan="1" colspan="1">0.239</td><td align="center" valign="top" rowspan="1" colspan="1">0.239 (−0.245)</td><td align="center" valign="top" rowspan="1" colspan="1">0.318</td><td align="center" valign="top" rowspan="1" colspan="1">0.214 (−0.257)</td><td align="center" valign="top" rowspan="1" colspan="1">0.428</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">FEF<sub>25‐75</sub> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>001</bold> (−0.620)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.004</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>030</bold> (−0.435)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.030</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>024</bold> (−0.450)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.030</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>008</bold> (−0.519)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.016</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">FEV<sub>1</sub>/FVC</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0</bold>.<bold>001</bold> (−0.701)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.004</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>019</bold> (−0.476)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.025</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.071 (−0.374)</td><td align="center" valign="top" rowspan="1" colspan="1">0.071</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>013</bold> (−0.502)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.025</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">TLC (%)</td><td align="center" valign="top" rowspan="1" colspan="1">0.082 (0.379)</td><td align="center" valign="top" rowspan="1" colspan="1">0.328</td><td align="center" valign="top" rowspan="1" colspan="1">0.729 (0.078)</td><td align="center" valign="top" rowspan="1" colspan="1">0.972</td><td align="center" valign="top" rowspan="1" colspan="1">0.798 (0.058)</td><td align="center" valign="top" rowspan="1" colspan="1">0.998</td><td align="center" valign="top" rowspan="1" colspan="1">0.361 (0.204)</td><td align="center" valign="top" rowspan="1" colspan="1">0.722</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">RV (%)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>022</bold> (0.485)</td><td align="center" valign="top" rowspan="1" colspan="1">0.088</td><td align="center" valign="top" rowspan="1" colspan="1">0.348 (0.210)</td><td align="center" valign="top" rowspan="1" colspan="1">0.464</td><td align="center" valign="top" rowspan="1" colspan="1">0.353 (0.208)</td><td align="center" valign="top" rowspan="1" colspan="1">0.470</td><td align="center" valign="top" rowspan="1" colspan="1">0.120 (0.342)</td><td align="center" valign="top" rowspan="1" colspan="1">0.240</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">RV/TLC</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0</bold>.<bold>004</bold> (0.583)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.016</bold>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.255 (0.254)</td><td align="center" valign="top" rowspan="1" colspan="1">0.340</td><td align="center" valign="top" rowspan="1" colspan="1">0.199 (0.285)</td><td align="center" valign="top" rowspan="1" colspan="1">0.265</td><td align="center" valign="top" rowspan="1" colspan="1">0.076 (0.386)</td><td align="center" valign="top" rowspan="1" colspan="1">0.152</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Modified Bhalla score</td><td align="center" valign="top" rowspan="1" colspan="1">0.054 (0.355)</td><td align="center" valign="top" rowspan="1" colspan="1">0.216</td><td align="center" valign="top" rowspan="1" colspan="1">0.063 (0.344)</td><td align="center" valign="top" rowspan="1" colspan="1">0.126</td><td align="center" valign="top" rowspan="1" colspan="1">0.222 (0.230)</td><td align="center" valign="top" rowspan="1" colspan="1">0.222</td><td align="center" valign="top" rowspan="1" colspan="1">0.072 (0.333)</td><td align="center" valign="top" rowspan="1" colspan="1">0.144</td></tr></tbody></table><table-wrap-foot><fn id="ppul71705-tbl3-note-0001"><p>
+<italic toggle="yes">Note:</italic> *Spearman correlation analysis, adjusted <italic toggle="yes">p</italic>‐values were calculated using the Benjamini–Hochberg procedure for multiple comparison correction. Values with <italic toggle="yes">p</italic> &lt; 0.05 are shown in bold.</p></fn><fn id="ppul71705-tbl3-note-0002"><p>Abbreviations: FDR, False discovery rate; FEF25–75, Forced expiratory flow at 25–75% of FVC; FEV1, Forced expiratory volume in 1 second; FEV1/FVC, FEV1/FVC ratio; FVC, Forced vital capacity; RV, Residual volume; RV/TLC, RV/TLC ratio; SGRQ, St George Respiratory Questionnaire; TLC, Total lung capacity.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Among plethysmographic parameters, RV/TLC showed a significant positive correlation with Symptom scores (RV/TLC: r = 0.583, <italic toggle="yes">p</italic> = 0.016) (Table <xref rid="ppul71705-tbl-0003" ref-type="table">3</xref>).</p><p>Other parameters, including FVC, TLC, RV, and the Modified Bhalla score, showed no statistically significant relationships with SGRQ scores. These correlations were presented in Table <xref rid="ppul71705-tbl-0003" ref-type="table">3</xref>.</p></sec></sec><sec sec-type="discussion" id="ppul71705-sec-0210"><label>4</label><title>Discussion</title><p>Our study demonstrates that pulmonary function impairment and QoL decline as symptom burden increases in children with PCD. At the same time, structural abnormalities on HRCT do not show a direct relationship with QoL measures.</p><p>The use of PFT and imaging methods is a widely accepted approach for monitoring respiratory problems in patients diagnosed with PCD. Patients with PCD have been evaluated using structural and functional assessments, as well as the SGRQ. To our knowledge, this study is the first to evaluate structural, functional, and QOL assessments in the PCD group.</p><p>Studies on PFT in patients with PCD have shown significant heterogeneity; while some patients maintain reasonably good lung function, others experience a decline. A multicenter study has demonstrated that children with PCD have normal spirometric indices, with a median FEV<sub>1</sub> value of 89% [<xref rid="ppul71705-bib-0019" ref-type="bibr">19</xref>, <xref rid="ppul71705-bib-0020" ref-type="bibr">20</xref>, <xref rid="ppul71705-bib-0021" ref-type="bibr">21</xref>, <xref rid="ppul71705-bib-0022" ref-type="bibr">22</xref>]. Similarly, FEV<sub>1</sub> values in our study population were within the normal range.</p><p>Our patients, 48% had mild obstruction, 24% had moderate obstruction, and 20% had severe obstruction. In the Halbeisen et al. study, the % of patients with mild‐to‐severe obstruction was 46% [<xref rid="ppul71705-bib-0021" ref-type="bibr">21</xref>]. The presence of bronchiectasis may partially explain the relatively high prevalence of obstructive ventilatory impairment observed in our study in approximately 90% of the study population. In the national context, insufficient implementation of screening and diagnostic strategies may delay diagnosis and treatment initiation [<xref rid="ppul71705-bib-0023" ref-type="bibr">23</xref>]. Although the median age at diagnosis in our study was comparable to that previous studies [<xref rid="ppul71705-bib-0024" ref-type="bibr">24</xref>], even modest delays in diagnosis may still contribute to disease progression through recurrent infections and cumulative airway damage.</p><p>Lung volume measurements indicative of air trapping tend to become evident over time following the initial decline in spirometric indices. This sequence has been described in previous studies as suggesting that pulmonary involvement in PCD begins early in the disease course, with air trapping related to airway obstruction developing subsequent to the earliest spirometric abnormalities [<xref rid="ppul71705-bib-0025" ref-type="bibr">25</xref>]. In later childhood and adulthood, lung volume measurements primarily reflecting air trapping tend to become more prominent than spirometric indices. In our study, earlier symptom onset was associated with higher RV. While this finding may indicate that focal air trapping related to small airway disease begins at an early stage and may be detectable even in younger patients, confirmation through detailed longitudinal studies is warranted. We employed the modified Bhalla scoring system, which has been one of the primary radiological scoring methods used until recent years to assess the extent of structural lung damage—particularly bronchiectasis—in patients with non–cystic fibrosis bronchiectasis (NCFB), including those with PCD. According to the Modified Bhalla scoring system, 90% of our patients had bronchiectasis. In other comparable studies, this rate has been reported to range between 70% and 88% [<xref rid="ppul71705-bib-0026" ref-type="bibr">26</xref>, <xref rid="ppul71705-bib-0027" ref-type="bibr">27</xref>, <xref rid="ppul71705-bib-0028" ref-type="bibr">28</xref>]. The lower frequency of other damage indicators, such as peribronchial thickening, mucus plugging, collapse, and consolidation, may be attributed to the fact that HRCT findings were evaluated during non‐infectious periods. Some comparative studies have shown that PFT are insufficient in predicting HRCT abnormalities in patients with bronchiectasis [<xref rid="ppul71705-bib-0029" ref-type="bibr">29</xref>, <xref rid="ppul71705-bib-0030" ref-type="bibr">30</xref>]. It has been proposed that functional impairments emerge later than structural abnormalities detected on imaging [<xref rid="ppul71705-bib-0027" ref-type="bibr">27</xref>]. Even in the presence of imaging findings suggestive of disease progression, lung function may not parallel these changes, suggesting that spirometry alone may not fully reflect disease progression [<xref rid="ppul71705-bib-0031" ref-type="bibr">31</xref>].</p><p>In contrast, our study, which compared PFT and HRCT findings during clinical stability, demonstrated a correlation between PFT indices and HRCT scores. This observation may be related to the high prevalence of bronchiectasis in our cohort, reaching up to 90%. It is possible that structural lung damage preceded functional impairment in our patients; however, given the cross‐sectional nature of the study, more definitive conclusions cannot be drawn. Pifferi et al. also found that increased RV and RV/TLC ratios were associated with lung damage on HRCT [<xref rid="ppul71705-bib-0026" ref-type="bibr">26</xref>]. We did not identify a relationship between lung volumes and the modified Bhalla score; however, we observed a correlation between the modified Bhalla score and all spirometric indices. As structural damage on HRCT increased, expiratory volumes, particularly FEV<sub>1</sub>, declined [<xref rid="ppul71705-bib-0032" ref-type="bibr">32</xref>]. Our findings may indicate that lung volume measurements reflecting air trapping become more pronounced over time following impairment of spirometric parameters. However, given the study's cross‐sectional design, we refrain from drawing definitive conclusions. Our findings need to be further validated through prospective studies conducted in larger pediatric PCD populations.</p><p>The parameters commonly used to monitor disease progression, PCD, may have limitations in clinical practice: changes in spirometric indices may be subtle, pathological increases in lung volumes may emerge only over longer periods, and repeated HRCT scans increase exposure to ionizing radiation. Therefore, evaluating whether QoL questionnaires correlate with indicators of functional and structural impairment is particularly important. In a study including a limited number of patients, two assessments conducted 1 year apart were compared for clinical findings, spirometric parameters, and QoL as measured by the SGRQ. No correlation was identified between SGRQ scores and either the number of pulmonary exacerbations in the preceding year or spirometric indices [<xref rid="ppul71705-bib-0017" ref-type="bibr">17</xref>]. In a study by Gökdemir et al., including patients with NCFB, among whom PCD was represented, higher SGRQ symptom scores were observed in patients with lower PFT values, reflecting a greater reported symptom burden [<xref rid="ppul71705-bib-0015" ref-type="bibr">15</xref>].</p><p>This lack of association was attributed to the relatively short duration of the longitudinal follow‐up [<xref rid="ppul71705-bib-0017" ref-type="bibr">17</xref>]. In our study, the median number of exacerbations in the past year was 1.5, and a strong positive correlation was found with the SGRQ symptom score. Higher SGRQ scores were associated with lower spirometry values, suggesting concordance between patient‐reported QoL and spirometric impairment. Although HRQOL has long been used to assess disease progression or treatment response in children with PCD, we have not encountered any studies addressing its direct relationship with structural lung damage. Our study did not find an association between the symptoms, activity, and impact scores from the SGRQ and structural lung issues.</p><p>Our study has several limitations. First, the SGRQ was not originally designed nor validated for use in children, which may limit the interpretability of QOL assessments in our study. In addition, the SGRQ is not a test specific to PCD; however, the QOL‐PCD assesses not only lower respiratory tract symptoms but also upper airway and hearing, and it queries events within a short time frame (1–2 months) [<xref rid="ppul71705-bib-0017" ref-type="bibr">17</xref>]. We considered that the survey scores might be influenced by rhinosinusitis and hearing assessments, which are not directly related to pulmonary structural and functional tests. Additionally, since we obtained respiratory function and structural test results retrospectively over the past year, we needed to structure our QoL assessment accordingly. Although the Modified Bhalla score is not a radiological scoring system specifically developed for PCD, it is a widely recognized method that enables standardized, reproducible, and objective assessment of structural lung abnormalities. Given the retrospective design of our study and the limitations in imaging standardization, this approach was selected for its consistent use in prior studies and its reliable application by experienced radiologists. The Lung Clearance Index (LCI) is a more specific test for detecting functional peripheral airway disease and early mild lung disease [<xref rid="ppul71705-bib-0033" ref-type="bibr">33</xref>]. However, its disadvantages include a lack of reference values, limited availability as a test, and a complex technique. For these reasons, we do not use it routinely in our clinic. Thirdly, the limited number of patients is another limitation. Due to the limited availability of techniques such as Transmission Electron Microscopy and nasal nitric oxide testing in our country, we could not include all patients in the study, even though their clinical findings were consistent. We conducted the study only on patients with a genetically confirmed diagnosis of PCD.</p><p>The strength of our study lies in being the first to evaluate functional, structural, and QOL parameters at the same time in children with PCD and in potentially leading the way for future research in this direction.</p><p>Pulmonary dysfunction and reduced HRQOL in children with PCD are closely related to the perceived burden of the disease. Although structural abnormalities seen on HRCT do not directly affect QoL scores, they correlate with functional impairment. In the long‐term follow‐up of children diagnosed with PCD, it can be said that PFT, imaging, and patient‐reported QoL outcomes play complementary roles. However, further research is required to elucidate the temporal relationships between structural lung damage, functional impairment, and QoL using longitudinal studies.</p></sec><sec id="ppul71705-sec-0220"><title>Author Contributions</title><p>
+<bold>Nesibe Hatun Sarıhan:</bold> conceptualization, investigation, writing – original draft, methodology, software, data curation, resources, formal analysis, visualization. <bold>Sinem Can Oksay:</bold> investigation, writing – review and editing, data curation, formal analysis, visualization, methodology, software. <bold>Sabriye Gülçin Bozbeyoğlu:</bold> methodology, data curation, software, resources. <bold>Saniye Girit:</bold> methodology, investigation, conceptualization, writing – original draft, writing – review and editing, formal analysis, data curation, supervision, resources, project administration, visualization.</p></sec><sec id="ppul71705-sec-0240"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec id="ppul71705-sec-0270"><title>Consent</title><p>Written informed consent was obtained from participants' parents, and appropriate participants received age‐appropriate assent. This study was presented as an e‐poster at the European Respiratory Society Congress 2024.</p></sec><sec sec-type="COI-statement" id="ppul71705-sec-0260"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="ppul71705-sec-0230"><title>Acknowledgments</title><p>We acknowledge that we employed ChatGPT 3.5 and 4 to assist us in refining the clarity of our writing while developing the draft of this case report. We always maintained continuous human oversight (editing‐revising) and verified the artificial intelligence‐generated output. We never used AI to find, locate, or review the literature or resources, summarize the articles, analyze the selected articles, or synthesize the findings. The authors completed all analyses with higher‐level efforts.</p></ack><sec sec-type="data-availability" id="ppul71705-sec-0290"><title>Data Availability Statement</title><p>The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions. The data supporting this study's findings are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.</p></sec><ref-list content-type="cited-references" id="ppul71705-bibl-0001"><title>References</title><ref id="ppul71705-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul71705-cit-0001">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Akgül Erdal</surname>
+</string-name> and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Uğur Özçelik</surname>
+</string-name>, “<article-title>Primer Siliyer Diskinezide Güncel Tedaviler. Rimer Siliyer Diskine‐Zide Güncel Yaklaşımlar 1 Baskı Ankara</article-title>,” <source>Türkiye Klinikleri</source>
+<volume>56</volume> (<year>2022</year>): <elocation-id>62</elocation-id>.</mixed-citation></ref><ref id="ppul71705-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul71705-cit-0002">
+<string-name name-style="western">
+<given-names>V. A.</given-names>
+<surname>Ferraro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Castaldo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Tonazzo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zanconato</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Carraro</surname>
+</string-name>, “<article-title>Lung Function in Children With Primary Ciliary Dyskinesia</article-title>,” <source>Children</source>
+<volume>10</volume>, no. <issue>2</issue> (<year>2023</year>): <elocation-id>290</elocation-id>, <pub-id pub-id-type="doi">10.3390/children10020290</pub-id>.<pub-id pub-id-type="pmid">36832419</pub-id>
+<pub-id pub-id-type="pmcid">PMC9955480</pub-id></mixed-citation></ref><ref id="ppul71705-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul71705-cit-0003">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Barbato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Frischer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. E.</given-names>
+<surname>Kuehni</surname>
+</string-name>, et al., “<article-title>Primary Ciliary Dyskinesia: A Consensus Statement on Diagnostic and Treatment Approaches in Children</article-title>,” <source>European Respiratory Journal</source>
+<volume>34</volume>, no. <issue>6</issue> (<year>2009</year>): <fpage>1264</fpage>–<lpage>1276</lpage>, <pub-id pub-id-type="doi">10.1183/09031936.00176608</pub-id>.<pub-id pub-id-type="pmid">19948909</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul71705-cit-0004">
+<string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Zariwala</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Knowles</surname>
+</string-name>, “<article-title>Primary Ciliary Dyskinesia: Improving the Diagnostic Approach</article-title>,” <source>Current Opinion in Pediatrics</source>
+<volume>21</volume> (<year>2009</year>): <fpage>320</fpage>–<lpage>325</lpage>, <pub-id pub-id-type="doi">10.1097/MOP.0b013e328329cddb</pub-id>.<pub-id pub-id-type="pmid">19300264</pub-id>
+<pub-id pub-id-type="pmcid">PMC3665363</pub-id></mixed-citation></ref><ref id="ppul71705-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul71705-cit-0005">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Behan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Rubbo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Dunn Galvin</surname>
+</string-name>, “<article-title>The Patient's Experience of Primary Ciliary Dyskinesia: A Systematic Review</article-title>,” <source>Quality of Life Research</source>
+<volume>26</volume>, no. <issue>9</issue> (<year>2017</year>): <fpage>2265</fpage>–<lpage>2285</lpage>, <pub-id pub-id-type="doi">10.1007/s11136-017-1564-y</pub-id>.<pub-id pub-id-type="pmid">28361274</pub-id>
+<pub-id pub-id-type="pmcid">PMC5548843</pub-id></mixed-citation></ref><ref id="ppul71705-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul71705-cit-0006">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Behan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Dunn Galvin</surname>
+</string-name>, et al., “<article-title>A Quality‐of‐Life Measure for Adults With Primary Ciliary Dyskinesia: QOL‐PCD</article-title>,” <source>European Respiratory Journal</source>
+<volume>46</volume>, no. <issue>2</issue> (<year>2015</year>): <fpage>375</fpage>–<lpage>383</lpage>, <pub-id pub-id-type="doi">10.1183/09031936.00216214</pub-id>.<pub-id pub-id-type="pmid">25976687</pub-id>
+<pub-id pub-id-type="pmcid">PMC4522020</pub-id></mixed-citation></ref><ref id="ppul71705-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul71705-cit-0007">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Behan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Dell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Quittner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Hogg</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, “<article-title>Validation of Pediatric Health‐Related Quality of Life Instruments for Primary Ciliary Dyskinesia (QOL‐PCD)</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>54</volume>, no. <issue>12</issue> (<year>2019</year>): <fpage>2011</fpage>–<lpage>2020</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.24507</pub-id>.<pub-id pub-id-type="pmid">31475479</pub-id>
+<pub-id pub-id-type="pmcid">PMC6851410</pub-id></mixed-citation></ref><ref id="ppul71705-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul71705-cit-0008">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shapiro</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, “<article-title>ERS and ATS Diagnostic Guidelines for Primary Ciliary Dyskinesia: Similarities and Differences in Approach to Diagnosis</article-title>,” <source>European Respiratory Journal</source>
+<volume>54</volume>, no. <issue>3</issue> (<year>2019</year>): <elocation-id>1901066</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.01066-2019</pub-id>.<pub-id pub-id-type="pmid">31488586</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul71705-cit-0009">
+<string-name name-style="western">
+<given-names>B. L.</given-names>
+<surname>Graham</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Steenbruggen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Miller</surname>
+</string-name>, et al., “<article-title>Standardization of Spirometry 2019 Update. An Official American Thoracic Society and European Respiratory Society Technical Statement</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>200</volume>, no. <issue>8</issue> (<year>2019</year>): <fpage>e70</fpage>–<lpage>e88</lpage>, <pub-id pub-id-type="doi">10.1164/rccm.201908-1590ST</pub-id>.<pub-id pub-id-type="pmid">31613151</pub-id>
+<pub-id pub-id-type="pmcid">PMC6794117</pub-id></mixed-citation></ref><ref id="ppul71705-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul71705-cit-0010">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Stanojevic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Kaminsky</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Miller</surname>
+</string-name>, et al., “<article-title>ERS/ATS Technical Standard on Interpretive Strategies for Routine Lung Function Tests</article-title>,” <source>European Respiratory Journal</source>
+<volume>60</volume>, no. <issue>1</issue> (<year>2022</year>): <elocation-id>2101499</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.01499-2021</pub-id>.<pub-id pub-id-type="pmid">34949706</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0011"><label>11</label><mixed-citation publication-type="miscellaneous" id="ppul71705-cit-0011">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bhalla</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Turcios</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Aponte</surname>
+</string-name>, et al. Cystic Fibrosis: Scoring System With Thin‐Section CT. <year>1991</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1148/radiology.179.3.2027992</pub-id><pub-id pub-id-type="pmid">2027992</pub-id></mixed-citation></ref><ref id="ppul71705-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul71705-cit-0012">
+<string-name name-style="western">
+<given-names>P. W.</given-names>
+<surname>Jones</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. H.</given-names>
+<surname>Quirk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Baveystock</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Littlejohns</surname>
+</string-name>, “<article-title>A Self‐Complete Measure of Health Status for Chronic Airflow Limitation: The St. George's Respiratory Questionnaire</article-title>,” <source>American Review of Respiratory Disease</source>
+<volume>145</volume>, no. <issue>6</issue> (<year>1992</year>): <fpage>1321</fpage>–<lpage>1327</lpage>, <pub-id pub-id-type="doi">10.1164/ajrccm/145.6.1321</pub-id>.<pub-id pub-id-type="pmid">1595997</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul71705-cit-0013">
+<string-name name-style="western">
+<given-names>C. B.</given-names>
+<surname>Wilson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. W.</given-names>
+<surname>Jones</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>O'leary</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Cole</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Wilson</surname>
+</string-name>, “<article-title>Validation of the St. George's Respiratory Questionnaire in Bronchiectasis</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>156</volume>, no. <issue>2</issue> (<year>1997</year>): <fpage>536</fpage>–<lpage>541</lpage>, <pub-id pub-id-type="doi">10.1164/ajrccm.156.2.9607083</pub-id>.<pub-id pub-id-type="pmid">9279236</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul71705-cit-0014">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pifferi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Di Cicco</surname>
+</string-name>, et al., “<article-title>Health‐Related Quality of Life and Unmet Needs in Patients With Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>35</volume>, no. <issue>4</issue> (<year>2010</year>): <fpage>787</fpage>–<lpage>794</lpage>, <pub-id pub-id-type="doi">10.1183/09031936.00051509</pub-id>.<pub-id pub-id-type="pmid">19797134</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul71705-cit-0015">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Gokdemir</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hamzah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Erdem</surname>
+</string-name>, et al., “<article-title>Quality of Life in Children With Non‐Cystic‐Fibrosis Bronchiectasis</article-title>,” <source>Respiration; International Review of Thoracic Diseases</source>
+<volume>88</volume>, no. <issue>1</issue> (<year>2014</year>): <fpage>46</fpage>–<lpage>51</lpage>, <pub-id pub-id-type="doi">10.1159/000360297</pub-id>.<pub-id pub-id-type="pmid">24820893</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0016"><label>16</label><mixed-citation publication-type="book" id="ppul71705-cit-0016">
+<string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Ware</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. K.</given-names>
+<surname>Snow</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kosinski</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Gandek</surname>
+</string-name>, <source>SF‐36 Health Survey Manuel &amp; Interpretation Guide</source> (<publisher-name>New England Medical Center</publisher-name>, <year>1993</year>).</mixed-citation></ref><ref id="ppul71705-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul71705-cit-0017">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Maglione</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Montella</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Mirra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bruzzese</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Santamaria</surname>
+</string-name>, “<article-title>Long‐Term Assessment of Quality of Life in Primary Ciliary Dyskinesia</article-title>,” <source>Chest</source>
+<volume>146</volume>, no. <issue>6</issue> (<year>2014</year>): <fpage>e232</fpage>–<lpage>e233</lpage>, <pub-id pub-id-type="doi">10.1378/chest.14-1002</pub-id>.<pub-id pub-id-type="pmid">25451376</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul71705-cit-0018">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Benjamini</surname>
+</string-name> and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Hochberg</surname>
+</string-name>, “<article-title>Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing</article-title>,” <source>Journal of the Royal Statistical Society Series B: Statistical Methodology</source>
+<volume>57</volume>, no. <issue>1</issue> (<year>1995</year>): <fpage>289</fpage>–<lpage>300</lpage>, <pub-id pub-id-type="doi">10.1111/j.2517-6161.1995.tb02031.x</pub-id>.</mixed-citation></ref><ref id="ppul71705-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul71705-cit-0019">
+<string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rosenfeld</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Lee</surname>
+</string-name>, et al., “<article-title>Primary Ciliary Dyskinesia: Longitudinal Study of Lung Disease by Ultrastructure Defect and Genotype</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>199</volume>, no. <issue>2</issue> (<year>2019</year>): <fpage>190</fpage>–<lpage>198</lpage>, <pub-id pub-id-type="doi">10.1164/rccm.201803-0548OC</pub-id>.<pub-id pub-id-type="pmid">30067075</pub-id>
+<pub-id pub-id-type="pmcid">PMC6353004</pub-id></mixed-citation></ref><ref id="ppul71705-bib-0020"><label>20</label><mixed-citation publication-type="book" id="ppul71705-cit-0020">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Jose</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Meier</surname>
+</string-name>, et al., “<article-title>Lung Function of Patients With Primary Ciliary Dyskinesia: A Systematic Review,” In: 7.6 Paediatric Respiratory Epidemiology</article-title> (<publisher-name>European Respiratory Society</publisher-name>, <year>2015</year>), <elocation-id>PA4518</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.congress-2015.PA4518</pub-id>.</mixed-citation></ref><ref id="ppul71705-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul71705-cit-0021">
+<string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Halbeisen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>Spycher</surname>
+</string-name>, et al., “<article-title>Lung Function in Patients With Primary Ciliary Dyskinesia: An iPCD Cohort Study</article-title>,” <source>European Respiratory Journal</source>
+<volume>52</volume>, no. <issue>2</issue> (<year>2018</year>): <elocation-id>1801040</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.01040-2018</pub-id>.<pub-id pub-id-type="pmid">30049738</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul71705-cit-0022">
+<string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Halbeisen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Jose</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>de Jong</surname>
+</string-name>, et al., “<article-title>Spirometric Indices in Primary Ciliary Dyskinesia: Systematic Review and Meta‐Analysis</article-title>,” <source>ERJ Open Research</source>
+<volume>5</volume>, no. <issue>2</issue> (<year>2019</year>): <elocation-id>00231‐2018</elocation-id>, <pub-id pub-id-type="doi">10.1183/23120541.00231-2018</pub-id>.<pub-id pub-id-type="pmid">31111042</pub-id>
+<pub-id pub-id-type="pmcid">PMC6513038</pub-id></mixed-citation></ref><ref id="ppul71705-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul71705-cit-0023">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Asfuroglu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ramasli Gursoy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Sismanlar Eyuboglu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Aslan</surname>
+</string-name>, “<article-title>Evaluation of Age at Diagnosis and Clinical Findings of Children With Primary Ciliary Dyskinesia</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>56</volume>, no. <issue>8</issue> (<year>2021</year>): <fpage>2717</fpage>–<lpage>2723</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.25533</pub-id>.<pub-id pub-id-type="pmid">34133086</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul71705-cit-0024">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gatt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shaw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Kritzinger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Solomon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dell</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ratjen</surname>
+</string-name>, “<article-title>The Impact of Age of Diagnosis in Children With Primary Ciliary Dyskinesia</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>22</volume>, no. <issue>2</issue> (<year>2025</year>): <fpage>208</fpage>–<lpage>215</lpage>, <pub-id pub-id-type="doi">10.1513/AnnalsATS.202403-230OC</pub-id>.<pub-id pub-id-type="pmid">39269367</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul71705-cit-0025">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>MacNeill</surname>
+</string-name>, et al., “<article-title>A Longitudinal Study Characterising a Large Adult Primary Ciliary Dyskinesia Population</article-title>,” <source>European Respiratory Journal</source>
+<volume>48</volume>, no. <issue>2</issue> (<year>2016</year>): <fpage>441</fpage>–<lpage>450</lpage>, <pub-id pub-id-type="doi">10.1183/13993003.00209-2016</pub-id>.<pub-id pub-id-type="pmid">27288033</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="ppul71705-cit-0026">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pifferi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Pioggia</surname>
+</string-name>, et al., “<article-title>Evaluation of Pulmonary Disease Using Static Lung Volumes in Primary Ciliary Dyskinesia</article-title>,” <source>Thorax</source>
+<volume>67</volume> (<year>2023</year>): <elocation-id>137</elocation-id>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://thorax.bmj.com/content/67/11/993.long" ext-link-type="uri">https://thorax.bmj.com/content/67/11/993.long</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2011-200137</pub-id><pub-id pub-id-type="pmid">22771515</pub-id></mixed-citation></ref><ref id="ppul71705-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="ppul71705-cit-0027">
+<string-name name-style="western">
+<given-names>M. L.</given-names>
+<surname>Magnin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Cros</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Beydon</surname>
+</string-name>, et al., “<article-title>Longitudinal Lung Function and Structural Changes in Children With Primary Ciliary Dyskinesia</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>47</volume>, no. <issue>8</issue> (<year>2012</year>): <fpage>816</fpage>–<lpage>825</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.22577</pub-id>.<pub-id pub-id-type="pmid">22570319</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="ppul71705-cit-0028">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Santamaria</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Montella</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. A. W. M.</given-names>
+<surname>Tiddens</surname>
+</string-name>, et al., “<article-title>Structural and Functional Lung Disease in Primary Ciliary Dyskinesia</article-title>,” <source>Chest</source>
+<volume>134</volume>, no. <issue>2</issue> (<year>2008</year>): <fpage>351</fpage>–<lpage>357</lpage>, <pub-id pub-id-type="doi">10.1378/chest.07-2812</pub-id>.<pub-id pub-id-type="pmid">18403663</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="ppul71705-cit-0029">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pifferi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Montemurro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Cangiotti</surname>
+</string-name>, et al., “<article-title>Simplified Cell Culture Method for the Diagnosis of Atypical Primary Ciliary Dyskinesia</article-title>,” <source>Thorax</source>
+<volume>64</volume>, no. <issue>12</issue> (<year>2009</year>): <fpage>1077</fpage>–<lpage>1081</lpage>, <pub-id pub-id-type="doi">10.1136/thx.2008.110940</pub-id>.<pub-id pub-id-type="pmid">19770168</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="ppul71705-cit-0030">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Carlén</surname>
+</string-name> and <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Stenram</surname>
+</string-name>, “<article-title>Ultrastructural Diagnosis in the Immotile Cilia Syndrome</article-title>,” <source>Ultrastructural Pathology</source>
+<volume>11</volume>, no. <issue>5–6</issue> (<year>1987</year>): <fpage>653</fpage>–<lpage>658</lpage>, <pub-id pub-id-type="doi">10.3109/01913128709048451</pub-id>.<pub-id pub-id-type="pmid">3686705</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="ppul71705-cit-0031">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Maglione</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Montella</surname>
+</string-name>, et al., “<article-title>Progression of Lung Disease in Primary Ciliary Dyskinesia: Is Spirometry Less Accurate Than CT?</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>47</volume>, no. <issue>5</issue> (<year>2012</year>): <fpage>498</fpage>–<lpage>504</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.21569</pub-id>.<pub-id pub-id-type="pmid">22006708</pub-id>
+</mixed-citation></ref><ref id="ppul71705-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="ppul71705-cit-0032">
+<string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Sagel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Campisi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Dell</surname>
+</string-name>, “<article-title>Update of Respiratory Tract Disease in Children With Primary Ciliary Dyskinesia</article-title>,” <source>Proceedings of the American Thoracic Society</source>
+<volume>8</volume>, no. <issue>5</issue> (<year>2011</year>): <fpage>438</fpage>–<lpage>443</lpage>, <pub-id pub-id-type="doi">10.1513/PATS.201103-024SD</pub-id>.<pub-id pub-id-type="pmid">21926396</pub-id>
+<pub-id pub-id-type="pmcid">PMC3209579</pub-id></mixed-citation></ref><ref id="ppul71705-bib-0033"><label>33</label><mixed-citation publication-type="book" id="ppul71705-cit-0033">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Atag</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Ergenekon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Bas Ikizoğlu</surname>
+</string-name>, et al., “<part-title>The effect of Conventional Chest Physiotherapy and Vibratory Positive Pressure Therapy System on Lung Clearance Index and Spirometry in Patients With Primary Ciliary Dyskinesia</part-title>.” <source>Paediatric Respiratory Epidemiology</source> (<publisher-name>European Respiratory Society</publisher-name>, <year>2018</year>), <elocation-id>PA4672</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.congress-2018.PA4672</pub-id>.</mixed-citation></ref></ref-list></back></article>

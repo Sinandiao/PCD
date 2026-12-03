@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Empowering limited-resource countries: collaborating with expert centers for diagnosis of primary ciliary dyskinesia |\n| PMID                       | 40182617 |\n| DOI                        | 10.3389/fmolb.2025.1547152 |\n| Publication year           | 2025 |\n| Country                    | Turkey (Marmara University) / Germany (University of Münster collaboration) |\n| Study design               | Observational study / Diagnostic accuracy assessment |\n| Total study population     | 19 PCD-suspected individuals + 5 healthy controls |\n| PCD population             | 19 (suspected/confirmed via IF/genetics) |\n| Non-PCD/control population | 5 healthy controls |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides a detailed table (Table 2) listing 19 individual patients with unique identifiers, demographic data, specific clinical phenotypes, diagnostic test results (nNO, HSVM, IF), and genetic variants. Individual patient-level linkage is explicit and reliable. |\n| Main limitation               | Some patients have 'No known mutation' or inconclusive genetic results; TEM data is not reported individually. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 19                                      | Table 2 (ID column) |\n| Age                 | Yes          | Individual | 19                                      | Table 2 (Gender/Age column) |\n| Sex                 | Yes          | Individual | 19                                      | Table 2 (Gender/Age column) |\n| Birth history       | Partial      | Individual | 19 (Consanguinity/NRDS status)          | Table 2 (Cons, nRDS columns) |\n| Clinical phenotypes | Yes          | Individual | 19                                      | Table 2 (BE, Situs, Rhinitis, Otitis/Sinusitis columns) |\n| Neonatal history    | Yes          | Individual | 19                                      | Table 2 (nRDS column) |\n| Situs abnormalities | Yes          | Individual | 19                                      | Table 2 (Situs inversus totalis column) |\n| nNO                 | Yes          | Individual | 17 (2 NA)                               | Table 2 (Nasal NO column) |\n| TEM                 | No           | Not reported | 0                                       | Methods mention IF/HSVM, no TEM table |\n| HSVM                | Yes          | Individual | 18 (1 NA)                               | Table 2 (HSVM findings column) |\n| IF                  | Yes          | Individual | 19                                      | Table 2 (IF staining column) |\n| Genetic variants    | Yes          | Individual | 19                                      | Table 2 (Genetic variant column) |\n| Final diagnosis     | Partial      | Mixed      | 19 (Clinical suspicion confirmed by IF/Genetics in subsets) | Results text & Table 2 |\n| Symptom onset       | No           | Not reported | 0                                       | Not explicitly listed per patient |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 19.\n2. Number of individually identifiable patients: 19.\n3. Number of patients with individual clinical phenotype information: 19.\n4. Number of patients with individual diagnostic information: 19.\n5. Number of patients with both individual clinical and diagnostic information: 19.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 19 (PICADAR scores and symptoms are provided).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"TABLE 2 Characteristics of PCD-suspected individuals (n:19)... ID\" | Table 2 | Each row represents a distinct patient with a unique code (e.g., AG, TS, HAA). |\n| Clinical Phenotype Linkage | \"AG... M/15... BE +... Situs -... PICADAR 7\" | Table 2 | Specific respiratory and laterality findings are linked to patient AG. |\n| Diagnostic Linkage | \"HAA... Nasal NO 90... IF staining No ciliated cells... HSVM Immotile\" | Table 2 | Multiple diagnostic modalities are linked to patient HAA. |\n| Genetic Linkage | \"ÖY... DNAH5 het. c. 9106-1G>A... IF staining DNAH5 absent\" | Table 2 | Genetic variant and corresponding protein absence are linked to patient ÖY. |\n| Group vs Individual | \"Three cases (15.7%) showed an absence of DNAH5... (CB, ÖG, and ÖY)\" | Results | Confirms that aggregate statistics refer to specific individuals identified in the table. |\n\n### Section 6. Supplementary materials\n\n- Whether supplementary materials are mentioned: Yes (Data availability statement mentions \"Supplementary Material\").\n- Whether their actual contents are included in the Markdown: No.\n- Whether additional patient-level information may be available: Possibly raw images or extended genetic data, but Table 2 appears comprehensive for clinical/diagnostic variables.\n- Whether the current classification may need revision after supplementary material review: Unlikely to change from A1, as core patient-level data is already present in the main text tables.\n\n### Section 7. Final recommendation\n\nPriority 1: Suitable for detailed patient-level clinical data extraction.\nReason: The study provides a structured table with unique patient IDs, linking demographics, detailed clinical phenotypes (including neonatal history and situs), quantitative diagnostic values (nNO), qualitative diagnostic results (IF, HSVM), and genetic variants for each individual.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Empowering limited-resource countries: collaborating with expert centers for diagnosis of primary ciliary dyskinesia",
+    "doi": "10.3389/fmolb.2025.1547152",
+    "pmid": "40182617",
+    "publication_year": 2025,
+    "country": "Turkey",
+    "study_design": "Observational study / Diagnostic accuracy assessment",
+    "study_population": {
+      "total_population": 24,
+      "pcd_population": 19,
+      "non_pcd_population": null,
+      "control_population": 5
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article contains a detailed table (Table 2) providing individual-level data for 19 patients, including unique identifiers, demographics, clinical phenotypes, diagnostic test results (nNO, HSVM, IF), and genetic variants. Linkage between patient identity and all data points is explicit.",
+      "main_limitation": "TEM data is not reported at the individual level. Some patients lack definitive genetic diagnoses ('No known mutation').",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 19,
+      "patients_with_individual_phenotypes": 19,
+      "patients_with_individual_diagnostic_data": 19,
+      "patients_with_linked_clinical_and_diagnostic_data": 19,
+      "patients_with_pre_diagnostic_information": 19
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 19
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 19
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 19
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 19
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 17
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 18
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 19
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 19
+      },
+      "final_diagnosis": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": 19
+      },
+      "temporal_information": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 2 lists PICADAR scores and clinical symptoms (rhinitis, otitis, etc.) for each patient prior to or alongside diagnostic confirmation.",
+      "limitations": "Exact age at symptom onset is not reported, only current age and presence of neonatal distress."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "TABLE 2 Characteristics of PCD-suspected individuals (n:19). | ID | Gender/Age (year) ...",
+        "section_or_table": "Table 2",
+        "interpretation": "Unique alphanumeric codes (AG, TS, etc.) identify individual patients."
+      },
+      {
+        "judgment": "Clinical phenotype linkage",
+        "original_text": "AG | M/15 | + | 15 | − | + | + | + | − | 7 | RSPH4A hom...",
+        "section_or_table": "Table 2",
+        "interpretation": "Patient AG has specific values for consanguinity, nNO, situs, bronchiectasis, rhinitis, otitis, and PICADAR score."
+      },
+      {
+        "judgment": "Diagnostic linkage",
+        "original_text": "HAA | M/11 | + | 90 | − | − | + | + | − | 7 | CCNO hom... | No ciliated cells | Immotile",
+        "section_or_table": "Table 2",
+        "interpretation": "Patient HAA's genetic result (CCNO), IF finding (no cilia), and HSVM finding (immotile) are linked to the same ID."
+      },
+      {
+        "judgment": "Group to individual mapping",
+        "original_text": "DNAH5 was completely absent in three cases (15.7%) (CB, ÖG, and ÖY)",
+        "section_or_table": "Results",
+        "interpretation": "Confirms that the aggregate statistic refers to specific individuals listed in Table 2."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality patient-level data with clear linkage between demographics, clinical phenotypes, multiple diagnostic modalities (nNO, HSVM, IF), and genetics for 19 individuals."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "40182617",
+    "model": "qwen3.8-flash",
+    "content_sha256": "8d2ba607bebad3a8c2dfe8a189875de063f90cc5b351777c732ae85791f24ce5",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:27.823288+00:00"
+  }
+}

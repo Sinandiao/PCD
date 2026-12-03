@@ -1,0 +1,152 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Mutations in CFAP47, a previously reported MMAF causative gene, also contribute to the respiratory defects in patients with PCD |\n| PMID                       | 37723893 |\n| DOI                        | 10.1002/mgg3.2278 |\n| Publication year           | 2023 |\n| Country                    | China (Han Chinese patients) |\n| Study design               | Case series / Genetic study |\n| Total study population     | 2 PCD individuals + controls |\n| PCD population             | 2 |\n| Non-PCD/control population | Not specified (mentioned as \"a control individual\" for specific tests) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed clinical histories, diagnostic test results (nNO, TEM, genetic sequencing), and demographic data for two distinct individuals (P1 and P2). Individual patient identifiers are used, and findings can be reliably linked to these specific patients. |\n| Main limitation               | Small sample size (N=2). Some supplementary data (Table S3, Figure S1) are referenced but not fully contained in the main text markdown, though key values are cited in the text. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Results 3.1       |\n| Age                 | Yes          | Individual | 2                                       | Results 3.1       |\n| Sex                 | Yes          | Individual | 2                                       | Results 3.1       |\n| Birth history       | Partial      | Individual | 1 (P2 explicitly; P1 implied by age/symptoms) | Results 3.1       |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Results 3.1       |\n| Neonatal history    | Partial      | Individual | 1 (P2 explicitly; P1 not explicitly stated as neonatal onset but symptoms since childhood) | Results 3.1       |\n| Situs abnormalities | No           | Individual | 0                                       | Discussion/Results (Not mentioned for P1/P2 specifically, only general PCD stats) |\n| nNO                 | Yes          | Individual | 1 (P1 value given; P2 not tested due to pandemic) | Results 3.1, Discussion |\n| TEM                 | Yes          | Individual | 1 (P1 described; P2 not collected)      | Results 3.5       |\n| HSVM                | No           | Individual | 0                                       | Not reported      |\n| IF                  | Yes          | Individual | 1 (P1 sperm IF described)               | Results 3.4       |\n| Genetic variants    | Yes          | Individual | 2                                       | Results 3.2, Table 1 |\n| Final diagnosis     | Yes          | Individual | 2                                       | Results 3.1, Discussion |\n| Symptom onset       | Yes          | Individual | 2                                       | Results 3.1       |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 2.\n2. **Number of individually identifiable patients:** 2 (P1 and P2).\n3. **Number of patients with individual clinical phenotype information:** 2.\n4. **Number of patients with individual diagnostic information:** 2 (Genetics for both; TEM/nNO for P1; Clinical suspicion/Infertility for P2).\n5. **Number of patients with both individual clinical and diagnostic information:** 2.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 2.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"The P1 was a 37-year-old man...\" / \"The proband of family 2 (P2)...\" | Results 3.1 | Distinct patient identifiers P1 and P2 are used throughout the text. |\n| Clinical Phenotype (P1) | \"recurrent productive cough for 28 years... otitis media... chronic sinusitis... bronchiectasis... FEV1 16.9%... nNO is far below the value of 25.8 nL/min.\" | Results 3.1 | Detailed respiratory and ENT history, lung function, and nNO value attributed to P1. |\n| Clinical Phenotype (P2) | \"recurrent productive cough for nearly 40 years... chronic sinusitis and otitis media... bronchiectasis... asthenospermia... persistent productive cough and nasal congestion since his infant time.\" | Results 3.1 | Detailed respiratory and ENT history, infertility status, and early onset attributed to P2. |\n| Genetic Data (P1) | \"identified two hemizygous missense variants... c.8786C > A: p.Pro2929Gln... in these two patients... P1... harbors the c.8786C > A\" | Results 3.2, 3.4 | Specific variant linked to P1. |\n| Genetic Data (P2) | \"c.4316A > T: p.Asn1439Ile... To further validate the pathogenicity of the c.4316A > T... identified in P2.\" | Results 3.2, 3.4 | Specific variant linked to P2. |\n| Diagnostic Linkage (P1) | \"Electron microscopy of bronchial mucosal biopsy showed that the number of cilia was significantly reduced... PCD was diagnosed based on his respiratory symptoms and electron microscope findings.\" | Results 3.1 | TEM findings linked to P1's diagnosis. |\n| Diagnostic Linkage (P2) | \"Combining all respiratory symptoms including bronchiectasis, otitis media, sinusitis with infertility, PCD was highly suspected.\" | Results 3.1 | Diagnosis based on clinical features and genetics (no TEM/nNO for P2). |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Data S1, Table S1, S2, S3, Figure S1).\n- **Content included in Markdown:** No, only references to them.\n- **Additional patient-level information may be available:** Yes, likely detailed pulmonary function tables (S3) and additional genetic/structural analysis figures (S1).\n- **Current classification revision needed:** No, the main text contains sufficient patient-level data for A1 classification.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides rich, individualized clinical narratives, specific diagnostic test values (nNO, spirometry percentages), and clear genotype-phenotype correlations for two distinct patients.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Mutations in CFAP47, a previously reported MMAF causative gene, also contribute to the respiratory defects in patients with PCD",
+    "doi": "10.1002/mgg3.2278",
+    "pmid": "37723893",
+    "publication_year": 2023,
+    "country": "China",
+    "study_design": "Case series",
+    "study_population": {
+      "total_population": 2,
+      "pcd_population": 2,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Two individual patients (P1, P2) are clearly distinguished with detailed clinical histories, demographic data, and specific diagnostic findings (genetic variants, nNO, TEM) attributable to each patient.",
+      "main_limitation": "Small cohort size (N=2); some supplementary data not present in markdown.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "situs_abnormalities": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "TEM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Detailed symptom onset ages and durations provided for both P1 and P2 prior to final diagnosis.",
+      "limitations": "None significant for the purpose of identifying pre-diagnostic features."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient P1 identification and demographics",
+        "original_text": "The P1 was a 37-year-old man who came to PUMCH in 2020 due to recurrent productive cough for 28 years...",
+        "section_or_table": "Results 3.1",
+        "interpretation": "Explicit identifier P1, age, sex, and symptom duration provided."
+      },
+      {
+        "judgment": "Patient P2 identification and demographics",
+        "original_text": "The proband of family 2 (P2) came to PUMCH due to recurrent productive cough for nearly 40 years in 2014.",
+        "section_or_table": "Results 3.1",
+        "interpretation": "Explicit identifier P2, symptom duration provided."
+      },
+      {
+        "judgment": "P1 Diagnostic Data (nNO)",
+        "original_text": "nNO is far below the value of 25.8 nL/min.",
+        "section_or_table": "Results 3.1",
+        "interpretation": "Specific nNO value linked to P1."
+      },
+      {
+        "judgment": "P1 Diagnostic Data (TEM)",
+        "original_text": "Electron microscopy of bronchial mucosal biopsy showed that the number of cilia was significantly reduced... in P1",
+        "section_or_table": "Results 3.1 / 3.5",
+        "interpretation": "TEM findings linked to P1."
+      },
+      {
+        "judgment": "Genetic Variants Linked to Patients",
+        "original_text": "We identified two hemizygous missense variants... c.8786C > A... in P1... c.4316A > T... in P2",
+        "section_or_table": "Results 3.2 / 3.4",
+        "interpretation": "Specific genetic variants are attributed to specific patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains high-quality, extractable patient-level data for two individuals, linking clinical phenotypes, diagnostic tests, and genetic results unambiguously."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "37723893",
+    "model": "qwen3.8-flash",
+    "content_sha256": "318aca695ac4e8ba163e969bd42587c3c431ed9372be4e22c43af5803bd79c8c",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:54:34.927681+00:00"
+  }
+}

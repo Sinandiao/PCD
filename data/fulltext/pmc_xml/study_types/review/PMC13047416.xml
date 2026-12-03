@@ -1,0 +1,1101 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul71574" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13047416</article-id><article-id pub-id-type="pmcid-ver">PMC13047416.1</article-id><article-id pub-id-type="pmcaid">13047416</article-id><article-id pub-id-type="pmcaiid">13047416</article-id><article-id pub-id-type="pmid">41928691</article-id><article-id pub-id-type="doi">10.1002/ppul.71574</article-id><article-id pub-id-type="publisher-id">PPUL71574</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review</subject></subj-group><subj-group subj-group-type="heading"><subject>Review</subject></subj-group></article-categories><title-group><article-title>The Value of Nasal Nitric Oxide Measurement in the Diagnosis of Primary Ciliary Dyskinesia</article-title></title-group><contrib-group><contrib id="ppul71574-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Haarman</surname><given-names initials="EG">Eric Gerardus</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1303-1423</contrib-id><xref rid="ppul71574-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>eg.haarman@amsterdamumc.nl</email></address></contrib><contrib id="ppul71574-cr-0002" contrib-type="author"><name name-style="western"><surname>Israëls</surname><given-names initials="J">Joël</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3954-5828</contrib-id><xref rid="ppul71574-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71574-cr-0003" contrib-type="author"><name name-style="western"><surname>Rutjes</surname><given-names initials="NW">Niels Willem</given-names></name><xref rid="ppul71574-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71574-cr-0004" contrib-type="author"><name name-style="western"><surname>Paff</surname><given-names initials="T">Tamara</given-names></name><xref rid="ppul71574-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib></contrib-group><aff id="ppul71574-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatric Pulmonology, Emma Children's Hospital</named-content>
+<institution>Amsterdam University Medical Center</institution>
+<city>Amsterdam</city>
+<country country="NL">The Netherlands</country>
+</aff><aff id="ppul71574-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatric Pulmonology, Wilhelmina Children's Hospital</named-content>
+<institution>University Medical Center Utrecht</institution>
+<city>Utrecht</city>
+<country country="NL">The Netherlands</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Eric Gerardus Haarman (<email>eg.haarman@amsterdamumc.nl</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>03</day><month>4</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>4</month><year>2026</year></pub-date><volume>61</volume><issue seq="20">4</issue><issue-id pub-id-type="pmc-issue-id">510865</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v61.4</issue-id><elocation-id>e71574</elocation-id><history><date date-type="rev-recd"><day>06</day><month>3</month><year>2026</year></date><date date-type="received"><day>05</day><month>12</month><year>2025</year></date><date date-type="accepted"><day>13</day><month>3</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>03</day><month>04</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>04</day><month>04</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-04-04 00:25:13.100"><day>04</day><month>04</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-61-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-61-0.pdf"/><abstract><title>ABSTRACT</title><p>Nasal nitric oxide (nNO) is widely used as a first‐line test in the diagnostic evaluation of primary ciliary dyskinesia (PCD). Although low nNO is characteristic of classic PCD forms, its diagnostic performance varies across age groups, measurement techniques, and genetic subtypes. This review summarizes current evidence on the diagnostic accuracy of nNO and its evolving position within PCD guidelines. In recent prospective referral cohorts using comprehensive diagnostic work‐ups, pooled sensitivity and specificity remain high, though slightly lower than in earlier, more selected cohorts. Previous European Respiratory Society (ERS) and American Thoracic Society (ATS) guidelines took different positions on the role of nNO, but the newly published joint ERS–ATS guideline harmonizes these approaches and recommends nNO as an important, though not stand‐alone, component of the diagnostic pathway. Growing recognition of PCD genotypes with preserved ultrastructure and relatively normal nNO values has broadened the clinical spectrum. In these individuals, as well as in patients classified as “probable PCD” (no genetic or electron microscopic confirmation), diagnostic performance is reduced, with greater overlap between PCD and non‐PCD populations. Age‐adjusted reference values improve discrimination but do not eliminate this overlap. Additional factors, including technique, cooperation, ambient NO, and infection status, further influence interpretation. In conclusion, PCD represents a heterogeneous spectrum of motile ciliopathies with substantial variation in ultrastructure, ciliary function, symptoms, and nNO. Given this heterogeneity, no single biomarker can be expected to perform uniformly across all subtypes. nNO should therefore be interpreted in conjunction with clinical features and complementary diagnostic tests.</p></abstract><kwd-group><kwd id="ppul71574-kwd-0001">diagnosis</kwd><kwd id="ppul71574-kwd-0002">diagnostic guideline</kwd><kwd id="ppul71574-kwd-0003">nasal nitric oxide</kwd><kwd id="ppul71574-kwd-0004">primary ciliary dyskinesia</kwd></kwd-group><counts><fig-count count="0"/><table-count count="2"/><page-count count="9"/><word-count count="7432"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>April 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.3 mode:remove_FC converted:03.04.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="ppul71574-sec-0010"><label>1</label><title>Introduction</title><p>Primary ciliary dyskinesia (PCD) is a rare, genetically inherited disorder of motile cilia that leads to impaired mucociliary clearance and progressive airway disease [<xref rid="ppul71574-bib-0001" ref-type="bibr">1</xref>]. Symptoms often begin in early life, including neonatal respiratory distress, chronic nasal congestion, persistent wet cough, and recurrent otitis media. Without timely recognition, ongoing inflammation and infection may result in bronchiectasis and long‐term decline in respiratory health and quality of life [<xref rid="ppul71574-bib-0002" ref-type="bibr">2</xref>, <xref rid="ppul71574-bib-0003" ref-type="bibr">3</xref>, <xref rid="ppul71574-bib-0004" ref-type="bibr">4</xref>]. Clinical heterogeneity, with symptoms that overlap other respiratory conditions, especially early in life, contributes to diagnostic delay and underscores the need for clinical awareness and structured diagnostic pathways.</p><p>PCD diagnosis requires a multimodal approach that integrates clinical assessment with functional evaluation of ciliary motility, ultrastructural analysis, and genetic testing. Recent European Respiratory Society (ERS) and American Thoracic Society (ATS) guidelines emphasize the importance of such an integrated strategy and highlight the need for timely referral to specialized centers to ensure accurate evaluation [<xref rid="ppul71574-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71574-bib-0006" ref-type="bibr">6</xref>, <xref rid="ppul71574-bib-0007" ref-type="bibr">7</xref>]. Within this diagnostic framework, nasal nitric oxide (nNO) measurement has become an important first‐line tool. nNO is often low in individuals with PCD, and the test is non‐invasive, rapid, relatively inexpensive, and feasible in cooperative children aged ≥ 5 years [<xref rid="ppul71574-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71574-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71574-bib-0010" ref-type="bibr">10</xref>]. Since the first description of markedly reduced nNO levels in individuals with PCD, numerous studies have explored its diagnostic value, leading to successive guideline recommendations from the ATS and ERS, and more recently, to a joint ERS–ATS guideline. These developments have paralleled a rapidly expanding understanding of the genetic architecture of PCD, with a growing number of causal genes identified, each associated with diverse functional defects, clinical phenotypes, and biomarker profiles, including variable nNO production. In this review, we outline key technical aspects of nNO measurement, summarize the strengths and limitations of the test, and discuss the major studies that have shaped current guideline recommendations. Finally, we examine nNO patterns across recently described genetic subtypes and consider the evolving role of nNO within the broader diagnostic framework for PCD.</p><sec id="ppul71574-sec-0020"><label>1.1</label><title>Search Methodology</title><p>A structured search was performed to identify relevant studies. Details of the databases consulted, search terms used, and complete search strings are provided in Supporting Information <xref rid="ppul71574-suppl-0001" ref-type="supplementary-material">1</xref>.</p></sec><sec id="ppul71574-sec-0030"><label>1.2</label><title>Biological Background of Nasal Nitric Oxide</title><p>Nitric oxide (NO) is a small inorganic free‐radical gas produced from <sc>l</sc>‐arginine by the nitric oxide synthase (NOS) family [<xref rid="ppul71574-bib-0011" ref-type="bibr">11</xref>]. Although NO has a wide range of physiological functions, its relevance here concerns its production and roles within the upper respiratory tract [<xref rid="ppul71574-bib-0012" ref-type="bibr">12</xref>]. The three NOS isoforms, endothelial (eNOS), neuronal (nNOS), and inducible (iNOS), are all expressed in airway tissues. Epithelial iNOS is generally considered the predominant contributor to NO generation in the upper airways and may form an important component of innate mucosal defence [<xref rid="ppul71574-bib-0012" ref-type="bibr">12</xref>, <xref rid="ppul71574-bib-0013" ref-type="bibr">13</xref>, <xref rid="ppul71574-bib-0014" ref-type="bibr">14</xref>]. Whereas eNOS and nNOS are Ca²⁺‐dependent and generate low, continuous NO output, iNOS is Ca²⁺‐independent and is transcriptionally induced by pro‐inflammatory cytokines and microbial stimuli [<xref rid="ppul71574-bib-0015" ref-type="bibr">15</xref>, <xref rid="ppul71574-bib-0016" ref-type="bibr">16</xref>]. The paranasal sinuses represent the dominant anatomical source of nasal NO. Early work demonstrated continuous NO production driven by abundant NOS2 expression in sinus epithelium, yielding concentrations one to two orders of magnitude higher than in the lower airways [<xref rid="ppul71574-bib-0013" ref-type="bibr">13</xref>]. Although sinus‐derived NO contributes substantially to measurable nasal NO (nNO), modelling and physiological studies indicate that direct transfer of sinus NO into the nasal cavity is limited by physiological and convection constraints. Sinus occlusion seems to lead to modest reductions in nNO [<xref rid="ppul71574-bib-0017" ref-type="bibr">17</xref>, <xref rid="ppul71574-bib-0018" ref-type="bibr">18</xref>]. These findings suggest that nasal epithelial NO also contributes to measured nNO. nNO output thus reflects a combined contribution from sinus and nasal mucosal surfaces, modulated by epithelial integrity and sinus ventilation.</p><p>Functionally, NO may play several key roles in maintaining airway homeostasis. It seems to enhance mucociliary clearance by increasing ciliary beat frequency [<xref rid="ppul71574-bib-0019" ref-type="bibr">19</xref>, <xref rid="ppul71574-bib-0020" ref-type="bibr">20</xref>], and may exert antimicrobial, antiviral, and immunological effects by impairing pathogen viability and modulating local immune responses [<xref rid="ppul71574-bib-0020" ref-type="bibr">20</xref>, <xref rid="ppul71574-bib-0021" ref-type="bibr">21</xref>]. Additional NO‐mediated processes relevant to the airway environment include regulation of local vascular tone and modulation of afferent neural pathways [<xref rid="ppul71574-bib-0022" ref-type="bibr">22</xref>]. Together, these functions position nasal NO as a central mediator of epithelial defense and sinonasal homeostasis.</p><p>nNO levels are characteristically low in primary ciliary dyskinesia (PCD), although partial overlap exists with other conditions such as cystic fibrosis and acute or chronic sinonasal inflammation [<xref rid="ppul71574-bib-0023" ref-type="bibr">23</xref>]. The mechanisms underlying profoundly reduced nNO in PCD are not fully understood, but several biological processes likely contribute. The hypothesis of impaired NO synthesis is supported by observations of reduced NOS2 expression in nasal epithelial cells and lower NO concentrations measured directly from sinuses lacking ciliated epithelium. Additional evidence includes elevated asymmetric dimethylarginine (ADMA), an endogenous nitric oxide synthase inhibitor, together with decreased nitrite and nitrate levels, the stable oxidation products of NO, and the positive association between residual ciliary beat frequency and higher nNO values [<xref rid="ppul71574-bib-0024" ref-type="bibr">24</xref>, <xref rid="ppul71574-bib-0025" ref-type="bibr">25</xref>, <xref rid="ppul71574-bib-0026" ref-type="bibr">26</xref>, <xref rid="ppul71574-bib-0027" ref-type="bibr">27</xref>]. Increased NO consumption may further reduce measurable nNO through oxidative reactions in stagnant mucus driven by reactive oxygen species [<xref rid="ppul71574-bib-0028" ref-type="bibr">28</xref>]. Impaired delivery of sinus‐derived NO into the nasal cavity, due to reduced sinus ventilation and entrapment of NO in poorly aerated sinus spaces, may also contribute [<xref rid="ppul71574-bib-0029" ref-type="bibr">29</xref>, <xref rid="ppul71574-bib-0030" ref-type="bibr">30</xref>]. In addition, structural abnormalities characteristic of PCD, including absent or hypoplastic paranasal sinuses, reduce the anatomical reservoir for sinus‐derived NO and may contribute to low nNO measurements [<xref rid="ppul71574-bib-0031" ref-type="bibr">31</xref>].</p></sec><sec id="ppul71574-sec-0040"><label>1.3</label><title>Technical Aspects of Nasal NO Measurements</title><p>Two main technologies are used for nNO measurement: chemiluminescence analyzers and electrochemical sensors. Chemiluminescence analyzers are considered the gold standard because of their high sensitivity and their real‐time graphical display of nNO output, which helps identify stable plateaus for accurate analysis [<xref rid="ppul71574-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71574-bib-0006" ref-type="bibr">6</xref>, <xref rid="ppul71574-bib-0032" ref-type="bibr">32</xref>]. Electrochemical devices are more affordable, portable, and easier to use, but generally less sensitive and slower in response. However, several studies suggest that they can provide clinically acceptable results if used with validated protocols [<xref rid="ppul71574-bib-0033" ref-type="bibr">33</xref>, <xref rid="ppul71574-bib-0034" ref-type="bibr">34</xref>].</p><p>Several sampling techniques are employed depending on the child's age and cooperation. The preferred technique in older cooperative children and adults is exhalation against resistance while gas is sampled from the nose, which induces reliable velum closure and thereby avoids contamination and dilution with air from the lower airways [<xref rid="ppul71574-bib-0035" ref-type="bibr">35</xref>]. This technique allows for highly reproducible readings and stable NO plateaus. However, it is not feasible in children under 5 years of age. In this younger group, breath holding (to achieve velum closure) or tidal breathing techniques are recommended, in which the child breathes quietly through the mouth while a nasal probe samples continuously at a fixed flow rate. (typically 0.3 L/min.) [<xref rid="ppul71574-bib-0036" ref-type="bibr">36</xref>]. Though values obtained by tidal breathing are somewhat lower, the discrimination between PCD and health remains relatively robust [<xref rid="ppul71574-bib-0036" ref-type="bibr">36</xref>].</p><p>Age influences nNO values [<xref rid="ppul71574-bib-0037" ref-type="bibr">37</xref>, <xref rid="ppul71574-bib-0038" ref-type="bibr">38</xref>, <xref rid="ppul71574-bib-0039" ref-type="bibr">39</xref>, <xref rid="ppul71574-bib-0040" ref-type="bibr">40</xref>, <xref rid="ppul71574-bib-0041" ref-type="bibr">41</xref>]. As shown by Marthin et al. (2018), median tidal‐breathing nNO in healthy infants increases by ~5.4% per month from 2 weeks to 2 years of age, rising from 46 ppb in newborns (&lt; 2 weeks) to 283 ppb at 2 years [<xref rid="ppul71574-bib-0037" ref-type="bibr">37</xref>]. This increase parallels sinus pneumatization and maturation of nasal epithelial function. Consequently, reference values and diagnostic cut‐offs must be age‐adjusted, particularly in the first years of life. The ERS guideline proposes cut‐offs of 30 nL/min for children 1–2 years of age and 44 nL/min for &gt; 2 years using tidal breathing, and 77 nL/min for children ≥ 5 years when nNo is measured during velum closure (achieved by exhalation against resistance or breath‐hold) at a sampling flow rate of 0.3 L/min [<xref rid="ppul71574-bib-0010" ref-type="bibr">10</xref>].</p><p>Respiratory tract infections (RTIs) significantly affect nNO readings. During RTIs, nNO can transiently fall by 70%–80%, reaching levels indistinguishable from those seen in PCD [<xref rid="ppul71574-bib-0037" ref-type="bibr">37</xref>]. This reduction likely results from mucosal inflammation and sinus blockage, which temporarily hinder NO diffusion. Therefore, nNO should be measured during infection‐free periods or, if possible, at least 2 weeks after an infection, and repeated if initial values are low [<xref rid="ppul71574-bib-0010" ref-type="bibr">10</xref>]. Beyond PCD, nNO can also be reduced in other conditions such as cystic fibrosis, chronic sinusitis, nasal polyposis, and diffuse panbronchiolitis. These diseases share a common pathophysiological feature of impaired sinus ventilation or chronic inflammation, leading to reduced NO output. To ensure reliability, both ERS and ATS recommend controlling for ambient NO (&lt; 10 ppb), verifying sampling flow accuracy, and using trained personnel to interpret signal quality [<xref rid="ppul71574-bib-0010" ref-type="bibr">10</xref>, <xref rid="ppul71574-bib-0035" ref-type="bibr">35</xref>].</p></sec><sec id="ppul71574-sec-0050"><label>1.4</label><title>Diagnostic Performance of Nasal NO in PCD‐Testing</title><p>Exhaled nitric oxide (NO) was first identified in humans by Gustafsson et al. in 1991 [<xref rid="ppul71574-bib-0042" ref-type="bibr">42</xref>]. Three years later, Lundberg et al. demonstrated a link between nasal NO (nNO) levels and primary ciliary dyskinesia (PCD), showing that affected patients had markedly reduced nNO concentrations [<xref rid="ppul71574-bib-0043" ref-type="bibr">43</xref>]. Since then, numerous studies have examined the diagnostic accuracy of nNO in identifying PCD.</p><p>Two major manuscripts were published in 2017 summarizing the most important studies addressing this issue, but using a different approach and thus including different studies with different results [<xref rid="ppul71574-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71574-bib-0009" ref-type="bibr">9</xref>].</p><p>One of the most comprehensive reviews on this topic was published by Shapiro and colleagues in 2017 that was performed as part of the development of the 2018 American Thoracic Society (ATS) diagnostic guideline for PCD [<xref rid="ppul71574-bib-0006" ref-type="bibr">6</xref>, <xref rid="ppul71574-bib-0009" ref-type="bibr">9</xref>]. Their objective was to systematically assess the utility of nNO measurement as a diagnostic tool for PCD, comparing it with the reference standard of transmission electron microscopy (TEM) evaluation of ciliary defects and/or the detection of biallelic mutations in known PCD genes. The review focused on studies involving cooperative patients, typically over 5 years of age, who had a high clinical suspicion of PCD based on a compatible phenotype. By ensuring that only patients with a confirmed diagnosis of PCD based on TEM and/or genetics were included, the authors aimed to eliminate any false positives and enhance the accuracy of their conclusions.</p><p>In total, 12 studies were included, encompassing 1,344 patients—514 with PCD and 830 without (Table <xref rid="ppul71574-tbl-0001" ref-type="table">1</xref>.). Using TEM alone or TEM combined with genetic testing as the reference standard, the meta‐analysis found that nNO had a summary sensitivity of 97.6% (92.7%–99.2%) and specificity of 96.0% (87.9%–98.7%). This corresponded to a positive likelihood ratio of 24.3 (7.6%–76.9) and a negative likelihood ratio of 0.03 (0.01–0.08), with a diagnostic odds ratio of 956.8 (141.2–6481.5).</p><table-wrap position="float" id="ppul71574-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Reported nasal nitric oxide (nNO) test characteristics in studies included in the meta‐analysis of Shapiro et al. [<xref rid="ppul71574-bib-0009" ref-type="bibr">9</xref>], ERS taskforce guideline [<xref rid="ppul71574-bib-0005" ref-type="bibr">5</xref>], and the most recent ERS‐ATS guideline [<xref rid="ppul71574-bib-0007" ref-type="bibr">7</xref>].</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Study</th><th align="center" valign="bottom" rowspan="1" colspan="1">Cut‐off (nL/min.)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Sensitivity</th><th align="center" valign="bottom" rowspan="1" colspan="1">Specificity</th></tr></thead><tbody valign="top"><tr><td align="left" colspan="4" valign="top" rowspan="1">
+<bold>Studies included in review Shapiro et al; Accuracy of nitric oxide measurement as a diagnostic test for primary ciliary dyskinesia</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Santamaria 2008 [<xref rid="ppul71574-bib-0030" ref-type="bibr">30</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">17</td><td align="center" valign="top" rowspan="1" colspan="1">1.00</td><td align="center" valign="top" rowspan="1" colspan="1">0.93</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Piacentini 2008 [<xref rid="ppul71574-bib-0041" ref-type="bibr">41</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">20</td><td align="center" valign="top" rowspan="1" colspan="1">1.00</td><td align="center" valign="top" rowspan="1" colspan="1">1.00</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Harris 2014 [<xref rid="ppul71574-bib-0033" ref-type="bibr">33</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">38</td><td align="center" valign="top" rowspan="1" colspan="1">1.00</td><td align="center" valign="top" rowspan="1" colspan="1">0.95</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Wodehouse 2003 [<xref rid="ppul71574-bib-0023" ref-type="bibr">23</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">50</td><td align="center" valign="top" rowspan="1" colspan="1">1.00</td><td align="center" valign="top" rowspan="1" colspan="1">0.85</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mateos Coral 2011 [<xref rid="ppul71574-bib-0044" ref-type="bibr">44</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">59</td><td align="center" valign="top" rowspan="1" colspan="1">1.00</td><td align="center" valign="top" rowspan="1" colspan="1">1.00</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Leigh 2013 [<xref rid="ppul71574-bib-0035" ref-type="bibr">35</xref>]<xref rid="ppul71574-tbl1-note-0002" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">77</td><td align="center" valign="top" rowspan="1" colspan="1">0.99</td><td align="center" valign="top" rowspan="1" colspan="1">1.00</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Leigh 2013 [<xref rid="ppul71574-bib-0035" ref-type="bibr">35</xref>] (other sites)<xref rid="ppul71574-tbl1-note-0003" ref-type="table-fn">b</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">77</td><td align="center" valign="top" rowspan="1" colspan="1">0.99</td><td align="center" valign="top" rowspan="1" colspan="1">0.75</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Beydon 2015 [<xref rid="ppul71574-bib-0045" ref-type="bibr">45</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">82</td><td align="center" valign="top" rowspan="1" colspan="1">0.91</td><td align="center" valign="top" rowspan="1" colspan="1">0.86</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Boon 2014 [<xref rid="ppul71574-bib-0046" ref-type="bibr">46</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">90</td><td align="center" valign="top" rowspan="1" colspan="1">0.89</td><td align="center" valign="top" rowspan="1" colspan="1">0.93</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pifferi 2011 [<xref rid="ppul71574-bib-0024" ref-type="bibr">24</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">96</td><td align="center" valign="top" rowspan="1" colspan="1">0.75</td><td align="center" valign="top" rowspan="1" colspan="1">0.90</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Noone 2004 [<xref rid="ppul71574-bib-0047" ref-type="bibr">47</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">0.99</td><td align="center" valign="top" rowspan="1" colspan="1">1.00</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Papon 2012 [<xref rid="ppul71574-bib-0048" ref-type="bibr">48</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">0.92</td><td align="center" valign="top" rowspan="1" colspan="1">0.71</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">
+<bold>Studies included in Lucas et al; ERS taskforce guideline for the diagnosis of primary ciliary dyskinesia</bold> [<xref rid="ppul71574-bib-0005" ref-type="bibr">5</xref>]</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Leigh 2013 [<xref rid="ppul71574-bib-0035" ref-type="bibr">35</xref>] (other sites)<xref rid="ppul71574-tbl1-note-0003" ref-type="table-fn">b</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">77</td><td align="center" valign="top" rowspan="1" colspan="1">0.99</td><td align="center" valign="top" rowspan="1" colspan="1">0.75</td></tr><tr><td valign="middle" rowspan="3" align="left" colspan="1">Marthin 2011 [<xref rid="ppul71574-bib-0036" ref-type="bibr">36</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">52.5 (BH)</td><td align="center" valign="top" rowspan="1" colspan="1">0.92</td><td align="center" valign="top" rowspan="1" colspan="1">0.96</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">72.6 (ER)</td><td align="center" valign="top" rowspan="1" colspan="1">1.0</td><td align="center" valign="top" rowspan="1" colspan="1">0.94</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">47.4 (TB)</td><td align="center" valign="top" rowspan="1" colspan="1">0.93</td><td align="center" valign="top" rowspan="1" colspan="1">0.80</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">Beydon 2015 [<xref rid="ppul71574-bib-0045" ref-type="bibr">45</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">82.2 (VC)</td><td align="center" valign="top" rowspan="1" colspan="1">0.91</td><td align="center" valign="top" rowspan="1" colspan="1">0.86</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">40 (TB)</td><td align="center" valign="top" rowspan="1" colspan="1">0.90</td><td align="center" valign="top" rowspan="1" colspan="1">0.97</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Jackson 2016 [<xref rid="ppul71574-bib-0049" ref-type="bibr">49</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">30 (VC)</td><td align="center" valign="top" rowspan="1" colspan="1">0.91</td><td align="center" valign="top" rowspan="1" colspan="1">0.96</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">
+<bold>Studies included in ERS ATS guideline for the diagnosis of primary ciliary dyskinesia</bold> [<xref rid="ppul71574-bib-0007" ref-type="bibr">7</xref>]</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Leigh 2013 [<xref rid="ppul71574-bib-0035" ref-type="bibr">35</xref>] (other sites)<xref rid="ppul71574-tbl1-note-0003" ref-type="table-fn">b</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">77</td><td align="center" valign="top" rowspan="1" colspan="1">0.99</td><td align="center" valign="top" rowspan="1" colspan="1">0.75</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Boon 2014 [<xref rid="ppul71574-bib-0046" ref-type="bibr">46</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">90</td><td align="center" valign="top" rowspan="1" colspan="1">0.90</td><td align="center" valign="top" rowspan="1" colspan="1">0.84</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Jackson 2016 [<xref rid="ppul71574-bib-0049" ref-type="bibr">49</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">30</td><td align="center" valign="top" rowspan="1" colspan="1">0.91</td><td align="center" valign="top" rowspan="1" colspan="1">0.96</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Coles 2020 [<xref rid="ppul71574-bib-0007" ref-type="bibr">7</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">77</td><td align="center" valign="top" rowspan="1" colspan="1">0.80</td><td align="center" valign="top" rowspan="1" colspan="1">0.86</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Raidt 2022 [<xref rid="ppul71574-bib-0026" ref-type="bibr">26</xref>]</td><td align="center" valign="top" rowspan="1" colspan="1">77</td><td align="center" valign="top" rowspan="1" colspan="1">0.92</td><td align="center" valign="top" rowspan="1" colspan="1">0.87</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Complete study cohort</td><td align="center" valign="top" rowspan="1" colspan="1">69.8</td><td align="center" valign="top" rowspan="1" colspan="1">0.92</td><td align="center" valign="top" rowspan="1" colspan="1">0.89</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">PCD with normal ultrastructure</td><td align="center" valign="top" rowspan="1" colspan="1">107.8</td><td align="center" valign="top" rowspan="1" colspan="1">0.89</td><td align="center" valign="top" rowspan="1" colspan="1">0.78</td></tr></tbody></table><table-wrap-foot><fn id="ppul71574-tbl1-note-0001"><p>Abbreviations: BH, breath hold; ER, exhalation against resistance; TB, tidal breathing; VC, velum closure.</p></fn><fn id="ppul71574-tbl1-note-0002"><label>
+<sup>a</sup>
+</label><p>Developed cut‐off value in specialist center measuring PCD in 143 patients and comparing it to healthy controls.</p></fn><fn id="ppul71574-tbl1-note-0003"><label>
+<sup>b</sup>
+</label><p>Evaluated cut‐off of 77 nl/min in 155 patients at other sites referred for PCD diagnostics.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>When studies using only TEM as the reference standard were excluded, the remaining studies that used a combined reference of TEM and/or genetic testing showed a slightly lower sensitivity of 96.3% (88.7–98.9%) and specificity of 96.4% (85.1%–99.2%), with a positive likelihood ratio of 26.5 (5.9–119.1) and a negative likelihood ratio of 0.04 (0.01–0.12). The overall certainty of the evidence was rated as moderate.</p><p>Following the comprehensive review by Shapiro et al. (2017), the ERS Task Force published updated guidelines for the diagnosis of PCD. In contrast to the approaches that primarily focused on studies using TEM and/or genetic confirmation in pre‐selected cohorts, the Task Force adopted a clinically grounded strategy. Studies were included only if they reported nNO performance in an unselected referral population of patients suspected of PCD who subsequently received a PCD‐diagnosis (PCD‐positive or PCD‐negative) based on standard diagnostic modalities, including high‐speed video microscopy (HSVM), TEM, and/or genetic testing. This methodology directly assesses how nNO performs in real‐world diagnostic pathways, rather than in pre‐classified or highly curated disease cohorts. Four key studies, Marthin et al., Leigh et al., Beydon et al., and Jackson et al., met these criteria and formed the evidence base for the nNO diagnostic accuracy estimates presented [<xref rid="ppul71574-bib-0035" ref-type="bibr">35</xref>, <xref rid="ppul71574-bib-0036" ref-type="bibr">36</xref>, <xref rid="ppul71574-bib-0045" ref-type="bibr">45</xref>, <xref rid="ppul71574-bib-0049" ref-type="bibr">49</xref>].</p><p>The study by Leigh et al. was the only nNO study included in both the Shapiro review and ERS task force guideline. It was a large multicenter investigation designed to establish standardized protocols for nNO measurement in patients with suspected PCD. The authors included 143 PCD‐confirmed patients diagnosed through TEM and/or genetic testing. nNO results were compared with 78 healthy controls and 146 disease controls, including individuals with asthma, cystic fibrosis, and chronic obstructive pulmonary disease. Using a standardized chemiluminescence protocol, they identified a disease‐specific nNO cut‐off of 77 nL/min, which yielded a sensitivity of 99% and a specificity of 100% in the case–control cohort after exclusion of cystic fibrosis patients. Although the cut‐off clearly distinguished PCD from non‐PCD controls, overlap with cystic fibrosis underscored the need to rule out alternative diagnoses when interpreting low nNO values. The cut‐off was subsequently evaluated in a referral cohort of 155 patients across multiple centers, demonstrating similarly high sensitivity (99%) but a lower specificity (75%). These findings provided a robust foundation for nNO standardization.</p><p>In the study from Marthin and Nielsen three nNO sampling techniques were evaluated as first‐line diagnostic tests for PCD: breath hold (BH‐nNO), oral exhalation against resistance (OE‐R‐nNO), and tidal breathing (TB‐nNO). A total of 282 participants were included, among whom 59 had confirmed PCD, 117 were consecutive referrals (including 20 PCD patients). Diagnosis of PCD followed ERS Task Force criteria and was based on combined assessment of ciliary beat pattern and frequency (CBP/CBF) using high‐speed video microscopy, supplemented by TEM in 78% and pulmonary radioaerosol mucociliary clearance in 68% of the PCD cohort. When zooming in on the consecutive referrals, sensitivity varied from 92% to 100% and specificity from 80% to 96% using the different sampling methods (Table <xref rid="ppul71574-tbl-0001" ref-type="table">1</xref>).</p><p>In the multicenter prospective study by Beydon and coworkers the technical and practical performance was evaluated of tidal breathing nasal nitric oxide (TB‐nNO) measurements in 142 children referred for suspected or confirmed PCD. Because many young children cannot reliably perform velum‐closure (VC) maneuvers such as breath hold or exhalation against resistance, the authors assessed three TB‐nNO calculation methods and compared these with VC‐nNO when feasible. Among the 142 children, 49 were ultimately diagnosed with PCD, 37 were classified as non‐PCD, and 56 had inconclusive diagnostic outcomes. Although TB‐nNO values were consistently lower than VC‐nNO values, diagnostic accuracy was high across all methods. Using method‐specific thresholds, TB‐nNO demonstrated sensitivities of 90–94% and specificities of 92%–97%, which were comparable to VC‐nNO (sensitivity 91%, specificity 86%). In Table <xref rid="ppul71574-tbl-0001" ref-type="table">1</xref>, the accuracy estimates were calculated solely from the subgroup with a definitive diagnosis (49 PCD and 37 non‐PCD), with inconclusive cases excluded. The study also highlighted several practical considerations relevant for clinical use, including substantial inter‐nostril variability with TB‐nNO, age‐related increases in nNO among non‐PCD children, and methodological influences such as ambient NO concentration and sampling flow. Overall, the findings support TB‐nNO as a reliable and feasible screening approach in children, particularly in younger age groups where VC‐dependent techniques are often not achievable.</p><p>In the previous ERS and ATS diagnostic guidelines, nNO occupies different positions in the PCD work‐up [<xref rid="ppul71574-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71574-bib-0006" ref-type="bibr">6</xref>]. In the 2017 ERS Task Force guideline, nNO is recommended as part of the diagnostic assessment in patients &gt; 6 years, ideally using chemiluminescence and velum‐closure maneuvers, but it is explicitly not a stand‐alone diagnostic test. A definitive PCD diagnosis in the ERS algorithm requires either hallmark TEM defects or biallelic pathogenic variants in a PCD gene. Low nNO contributes to the category “PCD highly likely” when combined with abnormal high‐speed video microscopy (HSVM). Patients in this category are advised to undergo further testing and follow‐up rather than being labelled definitively PCD‐positive. In the 2018 ATS guideline considers nNO as a potential primary diagnostic test in carefully selected patients [<xref rid="ppul71574-bib-0006" ref-type="bibr">6</xref>]. For cooperative individuals ≥ 5 years old with a high pre‐test probability of PCD and cystic fibrosis excluded, two reproducibly low nNO values (&lt; 77 nL/min with a standardized chemiluminescence protocol) are accepted as sufficient to confirm PCD, alongside TEM or genotyping, and may replace these reference tests in settings where they are unavailable [<xref rid="ppul71574-bib-0006" ref-type="bibr">6</xref>]. This recommendation is graded as conditional but clearly positions nNO closer to a diagnostic “endpoint” than in the ERS document. Shoemark et al. explicitly highlight this divergence, noting that the ATS pathway allows a PCD diagnosis to rest on low nNO alone, whereas the ERS framework regards nNO mainly as an adjunctive, early triage tool within a broader multimodality algorithm [<xref rid="ppul71574-bib-0007" ref-type="bibr">7</xref>]. This reflects differences in how the diagnostic questions were framed in the ATS/ERS guidelines, test availability (especially HSVM and TEM in Europe), and healthcare systems between North America and Europe.</p><p>A recent study by Raidt et al. (2022) evaluated nNO in a large, well‐characterized cohort of 301 individuals referred for PCD diagnostics. Of these, 180 patients met ERS criteria for a definite PCD diagnosis, supported by hallmark findings on genetics (<italic toggle="yes">n</italic> = 160), TEM (<italic toggle="yes">n</italic> = 130), immunofluorescence (<italic toggle="yes">n</italic> = 172), or combinations thereof. Individuals with abnormal HSVM alone were classified separately as probable PCD (<italic toggle="yes">n</italic> = 16) and were not included in the diagnostic accuracy analyses. Within the definite PCD group, 47 patients (26%) had genotypes associated with normal ciliary ultrastructure, whereas 133 patients (74%) had defects leading to abnormal ultrastructure. This is notable because normal‐ultrastructure variants are typically underrepresented in earlier nNO studies. Raidt and colleagues demonstrated that the widely used 77 nL/min cutoff performed less well in these normal‐ultrastructure subtypes: sensitivity fell to 85% (7/47 false negatives), compared with 95% in those with abnormal ultrastructure. To improve detection of these variants, the authors proposed a higher cutoff of approximately 108 nL/min., which increased sensitivity for normal‐ultrastructure PCD to 89%, though specificity decreased to 78%.</p><p>Interestingly, in the group of definite PCD patients (<italic toggle="yes">n</italic> = 180), 15 individuals presented with nNO production rates within the normal range. These patients included 13 genetically defined individuals carrying pathogenic mutations in 12 PCD‐associated genes (DNAI1, DNAH5, DNAH9, DNAH11, CCDC103, RSPH1, SPEF2, CCNO, FOXJ1, RPGR, OFD1, NEK10). In the 2 remaining individuals, only one mutant allele was detected in the genes DNAH5 and ODAD1. Though the second allele was not discovered, TEM and immunofluorescence confirmed the ODA defects. In addition, 9 out of 16 individuals with a probable diagnosis based on HSVM, thus without genetic or TEM confirmation of the diagnosis, had nNO production rates within the normal rates.</p><p>In 2025, the joint ATS/ERS diagnostic guideline for PCD was published, including a PICO on nNO in PCD diagnostics. To answer the question about the diagnostic accuracy of nNO in a consecutive referral population, the guideline included five studies that evaluated nNO in populations undergoing comprehensive PCD work‐up using TEM and/or genetic testing as reference standards. Across these five cohorts, nNO demonstrated consistently high diagnostic accuracy. The pooled sensitivity was 93% (95% CI 88%–95%) and the pooled specificity was 88% (95% CI 79%–93%), indicating that low nNO values are strongly associated with a confirmed PCD diagnosis. When applying the frequently used cut‐off of 77 nL/min, a sensitivity analysis showed nearly identical accuracy, with a sensitivity of 94% (95% CI 87%–97%) and a specificity of 83% (95% CI 77%–87%). Based on this evidence, the guideline issues a strong recommendation to use nNO during velum closure as part of the diagnostic pathway in patients with a clinical phenotype suggestive of PCD. Importantly, the guideline emphasizes that nNO should not be used as a stand‐alone diagnostic test. Although most patients with PCD have markedly reduced nNO, a subset, particularly those with PCD variants exhibiting normal ultrastructure, may have values above traditional cut‐offs. Conversely, low nNO values can occur in other conditions, underscoring the need for integrated interpretation with clinical features and definitive diagnostic tests. For children unable to perform velum closure, evidence for tidal‐breathing measurements was analyzed. It was noted the accuracy is substantially lower and more variable (sensitivity 77%–100%, specificity 57%–90%), resulting in only a conditional recommendation. Because no universally accepted reference standard for diagnosing PCD exists, the guideline limited its evidence synthesis to studies that confirmed PCD by genetic testing and/or TEM. This strategy may have excluded individuals with PCD variants that are not detectable by these methods. As previously reported, the sensitivity of both TEM and genetic testing is estimated to be approximately 70%, meaning that a considerable number of patients remain unidentified when analyses are restricted to those with a definite diagnosis [<xref rid="ppul71574-bib-0050" ref-type="bibr">50</xref>, <xref rid="ppul71574-bib-0051" ref-type="bibr">51</xref>, <xref rid="ppul71574-bib-0052" ref-type="bibr">52</xref>]. However, with the expanding number of identified PCD‐related genes, the sensitivity of genetic analysis is probably higher when using the most up‐to‐date gene panels.</p><p>The genotype–nNO relationship has now become one of the central considerations in interpreting nNO results. RSPH1 mutations, first described by Knowles et al. (2014), are a typical example: affected individuals often exhibit preserved beat frequency, absent laterality defects, subtle or absent ultrastructural abnormalities, and nNO values that can exceed classical cutoffs. Similarly, the CCDC103 p.His154Pro founder variant, studied reported by Shoemark and colleagues, shows striking phenotypic variability [<xref rid="ppul71574-bib-0053" ref-type="bibr">53</xref>]. Many patients have normal or borderline TEM findings, relatively preserved motility, and nNO levels well within the range of non‐PCD individuals. Even within the same family or genotype, nNO values may vary considerably. Other genotypes associated with normal ultrastructure or partial function, such as GAS8 demonstrate nNO values that may fall into borderline or normal ranges. Perhaps the most striking deviation from classical expectations comes from genes involved in ciliogenesis, like FOXJ1 with nNO production rate falling within the normal range. For CCNO, incidentally, a normal nasal NO production was described [<xref rid="ppul71574-bib-0026" ref-type="bibr">26</xref>], but in in general levels are low [<xref rid="ppul71574-bib-0054" ref-type="bibr">54</xref>].</p><p>In Table <xref rid="ppul71574-tbl-0002" ref-type="table">2</xref> summarizes genes for which multiple patients have been reported with normal nasal NO output. Where available, exact nasal NO values are provided to indicate the order of magnitude. Although STK36 and CFAP53 (CCDC11) are not included in the table, it is noteworthy that in the original gene reports, single patients were reported with nasal NO values above the diagnostic cut‐off [<xref rid="ppul71574-bib-0081" ref-type="bibr">81</xref>, <xref rid="ppul71574-bib-0082" ref-type="bibr">82</xref>]. This observation raises the possibility that relatively preserved nNO may be a broader feature of these genotypes, although additional data are currently lacking. As noted previously, in the study by Raidt et al., single patients were identified who carried genotypes typically associated with markedly reduced nasal NO production, yet had nasal NO values within the normal range [<xref rid="ppul71574-bib-0026" ref-type="bibr">26</xref>].</p><table-wrap position="float" id="ppul71574-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Relationship between genotype and nasal nitric oxide measurements.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Gene</th><th align="center" valign="bottom" rowspan="1" colspan="1">Year</th><th align="center" valign="bottom" rowspan="1" colspan="1">nNO (nL/min.)</th><th align="center" valign="bottom" rowspan="1" colspan="1">References</th></tr></thead><tbody valign="top"><tr><td valign="middle" rowspan="3" align="left" colspan="1">CCDC103</td><td align="center" valign="top" rowspan="1" colspan="1">2018</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 77–293 (<italic toggle="yes">n</italic> = 16, 7/16: 87–293)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0053" ref-type="bibr">53</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2022</td><td align="center" valign="top" rowspan="1" colspan="1">79, 181 (<italic toggle="yes">n</italic> = 2)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0026" ref-type="bibr">26</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2023</td><td align="center" valign="top" rowspan="1" colspan="1">&gt; 77<xref rid="ppul71574-tbl2-note-0002" ref-type="table-fn">a</xref> (<italic toggle="yes">n</italic> = 1)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0055" ref-type="bibr">55</xref>]</td></tr><tr><td valign="middle" rowspan="3" align="left" colspan="1">CFAP221</td><td align="center" valign="top" rowspan="1" colspan="1">2020</td><td align="center" valign="top" rowspan="1" colspan="1">122–189 (<italic toggle="yes">n</italic> = 3)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0056" ref-type="bibr">56</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2024</td><td align="center" valign="top" rowspan="1" colspan="1">29</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0057" ref-type="bibr">57</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2025</td><td align="center" valign="top" rowspan="1" colspan="1">44</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0058" ref-type="bibr">58</xref>]</td></tr><tr><td valign="middle" rowspan="4" align="left" colspan="1">DNAH9</td><td align="center" valign="top" rowspan="1" colspan="1">2018</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 77–216 (<italic toggle="yes">n</italic> = 4, 3/4: 100–216)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0059" ref-type="bibr">59</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2018</td><td align="center" valign="top" rowspan="1" colspan="1">76, 106 (<italic toggle="yes">n</italic> = 2)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0060" ref-type="bibr">60</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2021</td><td align="center" valign="top" rowspan="1" colspan="1">15</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0061" ref-type="bibr">61</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2022</td><td align="center" valign="top" rowspan="1" colspan="1">173</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0026" ref-type="bibr">26</xref>]</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">ENKUR</td><td align="center" valign="top" rowspan="1" colspan="1">2017</td><td align="center" valign="top" rowspan="1" colspan="1">155, 234</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0062" ref-type="bibr">62</xref>]</td></tr><tr><td valign="middle" rowspan="4" align="left" colspan="1">FOXJ1</td><td align="center" valign="top" rowspan="1" colspan="1">2019</td><td align="center" valign="top" rowspan="1" colspan="1">122–328 (<italic toggle="yes">n</italic> = 6, 4/6: &gt; 77; 2/6 n.a.)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0063" ref-type="bibr">63</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2021</td><td align="center" valign="top" rowspan="1" colspan="1">234 (<italic toggle="yes">n</italic> = 2, 1/2 n.a.)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0064" ref-type="bibr">64</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2022</td><td align="center" valign="top" rowspan="1" colspan="1">232</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0026" ref-type="bibr">26</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2024</td><td align="center" valign="top" rowspan="1" colspan="1">123</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0065" ref-type="bibr">65</xref>]</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">GAS2L2</td><td align="center" valign="top" rowspan="1" colspan="1">2019</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 77–normal<xref rid="ppul71574-tbl2-note-0002" ref-type="table-fn">a</xref> (<italic toggle="yes">n</italic> = 2, 1/2 &gt; 77)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0066" ref-type="bibr">66</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2022</td><td align="center" valign="top" rowspan="1" colspan="1">201, 369</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0067" ref-type="bibr">67</xref>]</td></tr><tr><td valign="middle" rowspan="3" align="left" colspan="1">GAS8 (DRC4)</td><td align="center" valign="top" rowspan="1" colspan="1">2015</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 77–100 (<italic toggle="yes">n</italic> = 3, 1/3 &gt; 77)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0068" ref-type="bibr">68</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2016</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 77 (<italic toggle="yes">n</italic> = 2)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0069" ref-type="bibr">69</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2024</td><td align="center" valign="top" rowspan="1" colspan="1">18</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0070" ref-type="bibr">70</xref>]</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">MNS1</td><td align="center" valign="top" rowspan="1" colspan="1">2018</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 77–1232 (<italic toggle="yes">n</italic> = 5, 1/5 &gt; 77, 3/5 n.a.)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0071" ref-type="bibr">71</xref>]</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">NEK10</td><td align="center" valign="top" rowspan="1" colspan="1">2020</td><td align="center" valign="top" rowspan="1" colspan="1">328–428 (<italic toggle="yes">n</italic> = 9, 4/9 &gt; 77, 5/9 n.a.)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0072" ref-type="bibr">72</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2022</td><td align="center" valign="top" rowspan="1" colspan="1">260</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0026" ref-type="bibr">26</xref>]</td></tr><tr><td valign="middle" rowspan="5" align="left" colspan="1">OFD1</td><td align="center" valign="top" rowspan="1" colspan="1">2019</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 77 (<italic toggle="yes">n</italic> = 4, 2/4 &lt; 77, 2/4 n.a.)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0073" ref-type="bibr">73</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2019</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 77 (<italic toggle="yes">n</italic> = 3, 2/3 &lt; 77, 1/4 n.a.)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0074" ref-type="bibr">74</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2022</td><td align="center" valign="top" rowspan="1" colspan="1">249</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0026" ref-type="bibr">26</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2022</td><td align="center" valign="top" rowspan="1" colspan="1">135</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0075" ref-type="bibr">75</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2024</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 77 (<italic toggle="yes">n</italic> = 2, 1/2 &lt; 77, 1/2 n.a.)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0075" ref-type="bibr">75</xref>]</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">RPGR</td><td align="center" valign="top" rowspan="1" colspan="1">2013</td><td align="center" valign="top" rowspan="1" colspan="1">93, 192</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0076" ref-type="bibr">76</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2022</td><td align="center" valign="top" rowspan="1" colspan="1">84</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0026" ref-type="bibr">26</xref>]</td></tr><tr><td valign="middle" rowspan="4" align="left" colspan="1">RSPH1</td><td align="center" valign="top" rowspan="1" colspan="1">2013</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 77–500 (<italic toggle="yes">n</italic> = 12, 2/5 &gt; 77, 7/12 n.a.)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0077" ref-type="bibr">77</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2014</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 77–350 (<italic toggle="yes">n</italic> = 16, 10/16 &gt; 77)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0078" ref-type="bibr">78</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2015</td><td align="center" valign="top" rowspan="1" colspan="1">19 (<italic toggle="yes">n</italic> = 2, 1/2 &lt; 77, 1/2 n.a.)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0079" ref-type="bibr">79</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2022</td><td align="center" valign="top" rowspan="1" colspan="1">108</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0026" ref-type="bibr">26</xref>]</td></tr><tr><td valign="middle" rowspan="2" align="left" colspan="1">RSPH9</td><td align="center" valign="top" rowspan="1" colspan="1">2015</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 77 (<italic toggle="yes">n</italic> = 8, 5/8 &lt; 77, 3/8 n.a.)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0079" ref-type="bibr">79</xref>]</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2019</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 77–113 (<italic toggle="yes">n</italic> = 7, 3/7 &gt; 77)</td><td align="center" valign="top" rowspan="1" colspan="1">[<xref rid="ppul71574-bib-0080" ref-type="bibr">80</xref>]</td></tr></tbody></table><table-wrap-foot><fn id="ppul71574-tbl2-note-0001"><p>Abbreviations: n.a., not available (measurement not performed), nNO, nasal nitric oxide.</p></fn><fn id="ppul71574-tbl2-note-0002"><label>
+<sup>a</sup>
+</label><p>Exact measurement not specified in original publication.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Because the number of PCD‐associated genes has expanded considerably in recent years, including many in which TEM abnormalities are absent and nasal NO values may fall within the normal range, the sensitivity of nasal NO testing as reported in earlier studies may be overestimated. PCD should not be regarded as a single disorder, but rather as a broad group of motile ciliopathies with variability in ultrastructure, ciliary function, symptomatology, and associated biomarkers, including nNO. Against this background of genetic and clinical heterogeneity, it is unlikely that a single biomarker will perform uniformly across all subtypes, and nasal NO should be interpreted in this context.</p></sec></sec><sec sec-type="conclusions" id="ppul71574-sec-0060"><label>2</label><title>Conclusion</title><p>In conclusion, accurate nNO measurement requires age‐appropriate techniques, standardized protocols, and awareness of factors such as infections and comorbidities that influence readings. Chemiluminescence analyzers remain the gold standard, but electrochemical devices offer a practical and lower‐cost alternative. Nasal nitric oxide remains a powerful diagnostic tool for PCD, particularly in older children and adults with classical genotypes characterized by severe motility impairment and ultrastructural defects. However, its sensitivity and specificity decline meaningfully in real‐world populations that include a broader diversity of genotypes, younger children, patients with preserved ultrastructure, and those tested during acute infection. Contemporary evidence from genotype‐specific studies and multicenter cohorts such as the ERN‐Lung database demonstrates that nNO should not be regarded as a universal gatekeeper test, but should be part of an integrated diagnostic strategy, interpreted within clinical and genetic context.</p></sec><sec id="ppul71574-sec-0070"><title>Author Contributions</title><p>
+<bold>Eric Gerardus Haarman:</bold> writing – original draft, writing – review and editing, conceptualization, methodology. <bold>Joël Israëls:</bold> writing – original draft, writing – review and editing. <bold>Niels Willem Rutjes:</bold> writing – original draft, writing – review and editing. <bold>Tamara Paff:</bold> writing – original draft, writing – review and editing, conceptualization, methodology.</p></sec><sec id="ppul71574-sec-0090"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="ppul71574-sec-0100"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="ppul71574-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Literature search.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-61-0-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="ppul71574-sec-0080"><title>Acknowledgments</title><p>ChatGPT (OpenAI) was solely used for language refinement. All scientific content and interpretations were developed and verified by the authors.</p></ack><sec sec-type="data-availability" id="ppul71574-sec-0120"><title>Data Availability Statement</title><p>Data sharing not applicable to this article as no datasets were generated or analysed during the current study.</p></sec><ref-list content-type="cited-references" id="ppul71574-bibl-0001"><title>References</title><ref id="ppul71574-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul71574-cit-0001">
+<string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Despotes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Zariwala</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. W.</given-names>
+<surname>Ferkol</surname>
+</string-name>, “<article-title>Primary Ciliary Dyskinesia: A Clinical Review</article-title>,” <source>Cells</source>
+<volume>13</volume>, no. <issue>11</issue> (<year>2024</year>): <fpage>974</fpage>.<pub-id pub-id-type="pmid">38891105</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/cells13110974</pub-id><pub-id pub-id-type="pmcid">PMC11171568</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul71574-cit-0002">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gatt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shaw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Kritzinger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Solomon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dell</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ratjen</surname>
+</string-name>, “<article-title>The Impact of Age of Diagnosis in Children With Primary Ciliary Dyskinesia</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>22</volume>, no. <issue>2</issue> (<year>2025</year>): <fpage>208</fpage>–<lpage>215</lpage>.<pub-id pub-id-type="pmid">39269367</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.202403-230OC</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul71574-cit-0003">
+<string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Halbeisen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. S. L.</given-names>
+<surname>Pedersen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, et al., “<article-title>Lung Function From School Age to Adulthood in Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>60</volume>, no. <issue>4</issue> (<year>2022</year>): <elocation-id>2101918</elocation-id>.<pub-id pub-id-type="pmid">35301251</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01918-2021</pub-id><pub-id pub-id-type="pmcid">PMC9582507</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul71574-cit-0004">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pifferi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Di Cicco</surname>
+</string-name>, et al., “<article-title>Health‐Related Quality of Life and Unmet Needs in Patients With Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>35</volume>, no. <issue>4</issue> (<year>2010</year>): <fpage>787</fpage>–<lpage>794</lpage>.<pub-id pub-id-type="pmid">19797134</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00051509</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul71574-cit-0005">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Barbato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Collins</surname>
+</string-name>, et al., “<article-title>European Respiratory Society Guidelines for the Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>49</volume>, no. <issue>1</issue> (<year>2017</year>): <elocation-id>1601090</elocation-id>.<pub-id pub-id-type="pmid">27836958</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01090-2016</pub-id><pub-id pub-id-type="pmcid">PMC6054534</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul71574-cit-0006">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Polineni</surname>
+</string-name>, et al., “<article-title>Diagnosis of Primary Ciliary Dyskinesia. An Official American Thoracic Society Clinical Practice Guideline</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>197</volume>, no. <issue>12</issue> (<year>2018</year>): <fpage>e24</fpage>–<lpage>e39</lpage>.<pub-id pub-id-type="pmid">29905515</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201805-0819ST</pub-id><pub-id pub-id-type="pmcid">PMC6006411</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul71574-cit-0007">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kinghorn</surname>
+</string-name>, et al., “<article-title>European Respiratory Society and American Thoracic Society Guidelines for the Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>66</volume> (<year>2025</year>): <elocation-id>2500745</elocation-id>.<pub-id pub-id-type="pmid">41005984</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00745-2025</pub-id><pub-id pub-id-type="pmcid">PMC13101888</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul71574-cit-0008">
+<string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Collins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Gove</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Walker</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. S. A.</given-names>
+<surname>Lucas</surname>
+</string-name>, “<article-title>Nasal Nitric Oxide Screening for Primary Ciliary Dyskinesia: Systematic Review and Meta‐Analysis</article-title>,” <source>European Respiratory Journal</source>
+<volume>44</volume>, no. <issue>6</issue> (<year>2014</year>): <fpage>1589</fpage>–<lpage>1599</lpage>.<pub-id pub-id-type="pmid">25323224</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00088614</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul71574-cit-0009">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Josephson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rosenfeld</surname>
+</string-name>, et al., “<article-title>Accuracy of Nasal Nitric Oxide Measurement as a Diagnostic Test for Primary Ciliary Dyskinesia. A Systematic Review and Meta‐Analysis</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>14</volume>, no. <issue>7</issue> (<year>2017</year>): <fpage>1184</fpage>–<lpage>1196</lpage>.<pub-id pub-id-type="pmid">28481653</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.201701-062SR</pub-id><pub-id pub-id-type="pmcid">PMC6137897</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul71574-cit-0010">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Beydon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Kouis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Marthin</surname>
+</string-name>, et al., “<article-title>Nasal Nitric Oxide Measurement in Children for the Diagnosis of Primary Ciliary Dyskinesia: European Respiratory Society Technical Standard</article-title>,” <source>European Respiratory Journal</source>
+<volume>61</volume>, no. <issue>4</issue> (<year>2023</year>): <elocation-id>2202031</elocation-id>.<pub-id pub-id-type="pmid">36822632</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.02031-2022</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul71574-cit-0011">
+<string-name name-style="western">
+<given-names>R. G.</given-names>
+<surname>Knowles</surname>
+</string-name> and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Moncada</surname>
+</string-name>, “<article-title>Nitric Oxide Synthases in Mammals</article-title>,” <source>Biochemical Journal</source>
+<volume>298</volume>, no. <issue>2</issue> (<year>1994</year>): <fpage>249</fpage>–<lpage>258</lpage>.<pub-id pub-id-type="pmid">7510950</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1042/bj2980249</pub-id><pub-id pub-id-type="pmcid">PMC1137932</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul71574-cit-0012">
+<string-name name-style="western">
+<given-names>J. O.</given-names>
+<surname>Lundberg</surname>
+</string-name> and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Weitzberg</surname>
+</string-name>, “<article-title>Nitric Oxide Signaling in Health and Disease</article-title>,” <source>Cell</source>
+<volume>185</volume>, no. <issue>16</issue> (<year>2022</year>): <fpage>2853</fpage>–<lpage>2878</lpage>.<pub-id pub-id-type="pmid">35931019</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2022.06.010</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul71574-cit-0013">
+<string-name name-style="western">
+<given-names>J. O. N.</given-names>
+<surname>Lundberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Farkas‐Szallasi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Weitzberg</surname>
+</string-name>, et al., “<article-title>High Nitric Oxide Production in Human Paranasal Sinuses</article-title>,” <source>Nature Medicine</source>
+<volume>1</volume>, no. <issue>4</issue> (<year>1995</year>): <fpage>370</fpage>–<lpage>373</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nm0495-370</pub-id><pub-id pub-id-type="pmid">7585069</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul71574-cit-0014">
+<string-name name-style="western">
+<given-names>D. N.</given-names>
+<surname>Watkins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Peroni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Basclain</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Garlepp</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Thompson</surname>
+</string-name>, “<article-title>Expression and Activity of Nitric Oxide Synthases in Human Airway Epithelium</article-title>,” <source>American Journal of Respiratory Cell and Molecular Biology</source>
+<volume>16</volume>, no. <issue>6</issue> (<year>1997</year>): <fpage>629</fpage>–<lpage>639</lpage>.<pub-id pub-id-type="pmid">9191464</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1165/ajrcmb.16.6.9191464</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul71574-cit-0015">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Barilli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Recchia Luciani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Visigalli</surname>
+</string-name>, et al., “<article-title>Cytokine‐Induced iNOS in A549 Alveolar Epithelial Cells: A Potential Role in COVID‐19 Lung Pathology</article-title>,” <source>Biomedicines</source>
+<volume>11</volume>, no. <issue>10</issue> (<year>2023</year>): <fpage>2699</fpage>.<pub-id pub-id-type="pmid">37893073</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/biomedicines11102699</pub-id><pub-id pub-id-type="pmcid">PMC10603955</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul71574-cit-0016">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lundberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Weitzberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Rinder</surname>
+</string-name>, et al., “<article-title>Calcium‐Independent and Steroid‐Resistant Nitric Oxide Synthase Activity in Human Paranasal Sinus Mucosa</article-title>,” <source>European Respiratory Journal</source>
+<volume>9</volume>, no. <issue>7</issue> (<year>1996</year>): <fpage>1344</fpage>–<lpage>1347</lpage>.<pub-id pub-id-type="pmid">8836641</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.96.09071344</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul71574-cit-0017">
+<string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Hood</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. C.</given-names>
+<surname>Schroter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Doorly</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. J. S. M.</given-names>
+<surname>Blenke</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N. S.</given-names>
+<surname>Tolley</surname>
+</string-name>, “<article-title>Computational Modeling of Flow and Gas Exchange in Models of the Human Maxillary Sinus</article-title>,” <source>Journal of Applied Physiology</source>
+<volume>107</volume>, no. <issue>4</issue> (<year>2009</year>): <fpage>1195</fpage>–<lpage>1203</lpage>.<pub-id pub-id-type="pmid">19608923</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/japplphysiol.91615.2008</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul71574-cit-0018">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Haight</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. G.</given-names>
+<surname>Djupesland</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Qjan</surname>
+</string-name>, et al., “<article-title>Does Nasal Nitric Oxide Come From the Sinuses?</article-title>,” <source>Journal of Otolaryngology</source>
+<volume>28</volume>, no. <issue>4</issue> (<year>1999</year>): <fpage>197</fpage>–<lpage>204</lpage>.<pub-id pub-id-type="pmid">10461256</pub-id>
+</mixed-citation></ref><ref id="ppul71574-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul71574-cit-0019">
+<string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. G.</given-names>
+<surname>Min</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>Rhee</surname>
+</string-name>, et al., “<article-title>Regulation of Mucociliary Motility by Nitric Oxide and Expression of Nitric Oxide Synthase in the Human Sinus Epithelial Cells</article-title>,” <source>Laryngoscope</source>
+<volume>111</volume>, no. <issue>2</issue> (<year>2001</year>): <fpage>246</fpage>–<lpage>250</lpage>.<pub-id pub-id-type="pmid">11210869</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/00005537-200102000-00011</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul71574-cit-0020">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. G.</given-names>
+<surname>Charles</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Smith</surname>
+</string-name>, et al., “<article-title>Altered Immune Responses in Mice Lacking Inducible Nitric Oxide Synthase</article-title>,” <source>Nature</source>
+<volume>375</volume>, no. <issue>6530</issue> (<year>1995</year>): <fpage>408</fpage>–<lpage>411</lpage>.<pub-id pub-id-type="pmid">7539113</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/375408a0</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul71574-cit-0021">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Okda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Spina</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Safaee Fakhr</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. W.</given-names>
+<surname>Carroll</surname>
+</string-name>, “<article-title>The Antimicrobial Effects of Nitric Oxide: A Narrative Review</article-title>,” <source>Nitric Oxide</source>
+<volume>155</volume> (<year>2025</year>): <fpage>20</fpage>–<lpage>40</lpage>.<pub-id pub-id-type="pmid">39793728</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.niox.2025.01.001</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul71574-cit-0022">
+<string-name name-style="western">
+<given-names>W. E.</given-names>
+<surname>Holden</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Wilkins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Harris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. A.</given-names>
+<surname>Milczuk</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. D.</given-names>
+<surname>Giraud</surname>
+</string-name>, “<article-title>Temperature Conditioning of Nasal Air: Effects of Vasoactive Agents and Involvement of Nitric Oxide</article-title>,” <source>Journal of Applied Physiology</source>
+<volume>87</volume>, no. <issue>4</issue> (<year>1999</year>): <fpage>1260</fpage>–<lpage>1265</lpage>.<pub-id pub-id-type="pmid">10517750</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/jappl.1999.87.4.1260</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul71574-cit-0023">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Wodehouse</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Kharitonov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. S.</given-names>
+<surname>Mackay</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Barnes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Wilson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Cole</surname>
+</string-name>, “<article-title>Nasal Nitric Oxide Measurements for the Screening of Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>21</volume>, no. <issue>1</issue> (<year>2003</year>): <fpage>43</fpage>–<lpage>47</lpage>.<pub-id pub-id-type="pmid">12570107</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.03.00305503</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul71574-cit-0024">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pifferi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Maggi</surname>
+</string-name>, et al., “<article-title>Nasal Nitric Oxide and Nitric Oxide Synthase Expression in Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>37</volume>, no. <issue>3</issue> (<year>2011</year>): <fpage>572</fpage>–<lpage>577</lpage>.<pub-id pub-id-type="pmid">21273388</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00044310</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul71574-cit-0025">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Eggenkemper</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Schlegtendal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Maier</surname>
+</string-name>, et al., “<article-title>Impaired Nitric Oxide Synthetase Activity in Primary Ciliary Dyskinesia‐Data‐Driven Hypothesis</article-title>,” <source>Journal of Clinical Medicine</source>
+<volume>12</volume>, no. <issue>18</issue> (<year>2023</year>): <fpage>6010</fpage>.<pub-id pub-id-type="pmid">37762950</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jcm12186010</pub-id><pub-id pub-id-type="pmcid">PMC10531778</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="ppul71574-cit-0026">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Raidt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Krenz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Tebbe</surname>
+</string-name>, et al., “<article-title>Limitations of Nasal Nitric Oxide Measurement for Diagnosis of Primary Ciliary Dyskinesia With Normal Ultrastructure</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>19</volume>, no. <issue>8</issue> (<year>2022</year>): <fpage>1275</fpage>–<lpage>1284</lpage>.<pub-id pub-id-type="pmid">35202559</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.202106-728OC</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="ppul71574-cit-0027">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Rodriguez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Gaston</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wasman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Marozkina</surname>
+</string-name>, “<article-title>Lessons From Unilateral Loss of Cilia: Early Nasal Nitric Oxide Gas Mixing and the Role of Sinus Patency in Determining Nasal Nitric Oxide</article-title>,” <source>Clinical Medicine Insights: Ear, Nose and Throat</source>
+<volume>10</volume> (<year>2017</year>): <elocation-id>1179550617746361</elocation-id>.<pub-id pub-id-type="pmid">29276419</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1179550617746361</pub-id><pub-id pub-id-type="pmcid">PMC5734436</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="ppul71574-cit-0028">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Gaston</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Smith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Davis</surname>
+</string-name>, et al., “<article-title>Antigen Stasis and Airway Nitrosative Stress in Human Primary Ciliary Dyskinesia</article-title>,” <source>American Journal of Physiology‐Lung Cellular and Molecular Physiology</source>
+<volume>326</volume>, no. <issue>4</issue> (<year>2024</year>): <fpage>L468</fpage>–<lpage>L476</lpage>.<pub-id pub-id-type="pmid">38318660</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajplung.00208.2022</pub-id><pub-id pub-id-type="pmcid">PMC11281798</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="ppul71574-cit-0029">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Weitzberg</surname>
+</string-name> and <string-name name-style="western">
+<given-names>J. O. N.</given-names>
+<surname>Lundberg</surname>
+</string-name>, “<article-title>Humming Greatly Increases Nasal Nitric Oxide</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>166</volume>, no. <issue>2</issue> (<year>2002</year>): <fpage>144</fpage>–<lpage>145</lpage>.<pub-id pub-id-type="pmid">12119224</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.200202-138BC</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="ppul71574-cit-0030">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Santamaria</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>De Stefano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Montella</surname>
+</string-name>, et al., “<article-title>Nasal Nitric Oxide Assessment in Primary Ciliary Dyskinesia Using Aspiration, Exhalation, and Humming</article-title>,” <source>Medical Science Monitor: International Medical Journal of Experimental and Clinical Research</source>
+<volume>14</volume>, no. <issue>2</issue> (<year>2008</year>): <fpage>80</fpage>–<lpage>85</lpage>.<pub-id pub-id-type="pmid">18227765</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="ppul71574-cit-0031">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pifferi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Caramella</surname>
+</string-name>, et al., “<article-title>Agenesis of Paranasal Sinuses and Nasal Nitric Oxide in Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>37</volume>, no. <issue>3</issue> (<year>2011</year>): <fpage>566</fpage>–<lpage>571</lpage>.<pub-id pub-id-type="pmid">20650983</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00068810</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0032"><label>32</label><mixed-citation publication-type="miscellaneous" id="ppul71574-cit-0032">ATS/ERS Recommendations for Standardized Procedures for the Online and Offline Measurement of Exhaled Lower Respiratory Nitric Oxide and Nasal Nitric Oxide, 2005. Am J Respir Crit Care Med. <year>2005</year>;171(8):912–30.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.200406-710ST</pub-id><pub-id pub-id-type="pmid">15817806</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="ppul71574-cit-0033">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Harris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Bhullar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Gove</surname>
+</string-name>, et al., “<article-title>Validation of a Portable Nitric Oxide Analyzer for Screening in Primary Ciliary Dyskinesias</article-title>,” <source>BMC Pulmonary Medicine</source>
+<volume>14</volume> (<year>2014</year>): <fpage>18</fpage>.<pub-id pub-id-type="pmid">24507708</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1471-2466-14-18</pub-id><pub-id pub-id-type="pmcid">PMC3929562</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="ppul71574-cit-0034">
+<string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Marthin</surname>
+</string-name> and <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Nielsen</surname>
+</string-name>, “<article-title>Hand‐Held Tidal Breathing Nasal Nitric Oxide Measurement‐‐A Promising Targeted Case‐Finding Tool for the Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>PLoS One</source>
+<volume>8</volume>, no. <issue>2</issue> (<year>2013</year>): <elocation-id>e57262</elocation-id>.<pub-id pub-id-type="pmid">23437356</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0057262</pub-id><pub-id pub-id-type="pmcid">PMC3577728</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="ppul71574-cit-0035">
+<string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Hazucha</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. K.</given-names>
+<surname>Chawla</surname>
+</string-name>, et al., “<article-title>Standardizing Nasal Nitric Oxide Measurement as a Test for Primary Ciliary Dyskinesia</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>10</volume>, no. <issue>6</issue> (<year>2013</year>): <fpage>574</fpage>–<lpage>581</lpage>.<pub-id pub-id-type="pmid">24024753</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.201305-110OC</pub-id><pub-id pub-id-type="pmcid">PMC3960971</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="ppul71574-cit-0036">
+<string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Marthin</surname>
+</string-name> and <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Nielsen</surname>
+</string-name>, “<article-title>Choice of Nasal Nitric Oxide Technique as First‐Line Test for Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>37</volume>, no. <issue>3</issue> (<year>2011</year>): <fpage>559</fpage>–<lpage>565</lpage>.<pub-id pub-id-type="pmid">20525709</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00032610</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="ppul71574-cit-0037">
+<string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Marthin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Philipsen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rosthoj</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Nielsen</surname>
+</string-name>, “<article-title>Infant Nasal Nitric Oxide over Time: Natural Evolution and Impact of Respiratory Tract Infection</article-title>,” <source>European Respiratory Journal</source>
+<volume>51</volume>, no. <issue>6</issue> (<year>2018</year>): <elocation-id>1702503</elocation-id>.<pub-id pub-id-type="pmid">29748307</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.02503-2017</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="ppul71574-cit-0038">
+<string-name name-style="western">
+<given-names>P. S.</given-names>
+<surname>Adams</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zahid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Khalifa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Leatherbury</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. W.</given-names>
+<surname>Lo</surname>
+</string-name>, “<article-title>Establishing Normative Nasal Nitric Oxide Values in Infants</article-title>,” <source>Respiratory Medicine</source>
+<volume>109</volume>, no. <issue>9</issue> (<year>2015</year>): <fpage>1126</fpage>–<lpage>1130</lpage>.<pub-id pub-id-type="pmid">26233707</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rmed.2015.07.010</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="ppul71574-cit-0039">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Buechel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Usemann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Aline</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Salfeld</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Moeller</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Jung</surname>
+</string-name>, “<article-title>Feasibility of Nasal No Screening in Healthy Newborns</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>57</volume>, no. <issue>1</issue> (<year>2022</year>): <fpage>231</fpage>–<lpage>238</lpage>.<pub-id pub-id-type="pmid">34570949</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.25702</pub-id><pub-id pub-id-type="pmcid">PMC9292553</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="ppul71574-cit-0040">
+<string-name name-style="western">
+<given-names>V. M. D.</given-names>
+<surname>Struben</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Wieringa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>Mantingh</surname>
+</string-name>, et al., “<article-title>Nasal No: Normal Values in Children Age 6 Through to 17 Years</article-title>,” <source>European Respiratory Journal</source>
+<volume>26</volume>, no. <issue>3</issue> (<year>2005</year>): <fpage>453</fpage>–<lpage>457</lpage>.<pub-id pub-id-type="pmid">16135727</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.05.00015205</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="ppul71574-cit-0041">
+<string-name name-style="western">
+<given-names>G. L.</given-names>
+<surname>Piacentini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bodini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Peroni</surname>
+</string-name>, et al., “<article-title>Nasal Nitric Oxide for Early Diagnosis of Primary Ciliary Dyskinesia: Practical Issues in Children</article-title>,” <source>Respiratory Medicine</source>
+<volume>102</volume>, no. <issue>4</issue> (<year>2008</year>): <fpage>541</fpage>–<lpage>547</lpage>.<pub-id pub-id-type="pmid">18187313</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rmed.2007.11.013</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="ppul71574-cit-0042">
+<string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Gustafsson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Leone</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Persson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. P.</given-names>
+<surname>Wiklund</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Moncada</surname>
+</string-name>, “<article-title>Endogenous Nitric Oxide Is Present in the Exhaled Air of Rabbits, Guinea Pigs and Humans</article-title>,” <source>Biochemical and Biophysical Research Communications</source>
+<volume>181</volume>, no. <issue>2</issue> (<year>1991</year>): <fpage>852</fpage>–<lpage>857</lpage>.<pub-id pub-id-type="pmid">1721811</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0006-291x(91)91268-h</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="ppul71574-cit-0043">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lundberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Weitzberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Nordvall</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Kuylenstierna</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lundberg</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Alving</surname>
+</string-name>, “<article-title>Primarily Nasal Origin of Exhaled Nitric Oxide and Absence in Kartagener's Syndrome</article-title>,” <source>European Respiratory Journal</source>
+<volume>7</volume>, no. <issue>8</issue> (<year>1994</year>): <fpage>1501</fpage>–<lpage>1504</lpage>.<pub-id pub-id-type="pmid">7957837</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.94.07081501</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="ppul71574-cit-0044">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Mateos‐Corral</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Coombs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Grasemann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ratjen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Dell</surname>
+</string-name>, “<article-title>Diagnostic Value of Nasal Nitric Oxide Measured With Non‐Velum Closure Techniques for Children With Primary Ciliary Dyskinesia</article-title>,” <source>Journal of Pediatrics</source>
+<volume>159</volume>, no. <issue>3</issue> (<year>2011</year>): <fpage>420</fpage>–<lpage>424</lpage>.<pub-id pub-id-type="pmid">21514598</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpeds.2011.03.007</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="ppul71574-cit-0045">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Beydon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Chambellan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Alberti</surname>
+</string-name>, et al., “<article-title>Technical and Practical Issues for Tidal Breathing Measurements of Nasal Nitric Oxide in Children</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>50</volume>, no. <issue>12</issue> (<year>2015</year>): <fpage>1374</fpage>–<lpage>1382</lpage>.<pub-id pub-id-type="pmid">25731630</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.23167</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="ppul71574-cit-0046">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Meyts</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Proesmans</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. L.</given-names>
+<surname>Vermeulen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Jorissen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>De Boeck</surname>
+</string-name>, “<article-title>Diagnostic Accuracy of Nitric Oxide Measurements to Detect Primary Ciliary Dyskinesia</article-title>,” <source>European Journal of Clinical Investigation</source>
+<volume>44</volume>, no. <issue>5</issue> (<year>2014</year>): <fpage>477</fpage>–<lpage>485</lpage>.<pub-id pub-id-type="pmid">24597492</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/eci.12254</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="ppul71574-cit-0047">
+<string-name name-style="western">
+<given-names>P. G.</given-names>
+<surname>Noone</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sannuti</surname>
+</string-name>, et al., “<article-title>Primary Ciliary Dyskinesia: Diagnostic and Phenotypic Features</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>169</volume>, no. <issue>4</issue> (<year>2004</year>): <fpage>459</fpage>–<lpage>467</lpage>.<pub-id pub-id-type="pmid">14656747</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.200303-365OC</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="ppul71574-cit-0048">
+<string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Papon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Bassinet</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Cariou‐Patron</surname>
+</string-name>, et al., “<article-title>Quantitative Analysis of Ciliary Beating in Primary Ciliary Dyskinesia: A Pilot Study</article-title>,” <source>Orphanet Journal of Rare Diseases</source>
+<volume>7</volume> (<year>2012</year>): <fpage>78</fpage>.<pub-id pub-id-type="pmid">23057704</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1750-1172-7-78</pub-id><pub-id pub-id-type="pmcid">PMC3562218</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="ppul71574-cit-0049">
+<string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Jackson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Behan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Collins</surname>
+</string-name>, et al., “<article-title>Accuracy of Diagnostic Testing in Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>47</volume>, no. <issue>3</issue> (<year>2016</year>): <fpage>837</fpage>–<lpage>848</lpage>.<pub-id pub-id-type="pmid">26647444</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00749-2015</pub-id><pub-id pub-id-type="pmcid">PMC4771621</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="ppul71574-cit-0050">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Brochhausen</surname>
+</string-name>, et al., “<article-title>International Consensus Guideline for Reporting Transmission Electron Microscopy Results in the Diagnosis of Primary Ciliary Dyskinesia (BEAT PCD TEM Criteria)</article-title>,” <source>European Respiratory Journal</source>
+<volume>55</volume>, no. <issue>4</issue> (<year>2020</year>): <elocation-id>1900725</elocation-id>.<pub-id pub-id-type="pmid">32060067</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00725-2019</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="ppul71574-cit-0051">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Omran</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, “<article-title>Primary Ciliary Dyskinesia in the Genomics Age</article-title>,” <source>Lancet Respiratory Medicine</source>
+<volume>8</volume>, no. <issue>2</issue> (<year>2020</year>): <fpage>202</fpage>–<lpage>216</lpage>.<pub-id pub-id-type="pmid">31624012</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2213-2600(19)30374-1</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="ppul71574-cit-0052">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, “<article-title>Value of Transmission Electron Microscopy for Primary Ciliary Dyskinesia Diagnosis in the Era of Molecular Medicine: Genetic Defects With Normal and Non‐Diagnostic Ciliary Ultrastructure</article-title>,” <source>Ultrastructural Pathology</source>
+<volume>41</volume>, no. <issue>6</issue> (<year>2017</year>): <fpage>373</fpage>–<lpage>385</lpage>.<pub-id pub-id-type="pmid">28915070</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/01913123.2017.1362088</pub-id><pub-id pub-id-type="pmcid">PMC6047068</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="ppul71574-cit-0053">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Moya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Hirst</surname>
+</string-name>, et al., “<article-title>High Prevalence of CCDC103 p.His154Pro Mutation Causing Primary Ciliary Dyskinesia Disrupts Protein Oligomerisation and Is Associated With Normal Diagnostic Investigations</article-title>,” <source>Thorax</source>
+<volume>73</volume>, no. <issue>2</issue> (<year>2018</year>): <fpage>157</fpage>–<lpage>166</lpage>.<pub-id pub-id-type="pmid">28790179</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2017-209999</pub-id><pub-id pub-id-type="pmcid">PMC5771957</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="ppul71574-cit-0054">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wallmeier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Al‐Mutairi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. T.</given-names>
+<surname>Chen</surname>
+</string-name>, et al., “<article-title>Mutations in CCNO Result in Congenital Mucociliary Clearance Disorder With Reduced Generation of Multiple Motile Cilia</article-title>,” <source>Nature Genetics</source>
+<volume>46</volume>, no. <issue>6</issue> (<year>2014</year>): <fpage>646</fpage>–<lpage>651</lpage>.<pub-id pub-id-type="pmid">24747639</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ng.2961</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="ppul71574-cit-0055">
+<string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Marthin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Holgersen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Nielsen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Mortensen</surname>
+</string-name>, “<article-title>Pulmonary Radioaerosol Mucociliary Clearance Assessment: Searching for Genotype‐Specific Differences and Potential as An Outcome Measure in Primary Ciliary Dyskinesia</article-title>,” <source>ERJ Open Research</source>
+<volume>9</volume>, no. <issue>6</issue> (<year>2023</year>): <elocation-id>00685‐2023</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/23120541.00685-2023</pub-id><pub-id pub-id-type="pmcid">PMC10702481</pub-id><pub-id pub-id-type="pmid">38076675</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="ppul71574-cit-0056">
+<string-name name-style="western">
+<given-names>X. M.</given-names>
+<surname>Bustamante‐Marin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. R.</given-names>
+<surname>Sears</surname>
+</string-name>, et al., “<article-title>Identification of Genetic Variants in CFAP221 as a Cause of Primary Ciliary Dyskinesia</article-title>,” <source>Journal of Human Genetics</source>
+<volume>65</volume>, no. <issue>2</issue> (<year>2020</year>): <fpage>175</fpage>–<lpage>180</lpage>.<pub-id pub-id-type="pmid">31636325</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s10038-019-0686-1</pub-id><pub-id pub-id-type="pmcid">PMC6920546</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="ppul71574-cit-0057">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Wohlgemuth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Hoersting</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Koenig</surname>
+</string-name>, et al., “<article-title>Pathogenic Variants in CFAP46, CFAP54, CFAP74 and CFAP221 Cause Primary Ciliary Dyskinesia With a Defective C1d Projection of the Central Apparatus</article-title>,” <source>European Respiratory Journal</source>
+<volume>64</volume>, no. <issue>6</issue> (<year>2024</year>): <elocation-id>2400790</elocation-id>.<pub-id pub-id-type="pmid">39362668</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00790-2024</pub-id><pub-id pub-id-type="pmcid">PMC11651342</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="ppul71574-cit-0058">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Rabiasz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Bukowy‐Bieryłło</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Kaźmierczak</surname>
+</string-name>, et al., “<article-title>A Novel Pathogenic Variant of CFAP221 is a Cause of a Mild Form of Primary Ciliary Dyskinesia</article-title>,” <source>Biochimica et Biophysica Acta (BBA)–Molecular Basis of Disease</source>
+<volume>1871</volume>, no. <issue>6</issue> (<year>2025</year>): <elocation-id>167855</elocation-id>.<pub-id pub-id-type="pmid">40250778</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bbadis.2025.167855</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="ppul71574-cit-0059">
+<string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Fassad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Legendre</surname>
+</string-name>, et al., “<article-title>Mutations in Outer Dynein Arm Heavy Chain DNAH9 Cause Motile Cilia Defects and Situs Inversus</article-title>,” <source>American Journal of Human Genetics</source>
+<volume>103</volume>, no. <issue>6</issue> (<year>2018</year>): <fpage>984</fpage>–<lpage>994</lpage>.<pub-id pub-id-type="pmid">30471717</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2018.10.016</pub-id><pub-id pub-id-type="pmcid">PMC6288320</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="ppul71574-cit-0060">
+<string-name name-style="western">
+<given-names>N. T.</given-names>
+<surname>Loges</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Antony</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Maver</surname>
+</string-name>, et al., “<article-title>Recessive DNAH9 Loss‐of‐Function Mutations Cause Laterality Defects and Subtle Respiratory Ciliary‐Beating Defects</article-title>,” <source>American Journal of Human Genetics</source>
+<volume>103</volume>, no. <issue>6</issue> (<year>2018</year>): <fpage>995</fpage>–<lpage>1008</lpage>.<pub-id pub-id-type="pmid">30471718</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2018.10.020</pub-id><pub-id pub-id-type="pmcid">PMC6288205</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0061"><label>61</label><mixed-citation publication-type="journal" id="ppul71574-cit-0061">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Takeuchi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ogawa</surname>
+</string-name>, et al., “<article-title>A Pediatric Case of Productive Cough Caused by Novel Variants in DNAH9</article-title>,” <source>Human Genome Variation</source>
+<volume>8</volume>, no. <issue>1</issue> (<year>2021</year>): <fpage>3</fpage>.<pub-id pub-id-type="pmid">33452233</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41439-020-00134-6</pub-id><pub-id pub-id-type="pmcid">PMC7810879</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0062"><label>62</label><mixed-citation publication-type="journal" id="ppul71574-cit-0062">
+<string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Sigg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Menchen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Lee</surname>
+</string-name>, et al., “<article-title>Evolutionary Proteomics Uncovers Ancient Associations of Cilia With Signaling Pathways</article-title>,” <source>Developmental Cell</source>
+<volume>43</volume>, no. <issue>6</issue> (<year>2017</year>): <fpage>744</fpage>–<lpage>762.e11</lpage>.<pub-id pub-id-type="pmid">29257953</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.devcel.2017.11.014</pub-id><pub-id pub-id-type="pmcid">PMC5752135</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0063"><label>63</label><mixed-citation publication-type="journal" id="ppul71574-cit-0063">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wallmeier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Frank</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, et al., “<article-title>De Novo Mutations in FOXJ1 Result in a Motile Ciliopathy With Hydrocephalus and Randomization of Left/Right Body Asymmetry</article-title>,” <source>American Journal of Human Genetics</source>
+<volume>105</volume>, no. <issue>5</issue> (<year>2019</year>): <fpage>1030</fpage>–<lpage>1039</lpage>.<pub-id pub-id-type="pmid">31630787</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2019.09.022</pub-id><pub-id pub-id-type="pmcid">PMC6849114</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0064"><label>64</label><mixed-citation publication-type="journal" id="ppul71574-cit-0064">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kaspy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. L. A.</given-names>
+<surname>Daniels</surname>
+</string-name>, et al., “<article-title>Autosomal Dominant Variants in FOXJ1 Causing Primary Ciliary Dyskinesia in Two Patients With Obstructive Hydrocephalus</article-title>,” <source>Molecular Genetics &amp; Genomic Medicine</source>
+<volume>9</volume>, no. <issue>7</issue> (<year>2021</year>): <elocation-id>e1726</elocation-id>.<pub-id pub-id-type="pmid">34132502</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/mgg3.1726</pub-id><pub-id pub-id-type="pmcid">PMC8372090</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0065"><label>65</label><mixed-citation publication-type="journal" id="ppul71574-cit-0065">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ito</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Morimoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ohfuji</surname>
+</string-name>, et al., “<article-title>FOXJ1 Variants Causing Primary Ciliary Dyskinesia With Hydrocephalus: A Case Report From Japan</article-title>,” <source>Internal Medicine</source>
+<volume>63</volume>, no. <issue>10</issue> (<year>2024</year>): <fpage>1433</fpage>–<lpage>1437</lpage>.<pub-id pub-id-type="pmid">37813609</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2169/internalmedicine.2565-23</pub-id><pub-id pub-id-type="pmcid">PMC11157330</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0066"><label>66</label><mixed-citation publication-type="journal" id="ppul71574-cit-0066">
+<string-name name-style="western">
+<given-names>X. M.</given-names>
+<surname>Bustamante‐Marin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. N.</given-names>
+<surname>Yin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. R.</given-names>
+<surname>Sears</surname>
+</string-name>, et al., “<article-title>Lack of GAS2L2 Causes PCD by Impairing Cilia Orientation and Mucociliary Clearance</article-title>,” <source>American Journal of Human Genetics</source>
+<volume>104</volume>, no. <issue>2</issue> (<year>2019</year>): <fpage>229</fpage>–<lpage>245</lpage>.<pub-id pub-id-type="pmid">30665704</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2018.12.009</pub-id><pub-id pub-id-type="pmcid">PMC6372263</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0067"><label>67</label><mixed-citation publication-type="journal" id="ppul71574-cit-0067">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Feng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Saso</surname>
+</string-name>, et al., “<article-title>A Novel Homozygous Variant in GAS2L2 in Two Sisters With Primary Ciliary Dyskinesia</article-title>,” <source>Internal Medicine</source>
+<volume>61</volume>, no. <issue>18</issue> (<year>2022</year>): <fpage>2765</fpage>–<lpage>2769</lpage>.<pub-id pub-id-type="pmid">36104176</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2169/internalmedicine.8884-21</pub-id><pub-id pub-id-type="pmcid">PMC9556235</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0068"><label>68</label><mixed-citation publication-type="journal" id="ppul71574-cit-0068">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Olbrich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Cremers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. T.</given-names>
+<surname>Loges</surname>
+</string-name>, et al., “<article-title>Loss‐of‐Function GAS8 Mutations Cause Primary Ciliary Dyskinesia and Disrupt the Nexin‐Dynein Regulatory Complex</article-title>,” <source>American Journal of Human Genetics</source>
+<volume>97</volume>, no. <issue>4</issue> (<year>2015</year>): <fpage>546</fpage>–<lpage>554</lpage>.<pub-id pub-id-type="pmid">26387594</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2015.08.012</pub-id><pub-id pub-id-type="pmcid">PMC4596893</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0069"><label>69</label><mixed-citation publication-type="journal" id="ppul71574-cit-0069">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Jeanson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Thomas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Copin</surname>
+</string-name>, et al., “<article-title>Mutations in GAS8, a Gene Encoding a Nexin‐Dynein Regulatory Complex Subunit, Cause Primary Ciliary Dyskinesia With Axonemal Disorganization</article-title>,” <source>Human Mutation</source>
+<volume>37</volume>, no. <issue>8</issue> (<year>2016</year>): <fpage>776</fpage>–<lpage>785</lpage>.<pub-id pub-id-type="pmid">27120127</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/humu.23005</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0070"><label>70</label><mixed-citation publication-type="journal" id="ppul71574-cit-0070">
+<string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Artesani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Santarsiero</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Sitzia</surname>
+</string-name>, et al., “<article-title>A Novel Mutation in GAS8 Gene Associated With Chronic Rhinosinusitis With Nasal Polyposis in a Case of Primary Ciliary Dyskinesia: A Case Report</article-title>,” <source>Frontiers in Pediatrics</source>
+<volume>12</volume> (<year>2024</year>): <elocation-id>1345265</elocation-id>.<pub-id pub-id-type="pmid">38873586</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fped.2024.1345265</pub-id><pub-id pub-id-type="pmcid">PMC11169881</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0071"><label>71</label><mixed-citation publication-type="journal" id="ppul71574-cit-0071">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ta‐Shma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hjeij</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Perles</surname>
+</string-name>, et al., “<article-title>Homozygous Loss‐Of‐Function Mutations in MNS1 Cause Laterality Defects and Likely Male Infertility</article-title>,” <source>PLoS Genetics</source>
+<volume>14</volume>, no. <issue>8</issue> (<year>2018</year>): <elocation-id>e1007602</elocation-id>.<pub-id pub-id-type="pmid">30148830</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pgen.1007602</pub-id><pub-id pub-id-type="pmcid">PMC6128653</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0072"><label>72</label><mixed-citation publication-type="journal" id="ppul71574-cit-0072">
+<string-name name-style="western">
+<given-names>R. R.</given-names>
+<surname>Chivukula</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. T.</given-names>
+<surname>Montoro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. M.</given-names>
+<surname>Leung</surname>
+</string-name>, et al., “<article-title>A Human Ciliopathy Reveals Essential Functions for NEK10 in Airway Mucociliary Clearance</article-title>,” <source>Nature Medicine</source>
+<volume>26</volume>, no. <issue>2</issue> (<year>2020</year>): <fpage>244</fpage>–<lpage>251</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41591-019-0730-x</pub-id><pub-id pub-id-type="pmcid">PMC7018620</pub-id><pub-id pub-id-type="pmid">31959991</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0073"><label>73</label><mixed-citation publication-type="journal" id="ppul71574-cit-0073">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Bukowy‐Bieryllo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Rabiasz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Dabrowski</surname>
+</string-name>, et al., “<article-title>Truncating Mutations in Exons 20 and 21 of OFD1 Can Cause Primary Ciliary Dyskinesia Without Associated Syndromic Symptoms</article-title>,” <source>Journal of Medical Genetics</source>
+<volume>56</volume>, no. <issue>11</issue> (<year>2019</year>): <fpage>769</fpage>–<lpage>777</lpage>.<pub-id pub-id-type="pmid">31366608</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jmedgenet-2018-105918</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0074"><label>74</label><mixed-citation publication-type="journal" id="ppul71574-cit-0074">
+<string-name name-style="western">
+<given-names>W. B.</given-names>
+<surname>Hannah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>DeBrosse</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kinghorn</surname>
+</string-name>, et al., “<article-title>The Expanding Phenotype of OFD1‐related Disorders: Hemizygous Loss‐of‐Function Variants in Three Patients With Primary Ciliary Dyskinesia</article-title>,” <source>Molecular Genetics &amp; Genomic Medicine</source>
+<volume>7</volume>, no. <issue>9</issue> (<year>2019</year>): <elocation-id>e911</elocation-id>.<pub-id pub-id-type="pmid">31373179</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/mgg3.911</pub-id><pub-id pub-id-type="pmcid">PMC6732318</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0075"><label>75</label><mixed-citation publication-type="journal" id="ppul71574-cit-0075">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Tsurinaga</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Matsumoto</surname>
+</string-name>, et al., “<article-title>Two Pediatric Cases of Primary Ciliary Dyskinesia Caused by Loss‐of‐Function Variants in Oral‐Facial‐Digital Syndrome Gene, OFD1</article-title>,” <source>Case Reports in Genetics</source>
+<volume>2024</volume> (<year>2024</year>): <elocation-id>1595717</elocation-id>.<pub-id pub-id-type="pmid">39156004</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1155/2024/1595717</pub-id><pub-id pub-id-type="pmcid">PMC11329306</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0076"><label>76</label><mixed-citation publication-type="journal" id="ppul71574-cit-0076">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Bukowy‐Bieryłło</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Ziętkiewicz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. T.</given-names>
+<surname>Loges</surname>
+</string-name>, et al., “<article-title>Rpgr Mutations Might Cause Reduced Orientation of Respiratory Cilia</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>48</volume>, no. <issue>4</issue> (<year>2013</year>): <fpage>352</fpage>–<lpage>363</lpage>.<pub-id pub-id-type="pmid">22888088</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.22632</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0077"><label>77</label><mixed-citation publication-type="journal" id="ppul71574-cit-0077">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Kott</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Legendre</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Copin</surname>
+</string-name>, et al., “<article-title>Loss‐Of‐Function Mutations in RSPH1 Cause Primary Ciliary Dyskinesia With Central‐Complex and Radial‐Spoke Defects</article-title>,” <source>American Journal of Human Genetics</source>
+<volume>93</volume>, no. <issue>3</issue> (<year>2013</year>): <fpage>561</fpage>–<lpage>570</lpage>.<pub-id pub-id-type="pmid">23993197</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2013.07.013</pub-id><pub-id pub-id-type="pmcid">PMC3769924</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0078"><label>78</label><mixed-citation publication-type="journal" id="ppul71574-cit-0078">
+<string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Knowles</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Ostrowski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, et al., “<article-title>Mutations in RSPH1 Cause Primary Ciliary Dyskinesia With a Unique Clinical and Ciliary Phenotype</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>189</volume>, no. <issue>6</issue> (<year>2014</year>): <fpage>707</fpage>–<lpage>717</lpage>.<pub-id pub-id-type="pmid">24568568</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201311-2047OC</pub-id><pub-id pub-id-type="pmcid">PMC3983840</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0079"><label>79</label><mixed-citation publication-type="journal" id="ppul71574-cit-0079">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Frommer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hjeij</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. T.</given-names>
+<surname>Loges</surname>
+</string-name>, et al., “<article-title>Immunofluorescence Analysis and Diagnosis of Primary Ciliary Dyskinesia With Radial Spoke Defects</article-title>,” <source>American Journal of Respiratory Cell and Molecular Biology</source>
+<volume>53</volume>, no. <issue>4</issue> (<year>2015</year>): <fpage>563</fpage>–<lpage>573</lpage>.<pub-id pub-id-type="pmid">25789548</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1165/rcmb.2014-0483OC</pub-id><pub-id pub-id-type="pmcid">PMC5306451</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0080"><label>80</label><mixed-citation publication-type="journal" id="ppul71574-cit-0080">
+<string-name name-style="western">
+<given-names>P. K.</given-names>
+<surname>Yiallouros</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Kouis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Pirpa</surname>
+</string-name>, et al., “<article-title>Wide Phenotypic Variability in RSPH9‐associated Primary Ciliary Dyskinesia: Review of a Case‐Series From Cyprus</article-title>,” <source>Journal of Thoracic Disease</source>
+<volume>11</volume>, no. <issue>5</issue> (<year>2019</year>): <fpage>2067</fpage>–<lpage>2075</lpage>.<pub-id pub-id-type="pmid">31285900</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.21037/jtd.2019.04.71</pub-id><pub-id pub-id-type="pmcid">PMC6588774</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0081"><label>81</label><mixed-citation publication-type="journal" id="ppul71574-cit-0081">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Edelbusch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Cindrić</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. W.</given-names>
+<surname>Dougherty</surname>
+</string-name>, et al., “<article-title>Mutation of Serine/Threonine Protein Kinase 36 (STK36) Causes Primary Ciliary Dyskinesia With a Central Pair Defect</article-title>,” <source>Human Mutation</source>
+<volume>38</volume>, no. <issue>8</issue> (<year>2017</year>): <fpage>964</fpage>–<lpage>969</lpage>.<pub-id pub-id-type="pmid">28543983</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/humu.23261</pub-id></mixed-citation></ref><ref id="ppul71574-bib-0082"><label>82</label><mixed-citation publication-type="journal" id="ppul71574-cit-0082">
+<string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Narasimhan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hjeij</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Vij</surname>
+</string-name>, et al., “<article-title>Mutations in CCDC11, Which Encodes a Coiled‐Coil Containing Ciliary Protein, Causes Situs Inversus Due to Dysmotility of Monocilia in the Left‐Right Organizer</article-title>,” <source>Human Mutation</source>
+<volume>36</volume>, no. <issue>3</issue> (<year>2015</year>): <fpage>307</fpage>–<lpage>318</lpage>.<pub-id pub-id-type="pmid">25504577</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/humu.22738</pub-id></mixed-citation></ref></ref-list></back></article>

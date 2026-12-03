@@ -1,0 +1,604 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul27215" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11601007</article-id><article-id pub-id-type="pmcid-ver">PMC11601007.1</article-id><article-id pub-id-type="pmcaid">11601007</article-id><article-id pub-id-type="pmcaiid">11601007</article-id><article-id pub-id-type="pmid">39221856</article-id><article-id pub-id-type="doi">10.1002/ppul.27215</article-id><article-id pub-id-type="publisher-id">PPUL27215</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Lung ultrasound in children with primary ciliary dyskinesia or cystic fibrosis</article-title><alt-title alt-title-type="left-running-head">MARZOOK <sc>et al.</sc>
+</alt-title></title-group><contrib-group><contrib id="ppul27215-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Marzook</surname><given-names initials="N">Noah</given-names></name><degrees>FRCPC</degrees><xref rid="ppul27215-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>noah.marzook@gmail.com</email></address></contrib><contrib id="ppul27215-cr-0002" contrib-type="author"><name name-style="western"><surname>Dubrovsky</surname><given-names initials="AS">Alexander S.</given-names></name><degrees>FRCPC</degrees><xref rid="ppul27215-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul27215-cr-0003" contrib-type="author"><name name-style="western"><surname>Muchantef</surname><given-names initials="K">Karl</given-names></name><degrees>FRCPC</degrees><xref rid="ppul27215-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul27215-cr-0004" contrib-type="author"><name name-style="western"><surname>Zielinski</surname><given-names initials="D">David</given-names></name><degrees>FRCPC</degrees><xref rid="ppul27215-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul27215-cr-0005" contrib-type="author"><name name-style="western"><surname>Lands</surname><given-names initials="LC">Larry C.</given-names></name><degrees>PhD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0003-2478-4412</contrib-id><xref rid="ppul27215-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul27215-cr-0006" contrib-type="author"><name name-style="western"><surname>Shapiro</surname><given-names initials="AJ">Adam J.</given-names></name><degrees>MD</degrees><xref rid="ppul27215-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="ppul27215-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>McGill University Health Center Research Institute</institution>
+<city>Montreal</city>
+<named-content content-type="country-part">Quebec</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="ppul27215-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Radiology</named-content>
+<institution>McGill University Health Center Research Institute</institution>
+<city>Montreal</city>
+<named-content content-type="country-part">Quebec</named-content>
+<country country="CA">Canada</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold> Noah Marzook, FRCPC, 9090 Blvd Leduc #420, Brossard, QC J4Y0E9, Canada.<break/>
+Email: <email>noah.marzook@gmail.com</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>02</day><month>9</month><year>2024</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2024</year></pub-date><volume>59</volume><issue seq="390">12</issue><issue-id pub-id-type="pmc-issue-id">475873</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v59.12</issue-id><fpage>3391</fpage><lpage>3399</lpage><history><date date-type="rev-recd"><day>25</day><month>6</month><year>2024</year></date><date date-type="received"><day>01</day><month>4</month><year>2024</year></date><date date-type="accepted"><day>05</day><month>8</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>27</day><month>11</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>28</day><month>11</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-11-29 13:25:15.083"><day>29</day><month>11</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2024 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-59-3391.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-59-3391.pdf"/><abstract><title>Abstract</title><sec id="ppul27215-sec-0010"><title>Introduction</title><p>Primary ciliary dyskinesia (PCD) and cystic fibrosis (CF) are respiratory conditions requiring regular chest radiography (CXR) surveillance to monitor pulmonary disease. However, CXR is insensitive for lung disease in CF and PCD. Lung ultrasound (LU) is a radiation‐free alternative showing good correlation with severity of lung disease in CF but has not been studied in PCD.</p></sec><sec id="ppul27215-sec-0020"><title>Method</title><p>Standardized, six‐zone LU studies and CXR were performed on a convenience sample of children with PCD or CF during a single visit when well. LU studies were graded using the LU scoring system, while CXR studies received a modified Chrispin‐Norman score. Scores were correlated with clinical outcomes.</p></sec><sec id="ppul27215-sec-0030"><title>Result</title><p>Data from 30 patients with PCD and 30 with CF (median age PCD 11.5 years, CF 9.1 years) with overall mild pulmonary disease (PCD median FEV<sub>1</sub> 90% predicted, CF FEV<sub>1</sub> 100%) were analyzed. LU abnormalities appear in 11/30 (36%) patients with PCD and 9/30 (30%) with CF. Sensitivity, specificity, positive predictive, and negative predictive values for abnormal LU compared to the gold standard of CXR are 42%, 61%, 42%, and 61% in PCD, and 44%, 81%, 50%, and 77% in CF, respectively. Correlation between LU and CXR scores are poor for both diseases (PCD <italic toggle="yes">r</italic> = −0.1288, <italic toggle="yes">p</italic> = 0.4977; CF <italic toggle="yes">r</italic> = 0.0343, <italic toggle="yes">p</italic> = 0.8571), and LU score does not correlate with clinical outcomes in PCD.</p></sec><sec id="ppul27215-sec-0040"><title>Conclusion</title><p>The correlation of LU findings with CXR surveillance studies is poor in patients with mild disease burdens from PCD or CF, and LU scores do not correlate with clinical outcomes in PCD.</p></sec></abstract><kwd-group><kwd id="ppul27215-kwd-0001">cystic fibrosis</kwd><kwd id="ppul27215-kwd-0002">lung ultrasound</kwd><kwd id="ppul27215-kwd-0003">primary ciliary dyskinesia</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Department of Pediatrics of the Montreal Children's Hospital</funding-source></award-group></funding-group><counts><fig-count count="2"/><table-count count="4"/><page-count count="9"/><word-count count="5693"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2024</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.1 mode:remove_FC converted:27.11.2024</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ppul27215-cit-0038">
+<string-name name-style="western">
+<surname>Marzook</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dubrovsky</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muchantef</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zielinski</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lands</surname>
+<given-names>LC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>AJ</given-names>
+</string-name>. <article-title>Lung ultrasound in children with primary ciliary dyskinesia or cystic fibrosis</article-title>. <source>Pediatr Pulmonol</source>. <year>2024</year>;<volume>59</volume>:<fpage>3391</fpage>‐<lpage>3399</lpage>. <pub-id pub-id-type="doi">10.1002/ppul.27215</pub-id>
+<pub-id pub-id-type="pmcid">PMC11601007</pub-id><pub-id pub-id-type="pmid">39221856</pub-id></mixed-citation>
+</p><fn-group><fn id="ppul27215-note-0001"><p>Meeting: This study was presented at the 2021 Pediatric Emergency Research Canada annual meeting (January 2021, Mont Tremblant, Quebec, Canada). It was also presented as a poster of the abstract at the American Thoracic Society Conference in May 2022.</p></fn></fn-group></notes></front><body><sec id="ppul27215-sec-0050"><label>1</label><title>INTRODUCTION</title><p>Primary ciliary dyskinesia (PCD) and cystic fibrosis (CF) are chronic suppurative respiratory diseases resulting in abnormal mucociliary clearance and progressive damage to the respiratory tract. Both are inherited as mainly recessive traits, with an overall prevalence of 1/7600–1/30,000 for PCD<xref rid="ppul27215-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> and 1/2500 for CF.<xref rid="ppul27215-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> In PCD and CF, progressive obstructive lung disease and bronchiectasis develop over time. For unknown reasons, greater structural lung damage occurs in the upper lobes in CF, while the middle and lower lobes are more often affected in PCD.<xref rid="ppul27215-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Management recommendations in both conditions include surveillance for structural pulmonary damage with chest radiography (CXR) every 2–4 years in stable children with PCD<xref rid="ppul27215-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> and every 2 years in stable children with CF.<xref rid="ppul27215-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="ppul27215-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> As a surveillance alternative in children with CF, computed tomography (CT) scans with the lowest reasonably achievable radiation dose may be considered every 2–3 years to replace CXR,<xref rid="ppul27215-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> while CT surveillance in PCD can be considered at least once when children are able to comply without requiring sedation.</p><p>Both CXR and CT examinations result in exposure to ionizing radiation, and long‐term surveillance with these methods is of concern in pediatric patients who may require serial imaging over their lifetimes.<xref rid="ppul27215-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="ppul27215-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Lung ultrasound (LU) has emerged as a diagnostically accurate tool that may provide similar clinical information to CXR without radiation exposure. The diagnostic accuracy of LU in the acute care setting has been proven equivalent and sometimes superior to CXR for identifying pneumonia, pneumothorax, or other pulmonary conditions in children.<xref rid="ppul27215-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="ppul27215-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="ppul27215-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="ppul27215-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> LU has been studied in pediatric patients with chronic lung diseases, including CF, where baseline LU findings have been described in stable patients and during respiratory exacerbations.<xref rid="ppul27215-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="ppul27215-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="ppul27215-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="ppul27215-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="ppul27215-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="ppul27215-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="ppul27215-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="ppul27215-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> In CF, LU severity scores correlate well with CXR and CT severity scores in cross‐sectional analysis,<xref rid="ppul27215-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="ppul27215-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="ppul27215-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="ppul27215-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> but similar studies have not been performed in patients with PCD, outside of isolated case reports.<xref rid="ppul27215-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> We hypothesize that surveillance LU examination in children with PCD is a useful, radiation‐free diagnostic tool and results correlate with paired CXR findings and known patterns of disease in PCD, including middle and lower lobe predominance of pulmonary changes.</p></sec><sec sec-type="methods" id="ppul27215-sec-0060"><label>2</label><title>METHODS</title><p>This prospective, cross‐sectional study was conducted from February 2019 to March 2022 in the pediatric respiratory clinic of the McGill University Health Centre. Approval for this study was granted by the Institutional Research Ethics Board (Study 2019‐4615), and informed consent/assent was obtained from patients and/or guardians. Included patients were ≤18 years of age, with PCD diagnosed by two disease‐causing variants in a known PCD gene, and/or a classic ultrastructural ciliary defect on electron microscopy (EM), or repeated low nasal nitric oxide values (&lt;77 nL/min by resistor technique) with a compatible PCD clinical phenotype, where testing for CF and classic immunodeficiency were negative.<xref rid="ppul27215-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> As a comparator group, we included children &lt;18 years of age with CF, who had sweat chloride values &gt;60 mmol/L and/or two disease‐causing variants in <italic toggle="yes">CFTR</italic>. All patients were in their baseline state of health for at least 4 weeks before enrollment (no recent viral respiratory tract infection or respiratory exacerbation) and underwent a frontal view CXR (anteroposterior view in the supine position in younger children, and posteroanterior view in the standing position in older children), respiratory culture sampling (expectorated or deep pharyngeal swabs), and spirometry if able to perform correctly (generally those &gt;6 years of age) during the visit. Spirometry results were calculated using race‐adjusted global lung initiative standards.<xref rid="ppul27215-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> Further patient demographics, therapies, and clinical outcomes related to respiratory disease severity, including respiratory exacerbations in the past year, defined as need for oral antibiotics for respiratory infection or an acute drop in FEV1 of ≥10%, were extracted from patient records.</p><p>LU scans were performed by a single sonographer (NM), with extensive experience in LU techniques. The LU scans occurred on a single visit, using the zone ultra ultrasound and the L14‐3 linear transducer (Mindray, Zonare Medical System, Mahwah, NJ), with the patient sitting upright on the examination table or on a parent's lap. A six‐zone scanning protocol was performed, comparable to past LU studies.<xref rid="ppul27215-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> Settings included a depth of 6–8 cm at a fundamental frequency (i.e., tissue harmonic imaging turned off) of 12 MHz. Ultrasound gel was layered on the probe and placed in a longitudinal manner scanning cephalo‐caudally over six zones (right and left anterior, midaxillary, and posterior chest zones). The zones were divided superior and inferior. Six‐second video clips were taken in each of the six zones. The images were later interpreted and scored by an expert sonographer (ASD) who was blinded to all participant clinical information.</p><p>The LU findings recorded the presence or absence of the following sonographic artifacts in each of the six lung zones, as defined by the 2012 international evidence‐based recommendations for LU<xref rid="ppul27215-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>: 1) multiple or coalescent B‐lines (≥3 per intercostal space), 2) consolidation (defined as large if ≥1 cm or small if &lt;1 cm, 3) pleural lung sliding, and 4) A‐lines. Per past LU studies in CF, the presence of Am‐lines were used as a surrogate for bronchiectasis.<xref rid="ppul27215-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> The presence of multiple or coalescent B‐lines, Am‐lines, or consolidation in any lung zone was considered as a “positive LU” study. A “negative LU” was defined as the absence of any of these abnormal artifacts, with the presence of normal pleural sliding and a normal A‐line pattern in each zone. Quantitative analysis of LU images was performed with a modified version of the validated LU scoring system.<xref rid="ppul27215-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> This scoring system grades artifacts on a scale of 0–3 in each of the six upper and lower lung zones with a score range of 0–36 and worse clinical scores being higher in value. The scores correspond to the four LU semiology patterns: a score of 0 indicates the presence of only A‐lines or up to 2 B‐lines in an intercostal space; 1 indicates at least three well‐spaced B lines or consolidation of &lt;1 cm; 2 is given for crowded B‐lines (&gt;50% of intercostal space or coalescent B lines), 3 indicates consolidation ≥1 cm (Appendix A).</p><p>Chest X‐ray images were scored for severity using the modified Chrispin‐Norman score, a validated CXR scoring system for images of patients with CF, and modified to assess only a frontal CXR view.<xref rid="ppul27215-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> Chest X‐ray scoring was performed by a radiologist with 16 years of experience (KM). Higher modified Chrispin‐Norman scores equate with worse CXR changes and disease severity in populations with CF. Though this scoring system is not validated in PCD, it was employed in both disease groups to allow for comparisons between them.</p><sec id="ppul27215-sec-0070"><label>2.1</label><title>Data analysis</title><p>Descriptive statistics were calculated for continuous and categorical variables as medians with interquartile ranges and frequencies, respectively. Ordinal and continuous variables were compared between groups using Fisher exact and Mann‐Whitney testing, respectively. Diagnostic accuracy was calculated with LU as the index test and CXR as the reference standard. Correlations between CF and PCD LU scores, Chrispin‐Norman scores, and clinical disease variables were calculated using Spearman coefficient. <italic toggle="yes">p</italic>‐values &lt; 0.05 were considered significant. Data were analyzed with SPSS statistics (version 23; IBM, Armonk, NY).</p></sec></sec><sec sec-type="results" id="ppul27215-sec-0080"><label>3</label><title>RESULTS</title><p>Eighty‐one patients were enrolled, including 40 diagnosed with PCD and 41 diagnosed with CF. From these, nine patients were excluded for poor ultrasound image quality, and 11 patients were excluded for viral upper respiratory tract infection or pulmonary exacerbation in the past month. Final data analysis included 30 patients with PCD and 30 with CF. For the patients with PCD, the median age was 11.5 years (IQR 6.2,14.2), and the median FEV<sub>1</sub> was 90.1% predicted, while 25 (83.3%) had diagnostic PCD genetics, two (6.6%) had a classic electron microscopic abnormality alone, and 3 (10%) had repeatedly low nNO values plus a compatible PCD phenotype, with normal EM and negative genetic testing. For patients with CF, median age was 9.1 years (IQR 6.9, 12.2), and the median FEV<sub>1</sub> was 99.8% predicted, while 53% had homozygous F508del variants in <italic toggle="yes">CFTR</italic>, and 37% had a single F508del variant in compound heterozygous arrangement with another <italic toggle="yes">CFTR</italic> variant. Patient demographics for PCD and CF are shown in Table <xref rid="ppul27215-tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="ppul27215-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Patient demographics.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic> (%) or median (IQR)</th><th align="left" valign="bottom" rowspan="1" colspan="1">PCD <italic toggle="yes">N</italic> = 30</th><th align="left" valign="bottom" rowspan="1" colspan="1">CF <italic toggle="yes">N</italic> = 30</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Median age at enrollment</td><td align="left" valign="top" rowspan="1" colspan="1">11.5 (6.2, 14.2)</td><td align="left" valign="top" rowspan="1" colspan="1">9.1 (6.9, 12.2)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Female</td><td align="left" valign="top" rowspan="1" colspan="1">15 (50%)</td><td align="left" valign="top" rowspan="1" colspan="1">17 (56%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">White</td><td align="left" valign="top" rowspan="1" colspan="1">24 (80%)</td><td align="left" valign="top" rowspan="1" colspan="1">29 (97%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Median body mass index Z‐score</td><td align="left" valign="top" rowspan="1" colspan="1">0.1 (−0.83, 0.54)</td><td align="left" valign="top" rowspan="1" colspan="1">−0.23 (−0.75, 0.34)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Genetic diagnosis</td><td align="left" valign="top" rowspan="1" colspan="1">25 (83%)<xref rid="ppul27215-tbl1-note-0004" ref-type="table-fn">#</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">30 (100%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">EM defect alone</td><td align="left" valign="top" rowspan="1" colspan="1">2 (7%)</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Low nNO + PCD phenotype<xref rid="ppul27215-tbl1-note-0005" ref-type="table-fn">##</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">3 (10%)</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Homozygous F508del</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td><td align="left" valign="top" rowspan="1" colspan="1">16 (53%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Compound heterozygous F508del</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td><td align="left" valign="top" rowspan="1" colspan="1">11 (37%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Past <italic toggle="yes">Pseudomonas aeruginosa</italic> on respiratory culture</td><td align="left" valign="top" rowspan="1" colspan="1">9 (30%)</td><td align="left" valign="top" rowspan="1" colspan="1">22 (73%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Bronchiectasis on past CT<xref rid="ppul27215-tbl1-note-0002" ref-type="table-fn">*</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">11 (37%)</td><td align="left" valign="top" rowspan="1" colspan="1">7 (23%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Prophylactic azithromycin</td><td align="left" valign="top" rowspan="1" colspan="1">12 (40%)</td><td align="left" valign="top" rowspan="1" colspan="1">6 (20%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Inhaled tobramycin</td><td align="left" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="left" valign="top" rowspan="1" colspan="1">4 (13%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Inhaled Dnase</td><td align="left" valign="top" rowspan="1" colspan="1">0 (0%)</td><td align="left" valign="top" rowspan="1" colspan="1">16 (53%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Inhaled hypertonic saline</td><td align="left" valign="top" rowspan="1" colspan="1">24 (80%)</td><td align="left" valign="top" rowspan="1" colspan="1">14 (46%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CFTR modulators</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td><td align="left" valign="top" rowspan="1" colspan="1">15 (50%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Had a respiratory exacerbation in the past year</td><td align="left" valign="top" rowspan="1" colspan="1">12 (40%)</td><td align="left" valign="top" rowspan="1" colspan="1">14 (46%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Median number of respiratory exacerbations in past year</td><td align="left" valign="top" rowspan="1" colspan="1">0.56 (0, 1)</td><td align="left" valign="top" rowspan="1" colspan="1">1 (0, 2)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hospitalized for respiratory exacerbation in the past year</td><td align="left" valign="top" rowspan="1" colspan="1">3 (1%)</td><td align="left" valign="top" rowspan="1" colspan="1">6 (2%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Median FEV1% predicted<xref rid="ppul27215-tbl1-note-0003" ref-type="table-fn">**</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">90.1 (81.4, 104)</td><td align="left" valign="top" rowspan="1" colspan="1">99.8 (90.6, 105.8)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Median FVC% predicted<xref rid="ppul27215-tbl1-note-0003" ref-type="table-fn">**</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">99 (87.9, 109.3)</td><td align="left" valign="top" rowspan="1" colspan="1">101.5 (94.6, 109.7)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Median FEV1/FVC<xref rid="ppul27215-tbl1-note-0003" ref-type="table-fn">**</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">82 (76.7, 85.5)</td><td align="left" valign="top" rowspan="1" colspan="1">87 (80.7, 89.2)</td></tr></tbody></table><table-wrap-foot><fn id="ppul27215-tbl1-note-0001"><p>Abbreviations: CF, cystic fibrosis, FEV<sub>1</sub>, forced expiratory volume in 1 s, FVC, forced vital capacity; N/A, not applicable; nNO, nasal nitric oxide in nL/min, PCD, primary ciliary dyskinesia.</p></fn><fn id="ppul27215-tbl1-note-0002"><label>*</label><p>23 CF and 12 PCD patients did not have a previous CT scan.</p></fn><fn id="ppul27215-tbl1-note-0003"><label>**</label><p>4 CF and 6 PCD did not perform pulmonary function tests on the same day as their research visit, due to young age.</p></fn><fn id="ppul27215-tbl1-note-0004"><label>
+<sup>#</sup>
+</label><p>Numbers of patients with most common PCD genotypes: <italic toggle="yes">N</italic> = 6 <italic toggle="yes">HYDIN</italic>, <italic toggle="yes">N</italic> = 6 <italic toggle="yes">DNAH5</italic>, <italic toggle="yes">N</italic> = 3 <italic toggle="yes">CFAP221</italic>.</p></fn><fn id="ppul27215-tbl1-note-0005"><label>
+<sup>##</sup>
+</label><p>nNO &lt; 77 nL/min by exhalation against resistance, with negative testing for CF and classic immunodeficiency.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Positive LUs were found in 11 (36%) patients with PCD and in nine (30%) patients with CF. Median ages for those with positive LU were 7.3 years (IQR 2.4–12.4) in PCD and 9.7 years (IQR 6.8–12.8) in CF (<italic toggle="yes">p</italic> = 0.596). None of the patients showed Am‐lines on LU, and thus, no cases of bronchiectasis were appreciated on LU. In the patients with positive LU studies, five (46%) patients with PCD had multiple or coalescent B‐lines versus 7seven (78%) with CF (<italic toggle="yes">p</italic> = 0.93), while nine (82%) patients with PCD had consolidations versus three (33%) with CF (<italic toggle="yes">p</italic> = 0.05). Small and large consolidations were seen in three (27%) and six (56%) patients with PCD versus two (22%, <italic toggle="yes">p</italic> = 0.79) and one (11%, <italic toggle="yes">p</italic> = 0.42) patients with CF, respectively. Some patients had more than one positive finding on LU. Overall, 11 patients (seven with PCD, four with CF) had a positive LU and negative CXR, while 12 patients (seven with PCD, five with CF) had a positive CXR and negative LU. Compared to CXR, positive LU in PCD and CF, had sensitivities of 42% versus 44%, specificities of 61% versus 81%, positive predictive values of 42% versus 50%, and negative predictive values of 61% versus 77%, respectively. The location of LU abnormalities across six lung zones is shown in Figure <xref rid="ppul27215-fig-0001" ref-type="fig">1</xref>. There were no significant differences in pulmonary region of LU abnormalities by disease.</p><fig position="float" fig-type="Figure" id="ppul27215-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>The frequency of abnormal LU findings per specific lung zone in patients with primary ciliary dyskinesia (PCD) and cystic fibrosis (CF). Anterior and lateral zones roughly correspond to the upper and middle lobes, while the posterior zone roughly corresponds to the lower lobes. Some patients had more than one lung zone affected on the same LU examination. Still, overall, there are no significant differences in affected lung zones between patients with PCD or CF. LU, Lung ultrasound.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PPUL-59-3391-g001.jpg"/></fig><p>Quantitative LU scores were similar in patients with PCD or CF (mean LU score in PCD 1.1 [IQR 0, 3]; mean LU score in CF 1.86 [IQR 0, 1], <italic toggle="yes">p</italic> = 0.463). Chrispin‐Norman CXR scores were significantly less severe in patients with PCD than in those with CF, (3.1 [IQR 1, 5] in PCD; 5.5 [IQR 2, 8.25] in CF, <italic toggle="yes">p</italic> = 0.02). The correlation between LU score and Chrispin‐Norman CXR score was poor for both diseases (<italic toggle="yes">r</italic> = −0.1288, <italic toggle="yes">p</italic> = 0.4977 for PCD; <italic toggle="yes">r</italic> = 0.0343, <italic toggle="yes">p</italic> = 0.857 for CF).</p><p>Analysis of correlation between clinical disease variables and LU score for both PCD and CF populations is shown in Table <xref rid="ppul27215-tbl-0002" ref-type="table">2</xref>. There was moderate correlation between LU score and having a pulmonary exacerbation in the past year in patients with CF (<italic toggle="yes">r</italic> = 0.43, <italic toggle="yes">p</italic> = 0.02) but not in patients with PCD (<italic toggle="yes">r</italic> = −0.1354, <italic toggle="yes">p</italic> = 0.4757). There were no other significant positive correlations between LU score and clinical disease variables (respiratory exacerbations in the past year, pulmonary function, growth, and so on) in patients with PCD or CF.</p><table-wrap position="float" id="ppul27215-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Correlations between lung ultrasound score and clinical variables.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="char" char="." span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="char" char="." span="1"/><thead><tr valign="bottom"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th colspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" rowspan="1">PCD (%) <italic toggle="yes">N</italic> = 30</th><th align="left" valign="bottom" rowspan="1" colspan="1"/><th colspan="2" align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">CF (%) <italic toggle="yes">N</italic> = 30</th><th align="char" valign="bottom" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="left" rowspan="1" colspan="1">Value</th><th align="left" rowspan="1" colspan="1">Correlation</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐Value</th><th align="left" rowspan="1" colspan="1">Value</th><th align="left" rowspan="1" colspan="1">Correlation</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐Value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Median age at diagnosis (years)</td><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">−0.0779</td><td align="left" rowspan="1" colspan="1">0.6824</td><td align="left" rowspan="1" colspan="1">0.5</td><td align="char" rowspan="1" colspan="1">−0.1856</td><td align="char" rowspan="1" colspan="1">0.3263</td></tr><tr><td align="left" rowspan="1" colspan="1">Median age at study entry (years)</td><td align="left" rowspan="1" colspan="1">11.5</td><td align="left" rowspan="1" colspan="1">‐0.0060</td><td align="left" rowspan="1" colspan="1">0.9749</td><td align="left" rowspan="1" colspan="1">9.1</td><td align="char" rowspan="1" colspan="1">−0.0831</td><td align="char" rowspan="1" colspan="1">0.6626</td></tr><tr><td align="left" rowspan="1" colspan="1">Median BMI Z‐score<xref rid="ppul27215-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="left" rowspan="1" colspan="1">0.1</td><td align="left" rowspan="1" colspan="1">−0.2545</td><td align="left" rowspan="1" colspan="1">0.1828</td><td align="left" rowspan="1" colspan="1">−0.23</td><td align="char" rowspan="1" colspan="1">−0.2087</td><td align="char" rowspan="1" colspan="1">0.2684</td></tr><tr><td align="left" rowspan="1" colspan="1">Median FEV<sub>1</sub> Z‐score<xref rid="ppul27215-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="left" rowspan="1" colspan="1">−0.56</td><td align="left" rowspan="1" colspan="1">−0.2233</td><td align="left" rowspan="1" colspan="1">0.2944</td><td align="left" rowspan="1" colspan="1">0.069</td><td align="char" rowspan="1" colspan="1">−0.1201</td><td align="char" rowspan="1" colspan="1">0.5589</td></tr><tr><td align="left" rowspan="1" colspan="1">Median FVC Z‐score<xref rid="ppul27215-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="left" rowspan="1" colspan="1">−0.061</td><td align="left" rowspan="1" colspan="1">−0.2343</td><td align="left" rowspan="1" colspan="1">0.2596</td><td align="left" rowspan="1" colspan="1">0.178</td><td align="char" rowspan="1" colspan="1">−0.0419</td><td align="char" rowspan="1" colspan="1">0.8423</td></tr><tr><td align="left" rowspan="1" colspan="1">Median FEV<sub>1</sub>/FVC% predicted<xref rid="ppul27215-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="left" rowspan="1" colspan="1">93</td><td align="left" rowspan="1" colspan="1">0.0114</td><td align="left" rowspan="1" colspan="1">0.9568</td><td align="left" rowspan="1" colspan="1">87</td><td align="char" rowspan="1" colspan="1">−0.1180</td><td align="char" rowspan="1" colspan="1">0.5658</td></tr><tr><td align="left" rowspan="1" colspan="1">FEF<sub>25/75</sub>% Z‐score<xref rid="ppul27215-tbl2-note-0002" ref-type="table-fn">a</xref>
+</td><td align="left" rowspan="1" colspan="1">−1.322</td><td align="left" rowspan="1" colspan="1">−0.1648</td><td align="left" rowspan="1" colspan="1">0.4311</td><td align="left" rowspan="1" colspan="1">−0.089</td><td align="char" rowspan="1" colspan="1">−0.1179</td><td align="char" rowspan="1" colspan="1">0.5745</td></tr><tr><td align="left" rowspan="1" colspan="1">Respiratory exacerbation in past year</td><td align="left" rowspan="1" colspan="1">12 (40)</td><td align="left" rowspan="1" colspan="1">0.1354</td><td align="left" rowspan="1" colspan="1">0.4757</td><td align="left" rowspan="1" colspan="1">14 (46)</td><td align="char" rowspan="1" colspan="1">0.4341</td><td align="char" rowspan="1" colspan="1">0.0165</td></tr><tr><td align="left" rowspan="1" colspan="1">Past pseudomonas respiratory culture</td><td align="left" rowspan="1" colspan="1">9 (30)</td><td align="left" rowspan="1" colspan="1">0.1231</td><td align="left" rowspan="1" colspan="1">0.5170</td><td align="left" rowspan="1" colspan="1">22 (73)</td><td align="char" rowspan="1" colspan="1">−0.0432</td><td align="char" rowspan="1" colspan="1">0.8208</td></tr><tr><td align="left" rowspan="1" colspan="1">Inhaled Dnase</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">−0.1605</td><td align="left" rowspan="1" colspan="1">0.3970</td><td align="left" rowspan="1" colspan="1">16 (53)</td><td align="char" rowspan="1" colspan="1">0.1913</td><td align="char" rowspan="1" colspan="1">0.3112</td></tr><tr><td align="left" rowspan="1" colspan="1">Prophylactic azithromycin</td><td align="left" rowspan="1" colspan="1">12 (40)</td><td align="left" rowspan="1" colspan="1">0.2897</td><td align="left" rowspan="1" colspan="1">0.1205</td><td align="left" rowspan="1" colspan="1">6 (20)</td><td align="char" rowspan="1" colspan="1">0.3579</td><td align="char" rowspan="1" colspan="1">0.0522</td></tr><tr><td align="left" rowspan="1" colspan="1">Inhaled tobramycin</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">N/A</td><td align="left" rowspan="1" colspan="1">N/A</td><td align="left" rowspan="1" colspan="1">4 (13)</td><td align="char" rowspan="1" colspan="1">0.1965</td><td align="char" rowspan="1" colspan="1">0.2980</td></tr><tr><td align="left" rowspan="1" colspan="1">Bronchiectasis<xref rid="ppul27215-tbl2-note-0003" ref-type="table-fn">b</xref>
+</td><td align="left" rowspan="1" colspan="1">11 (36)</td><td align="left" rowspan="1" colspan="1">0.4056</td><td align="left" rowspan="1" colspan="1">0.0949</td><td align="left" rowspan="1" colspan="1">7 (23)</td><td align="char" rowspan="1" colspan="1">−0.1315</td><td align="char" rowspan="1" colspan="1">0.5498</td></tr></tbody></table><table-wrap-foot><fn id="ppul27215-tbl2-note-0001"><p>
+<italic toggle="yes">Note</italic>: Ordinal and continuous variables were compared between groups using Fisher exact and Mann–Whitney testing, respectively. Abbreviations: BMI, body mass index; CF, cystic fibrosis; FEF<sub>27/75</sub>, forced expiratory flows at 25% and 75% of FVC; FEV<sub>1</sub>, forced expiratory volume in 1 s; FVC, forced vital capacity, PCD, primary ciliary dyskinesia.</p></fn><fn id="ppul27215-tbl2-note-0002"><label>
+<sup>a</sup>
+</label><p>25 PCD and 26 CF performed spirometry on the day of the visit.</p></fn><fn id="ppul27215-tbl2-note-0003"><label>
+<sup>b</sup>
+</label><p>18 PCD and seven CF had previous CT scans.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>For CXR score results, Table <xref rid="ppul27215-tbl-0003" ref-type="table">3</xref> shows correlation was low between median age of diagnosis and the Chrispin‐Norman score (<italic toggle="yes">r</italic> = 0.36, <italic toggle="yes">p</italic> = 0.04) in patients with CF. Patients with CF or PCD showed positive correlation between the Chrispin‐Norman score and number of pulmonary exacerbations in the past year (low correlation in PCD, <italic toggle="yes">r</italic> = 0.3613, <italic toggle="yes">p</italic> = 0.0498; moderate correlation in CF, <italic toggle="yes">r</italic> = 0.5421, <italic toggle="yes">p</italic> = 0.002). Bronchiectasis on past chest CT scan was present in 11 (37%) and 7 (23%) patients with PCD or CF, respectively, but only two patients had visible bronchiectasis on CXR (one patient with PCD and one patient with CF) (Figure <xref rid="ppul27215-fig-0002" ref-type="fig">2</xref>).</p><table-wrap position="float" id="ppul27215-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Correlations between Chrispin‐Norman score and clinical variables.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="char" char="." span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="char" char="." span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="char" char="." span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="char" char="." span="1"/><thead><tr valign="bottom"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" colspan="2" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">PCD (%) <italic toggle="yes">N</italic> = 30</th><th align="char" valign="bottom" rowspan="1" colspan="1"/><th colspan="2" align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">CF (%) <italic toggle="yes">N</italic> = 30</th><th align="char" valign="bottom" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="left" rowspan="1" colspan="1">Value</th><th align="left" rowspan="1" colspan="1">Correlation</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐Value</th><th align="left" rowspan="1" colspan="1">Value</th><th align="left" rowspan="1" colspan="1">Correlation</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐Value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Median age at diagnosis (years)</td><td align="left" rowspan="1" colspan="1">5</td><td align="char" rowspan="1" colspan="1">0.0553</td><td align="char" rowspan="1" colspan="1">0.7717</td><td align="left" rowspan="1" colspan="1">0.5</td><td align="char" char="." rowspan="1" colspan="1">0.3658</td><td align="char" char="." rowspan="1" colspan="1">0.0468</td></tr><tr><td align="left" rowspan="1" colspan="1">Median age at study entry (years)</td><td align="left" rowspan="1" colspan="1">11.5</td><td align="char" rowspan="1" colspan="1">−0.0461</td><td align="char" rowspan="1" colspan="1">0.8087</td><td align="left" rowspan="1" colspan="1">9.1</td><td align="char" char="." rowspan="1" colspan="1">0.3172</td><td align="char" char="." rowspan="1" colspan="1">0.0877</td></tr><tr><td align="left" rowspan="1" colspan="1">Median BMI Z‐score</td><td align="left" rowspan="1" colspan="1">0.1</td><td align="char" rowspan="1" colspan="1">−0.1129</td><td align="char" rowspan="1" colspan="1">0.5598</td><td align="left" rowspan="1" colspan="1">−0.23</td><td align="char" char="." rowspan="1" colspan="1">−0.2384</td><td align="char" char="." rowspan="1" colspan="1">0.2047</td></tr><tr><td align="left" rowspan="1" colspan="1">Median FEV<sub>1</sub> Z‐score<xref rid="ppul27215-tbl3-note-0002" ref-type="table-fn">a</xref>
+</td><td align="left" rowspan="1" colspan="1">−0.565</td><td align="char" rowspan="1" colspan="1">−0.0114</td><td align="char" rowspan="1" colspan="1">0.9579</td><td align="left" rowspan="1" colspan="1">0.069</td><td align="char" char="." rowspan="1" colspan="1">‐0.2171</td><td align="char" char="." rowspan="1" colspan="1">0.2971</td></tr><tr><td align="left" rowspan="1" colspan="1">Median FVC Z‐score<xref rid="ppul27215-tbl3-note-0002" ref-type="table-fn">a</xref>
+</td><td align="left" rowspan="1" colspan="1">−0.061</td><td align="char" rowspan="1" colspan="1">0.0210</td><td align="char" rowspan="1" colspan="1">0.9206</td><td align="left" rowspan="1" colspan="1">0.178</td><td align="char" char="." rowspan="1" colspan="1">‐0.2140</td><td align="char" char="." rowspan="1" colspan="1">0.3043</td></tr><tr><td align="left" rowspan="1" colspan="1">Median FEV<sub>1</sub>/FVC% predicted<xref rid="ppul27215-tbl3-note-0002" ref-type="table-fn">a</xref>
+</td><td align="left" rowspan="1" colspan="1">93.1</td><td align="char" rowspan="1" colspan="1">−0.0244</td><td align="char" rowspan="1" colspan="1">0.9080</td><td align="left" rowspan="1" colspan="1">87</td><td align="char" char="." rowspan="1" colspan="1">‐0.2966</td><td align="char" char="." rowspan="1" colspan="1">0.1412</td></tr><tr><td align="left" rowspan="1" colspan="1">FEF<sub>25/75</sub>% Z‐score<xref rid="ppul27215-tbl3-note-0002" ref-type="table-fn">a</xref>
+</td><td align="left" rowspan="1" colspan="1">−1.322</td><td align="char" rowspan="1" colspan="1">−0.0403</td><td align="char" rowspan="1" colspan="1">0.8482</td><td align="left" rowspan="1" colspan="1">−0.089</td><td align="char" char="." rowspan="1" colspan="1">−0.2140</td><td align="char" char="." rowspan="1" colspan="1">0.3043</td></tr><tr><td align="left" rowspan="1" colspan="1">Respiratory exacerbation in past year</td><td align="left" rowspan="1" colspan="1">12 (40)</td><td align="char" rowspan="1" colspan="1">0.3613</td><td align="char" rowspan="1" colspan="1">0.0498</td><td align="left" rowspan="1" colspan="1">14 (46)</td><td align="char" char="." rowspan="1" colspan="1">0.5421</td><td align="char" char="." rowspan="1" colspan="1">0.0020</td></tr><tr><td align="left" rowspan="1" colspan="1">Past pseudomonas respiratory culture</td><td align="left" rowspan="1" colspan="1">9 (30)</td><td align="char" rowspan="1" colspan="1">0.1766</td><td align="char" rowspan="1" colspan="1">0.3507</td><td align="left" rowspan="1" colspan="1">22 (73)</td><td align="char" char="." rowspan="1" colspan="1">‐0.1446</td><td align="char" char="." rowspan="1" colspan="1">0.4457</td></tr><tr><td align="left" rowspan="1" colspan="1">Inhaled Dnase</td><td align="left" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0.0366</td><td align="char" rowspan="1" colspan="1">0.8480</td><td align="left" rowspan="1" colspan="1">16 (53)</td><td align="char" char="." rowspan="1" colspan="1">−0.2244</td><td align="char" char="." rowspan="1" colspan="1">0.2333</td></tr><tr><td align="left" rowspan="1" colspan="1">Prophylactic azithromycin</td><td align="left" rowspan="1" colspan="1">12 (40)</td><td align="char" rowspan="1" colspan="1">−0.0744</td><td align="char" rowspan="1" colspan="1">0.6959</td><td align="left" rowspan="1" colspan="1">6 (20)</td><td align="char" char="." rowspan="1" colspan="1">0.2199</td><td align="char" char="." rowspan="1" colspan="1">0.2431</td></tr><tr><td align="left" rowspan="1" colspan="1">Inhaled tobramycin</td><td align="left" rowspan="1" colspan="1">0</td><td align="char" rowspan="1" colspan="1">0.2193</td><td align="char" rowspan="1" colspan="1">0.2443</td><td align="left" rowspan="1" colspan="1">4 (13)</td><td align="char" char="." rowspan="1" colspan="1">−0.0470</td><td align="char" char="." rowspan="1" colspan="1">0.8050</td></tr><tr><td align="left" rowspan="1" colspan="1">Bronchiectasis<xref rid="ppul27215-tbl3-note-0003" ref-type="table-fn">b</xref>
+</td><td align="left" rowspan="1" colspan="1">11 (36)</td><td align="char" rowspan="1" colspan="1">−0.0944</td><td align="char" rowspan="1" colspan="1">0.6840</td><td align="left" rowspan="1" colspan="1">7 (23)</td><td align="char" char="." rowspan="1" colspan="1">0.2630</td><td align="char" char="." rowspan="1" colspan="1">0.2254</td></tr></tbody></table><table-wrap-foot><fn id="ppul27215-tbl3-note-0001"><p>Abbreviations: BMI, body mass index; CF, cystic fibrosis; FEF<sub>27/75</sub>, forced expiratory flows at 25% and 75% of FVC; FEV<sub>1</sub>, forced expiratory volume in 1 s; FVC, forced vital capacity; PCD, primary ciliary dyskinesia. Ordinal and continuous variables were compared between groups using Fisher exact and Mann–Whitney testing, respectively.</p></fn><fn id="ppul27215-tbl3-note-0002"><label>
+<sup>a</sup>
+</label><p>25 PCD and 26 CF performed spirometry on the day of the visit.</p></fn><fn id="ppul27215-tbl3-note-0003"><label>
+<sup>b</sup>
+</label><p>18 PCD and 7 CF had previous CT scans.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="Figure" id="ppul27215-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Images from a 14 year‐old male with primary ciliary dyskinesia from biallelic variants in <italic toggle="yes">CCDC40</italic>, which is known to result in severe respiratory disease. The patient has an FEV<sub>1</sub> of 65% predicted and history of <italic toggle="yes">Pseudomonas aeruginosa</italic> in sputum cultures. Lung ultrasound shows multiple B lines in the right anterior zone (A) and consolidation (B) with adjacent multiple coalescent B lines (C and D) in the left lateral zone, with an overall LU score of 8/36. Chest radiography shows bronchial wall thickening and possible bronchiectasis at the bilateral lung bases in the pericardiac region (E), with a Chrispin‐Norman score of 7/38. Previous CT scan shows bronchiectasis in the right middle lobe and in the lingula. FEV<sub>1</sub>, forced expiratory volume in 1 s; LU, lung ultrasound.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PPUL-59-3391-g002.jpg"/></fig></sec><sec sec-type="discussion" id="ppul27215-sec-0090"><label>4</label><title>DISCUSSION</title><p>Primary ciliary dyskinesia and CF are diseases of mucociliary clearance requiring long‐term surveillance of pulmonary changes through repeat radiology exams exposing patients to ionizing radiation. This cumulative radiation doses may prove significant over a lifetime, and thus, LU provides an alternative mode of imaging for surveillance in these diseases. However, this study shows that the diagnostic accuracy of a positive LU study is poor compared to CXR as a surveillance tool in patients with PCD or CF.</p><p>In PCD cases with a positive LU, 82% have consolidations as opposed to 33% of CF cases. With magnetic resonance imaging of the chest, similar increases in pulmonary consolidation have been reported for children with PCD compared to those with CF.<xref rid="ppul27215-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> The artifact interpreted as consolidation on LU is defined as a hypoechoic lesion below the pleural line, which can occur with the loss of aeration of lung tissue, such as in atelectasis.<xref rid="ppul27215-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> Our finding of increased consolidation in PCD compared to CF could possibly be from the ability of PCD patients to mobilize mucus more proximally through intact cough clearance, resulting in regionalized mucus plugging and atelectasis of larger airway segments in PCD.<xref rid="ppul27215-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>, <xref rid="ppul27215-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> Patients with CF had increased zones with multiple B‐lines as their most common LU abnormality in our cohort (85% of abnormal LU in CF, compared to 45% in PCD). B‐lines are vertical artifacts hypothesized to be from acoustic traps along the lung surface. These traps can form in connection with a large variety of pathologies and are due to the replacement of lung volumes originally occupied by air with media (water, blood, or scar tissue) that are acoustically similar to intercostal tissue.<xref rid="ppul27215-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> This media allows sound waves to pass in between air‐filled alveoli and produce LU artifacts. These B‐line artifacts may arise from mucus plugging, atelectasis, or chronic inflammation with fibrosis causing scar tissue formation. As PCD and CF result in suppurative lung disease with neutrophilic inflammation and bronchiectasis, the regular presence of B‐lines in both diseases is not surprising.</p><p>LU scores correlate with respiratory exacerbation in the past year for patients with CF, but not for patients with PCD. CXR severity with the modified Chrispin‐Norman score did correlate with pulmonary exacerbations over the past year in patients with PCD or CF, but CXR severity did not correlate with other clinical outcomes in either disease. The lack of a reliable CXR scoring tool in PCD makes quantitative analysis of disease progression difficult through CXR imaging alone. The Chrispin‐Norman score is validated for CXR disease monitoring in patients with CF, and Chrispin‐Norman scores were significantly worse in patients with CF than in those with PCD. This difference may result from the lack of validation for this scoring system in patients with PCD.</p><p>LU scores correlate poorly with CXR scores and with most clinical outcomes in our patients with PCD or CF, albeit the majority had mild pulmonary disease. This seems contrary to recent findings in other cohorts with CF. Curatola and colleagues enrolled 29 patients with CF who were &gt;10 years of age, and demonstrated LU scores correlate well with spirometry values.<xref rid="ppul27215-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> Despite using the identical LU scoring system, our median patient age at enrollment was much younger (9 years) as compared to the more advanced median age (27 years) in Curatola and colleagues, and this may account differences in LU correlations. Jaworska and colleagues examined 131 patients with CF and showed strong correlation seen between LU scores and CXR scores, as well as LU and pulmonary function.<xref rid="ppul27215-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Their work differed from ours in several ways, including larger patient number, worse CF disease severity, and an alternate LU scanning technique. In our study, 96% of patients with CF had FEV<sub>1</sub> values &gt; 70% predicted, and 81% had FEV<sub>1</sub> &gt; 90% predicted (median FEV<sub>1</sub> 99.8%), while Jaworska and colleagues included patients with much lower FEV<sub>1</sub> values, including 10% with FEV<sub>1</sub> value &lt;70% predicted (the median FEV<sub>1</sub> is not reported for the entire cohort). One‐half of our patients with CF were also taking <italic toggle="yes">CFTR</italic> modulator therapies, which were not reported by Jaworska and colleagues, but may have affected findings on both CXR and LU exams. <italic toggle="yes">CFTR</italic> modulator therapies significantly reduce mucus plugging and bronchial wall thickening on magnetic resonance imaging of patients with CF, and these types of improvements may have resulted in fewer detected LU abnormalities in our cohort.<xref rid="ppul27215-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>
+</p><p>Our LU image acquisition procedure was also different from past LU studies. We performed LU in six different zones, scanned in a line cranio‐caudally with longitudinally held probe on the patient's chest, as opposed to the procedure by Jaworska and colleagues, which scanned the entire lung surface (all intercostal spaces) with a transversely‐held probe. The six‐zone LU technique we employed has been conceived and clinically validated in numerous other LU studies examining asthma, COPD, pneumothorax, and pneumonia, including the seminal LU paper by Lichtenstein and Mezière.<xref rid="ppul27215-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> This six‐zone technique allows visualization of more rib spaces with each view and a more rapid scanning process, while possibly sacrificing some of the sensitivity that a more extensive scan of each intercostal space may achieve. This may have also decreased our detection of anomalies compared to Jaworska and colleagues. Additionally, Jaworska and colleagues used both linear and convex probes for their LU protocol, while we used only a linear probe, which employs a high frequency to allow for greater resolution with a lower depth of imaging.<xref rid="ppul27215-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> In patients with larger amounts of soft tissue (i.e., obesity), use of only a linear probe may affect image results. However, in our study, the median patient body mass index Z‐scores (0.1 for PCD [range −1.13–2.17]; −0.23 for CF [range –1.55–1.58]) were in the normal range, suggesting that subcutaneous tissue and obesity did not impede LU imaging.</p><p>Patients with PCD or CF have different pathophysiology leading to differences in location of pulmonary disease on radiology imaging. However, the reasons for these differences are unknown. PCD is more likely to affect the middle and lower lobes with increased consolidation, atelectasis, and bronchiectasis in these dependant regions as compared to CF,<xref rid="ppul27215-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="ppul27215-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> which often presents with more disease effects in the upper lobes. While our data show more PCD cases with findings in the lateral and posterior LU zones (corresponding to mostly the middle and lower lobes) as compared to CF, this was not significant. Thus, our LU scans did not demonstrate the recognized regional differences in lung pathology in patients with PCD versus those with CF.</p><p>There are several limitations to this study. First, the majority of patients had mild respiratory disease, which may have influenced our findings. Expanding LU studies to PCD populations with more severe pulmonary disease may affect the diagnostic accuracy and correlation of LU with CXR studies. There was also a small number of participants in our study, which may be underpowered to detect smaller LU score changes and subtle correlations in PCD. However, in a rare disease like PCD, a larger number will be difficult to attain without multi‐center protocols. The LU and CXR images were both read by experts blinded to the CF or PCD diagnosis, but with situs inversus totalis evident on CXR images from a number of patients with PCD, this blinding may have been incomplete. Lastly, as mentioned above, the Chrispin‐Norman score has not been validated in patients with PCD.</p></sec><sec sec-type="conclusions" id="ppul27215-sec-0100"><label>5</label><title>CONCLUSION</title><p>This study shows one‐third of patients with PCD or CF have LU anomalies when not acutely ill, with poor correlation between LU severity and CXR severity scores. Overall, the LU score does not correlate with CXR scores or with clinical outcomes in patients with PCD. This lack of LU correlation may result from milder respiratory disease in our young patient cohort with PCD. Older patients with PCD and more advanced respiratory disease may show LU correlations. Compared to CXR, LU does detect more pulmonary consolidations in patients with PCD, but the clinical significance of this requires further, longitudinal analysis to know if this finding correlates with other disease outcomes over time.</p></sec><sec id="ppul27215-sec-0110"><title>AUTHOR CONTRIBUTIONS</title><p>
+<bold>Noah Marzook</bold>: Conceptualization; writing—review and editing; writing—original draft; methodology; investigation; formal analysis; visualization; project administration; data curation. <bold>Alexander S. Dubrovsky</bold>: Conceptualization; writing—review and editing; investigation; methodology; formal analysis. <bold>Karl Muchantef</bold>: Writing—review and editing; conceptualization; investigation; methodology; formal analysis. <bold>David Zielinski</bold>: Writing—review and editing; methodology; conceptualization; formal analysis; investigation. <bold>Larry C. Lands</bold>: Methodology; writing—review and editing; conceptualization; formal analysis; investigation. <bold>Adam J. Shapiro</bold>: Supervision; conceptualization; methodology; validation; visualization; project administration; writing—review and editing; data curation; investigation; formal analysis; writing—original draft.</p></sec><sec sec-type="COI-statement" id="ppul27215-sec-0130"><title>CONFLICT OF INTEREST STATEMENT</title><p>Adam J. Shapiro receives salary support from the Primary Ciliary Dyskinesia Foundation. He is a consultant for parion sciences, recode therapeutics, and Ethris GmbH.</p></sec></body><back><ack id="ppul27215-sec-0120"><title>ACKNOWLEDGMENTS</title><p>Funding for the research assistant was provided by an innovation grant from the Department of Pediatrics of the Montreal Children's Hospital—McGill University Health Center.</p></ack><sec sec-type="data-availability" id="ppul27215-sec-0150"><title>DATA AVAILABILITY STATEMENT</title><p>The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.</p></sec><ref-list content-type="cited-references" id="ppul27215-bibl-0001"><title>REFERENCES</title><ref id="ppul27215-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul27215-cit-0001">
+<string-name name-style="western">
+<surname>Hannah</surname>
+<given-names>WB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seifert</surname>
+<given-names>BA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Truty</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>The global prevalence and ethnic heterogeneity of primary ciliary dyskinesia gene variants: a genetic database analysis</article-title>. <source>Lancet Respir Med</source>. <year>2022</year>;<volume>10</volume>(<issue>5</issue>):<fpage>459</fpage>‐<lpage>468</lpage>.<pub-id pub-id-type="pmid">35051411</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2213-2600(21)00453-7</pub-id><pub-id pub-id-type="pmcid">PMC9064931</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul27215-cit-0002">
+<string-name name-style="western">
+<surname>Hamosh</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>FitzSimmons</surname>
+<given-names>SC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Macek</surname>
+<suffix>Jr.</suffix>, <given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knowles</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenstein</surname>
+<given-names>BJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cutting</surname>
+<given-names>GR</given-names>
+</string-name>. <article-title>Comparison of the clinical manifestations of cystic fibrosis in black and white patients</article-title>. <source>J Pediatr</source>. <year>1998</year>;<volume>132</volume>(<issue>2</issue>):<fpage>255</fpage>‐<lpage>259</lpage>.<pub-id pub-id-type="pmid">9506637</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0022-3476(98)70441-x</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul27215-cit-0003">
+<string-name name-style="western">
+<surname>Cohen‐Cymberknoh</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simanovsky</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hiller</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hillel</surname>
+<given-names>AG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoseyov</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kerem</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Differences in disease expression between primary ciliary dyskinesia and cystic fibrosis with and without pancreatic insufficiency</article-title>. <source>Chest</source>. <year>2014</year>;<volume>145</volume>(<issue>4</issue>):<fpage>738</fpage>‐<lpage>744</lpage>.<pub-id pub-id-type="pmid">24091606</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1378/chest.13-1162</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul27215-cit-0004">
+<string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferkol</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Diagnosis, monitoring, and treatment of primary ciliary dyskinesia: pcd foundation consensus recommendations based on state of the art review</article-title>. <source>Pediatr Pulmonol</source>. <year>2016</year>;<volume>51</volume>(<issue>2</issue>):<fpage>115</fpage>‐<lpage>132</lpage>.<pub-id pub-id-type="pmid">26418604</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.23304</pub-id><pub-id pub-id-type="pmcid">PMC4912005</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul27215-cit-0005">
+<string-name name-style="western">
+<surname>Lahiri</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hempstead</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brady</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Clinical practice guidelines from the cystic fibrosis foundation for preschoolers with cystic fibrosis</article-title>. <source>Pediatrics</source>. <year>2016</year>;<volume>137</volume>(<issue>4</issue>):<elocation-id>e20151784</elocation-id>. <pub-id pub-id-type="doi">10.1542/peds.2015-1784</pub-id>
+<pub-id pub-id-type="pmid">27009033</pub-id>
+</mixed-citation></ref><ref id="ppul27215-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul27215-cit-0006">
+<string-name name-style="western">
+<surname>Borowitz</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robinson</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenfeld</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Cystic fibrosis foundation evidence‐based guidelines for management of infants with cystic fibrosis</article-title>. <source>J Pediatr</source>. <year>2009</year>;<volume>155</volume>(<issue>6</issue>):<fpage>S73</fpage>‐<lpage>S93</lpage>.<pub-id pub-id-type="pmid">19914445</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpeds.2009.09.001</pub-id><pub-id pub-id-type="pmcid">PMC6324931</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul27215-cit-0007">
+<string-name name-style="western">
+<surname>Brody</surname>
+<given-names>AS</given-names>
+</string-name>. <article-title>Thoracic CT technique in children</article-title>. <source>J Thorac Imaging</source>. <year>2001</year>;<volume>16</volume>(<issue>4</issue>):<fpage>259</fpage>‐<lpage>268</lpage>.<pub-id pub-id-type="pmid">11685091</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/00005382-200110000-00007</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul27215-cit-0008">
+<string-name name-style="western">
+<surname>Brenner</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hall</surname>
+<given-names>EJ</given-names>
+</string-name>. <article-title>Computed tomography—An increasing source of radiation exposure</article-title>. <source>N Engl J Med</source>. <year>2007</year>;<volume>357</volume>(<issue>22</issue>):<fpage>2277</fpage>‐<lpage>2284</lpage>.<pub-id pub-id-type="pmid">18046031</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMra072149</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul27215-cit-0009">
+<string-name name-style="western">
+<surname>Copetti</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cattarossi</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Ultrasound diagnosis of pneumonia in children</article-title>. <source>Radiol Med (Torino)</source>. <year>2008</year>;<volume>113</volume>(<issue>2</issue>):<fpage>190</fpage>‐<lpage>198</lpage>.<pub-id pub-id-type="pmid">18386121</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11547-008-0247-8</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul27215-cit-0010">
+<string-name name-style="western">
+<surname>Volpicelli</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elbarbary</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blaivas</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>International evidence‐based recommendations for point‐of‐care lung ultrasound</article-title>. <source>Intensive Care Med</source>. <year>2012</year>;<volume>38</volume>:<fpage>577</fpage>‐<lpage>591</lpage>.<pub-id pub-id-type="pmid">22392031</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00134-012-2513-4</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul27215-cit-0011">
+<string-name name-style="western">
+<surname>Balk</surname>
+<given-names>DS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schafer</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Lung ultrasound compared to chest x‐ray for diagnosis of pediatric pneumonia: a meta‐analysis</article-title>. <source>Pediatr Pulmonol</source>. <year>2018</year>;<volume>53</volume>(<issue>8</issue>):<fpage>1130</fpage>‐<lpage>1139</lpage>.<pub-id pub-id-type="pmid">29696826</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.24020</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul27215-cit-0012">
+<string-name name-style="western">
+<surname>Lichtenstein</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Lung ultrasound in acute respiratory failure an introduction to the blue‐protocol</article-title>. <source>Minerva Anestesiol</source>. <year>2009</year>;<volume>75</volume>(<issue>5</issue>):<fpage>313</fpage>‐<lpage>317</lpage>.<pub-id pub-id-type="pmid">19412150</pub-id>
+</mixed-citation></ref><ref id="ppul27215-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul27215-cit-0013">
+<string-name name-style="western">
+<surname>Marzook</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gagnon</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deragon</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Lung ultrasound findings in asymptomatic healthy children with asthma</article-title>. <source>Pediatr Pulmonol</source>. <year>2022</year>;<volume>57</volume>(<issue>10</issue>):<fpage>2474</fpage>‐<lpage>2480</lpage>.<pub-id pub-id-type="pmid">35794853</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.26061</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul27215-cit-0014">
+<string-name name-style="western">
+<surname>Gagnon</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marzook</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deragon</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Characterizing pediatric lung ultrasound findings during a chemically induced bronchospasm</article-title>. <source>Pediatr Pulmonol</source>. <year>2022</year>;<volume>57</volume>(<issue>6</issue>):<fpage>1475</fpage>‐<lpage>1482</lpage>.<pub-id pub-id-type="pmid">35355448</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.25907</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul27215-cit-0015">
+<string-name name-style="western">
+<surname>Hassanzad</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kiani</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abedini</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Lung ultrasound for the diagnosis of cystic fibrosis pulmonary exacerbation</article-title>. <source>BMC Pulm Med</source>. <year>2021</year>;<volume>21</volume>(<issue>1</issue>):<elocation-id>353</elocation-id>.<pub-id pub-id-type="pmid">34743707</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12890-021-01728-8</pub-id><pub-id pub-id-type="pmcid">PMC8572653</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul27215-cit-0016">
+<string-name name-style="western">
+<surname>Dankoff</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Varshney</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dubrovsky</surname>
+<given-names>AS</given-names>
+</string-name>. <article-title>Point of care lung ultrasound of children with acute asthma exacerbations in the pediatric ed</article-title>. <source>Am J Emerg Med</source>. <year>2017</year>;<volume>35</volume>(<issue>4</issue>):<fpage>615</fpage>‐<lpage>622</lpage>.<pub-id pub-id-type="pmid">28063721</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajem.2016.12.057</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul27215-cit-0017">
+<string-name name-style="western">
+<surname>Jaworska</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buda</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kwaśniewicz</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Komorowska‐Piotrowska</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sands</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Lung ultrasound in the evaluation of lung disease severity in children with clinically stable cystic fibrosis: a prospective cross‐sectional study</article-title>. <source>J Clin Med</source>. <year>2023</year>;<volume>12</volume>(<issue>9</issue>):<elocation-id>3086</elocation-id>.<pub-id pub-id-type="pmid">37176526</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jcm12093086</pub-id><pub-id pub-id-type="pmcid">PMC10179222</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul27215-cit-0018">
+<string-name name-style="western">
+<surname>Strzelczuk–Judka</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wojsyk–Banaszak</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zakrzewska</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jończyk–Potoczna</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Diagnostic value of chest ultrasound in children with cystic fibrosis—Pilot study</article-title>. <source>PLoS One</source>. <year>2019</year>;<volume>14</volume>(<issue>7</issue>):<elocation-id>e0215786</elocation-id>.<pub-id pub-id-type="pmid">31291258</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0215786</pub-id><pub-id pub-id-type="pmcid">PMC6619605</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul27215-cit-0019">
+<string-name name-style="western">
+<surname>Crispino</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Musolino</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buonsenso</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caloiero</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Concolino</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Point of care lung ultrasound in preschool children with cystic fibrosis: a case‐controlled, prospective, pilot study</article-title>. <source>J Ultrasound</source>. <year>2024</year>;<volume>27</volume>:<fpage>303</fpage>‐<lpage>314</lpage>.<pub-id pub-id-type="pmid">38240960</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s40477-023-00841-0</pub-id><pub-id pub-id-type="pmcid">PMC11178747</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul27215-cit-0020">
+<string-name name-style="western">
+<surname>Mojoli</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bouhemad</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mongodi</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lichtenstein</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Lung ultrasound for critically ill patients</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2019</year>;<volume>199</volume>(<issue>6</issue>):<fpage>701</fpage>‐<lpage>714</lpage>.<pub-id pub-id-type="pmid">30372119</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201802-0236CI</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul27215-cit-0021">
+<string-name name-style="western">
+<surname>Ciuca</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pop</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marc</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oancea</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>How useful is the lung ultrasound in cystic fibrosis?</article-title>
+<source>Eur Respiratory Soc</source>. <year>2016</year>;<volume>48</volume>:<elocation-id>PA1261</elocation-id>. <pub-id pub-id-type="doi">10.1513/annalsats.202305-453oc</pub-id>
+</mixed-citation></ref><ref id="ppul27215-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul27215-cit-0022">
+<string-name name-style="western">
+<surname>Ciuca</surname>
+<given-names>IM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pop</surname>
+<given-names>LL</given-names>
+</string-name>. <article-title>145 lung ultrasound in CF children's exacerbation—one center experience</article-title>. <source>J Cystic Fibrosis</source>. <year>2015</year>;<volume>14</volume>:<fpage>S95</fpage>.</mixed-citation></ref><ref id="ppul27215-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul27215-cit-0023">
+<string-name name-style="western">
+<surname>Ciuca</surname>
+<given-names>IM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pop</surname>
+<given-names>LL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dediu</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Lung ultrasound in children with cystic fibrosis in comparison with chest computed tomography: a feasibility study</article-title>. <source>Diagnostics</source>. <year>2022</year>;<volume>12</volume>(<issue>2</issue>):<fpage>376</fpage>.<pub-id pub-id-type="pmid">35204467</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/diagnostics12020376</pub-id><pub-id pub-id-type="pmcid">PMC8871437</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul27215-cit-0024">
+<string-name name-style="western">
+<surname>Guitart</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Del Rey Hurtado de Mendoza</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Camprubi Camprubi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodriguez‐Fanjul</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Lung ultrasound in the follow‐up of primary ciliary dyskinesia</article-title>. <source>J Matern‐Fetal Neonatal Med</source>. <year>2021</year>;<volume>34</volume>(<issue>8</issue>):<fpage>1344</fpage>‐<lpage>1346</lpage>.<pub-id pub-id-type="pmid">31232129</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/14767058.2019.1636027</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul27215-cit-0025">
+<string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polineni</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Diagnosis of primary ciliary dyskinesia. an official American thoracic society clinical practice guideline</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2018</year>;<volume>197</volume>(<issue>12</issue>):<fpage>e24</fpage>‐<lpage>e39</lpage>.<pub-id pub-id-type="pmid">29905515</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201805-0819ST</pub-id><pub-id pub-id-type="pmcid">PMC6006411</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="ppul27215-cit-0026">
+<string-name name-style="western">
+<surname>Quanjer</surname>
+<given-names>PH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stanojevic</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cole</surname>
+<given-names>TJ</given-names>
+</string-name>, et al. <article-title>Multi‐ethnic reference values for spirometry for the 3–95‐yr age range: the global lung function 2012 equations</article-title>. <source>Eur Respiratory Soc</source>. <year>2012</year>;<volume>40</volume>:<fpage>1324</fpage>‐<lpage>1343</lpage>. <pub-id pub-id-type="doi">10.1183/09031936.00080312</pub-id>
+<pub-id pub-id-type="pmcid">PMC3786581</pub-id><pub-id pub-id-type="pmid">22743675</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="ppul27215-cit-0027">
+<string-name name-style="western">
+<surname>Mongodi</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Luca</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Colombo</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Quantitative lung ultrasound: technical aspects and clinical applications</article-title>. <source>Anesthesiology</source>. <year>2021</year>;<volume>134</volume>(<issue>6</issue>):<fpage>949</fpage>‐<lpage>965</lpage>.<pub-id pub-id-type="pmid">33819339</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/ALN.0000000000003757</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="ppul27215-cit-0028">
+<string-name name-style="western">
+<surname>Benden</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>The Chrispin–Norman score in cystic fibrosis: doing away with the lateral view</article-title>. <source>Eur Respir J</source>. <year>2005</year>;<volume>26</volume>(<issue>5</issue>):<fpage>894</fpage>‐<lpage>897</lpage>.<pub-id pub-id-type="pmid">16264052</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.05.00059105</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="ppul27215-cit-0029">
+<string-name name-style="western">
+<surname>Wucherpfennig</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wuennemann</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eichinger</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>MRI of pulmonary and paranasal sinus abnormalities in children with primary ciliary dyskinesia compared to children with cystic fibrosis</article-title>. <source>Ann Am Thorac Soc</source>. <year>2024</year>;<volume>21</volume>(<issue>3</issue>):<fpage>438</fpage>‐<lpage>448</lpage>. <pub-id pub-id-type="doi">10.1513/annalsats.202305-453oc</pub-id>
+<pub-id pub-id-type="pmid">38206973</pub-id>
+</mixed-citation></ref><ref id="ppul27215-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="ppul27215-cit-0030">
+<string-name name-style="western">
+<surname>Itani</surname>
+<given-names>OA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>J‐H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karp</surname>
+<given-names>PH</given-names>
+</string-name>, et al. <article-title>Human cystic fibrosis airway epithelia have reduced cl—Conductance but not increased na+ conductance</article-title>. <source>Proc Natl Acad Sci</source>. <year>2011</year>;<volume>108</volume>(<issue>25</issue>):<fpage>10260</fpage>‐<lpage>10265</lpage>.<pub-id pub-id-type="pmid">21646513</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1106695108</pub-id><pub-id pub-id-type="pmcid">PMC3121869</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="ppul27215-cit-0031">
+<string-name name-style="western">
+<surname>Livraghi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Randell</surname>
+<given-names>SH</given-names>
+</string-name>. <article-title>Cystic fibrosis and other respiratory diseases of impaired mucus clearance</article-title>. <source>Toxicol Pathol</source>. <year>2007</year>;<volume>35</volume>(<issue>1</issue>):<fpage>116</fpage>‐<lpage>129</lpage>.<pub-id pub-id-type="pmid">17325980</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/01926230601060025</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="ppul27215-cit-0032">
+<string-name name-style="western">
+<surname>Demi</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wolfram</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klersy</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>New international guidelines and consensus on the use of lung ultrasound</article-title>. <source>J Ultrasound Med</source>. <year>2023</year>;<volume>42</volume>(<issue>2</issue>):<fpage>309</fpage>‐<lpage>344</lpage>.<pub-id pub-id-type="pmid">35993596</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jum.16088</pub-id><pub-id pub-id-type="pmcid">PMC10086956</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="ppul27215-cit-0033">
+<string-name name-style="western">
+<surname>Curatola</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Corona</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Squillaci</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Lung ultrasound evaluation in people with cystic fibrosis: a new approach in the pulmonology outpatient clinic</article-title>. <source>Pediatr Pulmonol</source>. <year>2023</year>;<volume>59</volume>(<issue>3</issue>):<fpage>592</fpage>‐<lpage>599</lpage>.<pub-id pub-id-type="pmid">38014586</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.26787</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="ppul27215-cit-0034">
+<string-name name-style="western">
+<surname>Graeber</surname>
+<given-names>SY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Renz</surname>
+<given-names>DM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stahl</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Effects of elexacaftor/tezacaftor/ivacaftor therapy on lung clearance index and magnetic resonance imaging in patients with cystic fibrosis and one or two f508del alleles</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2022</year>;<volume>206</volume>(<issue>3</issue>):<fpage>311</fpage>‐<lpage>320</lpage>.<pub-id pub-id-type="pmid">35536314</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.202201-0219OC</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="ppul27215-cit-0035">
+<string-name name-style="western">
+<surname>Lichtenstein</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mezière</surname>
+<given-names>GA</given-names>
+</string-name>. <article-title>Relevance of lung ultrasound in the diagnosis of acute respiratory failure*: the blue protocol</article-title>. <source>Chest</source>. <year>2008</year>;<volume>134</volume>(<issue>1</issue>):<fpage>117</fpage>‐<lpage>125</lpage>.<pub-id pub-id-type="pmid">18403664</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1378/chest.07-2800</pub-id><pub-id pub-id-type="pmcid">PMC3734893</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="ppul27215-cit-0036">
+<string-name name-style="western">
+<surname>Maglione</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Montella</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mollica</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Lung structure and function similarities between primary ciliary dyskinesia and mild cystic fibrosis: a pilot study</article-title>. <source>Ital J Pediatr</source>. <year>2017</year>;<volume>43</volume>:<fpage>34</fpage>.<pub-id pub-id-type="pmid">28403885</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13052-017-0351-2</pub-id><pub-id pub-id-type="pmcid">PMC5389053</pub-id></mixed-citation></ref><ref id="ppul27215-bib-0037"><label>37</label><mixed-citation publication-type="book" id="ppul27215-cit-0037">Primary ciliary dyskinesia. <italic toggle="yes">Seminars in Respiratory and Critical Care Medicine</italic>; <year>2015</year>: <publisher-name>Thieme Medical Publishers</publisher-name>.</mixed-citation></ref></ref-list><app-group><app id="ppul27215-app-0001" content-type="APPENDIX A"><sec id="ppul27215-sec-0160"><label>1</label><p>
+<table-wrap position="anchor" id="jats-table-wrap-1" orientation="portrait"><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Score</th><th align="left" valign="bottom" rowspan="1" colspan="1">RT Ant Sup</th><th align="left" valign="bottom" rowspan="1" colspan="1">RT Ant Inf</th><th align="left" valign="bottom" rowspan="1" colspan="1">RT Lat Sup</th><th align="left" valign="bottom" rowspan="1" colspan="1">Rt Lat Inf</th><th align="left" valign="bottom" rowspan="1" colspan="1">RT Post Sup</th><th align="left" valign="bottom" rowspan="1" colspan="1">RT Post Inf</th><th align="left" valign="bottom" rowspan="1" colspan="1">LT Ant Sup</th><th align="left" valign="bottom" rowspan="1" colspan="1">LT Ant Inf</th><th align="left" valign="bottom" rowspan="1" colspan="1">LT Lat Sup</th><th align="left" valign="bottom" rowspan="1" colspan="1">LT Lat Inf</th><th align="left" valign="bottom" rowspan="1" colspan="1">LT Post Sup</th><th align="left" valign="bottom" rowspan="1" colspan="1">LT Post Inf</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap>
+</p><p>Calculation of lung ultrasound (LU) scores. Each lung was divided into three zones (RT = Right, LT = Left, Ant = Anterior, Lat = Lateral, and Post = Posterior), then further divided into Superior (Sup) and Inferior (Inf) zones. For each zone, a 0–3 score was assigned. A maximum score of 36 was attainable. The score values correspond to the four LU semiology patterns. 0 indicates the presence of only A‐lines or up to 2 B‐lines in an intercostal space; 1 indicates at least three well‐spaced B lines or consolidation of &lt;1 cm; a score of 2 is given for crowded B‐lines (&gt;50% of intercostal space or coalescent B lines), 3 indicates consolidation &gt;1 cm.</p></sec></app></app-group></back></article>

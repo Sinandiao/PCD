@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Loss-of-function variants in ODAD1 disrupt ODA docking and induce actin cytoskeletal remodeling in primary ciliary dyskinesia |\n| PMID                       | 41916967 |\n| DOI                        | 10.1038/s41421-026-00875-8 |\n| Publication year           | 2026 |\n| Country                    | China (Han Chinese patients) |\n| Study design               | Case series / Mechanistic study with patient-derived cells |\n| Total study population     | 9 PCD patients + healthy controls |\n| PCD population             | 9 |\n| Non-PCD/control population | Not explicitly numbered, but healthy donors used for ALI/organoids |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides a detailed table (Table 1) listing individual clinical manifestations, demographics, and diagnostic results (nNO, FeNO) for 9 distinct patients (PCD-1 to PCD-9). Genetic variants are explicitly linked to these specific patient IDs. Diagnostic findings (TEM, HSVM) are also linked to specific patients in the text and figure legends. This allows for reliable extraction of patient-level data linking phenotype, genotype, and diagnosis. |\n| Main limitation               | Some diagnostic tests (e.g., TEM, HSVM quantification) were performed on a subset of patients or reported as group averages in figures, though specific patient IDs are mentioned for key structural analyses. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 9                                       | Table 1, Fig 1a   |\n| Age                 | Yes          | Individual | 9                                       | Table 1           |\n| Sex                 | Yes          | Individual | 9                                       | Table 1           |\n| Birth history       | Partial      | Individual | 9 (Neonatal distress only)              | Table 1           |\n| Clinical phenotypes | Yes          | Individual | 9                                       | Table 1           |\n| Neonatal history    | Yes          | Individual | 9                                       | Table 1           |\n| Situs abnormalities | Yes          | Individual | 9                                       | Table 1           |\n| nNO                 | Yes          | Individual | 5 (FnNO10), 5 (FeNO50)                  | Table 1           |\n| TEM                 | Partial      | Individual | 4 (PCD-1, PCD-3, PCD-4, PCD-7)          | Fig 3b legend     |\n| HSVM                | Partial      | Group/Mixed| All (qualitative), Subset (quantitative)| Fig 2, Supp Videos|\n| IF                  | Partial      | Individual | Subset                                  | Fig 2g, Fig 4     |\n| Genetic variants    | Yes          | Individual | 9                                       | Text, Fig 1a      |\n| Final diagnosis     | Yes          | Individual | 9                                       | Text, Table 1     |\n| Symptom onset       | Yes          | Individual | 8 (One NA)                              | Table 1           |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 9.\n2. **Number of individually identifiable patients:** 9 (labeled PCD-1 through PCD-9).\n3. **Number of patients with individual clinical phenotype information:** 9 (Table 1 lists symptoms for all).\n4. **Number of patients with individual diagnostic information:** 9 (Genetics for all; nNO for 5; TEM for 4 specified in Fig 3 legend; HSVM videos available for most).\n5. **Number of patients with both individual clinical and diagnostic information:** 9 (All have genetics and clinical table data; most have additional functional diagnostics).\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 9 (Onset age and symptoms are listed relative to diagnosis age).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"PCD-1 to PCD-3 harbor the homozygous variant... PCD-4 to PCD-7 harbor... Family PCD-8... family PCD-9\" | Fig 1 Caption | Explicit unique identifiers for 9 patients. |\n| Clinical Phenotype Linkage | \"Table 1 Clinical manifestations of PCD patients with ODAD1 variants.\" Columns: PCD-1 to PCD-9. Rows: Onset age, Diagnosis age, Sex, Neonatal respiratory distress, etc. | Table 1 | Direct mapping of clinical features to specific patient IDs. |\n| Genetic Linkage | \"A genetic analysis identified four distinct pathogenic ODAD1 variants... in nine individuals... Three patients... carried a homozygous frameshift variant... Four patients were homozygous for the splice-site variant... Two additional patients harbored compound heterozygous variants\" | Results - Identification of novel... | Variants are assigned to specific groups/patients defined by ID in Fig 1. |\n| Diagnostic Linkage (nNO) | \"low nasal nitric oxide levels (8.4–31.0 ppb)... FnNO10 (ppb) [Values for PCD-1, 3, 7, 8, 9]\" | Table 1 | Individual nNO values provided for 5 patients. |\n| Diagnostic Linkage (TEM) | \"Quantification was based on an analysis of... 2 patients homozygous for c.705_706insGCAG (PCD-1: 22 cross-sections; PCD-3: 25 cross-sections...) and 2 patients homozygous for c.-41-2A > C (PCD-4: 11 cross-sections; PCD-7: 14 cross-sections...)\" | Fig 3 Caption | TEM structural defects are explicitly attributed to specific patient IDs. |\n| Temporal Info | \"Onset age (y)... Diagnosis age (y)\" | Table 1 | Allows calculation of diagnostic delay per patient. |\n\n### Section 6. Supplementary materials\n\n- **Whether supplementary materials are mentioned:** Yes.\n- **Whether their actual contents are included in the Markdown:** No, only file names/descriptions (Videos S1-S22, Figs S1-S8, Tables S1-S5).\n- **Whether additional patient-level information may be available:** Likely yes, specifically raw HSVM data for more patients and potentially more detailed genetic/proteomic data in tables.\n- **Whether the current classification may need revision after supplementary material review:** Unlikely to change from A1, as core patient-level data is already present in the main text/tables. It might increase the completeness of diagnostic data (e.g., HSVM quantification for all patients).\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The study provides a comprehensive table (Table 1) that links specific patient identifiers (PCD-1 to PCD-9) with demographic data, detailed clinical phenotypes (respiratory, neonatal, situs), and key diagnostic metrics (nNO, genetics). Furthermore, advanced diagnostic findings like TEM ultrastructure are explicitly attributed to specific patient IDs in the figure legends. This high degree of linkage makes it ideal for constructing a patient-level PCD dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Loss-of-function variants in ODAD1 disrupt ODA docking and induce actin cytoskeletal remodeling in primary ciliary dyskinesia",
+    "doi": "10.1038/s41421-026-00875-8",
+    "pmid": "41916967",
+    "publication_year": 2026,
+    "country": "China",
+    "study_design": "Case series / Mechanistic study",
+    "study_population": {
+      "total_population": 9,
+      "pcd_population": 9,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article contains explicit patient identifiers (PCD-1 to PCD-9) linked to individual clinical phenotypes, demographics, genetic variants, and diagnostic results (nNO, TEM) in Table 1 and Figure legends. This allows for reliable extraction of patient-level records.",
+      "main_limitation": "Some diagnostic tests (HSVM quantification, TEM) are reported for subsets of patients or as group aggregates in figures, although specific patient IDs are noted for key structural analyses.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 9,
+      "patients_with_individual_phenotypes": 9,
+      "patients_with_individual_diagnostic_data": 9,
+      "patients_with_linked_clinical_and_diagnostic_data": 9,
+      "patients_with_pre_diagnostic_information": 9
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "nNO": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 5
+      },
+      "TEM": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "HSVM": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": null
+      },
+      "IF": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": null
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Table 1 lists 'Onset age' and 'Diagnosis age' for each patient, allowing determination of symptom duration prior to diagnosis.",
+      "limitations": "None significant for the purpose of identifying pre-diagnostic status."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "PCD-1 to PCD-3 harbor the homozygous variant c.705_706insGCAG. PCD-4 to PCD-7 harbor the homozygous variant c.-41-2A > C. Family PCD-8 carried compound heterozygous variants... whereas family PCD-9 carried compound heterozygous variants...",
+        "section_or_table": "Fig. 1 Caption",
+        "interpretation": "Explicit unique identifiers are assigned to 9 patients."
+      },
+      {
+        "judgment": "Clinical phenotype linkage",
+        "original_text": "Table 1 Clinical manifestations of PCD patients with ODAD1 variants. [Columns PCD-1 to PCD-9 with rows for Onset age, Sex, Neonatal respiratory distress, Bronchiectasis, Situs inversus, etc.]",
+        "section_or_table": "Table 1",
+        "interpretation": "Individual clinical data points are directly mapped to specific patient IDs."
+      },
+      {
+        "judgment": "Diagnostic linkage (TEM)",
+        "original_text": "Quantification was based on an analysis of... 2 patients homozygous for c.705_706insGCAG (PCD-1: 22 cross-sections; PCD-3: 25 cross-sections...) and 2 patients homozygous for c.-41-2A > C (PCD-4: 11 cross-sections; PCD-7: 14 cross-sections...)",
+        "section_or_table": "Fig. 3 Caption",
+        "interpretation": "Ultrastructural diagnostic findings are attributed to specific patient IDs."
+      },
+      {
+        "judgment": "Genetic linkage",
+        "original_text": "Three patients from unrelated families carried a homozygous frameshift variant... Four patients were homozygous for the splice-site variant... Two additional patients harbored compound heterozygous variants",
+        "section_or_table": "Results - Identification of novel and recurrent ODAD1 variants associated with PCD",
+        "interpretation": "Genetic variants are described in the context of the patient groups defined by IDs in Fig 1."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The study provides high-quality, linked patient-level data including demographics, detailed clinical phenotypes, genetic variants, and multiple diagnostic modalities (nNO, TEM) for 9 distinct patients. This supports robust construction of a PCD clinical screening dataset."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "41916967",
+    "model": "qwen3.8-flash",
+    "content_sha256": "e4d33d6841896abac6f553c577781a1b9dd3620b11588e3ef7ca2dc06c9ebbbc",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:59.208759+00:00"
+  }
+}

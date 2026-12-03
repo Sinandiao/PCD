@@ -1,0 +1,458 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul71514" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12895216</article-id><article-id pub-id-type="pmcid-ver">PMC12895216.1</article-id><article-id pub-id-type="pmcaid">12895216</article-id><article-id pub-id-type="pmcaiid">12895216</article-id><article-id pub-id-type="pmid">41674312</article-id><article-id pub-id-type="doi">10.1002/ppul.71514</article-id><article-id pub-id-type="publisher-id">PPUL71514</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>The CARMUCI Study Design: A Double‐Blind, Cross‐Over Sham‐Controlled Trial of Indoor Air Purification in People With Cystic Fibrosis and Primary Ciliary Dyskinesia</article-title></title-group><contrib-group><contrib id="ppul71514-cr-0001" contrib-type="author"><name name-style="western"><surname>Kakkoura</surname><given-names initials="MG">Maria G.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3688-1367</contrib-id><xref rid="ppul71514-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71514-cr-0002" contrib-type="author"><name name-style="western"><surname>Anagnostopoulou</surname><given-names initials="P">Pinelopi</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2597-8016</contrib-id><xref rid="ppul71514-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71514-cr-0003" contrib-type="author"><name name-style="western"><surname>Kouis</surname><given-names initials="P">Panayiotis</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0511-5352</contrib-id><xref rid="ppul71514-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71514-cr-0004" contrib-type="author"><name name-style="western"><surname>Michanikou</surname><given-names initials="A">Antonis</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1480-693X</contrib-id><xref rid="ppul71514-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71514-cr-0005" contrib-type="author"><name name-style="western"><surname>Bargiotas</surname><given-names initials="P">Panagiotis</given-names></name><xref rid="ppul71514-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71514-cr-0006" contrib-type="author"><name name-style="western"><surname>Adamides</surname><given-names initials="T">Tonia</given-names></name><xref rid="ppul71514-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul71514-cr-0007" contrib-type="author"><name name-style="western"><surname>Ioannou</surname><given-names initials="P">Phivos</given-names></name><xref rid="ppul71514-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul71514-cr-0008" contrib-type="author"><name name-style="western"><surname>Louka</surname><given-names initials="SF">Stavroula F.</given-names></name><xref rid="ppul71514-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="ppul71514-cr-0009" contrib-type="author"><name name-style="western"><surname>Neophytou</surname><given-names initials="M">Marina</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8393-2441</contrib-id><xref rid="ppul71514-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="ppul71514-cr-0010" contrib-type="author"><name name-style="western"><surname>Nikolopoulos</surname><given-names initials="GK">Georgios K.</given-names></name><xref rid="ppul71514-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71514-cr-0011" contrib-type="author"><name name-style="western"><surname>Skevaki</surname><given-names initials="C">Chrysanthi</given-names></name><xref rid="ppul71514-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref><xref rid="ppul71514-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref><xref rid="ppul71514-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref></contrib><contrib id="ppul71514-cr-0012" contrib-type="author"><name name-style="western"><surname>Koutrakis</surname><given-names initials="P">Petros</given-names></name><xref rid="ppul71514-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref></contrib><contrib id="ppul71514-cr-0013" contrib-type="author" corresp="yes"><name name-style="western"><surname>Yiallouros</surname><given-names initials="PK">Panayiotis K.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8339-9285</contrib-id><xref rid="ppul71514-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>yiallouros.panayiotis@ucy.ac.cy</email></address></contrib></contrib-group><aff id="ppul71514-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Medical School</named-content>
+<institution>University of Cyprus</institution>
+<city>Nicosia</city>
+<country country="CY">Cyprus</country>
+</aff><aff id="ppul71514-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Pulmonology Clinic</named-content>
+<institution>Nicosia General Hospital</institution>
+<city>Nicosia</city>
+<country country="CY">Cyprus</country>
+</aff><aff id="ppul71514-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Pediatric Pulmonology Unit</named-content>
+<institution>Hospital ‘Archbishop Makarios III’</institution>
+<city>Nicosia</city>
+<country country="CY">Cyprus</country>
+</aff><aff id="ppul71514-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Biobank.cy Center of Excellence in Biobanking and Biomedical Research</named-content>
+<institution>University of Cyprus</institution>
+<city>Nicosia</city>
+<country country="CY">Cyprus</country>
+</aff><aff id="ppul71514-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Civil &amp; Environmental Engineering</named-content>
+<institution>University of Cyprus</institution>
+<city>Nicosia</city>
+<country country="CY">Cyprus</country>
+</aff><aff id="ppul71514-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Institute of Laboratory Medicine</named-content>
+<institution>Universities of Giessen and Marburg Lung Center (UGMLC), Philipps Universität Marburg, German Center for Lung Research (DZL)</institution>
+<city>Marburg</city>
+<country country="DE">Germany</country>
+</aff><aff id="ppul71514-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<institution>Centre for Research and Education in Public Health (CEPHRE), Academy of Athens</institution>
+<city>Athina</city>
+<country country="GR">Greece</country>
+</aff><aff id="ppul71514-aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<named-content content-type="organisation-division">Department of Epidemiology, Harvard T.H. Chan School of Public Health</named-content>
+<institution>Harvard University</institution>
+<city>Boston</city>
+<named-content content-type="country-part">Massachusetts</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Panayiotis K. Yiallouros (<email>yiallouros.panayiotis@ucy.ac.cy</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>12</day><month>2</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>2</month><year>2026</year></pub-date><volume>61</volume><issue seq="20">2</issue><issue-id pub-id-type="pmc-issue-id">507511</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v61.2</issue-id><elocation-id>e71514</elocation-id><history><date date-type="rev-recd"><day>25</day><month>12</month><year>2025</year></date><date date-type="received"><day>16</day><month>9</month><year>2025</year></date><date date-type="accepted"><day>06</day><month>2</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>12</day><month>02</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>13</day><month>02</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-02-13 00:25:13.593"><day>13</day><month>02</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). Pediatric Pulmonology published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-61-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-61-0.pdf"/><abstract><title>ABSTRACT</title><sec id="ppul71514-sec-0010"><title>Background</title><p>People with cystic fibrosis (pwCF) and primary ciliary dyskinesia (pwPCD) are particularly vulnerable to the harmful effects of air pollution due to the impairment of mucociliary clearance (MCC). Despite growing evidence supporting the use of indoor air purification in common lung conditions, its role in CF and PCD remains unexplored.</p></sec><sec id="ppul71514-sec-0020"><title>Methods</title><p>The Clean Air for Rare MCC dIsorders (CARMUCI) study is a randomized, double‐blind, cross‐over, sham‐controlled trial aiming to evaluate the impact of indoor air purification on the respiratory health of pwCF and pwPCD (children and adults) in Cyprus. Sixty‐two participants will receive two 3‐month intervention periods using identical‐looking air purifiers: one 3‐month period with active filtration via high‐efficiency filters and one 3‐month period with a sham unit. Primary outcome will be a mean difference of at least 10% change in lung clearance index, and secondary outcomes will include spirometry, pulmonary exacerbations, inflammatory biomarkers, and health‐related quality of life. Exposure to indoor particulate matter (PM) will be continuously monitored using device operation logs and wearable activity trackers.</p></sec><sec id="ppul71514-sec-0030"><title>Results</title><p>By August 2025, 24 pwCF and 26 pwPCD (20 females, age: 31 [16.1] years) have been enrolled. CARMUCI continues enrollment and will start data collection in September 2025. Results are expected to provide novel evidence on the efficacy of air purification in reducing indoor PM exposure and improving respiratory outcomes in people with chronic MCC disorders.</p></sec><sec id="ppul71514-sec-0040"><title>Conclusion</title><p>CARMUCI trial first results are expected in late‐2027 and may inform future clinical guidelines and environmental health strategies for managing rare MCC disorders.</p></sec></abstract><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>H2020 Marie Sklodowska‐Curie Actions</institution></institution-wrap>
+</funding-source><award-id>10103440</award-id></award-group></funding-group><counts><fig-count count="3"/><table-count count="0"/><page-count count="9"/><word-count count="5307"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>February 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.6.8 mode:remove_FC converted:12.02.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ppul71514-cit-0028">
+<string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kakkoura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Anagnostopoulou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Kouis</surname>
+</string-name>, et al., “<article-title>The CARMUCI Study Design: A Double‐Blind, Cross‐Over Sham‐Controlled Trial of Indoor Air Purification in People With Cystic Fibrosis and Primary Ciliary Dyskinesia</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>61</volume> (<year>2026</year>): <elocation-id>e71514</elocation-id>. <pub-id pub-id-type="doi">10.1002/ppul.71514</pub-id>.<pub-id pub-id-type="pmid">41674312</pub-id>
+<pub-id pub-id-type="pmcid">PMC12895216</pub-id></mixed-citation>
+</p></notes></front><body><sec id="ppul71514-sec-0050"><label>1</label><title>Introduction</title><p>Exposure to airborne particulate matter (PM) is a well‐established risk factor for respiratory morbidity, especially in vulnerable populations [<xref rid="ppul71514-bib-0001" ref-type="bibr">1</xref>]. While the health effects of PM are well documented in asthma and chronic obstructive pulmonary disease [<xref rid="ppul71514-bib-0002" ref-type="bibr">2</xref>], much less is known about its impact on rarer congenital pulmonary disorders, such as cystic fibrosis (CF) and primary ciliary dyskinesia (PCD). These conditions are characterized by severely impaired mucociliary clearance (MCC), a primary defence mechanism of the airways against inhaled pollutants and pathogens.</p><p>Defective MCC predisposes people with CF (pwCF) and PCD (pwPCD) to chronic infections, persistent airway inflammation, and progressive lung function decline [<xref rid="ppul71514-bib-0003" ref-type="bibr">3</xref>, <xref rid="ppul71514-bib-0004" ref-type="bibr">4</xref>]. While airborne PM are relatively less harmful to healthy and/or less susceptible individuals, the inability of pwCF and pwPCD to effectively expel mucous from their airways enables inhaled pathogens and particles with the toxic substances they carry to remain in the airways for greater time periods compared to the general population, with cell culture studies in PCD showing that the airway epithelium does not optimally clear antigens, resulting in increased oxidative and nitrosative stress [<xref rid="ppul71514-bib-0005" ref-type="bibr">5</xref>]. Additional evidence from observational studies in pwCF suggests that exposure to air pollution accelerates disease progression [<xref rid="ppul71514-bib-0004" ref-type="bibr">4</xref>, <xref rid="ppul71514-bib-0006" ref-type="bibr">6</xref>]. To date, no interventional studies have evaluated indoor air quality improvements as a protective measure in either of these populations.</p><p>The Eastern Mediterranean region, and Cyprus in particular, frequently experiences exceedances of World Health Organization (WHO) thresholds for PM levels, due to both anthropogenic emissions and transboundary desert dust events [<xref rid="ppul71514-bib-0007" ref-type="bibr">7</xref>]. As most of the time in Western societies is spent in indoor environments, the use of indoor air purification may result in an important exposure reduction to airborne PM. Previous studies from Cyprus and elsewhere have reported that indoor air purification can reduce the negative impacts of air particulates on chronic lung diseases such as asthma [<xref rid="ppul71514-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71514-bib-0009" ref-type="bibr">9</xref>, <xref rid="ppul71514-bib-0010" ref-type="bibr">10</xref>, <xref rid="ppul71514-bib-0011" ref-type="bibr">11</xref>].</p><p>In the recent MEDEA project, air purifiers with high‐efficiency particulate air (HEPA) filters were found to reduce indoor levels of fine particles by about 50% during both dust and non‐dust storm days [<xref rid="ppul71514-bib-0011" ref-type="bibr">11</xref>] and led to improvement in asthma symptoms and lung function compared with the control leg [<xref rid="ppul71514-bib-0010" ref-type="bibr">10</xref>]. Beyond filtering air pollutants, most commercial HEPA air purifiers also filter several types of bacteria and viruses, and thus, they can also reduce the transmission of infectious agents indoors. These effects of HEPA filters may be beneficial for pwCF and pwPCD who are predisposed to severe life‐long respiratory morbidity. We hypothesize, therefore, that indoor HEPA‐based air purification in the houses of pwCF and pwPCD would reduce exposure to indoor PM pollution and that this improved indoor air quality would, in turn, lead to measurable improvements in respiratory health outcomes and quality of life.</p><p>The objective of the CARMUCI trial is to assess for the first time the impact of indoor air purification on respiratory health outcomes among pwCF and pwPCD, using a randomized, crossover, sham‐controlled design. More specifically, CARMUCI will (1) provide field‐based evidence for the effectiveness of air purification to reduce concentrations of indoor PM in the households of pwCF and pwPCD; and (2) demonstrate the benefits of indoor air purification on respiratory morbidity, particularly on lung function, clinical exacerbations, symptoms control, inflammatory biomarkers, and health‐related quality of life (HRQoL) in pwCF and pwPCD.</p></sec><sec sec-type="methods" id="ppul71514-sec-0060"><label>2</label><title>Methods and Analysis</title><sec id="ppul71514-sec-0070"><label>2.1</label><title>Study Design</title><p>CARMUCI is a randomized, double‐blind, crossover, sham‐controlled trial designed to evaluate the impact of indoor air purification on respiratory outcomes in children and adults with CF and PCD. The study will be conducted over a 6‐month period at participants' homes across Cyprus. In total, 62 CF and PCD patients in Cyprus will be recruited and randomized into two parallel groups with custom‐configured air purifiers [<xref rid="ppul71514-bib-0009" ref-type="bibr">9</xref>], which will be installed in their houses. Devices will be identical in appearance and have the following operational characteristics:
+<list list-type="simple"><list-item><label>a.</label><p>Intervention configuration—air purifiers equipped with HEPA and three other filters for efficient particle filtration.</p></list-item><list-item><label>b.</label><p>Control configuration—air purifier configured to provide sham particle filtration.</p></list-item></list>
+</p><p>Each participant will undergo two 3‐month study periods—one 3‐month period with an active air purifier and one 3‐month period with a sham device—in a randomly assigned sequence. Each patient will be monitored for the first 3‐month study period and then cross‐over to the second 3‐month study period. Therefore, participants who during the first period (first 3 months) have entered the intervention group (HEPA filter) during the second period (3 subsequent months) will enter the control group (sham particle filtration) and vice versa. Assessment of health outcomes will be carried out in the two parallel arms of the study, and data collection from all patients will be completed by April 2027. The study design also offers the opportunity to assess continuously indoor exposure to PM.</p></sec><sec id="ppul71514-sec-0080"><label>2.2</label><title>Study Population and Eligibility Criteria</title><p>Eligible participants will be recruited from the national CF and PCD registries maintained by the Respiratory Physiology Laboratory of the Medical School at the University of Cyprus. Potential participants have been contacted from May 2025 via telephone and have been invited to participate in the CARMUCI program. Patients who were interested in the program were invited to give their written consent and participate in the program. For children's participation in the program, consent was obtained from their parents/legal guardians. The enrollment date is the day the participant has met all the screening criteria (both inclusion and exclusion criteria), and the participant signs the informed consent form.</p></sec><sec id="ppul71514-sec-0090"><label>2.3</label><title>Inclusion Criteria Include</title><p>
+<list list-type="simple"><list-item><label>1.</label><p>Age ≥ 6 years.</p></list-item><list-item><label>2.</label><p>Physician‐confirmed diagnosis of CF or PCD, based on internationally accepted criteria. PCD diagnosis will be based on either (1) a positive genetic test (bi‐allelic disease‐causing mutations) or (2) TEM class 1 defect, as defined by the European Respiratory Society and American Thoracic Society guidelines for the diagnosis of PCD [<xref rid="ppul71514-bib-0012" ref-type="bibr">12</xref>]. CF diagnosis will be based on the diagnostic criteria of the European CF Society Patient Registry including: (a) two sweat chloride test values of at least 60 mmol/L, or (b) one sweat chloride test value of at least 60 mmol/L and two disease‐causing <italic toggle="yes">CFTR</italic> mutations, or (c) typical CF features at clinical presentation and two disease‐causing <italic toggle="yes">CFTR</italic> mutations if sweat chloride test value was less than 60 mmol/L or not reported [<xref rid="ppul71514-bib-0013" ref-type="bibr">13</xref>].</p></list-item><list-item><label>3.</label><p>Residing in a main household in Cyprus for at least 5 days per week during the study period.</p></list-item><list-item><label>4.</label><p>Willingness and ability to provide informed consent (or approval with guardian consent for minors).</p></list-item></list>
+</p><p>Exclusion criteria include active smoking, hospitalization for any condition during the study period, or lack of internet access, which is required for continuous data transmission. The Standard Protocol Item: Recommendations for Interventional Trials (SPIRIT) flow diagram for the study is presented in Figure <xref rid="ppul71514-fig-0001" ref-type="fig">1</xref>.</p><fig position="float" fig-type="Figure" id="ppul71514-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>SPIRIT flow diagram for CARMUCI study: the schedule of enrollment, allocation, interventions, and assessments in the CARMUCI study according to SPIRIT template. FOT, forced oscillometry technique; HRQoL, Health‐related quality of life; N2MBW, nitrogen multiple breath washout; SPIRIT, Standard Protocol Items: Recommendations for Interventional Trials.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PPUL-61-0-g001.jpg"/></fig></sec><sec id="ppul71514-sec-0100"><label>2.4</label><title>Randomization and Blinding</title><p>Participants will be randomized in a 1:1 ratio to receive either the active air purifier or the sham device first. Randomization will be computer‐generated (Sealed Envelope Ltd., 2024) to create blocked randomization and stratified by diagnosis (CF vs. PCD). All air purifiers will be visually identical in appearance, sound, and airflow sensation and will be configured and installed by unblinded technicians who will not be involved in data collection or outcome assessment. Participants, clinical assessors, and data analysts will remain blinded to treatment allocation throughout the study. The filter compartment of each device is sealed with tamper‐evident security seals, preventing participants from opening the unit to inspect the presence or absence of active filtration components. Any attempt to break or remove the seal is detectable by the field team.</p></sec><sec id="ppul71514-sec-0110"><label>2.5</label><title>Study Intervention</title><p>Following randomization, and depending on the surface of the residence, two portable air purifying devices (COWAY AP‐1516D air purifier) will be placed in each participant's home. One device will be placed in the main living area and one in the bedroom. Depending on the allocated study leg, participants will have the first devices with:
+<list list-type="simple"><list-item><label>1.</label><p>Intervention configuration: HEPA filters combined with three additional filters for optimized removal of PM<sub>2.5</sub>, PM<sub>10</sub>, and airborne biological contaminants, or</p></list-item><list-item><label>2.</label><p>Sham configuration: Identical units with filters removed to provide sham particle filtration.</p></list-item></list>
+</p><p>Participants will be instructed to operate the devices continuously, and they will be trained in the tools and procedures to be followed. Additional details on the intervention implementation are provided in the Supporting Information Material.</p></sec><sec id="ppul71514-sec-0120"><label>2.6</label><title>Exposure and Adherence Assessment</title><p>Indoor PM exposure will be assessed continuously inside participants' houses by using indoor, commercial low‐volume air quality sensors (PurpleAir Zen—Air Quality Monitor) that will provide PM<sub>10</sub> and PM<sub>2.5</sub> measurements during both study legs. Compliance to interventions, that is, whether the air purifier will be running continuously during the 90‐day monitoring period, will be therefore assessed with these indoor air quality sensors. Prior research has shown that this type of commercial air quality sensor retains performance over many months to several‐year periods (e.g., ~7 years) in indoor residential settings [<xref rid="ppul71514-bib-0014" ref-type="bibr">14</xref>, <xref rid="ppul71514-bib-0015" ref-type="bibr">15</xref>].</p><p>Furthermore, individual participant exposure profiles for indoor and outdoor localization (time spent at and away from the residence) will be determined with the use of a commercially available wearable device (Garmin Vivosmart5), as described previously by our group [<xref rid="ppul71514-bib-0016" ref-type="bibr">16</xref>]. Data will be collected using automation procedures facilitated by a tasker mobile phone application, as reported previously [<xref rid="ppul71514-bib-0017" ref-type="bibr">17</xref>].</p></sec><sec id="ppul71514-sec-0130"><label>2.7</label><title>Baseline and Follow‐Up Clinical Assessments</title><p>Participants enrolled in the study will begin to have baseline assessments in September 2025. During a baseline house visit, participants will provide socio‐demographic characteristics and answer a questionnaire on household characteristics. During a baseline clinic visit, and then at the follow‐up (two time points) study visits, participants will provide detailed medical and medication use, have assessment of health status using disease‐specific HRQoL questionnaires (QOL‐PCD Questionnaire for PCD and CF Questionnaire‐Revised for CF), the EQ‐5D questionnaire, and a seven‐consecutive‐day sleep–wake diary as well as nitrogen (N2) multiple breath washout (N2MBW) [<xref rid="ppul71514-bib-0018" ref-type="bibr">18</xref>] (Exhalyzer D, Spiroware, 3.3.1, EcoMedics AG, Switzerland), forced oscillometry technique (FOT) [<xref rid="ppul71514-bib-0019" ref-type="bibr">19</xref>] (Resmon Pro V3, Restech Srl, Milano, Italy) and spirometry (In2itive Spirometer, Vitalograph Ltd., United Kingdom) assessments. Different types of samples will be collected at the baseline and follow‐up clinic visits including sputum samples for microbiology, differential cell count and inflammatory biomarkers, nasopharyngeal swabs for assessment of viral abundance and blood samples for assessment of differential cell count and inflammatory biomarkers, and for assessment of total IgE and specific IgE antibodies against hundreds of allergens in the baseline blood samples (macroarray ALEX, MADX, Vienna, Austria). Phone interviews at baseline and then at every 1 month throughout the study duration will be performed to obtain detailed medication use, as well as information on emergency unscheduled healthcare visits and on pulmonary exacerbations using respective questionnaires [<xref rid="ppul71514-bib-0020" ref-type="bibr">20</xref>]. The follow‐up period will span from September 2025 to late April 2027, and includes continuous monitoring of participants' daily exposure profiles for indoor and outdoor localization will be performed using the wristbands. The timeline and details of baseline and follow‐up assessments are presented in Figure <xref rid="ppul71514-fig-0002" ref-type="fig">2</xref>.</p><fig position="float" fig-type="Figure" id="ppul71514-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>CARMUCI timeline of baseline and follow‐up assessments. CF, Cystic Fibrosis; FOT, forced oscillometry technique; HEPA, high‐efficiency particulate air; HRQoL, Health Related Quality of Life; N2MBW, nitrogen multiple breath washout; PCD, Primary Ciliary Dyskinesia; PM, Particulate Matter.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PPUL-61-0-g003.jpg"/></fig></sec><sec id="ppul71514-sec-0140"><label>2.8</label><title>Outcomes and Data Analysis</title><p>Primary outcome will be a mean difference of at least 10% change in the LCI between the two intervention groups [<xref rid="ppul71514-bib-0018" ref-type="bibr">18</xref>, <xref rid="ppul71514-bib-0021" ref-type="bibr">21</xref>], measured using N2MBW testing at baseline, midpoint, and end of the study. Secondary health outcomes will be changes in FOT indices (respiratory resistance [Rrs] and respiratory reactance [Xrs] indices), spirometry indices (FEV1 and FVC z‐scores), HRQoL using validated questionnaires (including the disease‐specific tools and EQ‐5D Questionnaire), a seven‐consecutive‐day sleep–wake diary, frequency of pulmonary exacerbations (self‐reported and clinician‐verified), use of medication and emergency healthcare visits, inflammatory biomarkers from sputum and blood samples (e.g., cytokines and eosinophils), microbial colonization (sputum samples) and viral abundance (nasopharyngeal swabs). All clinical assessments will be conducted at three time points, that is, the baseline, end of period 1, and end of period 2.</p></sec><sec id="ppul71514-sec-0150"><label>2.9</label><title>Sample Size Calculation</title><p>Based on previous observational studies, a 10%−15% change in LCI is clinically meaningful [<xref rid="ppul71514-bib-0022" ref-type="bibr">22</xref>, <xref rid="ppul71514-bib-0023" ref-type="bibr">23</xref>] and consistent with the mean treatment effect described in prior intervention studies in CF [<xref rid="ppul71514-bib-0021" ref-type="bibr">21</xref>]. To detect a statistically significant mean difference of at least 10%in LCI in a cross‐over study design [<xref rid="ppul71514-bib-0018" ref-type="bibr">18</xref>], involving two intervention groups and three visits, and assuming a 0.05 alpha error probability and 0.90 power (1‐beta error probability) for a repeated measures analysis, the minimum sample size needed in each intervention group is 28 participants. Allowing a dropout rate of 10%, a total of 62 CF and PCD patients together will be recruited from a total of 98 patients who are registered in the CF and PCD registries.</p></sec><sec id="ppul71514-sec-0160"><label>2.10</label><title>Data Management and Statistical Analysis</title><p>All data will be pseudonymized and stored in a secure, password‐protected database. Statistical analyses will follow an intention‐to‐treat approach. We will assess intervention effects on outcomes by using a within‐subjects, repeated measures, multi‐level linear mixed model, adjusted for various covariates, including age, sex, BMI, and history of asthma or aeroallergen sensitization. To account for the correlation among the repeated measurements within each subject and within each disease group, the model will be defined by a fixed effects term for the intervention and will include a random effects term for each participant (Level 1) and a random effects term for each disease group (Level 2). In addition, for participants with CF, use of highly effective CFTR modulator therapy will be recorded at baseline and accounted for in sensitivity analyses (stratified and adjusted analyses), given its potential influence on lung function stability [<xref rid="ppul71514-bib-0024" ref-type="bibr">24</xref>, <xref rid="ppul71514-bib-0025" ref-type="bibr">25</xref>].</p></sec><sec id="ppul71514-sec-0170"><label>2.11</label><title>Ethics and Dissemination</title><p>The CARMUCI study has been approved by the Cyprus National Bioethics Committee (application number: EEBK/EΠ/2025/35) and complies with the ethical principles outlined in the Declaration of Helsinki and relevant European Union guidelines for clinical research involving human participants. More information can be found in the <xref rid="ppul71514-suppl-0001" ref-type="supplementary-material">Supporting Information</xref>.</p></sec><sec id="ppul71514-sec-0180"><label>2.12</label><title>Recruitment Summary Results</title><p>Between May‐August 2025, a total of 98 patients were assessed for eligibility from the national CF and PCD registries. Among the 43 pwCF, 11 did not meet the inclusion criteria, 3 declined to participate, and 5 are still pending final decision. A total of 24 CF patients consented to participate in the study. From the 55 pwPCD, 16 did not meet the inclusion criteria, 7 declined to participate, and 6 are still pending final decision. A total of 26 PCD patients agreed to enroll.</p><p>In total, 50 participants (24 CF, 26 PCD) (20 females, age: 31 [16.1] years) have been enrolled by August 2025. Randomization has not yet been performed, as some participants are still pending final confirmation. The recruitment process is ongoing, and baseline assessments are expected to commence in September 2025. The CONSORT flow diagram for the study is presented in Figure <xref rid="ppul71514-fig-0003" ref-type="fig">3</xref>.</p><fig position="float" fig-type="Figure" id="ppul71514-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>CONSORT flow diagram with recruitment flow of participants. CF, Cystic Fibrosis; PCD, Primary Ciliary Dyskinesia.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="PPUL-61-0-g002.jpg"/></fig></sec></sec><sec sec-type="discussion" id="ppul71514-sec-0190"><label>3</label><title>Discussion</title><p>pwCF and pwPCD might be particularly susceptible to the harmful effects of inhaled air pollutants due to impaired MCC, which compromises their ability to expel PM, pathogens, and environmental toxicants from the airways. While pharmacological and physiotherapeutic interventions remain the cornerstone of clinical management in these conditions, preventive strategies targeting environmental exposures are underutilized and under‐researched.</p><p>The CARMUCI trial is the first randomized, double‐blind, crossover, sham‐controlled study to produce indicator‐based results, including: (1) data demonstrating the effectiveness of air purification to reduce indoor exposure to PM pollution, among the vulnerable populations of pwCF and pwPCD, and (2) quantification of the vulnerability of pwCF and pwPCD to air pollution, and (3) evidence‐based estimates demonstrating the effectiveness of indoor air purification to mitigate the related adverse health effects. The expected health benefits of indoor air filtration will be assessed in terms of reduction in respiratory symptoms, improvement in lung function (primary health outcome: a mean difference of at least 10% change in the LCI between the two intervention groups), and HRQoL. The study addresses an important evidence gap by investigating a non‐invasive, behavioral environmental intervention in this particularly sensitive population. Current recommendations for the treatment of pwCF and pwPCD include numerous pharmacological and invasive interventions, such as daily physiotherapy, daily inhaled and oral medications, and frequent IV antibiotics. However, it is possible that non‐invasive interventions, such as using air purifiers at home, can minimize exposure to airborne infections, air pollutants, and other environmental adverse factors, beyond the reductions that can be achieved by public health preventive measures (e.g., traffic‐related air pollution). Therefore, indoor air purification could be used as a preventive intervention to protect this vulnerable group of pwCF and pwPCD from additional lung damage (e.g., respiratory exacerbations) and cumbersome interventional treatments to control exacerbations due to environmental exposures, by minimizing the toxic effects of PM exposure.</p><p>Building on previous intervention work of the MEDEA study in asthma in the Eastern Mediterranean region [<xref rid="ppul71514-bib-0010" ref-type="bibr">10</xref>], this study incorporates novel tools of environmental epidemiology, such as measuring continuously indoor levels of air pollutants and not relying on measurements from distantly located monitoring stations for assessing the participants' personal exposure to PM; wearable localization devices for adherence tracking, and repeated clinical assessments; assessing prospectively clinical outcomes among the study population with well‐designed repeated clinical assessments, including LCI as an objective, sensitive early marker of airway disease progression and validated clinical symptom questionnaires. The phenotypic heterogeneity between CF and PCD and differences in clinical severity between patients with the same disease [<xref rid="ppul71514-bib-0003" ref-type="bibr">3</xref>] are expected to be overcome in a satisfactory way with the cross‐over design of the study, as each patient will serve as control of his/herself during the sham leg of the study. As MCC is compromised in pwCF and pwPCD, leaving the respiratory system heavily exposed to inhaled pathogens and air particulates [<xref rid="ppul71514-bib-0003" ref-type="bibr">3</xref>], it is expected that during the intervention leg participants suffering from both diseases will demonstrate significant improvements in the health outcomes under study in comparison to the sham leg.</p><p>Beyond its clinical significance, the CARMUCI study may have important socioeconomic benefits and policy implications for rare diseases' care, environmental health regulation, and public health preparedness in pollution‐exposed regions. If air purification is shown to reduce PM exposure and improve outcomes in patients with impaired MCC, it could support the inclusion of air filtration strategies in national and international CF and PCD management guidelines. Indoor air purification intervention is also anticipated to reduce: (a) unscheduled hospital visits and hospital admissions, (b) use of excessive medications, cumbersome treatments, and related cost and (c) days lost off work or school. Furthermore, such evidence could inform environmental health policy by prompting more stringent regulation of indoor air quality standards in households of medically vulnerable individuals, particularly in regions like the Eastern Mediterranean with frequent exceedances of WHO PM thresholds due to anthropogenic and natural sources such as desert dust. The study's findings may also support targeted public subsidies or insurance coverage for air purification devices in high‐risk groups, aligning with broader rare diseases' strategies and climate change adaptation frameworks.</p><p>However, several limitations of this study must be acknowledged. The home environment is inherently variable, and factors such as building structure, ventilation habits, and local pollution sources may influence indoor air quality and limit generalizability. Additionally, behavioral changes (e.g., window opening habits or device usage) may differ over time, potentially affecting adherence despite device usage tracking. The study will attempt to control for these factors through its cross‐over design and objective monitoring tools. Particularly, we will maintain very good and frequent communication with the participants and their families in order to maintain their commitment and motivation to continue participation in the study. In addition, during the three main time points of the study, field workers will pay house visits to ensure that air purifiers function effectively and are not inadvertently turned off. Moreover, field workers during house visits will assess the performance stability of indoor PM monitors by checking that they are powered and connected to Wi‐Fi for real‐time data transmission, by performing visual inspections for any sensor obstruction (e.g., dust accumulation), and by cross‐checking consistency of data acquisition through the PurpleAir platform's real‐time readings. In case of any anomalies, PM data will be flagged during routine data monitoring, and additional home visits or device replacements will follow. However, the limitation of residual confounding cannot be entirely ruled out. Finally, the 3‐month duration of the intervention may limit the ability to detect long‐term benefits on lung function. However, the primary outcome (LCI) is a sensitive measure of ventilation inhomogeneity and has shown responsiveness to short‐term clinical changes [<xref rid="ppul71514-bib-0026" ref-type="bibr">26</xref>]. Future studies with longer follow‐up may be warranted to assess the maximal clinical impact of air purification interventions on respiratory health.</p><p>Nevertheless, CARMUCI is expected to provide robust, real‐world data on a scalable, low‐risk intervention with the potential to improve respiratory health and quality of life in two vulnerable pediatric and adult populations with rare congenital airway diseases. The results may inform decision‐making in the clinical management of pwCF and pwPCD, potentially gaining further insights on the unexplored relationship between MCC and air pollution, informing therefore future research. Overall, achieving the project's goals maximizes the impact of non‐pharmacological, non‐invasive interventions in improving indoor air quality and enhancing patient outcomes.</p></sec><sec id="ppul71514-sec-0210"><title>Author Contributions</title><p>
+<bold>Maria G. Kakkoura:</bold> methodology, investigation, funding acquisition, writing – original draft, writing – review and editing, project administration, visualization, data curation. <bold>Pinelopi Anagnostopoulou:</bold> methodology, investigation, writing – review and editing, data curation, resources. <bold>Panayiotis Kouis:</bold> methodology, investigation, writing – review and editing, software, data curation. <bold>Antonis Michanikou:</bold> methodology, software, investigation, writing – review and editing, data curation. <bold>Marina Neophytou:</bold> supervision, resources, writing – review and editing, methodology, conceptualization. <bold>Panagiotis Bargiotas:</bold> supervision, resources, methodology, writing – review and editing. <bold>Tonia Adamides:</bold> supervision, resources, writing – review and editing. <bold>Phivos Ioannou:</bold> investigation, data acquisition, data curation, writing – review and editing. <bold>Stavroula F. Louka:</bold> investigation, methodology, data curation, writing – review and editing. <bold>Georgios K. Nikolopoulos:</bold> supervision, methodology, data curation, writing – review and editing. <bold>Chrysanthi Skevaki:</bold> supervision, resources, methodology, investigation, writing – review and editing. <bold>Petros Koutrakis:</bold> writing – review and editing, methodology, validation, conceptualization, supervision. <bold>Panayiotis K. Yiallouros:</bold> writing – review and editing, funding acquisition, investigation, conceptualization, methodology, validation, software, data curation, resources, supervision.</p></sec><sec sec-type="COI-statement" id="ppul71514-sec-0230"><title>Conflicts of Interest</title><p>C.S. reports consultancy and research funding from Bencard Allergie. The other authors declare no conflicts of interest.</p></sec><sec id="ppul71514-sec-0200"><title>Trial Status</title><p>Recruitment for the CARMUCI trial began in May 2025, and it is continuing. Baseline assessments and randomization will start in September 2025, and the study intervention periods and data collection will be completed by April 2027. At the time of manuscript submission, ethical approval has been obtained, study equipment has been secured, and participant recruitment materials are under preparation.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="ppul71514-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supplemental_CARMUCI_Study_Protocol_1Sept2025.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-61-0-s001.pdf" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="ppul71514-sec-0220"><title>Acknowledgments</title><p>The authors would like to thank the patients and families participating in the CARMUCI trial for their time, trust, and commitment. We also acknowledge the support of the Cyprus National PCD and CF Registries, maintained by the Respiratory Physiology Laboratory of the Medical School, University of Cyprus, and the Pulmonology Clinic of the Nicosia General Hospital, which facilitated participant identification and recruitment. We are grateful to the clinical staff at affiliated hospitals and outpatient clinics for their collaboration, and to the technical team members and field personnel involved in the installation of air purifying devices and air quality monitoring equipment. Special thanks to the Cyprus PCD Association and Cyprus CF Association for their support in community engagement and dissemination planning. We also acknowledge the contribution of the ONISILOS MSCA COFUND program coordination team for funding this research project. Τhis study is funded by the ONISILOS MSCA COFUND Program at the University of Cyprus, co‐financed by the European Union's Horizon 2020 research and innovation program under the Marie Skłodowska‐Curie Grant Agreement No. 10103440. Additional institutional support has been provided by the Respiratory Physiology Laboratory, Medical School, University of Cyprus. The funding bodies had no role in the design of the study and will not influence data collection, analysis, interpretation, or manuscript writing. C.S. is supported by the Universities Giessen and Marburg Lung Center (UGMLC), the German Center for Lung Research (DZL), University Hospital Giessen and Marburg (UKGM) research funding according to article 2, Section 3 coorperation agreement, the Foundation for Pathobiochemistry and Molecular Diagnostics (SPMD), and the German Ministry for Health (BMG)—funded “PROGRESS” project.</p></ack><sec sec-type="data-availability" id="ppul71514-sec-0250"><title>Data Availability Statement</title><p>Data sharing is not applicable to this article as no new data were created or analyzed in this study.</p></sec><ref-list content-type="cited-references" id="ppul71514-bibl-0001"><title>References</title><ref id="ppul71514-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul71514-cit-0001">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Fuller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Landrigan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Balakrishnan</surname>
+</string-name>, et al., “<article-title>Pollution and Health: A Progress Update</article-title>,” <source>Lancet Planetary Health</source>
+<volume>6</volume> (<year>2022</year>): <fpage>e535</fpage>–<lpage>e547</lpage>.<pub-id pub-id-type="pmid">35594895</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2542-5196(22)00090-0</pub-id><pub-id pub-id-type="pmcid">PMC11995256</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul71514-cit-0002">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Aghapour</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. D.</given-names>
+<surname>Ubags</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bruder</surname>
+</string-name>, et al., “<article-title>Role of Air Pollutants in Airway Epithelial Barrier Dysfunction in Asthma and COPD</article-title>,” <source>European Respiratory Review</source>
+<volume>31</volume> (<year>2022</year>): <elocation-id>210112</elocation-id>.<pub-id pub-id-type="pmid">35321933</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/16000617.0112-2021</pub-id><pub-id pub-id-type="pmcid">PMC9128841</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul71514-cit-0003">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Pereira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Barbosa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Cardoso</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Sá</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Sousa</surname>
+</string-name>, “<article-title>Cystic Fibrosis and Primary Ciliary Dyskinesia: Similarities and Differences</article-title>,” <source>Respiratory Medicine</source>
+<volume>209</volume> (<year>2023</year>): <elocation-id>107169</elocation-id>.<pub-id pub-id-type="pmid">36828173</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rmed.2023.107169</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul71514-cit-0004">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Blayac</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Coll</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Urbach</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Fanen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Epaud</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lanone</surname>
+</string-name>, “<article-title>The Impact of Air Pollution on the Course of Cystic Fibrosis: A Review</article-title>,” <source>Frontiers in Physiology</source>
+<volume>13</volume> (<year>2022</year>): <elocation-id>908230</elocation-id>.<pub-id pub-id-type="pmid">35721541</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fphys.2022.908230</pub-id><pub-id pub-id-type="pmcid">PMC9202997</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul71514-cit-0005">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Gaston</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Smith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Davis</surname>
+</string-name>, et al., “<article-title>Antigen Stasis and Airway Nitrosative Stress in Human Primary Ciliary Dyskinesia</article-title>,” <source>American Journal of Physiology‐Lung Cellular and Molecular Physiology</source>
+<volume>326</volume> (<year>2024</year>): <fpage>L468</fpage>–<lpage>L476</lpage>.<pub-id pub-id-type="pmid">38318660</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajplung.00208.2022</pub-id><pub-id pub-id-type="pmcid">PMC11281798</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul71514-cit-0006">
+<string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Carson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Psoter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Koehler</surname>
+</string-name>, et al., “<article-title>Indoor Air Pollution Exposure Is Associated With Greater Morbidity in Cystic Fibrosis</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>21</volume> (<year>2022</year>): <fpage>e129</fpage>–<lpage>e135</lpage>.<pub-id pub-id-type="pmid">34531156</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcf.2021.08.015</pub-id><pub-id pub-id-type="pmcid">PMC8918065</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul71514-cit-0007">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Querol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Pey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pandolfi</surname>
+</string-name>, et al., “<article-title>African Dust Contributions to Mean Ambient PM10 Mass‐Levels Across the Mediterranean Basin</article-title>,” <source>Atmospheric Environment</source>
+<volume>43</volume> (<year>2009</year>): <fpage>4266</fpage>–<lpage>4277</lpage>.</mixed-citation></ref><ref id="ppul71514-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul71514-cit-0008">
+<string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Gent</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. R.</given-names>
+<surname>Holford</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. B.</given-names>
+<surname>Bracken</surname>
+</string-name>, et al., “<article-title>Childhood Asthma and Household Exposures to Nitrogen Dioxide and Fine Particles: A Triple‐Crossover Randomized Intervention Trial</article-title>,” <source>Journal of Asthma</source>
+<volume>60</volume> (<year>2023</year>): <fpage>744</fpage>–<lpage>753</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/02770903.2022.2093219</pub-id><pub-id pub-id-type="pmcid">PMC10162040</pub-id><pub-id pub-id-type="pmid">35796019</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul71514-cit-0009">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Kouis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. I.</given-names>
+<surname>Papatheodorou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Kakkoura</surname>
+</string-name>, et al., “<article-title>The MEDEA Childhood Asthma Study Design for Mitigation of Desert Dust Health Effects: Implementation of Novel Methods for Assessment of Air Pollution Exposure and Lessons Learned</article-title>,” <source>BMC Pediatrics</source>
+<volume>21</volume> (<year>2021</year>): <fpage>13</fpage>.<pub-id pub-id-type="pmid">33407248</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12887-020-02472-4</pub-id><pub-id pub-id-type="pmcid">PMC7786906</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul71514-cit-0010">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Kouis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Galanakis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Michaelidou</surname>
+</string-name>, et al., “<article-title>Improved Childhood Asthma Control After Exposure Reduction Interventions for Desert Dust and Anthropogenic Air Pollution: The MEDEA Randomised Controlled Trial</article-title>,” <source>Thorax</source>
+<volume>79</volume> (<year>2024</year>): <fpage>495</fpage>–<lpage>507</lpage>.<pub-id pub-id-type="pmid">38388489</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thorax-2023-220877</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul71514-cit-0011">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Achilleos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Michanikou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Kouis</surname>
+</string-name>, et al., “<article-title>Improved Indoor Air Quality During Desert Dust Storms: The Impact of the MEDEA Exposure‐Reduction Strategies</article-title>,” <source>Science of the Total Environment</source>
+<volume>863</volume> (<year>2023</year>): <elocation-id>160973</elocation-id>.<pub-id pub-id-type="pmid">36539092</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.scitotenv.2022.160973</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul71514-cit-0012">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kinghorn</surname>
+</string-name>, et al., “<article-title>European Respiratory Society and American Thoracic Society Guidelines for the Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>66</volume> (<year>2025</year>): <elocation-id>2500745</elocation-id>.<pub-id pub-id-type="pmid">41005984</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00745-2025</pub-id><pub-id pub-id-type="pmcid">PMC13101888</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0013"><label>13</label><mixed-citation publication-type="miscellaneous" id="ppul71514-cit-0013">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Zolin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>O</surname>.</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Naehrlich</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>van Rens</surname>
+</string-name>. European Cystic Fibrosis Society (ECFS) Annual Report 2017. 2019.</mixed-citation></ref><ref id="ppul71514-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul71514-cit-0014">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Farooqui</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Biswas</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Saha</surname>
+</string-name>, “<article-title>Long‐Term Assessment of Purpleair Low‐Cost Sensor for PM2. 5 in California</article-title>,” <source>Pollutants</source>
+<volume>3</volume> (<year>2023</year>): <fpage>477</fpage>–<lpage>493</lpage>.</mixed-citation></ref><ref id="ppul71514-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul71514-cit-0015">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wallace</surname>
+</string-name> and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Ott</surname>
+</string-name>, “<article-title>Long‐Term Indoor‐Outdoor PM2. 5 Measurements Using Purpleair Sensors: An Improved Method of Calculating Indoor‐Generated and Outdoor‐Infiltrated Contributions to Potential Indoor Exposure</article-title>,” <source>Sensors</source>
+<volume>23</volume> (<year>2023</year>): <fpage>1160</fpage>.<pub-id pub-id-type="pmid">36772199</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/s23031160</pub-id><pub-id pub-id-type="pmcid">PMC9920798</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul71514-cit-0016">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Kouis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Michanikou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Galanakis</surname>
+</string-name>, et al., “<article-title>Responses of Schoolchildren With Asthma to Recommendations to Reduce Desert Dust Exposure: Results From the LIFE‐MEDEA Intervention Project Using Wearable Technology</article-title>,” <source>Science of the Total Environment</source>
+<volume>860</volume> (<year>2023</year>): <elocation-id>160518</elocation-id>.<pub-id pub-id-type="pmid">36573449</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.scitotenv.2022.160518</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul71514-cit-0017">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Michanikou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Kouis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Karanicolas</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. K.</given-names>
+<surname>Yiallouros</surname>
+</string-name>, “<article-title>Setup of Consumer Wearable Devices for Exposure and Health Monitoring in Population Studies</article-title>,” <source>Journal of Visualized Experiments (JoVE)</source>
+<volume>192</volume> (<year>2023</year>): <elocation-id>e63275</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3791/63275</pub-id><pub-id pub-id-type="pmid">36808114</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0018"><label>18</label><mixed-citation publication-type="miscellaneous" id="ppul71514-cit-0018">
+<string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Robinson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Latzin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Verbanck</surname>
+</string-name>, et al. "Consensus Statement for Inert Gas Washout Measurement Using Multiple‐ and Single‐Breath Tests." <italic toggle="yes">European Respiratory Journal</italic> 41(2013): 507–522.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00069712</pub-id><pub-id pub-id-type="pmid">23397305</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul71514-cit-0019">
+<string-name name-style="western">
+<given-names>G. G.</given-names>
+<surname>King</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Bates</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. I.</given-names>
+<surname>Berger</surname>
+</string-name>, et al., “<article-title>Technical Standards for Respiratory Oscillometry</article-title>,” <source>European Respiratory Journal</source>
+<volume>55</volume> (<year>2020</year>): <elocation-id>1900753</elocation-id>.<pub-id pub-id-type="pmid">31772002</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00753-2019</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0020"><label>20</label><mixed-citation publication-type="miscellaneous" id="ppul71514-cit-0020">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Anagnostopoulou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Kouis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Ademhan</surname>
+</string-name>, et al. "Pulmonary Exacerbations in Patients With Primary Ciliary Dyskinesia–a Prospective Multicenter Study." <italic toggle="yes">European Respiratory Journal</italic> 64 (2024).</mixed-citation></ref><ref id="ppul71514-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul71514-cit-0021">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Bowerman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ratjen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Stanojevic</surname>
+</string-name>, “<article-title>Estimating the Minimum Sample Size for Interventional and Observational Studies Using the Lung Clearance Index as An Endpoint✰</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>22</volume> (<year>2023</year>): <fpage>356</fpage>–<lpage>362</lpage>.<pub-id pub-id-type="pmid">36402729</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcf.2022.11.003</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul71514-cit-0022">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Walicka‐Serzysko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Postek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Milczewska</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Sands</surname>
+</string-name>, “<article-title>Lung Clearance Index in Children with Cystic Fibrosis During Pulmonary Exacerbation</article-title>,” <source>Journal of Clinical Medicine</source>
+<volume>10</volume> (<year>2021</year>): <fpage>4884</fpage>.<pub-id pub-id-type="pmid">34768401</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jcm10214884</pub-id><pub-id pub-id-type="pmcid">PMC8584600</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul71514-cit-0023">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Perrem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Stanojevic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Solomon</surname>
+</string-name>, et al., “<article-title>Evaluation of Clinically Relevant Changes in the Lung Clearance Index in Children with Cystic Fibrosis and Healthy Controls</article-title>,” <source>Thorax</source>
+<volume>78</volume> (<year>2023</year>): <fpage>362</fpage>–<lpage>367</lpage>.<pub-id pub-id-type="pmid">35428702</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2021-218347</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul71514-cit-0024">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Regard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Martin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Burnet</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Da Silva</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. R.</given-names>
+<surname>Burgel</surname>
+</string-name>, “<article-title>CFTR Modulators in People with Cystic Fibrosis: Real‐World Evidence in France</article-title>,” <source>Cells</source>
+<volume>11</volume> (<year>2022</year>): <fpage>1769</fpage>.<pub-id pub-id-type="pmid">35681464</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/cells11111769</pub-id><pub-id pub-id-type="pmcid">PMC9179538</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul71514-cit-0025">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Gushue</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Eisner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bai</surname>
+</string-name>, et al., “<article-title>Impact of Elexacaftor–Tezacaftor–Ivacaftor on Lung Disease in Cystic Fibrosis</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>58</volume> (<year>2023</year>): <fpage>2308</fpage>–<lpage>2316</lpage>.<pub-id pub-id-type="pmid">37222417</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.26485</pub-id></mixed-citation></ref><ref id="ppul71514-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="ppul71514-cit-0026">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sutharsan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Naehrig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Mellies</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Sieder</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Ziegler</surname>
+</string-name>, “<article-title>An 8 Week Open‐Label Interventional Multicenter Study to Explore the Lung Clearance Index as Endpoint for Clinical Trials in Cystic Fibrosis Patients ≥ 8 Years of Age, Chronically Infected with Pseudomonas Aeruginosa</article-title>,” <source>BMC Pulmonary Medicine</source>
+<volume>20</volume> (<year>2020</year>): <fpage>167</fpage>.<pub-id pub-id-type="pmid">32532226</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12890-020-01201-y</pub-id><pub-id pub-id-type="pmcid">PMC7291662</pub-id></mixed-citation></ref></ref-list></back></article>

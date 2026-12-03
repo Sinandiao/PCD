@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Comprehensive Transcriptomic and Proteomic Profiling of CILD40 with Novel Compound Heterozygous Mutations of DNAH9 |\n| PMID                       | 42999755 |\n| DOI                        | 10.1007/s43657-026-00318-0 |\n| Publication year           | 2026 |\n| Country                    | China (Beijing Tsinghua Changgung Hospital) |\n| Study design               | Case report / Family study / Multi-omics profiling |\n| Total study population     | 9 individuals (8 family members + 1 unrelated CILD15 patient) |\n| PCD population             | 3 individuals (II-1, II-2, K II-1) |\n| Non-PCD/control population | 6 individuals (I-1, I-2, II-3, III-1, III-2, III-3) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides explicit individual-level clinical phenotypes (Table 3), genetic variants (Fig 1, Text), and diagnostic context for specific patients (II-1, II-2, K II-1). Although functional tests (TEM/HSVM/nNO) were declined by the main subjects, the genetic diagnosis is confirmed and linked to specific individuals with detailed clinical descriptions. |\n| Main limitation               | Lack of standard PCD functional diagnostic data (nNO, TEM, HSVM) for the primary CILD40 cases due to patient refusal; reliance on genetic testing and clinical phenotype for diagnosis. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 9                                       | Table 3, Fig 1a   |\n| Age                 | Partial      | Individual | 1                                       | Text (Results)    |\n| Sex                 | Yes          | Individual | 9                                       | Table 3 headers, Text |\n| Birth history       | No           | Not reported | 0                                     |                   |\n| Clinical phenotypes | Yes          | Individual | 9                                       | Table 3           |\n| Neonatal history    | Unclear      | Not reported | 0                                     |                   |\n| Situs abnormalities | Yes          | Individual | 3                                       | Table 3, Text     |\n| nNO                 | No           | Not reported | 0                                     | Discussion (declined) |\n| TEM                 | No           | Not reported | 0                                     | Discussion (declined) |\n| HSVM                | No           | Not reported | 0                                     | Discussion (declined) |\n| IF                  | No           | Not reported | 0                                     |                   |\n| Genetic variants    | Yes          | Individual | 3                                       | Fig 1b, Text      |\n| Final diagnosis     | Yes          | Individual | 3                                       | Text              |\n| Symptom onset       | Partial      | Individual | 1                                       | Text (II-2 age at presentation) |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 9.\n2. Number of individually identifiable patients: 9 (II-1, II-2, I-1, I-2, II-3, III-1, III-2, III-3, K II-1).\n3. Number of patients with individual clinical phenotype information: 9 (Table 3 lists respiratory, situs, and other symptoms for all pedigree members; K II-1 described in text).\n4. Number of patients with individual diagnostic information: 3 (II-1, II-2, K II-1 have genetic diagnoses; others are controls/carriers without 'diagnosis' per se, but their status is known).\n5. Number of patients with both individual clinical and diagnostic information: 3 (II-1, II-2, K II-1).\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 3 (Clinical features are present from birth/childhood implicitly via congenital defects like situs inversus/heterotaxy, though exact onset ages are not detailed for all).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"WES was performed for eight members of the three-generation pedigree... including the proband's parents (first generation, I-1/2), the proband (second generation, II-2)...\" | Results | Explicit IDs for family members. |\n| Clinical Phenotype (II-2) | \"The proband (II-2, 38 years old)... progressive obstructive jaundice... Imaging revealed intrahepatic duct dilatation... polysplenia...\" | Results | Detailed clinical case for II-2. |\n| Clinical Phenotype (II-1) | \"only the proband's older sister exhibited mirror-image dextrocardia... Both sisters reported no respiratory complaints...\" | Results | Specific phenotype for II-1. |\n| Genetic Linkage | \"The sequencing results showed that the proband and her older sister had novel compound heterozygous mutations in DNAH9... inherited from the proband’s father and mother\" | Results | Variants linked to II-1 and II-2. |\n| Diagnostic Limitation | \"both sisters declined nasal NO measurements, HSVM, and TEM testing.\" | Discussion | Explains absence of functional test data. |\n| Control Patient | \"Our patient (K II-1) was diagnosed with bronchiectasis... homozygous mutations in CCDC40...\" | Results | Separate patient with different genotype/phenotype. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary file1-5).\n- **Content included in Markdown:** No (Only links/filenames provided).\n- **Potential additional patient data:** Likely contains raw RNA-seq/proteomics counts and possibly more detailed demographic tables, but not accessible here.\n- **Requires further review:** No, current markdown is sufficient for A1 classification based on clinical/genetic linkage.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides clear, individual-level linkage between genetic variants (DNAH9 compound het, CCDC40 hom) and clinical phenotypes (situs defects, respiratory status) for three distinct patients. Despite the lack of functional tests (nNO/TEM), the genetic confirmation and detailed clinical narrative allow for robust patient-level record creation.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Comprehensive Transcriptomic and Proteomic Profiling of CILD40 with Novel Compound Heterozygous Mutations of DNAH9",
+    "doi": "10.1007/s43657-026-00318-0",
+    "pmid": "42999755",
+    "publication_year": 2026,
+    "country": "China",
+    "study_design": "Case report / Family study / Multi-omics profiling",
+    "study_population": {
+      "total_population": 9,
+      "pcd_population": 3,
+      "non_pcd_population": 6,
+      "control_population": 6
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Explicit individual-level clinical phenotypes and genetic variants are available for specific patients (II-1, II-2, K II-1) with clear linkage. Diagnosis is genetically confirmed despite lack of functional tests.",
+      "main_limitation": "Absence of standard functional diagnostic data (nNO, TEM, HSVM) for the primary CILD40 cases due to patient refusal.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 9,
+      "patients_with_individual_phenotypes": 9,
+      "patients_with_individual_diagnostic_data": 3,
+      "patients_with_linked_clinical_and_diagnostic_data": 3,
+      "patients_with_pre_diagnostic_information": 3
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 9
+      },
+      "neonatal_history": {
+        "availability": "Unclear",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Congenital anomalies (situs inversus/heterotaxy) imply presence from birth. Respiratory symptoms absent in II-1/II-2. K II-1 has chronic symptoms.",
+      "limitations": "Exact age of symptom onset not specified for most patients."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "WES was performed for eight members of the three-generation pedigree... including the proband's parents (first generation, I-1/2), the proband (second generation, II-2), the proband's sister (second generation, II-1)...",
+        "section_or_table": "Results",
+        "interpretation": "Explicit IDs assigned to family members."
+      },
+      {
+        "judgment": "Clinical phenotype linkage",
+        "original_text": "Table 3 Clinical manifestations in a three-generation pedigree... II-1... Situs Inversusim N... Left isomerism Y... II-2... Situs Inversusim Y...",
+        "section_or_table": "Table 3",
+        "interpretation": "Individual clinical features mapped to specific patient IDs."
+      },
+      {
+        "judgment": "Genetic diagnosis linkage",
+        "original_text": "The sequencing results showed that the proband and her older sister had novel compound heterozygous mutations in DNAH9... NM_001372.4:c.308del... and NM_001372.4:c.11845G > A",
+        "section_or_table": "Results",
+        "interpretation": "Variants explicitly attributed to II-1 and II-2."
+      },
+      {
+        "judgment": "Diagnostic limitation",
+        "original_text": "both sisters declined nasal NO measurements, HSVM, and TEM testing.",
+        "section_or_table": "Discussion",
+        "interpretation": "Confirms absence of functional test data for these specific patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality patient-level data linking genetics to clinical phenotype for multiple individuals, suitable for building a PCD screening dataset despite missing functional tests."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "42999755",
+    "model": "qwen3.8-flash",
+    "content_sha256": "bab0e063dbcbb8c2d827f9789b079666a658015730a4e606b943bf08cf5da3cb",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:56:23.604960+00:00"
+  }
+}

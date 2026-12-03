@@ -1,0 +1,158 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Biallelic Mutations in LRRC56 encoding a protein associated with intraflagellar transport, cause mucociliary clearance and laterality defects |\n| PMID                       | 30388400 |\n| DOI                        | Not reported (bioRxiv preprint doi: 10.1101/288852) |\n| Publication year           | 2018 (Preprint date March 27, 2018) |\n| Country                    | UK, Canada, France, Kuwait (Multi-national collaboration) |\n| Study design               | Case report / Genetic study of two families |\n| Total study population     | 3 affected individuals (1 live patient, 2 fetuses) + unaffected family members |\n| PCD population             | 3 affected individuals |\n| Non-PCD/control population | Unaffected parents/siblings mentioned; >1,500 control exomes used for filtering |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides detailed individual-level clinical phenotypes, diagnostic results (TEM, HSVM), and genetic variants for specific patients (Family 1 IV:1, Family 2 V:3/V:4). Patient identifiers are explicit, and data linkage is clear. |\n| Main limitation               | Family 2 patients were fetuses terminated due to lethal heart disease; post-mortem data only. Family 1 patient had normal TEM but abnormal HSVM/genetics. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 3                                       | Figure 1A, Results |\n| Age                 | Partial      | Individual | 1                                       | Results (IV:1 age at pneumonia); Fetal status for others |\n| Sex                 | Yes          | Individual | 3                                       | Results (Female IV:1; Male/Female not specified for fetuses but 'two affected individuals') |\n| Birth history       | Partial      | Individual | 1                                       | Results (IV:1 born at term, NVD) |\n| Clinical phenotypes | Yes          | Individual | 3                                       | Results, Abstract |\n| Neonatal history    | Yes          | Individual | 1                                       | Results (IV:1 tachypnoea after 36h) |\n| Situs abnormalities | Yes          | Individual | 3                                       | Results, Figure 1B |\n| nNO                 | No           | Not reported | 0                                     | Not mentioned |\n| TEM                 | Yes          | Individual | 1                                       | Results, Figure 1C |\n| HSVM                | Yes          | Individual | 1                                       | Results |\n| IF                  | No           | Not reported | 0                                     | Not mentioned for human patients |\n| Genetic variants    | Yes          | Individual | 3                                       | Results, Figure 1A |\n| Final diagnosis     | Yes          | Individual | 3                                       | Results, Abstract |\n| Symptom onset       | Partial      | Individual | 1                                       | Results (IV:1 chronic cough/recurrent infections) |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 3 affected individuals.\n2. Number of individually identifiable patients: 3 (IV:1, V:3, V:4).\n3. Number of patients with individual clinical phenotype information: 3.\n4. Number of patients with individual diagnostic information: 3 (Genetic for all; TEM/HSVM for IV:1; Autopsy for V:3/V:4).\n5. Number of patients with both individual clinical and diagnostic information: 3.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 1 (IV:1 has detailed respiratory history; V:3/V:4 are fetal cases with limited post-natal clinical utility for standard PCD screening datasets).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Individual IV:1, Family 1... Family 2 included two affected foetuses... siblings V:3 and V:4\" | Results, Figure 1A | Explicit pedigree identifiers allow tracking of individual patients. |\n| Clinical Phenotype (IV:1) | \"She presented with chronic chest infections... developed rhinorrheoa... chronic cough and recurrent middle ear infections. At age 18 months, she developed pneumonia.\" | Results | Detailed individual respiratory and ENT history for IV:1. |\n| Diagnostic Findings (IV:1) | \"TEM analysis... showed apparently intact dynein arms... high-speed videomicroscopy... revealed a ciliary beat frequency of 10.87 Hz... dyskinetic (19% twitching, 33% stiff, 48% static)\" | Results | Individual TEM and HSVM results linked to IV:1. |\n| Genetic Findings (IV:1) | \"Family 1 c.423+1G>A\" | Results, Figure 1A | Specific homozygous variant identified for IV:1. |\n| Clinical/Diagnostic (V:3/V:4) | \"Autopsy revealed similar findings in both patients, which included situs inversus... complex congenital heart malformation... Family 2 c.419T>C, p.(Leu140Pro)\" | Results, Figure 1A | Post-mortem findings and genetics linked to V:3 and V:4. |\n| Laterality | \"dextrocardia (Figure 1B)... situs inversus of the thoracic and abdominal organs\" | Results | Individual laterality defects documented. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Table S1, Figures S1-S6, Videos 1-4).\n- **Content Included:** Table S1 (Autozygosity intervals) is included in the markdown. Figure captions are present. Video content is described in text but not viewable.\n- **Potential Additional Data:** Table S1 confirms autozygosity regions for IV:1 and IV:3 (likely typo for V:3 or proband label inconsistency in table vs text, text says V:3/V:4, table says IV:3 for Family 2). This supports genetic linkage but adds no new clinical phenotype data.\n- **Revision Needed:** No, current classification stands based on main text and available supplementary table.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides rich, linked individual-level data for one living patient (IV:1) including demographics, detailed symptom history, diagnostic test results (TEM, HSVM), and genetic confirmation. It also provides genetic and autopsy data for two fetal cases. This is highly valuable for building a PCD dataset, particularly for cases with normal TEM but abnormal function/genetics.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Biallelic Mutations in LRRC56 encoding a protein associated with intraflagellar transport, cause mucociliary clearance and laterality defects",
+    "doi": null,
+    "pmid": "30388400",
+    "publication_year": 2018,
+    "country": "UK, Canada, France, Kuwait",
+    "study_design": "Case report / Genetic study of two families",
+    "study_population": {
+      "total_population": 3,
+      "pcd_population": 3,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article contains explicitly extractable patient-level clinical data for three individuals (one live patient, two fetuses). Individual identifiers (IV:1, V:3, V:4) are used. Clinical phenotypes (respiratory symptoms, situs defects), diagnostic results (TEM, HSVM, autopsy), and genetic variants are clearly attributed to these specific individuals.",
+      "main_limitation": "Two of the three patients are fetal cases with limited longitudinal clinical data compared to the live patient. nNO was not measured.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 3,
+      "patients_with_individual_phenotypes": 3,
+      "patients_with_individual_diagnostic_data": 3,
+      "patients_with_linked_clinical_and_diagnostic_data": 3,
+      "patients_with_pre_diagnostic_information": 1
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Patient IV:1 presented with chronic chest infections, rhinorrhea, chronic cough, and recurrent middle ear infections before diagnosis. Pneumonia at 18 months led to further investigation.",
+      "limitations": "Only one patient (IV:1) has detailed pre-diagnostic clinical history suitable for screening model training. The other two were diagnosed prenatally/post-mortem."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": true,
+      "potential_additional_patient_data": "Table S1 provides autozygosity intervals confirming genetic linkage. Videos describe ciliary motion but are not analyzable as text.",
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "Individual IV:1, Family 1... Family 2 included two affected foetuses... siblings V:3 and V:4",
+        "section_or_table": "Results, Figure 1A",
+        "interpretation": "Explicit pedigree identifiers allow tracking of individual patients."
+      },
+      {
+        "judgment": "Clinical Phenotype (IV:1)",
+        "original_text": "She presented with chronic chest infections... developed rhinorrheoa... chronic cough and recurrent middle ear infections. At age 18 months, she developed pneumonia.",
+        "section_or_table": "Results",
+        "interpretation": "Detailed individual respiratory and ENT history for IV:1."
+      },
+      {
+        "judgment": "Diagnostic Findings (IV:1)",
+        "original_text": "TEM analysis... showed apparently intact dynein arms... high-speed videomicroscopy... revealed a ciliary beat frequency of 10.87 Hz... dyskinetic (19% twitching, 33% stiff, 48% static)",
+        "section_or_table": "Results",
+        "interpretation": "Individual TEM and HSVM results linked to IV:1."
+      },
+      {
+        "judgment": "Genetic Findings (IV:1)",
+        "original_text": "Family 1 c.423+1G>A",
+        "section_or_table": "Results, Figure 1A",
+        "interpretation": "Specific homozygous variant identified for IV:1."
+      },
+      {
+        "judgment": "Clinical/Diagnostic (V:3/V:4)",
+        "original_text": "Autopsy revealed similar findings in both patients, which included situs inversus... complex congenital heart malformation... Family 2 c.419T>C, p.(Leu140Pro)",
+        "section_or_table": "Results, Figure 1A",
+        "interpretation": "Post-mortem findings and genetics linked to V:3 and V:4."
+      },
+      {
+        "judgment": "Laterality",
+        "original_text": "dextrocardia (Figure 1B)... situs inversus of the thoracic and abdominal organs",
+        "section_or_table": "Results",
+        "interpretation": "Individual laterality defects documented."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "Suitable for detailed patient-level clinical data extraction. Provides rich, linked individual-level data for one living patient (IV:1) including demographics, detailed symptom history, diagnostic test results (TEM, HSVM), and genetic confirmation. Also provides genetic and autopsy data for two fetal cases."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "30388400",
+    "model": "qwen3.8-flash",
+    "content_sha256": "f90e99254b413190cd1d2e67969c02ac880ec941596bcf614154415767cd1325",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:45.340136+00:00"
+  }
+}

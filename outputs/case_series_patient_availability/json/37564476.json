@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Outcomes of Endoscopic Sinus Surgery for Chronic Rhinosinusitis in Adults with Primary Ciliary Dyskinesia |\n| PMID                       | 37564476 |\n| DOI                        | 10.1055/s-0042-1746193 |\n| Publication year           | 2023 |\n| Country                    | Brazil (inferred from authors' affiliation and language validation context) |\n| Study design               | Prospective exploratory study / Case series |\n| Total study population     | 4 |\n| PCD population             | 4 |\n| Non-PCD/control population | 0 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides explicit patient-level data for 4 individuals, including demographics, clinical history (situs inversus, pulmonary surgery), diagnostic status (Definite vs Clinical PCD), and detailed longitudinal outcome scores (SNOT-22, NOSE, Lund-Kennedy, UPSIT). Individual patients are clearly identified as Patient 1-4 across all tables, allowing reliable linkage of phenotype to diagnosis and outcomes. |\n| Main limitation               | Small sample size (n=4); lack of genetic variant details or TEM/HSVM raw data; focus is on surgical outcomes rather than initial diagnostic workup details. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 4                                       | Table 1, Table 2, Table 3, Table 4 |\n| Age                 | Yes          | Individual | 4                                       | Table 1 |\n| Sex                 | Yes          | Individual | 4                                       | Table 1 |\n| Birth history       | No           | Not reported | 0                                     | - |\n| Clinical phenotypes | Partial      | Individual | 4                                       | Table 1 (Nasal polyps, Situs inversus, Pulmonary surgery); Results text (symptoms for Pt 4) |\n| Neonatal history    | No           | Not reported | 0                                     | - |\n| Situs abnormalities | Yes          | Individual | 4                                       | Table 1 |\n| nNO                 | No           | Not reported | 0                                     | - |\n| TEM                 | No           | Not reported | 0                                     | - |\n| HSVM                | No           | Not reported | 0                                     | - |\n| IF                  | No           | Not reported | 0                                     | - |\n| Genetic variants    | No           | Not reported | 0                                     | - |\n| Final diagnosis     | Yes          | Individual | 4                                       | Table 1 (Clinical vs Definite PCD) |\n| Symptom onset       | Partial      | Individual | 1                                       | Results text (Patient 4: persistent cough since childhood) |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 4\n2. Number of individually identifiable patients: 4\n3. Number of patients with individual clinical phenotype information: 4 (Table 1 lists situs inversus, nasal polyps, septal deviation, and pulmonary surgery history for each)\n4. Number of patients with individual diagnostic information: 4 (Table 1 specifies 'Definite PCD' or 'Clinical PCD' for each)\n5. Number of patients with both individual clinical and diagnostic information: 4\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 1 (Patient 4 has a detailed clinical history description in the text; others have limited historical detail beyond current status)\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Table 1 Clinical, demographic, and surgical characteristics of patients.\" Columns labeled \"Patient 1\", \"Patient 2\", etc. | Table 1 | Explicit individual patient identifiers are used throughout the tables. |\n| Diagnostic Status | \"Three had a definite diagnosis of PCD, while one had clinical PCD.\" | Results | Individual diagnostic categories are assigned to specific patients in Table 1. |\n| Clinical Phenotype (Situs) | Table 1 Row \"Situs inversus\": Values \"No\", \"Yes\", \"Yes\", \"Yes\" for Patients 1-4 respectively. | Table 1 | Laterality defects are recorded at the individual patient level. |\n| Clinical Phenotype (History) | \"The clinical diagnosis of PCD had been established on the basis of persistent cough since childhood, recurrent pneumonia and otitis... consanguineous parents...\" | Results | Detailed clinical history is provided specifically for the patient with 'Clinical PCD' (Patient 4 based on Table 1 alignment). |\n| Outcome Linkage | Table 2 shows SNOT-22, NOSE, and Lund-Kennedy scores for \"Patient 1\" through \"Patient 4\". | Table 2 | Surgical outcomes are linked to specific individuals. |\n| Olfaction Linkage | Table 3 shows UPSIT scores for \"Patient 1\" through \"Patient 4\". | Table 3 | Olfactory function is linked to specific individuals. |\n\n### Section 6. Supplementary materials\n\n- Whether supplementary materials are mentioned: No.\n- Whether their actual contents are included in the Markdown: N/A.\n- Whether additional patient-level information may be available: Unlikely, as the main text contains comprehensive tables for the small cohort.\n- Whether the current classification may need revision after supplementary material review: No.\n\n### Section 7. Final recommendation\n\nPriority 1: Suitable for detailed patient-level clinical data extraction.\n\nReason: Although the primary focus is surgical outcomes, the study provides clear, linked individual data for 4 PCD patients, including demographics, definitive/clinical diagnosis status, situs inversus presence, and detailed symptom history for at least one case. This allows for the construction of high-quality patient records suitable for a PCD clinical screening dataset, particularly regarding the correlation between clinical features and diagnostic certainty.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Outcomes of Endoscopic Sinus Surgery for Chronic Rhinosinusitis in Adults with Primary Ciliary Dyskinesia",
+    "doi": "10.1055/s-0042-1746193",
+    "pmid": "37564476",
+    "publication_year": 2023,
+    "country": "Brazil",
+    "study_design": "Prospective exploratory study",
+    "study_population": {
+      "total_population": 4,
+      "pcd_population": 4,
+      "non_pcd_population": 0,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Explicit patient-level data for 4 individuals including demographics, clinical history, diagnostic status, and longitudinal outcomes are provided with clear linkage via patient identifiers (Patient 1-4).",
+      "main_limitation": "Small sample size; lack of genetic or microscopic diagnostic data details.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 4,
+      "patients_with_individual_phenotypes": 4,
+      "patients_with_individual_diagnostic_data": 4,
+      "patients_with_linked_clinical_and_diagnostic_data": 4,
+      "patients_with_pre_diagnostic_information": 1
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "clinical_phenotypes": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 4
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": null,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Results section describes clinical history for the patient with Clinical PCD (persistent cough since childhood, recurrent pneumonia/otitis, immotile sperm, lobectomy, consanguinity).",
+      "limitations": "Detailed pre-diagnostic history is only explicitly narrated for one patient; others are described by current status."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Table 1 ... | Patient 1 | Patient 2 | Patient 3 | Patient 4 |",
+        "section_or_table": "Table 1",
+        "interpretation": "Individual patients are distinguished by unique labels."
+      },
+      {
+        "judgment": "Diagnostic status",
+        "original_text": "Three had a definite diagnosis of PCD, while one had clinical PCD.",
+        "section_or_table": "Results",
+        "interpretation": "Diagnosis type is specified for the cohort and mapped to individuals in Table 1."
+      },
+      {
+        "judgment": "Clinical phenotype linkage",
+        "original_text": "Table 1 ... Situs inversus | No | Yes | Yes | Yes",
+        "section_or_table": "Table 1",
+        "interpretation": "Situs status is linked to specific patients."
+      },
+      {
+        "judgment": "Outcome linkage",
+        "original_text": "Table 2 ... Variable | Patient 1 | Patient 2 | Patient 3 | Patient 4",
+        "section_or_table": "Table 2",
+        "interpretation": "Quality of life and endoscopy scores are linked to specific patients."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality, linked individual patient data is available for 4 subjects, covering demographics, key clinical features (situs, polyps), and diagnostic certainty, making it suitable for patient-level dataset construction."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "37564476",
+    "model": "qwen3.8-flash",
+    "content_sha256": "bf5b8829e0ee06a4eca01aebc3b022d747650e5cea3aa5ed176e9938c272eb1f",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:54:16.838252+00:00"
+  }
+}

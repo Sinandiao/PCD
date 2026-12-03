@@ -1,0 +1,164 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Ciliary Motility and Ultrastructure in Bronchial Epithelium of Lung Transplant Recipients with Primary Ciliary Dyskinesia |\n| PMID                       | 40429437 |\n| DOI                        | 10.3390/jcm14103439 |\n| Publication year           | 2025 |\n| Country                    | Spain (Inferred from Hospital Universitario y Politécnico La Fe) |\n| Study design               | Prospective observational study / Case series |\n| Total study population     | 2 |\n| PCD population             | 2 |\n| Non-PCD/control population | 0 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article explicitly describes two individual patients (Patient 1 and Patient 2) with distinct clinical phenotypes, genetic results, and diagnostic findings (TEM, HSVM). Individual data points are clearly attributed to specific patients in the Results section. |\n| Main limitation               | Small sample size (n=2); focus is on post-transplant outcomes rather than initial diagnostic screening workflow, though pre-diagnostic data is present. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Results Section   |\n| Age                 | Yes          | Individual | 2                                       | Methods & Results |\n| Sex                 | Yes          | Individual | 2                                       | Methods & Results |\n| Birth history       | Partial      | Individual | 2                                       | Results Section   |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Results Section   |\n| Neonatal history    | Yes          | Individual | 2                                       | Results Section   |\n| Situs abnormalities | Yes          | Individual | 2                                       | Results Section   |\n| nNO                 | No           | Not reported | 0                                     | N/A               |\n| TEM                 | Yes          | Individual | 2                                       | Results Section   |\n| HSVM                | Yes          | Individual | 2                                       | Results Section   |\n| IF                  | No           | Not reported | 0                                     | N/A               |\n| Genetic variants    | Yes          | Individual | 2                                       | Results Section   |\n| Final diagnosis     | Yes          | Individual | 2                                       | Abstract/Results  |\n| Symptom onset       | Yes          | Individual | 2                                       | Results Section   |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 2\n2. **Number of individually identifiable patients:** 2\n3. **Number of patients with individual clinical phenotype information:** 2\n4. **Number of patients with individual diagnostic information:** 2\n5. **Number of patients with both individual clinical and diagnostic information:** 2\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 2\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"The first patient included in this study was a 63-year-old woman...\" | Results | Explicit identification of Patient 1. |\n| Patient Identification | \"The second patient was a 60-year-old woman...\" | Results | Explicit identification of Patient 2. |\n| Clinical Phenotype (P1) | \"severe neonatal respiratory distress and chronic symptoms, including productive cough, mucopurulent rhinorrhea, recurrent pneumonias, bronchiectasis, recurrent otitis with tympanic myringosclerosis, and moderate bilateral mixed hearing loss.\" | Results | Detailed individual clinical history for Patient 1. |\n| Genetic Data (P1) | \"Genetic testing... identified the following two heterozygous mutations in different genes: RSPH1... and HYDIN...\" | Results | Specific genetic variants linked to Patient 1. |\n| Diagnostic Data (P1) | \"Ciliary ultrastructure analysis revealed that both the bronchial and nasal samples preserved normal ultrastructure in 92% of the axonemes...\" | Results | Individual TEM results for Patient 1. |\n| Clinical Phenotype (P2) | \"persistent symptoms including productive cough, recurrent otitis with conductive hearing loss, pneumonias, bronchiectasis, atelectasis, and additional findings such as agenesis of the frontal sinus.\" | Results | Detailed individual clinical history for Patient 2. |\n| Genetic Data (P2) | \"Genetic analysis identified the following two heterozygous mutations in the RSPH1 gene: c.275-2A > C splicing; and c.85G > T...\" | Results | Specific genetic variants linked to Patient 2. |\n| Diagnostic Data (P2) | \"Ciliary ultrastructure analysis showed that 62% of the axonemes maintained normal structure, while 38% presented defects in the central complex...\" | Results | Individual TEM results for Patient 2. |\n| Laterality (P1) | \"No laterality defects were observed.\" | Results | Explicit negative finding for situs inversus in Patient 1. |\n\n### Section 6. Supplementary materials\n\n- **Supplementary materials mentioned:** Yes (Videos S1, S2, S3).\n- **Content included in Markdown:** No (Only descriptions provided).\n- **Additional patient-level information may be available:** Unlikely to contain new tabular patient data, but videos confirm motility patterns.\n- **Current classification revision needed:** No.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides rich, individually attributable clinical, genetic, and diagnostic data for two patients. Although the primary focus is post-transplant function, the baseline characteristics and diagnostic workup are fully described per patient.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Ciliary Motility and Ultrastructure in Bronchial Epithelium of Lung Transplant Recipients with Primary Ciliary Dyskinesia",
+    "doi": "10.3390/jcm14103439",
+    "pmid": "40429437",
+    "publication_year": 2025,
+    "country": "Spain",
+    "study_design": "Prospective observational study",
+    "study_population": {
+      "total_population": 2,
+      "pcd_population": 2,
+      "non_pcd_population": 0,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Individual patients are explicitly distinguished (Patient 1 and Patient 2) with clear attribution of clinical phenotypes, genetic variants, and diagnostic test results (TEM, HSVM) to each specific patient.",
+      "main_limitation": "Small sample size (n=2); study focuses on post-transplant outcomes, though pre-diagnostic data is available.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Results section details symptom onset since birth, neonatal distress, and diagnostic timeline for both patients prior to transplantation.",
+      "limitations": "Specific age at first medical consultation or exact date of final diagnosis relative to symptom onset is not always granularly specified beyond 'around age 50' for Patient 1."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient 1 Identification",
+        "original_text": "The first patient included in this study was a 63-year-old woman who was diagnosed with PCD around the age of 50...",
+        "section_or_table": "Results",
+        "interpretation": "Explicit identification of the first patient with demographic and diagnostic timing data."
+      },
+      {
+        "judgment": "Patient 1 Clinical Phenotype",
+        "original_text": "...severe neonatal respiratory distress and chronic symptoms, including productive cough, mucopurulent rhinorrhea, recurrent pneumonias, bronchiectasis, recurrent otitis with tympanic myringosclerosis, and moderate bilateral mixed hearing loss.",
+        "section_or_table": "Results",
+        "interpretation": "Detailed list of clinical manifestations attributable specifically to Patient 1."
+      },
+      {
+        "judgment": "Patient 1 Genetics",
+        "original_text": "Genetic testing using DNA from peripheral blood identified the following two heterozygous mutations in different genes: RSPH1 with a nucleotide change c.85G > T... and HYDIN with a nucleotide change c.6889G > T...",
+        "section_or_table": "Results",
+        "interpretation": "Specific genetic variants linked to Patient 1."
+      },
+      {
+        "judgment": "Patient 2 Identification",
+        "original_text": "The second patient was a 60-year-old woman with symptoms present since birth but no known family history of the disease.",
+        "section_or_table": "Results",
+        "interpretation": "Explicit identification of the second patient."
+      },
+      {
+        "judgment": "Patient 2 Clinical Phenotype",
+        "original_text": "...persistent symptoms including productive cough, recurrent otitis with conductive hearing loss, pneumonias, bronchiectasis, atelectasis, and additional findings such as agenesis of the frontal sinus.",
+        "section_or_table": "Results",
+        "interpretation": "Detailed list of clinical manifestations attributable specifically to Patient 2."
+      },
+      {
+        "judgment": "Patient 2 Genetics",
+        "original_text": "Genetic analysis identified the following two heterozygous mutations in the RSPH1 gene: c.275-2A > C splicing; and c.85G > T with an amino acid change p.Glu29*.",
+        "section_or_table": "Results",
+        "interpretation": "Specific genetic variants linked to Patient 2."
+      },
+      {
+        "judgment": "Diagnostic Linkage (TEM)",
+        "original_text": "Ciliary ultrastructure analysis revealed that both the bronchial and nasal samples preserved normal ultrastructure in 92% of the axonemes... [for Patient 1] ... Ciliary ultrastructure analysis showed that 62% of the axonemes maintained normal structure... [for Patient 2]",
+        "section_or_table": "Results",
+        "interpretation": "TEM results are distinctly reported for each patient, allowing linkage."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "The article contains high-quality, individually attributable patient-level data for two PCD cases, covering demographics, comprehensive clinical phenotypes, genetic variants, and diagnostic test results (TEM/HSVM)."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "40429437",
+    "model": "qwen3.8-flash",
+    "content_sha256": "c363d061721096628961088f9777ac9d3bc747da39f9182e9dfa1baaa38df18c",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:31.773635+00:00"
+  }
+}

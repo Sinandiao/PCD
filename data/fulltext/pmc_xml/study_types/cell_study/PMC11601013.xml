@@ -1,0 +1,537 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul27267" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11601013</article-id><article-id pub-id-type="pmcid-ver">PMC11601013.1</article-id><article-id pub-id-type="pmcaid">11601013</article-id><article-id pub-id-type="pmcaiid">11601013</article-id><article-id pub-id-type="pmid">39291810</article-id><article-id pub-id-type="doi">10.1002/ppul.27267</article-id><article-id pub-id-type="publisher-id">PPUL27267</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>
+<italic toggle="yes">HYDIN</italic> variants cause primary ciliary dyskinesia in the Finnish population</article-title><alt-title alt-title-type="left-running-head">BURGOYNE <sc>et al.</sc>
+</alt-title></title-group><contrib-group><contrib id="ppul27267-cr-0001" contrib-type="author"><name name-style="western"><surname>Burgoyne</surname><given-names initials="T">Thomas</given-names></name><degrees>PhD</degrees><xref rid="ppul27267-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul27267-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul27267-cr-0002" contrib-type="author"><name name-style="western"><surname>Fassad</surname><given-names initials="MR">Mahmoud R.</given-names></name><degrees>PhD</degrees><xref rid="ppul27267-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="ppul27267-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="ppul27267-cr-0003" contrib-type="author"><name name-style="western"><surname>Schultz</surname><given-names initials="R">Rüdiger</given-names></name><degrees>PhD</degrees><xref rid="ppul27267-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="ppul27267-cr-0004" contrib-type="author"><name name-style="western"><surname>Elenius</surname><given-names initials="V">Varpu</given-names></name><degrees>PhD</degrees><xref rid="ppul27267-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="ppul27267-cr-0005" contrib-type="author"><name name-style="western"><surname>Lim</surname><given-names initials="JSY">Jacqueline S. Y.</given-names></name><degrees>PhD</degrees><xref rid="ppul27267-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul27267-cr-0006" contrib-type="author"><name name-style="western"><surname>Freke</surname><given-names initials="G">Grace</given-names></name><degrees>PhD</degrees><xref rid="ppul27267-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul27267-cr-0007" contrib-type="author"><name name-style="western"><surname>Rai</surname><given-names initials="R">Ranjit</given-names></name><degrees>PhD</degrees><xref rid="ppul27267-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul27267-cr-0008" contrib-type="author"><name name-style="western"><surname>Mohammed</surname><given-names initials="MA">Mai A.</given-names></name><degrees>PhD</degrees><xref rid="ppul27267-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="ppul27267-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="ppul27267-cr-0009" contrib-type="author"><name name-style="western"><surname>Mitchison</surname><given-names initials="HM">Hannah M.</given-names></name><degrees>PhD</degrees><xref rid="ppul27267-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul27267-cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Sironen</surname><given-names initials="AI">Anu I.</given-names></name><degrees>PhD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0003-2064-6960</contrib-id><xref rid="ppul27267-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="ppul27267-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref><address><email>a.sironen@ucl.ac.uk</email></address></contrib></contrib-group><aff id="ppul27267-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Institute of Ophthalmology</named-content>
+<institution>University College London</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><aff id="ppul27267-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">PCD Diagnostic Team and Department of Paediatric Respiratory Medicine</named-content>
+<institution>Royal Brompton Hospital</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><aff id="ppul27267-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Great Ormond Street Institute of Child Health</named-content>
+<institution>University College London</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><aff id="ppul27267-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Human Genetics Department, Medical Research Institute</named-content>
+<institution>Alexandria University</institution>
+<city>Alexandria</city>
+<country country="EG">Egypt</country>
+</aff><aff id="ppul27267-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Allergy Centre</named-content>
+<institution>Tampere University Hospital</institution>
+<city>Tampere</city>
+<country country="FI">Finland</country>
+</aff><aff id="ppul27267-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics, Turku University Hospital</named-content>
+<institution>University of Turku</institution>
+<city>Turku</city>
+<country country="FI">Finland</country>
+</aff><aff id="ppul27267-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">Biochemistry Department, Faculty of Science</named-content>
+<institution>Zagazig University</institution>
+<city>Zagazig</city>
+<country country="EG">Egypt</country>
+</aff><aff id="ppul27267-aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<institution>Natural Resources Institute Finland (Luke)</institution>
+<city>Jokioinen</city>
+<country country="FI">Finland</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold> Anu I. Sironen, PhD, Great Ormond St Institute of Child Health, University College London, 30 Guilford St, London, WC1N 1EH, UK.<break/>
+Email: <email>a.sironen@ucl.ac.uk</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>18</day><month>9</month><year>2024</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2024</year></pub-date><volume>59</volume><issue seq="620">12</issue><issue-id pub-id-type="pmc-issue-id">475873</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v59.12</issue-id><fpage>3601</fpage><lpage>3609</lpage><history><date date-type="rev-recd"><day>15</day><month>8</month><year>2024</year></date><date date-type="received"><day>25</day><month>3</month><year>2024</year></date><date date-type="accepted"><day>03</day><month>9</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>27</day><month>11</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>28</day><month>11</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-11-29 13:25:15.083"><day>29</day><month>11</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2024 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-59-3601.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-59-3601.pdf"/><abstract><title>Abstract</title><sec id="ppul27267-sec-0010"><title>Introduction</title><p>Primary ciliary dyskinesia (PCD) is a rare genetic disorder characterized by chronic respiratory tract infections and in some cases laterality defects and infertility. The symptoms of PCD are caused by malfunction of motile cilia, hair‐like organelles protruding out of the cell. Thus far, disease causing variants in over 50 genes have been identified and these variants explain around 70% of all known cases. Population specific genetics underlying PCD has been reported highlighting the importance of characterizing gene variants in different populations for development of gene‐based diagnostics and management.</p></sec><sec id="ppul27267-sec-0020"><title>Methods</title><p>Whole exome sequencing was used to identify disease causing variants in Finnish PCD cohort. The effect of the identified <italic toggle="yes">HYDIN</italic> variants on cilia structure and function was confirmed by high‐speed video analysis, immunofluorescence and electron tomography.</p></sec><sec id="ppul27267-sec-0030"><title>Results</title><p>In this study, we identified three Finnish PCD patients carrying homozygous loss‐of‐function variants and one patient with compound heterozygous variants within <italic toggle="yes">HYDIN</italic>. The functional studies showed defects in the axonemal central pair complex. All patients had clinical PCD symptoms including chronic wet cough and recurrent airway infections, associated with mostly static airway cilia.</p></sec><sec id="ppul27267-sec-0040"><title>Conclusion</title><p>Our results are consistent with the previously identified important role of HYDIN in the axonemal central pair complex and improve specific diagnostics of PCD in different national populations.</p></sec></abstract><kwd-group><kwd id="ppul27267-kwd-0001">axoneme</kwd><kwd id="ppul27267-kwd-0002">diagnostics</kwd><kwd id="ppul27267-kwd-0003">HYDIN</kwd><kwd id="ppul27267-kwd-0004">motile cilia</kwd><kwd id="ppul27267-kwd-0005">PCD</kwd><kwd id="ppul27267-kwd-0006">variant</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Wellcome Trust Collaborative Award in Science</funding-source></award-group><award-group id="funding-0002"><funding-source>BEAT‐PCD network</funding-source></award-group><award-group id="funding-0003"><funding-source>H2020 Marie Sklodowska‐Curie Actions</funding-source></award-group><award-group id="funding-0004"><funding-source><institution-wrap><institution>Biotechnology and Biological Sciences Research Council
+</institution><institution-id institution-id-type="doi">10.13039/501100000268</institution-id></institution-wrap></funding-source></award-group><award-group id="funding-0005"><funding-source>Ministry of Higher Education in Egypt</funding-source></award-group><award-group id="funding-0006"><funding-source>NIHR Great Ormond Street Hospital Biomedical Research Centre</funding-source></award-group></funding-group><counts><fig-count count="4"/><table-count count="2"/><page-count count="9"/><word-count count="5097"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2024</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.1 mode:remove_FC converted:27.11.2024</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ppul27267-cit-0026">
+<string-name name-style="western">
+<surname>Burgoyne</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fassad</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schultz</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>
+<italic toggle="yes">HYDIN</italic> variants cause primary ciliary dyskinesia in the Finnish population</article-title>. <source>Pediatr Pulmonol</source>. <year>2024</year>;<volume>59</volume>:<fpage>3601</fpage>‐<lpage>3609</lpage>. <pub-id pub-id-type="doi">10.1002/ppul.27267</pub-id>
+<pub-id pub-id-type="pmcid">PMC11601013</pub-id><pub-id pub-id-type="pmid">39291810</pub-id></mixed-citation>
+</p><fn-group><fn id="ppul27267-note-0001"><p>Hannah M. Mitchison and Anu I. Sironen are joint senior authors.</p></fn></fn-group></notes></front><body><sec id="ppul27267-sec-0050"><label>1</label><title>INTRODUCTION</title><p>Primary ciliary dyskinesia (PCD) is an inherited disease where impairment of mucociliary clearance (MCC) leads to recurrent airway infections, bronchiectasis and in some cases progressively severe lung damage. The mucus accumulation in the airways is caused by malfunction of motile cilia. Other syndromic features in PCD are situs inversus, otitis media, hearing loss, complex congenital heart disease, and more rarely hydrocephalus and retinitis pigmentosa.<xref rid="ppul27267-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Furthermore, PCD variants may affect male and female fertility due to defective motile cilia in the oviduct and male efferent duct, and defects in sperm tail development. Motile cilia lining the airways remove mucus and pathogens by a forward beating pattern, which is disrupted by variants in genes regulating aspects of ciliogenesis or coding for dynein preassembly or structural proteins in motile cilia. Thus far variants in over 50 genes have been identified to cause PCD. The most commonly mutated genes code for components of the dynein arms, which are required for creating the movement of motile cilia.<xref rid="ppul27267-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="ppul27267-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> The axonemal structure of motile cilia consists of 9 + 2 microtubules, inner and outer dynein arms, nexin links between the doublet microtubules, radial spokes connecting the outer microtubule doublets to the central pair and the central pair projection (Figure <xref rid="ppul27267-fig-0001" ref-type="fig">1A</xref>).</p><fig position="float" fig-type="Figure" id="ppul27267-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Stop gain variants in <italic toggle="yes">HYDIN</italic> cause PCD in Finnish patients S6‐S8. (A) HYDIN and SPEF2 form a complex in the axonemal central pair projection. (B) Stop gain variant (c.1797 C &gt; G) in <italic toggle="yes">HYDIN</italic> exon 14 was identified in three Finnish PCD patients and confirmed by Sanger sequencing. (C) The c.1797 C &gt; G variant results in a predicted truncated HYDIN protein product as visualized by the AlphaFold protein structure prediction tool (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://alphafold.ebi.ac.uk/" ext-link-type="uri">https://alphafold.ebi.ac.uk/</ext-link>). PCD, primary ciliary dyskinesia.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PPUL-59-3601-g002.jpg"/></fig><p>The central pair projection is required for controlling the motility pattern created by the dynein arms and variants in central pair complex genes such as <italic toggle="yes">HYDIN</italic> have been shown to result in stiff and static cilia.<xref rid="ppul27267-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> However, the central pair is not present in nodal cilia that govern left‐right organ laterality and therefore variants in genes coding for central pair proteins do not cause situs inversus.<xref rid="ppul27267-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Recently, it has been shown that lack of HYDIN causes depletion of SPEF2 from the ciliary central pair complex and thus immunostaining for SPEF2 can be used as a diagnostic tool for PCD patients with <italic toggle="yes">HYDIN</italic> variants.<xref rid="ppul27267-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Variants in <italic toggle="yes">SPEF2</italic> mainly cause male infertility due to malformed and immotile sperm tails, and mild PCD symptoms have also been reported that affect the airways.<xref rid="ppul27267-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="ppul27267-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="ppul27267-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+</p><p>Two highly similar copies of <italic toggle="yes">HYDIN</italic> are present in the human genome, <italic toggle="yes">HYDIN</italic> which is transcribed from chromosome 16 (hg38 16:70,802,084‐71,230,722) and a paralogue pseudogene <italic toggle="yes">HYDIN2</italic>, which is located on chromosome 1 (hg38 1:146,547,367‐146,898,974). <italic toggle="yes">HYDIN2</italic> appears to be mainly expressed in the brain and fetal tissues with low expression in the lung, due to a neuronal promoter.<xref rid="ppul27267-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+<italic toggle="yes">HYDIN2</italic> is a duplicate of <italic toggle="yes">HYDIN</italic> exons 6–84 with short and long transcripts predicted to be transcribed, the most common isoform containing exons 6–19.<xref rid="ppul27267-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> Due to their very high similarity, it is difficult to distinguish <italic toggle="yes">HYDIN</italic>‐specific variants for diagnostics based on short read DNA sequencing. We recently showed the ability for long read sequencing to overcome this challenge,<xref rid="ppul27267-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> and here we investigate the potential to apply RNA sequencing of nasal brushing biopsies to confirm causality of <italic toggle="yes">HYDIN</italic> variants in PCD patients. In this study, we have identified novel and rare <italic toggle="yes">HYDIN</italic> variants in the Finnish population using exome and Sanger sequencing of DNA and RNA, and confirmed the functional effect of compound heterozygous variants using immunofluorescence and electron tomography.</p></sec><sec sec-type="methods" id="ppul27267-sec-0060"><label>2</label><title>METHODS</title><sec id="ppul27267-sec-0070"><label>2.1</label><title>Subjects</title><p>Blood samples were collected for DNA extraction from 13 PCD patients, recruited at the University Hospitals of Turku, Kuopio and Tampere after written informed consent was given. Patients were selected for exome sequencing based on clinical symptoms underlining PCD; chronic airway and ear infections, low nasal nitric oxide (nNO) and abnormal cilia beating pattern. Gene panel results were negative for the selected patients. Nasal brushing samples were collected for high‐speed video microscopy analysis (HSVA), electron microscopy, immunohistochemistry and gene expression studies when possible. The study was ethically approved by the University of Turku Ethics Committee (ETMK 69–2017), London Bloomsbury Research Ethics Committee approved by the Health Research Authority (08/H0713/82), and the referring hospitals.</p></sec><sec id="ppul27267-sec-0080"><label>2.2</label><title>Nasal nitric oxide analysis</title><p>For nNO analysis, a CLD 88sp analyser equipped with a Denox 88 module for flow control was used with standard techniques (Eco Physics). If cooperativity was established, three consecutive trials were taken, from which the highest value was recorded. Nasal nitric oxide analysis was repeated on two different occasions.</p></sec><sec id="ppul27267-sec-0090"><label>2.3</label><title>High‐speed video microscopy analysis (HSVA)</title><p>Nasal epithelial cells were suspended in DMEM medium and evaluated under a differential‐interference microscope (Zeiss) at x1000 magnification. Cilia beat was recorded with a digital high‐speed video (DHSV) camera (Hamamatsu Orca Flash 4.0) with a frame rate of 256 Hz. The detailed protocol for HSVA can be found in.<xref rid="ppul27267-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> DHSV video sequences were played back frame by frame to determine the cilia beat frequency (CBF) by calculating the mean of all recorded cilia beat cycles. The cilia beating pattern (CBP) was determined by two independent expert operators. HSVA was repeated on two different occasions and averaged.</p></sec><sec id="ppul27267-sec-0100"><label>2.4</label><title>Whole exome sequencing</title><p>The Nonacus Cell3 Exome panel was used for whole exome sequencing of patient DNA samples (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://nonacus.com/cell3tm-target" ext-link-type="uri">https://nonacus.com/cell3tm-target</ext-link>). Unmapped reads were aligned to the current Human reference genome (GRCh38 build) by Burrows‐Wheeler Aligner tool (Bwa‐mem2 version) (Li and Durbin, 2010), SAM files were produced and indexed and converted to BAM format previous to marking and removing duplicates using Picard (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://broadinstitute.github.io/picard/" ext-link-type="uri">https://broadinstitute.github.io/picard/</ext-link>). Subsequent analysis was executed following best practices guidelines for GATK from the Broad Institute (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://gatk.broadinstitute.org/hc/en-us" ext-link-type="uri">https://gatk.broadinstitute.org/hc/en-us</ext-link>). Firstly, base quality score recalibration (BQSR) was done to numerically correct individual base calls. Variant discovery was carried out in a two‐step pipeline: variant calling with HaplotypeCaller followed by joint genotyping with GenotypeGVCFs. Once a multi‐sample VCF file was obtained containing all definitive variant records, VariantRecalibrator was operated to fulfil Variant Quality Score Recalibration (VQSR) and refinement of the obtained variant callset.</p><p>Variants were individually selected for each sample. The called variants, including both single nucleotide variants (SNVs) and indels, were then annotated using ANNOVAR (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.openbioinformatics.org/annovar/" ext-link-type="uri">http://www.openbioinformatics.org/annovar/</ext-link>). This tool enables functional annotation, and thus the final VCF files obtained contains detailed information for each variant site in the sample, such as their impact within a gene, predicted pathogenicity scores, minor allele frequency (MAF), zygosity status or reporting whether they have been recorded in large‐scale databases like dbSNP.</p></sec><sec id="ppul27267-sec-0110"><label>2.5</label><title>Variant prioritization</title><p>Variants were filtered for MAF &lt; 1%, their predicted functional impact on the encoded protein (missense, splicing, frameshift or nonsense) and frequency (&lt;0.001) in the Genome Aggregation Database (gnomAD, broadinstitute. org). A list of genes with high expression during motile cilia development (<italic toggle="yes">n</italic> = 652, reanalyzed gene list based on data in Marcet et al.<xref rid="ppul27267-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>) was used to further filter variants in genes with potential roles in motile cilia. Finally, the pathogenicity of the identified variants was estimated using the Combined Annotation Dependent Depletion tool (CADD, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://cadd.gs.washington.edu/snv" ext-link-type="uri">https://cadd.gs.washington.edu/snv</ext-link>) with a CADD score &gt;20 considered a significant pathogenicity score and associated softwares (Polyphen‐2, SIFT, PROVEAN, Alphafold). All variants were reported according to Human Genome Variation Society recommendations.<xref rid="ppul27267-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> Variant pathogenicity was scored according to American College of Medical Genetics and Genomics and the Association for Molecular Pathology (ACMG‐AMP) variant interpretation guidelines.<xref rid="ppul27267-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> Due to the known inheritance pattern of PCD homozygous variants, these were prioritized, but output files were also analyzed for the presence of compound heterozygous variants.</p></sec><sec id="ppul27267-sec-0120"><label>2.6</label><title>RNA extraction and RT‐PCR</title><p>RNA was isolated from nasal brushing samples using a Qiagen RNeasy kit (Qiagen) and RNA was reverse‐transcribed using a cDNA Reverse Transcription Kit (Applied Biosystems). cDNA was amplified using the TaqMan Fast Universal PCR Master Mix (Applied Biosystems). Primers used for RT‐PCR are listed in Supplementary table <xref rid="ppul27267-suppl-0001" ref-type="supplementary-material">1</xref>.</p></sec><sec id="ppul27267-sec-0130"><label>2.7</label><title>Sanger sequencing</title><p>The identified variants were confirmed in the probands and available family members by Sanger sequencing. Primers flanking the variant were designed using the NCBI Primer‐BLAST tool (Table <xref rid="ppul27267-suppl-0001" ref-type="supplementary-material">S1</xref>). The genomic or cDNA sequence was amplified using standard PCR conditions and predicted primer annealing temperature. The specificity of the PCR product was confirmed on agarose gel and purified using ExoSAP‐IT (Thermo Fisher Sci) for Sanger sequencing.</p></sec><sec id="ppul27267-sec-0140"><label>2.8</label><title>Transmission electron microscopy and electron tomography</title><p>A nasal brush biopsy was collected from a patient using 0.6‐mm bronchial cytology brush. The sample was fixed in 2.5% glutaraldehyde in cacodylate buffer before postfixing in 1% osmium tetroxide, and subsequently centrifuging in 2% agar to generate a pellet. Using increasing concentrations of ethanol followed by propylene oxide, the pellet was dehydrated before embedding in Araldite resin. 100 nm thick sections were cut and stained with 2% methanolic uranyl acetate and Reynolds lead citrate. Using a JEOL 1400+ transmission electron microscope (TEM) fitted with an AMT 16X CCD camera, conventional TEM images were acquired and 2D averaging was perform on TEM images using PCD‐Detect.<xref rid="ppul27267-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> To generate tomograms, perpendicular tilt series (dual axis) were collected using SerialEM (University of Colorado Boulder) with tilt increments of 1° over a range of ±60°. The tilt series were processed using IMOD<xref rid="ppul27267-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> to generate a dual axis tomogram. Subtomographic averaging was performed in IMOD, averaging together the central pairs from eight cilia of patient S10 and from six cilia of a healthy control.</p></sec><sec id="ppul27267-sec-0150"><label>2.9</label><title>Immunofluoresence</title><p>Respiratory epithelial ciliated cells from a nasal brushing of a PCD patient and a control sample were stained after blocking (10% BSA, in PBS) using DNAH5 (HPA037470, Cambridge Bioscience), RSPH4A (HPA031196, Sigma‐Aldrich) and SPEF2 (HPA039606, Sigma‐Aldrich) antibodies, colocalized with the cilia marker alpha‐tubulin (322588, Invitrogen). After washes with PBST the slides were incubated with secondary antibodies Alexa Fluor 488 anti‐mouse and Alexa Fluor 594 anti‐rabbit (1:500). Slides were imaged using Zeiss Axio Observer 7 and deconvoluted using Huygens Deconvolution software (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://svi.nl/Huygens-Deconvolution" ext-link-type="uri">https://svi.nl/Huygens-Deconvolution</ext-link>).</p></sec></sec><sec sec-type="results" id="ppul27267-sec-0160"><label>3</label><title>RESULTS</title><sec id="ppul27267-sec-0170"><label>3.1</label><title>HYDIN variants identified in the Finnish population</title><p>Whole exome sequencing of Finnish PCD patients with chronic respiratory infections and otitis media (Table <xref rid="ppul27267-tbl-0001" ref-type="table">1</xref>) identified one homozygous variant (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001270974">NM_001270974</ext-link>:exon14:c.1797 C &gt; G:p. Tyr599Ter, pathogenic) in three patients and two heterozygous variants (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001270974">NM_001270974</ext-link>:exon80:c.13801delG:p. Glu4601ArgfsTer17, pathogenic and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001270974">NM_001270974</ext-link>:exon76:c.12899 G &gt; C:p. Cys4300Ser, likely pathogenic) in one patient. These variants had a low frequency in the gnomAD database and were predicted pathogenic or likely pathogenic, in keeping with ACMG/AMP guidelines,<xref rid="ppul27267-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> using Polyphen, Sift and Provean, also having high CADD scores (Table <xref rid="ppul27267-tbl-0002" ref-type="table">2</xref>). The homozygous variants were identified in two nonconsanguineous families and were confirmed using <italic toggle="yes">HYDIN</italic> specific primers for Sanger sequencing of patient DNA (Figure <xref rid="ppul27267-fig-0001" ref-type="fig">1B</xref>). This variant results in a stop gain in exon 14 and a predicted truncated protein product that would severely disrupt HYDIN function. The protein 3D structure prediction tool AlphaFold (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://alphafold.ebi.ac.uk/" ext-link-type="uri">https://alphafold.ebi.ac.uk/</ext-link>) was used to demonstrate the effect of the stop gain variant on protein structure, showing a clear reduction in size and a lack of several protein domains (Figure <xref rid="ppul27267-fig-0001" ref-type="fig">1C</xref>).</p><table-wrap position="float" id="ppul27267-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Patient characteristics of four patients with mutations in the <italic toggle="yes">HYDIN</italic> gene.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Patient ID</th><th align="left" valign="bottom" rowspan="1" colspan="1">Ethnicity</th><th align="left" valign="bottom" rowspan="1" colspan="1">DOB</th><th align="left" valign="bottom" rowspan="1" colspan="1">Sex</th><th align="left" valign="bottom" rowspan="1" colspan="1">CBF Hz</th><th align="left" valign="bottom" rowspan="1" colspan="1">Cilia beating pattern (HSVA)</th><th align="left" valign="bottom" rowspan="1" colspan="1">nNO (nl/min)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Clinical symptoms</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">S10</td><td align="left" valign="top" rowspan="1" colspan="1">Finnish</td><td align="left" valign="top" rowspan="1" colspan="1">1998</td><td align="left" valign="top" rowspan="1" colspan="1">F</td><td align="left" valign="top" rowspan="1" colspan="1">‐</td><td align="left" valign="top" rowspan="1" colspan="1">Unsyncronized, wavy</td><td align="left" valign="top" rowspan="1" colspan="1">15</td><td align="left" valign="top" rowspan="1" colspan="1">Recurrent sinusitis, otitis, respiratory infections, bronchiectasis</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">S6</td><td align="left" valign="top" rowspan="1" colspan="1">Finnish</td><td align="left" valign="top" rowspan="1" colspan="1">2005</td><td align="left" valign="top" rowspan="1" colspan="1">M</td><td align="left" valign="top" rowspan="1" colspan="1">10.8</td><td align="left" valign="top" rowspan="1" colspan="1">Stiff, static</td><td align="left" valign="top" rowspan="1" colspan="1">29</td><td align="left" valign="top" rowspan="1" colspan="1">Recurrent sinusitis, otitis, respiratory infections</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">S7</td><td align="left" valign="top" rowspan="1" colspan="1">Finnish</td><td align="left" valign="top" rowspan="1" colspan="1">1999</td><td align="left" valign="top" rowspan="1" colspan="1">M</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">Stiff, static</td><td align="left" valign="top" rowspan="1" colspan="1">23</td><td align="left" valign="top" rowspan="1" colspan="1">Recurrent sinusitis, otitis, respiratory infections</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">S8</td><td align="left" valign="top" rowspan="1" colspan="1">Finnish</td><td align="left" valign="top" rowspan="1" colspan="1">1999</td><td align="left" valign="top" rowspan="1" colspan="1">F</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">Static</td><td align="left" valign="top" rowspan="1" colspan="1">5</td><td align="left" valign="top" rowspan="1" colspan="1">Recurrent sinusitis, otitis, respiratory infections, bronchiectasis</td></tr></tbody></table><table-wrap-foot><fn id="ppul27267-tbl1-note-0001"><p>Abbreviation: CBF, cilia beat frequency</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="ppul27267-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>
+<italic toggle="yes">HYDIN</italic> variants identified in Finnish PCD patients.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Patient ID</th><th align="left" valign="bottom" rowspan="1" colspan="1">Gene</th><th align="left" valign="bottom" rowspan="1" colspan="1">Function</th><th align="left" valign="bottom" rowspan="1" colspan="1">Variant</th><th align="left" valign="bottom" rowspan="1" colspan="1">rsID</th><th align="left" valign="bottom" rowspan="1" colspan="1">Zygozity</th><th align="left" valign="bottom" rowspan="1" colspan="1">Frequency GenomAD</th><th align="left" valign="bottom" rowspan="1" colspan="1">CADD score</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">S10</td><td rowspan="2" align="left" valign="top" colspan="1">
+<italic toggle="yes">HYDIN</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Frameshift deletion</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">HYDIN</italic>:<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001270974">NM_001270974</ext-link>:exon80:</p>
+<p>c.13801delG:p. Glu4601ArgfsTer17</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">rs752405406</td><td align="left" valign="top" rowspan="1" colspan="1">het</td><td align="left" valign="top" rowspan="1" colspan="1">0.00002478</td><td align="left" valign="top" rowspan="1" colspan="1">33</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">S10</td><td align="left" valign="top" rowspan="1" colspan="1">Missense</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">HYDIN</italic>:<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001270974">NM_001270974</ext-link>:exon80:</p>
+<p>c.13800 G &gt; C:p. Lys4600Asn</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">rs751812896</td><td align="left" valign="top" rowspan="1" colspan="1">het</td><td align="left" valign="top" rowspan="1" colspan="1">0.00005122</td><td align="left" valign="top" rowspan="1" colspan="1">16</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">S10</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">HYDIN</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Missense</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">HYDIN</italic>:<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001270974">NM_001270974</ext-link>:exon76:</p>
+<p>c.12899 G &gt; C:p. Cys4300Ser</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">rs200169224</td><td align="left" valign="top" rowspan="1" colspan="1">het</td><td align="left" valign="top" rowspan="1" colspan="1">0.001577</td><td align="left" valign="top" rowspan="1" colspan="1">23.8</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">S10</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">HYDIN</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Missense</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">HYDIN</italic>:<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001270974">NM_001270974</ext-link>:exon22:</p>
+<p>c.3291 A &gt; G:p. Ile1097Met</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">rs183427172</td><td align="left" valign="top" rowspan="1" colspan="1">het</td><td align="left" valign="top" rowspan="1" colspan="1">0.00367</td><td align="left" valign="top" rowspan="1" colspan="1">5.758</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">S6</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">HYDIN</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Stop gain</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">HYDIN</italic>:<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001270974">NM_001270974</ext-link>:exon14:</p>
+<p>c.1797 C &gt; G:p. Tyr599Ter</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">rs760517494</td><td align="left" valign="top" rowspan="1" colspan="1">hom</td><td align="left" valign="top" rowspan="1" colspan="1">0.0001524</td><td align="left" valign="top" rowspan="1" colspan="1">35</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">S7</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">HYDIN</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Stop gain</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">HYDIN</italic>:<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001270974">NM_001270974</ext-link>:exon14:</p>
+<p>c.1797 C &gt; G:p. Tyr599Ter</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">rs760517494</td><td align="left" valign="top" rowspan="1" colspan="1">hom</td><td align="left" valign="top" rowspan="1" colspan="1">0.0001524</td><td align="left" valign="top" rowspan="1" colspan="1">35</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">S8</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">HYDIN</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Stop gain</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">HYDIN</italic>:<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001270974">NM_001270974</ext-link>:exon14:</p>
+<p>c.1797 C &gt; G:p. Tyr599Ter</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">rs760517494</td><td align="left" valign="top" rowspan="1" colspan="1">hom</td><td align="left" valign="top" rowspan="1" colspan="1">0.0001524</td><td align="left" valign="top" rowspan="1" colspan="1">35</td></tr></tbody></table><table-wrap-foot><fn id="ppul27267-tbl2-note-0001"><p>Abbreviation: PCD, primary ciliary dyskinesia.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>WES of patient S10 showed 4 variants within the <italic toggle="yes">HYDIN</italic> coding region of which two were predicted to be likely pathogenic (Table <xref rid="ppul27267-tbl-0002" ref-type="table">2</xref>). A frameshift deletion (c.13801delG) was identified in exon 80 in cis with amissense SNV (c.13800 G &gt; C). In trans with this allele, another nonsynonymous SNV was found in exon 76 (c.12899 G &gt; C), which was predicted to be damaging by Polyphen, Sift and Provean with a CADD score of 23.8 (Table <xref rid="ppul27267-tbl-0002" ref-type="table">2</xref>). An additional benign nonsynonymous SNV was detected in exon 22 (c.3291 A &gt; G).</p></sec><sec id="ppul27267-sec-0180"><label>3.2</label><title>HYDIN variants confirmed by sanger sequencing and RNA expression</title><p>The stop gain variants were confirmed by Sanger sequencing of patients DNA using <italic toggle="yes">HYDIN</italic> specific primers (Table <xref rid="ppul27267-suppl-0001" ref-type="supplementary-material">S1</xref>, Figure <xref rid="ppul27267-fig-0001" ref-type="fig">1B</xref>). The similarity of <italic toggle="yes">HYDIN</italic> and <italic toggle="yes">HYDIN2</italic> across exons 72 to 85 hindered the confirmation of the identified variants in patient S10 since no <italic toggle="yes">HYDIN</italic> specific DNA primers could be designed. Therefore, we extracted RNA from the patient and her mother for transcript sequencing to confirm the variants for which we failed to find <italic toggle="yes">HYDIN</italic> specific primers for DNA sequencing. Sequencing of the variants at RNA level confirmed the presence and heterozygosity of both potentially causative <italic toggle="yes">HYDIN</italic> variants in the patient (Figure <xref rid="ppul27267-fig-0002" ref-type="fig">2A</xref>) and the mother was confirmed as a carrier of variant c.12899 G &gt; C. Sanger sequencing also showed a variant c.12900 C &gt; T predicted to result in a nonsynonymous SNV (Figure <xref rid="ppul27267-fig-0002" ref-type="fig">2A</xref>), which did not affect the protein sequence. Therefore, we conclude that the PCD in patient S10 may likely be caused by variants c.13801delG and c.12899 G &gt; C. Furthermore, <italic toggle="yes">HYDIN</italic> expression across exons 76–81 and at the end of the gene across exons 85–86 was dramatically decreased compared to the control (Figure <xref rid="ppul27267-fig-0002" ref-type="fig">2B</xref>).</p><fig position="float" fig-type="Figure" id="ppul27267-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Compound heterozygous variants result in decreased <italic toggle="yes">HYDIN</italic> expression in a PCD patient S10. (A) Sanger sequencing of patient RNA confirmed heterozygosity of the identified pathogenic <italic toggle="yes">HYDIN</italic> variants. (B) <italic toggle="yes">HYDIN</italic> transcript expression was decreased in the patient with <italic toggle="yes">HYDIN</italic> variants c.12899 G &gt; C and c.13801delG compared to control. <italic toggle="yes">GAPDH</italic> was used as a loading control. PCD, primary ciliary dyskinesia.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PPUL-59-3601-g003.jpg"/></fig></sec><sec id="ppul27267-sec-0190"><label>3.3</label><title>The axonemal central pair structure is affected in a patient with compound heterozygous HYDIN variants</title><p>To further validate the causality of the heterozygous <italic toggle="yes">HYDIN</italic> variants we investigated the structural defects in the ciliary axoneme of the patient's nasal sample. TEM showed an apparently normal microtubular organization in the ciliary axonemes and the presence of dynein arms (Figure <xref rid="ppul27267-fig-0003" ref-type="fig">3A</xref>), which was also confirmed by positive immunostaining with outer dynein arm component DNAH5 (Figure <xref rid="ppul27267-fig-0004" ref-type="fig">4A</xref>). Furthermore, the radial spokes appeared unaffected as demonstrated by the presence of the radial spoke component RSPH4A (Figure <xref rid="ppul27267-fig-0004" ref-type="fig">4A</xref>). Electron tomography has been demonstrated as a useful tool for identification of central pair structural defects<xref rid="ppul27267-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> and thus we utilized this method to confirm the expected disruption of the central pair complex arising from <italic toggle="yes">HYDIN</italic> variants. Tomograms showed a lack of the proximal projection of the central pair complex in the patient with compound heterozygous variants p. Glu4601Argfs*17 and p. Cys4300Ser (Figure <xref rid="ppul27267-fig-0003" ref-type="fig">3C</xref>), which was not obvious by the conventional TEM (Figure <xref rid="ppul27267-fig-0003" ref-type="fig">3A</xref>). PCD‐Detect<xref rid="ppul27267-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> was also able to identify the central pair defect in the patient compared to control (Figure <xref rid="ppul27267-fig-0003" ref-type="fig">3D</xref>) demonstrating the usefulness of this tool in diagnostics. Since it has previously been shown that HYDIN is required for localization of SPEF2 in the axonemal central pair projection<xref rid="ppul27267-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> we used SPEF2 immunostaining to confirm the lack of the HYDIN/SPEF2 protein complex in the axonemal central pair. SPEF2 was localized along the whole length of cilia in airway epithelial cells from a healthy control individual, but was completely depleted in the patient's cilia (Figure <xref rid="ppul27267-fig-0003" ref-type="fig">3B</xref>).</p><fig position="float" fig-type="Figure" id="ppul27267-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>The axonemal central pair projection is affected in the PCD patient S10 with compound heterozygous <italic toggle="yes">HYDIN</italic> variants. (A) TEM showed apparently normal microtubular structure and the presence of dynein arms and radial spokes in the patient's axonemal cross sections. (B) SPEF2 staining was depleted in cilia of the patient's nasal brushing samples. (C) Electron tomography showed a lack of the SPEF2/HYDIN complex in the patient's central pair projection. (D) 2D image averaging using PCD Detect identified the lack of the SPEF2/HYDIN complex in the patient's central pair. PCD, primary ciliary dyskinesia.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="PPUL-59-3601-g001.jpg"/></fig><fig position="float" fig-type="Figure" id="ppul27267-fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Immunofluoresence confirmed the presence of the main axonemal structures and Sanger sequencing the inheritance pattern for one <italic toggle="yes">HYDIN</italic> variant in patient S10. (A) Outer dynein arm protein DNAH5 and radial spoke protein RSPH4A protein localization in PCD patient with c.12899 G &gt; C and c.13801delG variants was comparable to the control. (B) SPEF2, DNAH5 and RSPH4A were present in the airway cilia of the patient's carrier mother. (C) Sanger sequencing of patients mother showed heterozygosity of variant c.12899 G &gt; C and control homozygosity of variant c.13801delG confirming the inheritance of c.12899 G &gt; C from the mother to the patient. PCD, primary ciliary dyskinesia.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="PPUL-59-3601-g004.jpg"/></fig><p>Furthermore, we screened for the presence of the identified causative variants and protein localizations in the nasal sample of the mother of the patient. Localizations of SPEF2, DNAH5 and RSPH4A were comparable to a control sample (Figure <xref rid="ppul27267-fig-0004" ref-type="fig">4B</xref>). Sequencing of the <italic toggle="yes">HYDIN</italic> variants showed inheritance of the c.12899 G &gt; C variant from the mother (Figure <xref rid="ppul27267-fig-0004" ref-type="fig">4C</xref>). These results strongly support the conclusion that the identified <italic toggle="yes">HYDIN</italic> variants in patient S10 are causative for PCD and confirm the deleterious effect of the variants on HYDIN localization to the ciliary axoneme.</p></sec><sec id="ppul27267-sec-0200"><label>3.4</label><title>HYDIN variants cause stiff cilia motility in Finnish PCD patients</title><p>Patients S6, S7 and S8 who carry the homozygous stop gain <italic toggle="yes">HYDIN</italic> variants all showed almost static, extremely stiff cilia in their airway epithelial cell samples, which is in line with previous studies of patients with <italic toggle="yes">HYDIN</italic> variants (Table <xref rid="ppul27267-tbl-0001" ref-type="table">1</xref>). Patient S10 with heterozygous <italic toggle="yes">HYDIN</italic> variants had stiff cilia with some unsynchronized movement, which may be due to residual HYDIN in some of the axonemal central pair projections (Table <xref rid="ppul27267-tbl-0001" ref-type="table">1</xref>). All patients were reported to have low NO and recurrent sinusitis and otitis (Table <xref rid="ppul27267-tbl-0001" ref-type="table">1</xref>). No situs inversus was reported for any of the patients as is expected for individuals carrying <italic toggle="yes">HYDIN</italic> variants based on the lack of central pair structure in nodal cilia. Patients S8 and S10 had developed bronchiectasis. We conclude that the symptoms reported for the patients can be explained by the identified <italic toggle="yes">HYDIN</italic> variants and that this information can be used for genetic counselling and management of PCD in these patients.</p></sec></sec><sec sec-type="discussion" id="ppul27267-sec-0210"><label>4</label><title>DISCUSSION</title><p>Although genetic variants for PCD have been identified in over 50 genes across the world, the genetics of PCD is population specific in many cases; the majority of identified variants causing PCD are found in small number of patients. However, more widespread variants have been identified within populations and across different ethnicities and geographical populations.<xref rid="ppul27267-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="ppul27267-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="ppul27267-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="ppul27267-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> Thus, it is important to identify the population specific variants to improve diagnostics and management of the disease. Identification of genetic causes of a disease enables better prediction of the evolvement of symptoms in each patient and development of treatments, including personalised medicines to improve their quality of life.</p><p>There is tissue specificity and different severity of disease progression depending on the genes affected and types of variants in PCD, hence the need for better understanding of its genetic causes at the population level. The most severe PCD phenotypes arise from genes affecting multiciliogenesis (<italic toggle="yes">CCNO, MCIDAS</italic>) due to either complete lack or an inefficiently low number of motile cilia in the airways. Although these genes do not affect sperm tail formation, they may affect fertility via a lack of efferent duct cilia.<xref rid="ppul27267-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="ppul27267-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Genotype‐phenotype relationships have also been identified in large‐scale topological data analysis.<xref rid="ppul27267-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="ppul27267-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> PCD disease severity also appears to be significantly worse in patients with variants in the molecular ruler genes <italic toggle="yes">CCDC39</italic> and <italic toggle="yes">CCDC40</italic> compared to most other structural gene variants in PCD, whilst other variants introducing more subtle axonemal defects include those in <italic toggle="yes">DNAH11</italic>.</p><p>
+<italic toggle="yes">HYDIN</italic> variants are relatively common in PCD patients,<xref rid="ppul27267-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="ppul27267-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="ppul27267-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> although clinical diagnosis of these patients has been hindered due to a lack of clear structural changes in the axoneme, lack of situs inversus and a pseudogene hindering the sequence‐based diagnostics. <italic toggle="yes">HYDIN</italic> is a large gene containing 86 exons and spanning more than 423 kb and due to development of methods to improve diagnostics of patients with <italic toggle="yes">HYDIN</italic> variants recent studies have identified <italic toggle="yes">HYDIN</italic> as a common cause of PCD in many populations; 8.7% of cases in Quebec cohort<xref rid="ppul27267-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> and 7% in UK cohort. For identification of <italic toggle="yes">HYDIN</italic> variants in the UK cohort Fleming et al developed long‐read sequencing to overcome the issues with the <italic toggle="yes">HYDIN2</italic> pseudogene sequence.<xref rid="ppul27267-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> Furthermore, electron tomography and immunofluorescence microscopy have provided tools to confirm the structural defect in patients with <italic toggle="yes">HYDIN</italic> variants and demonstrating the loss of HYDIN at the central pair complex through SPEF2 staining. PCD Detect has been developed based on image averaging and enhancement as a diagnostic tool kit to assess cases which are difficult to diagnose, but have a suggestive HSVA result, TEM result, or a variant of unknown significance.<xref rid="ppul27267-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> In this study we utilized PCD Detect and structural studies to confirm the causality of compound heterozygous variants together with immunofluorescence and RNA experiments.</p><p>In Finland genetic variants in PCD patients have previously been identified only in the <italic toggle="yes">DNAH11</italic> and <italic toggle="yes">CFAP300</italic> genes<sup>‐3</sup>.<xref rid="ppul27267-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="ppul27267-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> The <italic toggle="yes">HYDIN</italic> variants identified in this study contribute to the understanding of the genetic background of PCD in Finland and enable development of genetics diagnostics within the Finnish population.</p><p>Confirmation of the causality of <italic toggle="yes">HYDIN</italic> variants is complicated by the presence of the pseudogene <italic toggle="yes">HYDIN2</italic>. Here we have utilized RNA sequencing and electron tomography to confirm the compound heterozygous variants in <italic toggle="yes">HYDIN</italic>, which couldn't be verified with Sanger sequencing of DNA or by conventional TEM. The homozygous stop gain variant c.1797 C &gt; G was found in three PCD patients and is predicted to truncate the protein product by 4522 aa, which likely causes degradation of the protein by nonsense mediated decay (NMD). The variant is not present in the GenomAD database and based on the results of this study we concluded that this is the disease‐causing variant in these patients. The compound heterozygous variants in patient S10 were validated with RNA expression and sequencing, immunohistochemistry and EM tomography and the results showed convincing evidence that PCD is caused by HYDIN defects in this patient as well. The c.13801delG (rs752405406) variant is enriched in the Finnish population with an allele frequency of 0.0005309, and is specific to the European population (0.000001695). The c.12899 G &gt; C (rs200169224) variant is more common in the Finnish population (0.003242), but can also be found in European, African and American populations (0.0002078–0.001935). Thus, these variants can be expected to be a more common cause of PCD in the Finnish population.</p><p>Our study has shown that <italic toggle="yes">HYDIN</italic> variants explain 31% of the analysed cases (4/13, three families) in the Finnish patient cohort. Other recurrent PCD‐causing variants were previously reported in <italic toggle="yes">CFAP300</italic> (three families) and <italic toggle="yes">DNAH11</italic> (two families).<xref rid="ppul27267-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="ppul27267-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> There is still work to be done to establish a more complete gene panel for genetic diagnostics in Finland, but several Finnish population enriched variants have been identified thus far and this information can be used for improving clinical diagnostics for PCD.</p></sec><sec id="ppul27267-sec-0220"><title>AUTHOR CONTRIBUTIONS</title><p>Thomas Burgoyne produced the electron tomography images and analysed the sample with PCD‐detect. Mahmoud R. Fassad performed the variant calling. Rüdiger Schultz collected patient samples. Varpu Elenius collected clinical data, patient samples and performed HSVA. Jacqueline S. Y. Lim performed immunofluorescence staining. Grace Freke performed Sanger sequencing. Ranjit Rai prepared electron microscopy samples. Mai A. Mohammed extracted RNA. Hannah M. Mitchison supervised the study. Anu I. Sironen wrote the manuscript, conducted imaging, Sanger sequencing, variant filtering and bioinformatic analysis. All authors contributed corrections and improvements to the manuscript.</p></sec><sec sec-type="COI-statement" id="ppul27267-sec-0240"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare no conflict of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="ppul27267-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting information.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-59-3601-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="ppul27267-sec-0230"><title>ACKNOWLEDGMENTS</title><p>The authors would like to acknowledge the funding for this research from BBSRC grant BB/V011251/1. Anu I Sironen was also funded by Marie Sklodowska‐Curie individual fellowship No. 800556 from the European Union's Horizon 2020 Research and Innovation Programme. Hannah M. Mitchison was supported by NIHR GOSH BRC, Ministry of Higher Education in Egypt and acknowledges support from the BEAT‐PCD network (COST Action 1407 and European Respiratory Society (ERS) Clinical Research Collaboration). Mahmoud R. Fassad was supported by a Wellcome Trust Collaborative Award in Science (210585/Z/18/Z).</p></ack><sec sec-type="data-availability" id="ppul27267-sec-0260"><title>DATA AVAILABILITY STATEMENT</title><p>The data that support the findings of this study are available from the corresponding author, (Anu I Sironen), upon reasonable request.</p></sec><ref-list content-type="cited-references" id="ppul27267-bibl-0001"><title>REFERENCES</title><ref id="ppul27267-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul27267-cit-0001">
+<string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rubbo</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Legendre</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Topological data analysis reveals genotype–phenotype relationships in primary ciliary dyskinesia</article-title>. <source>Eur Respir J</source>. <year>2021</year>;<volume>58</volume>(<issue>2</issue>):<elocation-id>2002359</elocation-id>.<pub-id pub-id-type="pmid">33479112</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.02359-2020</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul27267-cit-0002">
+<string-name name-style="western">
+<surname>Fassad</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patel</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Clinical utility of NGS diagnosis and disease stratification in a multiethnic primary ciliary dyskinesia cohort</article-title>. <source>J Med Genet</source>. <year>2020</year>;<volume>57</volume>(<issue>5</issue>):<fpage>322</fpage>‐<lpage>330</lpage>.<pub-id pub-id-type="pmid">31879361</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jmedgenet-2019-106501</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul27267-cit-0003">
+<string-name name-style="western">
+<surname>Olbrich</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmidts</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Werner</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Recessive HYDIN mutations cause primary ciliary dyskinesia without randomization of left‐right body asymmetry</article-title>. <source>Am J Hum Genet</source>. <year>2012</year>;<volume>91</volume>(<issue>4</issue>):<fpage>672</fpage>‐<lpage>684</lpage>.<pub-id pub-id-type="pmid">23022101</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2012.08.016</pub-id><pub-id pub-id-type="pmcid">PMC3484652</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul27267-cit-0004">
+<string-name name-style="western">
+<surname>Best</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rubbo</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>Risk factors for situs defects and congenital heart disease in primary ciliary dyskinesia</article-title>. <source>Thorax</source>. <year>2019</year>;<volume>74</volume>(<issue>2</issue>):<fpage>203</fpage>‐<lpage>205</lpage>.<pub-id pub-id-type="pmid">30166424</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2018-212104</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul27267-cit-0005">
+<string-name name-style="western">
+<surname>Cindrić</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dougherty</surname>
+<given-names>GW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olbrich</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>SPEF2‐ and HYDIN‐mutant cilia lack the central pair‐associated protein SPEF2, aiding primary ciliary dyskinesia diagnostics</article-title>. <source>Am J Respir Cell Mol Biol</source>. <year>2020</year>;<volume>62</volume>(<issue>3</issue>):<fpage>382</fpage>‐<lpage>396</lpage>.<pub-id pub-id-type="pmid">31545650</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1165/rcmb.2019-0086OC</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul27267-cit-0006">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lv</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>He</surname>
+<given-names>X</given-names>
+</string-name>, et al. <article-title>Homozygous mutations in SPEF2 induce multiple morphological abnormalities of the sperm flagella and male infertility</article-title>. <source>J Med Genet</source>. <year>2020</year>;<volume>57</volume>(<issue>1</issue>):<fpage>31</fpage>‐<lpage>37</lpage>.<pub-id pub-id-type="pmid">31048344</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jmedgenet-2019-106011</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul27267-cit-0007">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sha</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>Loss‐of‐function mutations in SPEF2 cause multiple morphological abnormalities of the sperm flagella (MMAF)</article-title>. <source>J Med Genet</source>. <year>2019</year>;<volume>56</volume>(<issue>10</issue>):<fpage>678</fpage>‐<lpage>684</lpage>.<pub-id pub-id-type="pmid">31151990</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jmedgenet-2018-105952</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul27267-cit-0008">
+<string-name name-style="western">
+<surname>Mori</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kido</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sakamoto</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>Novel SPEF2 variant in a Japanese patient with primary ciliary dyskinesia: a case report and literature review</article-title>. <source>J Clin Med</source>. <year>2022</year>;<volume>12</volume>(<issue>1</issue>):<fpage>317</fpage>.<pub-id pub-id-type="pmid">36615117</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jcm12010317</pub-id><pub-id pub-id-type="pmcid">PMC9821625</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul27267-cit-0009">
+<string-name name-style="western">
+<surname>Dougherty</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nuttle</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Penn</surname>
+<given-names>O</given-names>
+</string-name>, et al. <article-title>The birth of a human‐specific neural gene by incomplete duplication and gene fusion</article-title>. <source>Genome Biol</source>. <year>2017</year>;<volume>18</volume>(<issue>1</issue>):<fpage>49</fpage>.<pub-id pub-id-type="pmid">28279197</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13059-017-1163-9</pub-id><pub-id pub-id-type="pmcid">PMC5345166</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul27267-cit-0010">
+<string-name name-style="western">
+<surname>Fleming</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Galey</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Briggs</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Combined approaches, including long‐read sequencing, address the diagnostic challenge of HYDIN in primary ciliary dyskinesia</article-title>. <source>Eur J Human Genet</source>. <year>2024</year>;<volume>32</volume>:<fpage>1074</fpage>‐<lpage>1085</lpage>.<pub-id pub-id-type="pmid">38605126</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41431-024-01599-7</pub-id><pub-id pub-id-type="pmcid">PMC11369241</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul27267-cit-0011">
+<string-name name-style="western">
+<surname>Schultz</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elenius</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fassad</surname>
+<given-names>MR</given-names>
+</string-name>, et al. <article-title>CFAP300 mutation causing primary ciliary dyskinesia in Finland</article-title>. <source>Front Genet</source>. <year>2022</year>;<volume>13</volume>:<elocation-id>985227</elocation-id>.<pub-id pub-id-type="pmid">36246608</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fgene.2022.985227</pub-id><pub-id pub-id-type="pmcid">PMC9561811</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul27267-cit-0012">
+<string-name name-style="western">
+<surname>Marcet</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chevalier</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luxardi</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coraux</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zaragosi</surname>
+<given-names>LE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cibois</surname>
+<given-names>M</given-names>
+</string-name>et al. <article-title>Control of vertebrate multiciliogenesis by miR-449 through direct repression of the Delta/Notch pathway</article-title>. <source>Nat Cell Biol</source>. <year>2011</year>;<volume>13</volume>(<issue>6</issue>):<fpage>693</fpage>‐<lpage>699</lpage>. <pub-id pub-id-type="doi">10.1038/ncb2241</pub-id>
+<pub-id pub-id-type="pmid">21602795</pub-id>
+</mixed-citation></ref><ref id="ppul27267-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul27267-cit-0013">
+<string-name name-style="western">
+<surname>den Dunnen</surname>
+<given-names>JT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dalgleish</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maglott</surname>
+<given-names>DR</given-names>
+</string-name>, et al. <article-title>HGVS recommendations for the description of sequence variants: 2016 update</article-title>. <source>Hum Mutat</source>. <year>2016</year>;<volume>37</volume>(<issue>6</issue>):<fpage>564</fpage>‐<lpage>569</lpage>.<pub-id pub-id-type="pmid">26931183</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/humu.22981</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul27267-cit-0014">
+<string-name name-style="western">
+<surname>Richards</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aziz</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bale</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American college of medical genetics and genomics and the association for molecular pathology</article-title>. <source>Genet Med</source>. <year>2015</year>;<volume>17</volume>(<issue>5</issue>):<fpage>405</fpage>‐<lpage>424</lpage>.<pub-id pub-id-type="pmid">25741868</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/gim.2015.30</pub-id><pub-id pub-id-type="pmcid">PMC4544753</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul27267-cit-0015">
+<string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pinto</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patel</surname>
+<given-names>MP</given-names>
+</string-name>, et al. <article-title>PCD detect: enhancing ciliary features through image averaging and classification</article-title>. <source>Am J Physiol Lung Cell Mol Physiol</source>. <year>2020</year>;<volume>319</volume>(<issue>6</issue>):<fpage>L1048</fpage>‐<lpage>L1060</lpage>.<pub-id pub-id-type="pmid">32996775</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajplung.00264.2020</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul27267-cit-0016">
+<string-name name-style="western">
+<surname>Kremer</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mastronarde</surname>
+<given-names>DN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McIntosh</surname>
+<given-names>JR</given-names>
+</string-name>. <article-title>Computer visualization of three‐dimensional image data using IMOD</article-title>. <source>J Struct Biol</source>. <year>1996</year>;<volume>116</volume>(<issue>1</issue>):<fpage>71</fpage>‐<lpage>76</lpage>.<pub-id pub-id-type="pmid">8742726</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1006/jsbi.1996.0013</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul27267-cit-0017">
+<string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burgoyne</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kwan</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Primary ciliary dyskinesia with normal ultrastructure: three‐dimensional tomography detects absence of DNAH11</article-title>. <source>Eur Respir J</source>. <year>2018</year>;<volume>51</volume>(<issue>2</issue>):<elocation-id>1701809</elocation-id>. <pub-id pub-id-type="doi">10.1183/13993003.13901809-13992017</pub-id>
+<pub-id pub-id-type="pmid">29467202</pub-id>
+</mixed-citation></ref><ref id="ppul27267-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul27267-cit-0018">
+<string-name name-style="western">
+<surname>Hannah</surname>
+<given-names>WB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seifert</surname>
+<given-names>BA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Truty</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>The global prevalence and ethnic heterogeneity of primary ciliary dyskinesia gene variants: a genetic database analysis</article-title>. <source>Lancet Respir Med</source>. <year>2022</year>;<volume>10</volume>(<issue>5</issue>):<fpage>459</fpage>‐<lpage>468</lpage>.<pub-id pub-id-type="pmid">35051411</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2213-2600(21)00453-7</pub-id><pub-id pub-id-type="pmcid">PMC9064931</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul27267-cit-0019">
+<string-name name-style="western">
+<surname>Rumman</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fassad</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Driessens</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>The Palestinian primary ciliary dyskinesia population: first results of the diagnostic and genetic spectrum</article-title>. <source>ERJ Open Res</source>. <year>2023</year>;<volume>9</volume>(<issue>2</issue>):<elocation-id>00714‐2022</elocation-id>.<pub-id pub-id-type="pmid">37077557</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/23120541.00714-2022</pub-id><pub-id pub-id-type="pmcid">PMC10107064</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul27267-cit-0020">
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feng</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yano</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Characteristic genetic spectrum of primary ciliary dyskinesia in Japanese patients and global ethnic heterogeneity: population‐based genomic variation database analysis</article-title>. <source>J Hum Genet</source>. <year>2023</year>;<volume>68</volume>(<issue>7</issue>):<fpage>455</fpage>‐<lpage>461</lpage>.<pub-id pub-id-type="pmid">36864285</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s10038-023-01142-4</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul27267-cit-0021">
+<string-name name-style="western">
+<surname>Hoque</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>EN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>FQ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Takemaru</surname>
+<given-names>KI</given-names>
+</string-name>. <article-title>Essential roles of efferent duct multicilia in male fertility</article-title>. <source>Cells</source>. <year>2022</year>;<volume>11</volume>(<issue>3</issue>):<fpage>341</fpage>.<pub-id pub-id-type="pmid">35159149</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/cells11030341</pub-id><pub-id pub-id-type="pmcid">PMC8834061</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul27267-cit-0022">
+<string-name name-style="western">
+<surname>Terré</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lewis</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gil‐Gómez</surname>
+<given-names>G</given-names>
+</string-name>, et al. <article-title>Defects in efferent duct multiciliogenesis underlie male infertility in GEMC1‐, MCIDAS‐ or CCNO‐deficient mice</article-title>. <source>Development</source>. <year>2019</year>;<volume>146</volume>(<issue>8</issue>):<elocation-id>dev162628</elocation-id>. <pub-id pub-id-type="doi">10.1242/dev.162628</pub-id>
+<pub-id pub-id-type="pmid">30936178</pub-id>
+<pub-id pub-id-type="pmcid">PMC6503982</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul27267-cit-0023">
+<string-name name-style="western">
+<surname>Berger</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cancian</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meyer</surname>
+<given-names>DR</given-names>
+</string-name>. <article-title>Maternal re‐partnering and new‐partner fertility: associations with nonresident father investments in children</article-title>. <source>Child Youth Serv Rev</source>. <year>2012</year>;<volume>34</volume>(<issue>2</issue>):<fpage>426</fpage>‐<lpage>436</lpage>.<pub-id pub-id-type="pmid">22581998</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.childyouth.2011.11.012</pub-id><pub-id pub-id-type="pmcid">PMC3347911</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul27267-cit-0024">
+<string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sillon</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>D'Agostino</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>HYDIN variants are a common cause of primary ciliary dyskinesia in French Canadians</article-title>. <source>Ann Am Thorac Soc</source>. <year>2023</year>;<volume>20</volume>(<issue>1</issue>):<fpage>140</fpage>‐<lpage>144</lpage>.<pub-id pub-id-type="pmid">36112114</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.202203-253RL</pub-id><pub-id pub-id-type="pmcid">PMC9819264</pub-id></mixed-citation></ref><ref id="ppul27267-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul27267-cit-0025">
+<string-name name-style="western">
+<surname>Schultz</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elenius</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lukkarinen</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saarela</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Two novel mutations in the DNAH11 gene in primary ciliary dyskinesia (CILD7) with considerable variety in the clinical and beating cilia phenotype</article-title>. <source>BMC Med Genet</source>. <year>2020</year>;<volume>21</volume>(<issue>1</issue>):<fpage>237</fpage>.<pub-id pub-id-type="pmid">33243178</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12881-020-01171-2</pub-id><pub-id pub-id-type="pmcid">PMC7690114</pub-id></mixed-citation></ref></ref-list></back></article>

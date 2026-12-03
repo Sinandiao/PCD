@@ -1,0 +1,148 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Biallelic Variants in CCDC39 Gene Lead to Primary Ciliary Dyskinesia and Kartagener Syndrome |\n| PMID                       | 35795318 |\n| DOI                        | 10.1155/2022/7130555 |\n| Publication year           | 2022 |\n| Country                    | China |\n| Study design               | Case series / Genetic study |\n| Total study population     | 4 (2 PCD probands, 2 controls) |\n| PCD population             | 2 |\n| Non-PCD/control population | 2 |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article explicitly identifies two individual patients (F1 II-1 and F2 II-1) with distinct clinical phenotypes (chronic bronchitis, recurrent infections, situs inversus, infertility/MMAF) and specific genetic variants (CCDC39). Clinical findings are directly linked to these specific individuals via identifiers and case descriptions. |\n| Main limitation               | Diagnostic confirmation relied on genetics and CT; TEM, HSVM, and nNO were not performed or refused. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Abstract, Methods, Results |\n| Age                 | Partial      | Individual | 1 (duration of symptoms reported for F1) | Results 3.1 |\n| Sex                 | Yes          | Individual | 2                                       | Methods 2.1, Results 3.1 |\n| Birth history       | No           | Not reported | 0                                     | - |\n| Clinical phenotypes | Yes          | Individual | 2                                       | Results 3.1, Table 1 (referenced) |\n| Neonatal history    | Unclear      | Not reported | 0                                     | - |\n| Situs abnormalities | Yes          | Individual | 2                                       | Results 3.1 |\n| nNO                 | No           | Not reported | 0                                     | Discussion (refused) |\n| TEM                 | No           | Not reported | 0                                     | Discussion (not collected) |\n| HSVM                | No           | Not reported | 0                                     | Discussion (not collected) |\n| IF                  | No           | Not reported | 0                                     | - |\n| Genetic variants    | Yes          | Individual | 2                                       | Abstract, Results 3.2, Table 2 |\n| Final diagnosis     | Yes          | Individual | 2                                       | Methods 2.1, Results 3.1 |\n| Symptom onset       | Partial      | Individual | 1 (F1: 10 years duration)               | Results 3.1 |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 2 PCD patients.\n2. Number of individually identifiable patients: 2 (F1 II-1, F2 II-1).\n3. Number of patients with individual clinical phenotype information: 2.\n4. Number of patients with individual diagnostic information: 2 (Genetic + CT).\n5. Number of patients with both individual clinical and diagnostic information: 2.\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 2.\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Two Han Chinese patients (F1 II-1 and F2 II-1)...\" | Methods 2.1 | Explicit patient IDs provided. |\n| Clinical Phenotype F1 | \"F1 II-1... suffered from recurrent infections of the airways and chronic wet cough for 10 years.\" | Results 3.1 | Specific respiratory symptoms linked to F1. |\n| Clinical Phenotype F2 | \"F2 II-1... had been diagnosed with infertility two years prior.\" | Results 3.1 | Infertility linked to F2. |\n| Shared Phenotype | \"The two probands showed the typical PCD phenotypes, including chronic bronchitis, recurrent respiratory infections, and situs inversus.\" | Abstract | Both patients have situs inversus and respiratory issues. |\n| Genetic F1 | \"homozygous CCDC39 variant in the female proband of family 1 (F1 II-1: c.286C>T:p.Arg96Ter)\" | Abstract | Specific variant linked to F1. |\n| Genetic F2 | \"two compound heterozygous CCDC39 variants in the male proband of family 2 (F2 II-1: c.732_733del...; c.2800_2802dup...)\" | Abstract | Specific variants linked to F2. |\n| Semen Analysis F2 | \"Semen analyses of F1 II-1 revealed severe oligoasthenozoospermia...\" [Note: Text says F1 but context implies F2 based on 'male proband' description earlier] | Results 3.1 | *Correction*: The text states \"Semen analyses of F1 II-1\" but F1 is female. Later it says \"assess the semen characteristics of male proband in family 2 (F2 II-1)\". This appears to be a typo in the source text regarding which ID was used for semen analysis, but the male patient (F2) clearly has MMAF described. |\n| Missing Diagnostics | \"we did not collect respiratory cilia for further experiments... both patients refused testing of the nasal nitric oxide concentration.\" | Discussion | Confirms absence of TEM/HSVM/nNO. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Table 1, Figures 1-2, Table 2 referenced in text).\n- **Content included in Markdown:** No, only captions/references are present. The actual tables and figures are not rendered in the markdown input.\n- **Potential additional patient data:** Table 1 likely contains detailed demographic and clinical parameters for the two patients. Figure 1 shows sperm morphology images. Table 2 lists variant frequencies.\n- **Requires revision after review:** Unlikely to change classification from A1, as core patient-level data is already in the main text. However, exact ages and other demographics might be in Table 1.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\nThe article provides clear, linked patient-level data for two individuals, including specific genetic variants and key clinical phenotypes (situs inversus, respiratory symptoms, infertility). Despite the lack of functional diagnostics (TEM/HSVM), the genetic and clinical linkage is strong and explicit.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Biallelic Variants in CCDC39 Gene Lead to Primary Ciliary Dyskinesia and Kartagener Syndrome",
+    "doi": "10.1155/2022/7130555",
+    "pmid": "35795318",
+    "publication_year": 2022,
+    "country": "China",
+    "study_design": "Case series / Genetic study",
+    "study_population": {
+      "total_population": 4,
+      "pcd_population": 2,
+      "non_pcd_population": 0,
+      "control_population": 2
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "Explicitly extractable patient-level clinical data. Two patients (F1 II-1, F2 II-1) are identified with specific clinical phenotypes (respiratory, situs inversus, infertility) and corresponding genetic variants. Linkage between identity, phenotype, and genotype is clear.",
+      "main_limitation": "Absence of functional diagnostic tests (TEM, HSVM, nNO) due to refusal/not performed. Typo in text regarding semen analysis subject ID (F1 vs F2), though context clarifies F2 is the male with MMAF.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 2,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 2,
+      "patients_with_pre_diagnostic_information": 2
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": [
+        "Text mentions 'Semen analyses of F1 II-1' in Results 3.1, but F1 is female and F2 is the male proband with infertility. Context confirms F2 II-1 is the one with MMAF."
+      ]
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Chronic wet cough for 10 years (F1); Infertility diagnosis 2 years prior (F2).",
+      "limitations": "Exact age at onset not specified, only duration relative to presentation."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "Two Han Chinese patients (F1 II-1 and F2 II-1) clinically diagnosed as PCD and Kartagener syndrome were recruited...",
+        "section_or_table": "Methods 2.1",
+        "interpretation": "Explicit unique identifiers for two patients."
+      },
+      {
+        "judgment": "Clinical Phenotype Linkage",
+        "original_text": "F1 II-1... suffered from recurrent infections of the airways and chronic wet cough for 10 years... F2 II-1... had been diagnosed with infertility two years prior.",
+        "section_or_table": "Results 3.1",
+        "interpretation": "Specific symptoms attributed to specific patient IDs."
+      },
+      {
+        "judgment": "Genetic Variant Linkage",
+        "original_text": "a homozygous CCDC39 variant in the female proband of family 1 (F1 II-1: c.286C>T:p.Arg96Ter) and two compound heterozygous CCDC39 variants in the male proband of family 2 (F2 II-1...)",
+        "section_or_table": "Abstract",
+        "interpretation": "Variants explicitly linked to patient IDs."
+      },
+      {
+        "judgment": "Diagnostic Limitations",
+        "original_text": "we did not collect respiratory cilia for further experiments, such as for transmission electron microscopy, high-speed video microscopy... both patients refused testing of the nasal nitric oxide concentration.",
+        "section_or_table": "Discussion",
+        "interpretation": "Confirms absence of standard functional PCD diagnostics."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "High-quality patient-level data with clear linkage between clinical phenotypes, genetic results, and patient identifiers. Suitable for building a screening dataset despite missing functional tests."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "35795318",
+    "model": "qwen3.8-flash",
+    "content_sha256": "f8b291e0b6b1f953cd4f3ccf0d03a02f729dc52f34b9eca1cc0c9c75e415fc91",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:53:48.156660+00:00"
+  }
+}

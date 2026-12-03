@@ -1,0 +1,367 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article xml:lang="en" article-type="letter" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Am J Respir Cell Mol Biol</journal-id><journal-id journal-id-type="iso-abbrev">Am J Respir Cell Mol Biol</journal-id><journal-id journal-id-type="pmc-domain-id">466</journal-id><journal-id journal-id-type="pmc-domain">ajrcmb</journal-id><journal-id journal-id-type="nlm-id">8917225</journal-id><journal-id journal-id-type="publisher-id">ajrcmb</journal-id><journal-title-group><journal-title>American Journal of Respiratory Cell and Molecular Biology</journal-title></journal-title-group><issn pub-type="ppub">1044-1549</issn><issn pub-type="epub">1535-4989</issn><publisher><publisher-name>American Thoracic Society</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9447143</article-id><article-id pub-id-type="pmcid-ver">PMC9447143.1</article-id><article-id pub-id-type="pmcaid">9447143</article-id><article-id pub-id-type="pmcaiid">9447143</article-id><article-id pub-id-type="pmid">36047773</article-id><article-id pub-id-type="doi">10.1165/rcmb.2022-0032LE</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Correspondence</subject></subj-group></article-categories><title-group><article-title>Recessive Mutations in <italic toggle="yes">CFAP74</italic> Cause Primary Ciliary Dyskinesia with Normal Ciliary Ultrastructure</article-title></title-group><contrib-group><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2863-4841</contrib-id><name name-style="western"><surname>Biebach</surname><given-names initials="L">Luisa</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="fn1" ref-type="author-notes">*</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8303-100X</contrib-id><name name-style="western"><surname>Cindrić</surname><given-names initials="S">Sandra</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="fn1" ref-type="author-notes">*</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Koenig</surname><given-names initials="J">Julia</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5681-874X</contrib-id><name name-style="western"><surname>Aprea</surname><given-names initials="I">Isabella</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6905-8110</contrib-id><name name-style="western"><surname>Dougherty</surname><given-names initials="GW">Gerard W.</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1571-2647</contrib-id><name name-style="western"><surname>Raidt</surname><given-names initials="J">Johanna</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2151-038X</contrib-id><name name-style="western"><surname>Bracht</surname><given-names initials="D">Diana</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Ruppel</surname><given-names initials="R">Renate</given-names></name><xref rid="aff2" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6795-2282</contrib-id><name name-style="western"><surname>Schreiber</surname><given-names initials="J">Jens</given-names></name><xref rid="aff3" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1464-7289</contrib-id><name name-style="western"><surname>Hjeij</surname><given-names initials="R">Rim</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4355-353X</contrib-id><name name-style="western"><surname>Olbrich</surname><given-names initials="H">Heike</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib contrib-type="author" corresp="yes"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0282-6765</contrib-id><name name-style="western"><surname>Omran</surname><given-names initials="H">Heymut</given-names></name><xref rid="aff1" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="cor1" ref-type="corresp">
+<sup>‡</sup>
+</xref></contrib><aff id="aff1"><label><sup>1</sup></label>University Children’s Hospital Muenster<break/>Muenster, Germany</aff><aff id="aff2"><label><sup>2</sup></label>University Hospital Erlangen<break/>Erlangen, Germany</aff><aff id="aff3"><label><sup>3</sup></label>Otto-von-Guericke-University<break/>Magdeburg, Germany</aff></contrib-group><author-notes><fn id="fn1"><label>*</label><p>These authors contributed equally to this work.</p></fn><corresp id="cor1"><label><sup>‡</sup></label>Corresponding author (e-mail: <email xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="mailto:heymut.omran@ukmuenster.de">heymut.omran@ukmuenster.de</email>).</corresp></author-notes><pub-date date-type="pub" publication-format="electronic"><day>01</day><month>9</month><year>2022</year></pub-date><pub-date date-type="collection" publication-format="electronic"><month>9</month><year>2022</year></pub-date><volume>67</volume><issue>3</issue><issue-id pub-id-type="pmc-issue-id">416393</issue-id><fpage>409</fpage><lpage>413</lpage><pub-history><event event-type="pmc-release"><date><day>01</day><month>09</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>07</day><month>09</month><year>2022</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2022-09-08 00:17:45.543"><day>08</day><month>09</month><year>2022</year></date></event></pub-history><permissions><copyright-statement>Copyright © 2022 by the American Thoracic Society</copyright-statement><copyright-year>2022</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This article is open access and distributed under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">Creative Commons Attribution Non-Commercial No Derivatives License 4.0</ext-link>. For commercial usage and reprints, please e-mail <email xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="mailto:dgern@thoracic.org">Diane Gern</email>.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="rcmb.2022-0032LE.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="rcmb.2022-0032LE.pdf"/><funding-group specific-use="FundRef"><award-group award-type="grant"><funding-source country="US"><institution-wrap><institution>Deutsche Forschungsgemeinschaft</institution><institution-id institution-id-type="doi">10.13039/501100001659</institution-id></institution-wrap></funding-source><award-id>OM6/7</award-id><award-id>OM6/8</award-id><award-id>OM6/10</award-id><award-id>OM6/14</award-id><award-id>OM6/16</award-id><award-id>CRU 326 [subprojects OM6/11</award-id><award-id>RA3522/1-1</award-id><award-id>OL 450/1</award-id></award-group><award-group award-type="grant"><funding-source country="US">
+<institution>Interdisziplinaeres Zentrum für Klinische Forschung (IZKF), Medizinische Fakultät, Westfälische Wilhelms-Universität Münster</institution></funding-source><award-id>Om2/009/12</award-id><award-id>Om2/015/16</award-id><award-id>Om2/010/20</award-id></award-group><award-group award-type="grant"><funding-source country="US"><institution-wrap><institution>European Commission</institution><institution-id institution-id-type="doi">10.13039/501100000780</institution-id></institution-wrap></funding-source><award-id>Horizon2020 GA 777295</award-id><award-id>BESTCILIA EU FP7 GA 305404</award-id></award-group></funding-group><counts><fig-count count="2"/><table-count count="0"/><ref-count count="18"/><page-count count="5"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta></custom-meta-group></article-meta></front><body><p content-type="flushleft"><italic toggle="yes">To the Editor</italic>:</p><p content-type="flushleft">Motile cilia and sperm flagella are specialized hair-like organelles that share a common 9 + 2 microtubule-based axonemal ultrastructure of one central pair (CP) complex surrounded by nine peripheral doublets and numerous associated structures. Although in respiratory epithelial cells the coordinated ciliary beating enables mucociliary clearance of the airways, flagellar beating is essential for sperm cells to propel through the female reproductive tract for reproduction (<xref rid="bib1" ref-type="bibr">1</xref>).</p><p>Mutations in numerous ciliary genes can lead to various degrees of ciliary and/or flagellar beating impairment, resulting in different but partially overlapping disease entities referred to as motile ciliopathies. Primary ciliary dyskinesia (PCD) is the hallmark motile ciliopathy, in which impaired mucociliary clearance ultimately leads to chronic destructive airway disease primarily characterized by localized bronchiectasis. Chronic upper respiratory tract symptoms include rhinitis and/or sinusitis and middle ear involvement. Further clinical manifestations of PCD can include situs abnormalities, reduced fertility, and/or rarely hydrocephalus (<xref rid="bib2" ref-type="bibr">2</xref>). PCD is a rare disease, and various complex diagnostic steps are necessary to confirm the diagnosis. Genetic analysis can identify causative mutations in only about 70% of cases (<xref rid="bib3" ref-type="bibr">3</xref>). Thus, gene discovery and adequate clinical phenotyping remains important to improve PCD diagnostics.</p><p>The term “multiple morphological abnormalities of the sperm flagella” (MMAF) was originally proposed for patients with asthenoteratozoospermia lacking any additional PCD specific respiratory symptoms (<xref rid="bib4" ref-type="bibr">4</xref>). However, this distinction has become less clear. Mutations in <italic toggle="yes">SPEF2</italic>, which encodes a CP-associated protein, were originally described in males with MMAF but later demonstrated to cause a PCD phenotype (<xref rid="bib5" ref-type="bibr">5</xref>–<xref rid="bib7" ref-type="bibr">7</xref>). CP complex associated defects are difficult to identify because affected individuals present no situs abnormalities and show subtle changes in high-speed video microscopy analysis (HSVMA) (<xref rid="bib7" ref-type="bibr">7</xref>). CFAP74 (cilia and flagella associated protein 74) is the mammalian homolog of FAP74, a subunit of the C1d projection of the central apparatus (Figure E5 in the data supplement) as demonstrated in <italic toggle="yes">Chlamydomonas</italic> (<xref rid="bib8" ref-type="bibr">8</xref>). Flagella of <italic toggle="yes">FAP74</italic> knockdown <italic toggle="yes">Chlamydomonas</italic> show abnormal beating patterns with reduced frequencies (<xref rid="bib9" ref-type="bibr">9</xref>). A recent study reported two patients with biallelic mutations in <italic toggle="yes">CFAP74</italic> that cause MMAF. Both patients also suffered from chronic airway disease; therefore, PCD was suspected but not assessed (<xref rid="bib10" ref-type="bibr">10</xref>).</p><p>Here, we report three affected individuals from two families with compound heterozygous mutations in <italic toggle="yes">CFAP74</italic> and demonstrate abnormal ciliary beating and reduced mucociliary clearance responsible for the PCD phenotype. (Detailed methods description, clinical findings, and results are provided in the data supplement.) Two individuals were identified using a genetic panel that included <italic toggle="yes">CFAP74</italic>. Subsequently, genetic testing of one symptomatic sister was performed using Sanger sequencing. Three different novel loss-of-function mutations in <italic toggle="yes">CFAP74</italic> were identified (<xref rid="fig1" ref-type="fig">Figures 1A and 1B</xref>). OP-3882 II1 and OP-3882 II2 are siblings descended from a nonconsanguineous German family. Both were identified with c.907del, p.Gln303LysfsTer65 and c.4380_4381dup, p.Phe1461SerfsTer12 mutations in <italic toggle="yes">CFAP74</italic>. In OP-4027 II1, the <italic toggle="yes">CFAP74</italic> mutation c.4380_4381dup and also the mutation c.1706dup, p.Gly570TrpfsTer10 were identified. Segregation analysis of the parents confirmed compound heterozygosity in all cases. The absence of CFAP74 in <italic toggle="yes">CFAP74</italic>-mutant respiratory epithelial cells was demonstrated by immunoblot analysis of axonemal extracts using anti-CFAP74 antibodies confirming recessive loss-of-function mutations in OP-3882 II1 and OP-3882 II2 (<xref rid="fig1" ref-type="fig">Figures 1C–1E</xref>).</p><fig position="float" id="fig1" orientation="portrait"><label>
+Figure 1.
+</label><caption><p>Compound heterozygous loss-of-function mutations in <italic toggle="yes">CFAP74</italic> in OP-3882 II1, OP-3882 II2 and OP-4027 II1 cause PCD. (<italic toggle="yes">A</italic>) Pedigrees of the two index families are shown. Electropherograms of Sanger sequencing results of <italic toggle="yes">CFAP74</italic> amplicons of individuals OP-3882 II1 and OP-3882 II2 demonstrate a heterozygous deletion of one base pair (<italic toggle="yes">CFAP74</italic> c.907del) and on the second allele, a duplication of two base pairs (<italic toggle="yes">CFAP74</italic> c.4380_4381dup) both predicting a premature termination of translation (p.Gln303LysfsTer65 and p.Phe1461SerfsTer12) (red arrow; amino acids are indicated below nucleotide sequence). The wild-type (WT) sequence is shown in the top row. Individual OP-3882 I1 carries only the duplication in a heterozygous state, confirming segregation. Sequencing chromatograms of <italic toggle="yes">CFAP74</italic> amplicons of individuals OP-4027 II1 demonstrate the same duplication of two base pairs (<italic toggle="yes">CFAP74</italic> c.4380_4381dup) predicting a premature termination of translation (p.Phe1461SerfsTer12) and an additional heterozygous duplication of one base pair (<italic toggle="yes">CFAP74</italic> c.1706dup) resulting in a premature termination of translation (p.Gly570TrpfsTer10 (red arrow; amino acids are indicated below nucleotide sequence). The WT sequence is shown in the top row. The parents OP-4027 I1 and OP-4027 I2 carry only one of the two mutations, respectively, in a heterozygous state, confirming segregation. (<italic toggle="yes">B</italic>) Schematic presentation of <italic toggle="yes">CFAP74</italic> on chromosome 1 is shown along with the transcript diagram. The positions of the identified mutations are indicated by exons highlighted in red. (<italic toggle="yes">C</italic>–<italic toggle="yes">E</italic>) Immunoblot analysis demonstrates the absence of the CFAP74 protein (full-length ∼179 kDa isoform, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="Q9C0B2">Q9C0B2</ext-link>) in <italic toggle="yes">CFAP74</italic>-mutant respiratory epithelial cells. Axonemal extracts from <italic toggle="yes">CFAP74</italic>-mutant and control human primary respiratory epithelial cells were prepared from air–liquid interface (ALI) cultured respiratory cells. (<italic toggle="yes">C</italic>) Silver staining after lithium dodecyl sulfate-PAGE of normalized amounts of loaded protein (2 µg per sample) demonstrates the integrity of protein recovery from the axonemal preparations. (<italic toggle="yes">D</italic>) Immunoblot using anti-acetylated-α-tubulin (50 kDa) antibodies also confirmed equal amounts of axonemal proteins. (<italic toggle="yes">E</italic>) Immunoblot analysis of healthy control axonemal extracts and <italic toggle="yes">CFAP74</italic>-mutant axonemal extracts was performed with rabbit polyclonal anti-CFAP74 antibodies. Two bands were detectable in axonemal extracts from a healthy control subject. The higher molecular weight band corresponds to the predicted protein size of the large CFAP74 isoform (179 kDa). This band was absent in both <italic toggle="yes">CFAP74</italic>-mutant axonemal extracts consistent with loss-of function mutations. Only one band at a predicted size around 100 kDa remained detectable, which probably represents unspecific binding or a shorter CFAP74 isoform.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="rcmb.2022-0032LEf1.jpg"/></fig><p>All three <italic toggle="yes">CFAP74</italic>-affected individuals have normal situs composition (<italic toggle="yes">situs solitus</italic>). Medical histories reported recurrent respiratory infections of various degrees since early childhood. Lung function testing gave normal results or minor alterations in all individuals. Exemplary evidence of upper and lower airway disease in form of localized bronchiectasis, polyposis nasi, and pansinusitis is demonstrated in <xref rid="fig2" ref-type="fig">Figures 2A and 2B</xref>. Remarkably, nasal NO production rates were in the normal range, well over the currently established cutoff value for PCD diagnosis (<xref rid="bib11" ref-type="bibr">11</xref>). OP-3882 II1 was diagnosed with oligoasthenospermia, and most sperm cells presented a mosaic of MMAF including short, coiled, bent, absent, or irregular wide flagella (Figure E1).</p><fig position="float" id="fig2" orientation="portrait"><label>
+Figure 2.
+</label><caption><p><italic toggle="yes">CFAP74</italic> mutations lead to chronic airway disease caused by impaired ciliary airway clearance. (<italic toggle="yes">A</italic>) Computed tomography scans of the lungs show localized bronchiectasis of the left lower lobe (indicated by black arrows) and dystelectasis of the right middle lobe in OP-3882 II1 (white arrowhead). (<italic toggle="yes">B</italic>) Images of the paranasal sinus of OP-4027 II1 show polyposis consistent with chronic sinusitis (indicated by asterisks). (<italic toggle="yes">C</italic>) Functional analyses of the ciliary beating of respiratory cells of a healthy control and two <italic toggle="yes">CFAP74</italic>-mutant individuals. Tracking experiments were performed with fully differentiated respiratory epithelial cells cultured under ALI conditions. Fluorescent beads were added to the apical compartment of the ALI-filter and recorded. Corresponding differential interference contrast videos were taken to record cell morphology and ciliary beating. A highly nondirected particle transport was observed in all analyzed cultures from both <italic toggle="yes">CFAP74</italic>-mutant individuals. Visualization of the ciliary clearance (particle transport) by means of overlay of the acquired images and direction diagram as vector (heading) and path representation (trajectories). Scale bars, 100 µm. In the vector representation, the direction of each object is represented as a colored arrow, where the length of the arrow corresponds to the respective object velocity. In the path representation, a path corresponds to the real object movements. The length of the paths corresponds to the respective path length.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="rcmb.2022-0032LEf2.jpg"/></fig><p>Transmission electron microscopy (TEM) of respiratory cilia of two affected subjects proved a regular ciliary ultrastructure (Figure E2). Consistent with this, high-resolution immunofluorescence microscopy of respiratory epithelial cells from all affected showed a normal localization of the outer dynein arms, nexin-dynein regulatory complexes, and the CP-associated protein SPEF2 (Figures E3 and E4). HSVMA of <italic toggle="yes">CFAP74</italic>-mutant human respiratory epithelial cells showed reduced ciliary beat frequencies (Figure E6). Subtle abnormalities of the ciliary beating pattern (CBP) were identified. CBP was mostly coordinated but showed a slightly reduced beating amplitude with a partially stiff as well as rotatory pattern (Videos E01–E04).</p><p>Particle transport analyses of air–liquid interface cultured respiratory epithelial cells showed a nondirected transport and a significantly reduced particle transport velocity in both <italic toggle="yes">CFAP74</italic>-mutant individuals (<xref rid="fig2" ref-type="fig">Figures 2C</xref> and E7 and Videos E09–E10). Mutant respiratory epithelial cells were unable to generate a directed fluid flow across the epithelial surface. This finding provides proof of a decreased ciliary clearance capacity consistent with chronic airway disease present in the <italic toggle="yes">CFAP74</italic>-mutant individuals.</p><p>In conclusion, we demonstrate that the CP apparatus-associated protein CFAP74 not only plays an important role for sperm architecture and function but is also important for the integrity of ciliary motility in respiratory epithelial cells and for sustaining ciliary clearance in the airways. Mutations of <italic toggle="yes">CFAP74</italic> result in defects of the CP, explaining the observed subtle CBP abnormalities. We reported similar subtle beating abnormalities in individuals carrying pathogenic mutations in genes encoding other CP associated proteins such as HYDIN and SPEF2 (<xref rid="bib7" ref-type="bibr">7</xref>, <xref rid="bib12" ref-type="bibr">12</xref>). Like individuals with <italic toggle="yes">HYDIN</italic> and <italic toggle="yes">SPEF2</italic> mutations, all individuals with <italic toggle="yes">CFAP74</italic> mutations display no laterality defects, which is consistent with findings in the corresponding mouse models. In all mouse models for CP defects, no situs abnormalities have been reported, but they showed airway disease consistent with PCD (<xref rid="bib13" ref-type="bibr">13</xref>). The lack of laterality defects in <italic toggle="yes">CFAP74</italic> mutations makes it even more difficult to consider an underlying PCD diagnosis.</p><p>Common diagnostic algorithms might not have detected PCD in the reported patients. Evidence-based guidelines were published by the European Respiratory Society in 2017 and the American Thoracic Society in 2018, respectively (<xref rid="bib14" ref-type="bibr">14</xref>, <xref rid="bib15" ref-type="bibr">15</xref>). Nasal NO measurement is relevant both in the European Respiratory Society and American Thoracic Society PCD diagnostic guidelines (<xref rid="bib14" ref-type="bibr">14</xref>, <xref rid="bib15" ref-type="bibr">15</xref>). Even though it is known that normal nasal NO values cannot rule out PCD diagnosis (<xref rid="bib16" ref-type="bibr">16</xref>), nasal NO testing is still widely used as a screening tool, leaving the risk of abandoning the diagnostic process prematurely. The same applies to the analysis of ciliary ultrastructure using TEM, where the diagnostic gap is aggravated as normal nasal NO can coincide with normal TEM (<xref rid="bib16" ref-type="bibr">16</xref>, <xref rid="bib17" ref-type="bibr">17</xref>). We found normal NO values and slightly reduced ciliary beat frequencies with subtle beating abnormalities and normal 9 + 2 ultrastructure in the affected individuals. We also checked whether the axonemal localization of the CP-associated protein SPEF2 is altered in <italic toggle="yes">CFAP74</italic>-mutant respiratory cilia (Figure E4). However, we found no abnormalities, which is probably explained by the localization of SPEF2 to the C1b projection and CFAP74 to the C1d projection, respectively (Figure E5). Thus, without genetic testing and additional assays such as HSVMA and particle transport analyses, establishing a PCD diagnosis in such cases is challenging.</p><p>Taken together, we demonstrate that pathogenic mutations in <italic toggle="yes">CFAP74</italic> cause PCD with normal situs and contribute to the genetic and clinical diagnosis of PCD with normal nasal NO production rates, normal ciliary ultrastructure, and subtle ciliary beating defects. This highlights the importance of genetic testing as well as establishing new functional analyses like particle-tracking experiments (<xref rid="fig2" ref-type="fig">Figure 2C</xref>) in the diagnostic process (<xref rid="bib18" ref-type="bibr">18</xref>). We conclude that regular screening for <italic toggle="yes">CFAP74</italic> mutations should be included for the genetic workup of individuals suspected to suffer from PCD.</p><p>This study was conducted according to the guidelines of the Declaration of Helsinki and approved by the Ethics Committee of the Westphalian Wilhelms University of Muenster (2015-104-f-S). Informed consent was obtained from all subjects involved in the study.</p></body><back><ack><sec><title>Acknowledgment</title><p>The authors thank the PCD individuals and their families for participation and all referring physicians. They acknowledge the German PCD support group “Kartagener Syndrom und Primäre Ciliäre Dyskinesie e.V.”. They thank Andreas Borgscheiper, Simone Helms, Martina Herting, Laura Schwiddessen, Sironi Sivalingam, and Kai Wohlgemuth for providing excellent technical assistance.</p></sec></ack><fn-group><fn fn-type="supported-by"><p>Supported by grants from the Deutsche Forschungsgemeinschaft (DFG OM6/7, OM6/8, OM6/10, OM6/14, OM6/16, and CRU 326 [subprojects OM6/11 (H. Omran), RA3522/1-1 (J.R.), OL 450/1 (H. Olbrich), and HJ 7/1-1 (R.H.)]), the Interdisziplinäres Zentrum für Klinische Forschung (IZKF), Medizinische Fakultät, Westfälische Wilhelms-Universität Münster (Om2/009/12, Om2/015/16, and Om2/010/20), and the European Commission Registry Warehouse (Horizon2020 GA 777295) and BESTCILIA EU FP7 GA 305404. This work is generated within the European Reference Network for rare respiratory diseases ERN-LUNG.</p></fn><fn><p>This letter has a data supplement, which is accessible from this issue’s table of contents at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.atsjournals.org" ext-link-type="uri">www.atsjournals.org</ext-link>.</p></fn><fn fn-type="financial-disclosure"><p><underline><bold><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.atsjournals.org/doi/suppl/10.1165/rcmb.2022-0032LE/suppl_file/disclosures.pdf" ext-link-type="uri">Author disclosures</ext-link></bold></underline> are available with the text of this letter at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.atsjournals.org" ext-link-type="uri">www.atsjournals.org</ext-link>.</p></fn></fn-group><ref-list><title>References</title><ref id="bib1"><label>1.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Wallmeier</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Nielsen</surname><given-names>KG</given-names></name>
+<name name-style="western"><surname>Kuehni</surname><given-names>CE</given-names></name>
+<name name-style="western"><surname>Lucas</surname><given-names>JS</given-names></name>
+<name name-style="western"><surname>Leigh</surname><given-names>MW</given-names></name>
+<name name-style="western"><surname>Zariwala</surname><given-names>MA</given-names></name>
+<etal>
+<italic toggle="yes">et al.</italic>
+</etal>
+</person-group>
+<article-title>Motile ciliopathies</article-title>
+<source>
+<italic toggle="yes">Nat Rev Dis Primers</italic>
+</source>
+<year>2020</year>
+<volume>6</volume>
+<fpage>77</fpage>
+<pub-id pub-id-type="pmid">32943623</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41572-020-0209-6</pub-id></mixed-citation></ref><ref id="bib2"><label>2.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Goutaki</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Meier</surname><given-names>AB</given-names></name>
+<name name-style="western"><surname>Halbeisen</surname><given-names>FS</given-names></name>
+<name name-style="western"><surname>Lucas</surname><given-names>JS</given-names></name>
+<name name-style="western"><surname>Dell</surname><given-names>SD</given-names></name>
+<name name-style="western"><surname>Maurer</surname><given-names>E</given-names></name>
+<etal>
+<italic toggle="yes">et al.</italic>
+</etal>
+</person-group>
+<article-title>Clinical manifestations in primary ciliary dyskinesia: systematic review and meta-analysis</article-title>
+<source>
+<italic toggle="yes">Eur Respir J</italic>
+</source>
+<year>2016</year>
+<volume>48</volume>
+<fpage>1081</fpage>
+<lpage>1095</lpage>
+<pub-id pub-id-type="pmid">27492829</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00736-2016</pub-id></mixed-citation></ref><ref id="bib3"><label>3.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Horani</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Ferkol</surname><given-names>TW</given-names></name>
+</person-group>
+<article-title>Advances in the genetics of primary ciliary dyskinesia: clinical implications</article-title>
+<source>
+<italic toggle="yes">Chest</italic>
+</source>
+<year>2018</year>
+<volume>154</volume>
+<fpage>645</fpage>
+<lpage>652</lpage>
+<pub-id pub-id-type="pmid">29800551</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.chest.2018.05.007</pub-id><pub-id pub-id-type="pmcid">PMC6130327</pub-id></mixed-citation></ref><ref id="bib4"><label>4.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Ben Khelifa</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Coutton</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Zouari</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Karaouzène</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Rendu</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Bidart</surname><given-names>M</given-names></name>
+<etal>
+<italic toggle="yes">et al.</italic>
+</etal>
+</person-group>
+<article-title>Mutations in DNAH1, which encodes an inner arm heavy chain dynein, lead to male infertility from multiple morphological abnormalities of the sperm flagella</article-title>
+<source>
+<italic toggle="yes">Am J Hum Genet</italic>
+</source>
+<year>2014</year>
+<volume>94</volume>
+<fpage>95</fpage>
+<lpage>104</lpage>
+<pub-id pub-id-type="pmid">24360805</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2013.11.017</pub-id><pub-id pub-id-type="pmcid">PMC3882734</pub-id></mixed-citation></ref><ref id="bib5"><label>5.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Tu</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Nie</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Meng</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>W</given-names></name>
+<name name-style="western"><surname>Li</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Yuan</surname><given-names>S</given-names></name>
+<etal>
+<italic toggle="yes">et al.</italic>
+</etal>
+</person-group>
+<article-title>Novel mutations in SPEF2 causing different defects between flagella and cilia bridge: the phenotypic link between MMAF and PCD</article-title>
+<source>
+<italic toggle="yes">Hum Genet</italic>
+</source>
+<year>2020</year>
+<volume>139</volume>
+<fpage>257</fpage>
+<lpage>271</lpage>
+<pub-id pub-id-type="pmid">31942643</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00439-020-02110-0</pub-id></mixed-citation></ref><ref id="bib6"><label>6.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Liu</surname><given-names>W</given-names></name>
+<name name-style="western"><surname>Sha</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Li</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Mei</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Lin</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Huang</surname><given-names>X</given-names></name>
+<etal>
+<italic toggle="yes">et al.</italic>
+</etal>
+</person-group>
+<article-title>Loss-of-function mutations in SPEF2 cause multiple morphological abnormalities of the sperm flagella (MMAF)</article-title>
+<source>
+<italic toggle="yes">J Med Genet</italic>
+</source>
+<year>2019</year>
+<volume>56</volume>
+<fpage>678</fpage>
+<lpage>684</lpage>
+<pub-id pub-id-type="pmid">31151990</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jmedgenet-2018-105952</pub-id></mixed-citation></ref><ref id="bib7"><label>7.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Cindrić</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Dougherty</surname><given-names>GW</given-names></name>
+<name name-style="western"><surname>Olbrich</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Hjeij</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Loges</surname><given-names>NT</given-names></name>
+<name name-style="western"><surname>Amirav</surname><given-names>I</given-names></name>
+<etal>
+<italic toggle="yes">et al.</italic>
+</etal>
+</person-group>
+<article-title><italic toggle="yes">SPEF2</italic>- and <italic toggle="yes">HYDIN</italic>- mutant cilia lack the central pair-associated protein SPEF2, aiding primary ciliary dyskinesia diagnostics</article-title>
+<source>
+<italic toggle="yes">Am J Respir Cell Mol Biol</italic>
+</source>
+<year>2020</year>
+<volume>62</volume>
+<fpage>382</fpage>
+<lpage>396</lpage>
+<pub-id pub-id-type="pmid">31545650</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1165/rcmb.2019-0086OC</pub-id></mixed-citation></ref><ref id="bib8"><label>8.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Samsel</surname><given-names>Z</given-names></name>
+<name name-style="western"><surname>Sekretarska</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Osinka</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Wloga</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Joachimiak</surname><given-names>E</given-names></name>
+</person-group>
+<article-title>Central apparatus, the molecular kickstarter of ciliary and flagellar nanomachines</article-title>
+<source>
+<italic toggle="yes">Int J Mol Sci</italic>
+</source>
+<year>2021</year>
+<volume>22</volume>
+<fpage>1</fpage>
+<lpage>22</lpage>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ijms22063013</pub-id><pub-id pub-id-type="pmcid">PMC7999657</pub-id><pub-id pub-id-type="pmid">33809498</pub-id></mixed-citation></ref><ref id="bib9"><label>9.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>DiPetrillo</surname><given-names>CG</given-names></name>
+<name name-style="western"><surname>Smith</surname><given-names>EF</given-names></name>
+</person-group>
+<article-title>Pcdp1 is a central apparatus protein that binds Ca(2+)-calmodulin and regulates ciliary motility</article-title>
+<source>
+<italic toggle="yes">J Cell Biol</italic>
+</source>
+<year>2010</year>
+<volume>189</volume>
+<fpage>601</fpage>
+<lpage>612</lpage>
+<pub-id pub-id-type="pmid">20421426</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1083/jcb.200912009</pub-id><pub-id pub-id-type="pmcid">PMC2867295</pub-id></mixed-citation></ref><ref id="bib10"><label>10.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Sha</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Wei</surname><given-names>X</given-names></name>
+<name name-style="western"><surname>Ding</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Ji</surname><given-names>Z</given-names></name>
+<name name-style="western"><surname>Mei</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Huang</surname><given-names>X</given-names></name>
+<etal>
+<italic toggle="yes">et al.</italic>
+</etal>
+</person-group>
+<article-title>Biallelic mutations of CFAP74 may cause human primary ciliary dyskinesia and MMAF phenotype</article-title>
+<source>
+<italic toggle="yes">J Hum Genet</italic>
+</source>
+<year>2020</year>
+<volume>65</volume>
+<fpage>961</fpage>
+<lpage>969</lpage>
+<pub-id pub-id-type="pmid">32555313</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s10038-020-0790-2</pub-id></mixed-citation></ref><ref id="bib11"><label>11.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Leigh</surname><given-names>MW</given-names></name>
+<name name-style="western"><surname>Hazucha</surname><given-names>MJ</given-names></name>
+<name name-style="western"><surname>Chawla</surname><given-names>KK</given-names></name>
+<name name-style="western"><surname>Baker</surname><given-names>BR</given-names></name>
+<name name-style="western"><surname>Shapiro</surname><given-names>AJ</given-names></name>
+<name name-style="western"><surname>Brown</surname><given-names>DE</given-names></name>
+<etal>
+<italic toggle="yes">et al.</italic>
+</etal>
+</person-group>
+<article-title>Standardizing nasal nitric oxide measurement as a test for primary ciliary dyskinesia</article-title>
+<source>
+<italic toggle="yes">Ann Am Thorac Soc</italic>
+</source>
+<year>2013</year>
+<volume>10</volume>
+<fpage>574</fpage>
+<lpage>581</lpage>
+<pub-id pub-id-type="pmid">24024753</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.201305-110OC</pub-id><pub-id pub-id-type="pmcid">PMC3960971</pub-id></mixed-citation></ref><ref id="bib12"><label>12.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Olbrich</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Schmidts</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Werner</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Onoufriadis</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Loges</surname><given-names>NT</given-names></name>
+<name name-style="western"><surname>Raidt</surname><given-names>J</given-names></name>
+<etal>
+<italic toggle="yes">et al.</italic>
+</etal>
+<collab>UK10K Consortium</collab>
+</person-group>
+<article-title>Recessive HYDIN mutations cause primary ciliary dyskinesia without randomization of left-right body asymmetry</article-title>
+<source>
+<italic toggle="yes">Am J Hum Genet</italic>
+</source>
+<year>2012</year>
+<volume>91</volume>
+<fpage>672</fpage>
+<lpage>684</lpage>
+<pub-id pub-id-type="pmid">23022101</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2012.08.016</pub-id><pub-id pub-id-type="pmcid">PMC3484652</pub-id></mixed-citation></ref><ref id="bib13"><label>13.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Sironen</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Kotaja</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Mulhern</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Wyatt</surname><given-names>TA</given-names></name>
+<name name-style="western"><surname>Sisson</surname><given-names>JH</given-names></name>
+<name name-style="western"><surname>Pavlik</surname><given-names>JA</given-names></name>
+<etal>
+<italic toggle="yes">et al.</italic>
+</etal>
+</person-group>
+<article-title>Loss of SPEF2 function in mice results in spermatogenesis defects and primary ciliary dyskinesia</article-title>
+<source>
+<italic toggle="yes">Biol Reprod</italic>
+</source>
+<year>2011</year>
+<volume>85</volume>
+<fpage>690</fpage>
+<lpage>701</lpage>
+<pub-id pub-id-type="pmid">21715716</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1095/biolreprod.111.091132</pub-id><pub-id pub-id-type="pmcid">PMC3184289</pub-id></mixed-citation></ref><ref id="bib14"><label>14.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Lucas</surname><given-names>JS</given-names></name>
+<name name-style="western"><surname>Barbato</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Collins</surname><given-names>SA</given-names></name>
+<name name-style="western"><surname>Goutaki</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Behan</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Caudri</surname><given-names>D</given-names></name>
+<etal>
+<italic toggle="yes">et al.</italic>
+</etal>
+</person-group>
+<article-title>European Respiratory Society guidelines for the diagnosis of primary ciliary dyskinesia</article-title>
+<source>
+<italic toggle="yes">Eur Respir J</italic>
+</source>
+<year>2017</year>
+<volume>49</volume>
+<fpage>1601090</fpage>
+<pub-id pub-id-type="pmid">27836958</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01090-2016</pub-id><pub-id pub-id-type="pmcid">PMC6054534</pub-id></mixed-citation></ref><ref id="bib15"><label>15.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Shapiro</surname><given-names>AJ</given-names></name>
+<name name-style="western"><surname>Davis</surname><given-names>SD</given-names></name>
+<name name-style="western"><surname>Polineni</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Manion</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Rosenfeld</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Dell</surname><given-names>SD</given-names></name>
+<etal>
+<italic toggle="yes">et al.</italic>
+</etal>
+<collab>American Thoracic Society Assembly on Pediatrics</collab>
+</person-group>
+<article-title>Diagnosis of primary ciliary dyskinesia: an official American thoracic society clinical practice guideline</article-title>
+<source>
+<italic toggle="yes">Am J Respir Crit Care Med</italic>
+</source>
+<year>2018</year>
+<volume>197</volume>
+<fpage>e24</fpage>
+<lpage>e39</lpage>
+<pub-id pub-id-type="pmid">29905515</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201805-0819ST</pub-id><pub-id pub-id-type="pmcid">PMC6006411</pub-id></mixed-citation></ref><ref id="bib16"><label>16.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Shapiro</surname><given-names>AJ</given-names></name>
+<name name-style="western"><surname>Davis</surname><given-names>SD</given-names></name>
+<name name-style="western"><surname>Leigh</surname><given-names>MW</given-names></name>
+<name name-style="western"><surname>Knowles</surname><given-names>MR</given-names></name>
+<name name-style="western"><surname>Lavergne</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>Ferkol</surname><given-names>T</given-names></name>
+</person-group>
+<article-title>Limitations of nasal nitric oxide testing in primary ciliary dyskinesia</article-title>
+<source>
+<italic toggle="yes">Am J Respir Crit Care Med</italic>
+</source>
+<year>2020</year>
+<volume>202</volume>
+<fpage>476</fpage>
+<lpage>477</lpage>
+<pub-id pub-id-type="pmid">32329626</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.202003-0835LE</pub-id><pub-id pub-id-type="pmcid">PMC7397801</pub-id></mixed-citation></ref><ref id="bib17"><label>17.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Shapiro</surname><given-names>AJ</given-names></name>
+<name name-style="western"><surname>Leigh</surname><given-names>MW</given-names></name>
+</person-group>
+<article-title>Value of transmission electron microscopy for primary ciliary dyskinesia diagnosis in the era of molecular medicine: genetic defects with normal and non-diagnostic ciliary ultrastructure</article-title>
+<source>
+<italic toggle="yes">Ultrastruct Pathol</italic>
+</source>
+<year>2017</year>
+<volume>41</volume>
+<fpage>373</fpage>
+<lpage>385</lpage>
+<pub-id pub-id-type="pmid">28915070</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/01913123.2017.1362088</pub-id><pub-id pub-id-type="pmcid">PMC6047068</pub-id></mixed-citation></ref><ref id="bib18"><label>18.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Wallmeier</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Frank</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Shoemark</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Nöthe-Menchen</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Cindric</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Olbrich</surname><given-names>H</given-names></name>
+<etal>
+<italic toggle="yes">et al.</italic>
+</etal>
+</person-group>
+<article-title>de novo mutations in FOXJ1 result in a motile ciliopathy with hydrocephalus and randomization of left/right body asymmetry</article-title>
+<source>
+<italic toggle="yes">Am J Hum Genet</italic>
+</source>
+<year>2019</year>
+<volume>105</volume>
+<fpage>1030</fpage>
+<lpage>1039</lpage>
+<pub-id pub-id-type="pmid">31630787</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2019.09.022</pub-id><pub-id pub-id-type="pmcid">PMC6849114</pub-id></mixed-citation></ref></ref-list></back></article>

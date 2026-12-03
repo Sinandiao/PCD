@@ -1,0 +1,9 @@
+{
+  "type": "choice",
+  "instructions": "Screen this PubMed record by title and abstract for relevance to primary ciliary dyskinesia (PCD) or Kartagener syndrome. Choose include when either condition is a subject of the article, including its diagnosis, genetics, mechanisms, clinical features, treatment, epidemiology, animal models, or patient experiences. Include synonyms such as immotile cilia syndrome and Siewert syndrome when they refer to PCD. Include articles concerning PCD or Kartagener syndrome even if they also discuss other conditions. Choose exclude only when the available text clearly indicates that neither condition is a subject; general ciliopathies, non-motile cilia, or motile cilia research alone do not establish PCD relevance. Choose uncertain if the available text is insufficient or ambiguous, including a missing abstract when the title alone does not establish relevance. Do not infer relevance solely from a search match. Apply no restrictions on language, publication type, date, or species.",
+  "criteria": {
+    "include": "Primary ciliary dyskinesia or Kartagener syndrome is a subject of the article.",
+    "exclude": "The available text clearly indicates that neither condition is a subject of the article.",
+    "uncertain": "The available title and abstract do not provide enough information to decide reliably."
+  }
+}

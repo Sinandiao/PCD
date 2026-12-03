@@ -1,0 +1,143 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | DYX1C1 is required for axonemal dynein assembly and ciliary motility |\n| PMID                       | 23872636 |\n| DOI                        | 10.1038/ng.2707 |\n| Publication year           | 2013 |\n| Country                    | USA, Germany, UK, Netherlands, Belgium, Australia (Multi-national collaboration) |\n| Study design               | Genetic association study / Case series with functional validation in mice/zebrafish |\n| Total study population     | Not explicitly stated as a single cohort number; includes mouse models, zebrafish, and human PCD patients |\n| PCD population             | 12 individuals with recessive DYX1C1 mutations identified in the text |\n| Non-PCD/control population | Wild-type mice, heterozygous mice, unaffected family members, control respiratory cells |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article identifies 12 specific human PCD patients with DYX1C1 mutations. It provides individual patient identifiers (e.g., UCL-200 II:1, UNC-158, OP-86 II2), links them to specific genetic variants (Table 1 referenced, though table content not fully parsed in markdown, IDs are explicit), and reports individual clinical phenotypes (situs inversus, neonatal distress, bronchiectasis) and diagnostic findings (TEM defects, HSVM results) for these specific patients. The linkage between patient ID, genotype, phenotype, and diagnostic test result is explicit in the text. |\n| Main limitation               | Detailed demographic data (exact age, sex for all 12) and comprehensive symptom lists per patient are summarized in group statistics or referenced in Supplementary Table 1, which is not included in the Markdown. However, sufficient individual-level data exists for key screening variables (diagnosis, situs, TEM/HSVM status, gene). |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 12                                      | Results section \"Mutation analysis...\" and \"Clinical phenotype...\" |\n| Age                 | Partial      | Mixed      | Not determinable from text              | Text mentions \"twelve PCD individuals\" but does not list ages individually in main text. |\n| Sex                 | Partial      | Mixed      | Not determinable from text              | Text mentions \"one male patient was treated for infertility\". |\n| Birth history       | Partial      | Group-level| 7                                       | \"Seven patients had neonatal respiratory distress syndrome.\" |\n| Clinical phenotypes | Yes          | Mixed      | 12                                      | \"All twelve PCD patients... suffer from classical symptoms... recurrent upper and lower airway disease and bronchiectasis.\" Specific situs data provided for subgroups. |\n| Neonatal history    | Partial      | Group-level| 7                                       | \"Seven patients had neonatal respiratory distress syndrome.\" |\n| Situs abnormalities | Yes          | Individual | 12                                      | \"Five... display situs inversus totalis... two have situs ambiguous... five have situs solitus.\" Specific patients linked to findings in Fig 4 captions/text. |\n| nNO                 | No           | Not reported| 0                                       | Not mentioned in text. |\n| TEM                 | Yes          | Individual | 10                                      | \"both ODA and IDA defects were present in TEM analyses in all ten assessed probands (OP-86 II2, OP-556 II1, UNC1669, UNC1839, UNC1171, UNC158, UNC159, UNC663, UCL-200 II:1 and II:2)\" |\n| HSVM                | Yes          | Individual | 8                                       | \"nasal brush biopsy in patients (F-648 II1, OP-86 II2, UNC1669, UNC1839, UNC1171, UNC663, UCL-200 II:1 and II:2)... Videomicroscopy revealed that most respiratory cells had immotile cilia... however, cilia were found to beat in some...\" |\n| IF                  | Yes          | Individual | Multiple                                | Immunofluorescence results described for specific patients (e.g., OP-556 II2, F648 II1, OP-86 II2, OP-359 II1) in Figure 4 caption. |\n| Genetic variants    | Yes          | Individual | 12                                      | Specific mutation types and families listed (e.g., homozygous deletion in UCL-200 siblings, compound het in OP-86 II2). |\n| Final diagnosis     | Yes          | Individual | 12                                      | All identified as PCD patients with DYX1C1 mutations. |\n| Symptom onset       | No           | Not reported| 0                                       | Not reported at individual level. |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 12 human PCD patients.\n2. **Number of individually identifiable patients:** 12 (identified by family codes like UCL-200, UNC-158, OP-86).\n3. **Number of patients with individual clinical phenotype information:** 12 (General phenotypes applied to all; Situs specifically categorized for all 12: 5 SI, 2 SA, 5 SS).\n4. **Number of patients with individual diagnostic information:** 10 for TEM, 8 for HSVM, multiple for IF.\n5. **Number of patients with both individual clinical and diagnostic information:** At least 8-10 (Those with TEM/HSVM data also have situs/genotype data linked).\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 12 (Diagnosis confirmed via genetics/TEM/HSVM; clinical features like situs and neonatal distress are reported, though exact timing relative to diagnosis is inferred from standard PCD presentation descriptions).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"In one highly inbred Irish family (UCL-200)... identified a homozygous DYX1C1 deletion in two affected siblings (UCL-200 II:1 and II:2...)\" | Results: Mutation analysis | Explicit patient IDs allow tracking. |\n| Genetic Linkage | \"The same 3.5 kb deletion was also identified in individuals with PCD in five American/Australian families... (UNC-158, UNC-159, UNC-1669, UNC-1839, UNC-1171...)\" | Results: Mutation analysis | Links specific families/patients to specific mutations. |\n| Phenotype Linkage | \"Five of the twelve affected individuals display situs inversus totalis (42%), two have situs ambiguous... and five have situs solitus (42%).\" | Results: Clinical phenotype | Provides distribution of situs among the 12 patients. |\n| Diagnostic Linkage (TEM) | \"Specifically, both ODA and IDA defects were present in TEM analyses in all ten assessed probands (OP-86 II2, OP-556 II1, UNC1669, UNC1839, UNC1171, UNC158, UNC159, UNC663, UCL-200 II:1 and II:2)\" | Results: Characterization of dynein arm defects | Explicitly lists which patients had TEM confirmation. |\n| Diagnostic Linkage (HSVM) | \"we performed nasal brush biopsy in patients (F-648 II1, OP-86 II2, UNC1669, UNC1839, UNC1171, UNC663, UCL-200 II:1 and II:2) and analysed respiratory cilia beating by high-speed videomicroscopy.\" | Results: Characterization of dynein arm defects | Lists patients who underwent HSVM. |\n| Clinical/Diagnostic Link | \"Interestingly, no patient was diagnosed with dyslexia or with hydrocephaly... Two patients had a learning disability... (OP-86 II2, UCL-200 II:1).\" | Results: Clinical phenotype | Links specific clinical observations to specific patient IDs. |\n\n### Section 6. Supplementary materials\n\n- **Mentioned:** Yes (Supplementary Figures 1-8, Supplementary Tables 1-3, Supplementary Videos 1-16).\n- **Content included in Markdown:** No. Only references to them are present.\n- **Potential additional patient data:** High. Supplementary Table 1 likely contains detailed demographics (age, sex), specific mutation HGVS notation, and detailed clinical history for each of the 12 patients. Supplementary Figures contain pedigree charts confirming inheritance.\n- **Classification revision needed:** Unlikely to change category (already A1), but would enhance data completeness if accessed.\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The article provides clear identification of 12 PCD patients with DYX1C1 mutations. It explicitly links these patients to their genetic status, ultrastructural (TEM) defects, and functional (HSVM) outcomes. Key clinical features such as situs inversus are categorized for the cohort, and specific patients are named in relation to these findings and other diagnostics. This allows for the construction of robust patient-level records suitable for a PCD screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "DYX1C1 is required for axonemal dynein assembly and ciliary motility",
+    "doi": "10.1038/ng.2707",
+    "pmid": "23872636",
+    "publication_year": 2013,
+    "country": "USA, Germany, UK, Netherlands, Belgium, Australia",
+    "study_design": "Genetic association study / Case series with functional validation",
+    "study_population": {
+      "total_population": null,
+      "pcd_population": 12,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article identifies 12 specific human PCD patients with DYX1C1 mutations using unique identifiers (e.g., UCL-200 II:1, UNC-158). It explicitly links these patients to genetic variants, diagnostic findings (TEM, HSVM, IF), and clinical phenotypes (situs inversus, neonatal distress). The relationship between patient identity and data is clear and extractable.",
+      "main_limitation": "Detailed demographics (age, sex) and comprehensive symptom timelines are summarized in group statistics or referenced in unavailable Supplementary Table 1, limiting the granularity of temporal data.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 12,
+      "patients_with_individual_phenotypes": 12,
+      "patients_with_individual_diagnostic_data": 10,
+      "patients_with_linked_clinical_and_diagnostic_data": 10,
+      "patients_with_pre_diagnostic_information": null
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Mixed",
+        "patient_count": null
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 12
+      },
+      "neonatal_history": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 7
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 12
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 10
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": null
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 12
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 12
+      },
+      "temporal_information": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": [
+        "Exact age and sex for all 12 patients are not listed in the main text, requiring inference or supplementary access.",
+        "Specific mutation HGVS notation for all patients is referenced in Supplementary Table 1, not fully detailed in main text."
+      ]
+    },
+    "pre_diagnostic_information": {
+      "available": null,
+      "evidence": "Neonatal respiratory distress is reported for 7 patients, implying pre-diagnostic symptoms, but exact dates of onset vs diagnosis are not provided.",
+      "limitations": "Temporal sequence of symptoms relative to diagnostic testing is not explicitly detailed for each patient."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": true
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "In one highly inbred Irish family (UCL-200)... identified a homozygous DYX1C1 deletion in two affected siblings (UCL-200 II:1 and II:2...)",
+        "section_or_table": "Results: Mutation analysis of DYX1C1 in PCD patients",
+        "interpretation": "Explicit patient IDs are used."
+      },
+      {
+        "judgment": "Diagnostic Linkage (TEM)",
+        "original_text": "Specifically, both ODA and IDA defects were present in TEM analyses in all ten assessed probands (OP-86 II2, OP-556 II1, UNC1669, UNC1839, UNC1171, UNC158, UNC159, UNC663, UCL-200 II:1 and II:2)",
+        "section_or_table": "Results: Characterization of dynein arm defects",
+        "interpretation": "Links specific patients to TEM diagnostic results."
+      },
+      {
+        "judgment": "Phenotype Distribution",
+        "original_text": "Five of the twelve affected individuals display situs inversus totalis (42%), two have situs ambiguous... and five have situs solitus (42%).",
+        "section_or_table": "Results: Clinical phenotype of PCD patients",
+        "interpretation": "Provides individual-level categorization of situs for the cohort."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "Suitable for detailed patient-level clinical data extraction due to explicit linking of patient IDs, genotypes, and diagnostic results (TEM/HSVM)."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "23872636",
+    "model": "qwen3.8-flash",
+    "content_sha256": "97ea206e934f293a8075259b642b4203d37bdeffb90a851f4d441cbf36d04113",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:52:11.931752+00:00"
+  }
+}

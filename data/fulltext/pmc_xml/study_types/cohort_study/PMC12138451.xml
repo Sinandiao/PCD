@@ -1,0 +1,533 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="hex70316" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Health Expect</journal-id><journal-id journal-id-type="iso-abbrev">Health Expect</journal-id><journal-id journal-id-type="pmc-domain-id">2997</journal-id><journal-id journal-id-type="pmc-domain">hex</journal-id><journal-id journal-id-type="nlm-id">9815926</journal-id><journal-id journal-id-type="publisher-id">HEX</journal-id><journal-title-group><journal-title>Health Expectations : An International Journal of Public Participation in Health Care and Health Policy</journal-title></journal-title-group><issn pub-type="ppub">1369-6513</issn><issn pub-type="epub">1369-7625</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12138451</article-id><article-id pub-id-type="pmcid-ver">PMC12138451.1</article-id><article-id pub-id-type="pmcaid">12138451</article-id><article-id pub-id-type="pmcaiid">12138451</article-id><article-id pub-id-type="pmid">40470648</article-id><article-id pub-id-type="doi">10.1111/hex.70316</article-id><article-id pub-id-type="publisher-id">HEX70316</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>‘Nobody Has Ever Spoken to Me About PCD and Fertility Issues’: Fertility Experiences of People With Primary Ciliary Dyskinesia and Their Family Caregivers</article-title></title-group><contrib-group><contrib id="hex70316-cr-0001" contrib-type="author"><name name-style="western"><surname>Schreck</surname><given-names initials="LD">Leonie D.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6180-692X</contrib-id><xref rid="hex70316-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="hex70316-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="hex70316-cr-0002" contrib-type="author"><name name-style="western"><surname>Meyer</surname><given-names initials="S">Sophie</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3334-9204</contrib-id><xref rid="hex70316-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="hex70316-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="hex70316-cr-0003" contrib-type="author"><name name-style="western"><surname>Pedersen</surname><given-names initials="ESL">Eva S. L.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0293-9954</contrib-id><xref rid="hex70316-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="hex70316-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="hex70316-cr-0004" contrib-type="author"><name name-style="western"><surname>Lam</surname><given-names initials="YT">Yin Ting</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2380-834X</contrib-id><xref rid="hex70316-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="hex70316-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="hex70316-cr-0005" contrib-type="author"><name name-style="western"><surname>Silberschmidt</surname><given-names initials="H">Hansruedi</given-names></name><xref rid="hex70316-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="hex70316-cr-0006" contrib-type="author"><name name-style="western"><surname>Bellu</surname><given-names initials="S">Sara</given-names></name><xref rid="hex70316-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="hex70316-cr-0007" contrib-type="author"><collab collab-type="authors">Living with PCD patient advisory group</collab></contrib><contrib id="hex70316-cr-0008" contrib-type="author"><name name-style="western"><surname>Zambrano</surname><given-names initials="SC">Sofía C.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0918-9722</contrib-id><xref rid="hex70316-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="hex70316-cr-0009" contrib-type="author"><name name-style="western"><surname>Kuehni</surname><given-names initials="CE">Claudia E.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8957-2002</contrib-id><xref rid="hex70316-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="hex70316-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="hex70316-cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Goutaki</surname><given-names initials="M">Myrofora</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8036-2092</contrib-id><xref rid="hex70316-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="hex70316-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref><address><email>myrofora.goutaki@unibe.ch</email></address></contrib></contrib-group><aff id="hex70316-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Institute of Social and Preventive Medicine</institution>
+<institution>University of Bern</institution>
+<city>Bern</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="hex70316-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Graduate School for Health Sciences</institution>
+<institution>University of Bern</institution>
+<city>Bern</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="hex70316-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Clinical Research</named-content>
+<institution>University of Bern</institution>
+<city>Bern</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="hex70316-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Respiratory Medicine</named-content>
+<institution>University Children's Hospital Zurich</institution>
+<city>Zurich</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="hex70316-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<institution>Verein Kartagener Syndrom und Primaere Ciliaere Dyskinesie Deutschland</institution>
+<city>Wetzikon</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="hex70316-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<institution>Associazione Italiana Discinesia Ciliare Primaria Sindrome di Kartagener Onlus</institution>
+<city>Bari</city>
+<country country="IT">Italy</country>
+</aff><aff id="hex70316-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">Division of Paediatric Respiratory Medicine and Allergology, Department of Paediatrics</named-content>
+<institution>Inselspital, University Hospital</institution>
+<institution>University of Bern</institution>
+<city>Bern</city>
+<country country="CH">Switzerland</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Myrofora Goutaki (<email>myrofora.goutaki@unibe.ch</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>05</day><month>6</month><year>2025</year></pub-date><pub-date pub-type="collection"><month>6</month><year>2025</year></pub-date><volume>28</volume><issue seq="88">3</issue><issue-id pub-id-type="pmc-issue-id">487080</issue-id><issue-id pub-id-type="doi">10.1111/hex.v28.3</issue-id><elocation-id>e70316</elocation-id><history><date date-type="rev-recd"><day>14</day><month>4</month><year>2025</year></date><date date-type="received"><day>06</day><month>2</month><year>2025</year></date><date date-type="accepted"><day>18</day><month>5</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>05</day><month>06</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>05</day><month>06</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-06-11 02:25:37.917"><day>11</day><month>06</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Health Expectations</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="HEX-28-e70316.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:HEX-28-e70316.pdf"/><abstract><title>ABSTRACT</title><sec id="hex70316-sec-0010"><title>Background</title><p>Primary ciliary dyskinesia (PCD) affects fertility in both females and males. To understand the impact and concerns among people with PCD and parents of affected children (family caregivers), we explored how they report their experiences with fertility.</p></sec><sec id="hex70316-sec-0020"><title>Methods</title><p>We used qualitative data from a questionnaire on fertility from <italic toggle="yes">Living with PCD</italic>, an international participatory study. In optional open‐ended comment fields, participants shared their thoughts and experiences related to fertility. We adopted conventional content analysis and analysed the data inductively.</p></sec><sec id="hex70316-sec-0030"><title>Results</title><p>Out of 384 survey respondents, 206 (54%) provided free‐text comments that we included in this analysis. We identified five categories illustrating participants' experiences with fertility: (1) challenging experiences of fertility care, ranging from insufficient fertility evidence to poor care from treating physicians, leading to an overall perception of inadequate care related to fertility; (2) PCD‐related reproductive concerns, such as pregnancy risks, heritability of PCD and delayed PCD diagnosis; (3) non‐PCD‐related factors complicating fertility, such as challenges in accessing fertility treatment, age as a limiting factor for fertility and other diseases affecting fertility; (4) psychological impact of infertility, marked by emotional distress, grief and coping strategies; and (5) family caregivers as gatekeepers of fertility information, reflecting their role in managing, delaying, or shaping how and when children learn about fertility.</p></sec><sec id="hex70316-sec-0040"><title>Conclusion</title><p>We need enhanced support and standardised reproductive counselling and healthcare for people with PCD to enable informed decisions on fertility and to reduce the fertility‐related concerns and psychological impact faced by many.</p></sec><sec id="hex70316-sec-0050"><title>Patient or Public Contribution</title><p>This participatory study was co‐designed with people with PCD and a patient advisory group. Patients actively shaped research priorities, contributed to study design and questionnaire development, and played a key role in data interpretation and dissemination.</p></sec></abstract><kwd-group><kwd id="hex70316-kwd-0001">fertility experiences</kwd><kwd id="hex70316-kwd-0002">participatory</kwd><kwd id="hex70316-kwd-0003">patient‐reported</kwd><kwd id="hex70316-kwd-0004">primary ciliary dyskinesia</kwd><kwd id="hex70316-kwd-0005">qualitative research</kwd><kwd id="hex70316-kwd-0006">reproductive health</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Our research was funded by the Swiss National Science Foundation, Switzerland (SNSF 192804 and SNSF 10001934) and the Swiss Lung Association, Switzerland (2021‐08_Pedersen), and we also received support from the PCD Foundation, the United States; the Verein Kartagener Syndrom und Primäre Ciliäre Dyskinesie, Germany; the PCD Support UK; and PCD Australia, Australia. L.D.S., E.S.L.P., Y.T.L., C.E.K., and M.G. participate in the BEAT‐PCD Clinical Research Collaboration supported by the European Respiratory Society.</funding-source></award-group></funding-group><counts><fig-count count="1"/><table-count count="0"/><page-count count="10"/><word-count count="7598"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>June 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.7 mode:remove_FC converted:10.06.2025</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="hex70316-sec-0060"><label>1</label><title>Introduction</title><p>Understanding the fertility experiences of people with primary ciliary dyskinesia (PCD) and parents of affected children (family caregivers) is important, given the high risk of infertility associated with the condition. PCD is a rare genetic multi‐organ disease that impairs the structure and function of motile cilia throughout the body. This ciliary dysfunction mainly leads to chronic upper and lower airway symptoms such as recurrent infections, bronchiectasis and hearing impairment, significantly impacting the quality of life of those affected [<xref rid="hex70316-bib-0001" ref-type="bibr">1</xref>]. Beyond its respiratory manifestations, infertility affects up to 80% of males and 60% of females with PCD [<xref rid="hex70316-bib-0002" ref-type="bibr">2</xref>]. Male infertility is the result of dysmotile sperm and sperm agglutination due to defective cilia in the testes [<xref rid="hex70316-bib-0003" ref-type="bibr">3</xref>]. Female infertility, although less well understood, is thought to result from ciliary dysfunction in the fallopian tubes and uterus [<xref rid="hex70316-bib-0004" ref-type="bibr">4</xref>, <xref rid="hex70316-bib-0005" ref-type="bibr">5</xref>, <xref rid="hex70316-bib-0006" ref-type="bibr">6</xref>]. Females with PCD also have an increased risk of ectopic pregnancies [<xref rid="hex70316-bib-0002" ref-type="bibr">2</xref>], likely due to impaired oocyte transport. Recent research highlights a significant need for fertility treatments among both males and females to achieve successful conception [<xref rid="hex70316-bib-0002" ref-type="bibr">2</xref>]. Despite this, referral to fertility specialists is not routinely integrated into PCD care, and people with PCD are often dissatisfied with the fertility information provided by their healthcare providers [<xref rid="hex70316-bib-0007" ref-type="bibr">7</xref>].</p><p>To date, there is a significant gap in studies exploring the lived experiences of individuals with PCD and their family caregivers in relation to fertility. Evidence from studies on other conditions associated with infertility suggests that the inability to conceive is often an unexpected and distressing experience and often a personal tragedy [<xref rid="hex70316-bib-0008" ref-type="bibr">8</xref>, <xref rid="hex70316-bib-0009" ref-type="bibr">9</xref>]. Alongside these psychological challenges, illness‐related challenges often influence reproductive decisions. Females with chronic lung conditions often receive conflicting advice regarding the impact of their condition on pregnancy and how pregnancy might affect their health [<xref rid="hex70316-bib-0010" ref-type="bibr">10</xref>]. Lastly, fertility treatments are known to be physically, emotionally and socially difficult [<xref rid="hex70316-bib-0008" ref-type="bibr">8</xref>, <xref rid="hex70316-bib-0011" ref-type="bibr">11</xref>].</p><p>To understand the concerns and impact of fertility problems on people with PCD, we explored how they and their family caregivers report their experiences with fertility. This understanding is essential to identify and address the needs of people living with PCD and is crucial for developing patient‐centred resources, support systems, fertility care guidelines and healthcare services.</p></sec><sec sec-type="methods" id="hex70316-sec-0070"><label>2</label><title>Methods</title><sec id="hex70316-sec-0080"><label>2.1</label><title>Study Design and Procedure</title><p>We analysed free‐text data from a questionnaire on fertility and fertility care, which we conducted as part of the <italic toggle="yes">Living with PCD</italic> study (previously named COVID‐PCD), an international participatory study involving over 750 participants from 49 countries. Our research team at the University of Bern, Switzerland, launched <italic toggle="yes">Living with PCD</italic> during the coronavirus disease 2019 (Covid‐19) pandemic to monitor the impact of Covid‐19 on people with PCD. Following the pandemic, we shifted the study's focus to address broader questions raised by individuals with PCD. Both study participants and people with PCD outside the study [<xref rid="hex70316-bib-0012" ref-type="bibr">12</xref>] identified the topic of fertility as a research priority. We lead the <italic toggle="yes">Living with PCD</italic> study in close collaboration with a study advisory group consisting of members of PCD patient associations worldwide. We have published a detailed study protocol [<xref rid="hex70316-bib-0013" ref-type="bibr">13</xref>].</p><p>
+<italic toggle="yes">Living with PCD</italic> is an anonymous study open to individuals worldwide who have a confirmed or suspected PCD diagnosis. Participants include adults, adolescents and family caregivers of children with PCD who complete questionnaires on behalf of their children. Patient associations invited their members to participate by sharing the invitation link via email and on social media. Participants self‐registered on the study website, after which they received a questionnaire covering demographic information and details about their PCD diagnosis and symptoms, followed by shorter weekly follow‐up questionnaires and occasional questionnaires on special topics. We sent a special questionnaire on fertility and fertility care to all study participants on 12 July 2022 and to all participants who joined later by 8 March 2023. We sent up to three reminders via email to non‐responders. Participants entered data directly into an online database using the Research Electronic Data Capture (REDCap) platform [<xref rid="hex70316-bib-0014" ref-type="bibr">14</xref>], hosted by the Swiss medical registries and data linkage centre at the University of Bern, Switzerland. Participants gave informed consent at enrolment and could leave the study at any time by contacting the study team. The ethics committee of the canton of Bern, Switzerland, approved the study (study ID: 2020‐00830).</p></sec><sec id="hex70316-sec-0090"><label>2.2</label><title>Data Collection/Questionnaire</title><p>We developed the fertility questionnaire together with fertility specialists, reproductive endocrinologists and members of the study advisory group. The questionnaire contained mainly closed questions with five open‐ended questions, of which the last question invited participants to ‘Please write any additional comments you may have about fertility in people with PCD or comments to this questionnaire.’ The analysis of these additional comments forms the focus of this manuscript. We developed the questionnaire in English, and native‐speaking members of the study team translated the questionnaire into French, German, Italian and Spanish; two members of the study team or advisory group checked the translations. We used DeepL to translate responses of participants in languages other than English and asked a native speaking member of the research group to review and verify these translations. We edited the participants' quotes for language and clarity [<xref rid="hex70316-bib-0015" ref-type="bibr">15</xref>] and included information on participants' age, sex and fertility. To ensure the anonymity of our participants, we report their age in age groups: 0–5 years, 6–12 years, 13–17 years, 18–29 years, 30–39 years, 40–49 years and ≥ 50 years. We only selected one quote per individual to ensure diverse representations. We present the results of other parts of the survey elsewhere [<xref rid="hex70316-bib-0002" ref-type="bibr">2</xref>, <xref rid="hex70316-bib-0007" ref-type="bibr">7</xref>].</p></sec><sec id="hex70316-sec-0100"><label>2.3</label><title>Analysis</title><p>We employed conventional content analysis [<xref rid="hex70316-bib-0016" ref-type="bibr">16</xref>]. This approach is specifically suitable when ‘existing theory or research literature on a phenomenon is limited’ [<xref rid="hex70316-bib-0016" ref-type="bibr">16</xref>], allowing for researcher immersion with data at hand. We coded data mainly inductively, aiming at capturing and reflecting participants' experiences related to fertility. However, at a later stage, deductive codes relating to care provision and diagnostics helped to organise the findings.</p><p>The first author (L.D.S.) undertook the main analyses with support from S.M. and was supervised by M.G. L.D.S. is a medical doctor and a PhD student in epidemiology with basic training in qualitative research. Her research is mainly focused on PCD with a particular emphasis on fertility, using mainly quantitative methods. S.M. is a PhD student in public health with a background in social sciences and with in‐depth training and experience in undertaking qualitative research. She had little prior knowledge of the topics of PCD and fertility. M.G. is a senior researcher and medical doctor with a PhD in epidemiology, with extensive experience in qualitative methods, and a PCD expert leading international PCD research collaborations [<xref rid="hex70316-bib-0017" ref-type="bibr">17</xref>].</p><p>L.D.S. read the free text responses several times to gain a general understanding of the information and achieve immersion. By reading every response word by word, she identified initial codes related to participants' experiences and sorted them into categories, creating an initial coding scheme. S.M. independently read a selection of open‐ended questions, coded them and discussed impressions of participants' experiences with L.D.S. In an iterative process, L.D.S. and S.M. reviewed, compared and refined the categories by grouping overlapping or similar codes together. If they could not agree on the categories, they went back through the participants' responses to make sure they had captured what participants expressed and stayed close to the data. They discussed differences in coding and reassessed to reach consensus. The last author, M.G., read a random selection of open‐ended responses and participated in several meetings to critically reflect upon the analysis procedure and interpretation of findings. We used NVivo 1.7.1 to facilitate data management during analysis.</p></sec></sec><sec sec-type="results" id="hex70316-sec-0110"><label>3</label><title>Results</title><p>Overall, 266 adults, 16 adolescents and 102 parents or family caregivers of children with PCD completed the fertility questionnaire. Among them, 206 (122 females, 46 males, 4 adolescents and 34 parents) left a comment and were included in this analysis. The adults had a median age of 42 years. Most participants were from the United Kingdom (41; 20%), the United States (33; 16%) or Germany (31; 15%). Two hundred (97%) reported having a PCD diagnosis confirmed by a physician, and six (3%) had a suspected diagnosis. Among 121 adult participants who had already tried to conceive, 38 (31%) had naturally conceived children, 49 (40%) had conceived children with the use of fertility treatments and 34 (28%) had not been able to conceive a child with or without the use of fertility treatments.</p><p>We identified five categories illustrating the experiences with fertility of people with PCD and their family caregivers: (1) challenging experiences of fertility care, (2) PCD‐related reproductive concerns, (3) non‐PCD‐related factors complicating fertility, (4) psychological impact of infertility and (5) family caregivers as gatekeepers of fertility information. Of note, the categories are not to be understood as separate topics as they are interlinked in many instances (Figure <xref rid="hex70316-fig-0001" ref-type="fig">1</xref>).</p><fig position="float" fig-type="Figure" id="hex70316-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Categories related to the experiences with fertility of people with PCD and their family caregivers in the <italic toggle="yes">Living with PCD</italic> study.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="HEX-28-e70316-g001.jpg"/></fig><sec id="hex70316-sec-0120"><label>3.1</label><title>Challenging Experiences of Fertility Care</title><p>Participants reported different challenging experiences, ranging from <italic toggle="yes">insufficient fertility evidence</italic> to poor care from their respective doctors, leading to an overall <italic toggle="yes">perception of inadequate care related to fertility</italic>. The <italic toggle="yes">consequences of inadequate care</italic> were manifold: The perception of inadequate care led to the feeling that trying to conceive naturally was a ‘waste of time’ rather than starting fertility treatment early. The challenging experiences motivated some participants in self‐advocacy efforts to organise, research, reach out to each other and exchange experiences. Still, some participants reported having had good experiences and good care, albeit in a minority of cases.</p><p>
+<bold>Insufficient Fertility Evidence</bold>
+</p><p>Several participants detected a lack of sufficient scientific evidence on fertility in PCD. In describing this deficiency, they stated it was ‘really hard to find the information’ needed on this topic. They acknowledged that not everybody with PCD was infertile but expressed confusion and uncertainty about how PCD affects fertility and pregnancy. Since fertility problems in PCD are not easily predicted, but many anticipated difficulties getting pregnant, participants also reported unexpected fertility experiences:<disp-quote content-type="quotation"><p>‘However, without looking for it, I unexpectedly became pregnant at the age of 36. My pulmonologist at the time called me “miraculous” and concluded that, fortunately, medicine does not explain everything’.</p><attrib>P181, female, ≥ 50 years, with one child</attrib></disp-quote>
+</p><p>Some stressed that it was difficult not knowing if people with PCD were fertile:<disp-quote content-type="quotation"><p>‘Isn't it psychologically tricky not to know if you are fertile? Also, if you think you might not be, as a teenager, you might become more careless about protection?’</p><attrib>P167, parent of a child, 0–5 years</attrib></disp-quote>
+</p><p>In several cases, participants hypothesised that fertility was not a priority in PCD care and research. Indeed, they felt that there is ‘not a huge amount of urgency for better understanding these issues in the medical community’. Adding to this, participants postulated that information was particularly lacking for females, leaving them with many open questions.</p><p>
+<bold>Perception of Inadequate Care Related to Fertility</bold>
+</p><p>Looking at care provision, many participants were not satisfied with the care provided by their treating physician, be it a PCD physician or a fertility expert. Most reported a lack of communication with the PCD team about fertility. Many had not even been informed about possible fertility issues until late adulthood:<disp-quote content-type="quotation"><p>‘I have always been amazed that nobody has ever spoken to me about PCD and fertility issues, despite being diagnosed in my early 20s by a leading PCD hospital and being treated by them ever since. I am now beyond the age of having children, but I would hope this is something that will be improved in the future for younger generations.’</p><attrib>P44, female, ≥ 50 years, has never tried to become pregnant</attrib></disp-quote>
+</p><p>In some instances, participants even considered the information received as wrong: for instance, that ‘a PCD patient is by definition infertile’ or ‘people with PCD are […] sterile’. Participants also pointed out that fertility experts lacked knowledge about PCD, which prevented them from effectively addressing their specific information needs.</p><p>Further, participants perceived the way fertility information was disclosed as challenging due to physicians' lack of empathy. They reported that both PCD physicians and fertility specialists often provided this information in an offhanded manner, without sufficient explanation or context.</p><p>Participants often felt like they had ‘to prove’ that their infertility was caused by PCD and fight for their fertility treatments. In several cases, participants stated that their physicians did not believe or listen to them. They mentioned that their fertility specialists sometimes blamed their fertility problems on other conditions. Some also commented that they were not offered fertility treatments despite their PCD diagnosis:<disp-quote content-type="quotation"><p>‘The first fertility doctor I saw refused to accept that [PCD] could be impacting on my fertility and wouldn't accept me for in vitro fertilization (IVF) treatment […]’.</p><attrib>P31, female, ≥ 50 years, with one child conceived via fertility treatment</attrib></disp-quote>
+</p><p>Thus, participants underlined the need for fertility education and counselling for health professionals on PCD.</p><p>
+<bold>Consequences of Inadequate Care</bold>
+</p><p>A perception of ‘wasted time’ was often mentioned as a consequence of perceived inadequate care: Long periods of trying to conceive naturally led some participants to feel that they wasted time due to bad fertility care. They were convinced that, to conceive successfully, they should have gotten information and support much earlier. This experience left many participants frustrated:<disp-quote content-type="quotation"><p>‘I was actually very frustrated in the end that the doctors didn't give me any information at all, otherwise I would have tried to have a child much sooner.’</p><attrib>P165, female, ≥ 50 years, with one child conceived via fertility treatment</attrib></disp-quote>
+</p><p>As a consequential effect, some participants exhibited considerable self‐advocacy motivated by the challenges they faced and thus felt themselves responsible for seeking appropriate care. They reported managing their fertility journey without much support from health professionals and resorted to finding support and information from peers, trusting to know their body and coming up with their own explanations regarding fertility.<disp-quote content-type="quotation"><p>‘I had the usual treatment from a professor of pneumology, an ENT specialist, a gynaecologist, and a [general practitioner]. None of these health professionals alerted me to the possibility of having difficulty conceiving a child naturally. I therefore took the personal step of calling a [fertility] centre but with a certain fear of not being legitimate, given that PCD is little known by health professionals.’</p><attrib>P190, female, 30–39 years, pregnant at the time of the survey</attrib></disp-quote>
+</p></sec><sec id="hex70316-sec-0160"><label>3.2</label><title>PCD‐Related Reproductive Concerns</title><p>In addition to the effects of PCD on fertility, participants shared other reproductive concerns arising from having PCD, such as <italic toggle="yes">PCD and pregnancy</italic>, particularly the impact of PCD on a potential pregnancy or on their ability to care for children, as well as <italic toggle="yes">concern about the heritability of PCD</italic>. Some participants were not even aware they had PCD when they were pregnant or faced fertility problems, and this <italic toggle="yes">delay of a PCD diagnosis</italic> hindered optimal care.</p><p>
+<bold>PCD and Pregnancy</bold>
+</p><p>Some females perceived pregnancy as a health risk, either because of negative information from their PCD physicians or because of issues they had already experienced, such as ectopic pregnancies. One female participant reported that her physician advised against a pregnancy due to poor lung health. Others did not even consider pregnancy because they felt they were too ill to look after children due to PCD and were already struggling to look after themselves:<disp-quote content-type="quotation"><p>‘I ultimately decided I was already too sick to care for children and to not try, which was/is heartbreaking.’</p><attrib>P164, female, 30–39 years, has never tried to become pregnant</attrib></disp-quote>
+</p><p>Some females who became pregnant reported that PCD affected their lung health negatively:<disp-quote content-type="quotation"><p>‘The whole pregnancy and birthing process affected my lungs and respiratory wellbeing in a negative way very considerably, […] and it would have been a much better experience and treatment outcome for me if there had been a combined treatment approach from respiratory and fertility/obstetric specialists.’</p><attrib>P110, female, ≥ 50 years, with two children</attrib></disp-quote>
+</p><p>Interestingly, however, some females reported better lung health during their pregnancy, providing ‘highest lung function results’ or stating that ‘lung health was overall unusually good’ during their pregnancy:<disp-quote content-type="quotation"><p>‘Oddly enough, while I was pregnant I was at my healthiest. My lungs and infections were the best they have ever been.’</p><attrib>P112, female, 40–49 years, with two children</attrib></disp-quote>
+<disp-quote content-type="quotation"><p>‘I find it much easier to clear mucus when pregnant—if only my lungs could stay that way all the time!’</p><attrib>P41, female, 40–49 years, with two children</attrib></disp-quote>
+</p><p>
+<bold>Concern About Heritability of PCD</bold>
+</p><p>Many participants were concerned about passing PCD on to their children and wanted to better understand and be informed about the risk of the heritability of PCD. They highlighted the need for genetic counselling before getting pregnant to understand the risks of passing PCD on to their children. One person decided against having children due to the probable inheritability of PCD:<disp-quote content-type="quotation"><p>‘[…] the idea that I, as a person with a genetic disease, could pass on the corresponding genes to my offspring is a weighty point for me in my (at least current) attitude of not wanting to have children.’</p><attrib>P94, male, 30–39 years, has never tried to father a child</attrib></disp-quote>
+</p><p>
+<bold>Delay of PCD Diagnosis</bold>
+</p><p>The cause of their fertility issues remained unclear for several participants due to delays in their PCD diagnosis. While trying to get pregnant, they had not yet been diagnosed with PCD, which made optimal care more difficult. For some, it was not until years later, when PCD was diagnosed, that they finally had an explanation for their infertility. In other cases, fertility problems even raised the suspicion of PCD, and they were diagnosed shortly after they encountered fertility problems:<disp-quote content-type="quotation"><p>‘Infertility (no sperm at all in the spermiogram) was clarified twice, as the attending doctor assumed a test error. The diagnosis of PCD was also suspected a few months later due to the infertility by a general practitioner who referred me for clarification.’</p><attrib>P1, male, ≥ 50 years, never fathered a child</attrib></disp-quote>
+</p></sec><sec id="hex70316-sec-0200"><label>3.3</label><title>Non‐PCD‐Related Factors Complicating Fertility</title><p>Apart from these PCD‐specific factors, participants mentioned other fertility challenges complicating their fertility journey. Among these, <italic toggle="yes">challenges in accessing fertility treatment</italic>, <italic toggle="yes">age as a limiting factor for fertility</italic> and <italic toggle="yes">other diseases affecting fertility</italic> constituted the main themes.</p><p>
+<bold>Challenges in Accessing Fertility Treatment</bold>
+</p><p>Availability and access to fertility treatment itself were described as an additional challenge, also in relation to the burden of the procedure. Not all participants who had problems conceiving were able to access fertility treatment due to financial or legal issues, or due to limited availability in their country at the time they were trying to conceive. One participant reported that he was only able to access fertility treatment after moving to another country because he was not entitled to it in his home country. However, even those who were able to receive treatment reported ongoing difficulties, as accessibility was only the first hurdle. Many participants who underwent fertility treatment reported long and difficult journeys with many negative results until they managed to conceive a child. Fertility treatments were often described as stressful and emotionally difficult. Participants described the long duration and limited success rates of fertility treatments, with many unsuccessful attempts.<disp-quote content-type="quotation"><p>‘Although I had two babies with the help of IVF, it doesn't tell the whole fertility treatment story. In total, I went through three different rounds of fertility treatments with IVF. In all three rounds combined, I had five chromosomally normal embryos, which we attempted to transfer. Two never took, one was an early miscarriage, and two were my precious babies who are now 3 years old and 3 months old. Prior to IVF, we also tried timed intercourse with the help of ovarian stimulation, as well as intrauterine insemination over the span of a year. And, of course, there were the 2 years spent trying on our own to get pregnant before we consulted with fertility doctors.’</p><attrib>P113, female, 40–49 years, with two children conceived via fertility treatment</attrib></disp-quote>
+</p><p>Some participants decided against fertility treatments due to concerns with the technology itself.<disp-quote content-type="quotation"><p>‘There is a life without children, and I don't like this whole fertilisation technology.’</p><attrib>P101, female, ≥ 50 years, has never been pregnant</attrib></disp-quote>
+</p><p>
+<bold>Age as a Limiting Factor for Fertility</bold>
+</p><p>It is important to note here that PCD was not the only factor affecting fertility. Mainly, females reported that they were aware of age as a limiting factor for fertility. Yet, some stated that they were not made aware by their treating physician that age constitutes a success factor for fertility treatments too and that an early start is important due to the long duration of treatments. Some, therefore, regretted that they had not been offered fertility treatment sooner. Participants in their late 30s or 40s who were not successful in conceiving a child described that they felt rushed because they felt time was running out and did not want to waste any more time.<disp-quote content-type="quotation"><p>‘I'm on the waiting list for IVF, which might take up to 2 years' time, so I regret I didn't start the process earlier because I'll turn 36 by then.’</p><attrib>P17, female, 30–39 years, has never been pregnant</attrib></disp-quote>
+</p><p>
+<bold>Other Diseases Affecting Fertility</bold>
+</p><p>Some participants—mainly females—suspected or knew that other diseases or conditions in addition to PCD, such as polycystic ovaries, irregular periods, endometriosis or varicocele, could affect their fertility or that of their partner, which complicated their fertility journey.<disp-quote content-type="quotation"><p>‘My partner does not have PCD but does also have some fertility challenges […] and this was relevant to our journey.’</p><attrib>P21, male, 30–39 years, has never fathered a child</attrib></disp-quote>
+</p></sec><sec id="hex70316-sec-0240"><label>3.4</label><title>Psychological Impact of Infertility</title><p>Infertility was described as an emotionally difficult topic and as having a huge impact on participants' lives. One person described infertility as ‘the hardest part of having PCD’.<disp-quote content-type="quotation"><p>‘Fertility has been a much bigger issue for me with PCD than any lung problems, although I have a significant wet cough daily.’</p><attrib>P170, female, 30–39 years, with two children</attrib></disp-quote>
+</p><p>Participants who managed to have children with or without the use of fertility treatments reported that they felt lucky and did not take their children for granted. They reported feeling grateful for their children and used the term ‘precious’ when referring to the children they had managed to conceive with the help of fertility treatments. Other participants were unable to have biological children and suffered due to infertility and childlessness.<disp-quote content-type="quotation"><p>‘I am now 49 years old and have given up of course. It just wasn't in my stars to become a mother.’</p><attrib>P146, female, 40–49 years, has never been pregnant</attrib></disp-quote>
+<disp-quote content-type="quotation"><p>‘I will never have a family. Such heartache. I hope things improve for people with PCD.’</p><attrib>P158, female, 40–49 years, has never been pregnant</attrib></disp-quote>
+</p><p>The strategies for coping with involuntary childlessness varied. Some reported that they had come to terms with the situation and showed emotional acceptance. For them, a life without children was also worth living. Others turned to adoption, became foster parents or used donor oocytes/sperm as alternative plans to parenthood.<disp-quote content-type="quotation"><p>‘[…] we were blessed with the opportunity of adopting a 10‐day‐old baby. She is now 30 years old. We were both happy with this decision and did not have the need to continue with fertility treatments.’</p><attrib>P171, female, ≥ 50 years, has never been pregnant</attrib></disp-quote>
+</p></sec><sec id="hex70316-sec-0250"><label>3.5</label><title>Family Caregivers as Gatekeepers of Fertility Information</title><p>Family caregivers of children with PCD not only felt responsible for their child's current health but were also concerned about possible future health problems, of which they believed fertility was an important aspect.</p><p>Many family caregivers stated that they were aware of possible fertility problems, and most felt it was important that they were informed at diagnosis that their child might have fertility problems. However, family caregivers assessed their own need for information and that of their children differently, as many did not see the need to inform their children about fertility at an early age. By doing so, they acted as gatekeepers for fertility information. Several family caregivers of children with PCD wanted to be the ones to inform their children before the physicians did and reinforced their responsibility to determine the right time to educate their child about possible fertility problems.</p><p>However, they had different perceptions of when the appropriate time for this information was. Some family caregivers had already informed their child about possible fertility problems early because they felt that this was important information for their child's future planning:<disp-quote content-type="quotation"><p>‘As a parent of children with PCD, I think that if they are going to have issues with fertility, they should know earlier in life. It's part of planning their futures. They should keep in mind the goals and the obstacles they will need to overcome.’</p><attrib>P80, parent of a child, 6–12 years</attrib></disp-quote>
+</p><p>Others only wanted to inform their children when they were ‘adolescents/young adults’, ‘during puberty or later when she grows up or becomes pregnant’ or ‘when the time comes that he wants children’.</p><p>Many were worried about how their child would perceive this potentially distressing information. One mother even indicated that she was completing the survey for her teenage son:<disp-quote content-type="quotation"><p>‘I'm a mother of a teenager with PCD, and I completed that particular survey on behalf of my son. Every survey in the past was completed by him in person. This one I did by myself because we have not talked to our child about fertility yet. His doctor says we should not worry until we have results of sperm tests and for now, he is too young for it. So we wait. But I think that [the] fertility topic is very important and every patient should be fully informed.’</p><attrib>P64, parent of an adolescent, 13–17 years</attrib></disp-quote>
+</p><p>Although they wanted to determine the timing of the information themselves, many family caregivers expected their child's physician to provide all the important information afterwards. Some relied on the fact that healthcare professionals should and will be available to provide fertility information when they need them to discuss this information:<disp-quote content-type="quotation"><p>‘[…] knowing that at the right and appropriate time, they can have access to and be provided with specialist counselling and help is the key. They are not alone to find out the information by themselves.’</p><attrib>P24, parent of a child, 6–12 years</attrib></disp-quote>
+</p><p>Many described the importance of gradual, age‐appropriate information, with fertility counselling only being offered to adults.</p></sec></sec><sec sec-type="discussion" id="hex70316-sec-0260"><label>4</label><title>Discussion</title><p>People with PCD reported challenging experiences related to their fertility. They faced uncertainty and disjointed care when making family planning decisions and were often left to navigate their fertility journey on their own with little support from healthcare professionals. Reproductive concerns among females about the impact of a potential pregnancy on their lung health and the fear of passing on PCD unsettled them in their decision to have children. Additionally, challenges in accessing fertility treatment, the time‐critical nature of fertility and the long delays to receive a PCD diagnosis complicated their fertility journey. Infertility was described as a significant psychological burden, which was also recognised by family caregivers of young children.</p><p>Our study shows that people with PCD often have challenging experiences with fertility care. Many are not treated in PCD centres but by physicians with little experience with the disease, a difficulty shared with people living with other chronic diseases. People with multiple sclerosis or chronic lung diseases such as asthma also report a lack of discussions, information and education and little knowledge from healthcare professionals about fertility [<xref rid="hex70316-bib-0010" ref-type="bibr">10</xref>, <xref rid="hex70316-bib-0018" ref-type="bibr">18</xref>]. Even individuals with cystic fibrosis (CF), for whom the effects on fertility are known and therefore organised care could be expected, are not satisfied with their fertility care and wish for earlier and improved fertility education [<xref rid="hex70316-bib-0019" ref-type="bibr">19</xref>, <xref rid="hex70316-bib-0020" ref-type="bibr">20</xref>]. Among men with CF, infertility has been associated with significant psychological distress, adverse effects on mental health and unmet support needs, highlighting the critical importance of integrating reproductive and psychosocial care within chronic disease management [<xref rid="hex70316-bib-0021" ref-type="bibr">21</xref>]. Similar to what we observed, studies in CF that examined provider attitudes have highlighted structural limitations in care, where pulmonologists often act as the main providers but may lack the training or systems to adequately address reproductive health needs—leading to a disconnect between respiratory and fertility services and unmet patient expectations [<xref rid="hex70316-bib-0022" ref-type="bibr">22</xref>, <xref rid="hex70316-bib-0023" ref-type="bibr">23</xref>, <xref rid="hex70316-bib-0024" ref-type="bibr">24</xref>].</p><p>Women with CF also share concerns about the impact of their chronic condition on reproduction, as was the case with our participants. CF influences them in their pregnancy and parenting decisions as they feel they may not be well enough to support a family or conceive children [<xref rid="hex70316-bib-0025" ref-type="bibr">25</xref>]; similar considerations have been shared by women with asthma or sarcoidosis [<xref rid="hex70316-bib-0010" ref-type="bibr">10</xref>]. While people living with chronic diseases often become experts in managing their condition, they rely heavily on physicians and the health system for fertility issues if they need treatment. We have found that inequities in accessing fertility care further complicate the fertility journey. Additionally, for many individuals, advanced fertility treatments like IVF are not affordable because of their healthcare system [<xref rid="hex70316-bib-0026" ref-type="bibr">26</xref>].</p><p>Our findings show that the combination of these diverse challenges can lead to detrimental consequences for people living with PCD who face fertility issues, particularly in terms of psychological well‐being and related concerns. Research with childhood cancer survivors has shown that the psychological dimension is often overlooked in discussions about infertility. Newton et al. pointed out that survivors of childhood cancer often feel the ongoing psychological distress that results from living with uncertain fertility, which contributes to anxiety and a sense of uncertainty about their own future [<xref rid="hex70316-bib-0027" ref-type="bibr">27</xref>]. The unpredictability of their illness worsens this burden.</p><p>Our findings also show that family caregivers are aware of potential fertility issues but often become gatekeepers of this information about their child's fertility and future reproductive health, at times deliberating about the best timing to deliver this information. Family caregivers of children with PCD had previously expressed fertility concerns about their child's future, worrying about the impact of fertility treatments and whether PCD could be passed on to grandchildren [<xref rid="hex70316-bib-0028" ref-type="bibr">28</xref>]. However, by acting as a gatekeeper, parents themselves may limit children's ability to receive optimal care. Shifting responsibility to adult care may carry the risk of important knowledge being lost as care for adults is less well organised than paediatric care in PCD in many countries [<xref rid="hex70316-bib-0029" ref-type="bibr">29</xref>]. These results point to the need for appropriate guidance for parents of children with PCD on how to best hold these discussions with their children, as well as about the appropriate timing to raise the topic.</p><p>We also found that people with PCD have a high need for information and support in relation to their fertility. This need is particularly pronounced among those who are not treated in specialised PCD centres and instead rely on physicians with limited experience in treating the disease. They wish for clearer information from healthcare professionals, more information about the impact of the disease on fertility and better integration of fertility and respiratory services. To improve their care, we need to improve the existing evidence base on fertility and create disease‐specific guidelines to provide them with accurate information and counselling on their fertility journey. One participant mentioned that leaflets on PCD and fertility would be useful to share with general practitioners and other health professionals. Others mentioned that sharing studies, statistics and fertility solutions for people with PCD within the community would be very useful and appreciated. People with PCD would benefit if the psychological aspect of fertility were better integrated into their care. Information about fertility needs to be communicated honestly, sensibly and in a timely manner, with concerns recognised and support offered. By being aware of the risk of psychological effects of fertility and infertility problems, healthcare professionals can also identify those who need support and offer them professional counselling, for example, by a psychologist or social worker. Above all, accurate and timely PCD diagnosis is important to ensure that those affected receive appropriate care and fertility information.</p><p>This is the first study to explore the experiences of people with PCD regarding fertility. The large sample size and international scope of our study allowed us to capture insights from a diverse group of participants worldwide. The open‐ended comment box in our questionnaire enabled participants to share a wide range of experiences, which resulted in a rich and varied collection of perspectives from individuals with PCD and their family caregivers. Additionally, the anonymity of the survey may have led them to share their experiences more openly.</p><p>The use of questionnaires as our data collection method limited the depth of information we could obtain, as this approach did not allow us to ask probing or follow‐up questions, as would be possible in an interview. Another key limitation of this study is the lack of purposeful sampling, as participants were self‐selected and completed the questionnaires based on their own interests. It is likely that individuals with fertility issues were more inclined to participate, and those with negative experiences may have been particularly motivated to share their experiences. It is also important to note that the experiences shared cover a long period of time during which significant advances in knowledge and care have been made. Participants' reflections may, therefore, reflect historical gaps that have been partially addressed in recent years. Additionally, our study primarily reflects the experiences of people with PCD who are in contact with PCD support groups, predominantly from high‐income countries in Europe and North America, where PCD diagnosis and care are also more established. Unfortunately, our study does not include individuals from minority groups where cultural identity is often closely tied to motherhood [<xref rid="hex70316-bib-0030" ref-type="bibr">30</xref>], and we could not capture socio‐cultural aspects related to infertility. Infertility can carry a significant stigma, and societal norms, cultural expectations and personal experiences strongly influence the path to parenthood.</p><p>We need enhanced support and standardised reproductive healthcare for people with PCD and their family caregivers to enable informed decisions on fertility, as well as to reduce the fertility‐related concerns and psychological impact faced by many of them.</p></sec><sec id="hex70316-sec-0270"><title>
+<italic toggle="yes">Living With PCD</italic> Patient Advisory Group (in Alphabetical Order)</title><p>Bernhard Rindlisbacher, Selbsthilfegruppe Primäre Ciliäre Dyskinesie, Switzerland; Catherine Kruljac, PCD Australia, Australia; Emilie Wattellier, Association ADCP, France; Fiona Copeland, PCD Support UK, the United Kingdom; Hansruedi Silberschmidt, Verein Kartagener Syndrom und Primäre Ciliäre Dyskinesie, Germany; Isabelle Cizeau, Association ADCP, France; Katie Dexter, PCD Support UK, the United Kingdom; Lucy Dixon, PCD Support UK, the United Kingdom; Michele Manion, PCD Foundation, the United States; Sara Bellu, Associazione italiana Discinesia Ciliare Primaria Sindrome di Kartagener A.P.S., Italy; Susanne Grieder, Selbsthilfegruppe Primäre Ciliäre Dyskinesie, Switzerland; Trini López Fernández, Asociación Española de Discinesia Ciliar Primaria/Síndrome de Kartagener, Spain.</p></sec><sec id="hex70316-sec-0280"><title>Author Contributions</title><p>
+<bold>Leonie D. Schreck:</bold> conceptualisation, methodology, data curation, formal analysis, visualisation, writing – original draft, writing – review and editing, project administration, investigation. <bold>Sophie Meyer:</bold> methodology, writing – original draft, writing – review and editing, formal analysis, validation. <bold>Eva S. L. Pedersen:</bold> conceptualisation, writing – review and editing, project administration, supervision, funding acquisition. <bold>Yin Ting Lam:</bold> writing – review and editing, software. <bold>Hansruedi Silberschmidt:</bold> writing – review and editing, data curation, conceptualisation. <bold>Sara Bellu:</bold> conceptualisation, data curation, writing – review and editing. <bold>Hansruedi Silberschmidt:</bold> writing – review and editing, data curation, conceptualisation. <bold>Sofía C. Zambrano:</bold> writing – review and editing, supervision, methodology. <bold>Claudia E. Kuehni:</bold> conceptualisation, writing – review and editing, supervision, funding acquisition, resources. <bold>Myrofora Goutaki:</bold> conceptualisation, methodology, supervision, funding acquisition, investigation, writing – review and editing, formal analysis, validation.</p></sec><sec id="hex70316-sec-0300"><title>Disclosure</title><p>During the preparation of this study, the author(s) used ChatGPT 4o, DeepL and Grammarly to improve the readability and clarity of the manuscript. After using these tools/services, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.</p></sec><sec id="hex70316-sec-0310"><title>Ethics Statement</title><p>Bern Cantonal Ethics Committee (Kantonale Ethikkommission Bern) approved our study (Study ID: 2020‐00830).</p></sec><sec id="hex70316-sec-0320"><title>Consent</title><p>Participants provide their informed consent to participate in the study at registration. Participation is anonymous. Participants can withdraw consent to participate at any time by contacting the study team.</p></sec><sec sec-type="COI-statement" id="hex70316-sec-0330"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="hex70316-sec-0290"><title>Acknowledgements</title><p>We thank all participants and their families, and we thank the PCD support groups and physicians who advertised the study. We would like to particularly thank Bernhard Rindlisbacher, whose death in March 2025 saddened us all deeply. Bernhard has been a member of the <italic toggle="yes">Living with PCD</italic> advisory group since its start, and it was his initiative that gave birth to the study, opening a new area in PCD research, which is truly participatory and unites efforts of people living with PCD, researchers and clinicians to find out more about PCD and change the world to a better one. We thank our collaborators who helped set up the <italic toggle="yes">Living with PCD</italic> study: Cristina Ardura, Christina Mallet, Helena Koppe and Dominique Rubi from the University of Bern and Jane S. Lucas and Amanda Harris from the University Hospital Southampton. We thank Sophie Christin‐Maitre (Sorbonne University), Bernard Maitre (Université Paris‐Est Créteil), Nathalie Massin (American Hospital of Paris), and Lara Gonçalves Pissini (University of Bern) for their help in the design of the fertility questionnaire. Our research was funded by the Swiss National Science Foundation, Switzerland (SNSF 192804 and SNSF 10001934) and the Swiss Lung Association, Switzerland (2021‐08_Pedersen), and we also received support from the PCD Foundation, the United States; the Verein Kartagener Syndrom und Primäre Ciliäre Dyskinesie, Germany; the PCD Support UK; and PCD Australia, Australia. L.D.S., E.S.L.P., Y.T.L., C.E.K., and M.G. participate in the BEAT‐PCD Clinical Research Collaboration supported by the European Respiratory Society.</p></ack><sec sec-type="data-availability" id="hex70316-sec-0350"><title>Data Availability Statement</title><p>Living with PCD data is available upon reasonable request from Claudia Kuehni (<email>claudia.kuehni@unibe.ch</email>).</p></sec><ref-list content-type="cited-references" id="hex70316-bibl-0001"><title>References</title><ref id="hex70316-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="hex70316-cit-0001">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Behan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Dunn Galvin</surname>
+</string-name>, et al., “<article-title>A Quality‐of‐Life Measure for Adults With Primary Ciliary Dyskinesia: QOL‐PCD</article-title>,” <source>European Respiratory Journal</source>
+<volume>46</volume>, no. <issue>2</issue> (<year>2015</year>): <fpage>375</fpage>–<lpage>383</lpage>.<pub-id pub-id-type="pmid">25976687</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00216214</pub-id><pub-id pub-id-type="pmcid">PMC4522020</pub-id></mixed-citation></ref><ref id="hex70316-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="hex70316-cit-0002">
+<string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Schreck</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. S. L.</given-names>
+<surname>Pedersen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Dexter</surname>
+</string-name>, et al., “<article-title>Infertility and Pregnancy Outcomes Among Adults With Primary Ciliary Dyskinesia</article-title>,” <source>Human Reproduction Open</source>
+<volume>2024</volume>, no. <issue>3</issue> (<year>2024</year>): <elocation-id>hoae039</elocation-id>.<pub-id pub-id-type="pmid">38962571</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/hropen/hoae039</pub-id><pub-id pub-id-type="pmcid">PMC11219480</pub-id></mixed-citation></ref><ref id="hex70316-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="hex70316-cit-0003">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sironen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Patel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Loebinger</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. M.</given-names>
+<surname>Mitchison</surname>
+</string-name>, “<article-title>Sperm Defects in Primary Ciliary Dyskinesia and Related Causes of Male Infertility</article-title>,” <source>Cellular and Molecular Life Sciences</source>
+<volume>77</volume>, no. <issue>11</issue> (<year>2020</year>): <fpage>2029</fpage>–<lpage>2048</lpage>.<pub-id pub-id-type="pmid">31781811</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00018-019-03389-7</pub-id><pub-id pub-id-type="pmcid">PMC7256033</pub-id></mixed-citation></ref><ref id="hex70316-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="hex70316-cit-0004">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Newman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chopra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Dossett</surname>
+</string-name>, et al., “<article-title>The Impact of Primary Ciliary Dyskinesia on Female and Male Fertility: A Narrative Review</article-title>,” <source>Human Reproduction Update</source>
+<volume>29</volume> (<year>2023</year>): <fpage>347</fpage>–<lpage>367</lpage>.<pub-id pub-id-type="pmid">36721921</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/humupd/dmad003</pub-id><pub-id pub-id-type="pmcid">PMC10152180</pub-id></mixed-citation></ref><ref id="hex70316-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="hex70316-cit-0005">
+<string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Pearson‐Farr</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Doherty</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Chatelet</surname>
+</string-name>, et al., “<article-title>Ultrastructural Cilia Defects in Multi‐Ciliated Uterine Glandular Epithelial Cells From Women With Reproductive Failure</article-title>,” <source>Reproduction</source>
+<volume>167</volume> (<year>2023</year>): <elocation-id>e230173</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1530/REP-23-0173</pub-id><pub-id pub-id-type="pmid">37999981</pub-id></mixed-citation></ref><ref id="hex70316-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="hex70316-cit-0006">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Raidt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Werner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Menchen</surname>
+</string-name>, et al., “<article-title>Ciliary Function and Motor Protein Composition of Human Fallopian Tubes</article-title>,” <source>Human Reproduction</source>
+<volume>30</volume>, no. <issue>12</issue> (<year>2015</year>): <fpage>2871</fpage>–<lpage>2880</lpage>.<pub-id pub-id-type="pmid">26373788</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/humrep/dev227</pub-id></mixed-citation></ref><ref id="hex70316-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="hex70316-cit-0007">
+<string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Schreck</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Jörger</surname>
+</string-name>, et al., “<article-title>Fertility Care Among People With Primary Ciliary Dyskinesia</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>59</volume>, no. <issue>2</issue> (<year>2024</year>): <fpage>281</fpage>–<lpage>290</lpage>.<pub-id pub-id-type="pmid">37933800</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.26743</pub-id></mixed-citation></ref><ref id="hex70316-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="hex70316-cit-0008">
+<string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Cousineau</surname>
+</string-name> and <string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Domar</surname>
+</string-name>, “<article-title>Psychological Impact of Infertility</article-title>,” <source>Best Practice &amp; Research Clinical Obstetrics &amp; Gynaecology</source>
+<volume>21</volume>, no. <issue>2</issue> (<year>2007</year>): <fpage>293</fpage>–<lpage>308</lpage>.<pub-id pub-id-type="pmid">17241818</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bpobgyn.2006.12.003</pub-id></mixed-citation></ref><ref id="hex70316-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="hex70316-cit-0009">
+<string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Greil</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Slauson‐Blevins</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>McQuillan</surname>
+</string-name>, “<article-title>The Experience of Infertility: A Review of Recent Literature</article-title>,” <source>Sociology of Health &amp; Illness</source>
+<volume>32</volume>, no. <issue>1</issue> (<year>2010</year>): <fpage>140</fpage>–<lpage>162</lpage>.<pub-id pub-id-type="pmid">20003036</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1467-9566.2009.01213.x</pub-id><pub-id pub-id-type="pmcid">PMC3383794</pub-id></mixed-citation></ref><ref id="hex70316-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="hex70316-cit-0010">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Williams</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Johnson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. G.</given-names>
+<surname>Middleton</surname>
+</string-name>, et al., “<article-title>Family Planning, Pregnancy and Birth in Women With Lung Conditions: A Worldwide Survey</article-title>,” <source>ERJ Open Research</source>
+<volume>7</volume>, no. <issue>4</issue> (<year>2021</year>): <elocation-id>00357‐2021</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/23120541.00357-2021</pub-id><pub-id pub-id-type="pmcid">PMC8685512</pub-id><pub-id pub-id-type="pmid">34938801</pub-id></mixed-citation></ref><ref id="hex70316-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="hex70316-cit-0011">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Assaysh‐Öberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Borneskog</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Ternström</surname>
+</string-name>, “<article-title>Women's Experience of Infertility &amp; Treatment—A Silent Grief and Failed Care and Support</article-title>,” <source>Sexual &amp; Reproductive Healthcare</source>
+<volume>37</volume> (<year>2023</year>): <elocation-id>100879</elocation-id>.<pub-id pub-id-type="pmid">37356208</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.srhc.2023.100879</pub-id></mixed-citation></ref><ref id="hex70316-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="hex70316-cit-0012">
+<string-name name-style="western">
+<given-names>Y. T.</given-names>
+<surname>Lam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Behan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Dexter</surname>
+</string-name>, et al., “<article-title>Research Priorities in Primary Ciliary Dyskinesia—Patients' Perspective</article-title>,” supplement, <source>European Respiratory Journal</source> S<volume>66</volume> (<year>2022</year>): <fpage>1069</fpage>.</mixed-citation></ref><ref id="hex70316-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="hex70316-cit-0013">
+<string-name name-style="western">
+<given-names>E. S. L.</given-names>
+<surname>Pedersen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. N. R.</given-names>
+<surname>Collaud</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Mozun</surname>
+</string-name>, et al., “<article-title>COVID‐PCD: A Participatory Research Study on the Impact of COVID‐19 in People With Primary Ciliary Dyskinesia</article-title>,” <source>ERJ Open Research</source>
+<volume>7</volume> (<year>2021</year>): <elocation-id>00843‐2020</elocation-id>.<pub-id pub-id-type="pmid">33778058</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/23120541.00843-2020</pub-id><pub-id pub-id-type="pmcid">PMC7983255</pub-id></mixed-citation></ref><ref id="hex70316-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="hex70316-cit-0014">
+<string-name name-style="western">
+<given-names>P. A.</given-names>
+<surname>Harris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Taylor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Thielke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Payne</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Gonzalez</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Conde</surname>
+</string-name>, “<article-title>Research Electronic Data Capture (REDCap)—A Metadata‐Driven Methodology and Workflow Process for Providing Translational Research Informatics Support</article-title>,” <source>Journal of Biomedical Informatics</source>
+<volume>42</volume>, no. <issue>2</issue> (<year>2009</year>): <fpage>377</fpage>–<lpage>381</lpage>.<pub-id pub-id-type="pmid">18929686</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jbi.2008.08.010</pub-id><pub-id pub-id-type="pmcid">PMC2700030</pub-id></mixed-citation></ref><ref id="hex70316-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="hex70316-cit-0015">
+<string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Eldh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Årestedt</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Berterö</surname>
+</string-name>, “<article-title>Quotations in Qualitative Studies: Reflections on Constituents, Custom, and Purpose</article-title>,” <source>International Journal of Qualitative Methods</source>
+<volume>19</volume> (<year>2020</year>): <elocation-id>1609406920969268</elocation-id>.</mixed-citation></ref><ref id="hex70316-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="hex70316-cit-0016">
+<string-name name-style="western">
+<given-names>H. F.</given-names>
+<surname>Hsieh</surname>
+</string-name> and <string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Shannon</surname>
+</string-name>, “<article-title>Three Approaches to Qualitative Content Analysis</article-title>,” <source>Qualitative Health Research</source>
+<volume>15</volume>, no. <issue>9</issue> (<year>2005</year>): <fpage>1277</fpage>–<lpage>1288</lpage>.<pub-id pub-id-type="pmid">16204405</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1049732305276687</pub-id></mixed-citation></ref><ref id="hex70316-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="hex70316-cit-0017">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Crowley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Dehlink</surname>
+</string-name>, et al., “<article-title>The BEAT‐PCD (Better Experimental Approaches to Treat Primary Ciliary Dyskinesia) Clinical Research Collaboration</article-title>,” <source>European Respiratory Journal</source>
+<volume>57</volume>, no. <issue>2</issue> (<year>2021</year>): <elocation-id>2004601</elocation-id>.<pub-id pub-id-type="pmid">33541936</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.04601-2020</pub-id></mixed-citation></ref><ref id="hex70316-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="hex70316-cit-0018">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Fragkoudi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Rumbold</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Grzeskowiak</surname>
+</string-name>, “<article-title>Family Planning and Multiple Sclerosis: A Qualitative Study of Patient Experiences to Understand Information Needs and Promote Informed Decision‐Making</article-title>,” <source>Patient Education and Counseling</source>
+<volume>110</volume> (<year>2023</year>): <elocation-id>107673</elocation-id>.<pub-id pub-id-type="pmid">36812770</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pec.2023.107673</pub-id></mixed-citation></ref><ref id="hex70316-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="hex70316-cit-0019">
+<string-name name-style="western">
+<given-names>C. E.</given-names>
+<surname>Hailey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. P.</given-names>
+<surname>Dellon</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. M.</given-names>
+<surname>Park</surname>
+</string-name>, “<article-title>Pursuing Parenthood With Cystic Fibrosis: Reproductive Health and Parenting Concerns in Individuals With Cystic Fibrosis</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>54</volume>, no. <issue>8</issue> (<year>2019</year>): <fpage>1225</fpage>–<lpage>1233</lpage>.<pub-id pub-id-type="pmid">31066212</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.24344</pub-id><pub-id pub-id-type="pmcid">PMC6642021</pub-id></mixed-citation></ref><ref id="hex70316-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="hex70316-cit-0020">
+<string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Kazmerski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Gmelin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Slocum</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Borrero</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Miller</surname>
+</string-name>, “<article-title>Attitudes and Decision Making Related to Pregnancy Among Young Women With Cystic Fibrosis</article-title>,” <source>Maternal and Child Health Journal</source>
+<volume>21</volume>, no. <issue>4</issue> (<year>2017</year>): <fpage>818</fpage>–<lpage>824</lpage>.<pub-id pub-id-type="pmid">27531009</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10995-016-2181-z</pub-id></mixed-citation></ref><ref id="hex70316-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="hex70316-cit-0021">
+<string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Clarke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O. M.</given-names>
+<surname>Stransky</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bernard</surname>
+</string-name>, et al., “<article-title>Men's Sexual and Reproductive Health in Cystic Fibrosis in the Era of Highly Effective Modulator Therapies—A Qualitative Study</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>21</volume>, no. <issue>4</issue> (<year>2022b</year>): <fpage>657</fpage>–<lpage>661</lpage>.<pub-id pub-id-type="pmid">35168869</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcf.2022.02.002</pub-id></mixed-citation></ref><ref id="hex70316-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="hex70316-cit-0022">
+<string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Kazmerski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. B.</given-names>
+<surname>Nelson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. R.</given-names>
+<surname>Newman</surname>
+</string-name>, et al., “<article-title>Interprofessional Provider Educational Needs and Preferences Regarding the Provision of Sexual and Reproductive Health Care in Cystic Fibrosis</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>18</volume>, no. <issue>5</issue> (<year>2019</year>): <fpage>671</fpage>–<lpage>676</lpage>.<pub-id pub-id-type="pmid">30795973</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcf.2019.01.015</pub-id></mixed-citation></ref><ref id="hex70316-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="hex70316-cit-0023">
+<string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Kazmerski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O. M.</given-names>
+<surname>Stransky</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Lavage</surname>
+</string-name>, et al., “<article-title>Clinician Perspectives and Practices Related to Sexual and Reproductive Care Provision for Males With Cystic Fibrosis</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>23</volume>, no. <issue>3</issue> (<year>2024</year>): <fpage>417</fpage>–<lpage>423</lpage>.<pub-id pub-id-type="pmid">37953183</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcf.2023.10.023</pub-id></mixed-citation></ref><ref id="hex70316-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="hex70316-cit-0024">
+<string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Clarke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O. M.</given-names>
+<surname>Stransky</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bernard</surname>
+</string-name>, et al., “<article-title>Exploring Provider Attitudes and Perspectives Related to Men's Health in Cystic Fibrosis</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>21</volume>, no. <issue>4</issue> (<year>2022</year>): <fpage>652</fpage>–<lpage>656</lpage>.<pub-id pub-id-type="pmid">34998704</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcf.2021.12.016</pub-id></mixed-citation></ref><ref id="hex70316-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="hex70316-cit-0025">
+<string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Leech</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O. M.</given-names>
+<surname>Stransky</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. B.</given-names>
+<surname>Talabi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Borrero</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. H.</given-names>
+<surname>Roe</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Kazmerski</surname>
+</string-name>, “<article-title>Exploring the Reproductive Decision Support Needs and Preferences of Women With Cystic Fibrosis</article-title>,” <source>Contraception</source>
+<volume>103</volume>, no. <issue>1</issue> (<year>2021</year>): <fpage>32</fpage>–<lpage>37</lpage>.<pub-id pub-id-type="pmid">33068614</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.contraception.2020.10.004</pub-id></mixed-citation></ref><ref id="hex70316-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="hex70316-cit-0026">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Njagi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Groot</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Arsenijevic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dyer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Mburu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kiarie</surname>
+</string-name>, “<article-title>Financial Costs of Assisted Reproductive Technology for Patients in Low‐ and Middle‐Income Countries: A Systematic Review</article-title>,” <source>Human Reproduction Open</source>
+<volume>2023</volume>, no. <issue>2</issue> (<year>2023</year>): <elocation-id>hoad007</elocation-id>.<pub-id pub-id-type="pmid">36959890</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/hropen/hoad007</pub-id><pub-id pub-id-type="pmcid">PMC10029849</pub-id></mixed-citation></ref><ref id="hex70316-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="hex70316-cit-0027">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Newton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. F.</given-names>
+<surname>Howard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Thorne</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. T.</given-names>
+<surname>Kelly</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Goddard</surname>
+</string-name>, “<article-title>Facing the Unknown: Uncertain Fertility in Young Adult Survivors of Childhood Cancer</article-title>,” <source>Journal of Cancer Survivorship</source>
+<volume>15</volume>, no. <issue>1</issue> (<year>2021</year>): <fpage>54</fpage>–<lpage>65</lpage>.<pub-id pub-id-type="pmid">32613442</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11764-020-00910-x</pub-id></mixed-citation></ref><ref id="hex70316-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="hex70316-cit-0028">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Driessens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Carr</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Clough</surname>
+</string-name>, et al, “<article-title>The Impact on Parents of Diagnosing PCD in Young Children</article-title>,” <source>Journal of Clinical Medicine</source>
+<volume>11</volume>, no. <issue>16</issue> (<year>2022</year>): <elocation-id>4774</elocation-id>.<pub-id pub-id-type="pmid">36013013</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jcm11164774</pub-id><pub-id pub-id-type="pmcid">PMC9410029</pub-id></mixed-citation></ref><ref id="hex70316-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="hex70316-cit-0029">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Chetcuti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Copeland</surname>
+</string-name>, et al., “<article-title>Overcoming Challenges in the Management of Primary Ciliary Dyskinesia: The UK Model</article-title>,” <source>Paediatric Respiratory Reviews</source>
+<volume>15</volume>, no. <issue>2</issue> (<year>2014</year>): <fpage>142</fpage>–<lpage>145</lpage>.<pub-id pub-id-type="pmid">23764568</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.prrv.2013.04.007</pub-id></mixed-citation></ref><ref id="hex70316-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="hex70316-cit-0030">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Manouchehri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Larki</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Sahebari</surname>
+</string-name>, “<article-title>Exploring the Understanding and Experience of Women With Rheumatic Diseases Regarding Fertility Intention—A Qualitative Content Analysis</article-title>,” <source>BMC Women's Health</source>
+<volume>24</volume>, no. <issue>1</issue> (<year>2024</year>): <fpage>124</fpage>.<pub-id pub-id-type="pmid">38365703</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12905-024-02969-5</pub-id><pub-id pub-id-type="pmcid">PMC10874060</pub-id></mixed-citation></ref></ref-list></back></article>

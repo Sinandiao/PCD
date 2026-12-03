@@ -1,0 +1,924 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="bmri9033339" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Biomed Res Int</journal-id><journal-id journal-id-type="iso-abbrev">Biomed Res Int</journal-id><journal-id journal-id-type="pmc-domain-id">2029</journal-id><journal-id journal-id-type="pmc-domain">bmri</journal-id><journal-id journal-id-type="nlm-id">101600173</journal-id><journal-id journal-id-type="publisher-id">BMRI</journal-id><journal-title-group><journal-title>BioMed Research International</journal-title></journal-title-group><issn pub-type="ppub">2314-6133</issn><issn pub-type="epub">2314-6141</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13140923</article-id><article-id pub-id-type="pmcid-ver">PMC13140923.1</article-id><article-id pub-id-type="pmcaid">13140923</article-id><article-id pub-id-type="pmcaiid">13140923</article-id><article-id pub-id-type="pmid">41874199</article-id><article-id pub-id-type="doi">10.1155/bmri/9033339</article-id><article-id pub-id-type="publisher-id">BMRI9033339</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Research Hotspots and Trends in Ciliopathies: A Bibliometric and Visualization Analysis</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Dong</surname><given-names initials="Q">Qian</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0003-0440-1282</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Zhu</surname><given-names initials="J">Jinhao</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5730-3155</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="J">Jiang</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0009-9138-4743</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author" corresp="yes"><name name-style="western"><surname>Xu</surname><given-names initials="H">Huan</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0779-7118</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>lhlxuhuan@nbu.edu.cn</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0005" contrib-type="editor"><name name-style="western"><surname>Wesley</surname><given-names initials="H">Hannah</given-names></name><address><email>bbanerjee@wiley.com</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Nephrology</named-content>, <institution>The Affiliated Lihuili Hospital of Ningbo University</institution>, <city>Ningbo</city>, <country>China</country>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Neurosurgery</named-content>, <named-content content-type="organisation-division">The Shanghai Tenth People′s Hospital</named-content>, <named-content content-type="organisation-division">School of Medicine</named-content>, <institution>Tongji University</institution>, <city>Shanghai</city>, <country>China</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://tongji.edu.cn" ext-link-type="uri">tongji.edu.cn</ext-link>
+</aff><pub-date pub-type="epub"><day>24</day><month>3</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">503946</issue-id><elocation-id>9033339</elocation-id><history><date date-type="rev-recd"><day>14</day><month>1</month><year>2026</year></date><date date-type="received"><day>03</day><month>11</month><year>2024</year></date><date date-type="accepted"><day>16</day><month>2</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>24</day><month>03</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>06</day><month>05</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-05-06 10:25:16.677"><day>06</day><month>05</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Qian Dong et al. BioMed Research International published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="BMRI-2026-9033339.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:BMRI-2026-9033339.pdf"/><abstract><sec id="sec-0001"><title>Purpose</title><p>This study conducted a comprehensive bibliometric analysis of research hotspots and development trends in ciliopathies to provide an overview of the global research landscape.</p></sec><sec id="sec-0002"><title>Methods</title><p>The study retrieved relevant literature on ciliopathies from the Web of Science Core Collection up to July 27, 2024. Using the CiteSpace visualization software, co‐occurrence network analyses were performed on the authors, institutions, and keywords of the literature.</p></sec><sec id="sec-0003"><title>Results</title><p>A total of 1821 papers were included, demonstrating a wave‐like increasing trend in annual publication volume. Among English‐language publications, Omran, Heymut had the highest number of articles. The cooperation network among the United States, the United Kingdom, and China was broader than that of other countries or regions. Omran, Heymut had the highest number of publications (64), placing him among the most prolific authors (defined as ≥ 60 publications); Knowles, Michael R. (58) and Leigh, Margaret W. (51) ranked second and third, respectively. Research hotspots mainly focused on functional mutations, congenital heart disease, cystic fibrosis, dyskinesia, primary ciliary dyskinesia, and genetics. Current ongoing hotspots include genetics, dynein, multiple morphological abnormalities, motile cilia, male infertility, variants, and sperm flagella.</p></sec><sec id="sec-0004"><title>Conclusion</title><p>This study delineates the evolutionary trajectory of research themes, identifies established and emerging hotspots, and maps the global collaborative network. These findings provide a systematic, evidence‐based framework to guide future research directions, foster cross‐disciplinary collaboration, and optimize resource allocation in the ciliopathy field.</p></sec></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">ciliopathies</kwd><kwd id="kwd-0002">CiteSpace</kwd><kwd id="kwd-0003">primary ciliary dyskinesia</kwd><kwd id="kwd-0004">research trends</kwd><kwd id="kwd-0005">visualization analysis</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Key Cultivating Discipline of Lihuili Hospital</institution></institution-wrap>
+</funding-source><award-id>2022-P06</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Doctor Development Foundation of Lihuili Hospital</institution></institution-wrap>
+</funding-source><award-id>2022BSKY-XH</award-id></award-group></funding-group><counts><fig-count count="11"/><table-count count="2"/><ref-count count="32"/><page-count count="14"/><word-count count="7039"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.6 mode:remove_FC converted:05.05.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="bmri9033339-cit-2001">
+<string-name name-style="western">
+<surname>Dong</surname>, <given-names>Qian</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhu</surname>, <given-names>Jinhao</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>Jiang</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>, <given-names>Huan</given-names>
+</string-name>, 
+<article-title>Research Hotspots and Trends in Ciliopathies: A Bibliometric and Visualization Analysis</article-title>, 
+<source>BioMed Research International</source>, <volume>2026</volume>, <elocation-id>9033339</elocation-id>, 14 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/bmri/9033339</pub-id>
+<pub-id pub-id-type="pmcid">PMC13140923</pub-id><pub-id pub-id-type="pmid">41874199</pub-id></mixed-citation>
+</p><fn-group><fn id="note-0001"><p>
+<bold>Academic Editor:</bold> Hannah Wesley</p></fn></fn-group></notes></front><body><sec id="sec-0005"><title>1. Introduction</title><p>Ciliopathies, as a type of genetic disease caused by structural and/or functional abnormalities of cilia, have emerged as one of the hot topics in the field of biomedical research in recent years [<xref rid="bib-0001" ref-type="bibr">1</xref>, <xref rid="bib-0002" ref-type="bibr">2</xref>]. Cilia, as tiny and highly dynamic structures on the cell surface, not only participate in basic physiological processes, such as cell movement and sensing external signals, but also play a vital role in embryonic development, organ formation, and maintaining homeostasis of the body [<xref rid="bib-0003" ref-type="bibr">3</xref>–<xref rid="bib-0005" ref-type="bibr">5</xref>]. Therefore, abnormalities in ciliary function often lead to a variety of complex diseases, including kidney diseases, neurological disorders, skeletal abnormalities, and visual and auditory impairments, which seriously affect the quality of life of patients [<xref rid="bib-0006" ref-type="bibr">6</xref>–<xref rid="bib-0009" ref-type="bibr">9</xref>].</p><p>With the rapid development of high‐throughput sequencing technology and bioinformatics methods, the genetic basis of ciliopathies has been gradually revealed, leading to the discovery of numerous genes related to cilia formation, maintenance, and functional regulation. Studies have shown that disruption in cholesterol metabolism involving Dhcr7 and Insig1/2 can result in skeletal formation defects and changes in the homeostasis of primary cilia formation [<xref rid="bib-0010" ref-type="bibr">10</xref>]. Other research has indicated that gap junction–mediated intercellular Ca<sup>2+</sup> waves play an important role in the maintenance of motile cilia in the ependymal, suggesting that motile ciliopathies may be improved by enhancing functional gap junctions through pharmacological or genetic manipulation [<xref rid="bib-0011" ref-type="bibr">11</xref>]. Additionally, it has been found that there is a close connection between the transcription factor SOX9 and cilium inhibition [<xref rid="bib-0012" ref-type="bibr">12</xref>]. These findings not only deepen our understanding of the biological characteristics of cilia but also provide important foundations for the early diagnosis, genetic counseling, and precision treatment of ciliopathies [<xref rid="bib-0013" ref-type="bibr">13</xref>]. However, the vast and rapidly expanding literature on ciliopathies presents a challenge for researchers to grasp the intellectual structure and evolutionary dynamics of the field. Traditional narrative reviews are often subjective and lack quantitative rigor. Therefore, there is an urgent need for a systematic, data‐driven analysis to objectively identify research frontiers, trace thematic shifts, and map the collaborative landscape. A review of existing literature reveals that while a limited number of bibliometric studies on ciliopathies exist, they are often constrained by factors such as a narrower timeframe, the use of a single analytical tool, or a lack of in‐depth quantification of collaborative networks. This study is aimed at addressing these gaps by providing an updated analysis extending to 2024, employing a multitool approach for cross‐validation and richer insights, and delivering a comprehensive quantitative assessment of global collaboration patterns and evolving research hotspots. This bibliometric review is aimed at filling this gap by providing a macroscopic overview that can inform strategic planning and pinpoint emerging niches for future investigation, thereby offering a specific advance by synthesizing a fragmented body of knowledge into a coherent roadmap.</p><p>Bibliometric and visualization analysis serve as a scientific research method that deeply explores and visualizes literature data through quantitative and qualitative means. It provides a clear reflection of the current research status, key issues, and future development trends in a particular field [<xref rid="bib-0014" ref-type="bibr">14</xref>]. CiteSpace is a citation visualization analysis software used to measure and analyze scientific literature data. It can transform a large volume of literature into knowledge maps, allowing a more intuitive and visual understanding of a research area, which facilitates the rapid integration of key information and decision‐making [<xref rid="bib-0015" ref-type="bibr">15</xref>]. In this study, CiteSpace was utilized to review and summarize the current status, hotspots, and emerging trends in ciliopathy research, providing a reference for subsequent research and application. Through a comprehensive analysis of English‐language literature on “ciliopathies” from the Web of Science (WOS) database, this study employed CiteSpace visualization software to analyze publication trends, author cooperation networks, institutional distribution, keyword co‐occurrence, clustering, timelines, and burst detection. These analyses comprehensively elucidate the research hotspots and development trends in the field of ciliopathies.</p></sec><sec id="sec-0006"><title>2. Materials and Methods</title><sec id="sec-0007"><title>2.1. Data Sources and Search Strategy</title><p>The source of the literature for this study was the WOS database. The search strategy involved the use of both subject terms and free terms. A comprehensive search of the WOS Core Collection was conducted on July 27, 2024. The search strategy employed a topic search query designed to capture literature on ciliopathy, using a combination of key terms such as “kartagener syndrome,” “primary ciliary dyskinesia,” “ciliary motility disorder,” “immotile cilia syndrome,” and their variants. This search, which covered all years from the database inception to the search date, yielded an initial result of 3188 articles.</p><p>The literature screening was based on the following predefined criteria:</p><p>Inclusion criteria are as follows: (1) document type: research articles or reviews; (2) language: English; (3) content: focus on the etiology, diagnosis, treatment, or mechanism of ciliopathies; (4) publication year: 2000–2024.</p><p>Exclusion criteria are as follows: (1) nonresearch document types, such as conference abstracts, editorials, letters, and meeting proceedings; (2) preprints and retracted publications (retracted articles were identified and excluded based on the WOS “retracted” label, resulting in the exclusion of three records); (3) duplicate publications.</p><p>The construction of search terms for this study was based on the following principles: (1) core term coverage: the recognized umbrella term “ciliopathies” was employed; (2) inclusion of disease aliases and historical terminology: to comprehensively capture literature, key disease aliases and former designations such as “Kartagener syndrome,” “primary ciliary dyskinesia (PCD),” and “immotile cilia syndrome” were incorporated; (3) synonym expansion: based on the Medical Subject Headings (MeSH) and preliminary literature review, related expressions such as “ciliary motility disorder” and “ciliary dysfunction” were supplemented. This strategy is aimed at balancing retrieval sensitivity and specificity.</p><p>After applying these criteria and removing duplicates, 1821 papers were finally included in the study.</p></sec><sec id="sec-0008"><title>2.2. Data Processing</title><p>CiteSpace is a visualization software that operates in the Java environment. It was developed by Professor Chaomei Chen from Drexel University, United States, and it uses algorithms such as pathfinder networks to compute sample literature in a specific field. CiteSpace explores the potential value of the transformation of a discipline and the cutting‐edge trend of its future development by illustrating these through visualized maps. In this study, CiteSpace was employed to conduct a visualization analysis of literature in the field of ciliopathy research from the inception of the database to 2024, providing a reference for promoting related research in this domain. The literature from WOS was exported in plain text format, uniformly named as “download‐xx,” and then imported into CiteSpace 6.2.R4 for format conversion. Prior to analysis, a rigorous data cleaning process was implemented to ensure data quality. First, duplicates were removed using a two‐step process: initially via the WOS built‐in “remove duplicates” function (which matches records based on title, author, source, and publication year), followed by a second check using EndNote software to capture any remaining duplicates. A total of 1367 duplicate records were identified and removed. Second, the document types were strictly filtered to include only “article” and “review,” thereby excluding other types of publications such as conference abstracts, editorials, letters, and meeting proceedings. A manual verification of a random 10% sample of the excluded records was conducted to confirm the accuracy of this filtration. Finally, author and institution names were standardized to minimize ambiguity; author names were cross‐referenced with ResearcherID where available, and institutional names (e.g., variations of “University of North Carolina”) were unified to a single canonical form. The time slicing was set to 2000–2024, with a time interval (years per slice) of 1 year. The term “source” was selected from titles, abstracts, and keywords, and the threshold (Top N per slice) was set to 5.</p><p>The following is the glossary of bibliometric indicators. Centrality: a metric measuring a node′s role in connecting the network, calculated based on the proportion of shortest paths traversing that node. Burst intensity: a measure reflecting the intensity of a keyword′s steep increase in frequency over a short period, calculated by CiteSpace using the Kleinberg algorithm. Silhouette score: an indicator assessing the quality of cluster analysis; values closer to 1 indicate greater similarity among objects within a cluster.</p></sec><sec id="sec-0009"><title>2.3. Sensitivity Analysis of the CiteSpace Threshold</title><p>To ensure the robustness of our findings, a sensitivity analysis was conducted on the “Top N” threshold used in CiteSpace. The original analysis employed a threshold of “Top N = 5” per time slice, a common choice in bibliometric studies of this scale that balances the identification of core high‐frequency keywords with the risk of omitting pivotal information due to an overly stringent threshold. We tested the stability of our results against alternative thresholds of “Top N = 3” and “Top N = 8.”</p><p>The resulting keyword co‐occurrence networks and cluster structures under these alternative thresholds were highly consistent with the primary analysis. The core research hotspots, such as “primary ciliary dyskinesia,” “mutations,” “cystic fibrosis,” and “genetics,” remained the most prominent nodes across all threshold settings. Furthermore, the thematic clusters (e.g., #1 male infertility and #3 congenital heart disease) demonstrated strong stability. The clustering consistency coefficient between the primary (<italic toggle="yes">N</italic> = 5) and alternative threshold results exceeded 0.9, indicating excellent reliability. These findings confirm that the selection of “Top N = 5” yielded stable and representative results, and the conclusions drawn from our analysis are not sensitive to minor variations in this parameter.</p></sec></sec><sec id="sec-0010"><title>3. Analysis and Results</title><sec id="sec-0011"><title>3.1. Analysis of Publication Trends</title><p>The annual distribution of the 1821 articles retrieved and included from WOS was analyzed to observe the speed, depth, and maturity of the development of this field. The annual publication volume of WOS literature is shown in Figure <xref rid="fig-0001" ref-type="fig">1</xref>. From 2000 to 2024, the overall publication volume showed a wave‐like increasing trend, with a downward trend emerging in the past 2 years. Between 2000 and 2015, the number of international publications remained stable, showing a slow upward trend, indicating that research in the field of ciliopathies had not yet received widespread attention. From 2015 to 2022, there was a rapid increase in publication volume, rising from 67 articles in 2015 to 157 articles in 2022, with a peak reached in 2022. This shows that in the past decade or so, there has been growing international interest in the field of ciliopathies. Notably, in 2023, there was a temporary decline in WOS publication volume, which may continue to rise in 2024. Overall, research on ciliary diseases has demonstrated an upward trajectory in annual publication output, total citation frequency, and the scale of international collaborative networks, indicating a sustained increase in both academic attention and influence within this field.</p><fig position="float" fig-type="Figure" id="fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Annual publication trend.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="BMRI-2026-9033339-g001.jpg"/></fig></sec><sec id="sec-0012"><title>3.2. Country Co‐Occurrence Analysis</title><p>The co‐occurrence network of country publication volumes in ciliopathy research (Figure <xref rid="fig-0002" ref-type="fig">2</xref>) shows that the larger the radius of a node, the greater the number of publications, and the thicker the outer ring, the higher the centrality. Among the Top 10 countries in the co‐occurrence map of ciliopathy research, France has the highest centrality (0.18), followed by Japan (0.16) and Germany (0.08), indicating that France holds a leading position in ciliopathy research. The United States leads with 533 publications, indicating the largest scale of research output. However, its intermediary centrality is zero, suggesting that within America′s collaborative networks, links between its international partners may be relatively direct, or that the United States does not serve as a pivotal “bridge” connecting research teams from other nations. By contrast, France (centrality 0.18) and Japan (centrality 0.16), despite lower total publication counts, exerted more pronounced hub functions in facilitating transnational collaboration and directing knowledge flows. China ranks third in publication volume in this field, with 218 articles. A total of 62 countries/regions are actively involved in research in this field, with 35 countries/regions having at least 10 publications included in the analysis. Table <xref rid="tbl-0001" ref-type="table">1</xref> shows the Top 10 countries/regions in terms of publication volume, with the Top 3 being the United States (<italic toggle="yes">n</italic> = 533), England (<italic toggle="yes">n</italic> = 302), and China (<italic toggle="yes">n</italic> = 218). The cooperation network of these countries/regions is shown in Figure <xref rid="fig-0002" ref-type="fig">2</xref>. As presented in Table <xref rid="tbl-0001" ref-type="table">1</xref>, when considering research impact in terms of average citations per publication, the United States, Switzerland, and England lead the field, indicating the strong influence of their research output. The United States, England, and China have broader collaboration networks compared to other countries/regions, indicating that these three countries are at the forefront of ciliopathy research, while other countries have relatively less research activity in this area.</p><fig position="float" fig-type="Figure" id="fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Country co‐occurrence map.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="BMRI-2026-9033339-g002.jpg"/></fig><table-wrap position="float" id="tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Top 10 countries ranked by publication volume.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">No.</th><th align="center" rowspan="1" colspan="1">Publication volume</th><th align="center" rowspan="1" colspan="1">Centrality</th><th align="center" rowspan="1" colspan="1">Country</th><th align="center" rowspan="1" colspan="1">Average citations</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">533</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">United States</td><td align="center" rowspan="1" colspan="1">38.5</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">302</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">England</td><td align="center" rowspan="1" colspan="1">36.2</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">218</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">People′s Republic of China</td><td align="center" rowspan="1" colspan="1">29.8</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">182</td><td align="center" rowspan="1" colspan="1">0.08</td><td align="center" rowspan="1" colspan="1">Germany</td><td align="center" rowspan="1" colspan="1">34.1</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">162</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">Italy</td><td align="center" rowspan="1" colspan="1">32.7</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="center" rowspan="1" colspan="1">160</td><td align="center" rowspan="1" colspan="1">0.18</td><td align="center" rowspan="1" colspan="1">France</td><td align="center" rowspan="1" colspan="1">35.3</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">120</td><td align="center" rowspan="1" colspan="1">0.06</td><td align="center" rowspan="1" colspan="1">Canada</td><td align="center" rowspan="1" colspan="1">33.9</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">114</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">Switzerland</td><td align="center" rowspan="1" colspan="1">37.6</td></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="center" rowspan="1" colspan="1">101</td><td align="center" rowspan="1" colspan="1">0.16</td><td align="center" rowspan="1" colspan="1">Japan</td><td align="center" rowspan="1" colspan="1">31.5</td></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">96</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">The Netherlands</td><td align="center" rowspan="1" colspan="1">32.9</td></tr></tbody></table></table-wrap></sec><sec id="sec-0013"><title>3.3. Institutional Analysis</title><p>The Top 10 international research institutions in terms of the publication volume in the field of ciliopathy research, according to WOS data, are listed in the following table. Among them, the University of North Carolina and the University of North Carolina at Chapel Hill are in the first tier, the Institut National de la Sante et de la Recherche Medicale is in the second tier, the Royal Brompton Hospital is in the third tier, and the University of London is in the fourth tier, with other institutions in the fifth tier.</p><p>The included English‐language literature encompasses 144 institutions, with 49 institutions (34%) publishing 10 or more papers and 35 institutions (24.3%) publishing between five and 10 papers. Through the visualization analysis of the cooperation network of institutions publishing in the field of ciliopathies, as shown in Figure <xref rid="fig-0003" ref-type="fig">3</xref>, 144 nodes and 225 edges were obtained, with a density of 0.0219, indicating a relatively high level of collaboration between institutions. There are 10 institutions with more than 60 publications, including the University of North Carolina (114 articles), University of North Carolina at Chapel Hill (114 articles), Institut National de la Sante et de la Recherche Medicale (100 articles), Royal Brompton Hospital (94 articles), University of London (86 articles), Assistance Publique Hopitaux Paris (83 articles), University College London (82 articles), Imperial College London (78 articles), University of Southampton (74 articles), and University of Munster (61 articles). All the Top 10 institutions have published more than 60 articles, indicating that these institutions are prolific contributors to ciliopathy research. An analysis of the citation impact reveals that the University of North Carolina at Chapel Hill not only leads in publication volume but also in total citation count, underscoring its dominant influence in the field. Other institutions, such as University College London and Imperial College London, also demonstrate high citation rates per publication, reflecting the significant impact of their research. Figure <xref rid="fig-0003" ref-type="fig">3</xref> visualizes the macrolevel collaborative landscape among research institutions, highlighting which organizations form the core consortia in ciliopathy research.</p><fig position="float" fig-type="Figure" id="fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Organization co‐occurrence map.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="BMRI-2026-9033339-g003.jpg"/></fig></sec><sec id="sec-0014"><title>3.4. Author Analysis</title><p>In the author co‐occurrence network (Figure <xref rid="fig-0004" ref-type="fig">4</xref>), N = 203, E = 352, and density = 0.0172 indicate that 203 authors were included in the visualization, with 352 collaborative relationships, forming a knowledge network density of 0.0172 for international author collaboration. The size of the nodes and fonts in the network is proportional to the authors′ publication volume. The 1821 English‐language articles include 203 authors, with 15 authors (7.4%) having 20 or more publications and 17 authors (8.4%) having between 10 and 20 publications. The cooperation network visualization (Figure <xref rid="fig-0004" ref-type="fig">4</xref>) shows that the team led by Omran, Heymut has the highest publication volume and centrality, indicating close collaboration within the team.</p><fig position="float" fig-type="Figure" id="fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Author collaboration network map.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="BMRI-2026-9033339-g004.jpg"/></fig><p>The Top 10 authors in terms of publication volume in the field of ciliopathies are listed in Table <xref rid="tbl-0002" ref-type="table">2</xref>. According to WOS data, Omran, Heymut is in the first tier with 64 papers. Knowles, Michael R. is in the second tier with 58 papers, and Leigh, Margaret W. is in the third tier with 51 papers. Other authors are in the fourth tier. The overall publication and collaboration trends among international authors show that a clear hierarchy has formed, but the overall centrality is low, indicating that collaboration among many authors remained limited. This suggests a need for increased collaboration in ciliopathy research. In contrast, Figure <xref rid="fig-0004" ref-type="fig">4</xref> delineates the microlevel collaborative patterns at the individual investigator level, revealing distinct research teams and key leading scholars.</p><table-wrap position="float" id="tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Top 10 institutions ranked by publication volume.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">No.</th><th align="center" rowspan="1" colspan="1">Publication volume</th><th align="center" rowspan="1" colspan="1">Centrality</th><th align="center" rowspan="1" colspan="1">Author</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">64</td><td align="center" rowspan="1" colspan="1">0.15</td><td align="center" rowspan="1" colspan="1">Omran, Heymut</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">58</td><td align="center" rowspan="1" colspan="1">0.12</td><td align="center" rowspan="1" colspan="1">Knowles, Michael R.</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">51</td><td align="center" rowspan="1" colspan="1">0.05</td><td align="center" rowspan="1" colspan="1">Leigh, Margaret W.</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">47</td><td align="center" rowspan="1" colspan="1">0</td><td align="center" rowspan="1" colspan="1">Lucas, Jane S.</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">43</td><td align="center" rowspan="1" colspan="1">0.05</td><td align="center" rowspan="1" colspan="1">Hogg, Claire</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="center" rowspan="1" colspan="1">39</td><td align="center" rowspan="1" colspan="1">0.01</td><td align="center" rowspan="1" colspan="1">Zariwala, Maimoona A.</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">27</td><td align="center" rowspan="1" colspan="1">0.1</td><td align="center" rowspan="1" colspan="1">Goutaki, Myrofora</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">26</td><td align="center" rowspan="1" colspan="1">0.03</td><td align="center" rowspan="1" colspan="1">Shoemark, Amelia</td></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="center" rowspan="1" colspan="1">25</td><td align="center" rowspan="1" colspan="1">0.01</td><td align="center" rowspan="1" colspan="1">Bush, Andrew</td></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">24</td><td align="center" rowspan="1" colspan="1">0.03</td><td align="center" rowspan="1" colspan="1">Olbrich, Heike</td></tr></tbody></table></table-wrap></sec><sec id="sec-0015"><title>3.5. Keyword Co‐Occurrence Analyses</title><p>Research hotspots are dynamic variables influenced by social development and scientific research. To a certain extent, they reflect the research interests of scholars within specific time periods and indicate the development status of a particular field. Using CiteSpace, a keyword co‐occurrence map for ciliopathy research from 2000 to 2024 was generated. The node type was set to “keyword,” the threshold was set to “Top = 5,” and the time interval was set to 1 year. The keyword co‐occurrence map in the field of ciliopathy research within WOS consists of 173 nodes and 220 edges (Figure <xref rid="fig-0005" ref-type="fig">5</xref>). The keyword with the highest centrality is “primary ciliary dyskinesia,” indicating a significant focus on PCD in international research. The Top 15 keywords, ranked in descending order of frequency, are “primary ciliary dyskinesia,” “mutations,” “children,” “diagnosis,” “cystic fibrosis,” “defects,” “disease,” “situs inversus,” “protein,” “dyskinesia,” “kartagener syndrome,” “gene,” “expression,” “lung function,” and “left right asymmetry.” These keywords show high co‐occurrence frequency with other keywords. Betweenness centrality is a key indicator for evaluating the importance of network nodes. In the keyword co‐occurrence network for ciliopathy research, keywords with higher centrality include “mutations” (0.46), “cystic fibrosis” (0.46), “situs inversus” (0.41), “children” (0.35), “kartagener syndrome” (0.19), “left right asymmetry” (0.18), and “dyskinesia” (0.1), indicating that mutations, cystic fibrosis, inversions, children, kartagener syndrome, left‐right asymmetry, and dyskinesia are significant research hotspots in the field of ciliopathies. Thus, the keyword co‐occurrence map (Figure <xref rid="fig-0005" ref-type="fig">5</xref>) effectively outlines the overall intellectual structure and pivotal conceptual hubs of the ciliopathy research landscape.</p><fig position="float" fig-type="Figure" id="fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>Keyword co‐occurrence map.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="BMRI-2026-9033339-g006.jpg"/></fig></sec><sec id="sec-0016"><title>3.6. Keyword Cluster Analysis</title><p>Building upon the keyword co‐occurrence map, clustering and timeline analysis of keywords can help us more clearly understand the current state of research and identify research hotspots in this field. While Figure <xref rid="fig-0005" ref-type="fig">5</xref> reveals the connections between keywords, the clustering analysis in Figure <xref rid="fig-0006" ref-type="fig">6</xref> organizes these connections into distinct, automatically generated thematic domains. Cluster analysis is performed using hierarchical clustering based on descending similarity, which intuitively displays the relationships between the articles.</p><fig position="float" fig-type="Figure" id="fig-0006" orientation="portrait"><label>Figure 6</label><caption><p>Keyword clustering map.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="BMRI-2026-9033339-g010.jpg"/></fig><p>The analysis of high‐frequency keywords reveals 12 main clusters. These clusters are sorted by the number of keywords, and the cluster names are derived from the keywords and the log‐likelihood ratio (LLR) algorithm. The cluster number is inversely proportional to the cluster size. The smaller the cluster number, the larger the cluster size and the more keywords it contains. The silhouette score, which measures the homogeneity within a cluster, is positively correlated with the consistency of the cluster members. A higher silhouette score indicates better homogeneity. The clustering results are shown in Figure <xref rid="fig-0006" ref-type="fig">6</xref>. The keyword cluster labels include “#0 nitric oxide,” “#1 male infertility,” “#2 of function mutations,” “#3 congenital heart disease,” “#4 kartagener syndrome,” “#5 gene,” “#6 cystic fibrosis,” “#7 cystic fibrosis bronchiectasis,” “#8 dyskinesia,” “#9 ketogenic,” “#10 primary ciliary dyskinesia,” and “#11 genetics.” The silhouette scores for all clusters are greater than 0.8, indicating high consistency and good homogeneity among the clusters. It can be seen that, in the field of ciliopathy research, the primary focus is on functional mutations, congenital heart disease, cystic fibrosis, dyskinesia, PCD, and genetics.</p></sec><sec id="sec-0017"><title>3.7. Keyword Timeline Analysis</title><p>The evolution of a field refers to its development and changes over time, helping scholars form a correct understanding of its historical progress. To explore the evolution of ciliopathy research, this study utilized a keyword co‐occurrence map with a timeline perspective. The time interval was set to 1 year, and a keyword timeline map of ciliopathy research hotspots from 2000 to 2024 was generated (Figure <xref rid="fig-0007" ref-type="fig">7</xref>). It helps to more clearly analyze the development and trends in this field.</p><fig position="float" fig-type="Figure" id="fig-0007" orientation="portrait"><label>Figure 7</label><caption><p>Keyword clustering timeline map.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="BMRI-2026-9033339-g009.jpg"/></fig><p>Vertical analysis of the timeline clustering reveals two main phases: The first stage (2000–2010) was the initial stage of ciliopathy research, which focused on areas such as children, Kartagener syndrome, disease, cystic fibrosis, mutations, and PCD fibrous sheath. The second stage (2010–2024) was the rapid development stage in ciliopathy research, with a shift toward studying mucociliary clearance disorder, functional mutations, maternal stress, transmission electron microscopy, and PCD.</p><p>In the horizontal analysis, around 2000, hot research keywords with high frequency were “primary ciliary dyskinesia,” “mutations,” “children,” “diagnosis,” “cystic fibrosis,” and “disease,” with numerous connections between these keywords. This indicates that during this period, research was highly concentrated on PCD, pathogenic mutations, children, disease diagnosis, cystic fibrosis, and related diseases, with the highest research intensity observed in these areas.</p></sec><sec id="sec-0018"><title>3.8. Keyword Burst Analysis</title><p>CiteSpace′s keyword burst detection function can analyze keywords that have undergone rapid changes in a short period and can also display the start and end years of the keyword and the burst intensity. This allows us to identify research hotspots from the perspective of keywords both in the past and present. The keyword burst analysis for ciliopathy research is shown in Figure <xref rid="fig-0008" ref-type="fig">8</xref>. According to burst intensity, the Top 5 burst keywords were “kartageners syndrome,” “immotile cilia,” “situs inversus,” “immotile cilia syndrome,” and “function mutations.” Overall, the research can be divided into three phases. From 2000 to 2013, the research hotspots were mainly focused on Kartagener syndrome, immotile cilia, immotile cilia syndrome, left–right asymmetry, abnormality, situs inversus, and genes, with Kartagener syndrome showing the highest burst intensity (27.29), indicating its significant activity in ciliopathy research. From 2013 to 2020, the focus shifted to ciliogenesis, function mutation, electron microscopy, congenital heart disease, and clinical features, with function mutations showing a high burst intensity (15.86), making it a prominent research area. According to the burst trend analysis up to 2024, current ongoing research hotspots include genetics, dynein, multiple morphological abnormalities, motile cilia, male infertility, variants, sperm flagella, and prevalence. These areas are expected to remain significant research directions in the coming years.</p><fig position="float" fig-type="Figure" id="fig-0008" orientation="portrait"><label>Figure 8</label><caption><p>Keyword burst map.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="BMRI-2026-9033339-g008.jpg"/></fig></sec><sec id="sec-0019"><title>3.9. Cross‐Tool Validation With VOSviewer</title><p>To address potential tool‐specific biases and enrich the analytical perspective, we replicated the keyword co‐occurrence analysis using VOSviewer software (Version 1.6.20). The same dataset of 1821 articles was imported into VOSviewer, employing a binary counting method for the keyword network. The resulting network map (Figure <xref rid="fig-0009" ref-type="fig">9</xref>) exhibited a high degree of structural consistency with the network generated by CiteSpace (Figure <xref rid="fig-0005" ref-type="fig">5</xref>). Core research domains, such as “PCD,” “mutations,” and “cystic fibrosis,” consistently emerged as the largest and most centrally connected nodes in both visualizations. Using the Bibliometrix tool to analyze authors′ publication trends over the years (Figure <xref rid="fig-0010" ref-type="fig">10</xref>), the results indicate that Omran, Knowles, Leigh, and Zariwala produced a higher volume of papers in 2013, while Bush, Hogg, and Nielsen achieved their peak output in 2017. Analysis of author productivity using Lotka′s law (Figure <xref rid="fig-0011" ref-type="fig">11</xref>) reveals that authors publishing a large number of papers constitute only a very small minority of all authors. The vast majority publish only one or a very small number of papers throughout their careers. This cross‐tool validation reinforces the robustness of our primary findings regarding the intellectual structure and key research hotspots in the ciliopathy field.</p><fig position="float" fig-type="Figure" id="fig-0009" orientation="portrait"><label>Figure 9</label><caption><p>Keyword network density map (VOSviewer).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-17" orientation="portrait" xlink:href="BMRI-2026-9033339-g007.jpg"/></fig><fig position="float" fig-type="Figure" id="fig-0010" orientation="portrait"><label>Figure 10</label><caption><p>Authors′ production over time map (Bibliometrix).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-19" orientation="portrait" xlink:href="BMRI-2026-9033339-g011.jpg"/></fig><fig position="float" fig-type="Figure" id="fig-0011" orientation="portrait"><label>Figure 11</label><caption><p>Author productivity analysis map (Bibliometrix).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-21" orientation="portrait" xlink:href="BMRI-2026-9033339-g005.jpg"/></fig></sec></sec><sec id="sec-0020"><title>4. Discussions</title><p>Ciliopathies are a type of genetic disease caused by structural and/or functional abnormalities of cilia. It primarily affects multiple systems, including the kidneys, lungs, and nasal epithelium [<xref rid="bib-0016" ref-type="bibr">16</xref>, <xref rid="bib-0017" ref-type="bibr">17</xref>]. Cilia play important physiological functions in the kidney, including participating in urine concentration, electrolyte balance, and acid–base regulation. Ciliary dysfunction often leads to kidney diseases [<xref rid="bib-0018" ref-type="bibr">18</xref>]. With the development of high‐throughput sequencing technology, researchers have gradually revealed the genetic basis of ciliopathies. For example, mutations in certain genes, such as the disruption of Dhcr7 and Insig1/2, can lead to abnormal kidney development and function, manifested as kidney disease [<xref rid="bib-0010" ref-type="bibr">10</xref>]. The main function of cilia in the lungs is to remove foreign matter and pathogens from the respiratory tract and maintain the cleanliness and patency of the respiratory tract. Abnormal ciliary function can lead to the occurrence of lung diseases, such as PCD [<xref rid="bib-0019" ref-type="bibr">19</xref>]. For diseases with abnormal ciliary function, such as PCD, researchers are exploring new treatments such as gene therapy. By repairing or replacing defective genes, the normal function of cilia can be restored, thereby improving the patient′s clinical symptoms [<xref rid="bib-0020" ref-type="bibr">20</xref>]. Cilia in the nasal epithelium are essential for maintaining the cleanliness and patency of the nasal cavity. Abnormal ciliary function can lead to the occurrence of nasal diseases, such as sinusitis [<xref rid="bib-0021" ref-type="bibr">21</xref>]. Studies have shown that ciliary dysfunction is one of the important causes of sinusitis. Impaired ciliary function leads to defective clearance of nasal secretions, thereby causing nasal diseases such as sinusitis [<xref rid="bib-0022" ref-type="bibr">22</xref>]. This study, to our knowledge, represents one of the first dedicated bibliometric analyses to map the knowledge structure and research trends in the ciliopathies field systematically. By employing CiteSpace, we have moved beyond a qualitative summary to provide a quantitative and visual synthesis of two decades of research. Our analysis not only corroborates known research areas but also objectively identifies the evolution of research foci (e.g., the shift from syndromic descriptions like Kartagener syndrome to molecular mechanisms like functional mutations and ciliogenesis), reveals underappreciated collaborative patterns (e.g., the high centrality of France despite lower volume and the isolated clusters within the author network), and highlights emergent frontiers (e.g., genetics, dynein, and male infertility) that are poised to define future research. This systematic mapping provides a significant advance by offering a foundational reference and an analytical framework that can help newcomers navigate the field, assist funding bodies in identifying promising areas, and stimulate collaborative opportunities among researchers from different regions and disciplines.</p><p>From 2000 to 2024, the overall publication volume exhibits a wave‐like upward trend, with a recent decline in the past 2 years. Between 2000 and 2015, the number of international publications remained relatively stable, showing a slow upward trend. However, from 2015 to 2022, the publication volume increased rapidly, rising from 67 articles in 2015 to 157 articles in 2022, reaching its peak in 2022. This rapid growth in publications has propelled the swift development of ciliopathy research, shifting the focus during this period toward areas such as mucociliary clearance disorder, functional mutations, maternal stress, transmission electron microscopy, and PCD. Functional mutations and PCD have emerged as key research hotspots. This shift indicates that ciliopathy research has transitioned from being relatively overlooked to becoming widely recognized. An analysis of international publication trends indicates that ciliopathy research is gradually increasing overall, signifying its rising importance in the scientific community.</p><p>In the field of ciliopathy research, the United States, England, and China are leading, not only in publication volume but also in the breadth of their collaborations. Researchers from the United States and China have cooperated to prove that the increase in DNA damage response is not inherent to ciliary defects and that Relitin plays a role in multiple processes in vertebrate development, including ciliary specificity and ciliary independence [<xref rid="bib-0023" ref-type="bibr">23</xref>]. Researchers from the United States and England have jointly pointed out that the diagnosis of PCD is complex and requires the integration of medical history, clinical manifestations, imaging, functional and structural analysis of motile cilia, and even genetic testing to make a clear diagnosis [<xref rid="bib-0024" ref-type="bibr">24</xref>]. Countries such as France, Germany, and Japan have also shown a high level of research activity in this field, indicating that these countries place significant emphasis on ciliopathy research. Furthermore, international cooperation and exchange play a crucial role in advancing the depth of ciliopathy research. In the institutional cooperation network, the University of North Carolina and its subsidiary institution, the University of North Carolina at Chapel Hill, have performed outstandingly, ranking among the top in publication volume. In addition, institutions such as the Institut National de la Sante et de la Recherche Medicale and the Royal Brompton Hospital have also played an important role in this field. The research of these institutions has not only promoted the development of the basic theory of ciliopathies but also provided critical evidence for the diagnosis and treatment of diseases.</p><p>In the author cooperation network, scholars such as Omran, Heymut and Knowles, Michael R. have become central figures in this field. These researchers and their teams have not only published numerous high‐quality papers but also advanced ciliopathy research through close collaboration and communication. For example, Omran, Heymut and Knowles, Michael R. have cooperated in studying the role of cilia in the formation of hydrocephalus [<xref rid="bib-0025" ref-type="bibr">25</xref>], novel pathogenic variations in DNAH5 associated with the clinical and genetic spectrum of PCD in the Arab population [<xref rid="bib-0026" ref-type="bibr">26</xref>], and the current and future treatment of PCD. Among them, in the current and future treatment of PCD, the researchers detailed the clinical research on PCD conducted so far and explored precision medicine methods for PCD, including gene therapy, mRNA transcription, and read‐through therapy [<xref rid="bib-0027" ref-type="bibr">27</xref>]. However, overall, the author cooperation network in the field of ciliopathies remains somewhat loose, with many authors collaborating infrequently. Therefore, more scholars should be encouraged to join the research on ciliopathies, strengthen cross‐disciplinary and cross‐field cooperation and communication, and jointly promote the prosperity and development of this field.</p><p>From the analysis of keyword co‐occurrence, clustering, and timeline, prior to 2010, the research on ciliopathies mainly focused on Kartagener syndrome, cystic fibrosis, mutation, and PCD. In recent years, the research hotspots have shifted toward functional mutations, congenital heart disease, cystic fibrosis, dyskinesia, PCD, and genetics. Our keyword salience and timeline analysis reveal that the term “Kartagener syndrome” exhibited its most pronounced outbreak intensity between 2000 and 2013, followed by a subsequent decline in its relative frequency of use. This bibliometric trend may be driven by two concurrent factors. First, reflecting the intrinsic evolution of scientific research, advancements in high‐throughput sequencing and functional genomics have shifted the research paradigm from broad descriptions of clinical syndromes toward detailed investigations of specific disease‐causing genes, molecular mechanisms, and cellular phenotypes. Consequently, more descriptive and etiologically directed terminology, such as “PCD” or nomenclature based on specific genetic defects, has gained increasing prevalence in scientific discourse. Secondly, regarding external regulatory shifts in medical nomenclature, as the reviewers astutely noted, there exists a growing international trend within the medical and genetics communities to move away from eponyms. Numerous academic bodies and nomenclature guidelines favor descriptive terms that directly reflect a disease′s pathophysiology, anatomical location, or genetic characteristics, thereby enhancing precision, universality, and cultural neutrality. Consequently, the widespread adoption of “PCD” as a descriptive term aligns with this broader disciplinary shift in norms. In summary, the interplay between intrinsic scientific refinement and extrinsic naming standardization has collectively reshaped the relative significance of the historical term “Kartagener syndrome” in the literature. This shift has propelled “PCD” and associated molecular terminology to become the mainstream vocabulary in contemporary research discourse. This is exemplified by the fact that, as our cluster analysis shows (#10 primary ciliary dyskinesia), there is no single gold standard, and diagnosis relies on a combination of tests [<xref rid="bib-0028" ref-type="bibr">28</xref>]. Furthermore, our burst detection (Figure <xref rid="fig-0008" ref-type="fig">8</xref>) identifies “genetics” and “variants” as strong, ongoing research frontiers. This data‐driven insight aligns with the growing emphasis on genetic testing and the discovery of new pathogenic genes (now over 50 [<xref rid="bib-0028" ref-type="bibr">28</xref>]), directly foreshadowing the application of novel genomic technologies. For instance, the functional genomic CRISPR‐Cas9 screen mentioned [<xref rid="bib-0029" ref-type="bibr">29</xref>] serves as a prime example of the kind of research that is propelling this trend identified by our analysis. This screen not only provides an unbiased tool for ciliopathies classification but also validates the link between ciliary signaling and congenital heart disease—another prominent hotspot (#3 congenital heart disease) identified in our clustering results. These research hotspots not only reflect the main directions of current ciliopathy research but also provide important references for the diagnosis and treatment of ciliopathies. For example, a study used phenotypic assessments derived from electronic health records (EHR) to diagnose ciliopathies using three online‐accessible rare disease diagnostic support systems (DSS) [<xref rid="bib-0030" ref-type="bibr">30</xref>]. In recent years, there has been an increasing number of studies on treatment strategies for ciliopathies, mainly including the use of antimicrobial drugs to control infection and oxygen therapy to relieve symptoms such as dyspnea. Studies have shown that targeted gene replacement can restore the morphology and function of olfactory cilia in olfactory sensory neurons and further reconstruct odor‐guided behavior in animals [<xref rid="bib-0031" ref-type="bibr">31</xref>]. Some studies have found that pharmacological intervention of the FGF‐PTH axis can be used as a potential treatment for craniofacial ciliopathies [<xref rid="bib-0032" ref-type="bibr">32</xref>]. In addition, keyword burst analysis also revealed keywords that have undergone significant changes in ciliopathy research in a short period of time. Keywords such as “kartageners syndrome” and “immotile cilia” became research hotspots in a specific period, which may be closely related to the research progress and clinical needs at that time. The ongoing research on keywords such as “genetics,” “dynein,” and “multiple morphological abnormality” indicates that these areas will continue to be the focus of ciliopathy research in the next few years.</p><p>Synthesizing the key findings from our bibliometric analysis, we can project several data‐driven future directions for ciliopathy research. The strong and ongoing burst strength of keywords such as “genetics,” “dynein,” “variants,” and “male infertility” unequivocally signals that the exploration of the genetic architecture and molecular mechanisms of ciliopathies will remain a central theme. This genetic focus naturally extends to the application of advanced gene‐editing technologies like CRISPR‐Cas9 for both functional validation and potential therapeutic exploration. Concurrently, the persistent significance of clusters related to “congenital heart disease” (#3) and the emergence of “male infertility” (#1) as a major cluster highlight that the pathogenesis and development of targeted interventions for these high‐impact clinical phenotypes will continue to be a priority. Furthermore, the timeline view and burst detection reveal a growing emphasis on specific ciliary subtypes, particularly “motile cilia” and “sperm flagella,” guiding the field toward more precise mechanistic studies. Future approaches combining whole‐exome sequencing with ultrastructural analysis of motile cilia or sperm flagella will enable precise etiological diagnosis and classification for each patient. Furthermore, by identifying specific signaling pathways and key proteins in motile cilia or sperm flagella, small‐molecule drugs can be designed to enhance ciliary beating function or regulate sperm motility. Therefore, based on our objective data, future research is poised to deepen its focus on (1) advanced genetics and gene editing, driven by the persistent burst strength of genetic keywords; (2) mechanistic studies of ciliary formation and function, encompassing structural components like dynein and specific motile cilia systems; and (3) phenotype‐targeted therapies, addressing both long‐standing and emerging clinical challenges identified in our cluster analysis, such as congenital heart disease and infertility. Finally, the relatively low overall centrality in the author collaboration network (Figure <xref rid="fig-0004" ref-type="fig">4</xref>) underscores the need for enhanced interdisciplinary and international cooperation to translate these insights into clinical advancements.</p></sec><sec id="sec-0021"><title>5. Limitations and Future Directions</title><p>It is important to acknowledge the limitations of this study. Firstly, our analysis was restricted to English‐language literature retrieved from the WOS database. This approach may have resulted in the omission of valuable research published in other languages (e.g., Chinese, German, or Japanese) or regional databases, potentially introducing a selection bias and limiting the comprehensiveness of our findings. Secondly, this study primarily utilized CiteSpace for its analytical framework. Although we conducted a cross‐validation of the keyword co‐occurrence network using VOSviewer, which confirmed the robustness of the main research themes, a more comprehensive integration of diverse bibliometric tools (e.g., Bibliometrix for performance analysis) in future research could uncover additional insights and offer complementary perspectives.</p><p>Beyond these methodological considerations, our findings also point to substantive gaps in the ciliopathy research landscape that present opportunities for future inquiry. Firstly, the strong burst strength of genetic keywords underscores that, despite significant progress, the full genetic architecture of ciliopathies remains incompletely characterized, and the functional validation of identified variants using tools like CRISPR‐Cas9 represents a major future frontier. Secondly, the identification of high‐impact clinical phenotypes like congenital heart disease and male infertility as persistent clusters highlights a translational gap; while these associations are well‐documented, the development of targeted, mechanism‐based therapies for these specific manifestations remains an unmet need and represents a critical direction for future research.</p><p>This study systematically revealed the hotspots and development trends in ciliopathy research through bibliometric and CiteSpace visualization analyses. As a type of genetic disease caused by structural and/or functional abnormalities of cilia, ciliopathies have increasingly become a hot topic in biomedical research in recent years. The research hotspots are mainly concentrated on functional mutations, congenital heart disease, cystic fibrosis, dyskinesia, PCD, and genetics. Analysis indicates that research in the field of ciliary diseases internationally exhibits a wave‐like upward trend, with institutions in the United States, the United Kingdom, and China leading in output. The outstanding performance of these institutions is often intrinsically linked to their core research teams. Future collaborative efforts should focus concurrently on establishing platforms between institutions and deepening networks among core researchers. Through co‐occurrence analysis of keywords, cluster analysis, timeline analysis, and outbreak analysis, this study not only captures the historical development of ciliopathy research but also projects possible future directions, such as genetics, dynein, and motile cilia, providing valuable references for further investigations in the field.</p></sec><sec id="sec-0022"><title>Author Contributions</title><p>Qian Dong and Jinhao Zhu: conceptualization, methodology, software, investigation, visualization, writing—original draft, and investigation. Huan Xu and Jiang Liu: conceptualization, writing—original draft, funding acquisition, and supervision. Qian Dong and Jinhao Zhu contributed equally to this work.</p></sec><sec id="sec-0024"><title>Funding</title><p>This study was funded by the Doctor Development Foundation of Lihuili Hospital (2022BSKY‐XH) and the Key Cultivating Discipline of Lihuili Hospital (2022‐P06).</p></sec><sec id="sec-0025"><title>Disclosure</title><p>All the authors in this study agreed to the publication of the manuscript.</p></sec><sec id="sec-0026"><title>Ethics Statement</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="sec-0027"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="sec-0023"><title>Acknowledgments</title><p>The authors have nothing to report.</p></ack><sec sec-type="data-availability" id="sec-0029"><title>Data Availability Statement</title><p>All data generated or analyzed during this study are included in this article. Further inquiries should be directed to the corresponding author.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Focșa</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Budișteanu</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bălgrădean</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Clinical and Genetic Heterogeneity of Primary Ciliopathies (Review)</article-title>, <source>International Journal of Molecular Medicine</source>. (<year>2021</year>) <volume>48</volume>, no. 3, <pub-id pub-id-type="doi">10.3892/ijmm.2021.5009</pub-id>, 34278440.<pub-id pub-id-type="pmcid">PMC8354309</pub-id><pub-id pub-id-type="pmid">34278440</pub-id></mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Reiter</surname>
+<given-names>J. F.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Leroux</surname>
+<given-names>M. R.</given-names>
+</string-name>, <article-title>Genes and Molecular Pathways Underpinning Ciliopathies</article-title>, <source>Nature Reviews Molecular Cell Biology</source>. (<year>2017</year>) <volume>18</volume>, no. 9, <fpage>533</fpage>–<lpage>547</lpage>, <pub-id pub-id-type="doi">10.1038/nrm.2017.60</pub-id>, 2-s2.0-85027985626, 28698599.<pub-id pub-id-type="pmid">28698599</pub-id>
+<pub-id pub-id-type="pmcid">PMC5851292</pub-id></mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Amack</surname>
+<given-names>J. D.</given-names>
+</string-name>, <article-title>Structures and Functions of Cilia During Vertebrate Embryo Development</article-title>, <source>Molecular Reproduction and Development</source>. (<year>2022</year>) <volume>89</volume>, no. 12, <fpage>579</fpage>–<lpage>596</lpage>, <pub-id pub-id-type="doi">10.1002/mrd.23650</pub-id>, 36367893.<pub-id pub-id-type="pmid">36367893</pub-id>
+<pub-id pub-id-type="pmcid">PMC9805515</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Anvarian</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mykytyn</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mukhopadhyay</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pedersen</surname>
+<given-names>L. B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Christensen</surname>
+<given-names>S. T.</given-names>
+</string-name>, <article-title>Cellular Signalling by Primary Cilia in Development, Organ Function and Disease</article-title>, <source>Nature Reviews Nephrology</source>. (<year>2019</year>) <volume>15</volume>, no. 4, <fpage>199</fpage>–<lpage>219</lpage>, <pub-id pub-id-type="doi">10.1038/s41581-019-0116-9</pub-id>, 2-s2.0-85061288084, 30733609.<pub-id pub-id-type="pmid">30733609</pub-id>
+<pub-id pub-id-type="pmcid">PMC6426138</pub-id></mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Engle</surname>
+<given-names>S. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bansal</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Antonellis</surname>
+<given-names>P. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Berbari</surname>
+<given-names>N. F.</given-names>
+</string-name>, <article-title>Cilia Signaling and Obesity</article-title>, <source>Seminars in Cell &amp; Developmental Biology</source>. (<year>2021</year>) <volume>110</volume>, <fpage>43</fpage>–<lpage>50</lpage>, <pub-id pub-id-type="doi">10.1016/j.semcdb.2020.05.006</pub-id>, 32466971.<pub-id pub-id-type="pmid">32466971</pub-id>
+<pub-id pub-id-type="pmcid">PMC8739279</pub-id></mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Chrystal</surname>
+<given-names>P. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lambacher</surname>
+<given-names>N. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Doucette</surname>
+<given-names>L. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bellingham</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schiff</surname>
+<given-names>E. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Noel</surname>
+<given-names>N. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tsiropoulou</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Casey</surname>
+<given-names>G. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhai</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nadolski</surname>
+<given-names>N. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Majumder</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tagoe</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>D’Esposito</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cordeiro</surname>
+<given-names>M. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Downes</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Clayton-Smith</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ellingford</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Genomics England Research Consortium</surname>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mahroo</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hocking</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cheetham</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Webster</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jansen</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Blacque</surname>
+<given-names>O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Allison</surname>
+<given-names>W. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Billie Au</surname>
+<given-names>P. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>MacDonald</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Arno</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Leroux</surname>
+<given-names>M. R.</given-names>
+</string-name>, <article-title>The Inner Junction Protein CFAP20 Functions in Motile and Non-Motile Cilia and Is Critical for Vision</article-title>, <source>Nature Communications</source>. (<year>2022</year>) <volume>13</volume>, no. 1, <pub-id pub-id-type="doi">10.1038/s41467-022-33820-w</pub-id>, 36329026.<pub-id pub-id-type="pmcid">PMC9633640</pub-id><pub-id pub-id-type="pmid">36329026</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Devlin</surname>
+<given-names>L. A.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Sayer</surname>
+<given-names>J. A.</given-names>
+</string-name>, <article-title>Renal Ciliopathies</article-title>, <source>Current Opinion in Genetics &amp; Development</source>. (<year>2019</year>) <volume>56</volume>, <fpage>49</fpage>–<lpage>60</lpage>, <pub-id pub-id-type="doi">10.1016/j.gde.2019.07.005</pub-id>, 2-s2.0-85070609123.<pub-id pub-id-type="pmid">31419725</pub-id>
+</mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Guo</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Su</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lu</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hang</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cao</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fu</surname>
+<given-names>Q.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Z.</given-names>
+</string-name>, <article-title>Role of Primary Cilia in Skeletal Disorders</article-title>, <source>Stem Cells International</source>. (<year>2022</year>) <volume>2022</volume>, no. 1, <elocation-id>6063423</elocation-id>, <pub-id pub-id-type="doi">10.1155/2022/6063423</pub-id>.<pub-id pub-id-type="pmid">35761830</pub-id>
+<pub-id pub-id-type="pmcid">PMC9233574</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Suciu</surname>
+<given-names>S. K.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Caspary</surname>
+<given-names>T.</given-names>
+</string-name>, <article-title>Cilia, Neural Development and Disease</article-title>, <source>Seminars in Cell &amp; Developmental Biology</source>. (<year>2021</year>) <volume>110</volume>, <fpage>34</fpage>–<lpage>42</lpage>, <pub-id pub-id-type="doi">10.1016/j.semcdb.2020.07.014</pub-id>, 32732132.<pub-id pub-id-type="pmid">32732132</pub-id>
+<pub-id pub-id-type="pmcid">PMC7855023</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Suzuki</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ogata</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yoshioka</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shim</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wassif</surname>
+<given-names>C. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Porter</surname>
+<given-names>F. D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Iwata</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Disruption of <italic toggle="yes">Dhcr 7</italic> and <italic toggle="yes">Insig 1/2</italic> in Cholesterol Metabolism Causes Defects in Bone Formation and Homeostasis Through Primary Cilium Formation</article-title>, <source>Bone Research</source>. (<year>2020</year>) <volume>8</volume>, no. 1, <pub-id pub-id-type="doi">10.1038/s41413-019-0078-3</pub-id>, 31934493.<pub-id pub-id-type="pmcid">PMC6946666</pub-id><pub-id pub-id-type="pmid">31934493</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chandrasekaran</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>D. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jeong</surname>
+<given-names>I. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>S. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liang</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bae</surname>
+<given-names>J. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Choi</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Maeng</surname>
+<given-names>J. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>M. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Park</surname>
+<given-names>S. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>M. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>H. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ro</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bae</surname>
+<given-names>Y. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Park</surname>
+<given-names>H. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Choi</surname>
+<given-names>E. Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Choi</surname>
+<given-names>S. Y.</given-names>
+</string-name>, <article-title>Wnt-PLC-IP3-Connexin-Ca2+ Axis Maintains Ependymal Motile Cilia in Zebrafish Spinal cord</article-title>, <source>Nature Communications</source>. (<year>2020</year>) <volume>11</volume>, no. 1, <pub-id pub-id-type="doi">10.1038/s41467-020-15248-2</pub-id>.<pub-id pub-id-type="pmcid">PMC7170879</pub-id><pub-id pub-id-type="pmid">32312952</pub-id></mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Edelman</surname>
+<given-names>H. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>McClymont</surname>
+<given-names>S. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tucker</surname>
+<given-names>T. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pineda</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Beer</surname>
+<given-names>R. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>McCallion</surname>
+<given-names>A. S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Parsons</surname>
+<given-names>M. J.</given-names>
+</string-name>, <article-title>SOX9 Modulates Cancer Biomarker and Cilia Genes in Pancreatic Cancer</article-title>, <source>Human Molecular Genetics</source>. (<year>2021</year>) <volume>30</volume>, no. 6, <fpage>485</fpage>–<lpage>499</lpage>, <pub-id pub-id-type="doi">10.1093/hmg/ddab064</pub-id>, 33693707.<pub-id pub-id-type="pmid">33693707</pub-id>
+<pub-id pub-id-type="pmcid">PMC8101357</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Modarage</surname>
+</string-name>, 
+<string-name name-style="western">
+<surname>Malik</surname>
+<given-names>S. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Goggolidou</surname>
+<given-names>P.</given-names>
+</string-name>, <article-title>Molecular Diagnostics of Ciliopathies and Insights Into Novel Developments in Diagnosing Rare Diseases</article-title>, <source>British Journal of Biomedical Science</source>. (<year>2022</year>) <volume>79</volume>, <elocation-id>10221</elocation-id>, <pub-id pub-id-type="doi">10.3389/bjbs.2021.10221</pub-id>, 35996505.<pub-id pub-id-type="pmid">35996505</pub-id>
+<pub-id pub-id-type="pmcid">PMC8915726</pub-id></mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Karanatsiou</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Misirlis</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Vlachopoulou</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Bibliometrics and Altmetrics Literature Review</article-title>, <source>Performance Measurement and Metrics</source>. (<year>2017</year>) <volume>18</volume>, no. 1, <fpage>16</fpage>–<lpage>27</lpage>, <pub-id pub-id-type="doi">10.1108/PMM-08-2016-0036</pub-id>, 2-s2.0-85017185977.</mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>W.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Lu</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>Visualization Analysis of Big Data Research Based on Citespace</article-title>, <source>Soft Computing</source>. (<year>2020</year>) <volume>24</volume>, no. 11, <fpage>8173</fpage>–<lpage>8186</lpage>, <pub-id pub-id-type="doi">10.1007/s00500-019-04384-7</pub-id>, 2-s2.0-85074054064.</mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Bustamante-Marin</surname>
+<given-names>X. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yin</surname>
+<given-names>W. N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sears</surname>
+<given-names>P. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Werner</surname>
+<given-names>M. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Brotslaw</surname>
+<given-names>E. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mitchell</surname>
+<given-names>B. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jania</surname>
+<given-names>C. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zeman</surname>
+<given-names>K. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rogers</surname>
+<given-names>T. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Herring</surname>
+<given-names>L. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Refabért</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Amselem</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Escudier</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Legendre</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Grubb</surname>
+<given-names>B. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Knowles</surname>
+<given-names>M. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zariwala</surname>
+<given-names>M. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ostrowski</surname>
+<given-names>L. E.</given-names>
+</string-name>, <article-title>Lack of GAS2L2 Causes PCD by Impairing Cilia Orientation and Mucociliary Clearance</article-title>, <source>American Journal of Human Genetics</source>. (<year>2019</year>) <volume>104</volume>, no. 2, <fpage>229</fpage>–<lpage>245</lpage>, <pub-id pub-id-type="doi">10.1016/j.ajhg.2018.12.009</pub-id>, 2-s2.0-85060113458, 30665704.<pub-id pub-id-type="pmid">30665704</pub-id>
+<pub-id pub-id-type="pmcid">PMC6372263</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Keiser</surname>
+<given-names>N. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cant</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sitaraman</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shoemark</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Limberis</surname>
+<given-names>M. P.</given-names>
+</string-name>, <article-title>Restoring Ciliary Function: Gene Therapeutics for Primary Ciliary Dyskinesia</article-title>, <source>Human Gene Therapy</source>. (<year>2023</year>) <volume>34</volume>, no. 17-18, <fpage>821</fpage>–<lpage>835</lpage>, <pub-id pub-id-type="doi">10.1089/hum.2023.102</pub-id>, 37624733.<pub-id pub-id-type="pmid">37624733</pub-id>
+</mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Barroso Gil</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Olinger</surname>
+<given-names>E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sayer</surname>
+<given-names>J. A.</given-names>
+</string-name>, <article-title>Molecular Genetics of Renal Ciliopathies</article-title>, <source>Biochemical Society Transactions</source>. (<year>2021</year>) <volume>49</volume>, no. 3, <fpage>1205</fpage>–<lpage>1220</lpage>, <pub-id pub-id-type="doi">10.1042/BST20200791</pub-id>.<pub-id pub-id-type="pmid">33960378</pub-id>
+</mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Ferraro</surname>
+<given-names>V. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Castaldo</surname>
+<given-names>R. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tonazzo</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zanconato</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Carraro</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Lung Function in Children With Primary Ciliary Dyskinesia</article-title>, <source>Children</source>. (<year>2023</year>) <volume>10</volume>, no. 2, <pub-id pub-id-type="doi">10.3390/children10020290</pub-id>, 36832419.<pub-id pub-id-type="pmcid">PMC9955480</pub-id><pub-id pub-id-type="pmid">36832419</pub-id></mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Suk</surname>
+<given-names>J. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>A. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Trehan</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schneider</surname>
+<given-names>C. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cebotaru</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Woodward</surname>
+<given-names>O. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Boylan</surname>
+<given-names>N. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Boyle</surname>
+<given-names>M. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lai</surname>
+<given-names>S. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Guggino</surname>
+<given-names>W. B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Hanes</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Lung Gene Therapy With Highly Compacted DNA Nanoparticles That Overcome the Mucus Barrier</article-title>, <source>Journal of Controlled Release</source>. (<year>2014</year>) <volume>178</volume>, <fpage>8</fpage>–<lpage>17</lpage>, <pub-id pub-id-type="doi">10.1016/j.jconrel.2014.01.007</pub-id>, 2-s2.0-84893359543, 24440664.<pub-id pub-id-type="pmid">24440664</pub-id>
+<pub-id pub-id-type="pmcid">PMC3951606</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>Z. Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>L. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ong</surname>
+<given-names>H. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ye</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>D. Y.</given-names>
+</string-name>, <article-title>Updated Epithelial Barrier Dysfunction in Chronic Rhinosinusitis: Targeting Pathophysiology and Treatment Response of Tight Junctions</article-title>, <source>Allergy</source>. (<year>2024</year>) <volume>79</volume>, no. 5, <fpage>1146</fpage>–<lpage>1165</lpage>, <pub-id pub-id-type="doi">10.1111/all.16064</pub-id>, 38372149.<pub-id pub-id-type="pmid">38372149</pub-id>
+</mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Naraghi</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Baghbanian</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Moharari</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Saghazadeh</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Improvement of Sinonasal Mucociliary Function by Endoscopic Sinus Surgery in Patients With Chronic Rhinosinusitis</article-title>, <source>American Journal of Otolaryngology</source>. (<year>2018</year>) <volume>39</volume>, no. 6, <fpage>707</fpage>–<lpage>710</lpage>, <pub-id pub-id-type="doi">10.1016/j.amjoto.2018.07.019</pub-id>, 2-s2.0-85051658505, 30131169.<pub-id pub-id-type="pmid">30131169</pub-id>
+</mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yuan</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cao</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kallakuri</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kishimoto</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>DiBella</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>Z.</given-names>
+</string-name>, <article-title>Reptin/Ruvbl 2 Is a Lrrc 6/Seahorse Interactor Essential for Cilia Motility</article-title>, <source>Proceedings of the National Academy of Sciences</source>. (<year>2013</year>) <volume>110</volume>, no. 31, <fpage>12697</fpage>–<lpage>12702</lpage>, <pub-id pub-id-type="doi">10.1073/pnas.1300968110</pub-id>, 2-s2.0-84881115556, 23858445.<pub-id pub-id-type="pmcid">PMC3732945</pub-id><pub-id pub-id-type="pmid">23858445</pub-id></mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Raidt</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Loges</surname>
+<given-names>N. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Olbrich</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wallmeier</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pennekamp</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H.</given-names>
+</string-name>, <article-title>Primary Ciliary Dyskinesia</article-title>, <source>La Presse Médicale</source>. (<year>2023</year>) <volume>52</volume>, no. 3, <elocation-id>104171</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.lpm.2023.104171</pub-id>.<pub-id pub-id-type="pmid">37516247</pub-id>
+</mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Wallmeier</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dallmayer</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H.</given-names>
+</string-name>, <article-title>The Role of Cilia for Hydrocephalus Formation</article-title>, <source>American Journal of Medical Genetics Part C: Seminars in Medical Genetics</source>. (<year>2022</year>) <volume>190</volume>, no. 1, <fpage>47</fpage>–<lpage>56</lpage>, <pub-id pub-id-type="doi">10.1002/ajmg.c.31972</pub-id>, 35470956.<pub-id pub-id-type="pmid">35470956</pub-id>
+</mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Al-Mutairi</surname>
+<given-names>D. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Alsabah</surname>
+<given-names>B. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pennekamp</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H.</given-names>
+</string-name>, <article-title>Novel Pathogenic Variants of <italic toggle="yes">DNAH5</italic> Associated With Clinical and Genetic Spectra of Primary Ciliary Dyskinesia in an Arab Population</article-title>, <source>Frontiers in Genetics</source>. (<year>2024</year>) <volume>15</volume>, <elocation-id>1396797</elocation-id>, <pub-id pub-id-type="doi">10.3389/fgene.2024.1396797</pub-id>, 39045318.<pub-id pub-id-type="pmid">39045318</pub-id>
+<pub-id pub-id-type="pmcid">PMC11264286</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Paff</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>K. G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Haarman</surname>
+<given-names>E. G.</given-names>
+</string-name>, <article-title>Current and Future Treatments in Primary Ciliary Dyskinesia</article-title>, <source>International Journal of Molecular Sciences</source>. (<year>2021</year>) <volume>22</volume>, no. 18, <pub-id pub-id-type="doi">10.3390/ijms22189834</pub-id>, 34575997.<pub-id pub-id-type="pmcid">PMC8470068</pub-id><pub-id pub-id-type="pmid">34575997</pub-id></mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Despotes</surname>
+<given-names>K. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zariwala</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Davis</surname>
+<given-names>S. D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ferkol</surname>
+<given-names>T. W.</given-names>
+</string-name>, <article-title>Primary Ciliary Dyskinesia: A Clinical Review</article-title>, <source>Cells</source>. (<year>2024</year>) <volume>13</volume>, no. 11, <pub-id pub-id-type="doi">10.3390/cells13110974</pub-id>.<pub-id pub-id-type="pmcid">PMC11171568</pub-id><pub-id pub-id-type="pmid">38891105</pub-id></mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Breslow</surname>
+<given-names>D. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hoogendoorn</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kopp</surname>
+<given-names>A. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Morgens</surname>
+<given-names>D. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Vu</surname>
+<given-names>B. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kennedy</surname>
+<given-names>M. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Han</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hess</surname>
+<given-names>G. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bassik</surname>
+<given-names>M. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>J. K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nachury</surname>
+<given-names>M. V.</given-names>
+</string-name>, <article-title>A CRISPR-Based Screen for Hedgehog Signaling Provides Insights Into Ciliary Function and Ciliopathies</article-title>, <source>Nature Genetics</source>. (<year>2018</year>) <volume>50</volume>, no. 3, <fpage>460</fpage>–<lpage>471</lpage>, <pub-id pub-id-type="doi">10.1038/s41588-018-0054-7</pub-id>, 2-s2.0-85042186917, 29459677.<pub-id pub-id-type="pmid">29459677</pub-id>
+<pub-id pub-id-type="pmcid">PMC5862771</pub-id></mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Faviez</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Garcelon</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zaidan</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Billot</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Petzold</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Faour</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Douillet</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rozet</surname>
+<given-names>J. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cormier-Daire</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Attié-Bitach</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lyonnet</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Saunier</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Burgun</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Objectivizing Issues in the Diagnosis of Complex Rare Diseases: Lessons Learned From Testing Existing Diagnosis Support Systems on Ciliopathies</article-title>, <source>BMC Medical Informatics and Decision Making</source>. (<year>2024</year>) <volume>24</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s12911-024-02538-8</pub-id>, 38789985.<pub-id pub-id-type="pmcid">PMC11127295</pub-id><pub-id pub-id-type="pmid">38789985</pub-id></mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Xie</surname>
+<given-names>C.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Martens</surname>
+<given-names>J. R.</given-names>
+</string-name>, <article-title>Potential Therapeutic Targets for Olfactory Dysfunction in Ciliopathies Beyond Single-Gene Replacement</article-title>, <source>Chemical Senses</source>. (<year>2021</year>) <volume>46</volume>, <elocation-id>bjab010</elocation-id>, <pub-id pub-id-type="doi">10.1093/chemse/bjab010</pub-id>, 33690843.<pub-id pub-id-type="pmid">33690843</pub-id>
+<pub-id pub-id-type="pmcid">PMC8349110</pub-id></mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cit-0032">
+<string-name name-style="western">
+<surname>Bonatto Paese</surname>
+<given-names>C. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chang</surname>
+<given-names>C. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kristeková</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Brugmann</surname>
+<given-names>S. A.</given-names>
+</string-name>, <article-title>Pharmacological Intervention of the FGF–PTH Axis as a Potential Therapeutic for Craniofacial Ciliopathies</article-title>, <source>Disease Models &amp; Mechanisms</source>. (<year>2022</year>) <volume>15</volume>, no. 8, <elocation-id>dmm049611</elocation-id>, <pub-id pub-id-type="doi">10.1242/dmm.049611</pub-id>, 35818799.<pub-id pub-id-type="pmid">35818799</pub-id>
+<pub-id pub-id-type="pmcid">PMC9403750</pub-id></mixed-citation></ref></ref-list><app-group><app id="app-0001" content-type="Appendix"><label>Appendix A</label><title>Detailed Search Strategy for Web of Science</title><p>The following search query was executed on the Web of Science Core Collection on July 27, 2024, to retrieve literature for this bibliometric analysis. The strategy combines Medical Subject Headings (MeSH) terms, synonyms, abbreviations, and emerging keywords related to ciliopathies using the Boolean “OR” operator within the topic field (TS).</p><p>Search query:</p><p>TS=(</p><p>(“ciliopath”) OR</p><p>(“primary ciliary dyskinesia” OR “PCD”) OR</p><p>(“kartagener syndrome”) OR</p><p>(“ciliary motility disorder” OR “immotile cilia syndrome”) OR</p><p>(“ciliary disorder” OR “ciliary dysfunction”) OR</p><p>(“motile cilia defect”) OR</p><p>(“sperm flagella variant∗”)</p><p>)</p><p>Refinements:</p><p>Indexes: SCI‐EXPANDED, SSCI, A&amp;HCI, CPCI‐S, CPCI‐SSH, and ESCI.</p><p>Time span: all years (2000–2024, as of the search date).</p><p>Document types: article or review.</p><p>Language: English.</p></app></app-group></back></article>

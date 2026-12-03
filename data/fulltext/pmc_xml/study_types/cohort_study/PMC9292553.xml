@@ -1,0 +1,446 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul25702" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9292553</article-id><article-id pub-id-type="pmcid-ver">PMC9292553.1</article-id><article-id pub-id-type="pmcaid">9292553</article-id><article-id pub-id-type="pmcaiid">9292553</article-id><article-id pub-id-type="pmid">34570949</article-id><article-id pub-id-type="doi">10.1002/ppul.25702</article-id><article-id pub-id-type="publisher-id">PPUL25702</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>ORIGINAL ARTICLES</subject><subj-group subj-group-type="heading"><subject>Diagnostic Testing</subject></subj-group></subj-group></article-categories><title-group><article-title>Feasibility of nasal NO screening in healthy newborns</article-title><alt-title alt-title-type="left-running-head">BUECHEL <sc>et al.</sc>
+</alt-title></title-group><contrib-group><contrib id="ppul25702-cr-0001" contrib-type="author"><name name-style="western"><surname>Buechel</surname><given-names initials="F">Flurina</given-names></name><degrees>MD</degrees><xref rid="ppul25702-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul25702-cr-0002" contrib-type="author"><name name-style="western"><surname>Usemann</surname><given-names initials="J">Jakob</given-names></name><degrees>MD, PhD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9987-2866</contrib-id><xref rid="ppul25702-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul25702-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul25702-cr-0003" contrib-type="author"><name name-style="western"><surname>Aline</surname><given-names initials="A">A.</given-names></name><degrees>MD</degrees><xref rid="ppul25702-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul25702-cr-0004" contrib-type="author"><name name-style="western"><surname>Salfeld</surname><given-names initials="P">Peter</given-names></name><degrees>MD</degrees><xref rid="ppul25702-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul25702-cr-0005" contrib-type="author"><name name-style="western"><surname>Moeller</surname><given-names initials="A">Alexander</given-names></name><degrees>MD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7284-4251</contrib-id><xref rid="ppul25702-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul25702-cr-0006" contrib-type="author" corresp="yes"><name name-style="western"><surname>Jung</surname><given-names initials="A">Andreas</given-names></name><degrees>MD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3505-6691</contrib-id><xref rid="ppul25702-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>andreas.jung@kispi.uzh.ch</email></address></contrib></contrib-group><aff id="ppul25702-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Division of Respiratory Medicine &amp; Children's Research Centre</named-content>
+<institution>University Children's Hospital Zurich</institution>
+</aff><aff id="ppul25702-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>University Children's Hospital Basel</institution>
+<city>Basel</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="ppul25702-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Kantonsspital Muensterlingen</institution>
+<city>Münsterlingen</city>
+<country country="CH">Switzerland</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold> Andreas Jung, Division of Respiratory Medicine &amp; Children's Research Centre, University Children's Hospital Zurich, Steinwiesstrasse 75, 8032 Zurich, Switzerland.<break/>
+Email: <email>andreas.jung@kispi.uzh.ch</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>01</day><month>10</month><year>2021</year></pub-date><pub-date pub-type="ppub"><month>1</month><year>2022</year></pub-date><volume>57</volume><issue seq="270">1</issue><issue-id pub-id-type="pmc-issue-id">412625</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v57.1</issue-id><fpage>231</fpage><lpage>238</lpage><history><date date-type="rev-recd"><day>10</day><month>9</month><year>2021</year></date><date date-type="received"><day>20</day><month>10</month><year>2020</year></date><date date-type="accepted"><day>20</day><month>9</month><year>2021</year></date></history><pub-history><event event-type="pmc-release"><date><day>18</day><month>07</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>20</day><month>07</month><year>2022</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-08-09 16:25:31.577"><day>09</day><month>08</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2021 The Authors. <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-57-231.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-57-231.pdf"/><abstract><title>Abstract</title><sec id="ppul25702-sec-0010"><title>Background</title><p>Nasal nitric oxide (nNO) measurement is recommended as a first line screening test for primary ciliary dyskinesia (PCD). While reliable velum‐ and non‐velum‐closure techniques exist for preschool children and older individuals, no data are available for neonates.</p></sec><sec id="ppul25702-sec-0020"><title>Aims</title><p>To determine feasibility of nNO screening and nNO concentration in healthy newborns in the first week of life.</p></sec><sec id="ppul25702-sec-0030"><title>Methods</title><p>Nasal NO was analyzed in tidal breathing during natural sleep using a CLD‐88 sp NO analyzer (chemoluminescence sensor) and a NIOX MINO (electrochemical sensor). Test success and nNO concentration were determined and compared between the two devices.</p></sec><sec id="ppul25702-sec-0040"><title>Results</title><p>Nasal NO was measured in 62 healthy neonates within the first week of life. Feasibility of nNO measurement was 100% for at least one nostril and 85.5% for both nostrils using the chemoluminescence device, but significantly lower with the electrochemical device (85.5% and 53.2%; <italic toggle="yes">p</italic> &lt; .001). Median nNO concentration was 38 ppb (interquartile range, 27–55; range, 9–100) with the ECOMEDICS device and 23 (15–33, 8–59) with the NIOX MINO (<italic toggle="yes">p</italic> &lt; .001), with a trend towards higher values for older subjects. None of the subjects exceeded nNO levels of 100 ppb.</p></sec><sec id="ppul25702-sec-0050"><title>Conclusion</title><p>Measurement of nNO using a chemoluminescence device is highly feasible in newborns during natural sleep. However, nNO levels are considerably lower compared to the published data for older individuals and in the range of a PCD reference group of infants between 4 and 8 weeks of age, potentially resulting in a great overlap with subjects with PCD in this age group. Therefore, screening for PCD using nasal NO might not be useful in the first week of life. Upon clinical suspicion, other diagnostic tests such as high‐speed video analysis of the cilia should be applied.</p></sec></abstract><kwd-group><kwd id="ppul25702-kwd-0001">chemoluminescence</kwd><kwd id="ppul25702-kwd-0002">electrochemical sensor</kwd><kwd id="ppul25702-kwd-0003">nasal nitric oxide</kwd><kwd id="ppul25702-kwd-0004">newborns</kwd><kwd id="ppul25702-kwd-0005">primary ciliary dyskinesia</kwd><kwd id="ppul25702-kwd-0006">screening</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Zurich University/Switzerland</funding-source></award-group><award-group id="funding-0002"><funding-source>Stallergens/Switzerland</funding-source></award-group><award-group id="funding-0003"><funding-source>Aerocrine/Sweden</funding-source></award-group></funding-group><counts><fig-count count="3"/><table-count count="3"/><page-count count="8"/><word-count count="5623"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>January 2022</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.1.7 mode:remove_FC converted:18.07.2022</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ppul25702-cit-0021">
+<string-name name-style="western">
+<surname>Buechel</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Usemann</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aline</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Salfeld</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moeller</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jung</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Feasibility of nasal NO screening in healthy newborns</article-title>. <source>Pediatric Pulmonology</source>. <year>2022</year>;<volume>57</volume>:<fpage>231</fpage>‐<lpage>238</lpage>. <pub-id pub-id-type="doi">10.1002/ppul.25702</pub-id>
+<pub-id pub-id-type="pmid">34570949</pub-id><pub-id pub-id-type="pmcid">PMC9292553</pub-id></mixed-citation>
+</p></notes></front><body><def-list list-content="abbreviations"><title>Abbreviations</title><def-item><term>HSVA</term><def><p>high‐speed video analysis of ciliary beating</p></def></def-item><def-item><term>IF</term><def><p>immunofluorescence labeling of ciliary proteins</p></def></def-item><def-item><term>nNO</term><def><p>nasal nitric oxide</p></def></def-item><def-item><term>PCD</term><def><p>primary ciliary dyskinesia</p></def></def-item><def-item><term>TEM</term><def><p>transmission electron microscopy</p></def></def-item></def-list><sec id="ppul25702-sec-0060"><label>1</label><title>INTRODUCTION</title><p>Primary ciliary dyskinesia (PCD) is a rare, mostly autosomal recessive disease caused by a range of ultra‐structural or functional defects in the respiratory cilia.<xref rid="ppul25702-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="ppul25702-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="ppul25702-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Clinical presentation of PCD can be apparent as early as during the neonatal period, with some patients experiencing airway symptoms from the time of birth. Symptoms may be caused by the retention of secretion due to reduced mucociliary clearance and range in severity from neonatal rhinorrhea and mild, transient tachypnoea to significant neonatal respiratory distress requiring prolonged respiratory assistance.<xref rid="ppul25702-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="ppul25702-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="ppul25702-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Persistent wet cough, recurrent chest infections leading to bronchiectasis, chronic rhinitis and recurrent otitis media with hearing impairment are common.<xref rid="ppul25702-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> In approximately 50% of the cases organ laterality defects occur.<xref rid="ppul25702-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="ppul25702-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+</p><p>Early diagnosis is important to avoid subjecting the patient to unnecessary diagnostic testing for differential diagnoses and is crucial for starting immediate and adequate therapy.<xref rid="ppul25702-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Although curative treatment for PCD is not available, early and consequent treatment helps patients to maintain lung function, prevents complications and improves quality of life. Furthermore, diagnosis allows genetic counseling for the family. For these reasons, a reliable screening test at neonatal age to detect children at risk would be desirable.</p><p>Measurement of nasal nitric oxide (nNO) is the recommended screening tool for PCD by the European Respiratory Society (ERS) and the American Thoracic Society (ATS) from the age of 5 years.<xref rid="ppul25702-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="ppul25702-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Nasal NO has been shown to have good sensitivity and specificity when testing for PCD, but is not accepted as a diagnostic tool on its own.<xref rid="ppul25702-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Nasal NO levels in patients with PCD are low (&lt;77 nl/min when performed by exhalation against resistance), compared to normal values (mean, 287 nl/min; range, 125–867 nl/min), therefore nNO can be a useful test for PCD if performed correctly.<xref rid="ppul25702-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> Another meta‐analysis reported a mean ± SD nNO level of 19 ± 18.6 nl/min in PCD and 265 ± 118.9 nl/min in healthy controls.<xref rid="ppul25702-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> As the output of nNO value depends on the device, study population and screening setting, to date no generally accepted cut‐off values are available for nNO measurement performed via tidal breathing techniques. The measurements should be done using a chemoluminescence analyzer applying a velum‐closure technique, for which the most data on reliability and validity exist.<xref rid="ppul25702-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="ppul25702-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="ppul25702-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> If a chemoluminescence device is unavailable, devices with electrochemical sensors can be used.<xref rid="ppul25702-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="ppul25702-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> When PCD is suspected clinically and/or as a result of nNO screening, confirmation of the diagnosis requires a combined approach, including high‐speed video analysis of ciliary beating (HSVA), transmission electron microscopy (TEM), genotyping and immunofluorescence labeling of ciliary proteins (IF).<xref rid="ppul25702-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="ppul25702-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> However, none of these methods can serve as a screening tool because of high costs and low availability outside of specialized centres.</p><p>Measurement by a chemoluminescence analyzer during velum closure is seen as the “gold standard” for nNO measurement but is obviously not feasible in young children, as velum closure needs the cooperation of the patient during breath hold or expiration against resistance.<xref rid="ppul25702-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Handheld devices with electrochemical sensors facilitate measurement for a broader application in the in‐ and outpatient setting, have been shown to be useful in clinical studies with good sensitivity and specificity and could potentially serve for widespread screening for PCD.<xref rid="ppul25702-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="ppul25702-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> However, these devices have not been systematically tested and validated in newborns and infants.</p><p>In patients under the age of 5 years, measurements can be completed during tidal breathing with minimal cooperation, but may be less discriminative.<xref rid="ppul25702-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="ppul25702-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> Previous studies have shown that nNO values differ significantly between the velum‐closure technique and the tidal breathing method. In tidal breathing, contamination of nNO samples with lower airway gas leads to lower NO values. velum closure in resistor measurements samples mainly sinu‐nasal NO leading to higher values than tidal breathing and has higher specificity and reproducibility.<xref rid="ppul25702-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> While reliable velum‐closure and non‐velum‐closure techniques are now available from the age of 2.5 years, there are no studies on the feasibility of these techniques for younger patients.<xref rid="ppul25702-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> In addition, there are scarce data available on diagnostic cut‐off values of nNO for children under two years of life.<xref rid="ppul25702-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+</p><p>The aims of this study were to evaluate the feasibility of nasal NO measurement in healthy neonates within the first week of life, to determine nasal NO concentration in this specific age group and to compare measurements between a chemoluminescence device and an electrochemical sensor device.</p></sec><sec sec-type="methods" id="ppul25702-sec-0070"><label>2</label><title>METHODS</title><sec id="ppul25702-sec-0080"><label>2.1</label><title>Study design</title><p>This was a multicentre, prospective, cross‐sectional study in a healthy reference population. Measurements were performed at the Children's University Hospital Zurich and at the Cantonal Hospital Muensterlingen, Switzerland. The study was approved by the local ethics committee. The Declaration of Helsinki and the international rules for Good Clinical Practice were applied and written informed consent was obtained by all parents or legal guardians. Nasal NO measurements were performed under the terms of the guidelines of the ATS, ERS and PCD Foundation.<xref rid="ppul25702-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="ppul25702-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="ppul25702-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+</p></sec><sec id="ppul25702-sec-0090"><label>2.2</label><title>Subjects</title><p>Measurements were done in respiratory healthy neonates within the 1st week of life who were hospitalized at the maternity ward or neonatal ward after birth. Exclusion criteria were prematurity, neonatal infection or evidence for any inborn diseases. Patients requiring intensive care, oxygen or respiratory support were also excluded. A small clinical reference group of infants with PCD between the age of 4 and 8 weeks was also included. PCD had been confirmed in all subjects by high‐speed video analysis of the cilia beating pattern, immunofluorescence staining of the ciliary proteins and/or genetic mutations analysis, according to international recommendations.<xref rid="ppul25702-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="ppul25702-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="ppul25702-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+</p></sec><sec id="ppul25702-sec-0100"><label>2.3</label><title>Equipment and sampling technique</title><p>Nasal NO measurements were performed using a CLD‐88 sp NO analyzer (Eco Medics) and a NIOX MINO (Aerocrine). The CLD‐88 device uses chemoluminescence for NO determination and provides real‐time display of the NO curve on the screen at a sampling rate of 5.5 ml/s (0.30 L/min) with a lower detection limit of 0.06 ppb. Measurements were conducted in tidal breathing until the value stabilized around a virtual plateau, for a minimum of 5 s. Maximum stable peaks over a minimum of 5 s were averaged and recorded as nNO concentration for each nostril. The device was regularly calibrated according to the recommendation of the manufacturer. Ambient NO was captured at each measurement. The NIOX MINO makes use of an electrochemical sensor and the collected sample is buffered before analysis. The device represents the result as a screen output after approximately 45 s (sampling rate 5.0 ml/s equal 0.33 L/min), with a lower detection limit of 1.0 ppb. Only a complete, uninterrupted sampling throughout the required time leads to a successful test.<xref rid="ppul25702-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+</p></sec><sec id="ppul25702-sec-0110"><label>2.4</label><title>Nasal NO measurements</title><p>To achieve best possible standardization, obtain reliable values and facilitate measurements, nNO was assessed during tidal breathing in natural sleep. A complete nNO test consisted of two measurements. To control for possible functional or morphological differences, one measurements was performed in both nostrils. If results differed by more than 20%, a third measurement was performed at the nostril with the higher initial NO value. As unilateral nasal secretion such as remnants of the amniotic fluid may occur in neonates within the 1st days of life and can lead to false low NO values, the highest NO value was used for analysis. A synthetic olive with a central lumen was placed tightly in one nostril and connected with a tube to the NO analyzer. The other nostril remained unblocked. After placement of the olive, air was then withdrawn from the nostril by suction at the predefined sampling rate. All study subjects were measured with both analyzers in random order. Subjects with PCD received nNO testing only with the CLD‐88 sp NO analyzer during their routine clinical diagnostic assessment, following the same protocol. Test success, nNO concentration in ppb, age, length, weight, sex, gestational age, and birth weight were recorded. NO production rate in nl/min were calculated as NO concentration multiplied with NO sampling rate for both devices.<xref rid="ppul25702-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="ppul25702-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="ppul25702-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+</p></sec><sec id="ppul25702-sec-0120"><label>2.5</label><title>Statistical analysis</title><p>It was calculated using STATA software (Version 15.1; StataCorporation) and SPSS 24 (IBM). Median and interquartile ranges were reported and nNO values of the different devices were compared using the Wilcoxon matched‐pairs signed‐rank test. nNO at different time points was compared with the Mann–Whitney test. To achieve normal distribution, nNO values were log‐transformed and for regression analysis, results are shown as exponentiation coefficient with 95% confidence interval (CI). We studied the association between age at testing and nNO values with a univariable linear regression model. The agreement of the nNO measurements between the two devices was assessed graphically by the Bland–Altman method. With the Bland–Altman method, we calculated the upper and lower limits of agreement between the two nNO values measured with the different devices (mean difference ±1.96 SD of differences between devices).</p></sec></sec><sec sec-type="results" id="ppul25702-sec-0130"><label>3</label><title>RESULTS</title><sec id="ppul25702-sec-0140"><label>3.1</label><title>Participants</title><p>In total, 62 healthy subjects (35 females, 56.5%) aged between 1 and 6 days of life were enrolled. Patient characteristics are depicted in Table <xref rid="ppul25702-tbl-0001" ref-type="table">1</xref>. The clinical PCD reference group consisted of six individuals with confirmed PCD between the age of 4–8 weeks (Table <xref rid="ppul25702-tbl-0002" ref-type="table">2</xref>).</p><table-wrap position="float" id="ppul25702-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Clinical characteristics of the study participants</p></caption><table frame="below" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><thead><tr style="border-bottom:solid 1px #000000" valign="bottom"><th align="left" valign="bottom" rowspan="1" colspan="1">Sex (female)</th><th align="left" valign="bottom" rowspan="1" colspan="1">35 (56.5%)</th></tr></thead><tbody valign="top"><tr><td valign="top" rowspan="1" colspan="1">Gestational age at birth (weeks)</td><td align="left" valign="top" rowspan="1" colspan="1">39 (38, 40) (37–41)</td></tr><tr><td valign="top" rowspan="1" colspan="1">Weight at birth (g)</td><td align="left" valign="top" rowspan="1" colspan="1">3320 (2960, 3700) (2050–5150)</td></tr><tr><td valign="top" rowspan="1" colspan="1">Weight at measurement (g)</td><td align="left" valign="top" rowspan="1" colspan="1">3130 (2840, 3350) (1940–4900)</td></tr><tr><td valign="top" rowspan="1" colspan="1">Length at measurement (cm)</td><td align="left" valign="top" rowspan="1" colspan="1">50 (48, 51) (40–54)</td></tr><tr><td valign="top" rowspan="1" colspan="1">Age at measurement (days)</td><td align="left" valign="top" rowspan="1" colspan="1">3 (2, 3) (1–6)</td></tr></tbody></table><table-wrap-foot><fn id="ppul25702-tbl1-note-0001"><p>
+<italic toggle="yes">Note</italic>: Numbers are given as n (%) or median (interquartile range) (range).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="ppul25702-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Nasal NO values assessed by CLD‐88 sp NO analyzer during a routine clinical assessment for infants with confirmed primary ciliary dyskinesia between 4 and 8 weeks of life</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000" valign="bottom"><th align="left" valign="bottom" rowspan="1" colspan="1">Sex</th><th align="left" valign="bottom" rowspan="1" colspan="1">Age (weeks)</th><th align="left" valign="bottom" rowspan="1" colspan="1">nNO (ppb)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Median nNO (ppb)</th></tr></thead><tbody valign="top"><tr><td valign="top" rowspan="1" colspan="1">F</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4</td><td align="char" char="." valign="top" rowspan="1" colspan="1">34</td><td align="char" char="." valign="top" rowspan="1" colspan="1">36</td></tr><tr><td valign="top" rowspan="1" colspan="1">F</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4</td><td align="char" char="." valign="top" rowspan="1" colspan="1">9</td><td align="char" char="." valign="top" rowspan="1" colspan="1"/></tr><tr><td valign="top" rowspan="1" colspan="1">F</td><td align="char" char="." valign="top" rowspan="1" colspan="1">5</td><td align="char" char="." valign="top" rowspan="1" colspan="1">38</td><td align="char" char="." valign="top" rowspan="1" colspan="1"/></tr><tr><td valign="top" rowspan="1" colspan="1">M</td><td align="char" char="." valign="top" rowspan="1" colspan="1">7</td><td align="char" char="." valign="top" rowspan="1" colspan="1">47</td><td align="char" char="." valign="top" rowspan="1" colspan="1"/></tr><tr><td valign="top" rowspan="1" colspan="1">M</td><td align="char" char="." valign="top" rowspan="1" colspan="1">8</td><td align="char" char="." valign="top" rowspan="1" colspan="1">22</td><td align="char" char="." valign="top" rowspan="1" colspan="1"/></tr><tr><td valign="top" rowspan="1" colspan="1">M</td><td align="char" char="." valign="top" rowspan="1" colspan="1">8</td><td align="char" char="." valign="top" rowspan="1" colspan="1">62</td><td align="char" char="." valign="top" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot><fn id="ppul25702-tbl2-note-0001"><p>Abbreviation: nNO,;.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="ppul25702-sec-0150"><label>3.2</label><title>Feasibility and test success</title><p>For the chemoluminescence device, nNO measurements in at least one nostril were successful in all 62 neonates (100%) (Table <xref rid="ppul25702-tbl-0003" ref-type="table">3</xref>). In 53 (85.5%) of the cases, nNO measurements in both nostrils was successful. A third measurement was performed in 13 of the 53 (24.5%) of the neonates. The highest NO value was used for analysis. Sampling duration was between 5 and 15 s, but never exceeded 20 s. No technical errors occurred, and measurements could also be completed if the subjects awakened during the measurement, as long as they remained breathing calmly. NO measurement was terminated once the subject started crying or became agitated, as this usually lead to a high risk of disconnecting the olive from the nostril.</p><table-wrap position="float" id="ppul25702-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Comparison of test success for nNO measurements using the chemoluminescence device (CLD‐88 sp NO analyzer) and the electrochemical device (NIOX MINO)</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000" valign="bottom"><th align="left" valign="bottom" rowspan="1" colspan="1">Test success (n, %)</th><th align="left" valign="bottom" rowspan="1" colspan="1">CLD‐88 sp NO analyzer</th><th align="left" valign="bottom" rowspan="1" colspan="1">NIOX MINO</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody valign="top"><tr><td valign="top" rowspan="1" colspan="1">At least one nostril</td><td align="left" valign="top" rowspan="1" colspan="1">62 (100)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">53 (85.5)</td><td align="left" valign="top" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td valign="top" rowspan="1" colspan="1">Both nostrils</td><td align="left" valign="top" rowspan="1" colspan="1">53 (85.5)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">33 (53.2)</td><td align="left" valign="top" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td valign="top" rowspan="1" colspan="1">Failure due to technical problems</td><td align="left" valign="top" rowspan="1" colspan="1">  0</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">6 (9.7)</td><td align="left" valign="top" rowspan="1" colspan="1">NA</td></tr><tr><td valign="top" rowspan="1" colspan="1">Failure due to awakening/agitation</td><td align="left" valign="top" rowspan="1" colspan="1">  0</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3 (4.8)</td><td align="left" valign="top" rowspan="1" colspan="1">NA</td></tr><tr><td valign="top" rowspan="1" colspan="1">Sampling time (s)</td><td align="left" valign="top" rowspan="1" colspan="1">Individual (5–20)</td><td align="left" valign="top" rowspan="1" colspan="1">Fixed (45)</td><td align="left" valign="top" rowspan="1" colspan="1">NA</td></tr></tbody></table><table-wrap-foot><fn id="ppul25702-tbl3-note-0001"><p>
+<italic toggle="yes">Note</italic>: Numbers are given as <italic toggle="yes">n</italic> (%). Data were compared using <italic toggle="yes">χ</italic>
+<sup>2</sup> and Mann–Whitney <italic toggle="yes">U</italic> test.</p></fn><fn id="ppul25702-tbl3-note-0002"><p>Abbreviations: NA, not assessed; nNO,;.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>For the electrochemical device, nNO measurements were successful in 53 cases (85.5%) (Table <xref rid="ppul25702-tbl-0003" ref-type="table">3</xref>). Only 33 (53.2%) of the subjects had successful measurement for both nostrils. A third measurement was necessary in 13 individuals (39.4% of 33 subjects) when values for both nostrils differed &gt;20%. Nasal NO results were not available in six children because of technical problems with the electrochemical device (continuous error messages due to interruption of the sampling flow as a result of nasal tidal breathing). In the remaining three subjects, nNO measurement was terminated due to the subject awakening with subsequent agitation. Consequently, success rate differed significantly between the two devices, with a higher success for the chemoluminescence device (<italic toggle="yes">p</italic> &lt; .001).</p></sec><sec id="ppul25702-sec-0160"><label>3.3</label><title>Nasal NO concentration in healthy newborns</title><p>Median nNO concentration for the chemoluminescence device was 38 ppb (interquartile range [IQR], 27, 55; range, 9–100) and thus considerably lower than the published reference values for older healthy children. Nasal NO did not exceed 100 ppb in any of the children; 42 subjects (67.7%) had NO levels below 50 ppb. Ambient air was at a constant stable level of 5.0 ppb (3.6, 6.2). The electrochemical sensor device showed even lower results with a median nNO concentration of 23 ppb (IQR, 15, 33.5; range, 8–59). All but one subject had values &lt;50 ppb. NO concentration was significantly lower compared to the chemoluminescence device (<italic toggle="yes">p</italic> &lt; .001; Figure <xref rid="ppul25702-fig-0001" ref-type="fig">1A</xref>). The distribution of all nNO values for both devices is depicted in Figure <xref rid="ppul25702-fig-0001" ref-type="fig">1B</xref>. For sampling rate corrected nNO production rate, differences between devices were comparable to nNO concentration. NO was 12.5 nl/min (9.9, 19.1; range, 2.9–33.0) for the chemoluminescence device and 6.9 nl/min (4.5, 9.9; range, 2.4–17.7) for the electrochemical sensor device. NO concentration was significantly lower for the electrochemical sensor device compared to the chemoluminescence device (<italic toggle="yes">p</italic> &lt; .001).</p><fig position="float" fig-type="Figure" id="ppul25702-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>(A) Comparison of nNO in newborns ≤7 days of age for the chemoluminescence device and the electrochemical sensor device (<italic toggle="yes">p</italic> = &lt;0.001) (Wilcoxon sign‐rank test). (B) Distribution of nNO values of the entire study sample measured with the NIOX MINO and the CLD‐88 sp NO analyzer [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PPUL-57-231-g002.jpg"/></fig><p>Nasal NO measured by chemoluminescence device for subjects with PCD was in a similar range compared to the healthy neonates with 9–62 ppb and a median of 38 ppb, demonstrating a large overlap between healthy and affected individuals (Table <xref rid="ppul25702-tbl-0002" ref-type="table">2</xref>).</p><p>We detected a high intra‐subject variability in the nNO results measured with both devices. We calculated the difference in nNO values by subtracting the values obtained with the electrochemical sensor device from the values measured with the chemoluminescence device. Bland–Altman analysis revealed poor agreement between measurements performed with the two different testing devices. The upper and lower limits of 95% agreement between devices were 15 and −47 ppb. There was a high difference in nNO values measured with the two devices of 16 ppb in the mean (range −60 to +10). The majority of nNO values measured with the electrochemical sensor technique were lower (<italic toggle="yes">n</italic> = 46) and only a few were higher (<italic toggle="yes">n</italic> = 6) as compared to the chemoluminescence method (Figure <xref rid="ppul25702-fig-0002" ref-type="fig">2A,B</xref>). Only one subject had the same nNO value measured on both devices. There were also relevant differences between the two testing devices when nNO was analyzed using the NO production rate after correction for sampling rate of the devices. The upper and lower limits of 95% agreement between the devices were 16 and −4 nl/min. The NO difference measured with the two devices was 6 nl/min in the mean (range, −3 to +20). The majority of nNO values measured with the electrochemical sensor technique were lower (<italic toggle="yes">n </italic>= 50) and only a few were higher (<italic toggle="yes">n </italic>= 3) as compared to the chemoluminescence method.</p><fig position="float" fig-type="Figure" id="ppul25702-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>(A) Bland‐Altman plot showing the difference between nNO values measured with the CLD‐88 sp NO analyzer or the NIOX MINO device. Upper and lower limits of 95% agreement are illustrated as dashed lines. The upper and lower limits of 95% agreement between devices were 16 and −47 ppb, respectively. (B) Distribution of nNO values measured with the CLD‐88 sp NO analyzer or the NIOX MINO device. Closed blue circles show values measured with the CLD‐88 sp NO analyzer, open red circles show values measured with NIOX MINO device. Paired measurements of each study participant are connected with a line [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PPUL-57-231-g003.jpg"/></fig><p>When nNO concentration was assessed during the first week of life by the CLD‐88 sp NO analyzer, a trend towards higher values for older subjects was visible (Figure <xref rid="ppul25702-fig-0003" ref-type="fig">3</xref>). In a univariable regression model, per one day increase in age, nNO (ppb) increased by (Coef., 8.87; 95% CI, 3.05–14.9, <italic toggle="yes">p</italic> = .00), and nNO (nl/min) by (Coef., 2.92; 95% CI, 1.01–0.84; <italic toggle="yes">p</italic> = .004). For the NIOX MINO device, a similar association was observed. In a univariable regression model, per one day increase in age, nNO (ppb) increased by (Coef., 4.1; 95% CI, −0.16–7.00; <italic toggle="yes">p</italic> = .061), and nNO (nl/min) by (Coef., 1.02; 95% CI, −0.5–2.10; <italic toggle="yes">p</italic> = .061).</p><fig position="float" fig-type="Figure" id="ppul25702-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Nasal NO concentration during the first week of life assessed by the CLD‐88 sp NO analyzer. Median (IQR) nNO was 27 (22, 37) for day 2 (<italic toggle="yes">n</italic> = 22 measurements), 43 (34, 64) for day 3 (<italic toggle="yes">n </italic>= 26), and 47 (38, 50) for day 4 (<italic toggle="yes">n </italic>= 11). nNO between day 2 and 3 differed significantly (<italic toggle="yes">p</italic> = .001), but not between day 3 and 4 (<italic toggle="yes">p</italic> = .777). Tested with the Mann–Whitney test. Measurements at days 1, 5, and 6 were excluded due to low case numbers. IQR, interquartile range [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="PPUL-57-231-g001.jpg"/></fig></sec></sec><sec sec-type="discussion" id="ppul25702-sec-0170"><label>4</label><title>DISCUSSION</title><p>In this study on healthy neonates during natural sleep, nasal NO determination could successfully be performed in all subjects with a chemoluminescence device for at least one nostril and 85% for both nostrils. The success rate for a hand‐held device with an electrochemical sensor was significantly lower (85.5% and 53.2%). The median nNO concentration was below 100 ppb for all neonates and significantly lower when the electrochemical sensor device was used, with poor agreement between the two devices used. Nasal NO showed a trend towards higher values for older subjects, but still remained below 50 ppb for the majority of individuals. As nNO levels depend on sampling rate of the device used, we have calculated nasal NO production rate in addition to NO concentration for both methods, with comparable results.</p><p>For the application of nasal NO screening tools for PCD in young, non‐cooperative children, standardized protocols, an increasing body of data on tidal breathing methods and the evaluation of threshold values are required. It is highly desirable that more research is done in this age group, so that age at diagnosis can be shifted from the current typical age of &gt;3 years to an earlier age. The new handheld nNO devices are becoming widespread and have great potential because of their size and simple handling technique with minimal need for staff training. Since advanced methods of diagnostic testing for PCD such a HSVA, TEM and IF are only available in larger and experienced centres and genetic testing has still limited sensitivity to diagnose certain PCD variants, a simple test is desirable to achieve early PCD screening in young children including neonates and infants. Especially for smaller centres and pediatricians, more widespread use of the nNO measurements may occur as cheaper nNO analyzers become available. Developing an algorithm for the application of nNO devices in primary care to assess and interpret nNO concentration and to determine when to repeat tests, when to refer the patient to a centre or when to rule out PCD, might be an important future goal.</p><p>This study assessed measurement of nNO in healthy newborns within the first week of life using a tidal breathing method during natural sleep. The measurements during spontaneous sleep and repeated measurements from both nostrils allowed some standardization to determine the maximum nasal NO concentration. Measurements proved feasible using both the NIOX MINO hand‐held device and the CLD‐88 sp NO analyzer. However, the success rate was lower for the electrochemical sensor device and especially poor for this device in respect of yielding a result for both nostrils in the same individual. For the device with the electrochemical sensor, unpredictable technical errors occurred, most likely as a result of interruption of the sampling flow by tidal breathing via the nose. In addition, some neonates awakened with subsequent agitation during the rather long investigation time of 45 s, resulting in an interruption of the measurements. The fixed sampling time of 45 s is a result of the technical features of devices with electrochemical sensors, in which nNO analysis is completed in a collection chamber after a definite amount of air is aspired. This is different to chemoluminescence devices, which perform a “real‐time” nNO analysis until a stable plateau of gas concentration is reached. The resulting, much shorter collection time of typically 5–15 s was an important factor for the test success rate of 100% in this age group of uncooperative neonates. As a possible limitation, the sampling time for both methods was below the 60 s for tidal breathing measurement as suggested by the PCD Foundation<xref rid="ppul25702-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> due to technical reasons (electrochemical sensor device) and as a longer sampling time would have decreased feasibility of the chemoluminescence method. This might have resulted in non‐maximal nNO values in some individuals.</p><p>Currently, nasal NO measurement is the recommended screening tool for PCD for children over the age of 5 years.<xref rid="ppul25702-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="ppul25702-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="ppul25702-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Nitric oxide is produced by the epithelial cells of the respiratory tract, with the paranasal sinuses as the main site of production, resulting in a high level of NO in sinus and nasal air. In patients with PCD, nNO values are significantly lower than in healthy individuals.<xref rid="ppul25702-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> As the standardized measurement ‐ exhalation against resistance—requires cooperation, the method is unavailable for younger, non‐cooperative children. Mateos‐Corral et al.<xref rid="ppul25702-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> evaluated different non‐velum‐closure techniques (breath hold, tidal breathing mouth open, tidal breathing mouth closed and humming) to assess nNO in children from the age of 5 years with good reproducibility and discrimination between affected subjects and controls without PCD despite generally lower nNO values compared to velum‐closure methods. In a previous study we showed that nNO determination is highly feasible in younger children from 2.5 years using a velum‐closure method by tidal breathing via a resistance tube.<xref rid="ppul25702-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> In infants below this age, nNO measurement is only possible in tidal breathing without velum closure.</p><p>Adams et al.<xref rid="ppul25702-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> measured nNO in 42 healthy individuals within the 1st year of life. nNO values did not exceed 100 nl/min and depended on age, with lower values in younger individuals. The authors established a 95% prediction interval for normal nNO and demonstrated good discrimination in a small number of subjects with PCD in this age group. A more recent study also demonstrated feasibility of nNO measurement (with a success rate of &gt;99%) and longitudinal increase in nNO over the 1st years of life.<xref rid="ppul25702-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> Several healthy individuals had very low nNO levels indistinguishable from PCD, and the authors concluded that these subjects needed further diagnostic testing. However, in both studies no newborns below 8 days of age were included. To our knowledge, there is to date only one published case report on determination of nNO in a newborn with PCD.<xref rid="ppul25702-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> This subject showed an nNO concentration of below 5 ppb on day four and kept a low value of 9.4 ppb on day 34, while six, healthy, term newborns with a median age of 14 days (range, 2–24) showed nNO levels in the range of 100–232 (median, 171.2 ppb). The authors suggest that nasal NO measurements may be used to diagnose PCD in newborns. However, further studies in newborns are so far lacking.</p><p>In our cohort of healthy neonates measured during the first week of life, nasal NO values were remarkably lower compared to published data for older individuals, despite the observed trends for slightly higher values in older newborns. Comparing the results of nNO determination of the healthy neonates to a small clinical group of slightly older individuals with confirmed PCD demonstrated nNO concentration in the same range for both groups with a similar median, and we could not distinguish the individuals as healthy or affected by their nasal NO values, None of the healthy individuals reached NO levels &gt;100 ppb, and in most cases NO values remained below 50 ppb, in a range that has been shown to be strongly associated with PCD in older individuals. As the paranasal sinuses are not yet pneumatized in newborns, their very low nasal NO values can mainly be explained as a result of this anatomical condition. In addition, the impossibility of applying velum‐closure techniques in this age group might contribute to a generally lower nNO concentration. To date, no data have been published on the nasal NO concentration of newborns in the first week of life with PCD. Despite this, it can be assumed that the discriminative power of nasal NO in this age group to distinguish between affected and non‐PCD individuals remains very weak. Nasal NO concentration was significantly lower when the device with the electrochemical sensor was used compared to the chemoluminescence “gold standard” device. The reason for this deviation in output is the different sampling method and analysis. Devices with electrochemical sensors calculate the mean NO over a fixed period of collection, and do not determine the maximum NO concentration in a stable plateau of the aspirated gas. While in older, healthy individuals with nasal NO values above 200 ppb, these technical differences between devices might be negligible in terms of clinical interpretation of the test results, it is problematic in younger individuals with generally lower NO levels. In this age group, nNO concentration is generally low, hampering the discriminative power to distinguish between individuals with PCD and healthy subjects and resulting in a larger overlap of NO values. As the electrochemical sensor device yields even considerably lower results compared to the chemoluminescence device, hand‐held devices with electrochemical sensors might not be the first choice to screen for PCD in the neonatal and infant age.</p><p>A limitation of this study is the circumstance that we performed nasal NO measurement only in naturally sleeping children to standardize measurements in the best possible way. Although this is probably the approach of choice in hospitalized individuals, where time point of examination is rather flexible, it exceeds the possibilities of an outpatient clinic, where children are usually awake and the investigator's time is scarce. We have not assessed feasibility of nNO measurement of awake individuals in this study, to avoid confounders in respect of cooperation, and this is likely to influence the test results. Consequently, real‐life studies in the outpatient setting might lead to a different outcome. Another limitation is the lack of a control group with diagnosed PCD in our study population,, despite we included a small reference group of slightly older individuals of 4–8 weeks with confirmed PCD. However, measuring nNO in neonates with PCD this is a difficult endeavor, as prevalence is low with an estimated 1:20.000 in Switzerland,<xref rid="ppul25702-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> and individuals are mostly diagnosed at a later stage in life but not as early as the first week of life. Thus, larger populations of newborns with PCD to compare with healthy subjects in respect of their nNO levels are still lacking.</p><p>In conclusion, nNO determination is feasible in newborns during natural sleep in tidal breathing. Feasibility is significantly higher (up to 100%) when a chemoluminescence device is used compared to devices with electrochemical sensors. Nasal NO values in newborns were considerably lower compared to the published data for older individuals and did not succeed values of 50–100 ppb, but were in a similar range of individuals with confirmed PCD between 4 and 8 weeks of life, most likely resulting in a relevant overlap with subjects with PCD in this age group. Therefore, screening for PCD using nasal NO might not be useful in the first week of life because of its low discriminative power and can therefore currently not be recommended, though to date no data on nasal NO levels in newborns with PCD are available. It is be advisable to postpone PCD screening to a later age when discrimination between affected and healthy individuals is more robust. Upon clinical suspicion of PCD in a newborn child, a combination of other diagnostic methods such as HSVA of ciliary beating pattern, TEM of the structural defect, IF staining of the ciliary proteins and/or genetic testing should be applied, according to the current recommendations.<xref rid="ppul25702-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="ppul25702-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="ppul25702-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+</p></sec><sec id="ppul25702-sec-0190"><title>AUTHOR CONTRIBUTIONS</title><p>
+<bold>Flurina Buechel</bold>: data curation (supporting); investigation (equal); resources (supporting); writing original draft (equal). <bold>Jakob Usemann</bold>: data curation (supporting); formal analysis (lead); methodology (supporting); resources (supporting); software (equal); supervision (supporting); validation (equal); visualization (equal); writing review &amp; editing (equal). <bold>Peter Salfeld</bold>: conceptualization (supporting); data curation (supporting); investigation (equal); resources (supporting); supervision (supporting); writing original draft (supporting). <bold>Alexander Moeller</bold>: conceptualization (supporting); formal analysis (supporting); methodology (equal); resources (supporting); supervision (supporting); validation (supporting); writing original draft (equal); writing review &amp; editing (equal). <bold>Andreas Jung</bold>: conceptualization (lead); data curation (lead); formal analysis (supporting); funding acquisition (lead); investigation (equal); methodology (equal); project administration (lead); resources (lead); software (supporting); supervision (lead); validation (lead); visualization (equal); writing original draft (lead); writing review &amp; editing (lead).</p></sec></body><back><ack id="ppul25702-sec-0180"><title>ACKNOWLEDEGEMENTS</title><p>The study was financially supported by a project‐specific grant of the University of Zurich. NIOX MINO devices including consumables were provided by Aerocrine/Sweden and Stallergenes/Switzerland. The authors thank Fiona Beck for language editing and Amanda Gisler for graphical editing. Open access funding provided by Universitat Zurich.</p></ack><ref-list content-type="cited-references" id="ppul25702-bibl-0001"><title>REFERENCES</title><ref id="ppul25702-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul25702-cit-0001">
+<string-name name-style="western">
+<surname>Knowles</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zariwala</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leigh</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Primary ciliary dyskinesia</article-title>. <source>Clin Chest Med</source>. <year>2016</year>;<volume>37</volume>:<fpage>449</fpage>‐<lpage>461</lpage>.<pub-id pub-id-type="pmid">27514592</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ccm.2016.04.008</pub-id><pub-id pub-id-type="pmcid">PMC4988337</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul25702-cit-0002">
+<string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barbato</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collins</surname>
+<given-names>SA</given-names>
+</string-name>, et al. <article-title>European Respiratory Society task force guidelines for the diagnosis of primary ciliary dyskinesia</article-title>. <source>Eur Respir J</source>. <year>2017</year>;<volume>49</volume>(<issue>1</issue>):<elocation-id>1601090</elocation-id>. <pub-id pub-id-type="doi">10.1183/13993003.01090-2016</pub-id>
+<pub-id pub-id-type="pmid">27836958</pub-id><pub-id pub-id-type="pmcid">PMC6054534</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul25702-cit-0003">
+<string-name name-style="western">
+<surname>Werner</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Onnebrink</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omran</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Diagnosis and management of primary ciliary dyskinesia</article-title>. <source>Cilia</source>. <year>2015</year>;22 <volume>4</volume>(<issue>1</issue>):<fpage>2</fpage>. <pub-id pub-id-type="doi">10.1186/s13630-014-0011-8</pub-id>
+<pub-id pub-id-type="pmid">25610612</pub-id><pub-id pub-id-type="pmcid">PMC4300728</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul25702-cit-0004">
+<string-name name-style="western">
+<surname>Behan</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dunn Galvin</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rubbo</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Masefield</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Copeland</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Diagnosing primary ciliary dyskinesia: an international patient perspective</article-title>. <source>Eur Respir J</source>. <year>2016</year>;<volume>48</volume>:<fpage>1096</fpage>‐<lpage>1107</lpage>.<pub-id pub-id-type="pmid">27492837</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.02018-2015</pub-id><pub-id pub-id-type="pmcid">PMC5045441</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul25702-cit-0005">
+<string-name name-style="western">
+<surname>Behan</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dimitrov</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuehni</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hogg</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carrol</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>PICADAR: a diagnostic predictive tool for primary ciliary dyskinesia</article-title>. <source>Eur Respir J</source>. <year>2016</year>;<volume>47</volume>:<fpage>1103</fpage>‐<lpage>1112</lpage>.<pub-id pub-id-type="pmid">26917608</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01551-2015</pub-id><pub-id pub-id-type="pmcid">PMC4819882</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul25702-cit-0006">
+<string-name name-style="western">
+<surname>Shapiro</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Del</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gaston</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>Nasal nitric oxide measurement in primary ciliary dyskinesia. A technical paper on standardized testing protocols</article-title>. <source>Ann Am Thorac Soc</source>. <year>2020</year>;<volume>17</volume>(<issue>2</issue>):<fpage>e1</fpage>‐<lpage>e12</lpage>.<pub-id pub-id-type="pmid">31770003</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.201904-347OT</pub-id><pub-id pub-id-type="pmcid">PMC6993796</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul25702-cit-0007">
+<string-name name-style="western">
+<surname>Barbato</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frischer</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuehni</surname>
+<given-names>CE</given-names>
+</string-name>, et al. <article-title>Primary ciliary dyskinesia: a consensus statement on diagnostic and treatment approaches in children</article-title>. <source>Eur Respir J</source>. <year>2009</year>;<volume>34</volume>:<fpage>1264</fpage>‐<lpage>1276</lpage>.<pub-id pub-id-type="pmid">19948909</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00176608</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul25702-cit-0008">
+<string-name name-style="western">
+<surname>Jackson</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Behan</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collins</surname>
+<given-names>SA</given-names>
+</string-name>, et al. <article-title>Accuracy of diagnostic testing in primary ciliary dyskinesia</article-title>. <source>Eur Respir J</source>. <year>2016</year>;<volume>47</volume>:<fpage>699</fpage>‐<lpage>701</lpage>.<pub-id pub-id-type="pmid">26647444</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00749-2015</pub-id><pub-id pub-id-type="pmcid">PMC4771621</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul25702-cit-0009">
+<string-name name-style="western">
+<surname>Collins</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gove</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walker</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>JS</given-names>
+</string-name>. <article-title>Nasal nitric oxide screening for primary ciliary dyskinesia: systematic review and meta‐analysis</article-title>. <source>Eur Respir J</source>. <year>2014</year>;<volume>44</volume>:<fpage>1589</fpage>‐<lpage>1599</lpage>.<pub-id pub-id-type="pmid">25323224</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00088614</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul25702-cit-0010">
+<string-name name-style="western">
+<surname>Harris</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bhullar</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gove</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Validation of a portable nitric oxide analyzer for screening in primary ciliary dyskinesias</article-title>. <source>BMC Pulm Med</source>. <year>2014</year>;<volume>14</volume>:<fpage>18</fpage>.<pub-id pub-id-type="pmid">24507708</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1471-2466-14-18</pub-id><pub-id pub-id-type="pmcid">PMC3929562</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul25702-cit-0011">
+<string-name name-style="western">
+<surname>Beydon</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chambellan</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alberti</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Blic</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clément</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Technical and practical issues for tidal breathing measurements of nasal nitric oxide in children</article-title>. <source>Pediatr Pulmonol</source>. <year>2015</year>;<volume>50</volume>:<fpage>1374</fpage>‐<lpage>1382</lpage>.<pub-id pub-id-type="pmid">25731630</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.23167</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul25702-cit-0012">
+<string-name name-style="western">
+<surname>Jung</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Summermatter</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bigger</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Diagnostic value of nasal NO measurement using the NIOX MINO device</article-title>. <source>Eur Respir J</source>. <year>2012</year>;<volume>40</volume>(<issue>suppl 56</issue>):<elocation-id>192s</elocation-id>.</mixed-citation></ref><ref id="ppul25702-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul25702-cit-0013">
+<string-name name-style="western">
+<surname>Marthin</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Hand‐held tidal breathing nasal nitric oxide measurement – A promising targeted case‐finding tool for the diagnosis of primary ciliary dyskinesia</article-title>. <source>PLOS One</source>. <year>2013</year>;<volume>8</volume>(<issue>2</issue>):<elocation-id>e57262</elocation-id>.<pub-id pub-id-type="pmid">23437356</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0057262</pub-id><pub-id pub-id-type="pmcid">PMC3577728</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul25702-cit-0014">
+<string-name name-style="western">
+<surname>Jung</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Geidel</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heinrichs</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Möller</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Menz</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lauener</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Nasal nitrite oxide measurement in preschool children: feasibility and validation of a tidal breathing technique with a straw</article-title>. <source>Respiration</source>. <year>2011</year>;<volume>82</volume>:<fpage>5</fpage>.</mixed-citation></ref><ref id="ppul25702-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul25702-cit-0015">
+<string-name name-style="western">
+<surname>Adams</surname>
+<given-names>PS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tian</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zahid</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khalifa</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leatherbury</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lo</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Establishing normative nasal nitric oxide values in infants</article-title>. <source>Respir Med</source>. <year>2015</year>;<volume>109</volume>:<fpage>1126</fpage>‐<lpage>1130</lpage>.<pub-id pub-id-type="pmid">26233707</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rmed.2015.07.010</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul25702-cit-0016">
+<string-name name-style="western">
+<surname>Pfifferi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caramella</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cangiotti</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ragazzo</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Macchia</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boner</surname>
+<given-names>AL</given-names>
+</string-name>. <article-title>Nasal nitric oxide in atypical primary ciliary dyskinesia</article-title>. <source>Chest</source>. <year>2007</year>;<volume>131</volume>:<fpage>870</fpage>‐<lpage>873</lpage>.<pub-id pub-id-type="pmid">17356106</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1378/chest.06-2472</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul25702-cit-0017">
+<string-name name-style="western">
+<surname>Mateos‐Corral</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coombs</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grasemann</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ratjen</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dell</surname>
+<given-names>SD</given-names>
+</string-name>. <article-title>Diagnostic value of nasal nitric oxide measured with non‐velum closure techniques for children with primary ciliary dyskinesia</article-title>. <source>J Pediatr</source>. <year>2011</year>;<volume>159</volume>:<fpage>420</fpage>‐<lpage>424</lpage>.<pub-id pub-id-type="pmid">21514598</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpeds.2011.03.007</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul25702-cit-0018">
+<string-name name-style="western">
+<surname>Marthin</surname>
+<given-names>JK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Philipsen</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosthoj</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>KG</given-names>
+</string-name>. <article-title>Infant nasal nitric oxide over time: natural evolution and impact of respiratory tract infection</article-title>. <source>Eur Respir J</source>. <year>2018</year>;<volume>51</volume>:<elocation-id>1702503</elocation-id>.<pub-id pub-id-type="pmid">29748307</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.02503-2017</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul25702-cit-0019">
+<string-name name-style="western">
+<surname>Stehling</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roll</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ratjen</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grasemann</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Nasal nitric oxide to diagnose primary ciliary dyskinesia in newborns</article-title>. <source>Arch Dis Child Fetal Neonatal Ed</source>. <year>2006</year>;<volume>91</volume>:<elocation-id>F233</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/adc.2005.086702</pub-id><pub-id pub-id-type="pmcid">PMC2672713</pub-id><pub-id pub-id-type="pmid">16632655</pub-id></mixed-citation></ref><ref id="ppul25702-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul25702-cit-0020">
+<string-name name-style="western">
+<surname>Kuehni</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frischer</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Strippoli</surname>
+<given-names>M‐PF</given-names>
+</string-name>, et al. <article-title>Factors influencing age at diagnosis of primary ciliary dyskinesia in European children</article-title>. <source>Eur Respir J</source>. <year>2010</year>;<volume>36</volume>:<fpage>1248</fpage>‐<lpage>1258</lpage>.<pub-id pub-id-type="pmid">20530032</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00001010</pub-id></mixed-citation></ref></ref-list></back></article>

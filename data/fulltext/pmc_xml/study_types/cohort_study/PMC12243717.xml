@@ -1,0 +1,614 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul71189" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12243717</article-id><article-id pub-id-type="pmcid-ver">PMC12243717.1</article-id><article-id pub-id-type="pmcaid">12243717</article-id><article-id pub-id-type="pmcaiid">12243717</article-id><article-id pub-id-type="pmid">40637384</article-id><article-id pub-id-type="doi">10.1002/ppul.71189</article-id><article-id pub-id-type="publisher-id">PPUL71189</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Randomized Cross‐Over Analysis of the Influence of Nitrogen Multiple Breath Washout on Spirometry in Monitoring Lung Function in Patients With Cystic Fibrosis and Primary Ciliary Dyskinesia</article-title></title-group><contrib-group><contrib id="ppul71189-cr-0001" contrib-type="author"><name name-style="western"><surname>Schoop</surname><given-names initials="AC">Anna Charlotte</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0002-8698-8058</contrib-id><xref rid="ppul71189-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ppul71189-cr-0002" contrib-type="author"><name name-style="western"><surname>Denz</surname><given-names initials="R">Robin</given-names></name><xref rid="ppul71189-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul71189-cr-0003" contrib-type="author"><name name-style="western"><surname>Maier</surname><given-names initials="C">Christoph</given-names></name><xref rid="ppul71189-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul71189-cr-0004" contrib-type="author"><name name-style="western"><surname>Brinkmann</surname><given-names initials="F">Folke</given-names></name><xref rid="ppul71189-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><xref rid="ppul71189-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="ppul71189-cr-0005" contrib-type="author"><name name-style="western"><surname>Lücke</surname><given-names initials="T">Thomas</given-names></name><xref rid="ppul71189-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul71189-cr-0006" contrib-type="author" corresp="yes"><name name-style="western"><surname>Schlegtendal</surname><given-names initials="A">Anne</given-names></name><xref rid="ppul71189-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>Anne.Schlegtendal@rub.de</email></address></contrib></contrib-group><aff id="ppul71189-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Paediatric Pneumology</named-content>
+<institution>University Children's Hospital, Katholisches Klinikum Bochum, Ruhr‐University Bochum</institution>
+<city>Bochum</city>
+<country country="DE">Germany</country>
+</aff><aff id="ppul71189-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medical Informatics, Biometry and Epidemiology</named-content>
+<institution>Ruhr‐University Bochum</institution>
+<city>Bochum</city>
+<country country="DE">Germany</country>
+</aff><aff id="ppul71189-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>University Children's Hospital, Katholisches Klinikum Bochum, Ruhr‐University Bochum</institution>
+<city>Bochum</city>
+<country country="DE">Germany</country>
+</aff><aff id="ppul71189-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<institution>University Medical Center Schleswig‐Holstein, Campus Centrum Lübeck, The University of Lübeck</institution>
+<city>Lübeck</city>
+<country country="DE">Germany</country>
+</aff><aff id="ppul71189-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<institution>Airway Research Center North (ARCN) of the German Center of Lung Research (DZL)</institution>
+<city>Grosshansdorf</city>
+<country country="DE">Germany</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Anne Schlegtendal (<email>Anne.Schlegtendal@rub.de</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>10</day><month>7</month><year>2025</year></pub-date><pub-date pub-type="ppub"><month>7</month><year>2025</year></pub-date><volume>60</volume><issue seq="20">7</issue><issue-id pub-id-type="pmc-issue-id">492601</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v60.7</issue-id><elocation-id>e71189</elocation-id><history><date date-type="rev-recd"><day>25</day><month>6</month><year>2025</year></date><date date-type="received"><day>24</day><month>1</month><year>2024</year></date><date date-type="accepted"><day>28</day><month>6</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>10</day><month>07</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>11</day><month>07</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-07-11 16:25:33.123"><day>11</day><month>07</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-60-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-60-0.pdf"/><abstract><title>ABSTRACT</title><sec id="ppul71189-sec-0010"><title>Background</title><p>When monitoring lung function in patients with Cystic Fibrosis (pwCF) and Primary Ciliary Dyskinesia (pwPCD), nitrogen multiple breath washout (N<sub>2</sub>MBW) is usually performed before spirometry to prevent forced expiratory maneuvers from altering N<sub>2</sub>MBW results. The N<sub>2</sub>MBW may affect spirometry if cooperation decreases after a long period of examination or due to prolonged oxygen inhalation. The equivalence of these concepts has never been investigated in a randomized cross‐over trial. We hypothesized that the order of pulmonary function tests (PFTs) would not influence the <italic toggle="yes">z</italic>‐score FEV<sub>1</sub>.</p></sec><sec id="ppul71189-sec-0020"><title>Methods</title><p>A total of 47 clinically stable outpatients (36 pwCF, 11 pwPCD; 16.7 ± 8.1 years) were randomized into two groups. Each patient underwent N<sub>2</sub>MBW and spirometry at two consecutive visits (median interval 104 days): Group I: Spirometry followed by N<sub>2</sub>MBW (A), reversed order at the second visit (B), Group II reversed (B→A).</p></sec><sec id="ppul71189-sec-0030"><title>Statistics</title><p>For the equivalence test, a change in <italic toggle="yes">z</italic>‐score FEV1 (primary endpoint) ±0.2 and lung clearance index (LCI<sub>2.5</sub>, secondary endpoint) ±15% was not considered relevant; therefore, changes outside this range were considered an intervention effect in the linear mixed model (<italic toggle="yes">p</italic> &lt; 0.05).</p></sec><sec id="ppul71189-sec-0040"><title>Results</title><p>There was a significant deterioration in <italic toggle="yes">z</italic>‐score FEV1 between the two appointments (period effect: −0.177; <italic toggle="yes">p</italic> = 0.012). The intervention effect and 95% confidence interval were within the equivalence range in both groups (<italic toggle="yes">z</italic>‐score FEV1: 0.039; −0.0765 to 0.1539, LCI<sub>2.5</sub>: −0.082; −0.3691 to 0.2054).</p></sec><sec id="ppul71189-sec-0050"><title>Discussion</title><p>In our cohort the order of PFTs has no influence on the results suggesting that a greater flexibility in practice is possible without the risk of falsifying results.</p></sec><sec id="ppul71189-sec-0060"><title>Trial Registration</title><p>German Clinical Trials Register (No. DRKS00027473).</p></sec></abstract><kwd-group><kwd id="ppul71189-kwd-0001">cystic fibrosis</kwd><kwd id="ppul71189-kwd-0002">multiple breath washout</kwd><kwd id="ppul71189-kwd-0003">primary ciliary dyskinesia</kwd><kwd id="ppul71189-kwd-0004">spirometry</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>The authors received no specific funding for this work.</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="3"/><table-count count="3"/><page-count count="10"/><word-count count="6311"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>July 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.8 mode:remove_FC converted:10.07.2025</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="ppul71189-sec-0070"><label>1</label><title>Introduction</title><p>Cystic fibrosis (CF) and primary ciliary dyskinesia (PCD) are two rare, chronic, recessive inherited diseases: CF is caused by mutations in the gene encoding the cystic fibrosis transmembrane conductance regulator (CFTR), leading to impaired ion transport via this chloride channel with subsequent increased viscosity of the secretions of various surface epithelia of exocrine tissue especially in the respiratory tract [<xref rid="ppul71189-bib-0001" ref-type="bibr">1</xref>, <xref rid="ppul71189-bib-0002" ref-type="bibr">2</xref>, <xref rid="ppul71189-bib-0003" ref-type="bibr">3</xref>]. PCD occurs due to various mutations causing heterogeneous structural and functional impairment of motile cilia [<xref rid="ppul71189-bib-0004" ref-type="bibr">4</xref>, <xref rid="ppul71189-bib-0005" ref-type="bibr">5</xref>]. Although the pathophysiology is different, both diseases worsen mucociliary clearance, resulting in chronic upper and lower respiratory tract infections leading to progressive loss of lung function and the development of irreversible bronchiectasis [<xref rid="ppul71189-bib-0005" ref-type="bibr">5</xref>, <xref rid="ppul71189-bib-0006" ref-type="bibr">6</xref>, <xref rid="ppul71189-bib-0007" ref-type="bibr">7</xref>, <xref rid="ppul71189-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71189-bib-0009" ref-type="bibr">9</xref>].</p><p>Regular monitoring of lung function is important for clinical surveillance and detection of exacerbations to prevent progression of lung damage, such as bronchiectasis. Spirometry is currently the most widely used clinical monitoring tool, measuring central obstruction via the forced expiratory volume in 1 s (FEV<sub>1</sub>). However, various studies have reported that nitrogen multiple breath washout (N<sub>2</sub>MBW), measuring ventilation inhomogeneity via lung clearance index (LCI<sub>2.5</sub>), is a more sensitive method for detecting lung disease in patients with CF (pwCF) and patients with PCD (pwPCD) [<xref rid="ppul71189-bib-0010" ref-type="bibr">10</xref>, <xref rid="ppul71189-bib-0011" ref-type="bibr">11</xref>]. As a result, N<sub>2</sub>MBW is increasingly becoming part of clinical routines and is recommended in current guidelines [<xref rid="ppul71189-bib-0012" ref-type="bibr">12</xref>, <xref rid="ppul71189-bib-0013" ref-type="bibr">13</xref>].</p><p>It is common clinical practice to begin with N<sub>2</sub>MBW and perform spirometry second, as forced expiratory maneuvers during spirometry may mobilize secretions and therefore affect the following measurements [<xref rid="ppul71189-bib-0014" ref-type="bibr">14</xref>]. But recommendations to the order of testing are missing. This usual sequence of lung function tests can often lead to long waiting times for the patient. Especially, the long examination times of N<sub>2</sub>MBW may lead to decreased compliance with further testing. Additionally, it is possible that inversely N<sub>2</sub>MBW may also influence results of spirometry, for example, the effect of breathing 100% oxygen during N<sub>2</sub>MBW on spirometry results is unknown.</p><p>There are only two studies using a test–retest design analyzing the influence of spirometry on MBW outcomes. Au and colleagues detected no short‐term effect in a small cohort of 15 inpatient children with CF (6–18 years), when N<sub>2</sub>MBW was performed before and immediately after spirometry [<xref rid="ppul71189-bib-0014" ref-type="bibr">14</xref>]. In contrast, Subbarao and colleagues reported a significant decrease in LCI in sedated infants (4–30 months) with lung disease. However, as MBW in infants is performed with a sulfur hexafluoride/helium gas mixture and FEV<sub>1</sub> is measured with raised volume rapid thoracoabdominal compression (RVRTC), it is difficult to compare the procedures [<xref rid="ppul71189-bib-0015" ref-type="bibr">15</xref>].</p><p>To the best of our knowledge, the influence of N<sub>2</sub>MBW and spirometry maneuvers on lung function results has not been measured in daily clinical practice in a randomized cross‐over study in relevant patient groups (pwCF and pwPCD).</p><p>Therefore, in children, adolescents, and adults with CF and PCD, we tested the hypothesis that measurement of lung function (LCI<sub>2.5</sub>) using N<sub>2</sub>MBW has no effect on FEV<sub>1</sub> (<italic toggle="yes">z</italic>‐score) subsequently measured by spirometry. In addition, we analyzed as a secondary outcome whether the reverse order had a significant effect on the LCI<sub>2.5</sub>.</p></sec><sec sec-type="materials" id="ppul71189-sec-0080"><label>2</label><title>Methods and Materials</title><sec id="ppul71189-sec-0090"><label>2.1</label><title>Study Design</title><p>This is a single‐center, prospective, randomized cross‐over study. Subjects were recruited at the CF and PCD outpatient clinic of the University Children′s Hospital of the Ruhr‐University Bochum, Katholisches Klinikum Bochum (Germany) from June 2021 to August 2022.</p><p>To minimize the burden on patients and increase their willingness to participate, the study visits were combined with regular follow‐up appointments at the PCD outpatient clinic. Parents, guardians, and patients were preinformed by telephone before their regular appointment and received further written and verbal information about the study at their first appointment. After approval, study patients were randomized into two groups and underwent spirometry and N<sub>2</sub>MBW one after the other according to their randomization. At the first visit, Group I performed spirometry first, followed by N<sub>2</sub>MBW (A). Group II started with N<sub>2</sub>MBW first, followed by spirometry (B). The order of measurements was reversed in both groups at the next consecutive visit (see below). If spirometry did not meet the American Thoracic Society (ATS) and European Respiratory Society (ERS) standard [<xref rid="ppul71189-bib-0016" ref-type="bibr">16</xref>] and/or N<sub>2</sub>MBW did not agree with the international consensus statement by the <italic toggle="yes">European Respiratory Journal</italic> [<xref rid="ppul71189-bib-0017" ref-type="bibr">17</xref>], patients were excluded from our secondary analysis (see below).</p><p>The study was approved by the Ethics Committee of the Ruhr‐University of Bochum (No. 21. 7210) on 03.28.2021 and registered at the “German Clinical Trials Register” (No. DRKS00027473). We used the CONSORT reporting guidelines [<xref rid="ppul71189-bib-0018" ref-type="bibr">18</xref>].</p></sec><sec id="ppul71189-sec-0100"><label>2.2</label><title>Subjects</title><p>Inclusion criteria for pwPCD and pwCF were a confirmed diagnosis, age over 6 years, FEV<sub>1</sub> over 60% predicted and informed consent from the subject. All pwCF had a genetically confirmed diagnosis. PCD diagnosis was verified by video microscopy, transmission electron microscopy, and immunofluorescence microscopy and/or genetics, according to ERS guidelines [<xref rid="ppul71189-bib-0019" ref-type="bibr">19</xref>]. Patients were included if their diagnosis was classified as “PCD positive” according to the ERS guideline. Subjects were excluded if they were unwilling to participate, had insufficient German language skills or had not attended their appointments regularly over the last year. pwCF on new CFTR‐modulator therapy 6 weeks prior to enrollment and patients with an acute exacerbation 2 weeks prior to enrollment were enrolled at a later date. Acute exacerbation was defined according to the criteria by Fuchs et al. modified by the European consensus group [<xref rid="ppul71189-bib-0020" ref-type="bibr">20</xref>] as the need for additional antibiotic treatment indicated by a recent change in at least two of the following: (1) change in sputum volume or color, (2) increased cough, (3) increased malaise, fatigue or lethargy, (4) anorexia or weight loss, (5) decrease in pulmonary function by 10% or more/radiographic changes, (6) increased dyspnea. Inclusion criteria were checked again at the second consultation and, if in doubt, follow‐up was postponed to the next appointment. All patients were on their standard medication with no changes between the two visits. Patient characteristics (including diagnostic criteria, pulmonary function level, and ethnicity) were collected from clinical records at baseline.</p></sec><sec id="ppul71189-sec-0110"><label>2.3</label><title>Randomization</title><p>Before recruitment, randomization lists were generated using R (version 4.2.1.), with block randomization using random block lengths of 2, 4, or 6 and stratification by mean <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> with a lower limit at <italic toggle="yes">z</italic> = −1 to optimize group homogeneity.</p><p>At their first appointment, patients were assigned to their group (I or II) in consecutive order according to the corresponding randomization list by A.C.S. Patients agreed to participate without knowing about the randomization.</p></sec><sec id="ppul71189-sec-0120"><label>2.4</label><title>Lung Function Tests</title><p>Each appointment was part of standard care examinations. These are carried out routinely every 3–6 months. In addition to lung function testing this includes measuring weight and height and measuring peripheral arterial oxygen saturation using a pulse sensor. Microbiological testing for respiratory pathogens was performed on sputum or throat swab from all patients. Spirometry was performed using MasterScreen Body, Vyaire, Hoechberg, Germany, according to ATS/ERS technical statement [<xref rid="ppul71189-bib-0016" ref-type="bibr">16</xref>] and assessed and controlled by experienced, specially trained personnel [<xref rid="ppul71189-bib-0021" ref-type="bibr">21</xref>, <xref rid="ppul71189-bib-0022" ref-type="bibr">22</xref>]. N<sub>2</sub>MBW was performed as nitrogen (N<sub>2</sub>) washout using the Exhalyzer D, EcoMedics AG, Duernten, Switzerland, according to the international consensus statement published by the <italic toggle="yes">European Respiratory Journal</italic> [<xref rid="ppul71189-bib-0017" ref-type="bibr">17</xref>].</p><p>To analyze the influence of spirometry on LCI<sub>2.5</sub>, all N<sub>2</sub>MBW measurements underwent real‐time quality control by the N<sub>2</sub>MBW operator (A.C.S.) and were reevaluated by an experienced reviewer (A.S.). Patients whose lung function tests did not meet the quality criteria, for example, showed evidence of leak or irregular breathing pattern or similar [<xref rid="ppul71189-bib-0023" ref-type="bibr">23</xref>], were excluded from this analysis.</p><p>Data were collected for all patients at both visits. For spirometry <italic toggle="yes">z</italic>‐scores for FEV<sub>1</sub> and FVC were calculated according to the Global Lung Initiative reference values [<xref rid="ppul71189-bib-0024" ref-type="bibr">24</xref>] and for N<sub>2</sub>MBW LCI<sub>2.5</sub> was measured.</p></sec><sec id="ppul71189-sec-0130"><label>2.5</label><title>Statistics</title><p>Continuous variables were described using arithmetic means, standard deviations, ranges, and medians. Counts and percentages were used to describe categorical variables.</p><p>Bland–Altman plots were used to visualize possible systematic dependencies of the difference in mean values of <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> and LCI<sub>2.5</sub> on the average scores.</p><p>The effect of N<sub>2</sub>MBW on spirometry (primary outcome, intervention effect = testing order N<sub>2</sub>MBW first, spirometry second) with <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> as the outcome variable was analyzed using a linear mixed model with measurement order and appointment number (first or second) as fixed effects and the patient as a random effect. To minimize sex, weight and age bias <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> was defined as the outcome variable [<xref rid="ppul71189-bib-0024" ref-type="bibr">24</xref>]. The main hypothesis was formulated as an equivalence test, meaning that the mean and the upper and lower 95% confidence intervals must fall within the defined equivalence range. To define the equivalence range, we analyzed the mean change in <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> in 16 (10 pwCF, 6 pwPCD) randomly selected clinically stable example patients who had undergone regular spirometry measurements over a sufficient period of time. With a mean time interval of 91 days, the mean change in <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> for pwCF was −0.13 and for pwPCD with a mean time interval of 125 days, <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> increased by a mean of 0.22 points. Based on this preliminary analysis, the equivalence range was defined as ±0.2, meaning that an average change in <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> of &lt; 0.2 is deemed to be negligible.</p><p>The influence of spirometry on N<sub>2</sub>MBW (secondary endpoint, intervention effect = testing order spirometry first, N<sub>2</sub>MBW second) was analyzed using the same model, with LCI<sub>2.5</sub> as the outcome variable. LCI<sub>2.5</sub> is defined as the number of lung turnovers required to reduce the alveolar N<sub>2</sub> concentration to 1/40 (2.5) of its initial concentration. According to Perrem et al. [<xref rid="ppul71189-bib-0025" ref-type="bibr">25</xref>], the following thresholds for LCI<sub>2.5</sub> changes should be considered as clinically relevant in pwCF: clinically stable pwCF LCI variability &gt; ±15% and for symptomatic pwCF LCI increase &gt; 10% between follow‐ups. Correspondingly, changes in LCI<sub>2.5</sub> of &lt; ±15% are considered acceptable and independent of the preceding spirometry measurement. Accordingly, ±15% of the mean value of LCI<sub>2.5</sub> is used to determine the equivalence range.</p><p>As with all rare diseases, the number of available patients was limited. For this reason, we did not include the LCI<sub>2.5</sub> as an additional endpoint when estimating the number of necessary patients, as this would have required a larger number of cases. To calculate the number of cases for the primary endpoint needed to achieve 80% power with an <italic toggle="yes">α</italic> of 0.05 for our hypothesis with <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="inline"><mml:mrow><mml:mrow><mml:mrow><mml:mi>δ</mml:mi></mml:mrow></mml:mrow></mml:mrow></mml:math> = 0.2, we used the formula of Chow et al. [<xref rid="ppul71189-bib-0026" ref-type="bibr">26</xref>]. A more detailed description of the procedure can be found in Siyasinghe and Sooriyarachchi [<xref rid="ppul71189-bib-0027" ref-type="bibr">27</xref>] and in the online supplement. This showed that a total of 44 patients were needed (22/group). If patients did not return or did not have two appointments without evidence of an exacerbation within the recruitment period, they were treated as loss to follow‐up.</p><p>All statistical analyses were performed using R version 4.2.1 and Microsoft Excel 2022 version 16.60.</p></sec></sec><sec sec-type="results" id="ppul71189-sec-0140"><label>3</label><title>Results</title><p>In total, 53 subjects (pwCF <italic toggle="yes">n</italic> = 41, pwPCD <italic toggle="yes">n</italic> = 12, age range: 6–51 years (mean 17 ± 8.06 yrs)) were included. Six patients were excluded as five were lost to follow‐up and one had an acute exacerbation and was unable to return within the recruitment period. For the analysis of the influence of spirometry on LCI<sub>2.5</sub>, three further subjects were excluded because the quality of the N<sub>2</sub>MBW measurements did not meet the criteria of international guidelines [<xref rid="ppul71189-bib-0017" ref-type="bibr">17</xref>] (pwCF <italic toggle="yes">n</italic> = 2, pwPCD <italic toggle="yes">n</italic> = 1, see Figure <xref rid="ppul71189-fig-0001" ref-type="fig">1</xref>).</p><fig position="float" fig-type="Figure" id="ppul71189-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Flowchart of the recruitment process of the study. PCD = primary ciliary dyskinesia; CF = cystic fibrosis, N<sub>2</sub>MBW = nitrogen multiple breath washout, FEV<sub>1</sub> = forced expiratory volume after 1 s, A: spirometry first, nitrogen multiple breath washout second, B: nitrogen multiple breath washout first, spirometry second.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PPUL-60-0-g001.jpg"/></fig><p>Clinical characteristics of the subjects are shown in Table <xref rid="ppul71189-tbl-0001" ref-type="table">1</xref>. On average, there were 140 days (mean, median = 104 days, range: 22–350 days) between appointments.</p><table-wrap position="float" id="ppul71189-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Clinical characteristics of the subjects.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">Group I</th><th align="center" valign="bottom" rowspan="1" colspan="1">Group II</th><th align="center" valign="bottom" rowspan="1" colspan="1">All</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Appointment order, 1.→ 2</italic>.</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">A→ B</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">B→ A</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">All, <italic toggle="yes">n</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">23</td><td align="center" valign="top" rowspan="1" colspan="1">47</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Patients with PCD, <italic toggle="yes">n</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">9</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">11</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Patients with CF, <italic toggle="yes">n</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">15</td><td align="center" valign="top" rowspan="1" colspan="1">21</td><td align="center" valign="top" rowspan="1" colspan="1">36</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Ongoing modulator therapy, n (% of CF patients)</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">7 (29%)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (57%)</td><td align="center" valign="top" rowspan="1" colspan="1">20 (83%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age, years</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">16 ± 9.77</td><td align="center" valign="top" rowspan="1" colspan="1">18 ± 5.88</td><td align="center" valign="top" rowspan="1" colspan="1">17 ± 8.06</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Range</td><td align="center" valign="top" rowspan="1" colspan="1">8–26</td><td align="center" valign="top" rowspan="1" colspan="1">6–51</td><td align="center" valign="top" rowspan="1" colspan="1">6–51</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td style="padding-left:15%" align="center" valign="top" rowspan="1" colspan="1">6–12, <italic toggle="yes">n</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">8</td><td align="center" valign="top" rowspan="1" colspan="1">6</td><td align="center" valign="top" rowspan="1" colspan="1">14</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td style="padding-left:20%" align="center" valign="top" rowspan="1" colspan="1">12–18, <italic toggle="yes">n</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">11</td><td align="center" valign="top" rowspan="1" colspan="1">6</td><td align="center" valign="top" rowspan="1" colspan="1">17</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td style="padding-left:15%" align="center" valign="top" rowspan="1" colspan="1">&gt; 18, <italic toggle="yes">n</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1">5</td><td align="center" valign="top" rowspan="1" colspan="1">11</td><td align="center" valign="top" rowspan="1" colspan="1">16</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Median (interquartile range)</td><td align="center" valign="top" rowspan="1" colspan="1">15 (7.5)</td><td align="center" valign="top" rowspan="1" colspan="1">18 (9.5)</td><td align="center" valign="top" rowspan="1" colspan="1">16 (10.5)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Female, <italic toggle="yes">n</italic> (%)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">12 (50%)</td><td align="center" valign="top" rowspan="1" colspan="1">9 (39%)</td><td align="center" valign="top" rowspan="1" colspan="1">21 (39%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">BMI mean, kg/m<sup>2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">20.49 ± 6.25</td><td align="center" valign="top" rowspan="1" colspan="1">21.58 ± 3.81</td><td align="center" valign="top" rowspan="1" colspan="1">21.02 ± 5.18</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Ethnic</td><td align="center" valign="top" rowspan="1" colspan="1">European, <italic toggle="yes">n</italic> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">15 (62.5%)</td><td align="center" valign="top" rowspan="1" colspan="1">20 (87%)</td><td align="center" valign="top" rowspan="1" colspan="1">35 (74.5%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Middle East, <italic toggle="yes">n</italic> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">9 (37.5%)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (13%)</td><td align="center" valign="top" rowspan="1" colspan="1">12 (25.5%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Stratified subgroups</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">z</italic>‐score FEV<sub>1</sub> &lt; (−1), <italic toggle="yes">n</italic> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">7 (29%)</td><td align="center" valign="top" rowspan="1" colspan="1">7 (30%)</td><td align="center" valign="top" rowspan="1" colspan="1">14 (30%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">z</italic>‐score FEV<sub>1</sub> &gt; (−1), <italic toggle="yes">n</italic> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">17 (71%)</td><td align="center" valign="top" rowspan="1" colspan="1">16 (70%)</td><td align="center" valign="top" rowspan="1" colspan="1">33 (70%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Bacterial colonization at inclusion, <italic toggle="yes">n</italic> (%)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">16 (67%)</td><td align="center" valign="top" rowspan="1" colspan="1">15 (65%)</td><td align="center" valign="top" rowspan="1" colspan="1">31 (66%)</td></tr></tbody></table><table-wrap-foot><fn id="ppul71189-tbl1-note-0001"><p>
+<italic toggle="yes">Note:</italic> Continuous variables are shown in mean ± standard deviation, categorical variables are shown in absolute values and percentages. <italic toggle="yes">z</italic>‐score: calculation according to Global Lung Initiative reference values (see Section <xref rid="ppul71189-sec-0120" ref-type="sec">2.4</xref>). A = 1. spirometry, 2. nitrogen multiple breath washout; B = 1. nitrogen multiple breath washout, 2. spirometry.</p></fn><fn id="ppul71189-tbl1-note-0002"><p>Abbreviations: BMI = body mass index; CF = cystic fibrosis; FEV<sub>1</sub> = forced expiratory volume after 1 s; PCD = primary ciliary dyskinesia.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Detailed information on bacterial colonization, genetics, and modulator application of pwCF and diagnostics for pwPCD is available in Supporting Information S1: Table <xref rid="ppul71189-suppl-0001" ref-type="supplementary-material">E1–E4</xref>.</p><p>The results of the pulmonary function tests (PFTs) at both visits are shown in Table <xref rid="ppul71189-tbl-0002" ref-type="table">2</xref>, showing a decrease in <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> between visits regardless of group randomization.</p><table-wrap position="float" id="ppul71189-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Spirometry values in <italic toggle="yes">z</italic>‐scores and LCI<sub>2.5</sub> measured in N<sub>2</sub>MBW.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">Group I</th><th align="center" valign="bottom" rowspan="1" colspan="1">Group II</th><th align="center" valign="bottom" rowspan="1" colspan="1">All</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">z</italic>‐score FEV<sub>1</sub>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">First appointment</td><td align="center" valign="top" rowspan="1" colspan="1">−0.36 ± 1.18</td><td align="center" valign="top" rowspan="1" colspan="1">−0.12 ± 1.26</td><td align="center" valign="top" rowspan="1" colspan="1">−0.25 ± 1.21</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Second appointment</td><td align="center" valign="top" rowspan="1" colspan="1">−0.5 ± 1.17</td><td align="center" valign="top" rowspan="1" colspan="1">−0.34 ± 1.17</td><td align="center" valign="top" rowspan="1" colspan="1">−0.42 ± 1.16</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">z</italic>‐score FVC</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">First appointment</td><td align="center" valign="top" rowspan="1" colspan="1">−0.1 ± 0.97</td><td align="center" valign="top" rowspan="1" colspan="1">0.18 ± 1.01</td><td align="center" valign="top" rowspan="1" colspan="1">0.04 ± 0.99</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Second appointment</td><td align="center" valign="top" rowspan="1" colspan="1">−0.16 ± 1.11</td><td align="center" valign="top" rowspan="1" colspan="1">0.09 ± 1.02</td><td align="center" valign="top" rowspan="1" colspan="1">−0.04 ± 1.06</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">LCI<sub>2.5</sub>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">First appointment</td><td align="center" valign="top" rowspan="1" colspan="1">8.73 ± 1.81</td><td align="center" valign="top" rowspan="1" colspan="1">8.95 ± 2.7</td><td align="center" valign="top" rowspan="1" colspan="1">8.84 ± 2.28</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Second appointment</td><td align="center" valign="top" rowspan="1" colspan="1">8.97 ± 1.76</td><td align="center" valign="top" rowspan="1" colspan="1">8.8 ± 2.59</td><td align="center" valign="top" rowspan="1" colspan="1">8.9 ± 2.19</td></tr></tbody></table><table-wrap-foot><fn id="ppul71189-tbl2-note-0001"><p>
+<italic toggle="yes">Note:</italic> Values shown in mean ± standard deviation. Group I: sequence first appointment: 1. spirometry, 2. nitrogen multiple breath washout; second appointment vice versa. Group II: sequence first appointment: 1. nitrogen multiple breath washout, 2. spirometry; second appointment vice versa. <italic toggle="yes">z</italic>‐score: calculation according to Global Lung Initiative reference values (see Section <xref rid="ppul71189-sec-0120" ref-type="sec">2.4</xref>).</p></fn><fn id="ppul71189-tbl2-note-0002"><p>Abbreviations: FEV<sub>1</sub> = forced expiratory volume after 1 s; FVC = function vital capacity; LCI<sub>2.5</sub> = lung clearance index; N<sub>2</sub>MBW = nitrogen multiple breath washout.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>The Bland–Altman plot visualized that the differences between the lung function tests at both visits of different order were not influenced by the lung function impairment as measured by <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> (Figure <xref rid="ppul71189-fig-0002" ref-type="fig">2A</xref>) and LCI<sub>2.5</sub> (Figure <xref rid="ppul71189-fig-0002" ref-type="fig">2B</xref>). This means that regardless of baseline values, changes between visits are similar; lung function values in severely impaired patients do not vary more between visits than in less impaired patients.</p><fig position="float" fig-type="Figure" id="ppul71189-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>(A) Bland–Altman plot for <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> (<italic toggle="yes">N</italic> = 47); <italic toggle="yes">x</italic>‐axis: average of both appointments, <italic toggle="yes">y</italic>‐axis: difference between both measurements (Appointment A − Appointment B), gray dashed lines: upper and lower 95% confidence interval, black dots: mean values of the individuals in relation to the difference of the values. (B) Bland–Altman plot for LCI<sub>2.5</sub> (<italic toggle="yes">N</italic> = 44); <italic toggle="yes">x</italic>‐axis: average of both appointments, <italic toggle="yes">y</italic>‐axis: difference between both measurements (Appointment A − Appointment B), gray dashed lines: upper and lower 95% confidence interval, black dots: mean values of the individuals in relation to the difference of the values, FEV<sub>1</sub> = forced expiratory volume after 1 s, <italic toggle="yes">z</italic>‐score: calculation according to Global Lung Initiative reference values (see methods), LCI<sub>2.5</sub> = lung clearance index. Appointment A: spirometry first, nitrogen multiple breath washout second. Appointment B: nitrogen multiple breath washout first, spirometry second.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PPUL-60-0-g002.jpg"/></fig><p>The linear mixed model used to analyze the influence of N<sub>2</sub>MBW on spirometry (primary endpoint) showed a statistically significant period effect (<italic toggle="yes">p</italic> = 0.012, Table <xref rid="ppul71189-tbl-0003" ref-type="table">3</xref>), meaning that the time between the two appointments influenced the second measurement, which was respected in the further analysis (for a detailed explanation, see Section <xref rid="ppul71189-sec-0040" ref-type="sec">Results</xref>, <xref rid="ppul71189-sec-0150" ref-type="sec">4</xref>).</p><table-wrap position="float" id="ppul71189-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Intervention‐ and period‐effects calculated by the linear mixed models.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">z</italic>‐score FEV<sub>1</sub>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">LCI<sub>2.5</sub>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1"/></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Intervention‐effect (95% confidence interval)</td><td align="center" valign="top" rowspan="1" colspan="1">1. N<sub>2</sub>MBW</td><td align="center" valign="top" rowspan="1" colspan="1">0.039</td><td align="center" valign="top" rowspan="1" colspan="1">0.584<xref rid="ppul71189-tbl3-note-0003" ref-type="table-fn">*</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1. Spirometry</td><td align="center" valign="top" rowspan="1" colspan="1">−0.082</td><td align="center" valign="top" rowspan="1" colspan="1">0.578<xref rid="ppul71189-tbl3-note-0003" ref-type="table-fn">*</xref>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">2. Spirometry</td><td align="center" valign="top" rowspan="1" colspan="1">(−0.0765 to 0.1539)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">2. N<sub>2</sub>MBW</td><td align="center" valign="top" rowspan="1" colspan="1">(−0.3691 to 0.2054)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Period‐effect</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">−0.177</td><td align="center" valign="top" rowspan="1" colspan="1">0.012<xref rid="ppul71189-tbl3-note-0004" ref-type="table-fn">**</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">0.058</td><td align="center" valign="top" rowspan="1" colspan="1">0.695</td></tr></tbody></table><table-wrap-foot><fn id="ppul71189-tbl3-note-0001"><p>
+<italic toggle="yes">Note:</italic> Intervention‐ and period‐effects calculated by the linear mixed models; <italic toggle="yes">z</italic>‐score: calculation according to Global Lung Initiative reference values (see Section <xref rid="ppul71189-sec-0120" ref-type="sec">2.4</xref>).</p></fn><fn id="ppul71189-tbl3-note-0002"><p>Abbreviations: FEV<sub>1</sub> = forced expiratory volume after 1 s; LCI<sub>2.5</sub> = lung clearance index; N<sub>2</sub>MBW = nitrogen multiple breath washout.</p></fn><fn id="ppul71189-tbl3-note-0003"><label>*</label><p>
+<italic toggle="yes">p</italic> values for test of superiority</p></fn><fn id="ppul71189-tbl3-note-0004"><label>**</label><p>
+<italic toggle="yes">p</italic> &lt; 0.05.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>The estimates also showed a slightly positive intervention effect (N<sub>2</sub>MBW first, spirometry second) on <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> (Table <xref rid="ppul71189-tbl-0003" ref-type="table">3</xref>), meaning that <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> in spirometry is slightly higher when N<sub>2</sub>MBW is performed first. To analyze whether this difference is within the equivalence range of ±0.2, the 90% confidence interval with a 95% level of error was estimated [<xref rid="ppul71189-bib-0028" ref-type="bibr">28</xref>]. The confidence interval ranges from −0.0765 to 0.1539, completely within the equivalence range (Figure <xref rid="ppul71189-fig-0003" ref-type="fig">3A</xref>). Thus, measuring N<sub>2</sub>MBW prior to spirometry may influence the results, but the difference is deemed to be negligible.</p><fig position="float" fig-type="Figure" id="ppul71189-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>(A) Visualization of confidence interval of intervention effect on <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> with equivalence range; <italic toggle="yes">x</italic>‐axis: changes in <italic toggle="yes">z</italic>‐score FEV<sub>1</sub>; black line: 95% confidence interval of the Intervention effect N<sub>2</sub>MBW‐spirometry on <italic toggle="yes">z</italic>‐score FEV<sub>1</sub>; black dashed lines mark the equivalence range, black dot: intervention effect. (B) Visualization of confidence interval of intervention effect on LCI<sub>2.5</sub>; <italic toggle="yes">x</italic>‐axis: changes in LCI<sub>2.5</sub>; black line: 95% confidence interval of the intervention effect spirometry–N<sub>2</sub>MBW on LCI<sub>2.5</sub>, black dashed lines mark the maximum accepted change between appointments, black dot: intervention effect. FEV<sub>1</sub> = forced expiratory volume after 1 s, <italic toggle="yes">z</italic>‐score: calculation according to Global Lung Initiative reference values (see Methods), N<sub>2</sub>MBW = nitrogen multiple breath washout; LCI<sub>2.5</sub> = lung clearance index.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="PPUL-60-0-g003.jpg"/></fig><p>As a secondary outcome, the influence of spirometry on N<sub>2</sub>MBW was estimated using the same type of model, but with the LCI<sub>2.5</sub> as the dependent variable.</p><p>The estimates showed a slightly negative intervention effect (spirometry first, N<sub>2</sub>MBW second) on LCI<sub>2.5</sub> (Table <xref rid="ppul71189-tbl-0003" ref-type="table">3</xref>), showing that LCI<sub>2.5</sub> is slightly lower when spirometry is performed first. To interpret whether the changes are within the acceptable range, we calculated the 95% confidence interval which ranges from −0.3691 to 0.2054. The equivalence range is calculated as ±15% of the mean LCI value: The mean LCI<sub>2.5</sub> is 8.87 units (Table <xref rid="ppul71189-tbl-0002" ref-type="table">2</xref>), ±15% of this value are ±1.33 units, which is considerably greater than the width of the confidence interval (Figure <xref rid="ppul71189-fig-0003" ref-type="fig">3B</xref>). With only 2.32% of the mean LCI<sub>2.5</sub> value, the upper limit of the confidence interval is even lower than a 10% increase, which is the cutoff value for symptomatic patients. So again, there is a small effect, but it is within the expected range.</p><p>In contrast to the primary analysis, there is no statistically relevant period effect (<italic toggle="yes">p</italic> = 0.695, Table <xref rid="ppul71189-tbl-0003" ref-type="table">3</xref>).</p><p>Individual changes between study appointments in <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> and LCI<sub>2.5</sub> can be found in Supporting Information S2: Figure <xref rid="ppul71189-suppl-0002" ref-type="supplementary-material">E1</xref>.</p></sec><sec sec-type="discussion" id="ppul71189-sec-0150"><label>4</label><title>Discussion</title><sec id="ppul71189-sec-0160"><label>4.1</label><title>Main Findings</title><p>Our study, using a randomized cross‐over design, shows that the <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> measured by spirometry in pwCF and pwPCD is not influenced by the immediately preceding N<sub>2</sub>MBW. In addition, this study corroborates that in reverse order LCI<sub>2.5</sub> measured via N<sub>2</sub>MBW is not affected by spirometry. As expected, <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> decreased between the two study visits but independent of their order of N<sub>2</sub>MBW and spirometry.</p></sec><sec id="ppul71189-sec-0170"><label>4.2</label><title>Influencing Factors on N<sub>2</sub>MBW and Spirometry</title><p>Both spirometry and N<sub>2</sub>MBW, a common technique in children and adults [<xref rid="ppul71189-bib-0029" ref-type="bibr">29</xref>], are standard tests for monitoring lung function in pwCF and pwPCD [<xref rid="ppul71189-bib-0011" ref-type="bibr">11</xref>, <xref rid="ppul71189-bib-0030" ref-type="bibr">30</xref>, <xref rid="ppul71189-bib-0031" ref-type="bibr">31</xref>]. Routinely, N<sub>2</sub>MBW is performed before spirometry, to avoid possible changes in N<sub>2</sub>MBW results due to mobilized sputum caused by the forced expiratory maneuvers during spirometry [<xref rid="ppul71189-bib-0030" ref-type="bibr">30</xref>]. But, there are concerns that N<sub>2</sub>MBW may influence spirometry: First, to measure the LCI<sub>2.5</sub> by N<sub>2</sub>MBW, it is necessary to ventilate with 100% oxygen for several minutes. It has been hypothesized that the use of 100% oxygen to measure the LCI in infants could alter the breathing pattern, hence affecting LCI results [<xref rid="ppul71189-bib-0032" ref-type="bibr">32</xref>]. More recent studies with larger cohorts and older patients could not replicate this hypothesis [<xref rid="ppul71189-bib-0033" ref-type="bibr">33</xref>]. It is conceivable, but not yet directly investigated, that this oxygen exposure may affect spirometry values. Indeed, in healthy children under general anesthesia ventilated with high inspired oxygen fractions, a decrease in FRC measured by N<sub>2</sub>MBW has been reported up to 2 h after extubation [<xref rid="ppul71189-bib-0033" ref-type="bibr">33</xref>]. In addition, it has been suggested that hyperoxia may lead to increased ventilation heterogeneities [<xref rid="ppul71189-bib-0033" ref-type="bibr">33</xref>, <xref rid="ppul71189-bib-0034" ref-type="bibr">34</xref>], but there is no significant evidence from clinical trials [<xref rid="ppul71189-bib-0034" ref-type="bibr">34</xref>, <xref rid="ppul71189-bib-0035" ref-type="bibr">35</xref>]. However, there are no studies with pwCF or pwPCD in children, so the influence of the possible hyperoxaemia in N<sub>2</sub>MBW on spirometry values in general cannot be excluded. Furthermore, both N<sub>2</sub>MBW and spirometry depend on patient cooperation: for spirometry, permanent motivation and guiding, as well as active participation, are required to perform spirometry correctly [<xref rid="ppul71189-bib-0016" ref-type="bibr">16</xref>]. N<sub>2</sub>MBW requires a stable tidal breathing pattern, which may be difficult to achieve in young children without appropriate distraction like watching a video and needs at least two correct measurements for valid interpretation [<xref rid="ppul71189-bib-0017" ref-type="bibr">17</xref>, <xref rid="ppul71189-bib-0036" ref-type="bibr">36</xref>]. This is time‐consuming especially in more advanced disease stages, which can lead to reduced patient motivation for further testing [<xref rid="ppul71189-bib-0036" ref-type="bibr">36</xref>], such as spirometry and some may even refuse it altogether. In our clinical experience, flexibility in the sequence of PFTs is important to avoid long waiting periods and reduce the length of regular follow‐up visits to improve patients' compliance. Despite all these possible factors influencing the spirometry results, the usual order is still followed, although there is no guideline recommendation for this order.</p></sec><sec id="ppul71189-sec-0180"><label>4.3</label><title>Comparison With Previous Studies</title><p>Two studies have investigated the influence of spirometry on MBW, both using a test–retest design: in 2015, Subbarao et al. [<xref rid="ppul71189-bib-0015" ref-type="bibr">15</xref>] were the first to perform MBW immediately before and after forced expiratory maneuvers in sedated infants (4–30 months) and reported a significant decrease in LCI after performing RVRTC in infants with respiratory disease compared to healthy infants. However, as usual for this age group, the MBW was performed with a sulfur hexafluoride (SF<sub>6</sub>)/helium gas mixture. The results of an MBW test with a tracer gas such as SF<sub>6</sub> are not interchangeable with those of N<sub>2</sub> and 100% oxygen [<xref rid="ppul71189-bib-0029" ref-type="bibr">29</xref>, <xref rid="ppul71189-bib-0037" ref-type="bibr">37</xref>]. In addition, RVRTC is used to measure FEV<sub>1</sub> in infants instead of spirometry. Although RVRTC is a safe technique, it requires higher driving pressures than spirometry and the methods for measuring FEV<sub>1</sub> are different [<xref rid="ppul71189-bib-0038" ref-type="bibr">38</xref>]. In conclusion, the results of this study cannot be applied to older subjects performing MBW with N<sub>2</sub> and 100% oxygen and spirometry. In 2018, Au et al. [<xref rid="ppul71189-bib-0014" ref-type="bibr">14</xref>] addressed this issue in pwCF (aged 6–18 years) by performing N<sub>2</sub>MBW before and immediately after spirometry and found that spirometry had no short‐term effect on N<sub>2</sub>MBW. However, the design of the study did not allow for randomization, nor did it allow the influence of N<sub>2</sub>MBW on spirometry to be investigated. Nonetheless, their results are consistent with our findings. As the mean change in LCI<sub>2.5</sub> in our cohort is considerably lower than the variability in LCI<sub>2.5</sub> recently described by Perrem et al. [<xref rid="ppul71189-bib-0025" ref-type="bibr">25</xref>] as clinically relevant, we can conclude that LCI<sub>2.5</sub> was not influenced by previous spirometry performance.</p><p>To the best of our knowledge, no other study has investigated the influence of N<sub>2</sub>MBW on spirometry values. This study is the first to demonstrate that N<sub>2</sub>MBW has no effect on spirometry and in a randomized cross‐over design, further confirms that spirometry has no influence on N<sub>2</sub>MBW measurement.</p></sec><sec id="ppul71189-sec-0190"><label>4.4</label><title>Period Effect</title><p>There is a statistically significant period effect of −0.177 (<italic toggle="yes">p</italic> = 0.012) for <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> meaning that the time interval between the two appointments had an influence on the second measurement. However, this does not alter the significance of our results. This can be explained in two ways: First, we used a linear mixed model to analyze our results to account for the period effect while estimating the intervention effect. Thus, the main point of the analysis remained unaffected by the potential decline of the variables with time in the individuals. Second, a decrease in <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> is in line with expectations because CF and PCD are characterized by a progressive decline of lung function over time [<xref rid="ppul71189-bib-0004" ref-type="bibr">4</xref>, <xref rid="ppul71189-bib-0039" ref-type="bibr">39</xref>, <xref rid="ppul71189-bib-0040" ref-type="bibr">40</xref>]. In addition, by using patients from our clinic to determine the equivalence range, we are able to directly assess the period effect: it is within the equivalence range of ±0.2 which is not greater than expected for this cohort. In conclusion, a significant period effect is not uncommon in this cohort and has been accounted in the analysis by implementation in the linear mixed model.</p></sec><sec id="ppul71189-sec-0200"><label>4.5</label><title>Strengths and Limitations</title><p>The design of a prospective, randomized cross‐over study is the major strength of this study. The inclusion of the study in the regular outpatient control visits is one of the limitations. This resulted in a long interval between appointments, with the constant risk of exacerbations and disease progression and led to the significant period effect. In eight subjects, the follow‐up visit had to be postponed to the next or even later regular follow‐up visit because of an acute exacerbation. Two measurements on the same day or an interval of a few days between two study visits may have reduced these problems but it might also have led to a decrease in willingness to participate, risking that fewer subjects would be enrolled. However, because of the randomization, it is unlikely that one group had to postpone more visits due to exacerbations than the other.</p><p>It is irritating that only the primary outcome showed a significant period effect, especially as N<sub>2</sub>MBW is a more sensitive method than spirometry [<xref rid="ppul71189-bib-0011" ref-type="bibr">11</xref>]. However, there were no outliers in the measurements that could have influenced the period effect of the secondary outcome.</p><p>Our study cohort is very heterogeneous due to the inclusion of pwCF and pwPCD and the wide age range. It would have been more appropriate to conduct two studies for each disease, but this was difficult due to the small number of patients. Therefore, we used Bland–Altman plots to show that changes in <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> and LCI<sub>2.5</sub> did not depend on the average value representing the baseline values, which were highly variable within the cohort, so heterogeneity did not seem to affect the results.</p><p>Although the study was powered only for the primary endpoint (influence of N<sub>2</sub>MBW on <italic toggle="yes">z</italic>‐score FEV<sub>1</sub>), we were still able to show non‐inferiority for the secondary endpoint. Because there is no reason to suspect that the estimate is biased, the conclusion that not only N<sub>2</sub>MBW does not influence the <italic toggle="yes">z</italic>‐score FEV<sub>1</sub> but also that spirometry does not influence LCI<sub>2.5</sub> is valid. This study is the first to demonstrate the independence of the order of N<sub>2</sub>MBW and spirometry in pwCF and pwPCD in a randomized cross‐over design. However, as discussed above, the challenging conditions encountered when studying in real life lead to limitations why further studies are needed to evaluate our findings in larger cohorts and in other patient groups.</p></sec></sec><sec sec-type="conclusions" id="ppul71189-sec-0210"><label>5</label><title>Conclusion</title><p>In our cohort of pwPCD and pwCF, lung function measurements N<sub>2</sub>MBW and spirometry do not influence each other. Our results suggest that a greater flexibility in practice is possible, as there is no need to adhere to a prescribed order without the risk of falsifying results.</p></sec><sec id="ppul71189-sec-0220"><title>Author Contributions</title><p>
+<bold>Anna Charlotte Schoop:</bold> writing – original draft, visualization, conceptualization, data curation, investigation, writing – review and editing, methodology. <bold>Robin Denz:</bold> formal analysis, visualization, writing – review and editing, conceptualization. <bold>Christoph Maier:</bold> conceptualization, writing – original draft, writing – review and editing, methodology. <bold>Folke Brinkmann:</bold> writing – review and editing, conceptualization, methodology, investigation, data curation. <bold>Thomas Lücke:</bold> supervision, writing – review and editing. <bold>Anne Schlegtendal:</bold> data curation, conceptualization, writing – original draft, writing – review and editing, methodology, investigation, project administration. All authors read and approved the published version of the manuscript.</p></sec><sec id="ppul71189-sec-0240"><title>Ethics Statement</title><p>The study was approved by the Ethics Committee of the Ruhr‐University of Bochum (No. 21. 7210) on 03.28.2021.</p></sec><sec sec-type="COI-statement" id="ppul71189-sec-0250"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="ppul71189-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>E‐tables 13.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-60-0-s004.docx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="ppul71189-suppl-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>Figure E1.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-60-0-s001.tif" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="ppul71189-suppl-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>Image legend E‐Figure 13.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-60-0-s002.docx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="ppul71189-suppl-0004" position="float" content-type="local-data" orientation="portrait"><caption><p>Sample Size Calculation Appendix.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PPUL-60-0-s003.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="ppul71189-sec-0230"><title>Acknowledgments</title><p>This work is part of Anna Charlotte Schoop's doctoral thesis. We would like to thank all patients and their families, doctors, and nurses of the outpatient clinic for engaging in this study. We wish to thank Florian Singer and Anna Wiemers for critical proofreading. We also thank the European Reference Network–LUNG. Open Access funding enabled and organized by Projekt DEAL.</p></ack><sec sec-type="data-availability" id="ppul71189-sec-0270"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="ppul71189-bibl-0001"><title>References</title><ref id="ppul71189-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul71189-cit-0001">
+<string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Engelhardt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Yankaskas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Ernst</surname>
+</string-name>, et al., “<article-title>Submucosal Glands Are the Predominant Site of CFTR Expression in the Human Bronchus</article-title>,” <source>Nature Genetics</source>
+<volume>2</volume>, no. <issue>3</issue> (<year>1992</year>): <fpage>240</fpage>–<lpage>248</lpage>, <pub-id pub-id-type="doi">10.1038/ng1192-240</pub-id>.<pub-id pub-id-type="pmid">1285365</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul71189-cit-0002">
+<string-name name-style="western">
+<given-names>B.‐S.</given-names>
+<surname>Kerem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Rommens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Buchanan</surname>
+</string-name>, et al., “<article-title>Identification of the Cystic Fibrosis Gene: Genetic Analysis</article-title>,” <source>Science</source>
+<volume>245</volume>, no. <issue>4922</issue> (<year>1989</year>): <fpage>1073</fpage>–<lpage>1080</lpage>, <pub-id pub-id-type="doi">10.1126/science.2570460</pub-id>.<pub-id pub-id-type="pmid">2570460</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul71189-cit-0003">
+<string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Riordan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Rommens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. S.</given-names>
+<surname>Kerem</surname>
+</string-name>, et al., “<article-title>Identification of the Cystic Fibrosis Gene: Cloning and Characterization of Complementary DNA</article-title>,” <source>Science</source>
+<volume>245</volume>, no. <issue>4922</issue> (<year>1989</year>): <fpage>1066</fpage>–<lpage>1073</lpage>, <pub-id pub-id-type="doi">10.1126/science.2475911</pub-id>.<pub-id pub-id-type="pmid">2475911</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul71189-cit-0004">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pifferi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Mariani</surname>
+</string-name>, et al., “<article-title>Lung Function Longitudinal Study by Phenotype and Genotype in Primary Ciliary Dyskinesia</article-title>,” <source>Chest</source>
+<volume>158</volume>, no. <issue>1</issue> (<year>2020</year>): <fpage>117</fpage>–<lpage>120</lpage>, <pub-id pub-id-type="doi">10.1016/j.chest.2020.02.001</pub-id>.<pub-id pub-id-type="pmid">32059959</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul71189-cit-0005">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kinghorn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rosenfeld</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Sullivan</surname>
+</string-name>, et al., “<article-title>Airway Disease in Children With Primary Ciliary Dyskinesia: Impact of Ciliary Ultrastructure Defect and Genotype</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>20</volume>, no. <issue>4</issue> (<year>2023</year>): <fpage>539</fpage>–<lpage>547</lpage>, <pub-id pub-id-type="doi">10.1513/AnnalsATS.202206-524OC</pub-id>.<pub-id pub-id-type="pmid">36442147</pub-id>
+<pub-id pub-id-type="pmcid">PMC10112400</pub-id></mixed-citation></ref><ref id="ppul71189-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul71189-cit-0006">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>MacNeill</surname>
+</string-name>, et al., “<article-title>A Longitudinal Study Characterising a Large Adult Primary Ciliary Dyskinesia Population</article-title>,” <source>European Respiratory Journal</source>
+<volume>48</volume>, no. <issue>2</issue> (<year>2016</year>): <fpage>441</fpage>–<lpage>450</lpage>, <pub-id pub-id-type="doi">10.1183/13993003.00209-2016</pub-id>.<pub-id pub-id-type="pmid">27288033</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul71189-cit-0007">
+<string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Fein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Maier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Schlegtendal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Denz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Koerner‐Rettberg</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Brinkmann</surname>
+</string-name>, “<article-title>Risk Factors for the Deterioration of Pulmonary Function in Primary Ciliary Dyskinesia</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>58</volume> (April <year>2023</year>): <elocation-id>ppul.26417</elocation-id>, <pub-id pub-id-type="doi">10.1002/ppul.26417</pub-id>.<pub-id pub-id-type="pmid">37096790</pub-id></mixed-citation></ref><ref id="ppul71189-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul71189-cit-0008">
+<string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Sly</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Gangell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, et al., “<article-title>Risk Factors for Bronchiectasis in Children With Cystic Fibrosis</article-title>,” <source>New England Journal of Medicine</source>
+<volume>368</volume>, no. <issue>21</issue> (<year>2013</year>): <fpage>1963</fpage>–<lpage>1970</lpage>, <pub-id pub-id-type="doi">10.1056/NEJMoa1301725</pub-id>.<pub-id pub-id-type="pmid">23692169</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul71189-cit-0009">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rosenfeld</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>VanDevanter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Ren</surname>
+</string-name>, et al., “<article-title>Decline in Lung Function Does Not Predict Future Decline in Lung Function in Cystic Fibrosis Patients: Lung Function Decline in Cystic Fibrosis</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>50</volume>, no. <issue>9</issue> (<year>2015</year>): <fpage>856</fpage>–<lpage>862</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.23227</pub-id>.<pub-id pub-id-type="pmid">26086901</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul71189-cit-0010">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Singer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Schlegtendal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Nyilas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Vermeulen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boon</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Koerner‐Rettberg</surname>
+</string-name>, “<article-title>Lung Clearance Index Predicts Pulmonary Exacerbations in Individuals With Primary Ciliary Dyskinesia: A Multicentre Cohort Study</article-title>,” <source>Thorax</source>
+<volume>76</volume>, no. <issue>7</issue> (<year>2021</year>): <fpage>681</fpage>–<lpage>688</lpage>, <pub-id pub-id-type="doi">10.1136/thoraxjnl-2020-215504</pub-id>.<pub-id pub-id-type="pmid">33504569</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul71189-cit-0011">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kinghorn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>McNamara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Genatossio</surname>
+</string-name>, et al., “<article-title>Comparison of Multiple Breath Washout and Spirometry in Children With Primary Ciliary Dyskinesia and Cystic Fibrosis and Healthy Controls</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>17</volume>, no. <issue>9</issue> (<year>2020</year>): <fpage>1085</fpage>–<lpage>1093</lpage>, <pub-id pub-id-type="doi">10.1513/AnnalsATS.201905-375OC</pub-id>.<pub-id pub-id-type="pmid">32603187</pub-id>
+<pub-id pub-id-type="pmcid">PMC7462330</pub-id></mixed-citation></ref><ref id="ppul71189-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul71189-cit-0012">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Zariwala</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ferkol</surname>
+</string-name>, et al., “<article-title>Diagnosis, Monitoring, and Treatment of Primary Ciliary Dyskinesia: PCD Foundation Consensus Recommendations Based on State of the Art Review</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>51</volume>, no. <issue>2</issue> (<year>2016</year>): <fpage>115</fpage>–<lpage>132</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.23304</pub-id>.<pub-id pub-id-type="pmid">26418604</pub-id>
+<pub-id pub-id-type="pmcid">PMC4912005</pub-id></mixed-citation></ref><ref id="ppul71189-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul71189-cit-0013">
+<string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Walshaw</surname>
+</string-name>, “<article-title>Cystic Fibrosis: Diagnosis and Management – NICE Guideline 78</article-title>,” <source>Paediatric Respiratory Reviews</source>
+<volume>31</volume> (<year>2019</year>): <fpage>12</fpage>–<lpage>14</lpage>, <pub-id pub-id-type="doi">10.1016/j.prrv.2019.02.006</pub-id>.<pub-id pub-id-type="pmid">30962150</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul71189-cit-0014">
+<string-name name-style="western">
+<given-names>J. W. Y.</given-names>
+<surname>Au</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>McDonald</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Stanojevic</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ratjen</surname>
+</string-name>, “<article-title>Does the Multiple‐Breath Washout Test Need to Be Measured Before Spirometry?</article-title>,” <source>ERJ Open Research</source>
+<volume>5</volume>, no. <issue>1</issue> (<year>2019</year>): <elocation-id>00230‐2018</elocation-id>, <pub-id pub-id-type="doi">10.1183/23120541.00230-2018</pub-id>.<pub-id pub-id-type="pmid">30740459</pub-id>
+<pub-id pub-id-type="pmcid">PMC6360208</pub-id></mixed-citation></ref><ref id="ppul71189-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul71189-cit-0015">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Subbarao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kowalik</surname>
+</string-name>, et al., “<article-title>Changes in Multiple Breath Washout Measures After Raised Volume Rapid Thoracoabdominal Compression Maneuvers in Infants</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>51</volume>, no. <issue>2</issue> (<year>2016</year>): <fpage>183</fpage>–<lpage>188</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.23220</pub-id>.<pub-id pub-id-type="pmid">26383784</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul71189-cit-0016">
+<string-name name-style="western">
+<given-names>B. L.</given-names>
+<surname>Graham</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Steenbruggen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Miller</surname>
+</string-name>, et al., “<article-title>Standardization of Spirometry 2019 Update. An Official American Thoracic Society and European Respiratory Society Technical Statement</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>200</volume>, no. <issue>8</issue> (<year>2019</year>): <fpage>e70</fpage>–<lpage>e88</lpage>, <pub-id pub-id-type="doi">10.1164/rccm.201908-1590ST</pub-id>.<pub-id pub-id-type="pmid">31613151</pub-id>
+<pub-id pub-id-type="pmcid">PMC6794117</pub-id></mixed-citation></ref><ref id="ppul71189-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul71189-cit-0017">
+<string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Robinson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Latzin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Verbanck</surname>
+</string-name>, et al., “<article-title>Consensus Statement for Inert Gas Washout Measurement Using Multiple‐ and Single‐Breath Tests</article-title>,” <source>European Respiratory Journal</source>
+<volume>41</volume>, no. <issue>3</issue> (<year>2013</year>): <fpage>507</fpage>–<lpage>522</lpage>, <pub-id pub-id-type="doi">10.1183/09031936.00069712</pub-id>.<pub-id pub-id-type="pmid">23397305</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul71189-cit-0018">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Dwan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. G.</given-names>
+<surname>Altman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Elbourne</surname>
+</string-name>, “<article-title>CONSORT 2010 Statement: Extension to Randomised Crossover Trials</article-title>,” <source>BMJ</source>
+<volume>366</volume> (July <year>2019</year>): <elocation-id>l4378</elocation-id>, <pub-id pub-id-type="doi">10.1136/bmj.l4378</pub-id>.<pub-id pub-id-type="pmid">31366597</pub-id>
+<pub-id pub-id-type="pmcid">PMC6667942</pub-id></mixed-citation></ref><ref id="ppul71189-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul71189-cit-0019">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Barbato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Collins</surname>
+</string-name>, et al., “<article-title>European Respiratory Society Guidelines for the Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>49</volume>, no. <issue>1</issue> (<year>2017</year>): <elocation-id>1601090</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.01090-2016</pub-id>.<pub-id pub-id-type="pmid">27836958</pub-id>
+<pub-id pub-id-type="pmcid">PMC6054534</pub-id></mixed-citation></ref><ref id="ppul71189-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul71189-cit-0020">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bilton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Canny</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Conway</surname>
+</string-name>, et al., “<article-title>Pulmonary Exacerbation: Towards a Definition for Use in Clinical Trials. Report From the EuroCareCF Working Group on Outcome Parameters in Clinical Trials</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>10</volume> (<year>2011</year>): <fpage>S79</fpage>–<lpage>S81</lpage>, <pub-id pub-id-type="doi">10.1016/S1569-1993(11)60012-X</pub-id>.<pub-id pub-id-type="pmid">21658647</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul71189-cit-0021">
+<string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Miller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Crapo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hankinson</surname>
+</string-name>, et al., “<article-title>General Considerations for Lung Function Testing</article-title>,” <source>European Respiratory Journal</source>
+<volume>26</volume>, no. <issue>1</issue> (<year>2005</year>): <fpage>153</fpage>–<lpage>161</lpage>, <pub-id pub-id-type="doi">10.1183/09031936.05.00034505</pub-id>.<pub-id pub-id-type="pmid">15994402</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul71189-cit-0022">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Pellegrino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Viegi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Brusasco</surname>
+</string-name>, et al., “<article-title>Interpretative Strategies for Lung Function Tests</article-title>,” <source>European Respiratory Journal</source>
+<volume>26</volume>, no. <issue>5</issue> (<year>2005</year>): <fpage>948</fpage>–<lpage>968</lpage>, <pub-id pub-id-type="doi">10.1183/09031936.05.00035205</pub-id>.<pub-id pub-id-type="pmid">16264058</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul71189-cit-0023">
+<string-name name-style="western">
+<given-names>B. S.</given-names>
+<surname>Frauchiger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Carlens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Herger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Moeller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Latzin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Ramsey</surname>
+</string-name>, “<article-title>Multiple Breath Washout Quality Control in the Clinical Setting</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>56</volume>, no. <issue>1</issue> (<year>2021</year>): <fpage>105</fpage>–<lpage>112</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.25119</pub-id>.<pub-id pub-id-type="pmid">33058570</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul71189-cit-0024">
+<string-name name-style="western">
+<given-names>P. H.</given-names>
+<surname>Quanjer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Stanojevic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Cole</surname>
+</string-name>, et al., “<article-title>Multi‐Ethnic Reference Values for Spirometry for the 3–95‐yr Age Range: The Global Lung Function 2012 Equations</article-title>,” <source>European Respiratory Journal</source>
+<volume>40</volume>, no. <issue>6</issue> (<year>2012</year>): <fpage>1324</fpage>–<lpage>1343</lpage>, <pub-id pub-id-type="doi">10.1183/09031936.00080312</pub-id>.<pub-id pub-id-type="pmid">22743675</pub-id>
+<pub-id pub-id-type="pmcid">PMC3786581</pub-id></mixed-citation></ref><ref id="ppul71189-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul71189-cit-0025">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Perrem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Stanojevic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Solomon</surname>
+</string-name>, et al., “<article-title>Evaluation of Clinically Relevant Changes in the Lung Clearance Index in Children With Cystic Fibrosis and Healthy Controls</article-title>,” <source>Thorax</source>
+<volume>78</volume>, no. <issue>4</issue> (<year>2023</year>): <fpage>362</fpage>–<lpage>367</lpage>, <pub-id pub-id-type="doi">10.1136/thoraxjnl-2021-218347</pub-id>.<pub-id pub-id-type="pmid">35428702</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0026"><label>26</label><mixed-citation publication-type="miscellaneous" id="ppul71189-cit-0026">
+<string-name name-style="western">
+<given-names>S.‐C.</given-names>
+<surname>Chow</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Shao</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wang</surname>
+</string-name>, eds., <italic toggle="yes">Sample Size Calculations in Clinical Research</italic> (Marcel Dekker, <year>2003</year>).</mixed-citation></ref><ref id="ppul71189-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="ppul71189-cit-0027">
+<string-name name-style="western">
+<given-names>N. M.</given-names>
+<surname>Siyasinghe</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Sooriyarachchi</surname>
+</string-name>, “<article-title>Guidelines for Calculating Sample Size in 2x2 Crossover Trials: A Simulation Study</article-title>,” <source>Journal of the National Science Foundation of Sri Lanka</source>
+<volume>39</volume>, no. <issue>1</issue> (<year>2011</year>): <fpage>77</fpage>, <pub-id pub-id-type="doi">10.4038/jnsfsr.v39i1.2929</pub-id>.</mixed-citation></ref><ref id="ppul71189-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="ppul71189-cit-0028">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Wellek</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Blettner</surname>
+</string-name>, “<article-title>Establishing Equivalence or Non‐Inferiority in Clinical Trials</article-title>,” <source>Deutsches Ärzteblatt International</source>
+<volume>109</volume>, no. <issue>41</issue> (October <year>2012</year>): <fpage>674</fpage>–<lpage>679</lpage>, <pub-id pub-id-type="doi">10.3238/arztebl.2012.0674</pub-id>.<pub-id pub-id-type="pmid">23264808</pub-id>
+<pub-id pub-id-type="pmcid">PMC3487152</pub-id></mixed-citation></ref><ref id="ppul71189-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="ppul71189-cit-0029">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Davies</surname>
+</string-name> and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Aurora</surname>
+</string-name>, “<article-title>The Use of Multiple Breath Washout for Assessing Cystic Fibrosis in Infants</article-title>,” <source>Expert Review of Respiratory Medicine</source>
+<volume>11</volume>, no. <issue>1</issue> (<year>2017</year>): <fpage>21</fpage>–<lpage>28</lpage>, <pub-id pub-id-type="doi">10.1080/17476348.2017.1269604</pub-id>.<pub-id pub-id-type="pmid">27927050</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="ppul71189-cit-0030">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Nyilas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Schlegtendal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Singer</surname>
+</string-name>, et al., “<article-title>Alternative Inert Gas Washout Outcomes in Patients With Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>49</volume>, no. <issue>1</issue> (<year>2017</year>): <elocation-id>1600466</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.00466-2016</pub-id>.<pub-id pub-id-type="pmid">28122863</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="ppul71189-cit-0031">
+<string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Hardaker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Panda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hulme</surname>
+</string-name>, et al., “<article-title>Abnormal Preschool Lung Clearance Index (LCI) Reflects Clinical Status and Predicts Lower Spirometry Later in Childhood in Cystic Fibrosis</article-title>,” <source>Journal of Cystic Fibrosis</source>
+<volume>18</volume>, no. <issue>5</issue> (<year>2019</year>): <fpage>721</fpage>–<lpage>727</lpage>, <pub-id pub-id-type="doi">10.1016/j.jcf.2019.02.007</pub-id>.<pub-id pub-id-type="pmid">30827846</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="ppul71189-cit-0032">
+<string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Gustafsson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Bengtsson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lindblad</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Robinson</surname>
+</string-name>, “<article-title>The Effect of Inert Gas Choice on Multiple Breath Washout in Healthy Infants: Differences in Lung Function Outcomes and Breathing Pattern</article-title>,” <source>Journal of Applied Physiology</source>
+<volume>123</volume>, no. <issue>6</issue> (<year>2017</year>): <fpage>1545</fpage>–<lpage>1554</lpage>, <pub-id pub-id-type="doi">10.1152/japplphysiol.00524.2017</pub-id>.<pub-id pub-id-type="pmid">28860172</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="ppul71189-cit-0033">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Grandville</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Petak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Albu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bayat</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Pichon</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Habre</surname>
+</string-name>, “<article-title>High Inspired Oxygen Fraction Impairs Lung Volume and Ventilation Heterogeneity in Healthy Children: A Double‐Blind Randomised Controlled Trial</article-title>,” <source>British Journal of Anaesthesia</source>
+<volume>122</volume>, no. <issue>5</issue> (<year>2019</year>): <fpage>682</fpage>–<lpage>691</lpage>, <pub-id pub-id-type="doi">10.1016/j.bja.2019.01.036</pub-id>.<pub-id pub-id-type="pmid">30916028</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="ppul71189-cit-0034">
+<string-name name-style="western">
+<given-names>S. R.</given-names>
+<surname>Hopkins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Elliott</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. K.</given-names>
+<surname>Prisk</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Darquenne</surname>
+</string-name>, “<article-title>Ventilation Heterogeneity Measured by Multiple Breath Inert Gas Testing Is Not Affected by Inspired Oxygen Concentration in Healthy Humans</article-title>,” <source>Journal of Applied Physiology</source>
+<volume>122</volume>, no. <issue>6</issue> (<year>2017</year>): <fpage>1379</fpage>–<lpage>1387</lpage>, <pub-id pub-id-type="doi">10.1152/japplphysiol.01013.2016</pub-id>.<pub-id pub-id-type="pmid">28280107</pub-id>
+<pub-id pub-id-type="pmcid">PMC5494431</pub-id></mixed-citation></ref><ref id="ppul71189-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="ppul71189-cit-0035">
+<string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Elliott</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Kizhakke Puliyakote</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Tedjasaputra</surname>
+</string-name>, et al., “<article-title>Ventilation–Perfusion Heterogeneity Measured by the Multiple Inert Gas Elimination Technique Is Minimally Affected by Intermittent Breathing of 100% O<sub>2</sub>
+</article-title>,” <source>Physiological Reports</source>
+<volume>8</volume>, no. <issue>13</issue> (<year>2020</year>): <fpage>1</fpage>–<lpage>11</lpage>, <pub-id pub-id-type="doi">10.14814/phy2.14488</pub-id>.<pub-id pub-id-type="pmcid">PMC7340847</pub-id><pub-id pub-id-type="pmid">32638530</pub-id></mixed-citation></ref><ref id="ppul71189-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="ppul71189-cit-0036">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Saunders</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Bayfield</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Irving</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Short</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bush</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Davies</surname>
+</string-name>, “<article-title>Developments in Multiple Breath Washout Testing in Children With Cystic Fibrosis</article-title>,” <source>Current Medical Research and Opinion</source>
+<volume>33</volume>, no. <issue>4</issue> (<year>2017</year>): <fpage>613</fpage>–<lpage>620</lpage>, <pub-id pub-id-type="doi">10.1080/03007995.2016.1268999</pub-id>.<pub-id pub-id-type="pmid">27931123</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="ppul71189-cit-0037">
+<string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Sandvik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Gustafsson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lindblad</surname>
+</string-name>, et al., “<article-title>Contemporary N <sub>2</sub> and SF<sub>6</sub> Multiple Breath Washout in Infants and Toddlers With Cystic Fibrosis</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>57</volume>, no. <issue>4</issue> (<year>2022</year>): <fpage>945</fpage>–<lpage>955</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.25830</pub-id>.<pub-id pub-id-type="pmid">35029068</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="ppul71189-cit-0038">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Allen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gappa</surname>
+</string-name>, “<article-title>The Raised Volume Rapid Thoracoabdominal Compression Technique: This Workshop Summary Was Approved by the ATS Board of Directors, December 1999 and The ERS Executive Committee, April 2000</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>161</volume>, no. <issue>5</issue> (<year>2000</year>): <fpage>1760</fpage>–<lpage>1762</lpage>, <pub-id pub-id-type="doi">10.1164/ajrccm.161.5.ats700</pub-id>.<pub-id pub-id-type="pmid">10806185</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="ppul71189-cit-0039">
+<string-name name-style="western">
+<given-names>S. N.</given-names>
+<surname>Harun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Wainwright</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Klein</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hennig</surname>
+</string-name>, “<article-title>A Systematic Review of Studies Examining the Rate of Lung Function Decline in Patients With Cystic Fibrosis</article-title>,” <source>Paediatric Respiratory Reviews</source>
+<volume>20</volume> (<year>2016</year>): <fpage>55</fpage>–<lpage>66</lpage>, <pub-id pub-id-type="doi">10.1016/j.prrv.2016.03.002</pub-id>.<pub-id pub-id-type="pmid">27259460</pub-id>
+</mixed-citation></ref><ref id="ppul71189-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="ppul71189-cit-0040">
+<string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>VandenBranden</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>McMullen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Schechter</surname>
+</string-name>, et al., “<article-title>Lung Function Decline From Adolescence to Young Adulthood in Cystic Fibrosis</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>47</volume>, no. <issue>2</issue> (<year>2012</year>): <fpage>135</fpage>–<lpage>143</lpage>, <pub-id pub-id-type="doi">10.1002/ppul.21526</pub-id>.<pub-id pub-id-type="pmid">22241571</pub-id>
+<pub-id pub-id-type="pmcid">PMC4219484</pub-id></mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,485 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ppul71577" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pediatr Pulmonol</journal-id><journal-id journal-id-type="iso-abbrev">Pediatr Pulmonol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8510590</journal-id><journal-id journal-id-type="publisher-id">PPUL</journal-id><journal-title-group><journal-title>Pediatric Pulmonology</journal-title></journal-title-group><issn pub-type="ppub">8755-6863</issn><issn pub-type="epub">1099-0496</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13022516</article-id><article-id pub-id-type="pmcid-ver">PMC13022516.1</article-id><article-id pub-id-type="pmcaid">13022516</article-id><article-id pub-id-type="pmcaiid">13022516</article-id><article-id pub-id-type="pmid">41889169</article-id><article-id pub-id-type="doi">10.1002/ppul.71577</article-id><article-id pub-id-type="publisher-id">PPUL71577</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>State of the Art Article</subject></subj-group><subj-group subj-group-type="heading"><subject>State of the Art Article</subject></subj-group></article-categories><title-group><article-title>The Diagnosis of Primary Ciliary Dyskinesia: Putting The European Respiratory/American Thoracic Guideline Into Practice</article-title></title-group><contrib-group><contrib id="ppul71577-cr-0001" contrib-type="author"><name name-style="western"><surname>Harman</surname><given-names initials="K">Katharine</given-names></name><xref rid="ppul71577-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="ppul71577-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ppul71577-cr-0002" contrib-type="author"><name name-style="western"><surname>Horani</surname><given-names initials="A">Amjad</given-names></name><xref rid="ppul71577-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="ppul71577-cr-0003" contrib-type="author" corresp="yes"><name name-style="western"><surname>Shoemark</surname><given-names initials="A">Amelia</given-names></name><xref rid="ppul71577-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="ppul71577-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><address><email>a.shoemark@dundee.ac.uk</email></address></contrib></contrib-group><aff id="ppul71577-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Paediatrics</named-content>
+<institution>Kings College Hospital NHS Foundation Trust</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><aff id="ppul71577-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">PCD Diagnostic Centre</named-content>
+<institution>Royal Brompton Hospital</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><aff id="ppul71577-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Cell Biology and Physiology</named-content>
+<institution>Washington University School of Medicine</institution>
+<city>Saint Louis</city>
+<named-content content-type="country-part">Missouri</named-content>
+<country country="US">USA</country>
+</aff><aff id="ppul71577-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Respiratory and Gastroenterology</named-content>
+<institution>University of Dundee</institution>
+<city>Dundee</city>
+<country country="GB">UK</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Amelia Shoemark (<email>a.shoemark@dundee.ac.uk</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>26</day><month>3</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>4</month><year>2026</year></pub-date><volume>61</volume><issue seq="20">4</issue><issue-id pub-id-type="pmc-issue-id">510407</issue-id><issue-id pub-id-type="doi">10.1002/ppul.v61.4</issue-id><elocation-id>e71577</elocation-id><history><date date-type="rev-recd"><day>06</day><month>3</month><year>2026</year></date><date date-type="received"><day>04</day><month>12</month><year>2025</year></date><date date-type="accepted"><day>13</day><month>3</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>27</day><month>03</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>28</day><month>03</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-03-28 09:25:13.607"><day>28</day><month>03</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Pediatric Pulmonology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PPUL-61-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PPUL-61-0.pdf"/><abstract><title>ABSTRACT</title><p>Primary ciliary dyskinesia (PCD) is a rare inherited disease which is characterised by progressive lung disease, chronic rhinosinusitis, repeated middle ear infections, laterality defects, and reduced fertility. An early diagnosis is critical to reduce morbidity, however diagnosis is often delayed due to the heterogeneity in clinical presentation. Diagnosis relies on multiple tests, and the American Thoracic (ATS) and European Respiratory (ERS) societies have previously developed separate diagnostic guidelines. Both differed in recommendations and approach. The recently published joint ERS/ATS guidelines for the diagnosis of PCD is the first evidence‐based guidelines that unifies the approach recommendations between both societies. These guidelines were formulated by a task force (TF) comprised of experts in the field, and were guided by a systematic reviews and GRADE (Grading of Recommendations, Assessment, Development and Evaluation) approach. The TF formulated three 'Patients, Intervention, Comparison, Outcomes' (PICO) questions to determine the accuracies of (1) nasal nitric oxide (nNO) (2) high‐speed video microscopy (HSVM) and 3) immunofluorescence (IF) when compared to a reference test of either transmission electron microscopy (TEM) and/or genetics. There were also three narrative questions which sought to determine (1) what clinical presentation would support a clinician to refer a patient for PCD diagnostic testing (2) what additional diagnostic tests could be useful and (3) how to overcome PCD diagnostic challenges in resource limited settings. This review presents example cases that highlight the recommendations of the clinical practice guidelines.</p></abstract><counts><fig-count count="0"/><table-count count="0"/><page-count count="7"/><word-count count="5374"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>April 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.3 mode:remove_FC converted:27.03.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="ppul71577-sec-0010"><label>1</label><title>Introduction</title><sec id="ppul71577-sec-0020"><label>1.1</label><title>What is PCD?</title><p>Primary ciliary dyskinesia (PCD) is an inherited disease characterised by dysfunctional motile cilia. Motile cilia are organelles located on the apical epithelial surface of the upper and lower airways, as well as other organs including the reproductive organs, and the embryonic node which is responsible for determining laterality. There are approximately 200 motile cilia on the surface of airway multiciliated epithelial cells. Their primary function is to propel liquid and mucus. The structural and functional ciliary abnormalities in PCD result in disruption of the coordinated movement of the cilia. In the airways this results in impaired mucociliary clearance (MCC) and an accumulation of mucus which leads to bacterial colonisation, chronic inflammation, and recurrent sino‐oto‐pulmonary infections characteristic of PCD [<xref rid="ppul71577-bib-0001" ref-type="bibr">1</xref>]. Most PCD patients develop early‐onset bronchiectasis and progressive lung disease which can lead to respiratory failure [<xref rid="ppul71577-bib-0002" ref-type="bibr">2</xref>].</p><p>Dysfunction of the embryonic nodal cilia can cause laterality defects including situs inversus totalis, dextocardia, and heterotaxy syndromes. The latter is often associated with complex congenital heart disease. Male Infertility is also common due to defects in the sperm flagella as well as motile cilia that line the efferent ducts. Females are often sub‐fertile due to ciliary dysfunction in the Fallopian tube [<xref rid="ppul71577-bib-0003" ref-type="bibr">3</xref>]. There is a rare possibility of hydrocephalus/ventriculomegaly in PCD due to dysfunction of ependymal cilia in the CNS [<xref rid="ppul71577-bib-0002" ref-type="bibr">2</xref>].</p></sec><sec id="ppul71577-sec-0030"><label>1.2</label><title>PCD Is Often Underdiagnosed/Diagnosed Late</title><p>PCD is a rare condition with an estimated prevalence of 1:7500 [<xref rid="ppul71577-bib-0004" ref-type="bibr">4</xref>]. Disease prevalence can vary in different regions, and maybe higher in communities with high rates of consanguinity [<xref rid="ppul71577-bib-0004" ref-type="bibr">4</xref>]. The figures from the European research network registry (ERN‐LUNG) and North American registry however suggest that many people with PCD remain undiagnosed [<xref rid="ppul71577-bib-0005" ref-type="bibr">5</xref>].</p><p>Late or missed diagnosis can be due to lack of awareness or disease recognition. Patients with PCD have clinical symptoms which are common and non‐specific particularly in paediatrics. Symptoms also frequently overlap with other conditions, such as cystic fibrosis (CF), immunodeficiencies and asthma. As a result, patients frequently visit physicians' multiple times prior to being referred for specific PCD diagnostic studies [<xref rid="ppul71577-bib-0006" ref-type="bibr">6</xref>].</p></sec><sec id="ppul71577-sec-0040"><label>1.3</label><title>Tests Used to Diagnose PCD</title><p>There are no gold standard tests for PCD diagnosis. Accurate diagnosis requires the use of a combination of multiple tools which are performed at highly specialist centres. Diagnostic practices vary depending on available expertise and resources. The 2 commonly used confirmatory tests are genetic testing and axonemal ultrastructure analysis using transmission electron microscopy (TEM), both of which feature in the ERS and ATS guidelines [<xref rid="ppul71577-bib-0007" ref-type="bibr">7</xref>].</p></sec><sec id="ppul71577-sec-0050"><label>1.4</label><title>Genetics</title><p>As PCD is a genetic condition, most experts agree that identifying pathogenic genetic variants in a known gene associated with PCD is sufficient to confirm a diagnosis. PCD is most commonly inherited in an autosomal recessive pattern, although X‐linked and dominant forms unique to specific genes have been reported. To date there are over 65 genes that have been associated with PCD. It is important to emphasize however, that there are varying degrees of evidence for disease causality. To cope with the number of reported genes associated with PCD, a group of experts have been evaluating the evidence to curate these genes. A list of curated confirmed and disputed genes can be found at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.clinicalgenome.org/affiliation/40102/" ext-link-type="uri">https://www.clinicalgenome.org/affiliation/40102/</ext-link> or <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://beat-pcd.squarespace.com/research" ext-link-type="uri">https://beat-pcd.squarespace.com/research</ext-link>.</p><p>It is estimated that 70% of patients with PCD have an identified biallelic variant in a known gene associated with PCD. As more accurate genetic tools become available new genes will be identified. When a genetic confirmation is not achieved, additional tests are required to support a diagnosis.</p></sec><sec id="ppul71577-sec-0060"><label>1.5</label><title>TEM</title><p>TEM has historically been the ‘gold standard’ tests for PCD and in the 2017 ERS guideline was demonstrated to be 99% specific in confirming a PCD diagnosis if performed in a specialist centre [<xref rid="ppul71577-bib-0008" ref-type="bibr">8</xref>]. However, TEM analysis is time consuming, requires significant expertise and can be normal in 20%–30% of people with genetically confirmed PCD. TEM has a place in supporting a diagnosis of PCD when genetic results are inconclusive or not available as occurs in approximately 30% cases TEM is not a substitution for genetics and genetic confirmation should be achieved whenever possible.</p><p>TEM results can be categorised into 2 classes of defects, based on the observed ultrastructure changes [<xref rid="ppul71577-bib-0009" ref-type="bibr">9</xref>]:
+<list list-type="bullet"><list-item><p>Class 1 defects which can confirm a diagnosis of PCD, include:
+<list list-type="simple"><list-item><label>◦</label><p>Outer dynein arm, inner and outer dynein arm, and inner dynein arm and microtubular disorganisation.</p></list-item></list>
+</p></list-item><list-item><p>Class 2 defects which are suggestive of PCD and require supporting evidence from other diagnostic modalities, include:
+<list list-type="simple"><list-item><label>◦</label><p>Outer dynein defects in less than 50% of cilia cross‐section studies, central pair defects, microtubule disorganisation with inner dynein arms present and reduction in ciliation with micro localisation of basal bodies.</p></list-item></list>
+</p></list-item></list>
+</p><p>Additional investigations are frequently performed in order to confirm or exclude a diagnosis of PCD including nasal nitric oxide (nNO), high speed video microscopy (HSVM) and immunofluorescence staining (IF).</p></sec><sec id="ppul71577-sec-0070"><label>1.6</label><title>Is Confirming a PCD Diagnosis Important?</title><p>Early diagnosis of PCD improves outcomes (10). Earlier diagnosis (age &lt; 8) is associated with improved lung function throughout childhood [<xref rid="ppul71577-bib-0010" ref-type="bibr">10</xref>]. Confirming the diagnosis of PCD allows patients to be managed by specialised multidisciplinary teams with treatment of infections, airway clearance, and expert management of complications.</p><p>Furthermore, although currently there are no PCD‐specific approved therapies that restore ciliary function, there are ongoing pre‐clinical studies with mRNA correction of genes associated with PCD. Other approaches such as gene editing and readthrough therapies are also under development. Therefore, a genetic diagnosis is of utmost important to identify which patients are eligible for trials for possible curative therapies.</p></sec><sec id="ppul71577-sec-0080"><label>1.7</label><title>Why Unified New Guidelines Were Developed?</title><p>Until the publication of this new joint ERS/ATS guidelines, there were separate published guidelines [<xref rid="ppul71577-bib-0008" ref-type="bibr">8</xref>, <xref rid="ppul71577-bib-0011" ref-type="bibr">11</xref>]. Both were evidence‐based but were out of date due to advances in cilia genetics and the development of novel diagnostic techniques. Moreover, there was a need for a unified international guideline to standardise diagnostic approaches and hence care delivery. A unified approach also allows for better integrated data collection through registries, which is essential to define the natural history, define rare symptoms, and characterise morbidity especially in adult populations with PCD. A unified approach to diagnosis is of great importance for designing collaborative international research and trials which is essential in rare diseases.</p><p>This article highlights key points of the new 2025 diagnostic guideline and includes illustrative case studies.</p></sec><sec id="ppul71577-sec-0090"><label>1.8</label><title>Who to Refer for Testing?</title><p>One of the main difficulties for clinicians is identifying which patients should be referred for PCD diagnostic testing. As described, symptoms associated with PCD overlap with more common conditions and are not unique to PCD. Here, it should be emphasised that it is not a specific symptom that should trigger evaluation for PCD but rather a combination of symptoms or the patterns of clinical presentation. To assist clinicians in this decision the ERS/ATS task force considered what are the clinical manifestations in the newborn period, childhood, and adulthood that are often seen in PCD patients. The main features are highlighted in Box <xref rid="ppul71577-fea-0001" ref-type="boxed-text">1</xref>.</p><boxed-text position="float" content-type="BOX" id="ppul71577-fea-0001" orientation="portrait"><label>BOX 1</label><caption><title>Relevant features in the clinical history</title></caption><p>
+<list list-type="bullet"><list-item><p>Neonatal respiratory distress at term.</p></list-item><list-item><p>Admission to neonatal care unit for persistent supplemental oxygen need.</p></list-item><list-item><p>Situs anomalies.</p></list-item><list-item><p>Persistent wet cough.</p></list-item><list-item><p>Persistent perennial rhinitis.</p></list-item><list-item><p>Chronic ear or hearing problems.</p></list-item><list-item><p>Early onset bilateral bronchiectasis of the middle/lower lobes.</p></list-item><list-item><p>Male and female infertility.</p></list-item></list>
+</p><p>Useful tools to prioritise to patients for referral for PCD diagnostic studies based on clinical symptoms
+<list list-type="bullet"><list-item><p>PICADAR for use in patients with a persistent wet cough [<xref rid="ppul71577-bib-0012" ref-type="bibr">12</xref>].</p></list-item><list-item><p>ATS clinical criteria [<xref rid="ppul71577-bib-0013" ref-type="bibr">13</xref>].</p></list-item><list-item><p>Clinical criteria from the ERS adult bronchiectasis guidelines [<xref rid="ppul71577-bib-0014" ref-type="bibr">14</xref>].</p></list-item></list>
+</p></boxed-text><p>Furthermore, there are two symptom‐based tools that can support non‐experts to identify individuals likely to have PCD:
+<list list-type="simple"><list-item><label>1.</label><p>The PrImary CiliARy DyskinesiA Rule (PICADAR) is a seven‐point questionnaire which has been validated in paediatric and adult cohorts to predict who will be most likely to have a positive diagnosis of PCD [<xref rid="ppul71577-bib-0012" ref-type="bibr">12</xref>]. Importantly, all individuals must have a baseline a persistent early onset wet cough for the tool to work accurately. The score is based on neonatal chest symptoms at term, admission to NICU, situs anomalies, congenital heart defect, persistent perennial rhinitis and chronic ear or hearing problems.</p></list-item></list>
+<list list-type="simple"><list-item><label>1.</label><p>The ATS clinical criteria developed by <italic toggle="yes">Leigh</italic> et al provides an alternative tool which combines unexplained neonatal distress, early onset year‐round cough, early onset year round nasal congestion and laterality defects to distinguish which patients may have a diagnosis of PCD [<xref rid="ppul71577-bib-0013" ref-type="bibr">13</xref>].</p></list-item></list>
+</p><p>The first case described has clinical symptoms associated with PCD and illustrates how use of a scoring algorithm can help in prioritising who to refer for PCD investigations. It is important to note these tools are imperfect, especially in adult cohorts and in those with novel genotypes where validation is required.</p></sec><sec id="ppul71577-sec-0110"><label>1.9</label><title>Case 1</title><p>
+<disp-quote content-type="quotation"><p>A 4 year old girl was referred for recurrent wet cough. She was born at term. Prenatal history was not significant, but she developed increased supplemental oxygen requirement at 24 h of age, and needed care in the neonatal care unit for about 10 days. No clear etiology for supplemental oxygen need was identified.</p><p>Parents report she had always had nasal congestion and a wet cough which was present from a few months of age. She received numerous courses of oral antibiotics for bronchitis with temporary improvement. Parents report that she had numerous episodes of otits media that required oral antibiotics. They have concerns that she has hearing loss as speech development is delayed.</p><p>She attends childcare 3 days a week and is fully immunised. Her parents were not related to each other and there is no significant family history including for cystic fibrosis, immunodeficiency, or cardiac problems.</p><p>Physical examination revealed a well grown child. She has a spontaneous wet cough. No chest wall deformity, digital clubbing, or respiratory distress were observed. A chest radiograph was interpreted as normal non‐specific broncho‐vascular markings likely related to a viral infection.</p><p>She was referred for further evaluation due to symptoms of chronic cough.</p><p>Using a symptoms based score, this child had a score of 8 on PICADAR, and 3 out of 4 on the cardinal features described by Leigh. Based on these scores, further testing for PCD was performed.</p><p>The patient was unable to perform nNO tests. Genetic testing revealed bi‐allelic pathogenic variants in <italic toggle="yes">DNAH5</italic> in trans. TEM analysis revealed absent outer dynein arms (ODAs) in the ciliary axonemes. She was referred for management of PCD at her local specialist centre.</p></disp-quote>
+</p><p>This case illustrates the use of a clinical scoring system to prioritise this child for PCD diagnostic testing. Although both symptom‐based tools are more likely to identify individuals with laterality defects, they help prioritise other patients with non‐specific symptoms. This is vital as there are an increasing number of genes identified which are not associated with situs abnormalities.</p><p>The guideline also states that motile cilia dysfunction is being increasingly diagnosed in symptomatic patients who have variants in genes previously known to cause syndromic ciliopathies with additional clinical characteristics such as retinitis pigmentosa and skeletal abnormalities. Clinicians should be aware that patients may present with atypical and a broad range of symptoms.</p></sec><sec id="ppul71577-sec-0120"><label>1.10</label><title>What Tests Should Be Performed?</title><p>After identifying that a patient has a high risk of having PCD, it is recommended to refer them to a PCD specialised diagnostic centre for further evaluation. A number of different investigations can be performed in addition to Genetics +/− TEM Recognising the strengths and limitations of each investigation is essential when interpreting the results. Patients can be classified as either (1) confirmed PCD, (2) PCD highly likely (3) suspected PCD or (4) PCD highly unlikely. The three most common additional tests are nNO measurement, high‐speed video microscopy (HSVM), and immunofluorescent analysis (IF). The availability of these tests vary by centre with some having access to all or limited additional investigations.</p><p>Evidence show that nNO, HSVM and IF staining are all valuable and can be included in a PCD diagnostic testing algorithm, in no particular order, in addition to genetics and/or TEM. The guidelines emphasise that:</p><p>No single test has 100% specificity and sensitivity which necessitates the use of multiple tests in a diagnostic approach.</p><p>There is no evidence for using any single test in any order, however practical considerations may mean one is done before others.</p></sec><sec id="ppul71577-sec-0130"><label>1.11</label><title>These Tests Are Considered in Turn</title><sec id="ppul71577-sec-0140"><label>1.11.1</label><title>Nasal NO (nNO)</title><p>The measurement of nNO is non‐invasive and quick. Low nNO levels are described in patients with PCD. Measurement requires use of a chemiluminescent measurement device to detect nitric oxide levels through one or both nostrils, following standardised techniques. There are two methods to measure nNO: during velum closure (breath hold or exhalation against resistance) or during tidal breathing which is used in patients younger than 5 who are unable to perform velum closure breathing [<xref rid="ppul71577-bib-0015" ref-type="bibr">15</xref>]. The guidelines consider both procedures as viable, but emphasised that measurement during tidal breathing is less accurate and more variable [<xref rid="ppul71577-bib-0007" ref-type="bibr">7</xref>]. A new study published since the guideline suggest nNO cut off values that can be used in infants and young children [<xref rid="ppul71577-bib-0016" ref-type="bibr">16</xref>].</p><p>The guidelines recommend the use of nNO to support a diagnosis of PCD in concordance with other tests. The studies that were reviewed were performed in patients who were referred for PCD diagnostic testing with a good clinical history and therefore high pretest probability. Therefore, nNO should not be used as a screening tool in the general population, as the false positive results would be high [<xref rid="ppul71577-bib-0017" ref-type="bibr">17</xref>].</p><p>For the measurement of nNO using velum closure technique the recommendation was strong with moderate certainty of evidence based on 5 studies and with high sensitivity and specificity using the standard cut‐off value of 77 nL/min. Only 3 studies assessed the measurement of NO using tidal breathing. Analysis of these studies revealed reduced sensitivity and specificity compared to the velum closure manoeuvre. The recommendation is therefore conditional with very low certainty of evidence for use of nNO measurement using tidal breathing, and this technique risks a larger number of non‐PCD patients being misclassified as PCD. It is suggested that the velum closure technique be used whenever possible, with tidal breathing reserved for cases when measurement using velum closure is not possible.</p></sec></sec><sec id="ppul71577-sec-0150"><label>1.12</label><title>High Speed Video Microscopy Analysis (HSVM)</title><p>High‐speed video analysis uses light microscopy to analyse the cilia beat pattern and frequency of airway multiciliated epithelial cells. This can be performed immediately after taking nasal or bronchial brush biopsies or after regeneration of ciliated airway epithelia in cell culture, which is performed at highly specialised centres [<xref rid="ppul71577-bib-0018" ref-type="bibr">18</xref>, <xref rid="ppul71577-bib-0019" ref-type="bibr">19</xref>]. The guidelines reviewed both techniques separately. HSVM is unique in that it's the only diagnostic test in which ciliary dyskinesia can be directly visualised. Specific features including reviewing the beat pattern (effective forward and recovery ciliary beat or areas of statis or rotation), amplitude, mucociliary clearance, and frequency.</p><p>The addition of HSVM to the diagnostic guidelines was strongly recommended with very low certainty of evidence and advised to be used in combination with other tests and not as a stand‐alone investigation. This was based on 8 studies in total which revealed high sensitivity and specificity of the test. Post culture assessment is more sensitive and specific than analysis of freshly obtained samples. However, these tests can be costly ranging from several hundred dollars up to several thousand depending on whether invitro culture is performed. Moreover, HSVM requires specific expertise and equipment that may not be available in all centres.</p><p>HSVM can be useful especially when other tests are inconclusive. Its utility is seen in cases when TEM is inconclusive for example as seen with variants in <italic toggle="yes">DNAH11, HYDIN, RSPH1</italic> [<xref rid="ppul71577-bib-0020" ref-type="bibr">20</xref>, <xref rid="ppul71577-bib-0021" ref-type="bibr">21</xref>, <xref rid="ppul71577-bib-0022" ref-type="bibr">22</xref>]. Prior to discovery of these genes many patients with a highly likely diagnosis were followed up due to high‐speed video patterns, and there remain further cases with persistent HSVM changes after culture awaiting further improvements in genetic diagnosis capabilities.</p></sec><sec id="ppul71577-sec-0160"><label>1.13</label><title>Immunofluorescence (IF)</title><p>IF is performed on the nasal brushing samples of patients. A panel of fluorescently tagged antibodies are applied to identify absent or mis‐localised proteins correlating with patterns caused by PCD‐associated genes [<xref rid="ppul71577-bib-0023" ref-type="bibr">23</xref>]. The guidelines strongly recommended the use of IF with a high certainty of evidence.</p><p>This recommendation was based on 2 studies which showed that IF provided timely and accurate diagnostic results for many patients evaluated for PCD and did not add to test burden [<xref rid="ppul71577-bib-0024" ref-type="bibr">24</xref>, <xref rid="ppul71577-bib-0025" ref-type="bibr">25</xref>]. Sensitivity and specificity were very high in both studies. The use of IF can be particularly useful in resolving cases where genetic results are inconclusive as occurs with variants of unknown significance (VUS), particularly for genes which are known to be associated with normal or near normal TEM.</p></sec><sec id="ppul71577-sec-0170"><label>1.14</label><title>Case 2</title><p>
+<disp-quote content-type="quotation"><p>A 6 year old boy was referred for evaluation due to recurrent wet cough. He was born preterm at 35 weeks of gestation, and parents reported recurrent lung and ear infections since he was 18 months old – soon after he started attending day care. Parents report that the cough is frequent but does not occur every day.</p><p>Parents are non‐consanguineous. There is history of an uncle who had died as a child due to a cardiac disease.</p><p>Physical examination revealed he was small for his age with weight and height both below the 3rd percentile. He had a spontaneous wet cough. Early signs of digital clubbing were observed. Lung exam revealed scattered rhonchi. A chest radiograph was interpreted as normal, however a prior chest radiograph revealed bilateral patchy infiltrates.</p><p>Due to concerns that symptoms may be related to PCD, the patient underwent nasal NO measurement using a velum closure technique which was 62 nL/min. PCD genetics using a panel of genes was negative. TEM analysis of a nasal brush was interpreted as normal. IF analysis of a nasal sample using a panel of antibodies did not identify abnormalities. High‐speed video microscopy using cultured airway cells showed a normal beat pattern in the majority of the sample.</p><p>Based on the above tests, a diagnosis of PCD unlikely was made, and further evaluation was performed. Subsequently a diagnosis of primary immunodeficiency was made.</p></disp-quote>
+</p><p>This case highlights the value of multiple tests. Although the low nNO initially suggested he might have PCD, all other tests were negative. Moreover although these symptoms may occur in PCD they started relatively late. All together, these findings allowed the clinicians to consider him to be ‘highly unlikely PCD’.</p><p>Nasal NO has also been reported to be reduced in other conditions such as immune deficiencies and cystic fibrosis [<xref rid="ppul71577-bib-0026" ref-type="bibr">26</xref>], and these conditions should be considered during the evaluation of PCD patients especially when symptoms are highly suggestive, as they can lead to specific and lifesaving therapies.</p></sec><sec id="ppul71577-sec-0180"><label>1.15</label><title>Case 3</title><p>
+<disp-quote content-type="quotation"><p>A 13 year old boy who was first referred at the age of 5 years for recurrent wet cough, is being evaluated for persistent nasal congestion, chronic otorrhea, and recurrent otitis media. His growth and development were normal. He has an elder sister with similar symptoms.</p><p>Patient was born at term and required supplemental oxygen for 5 days after birth.</p><p>Physical examination revealed crackles on auscultation of the right lower lobe. No digital clubbing was appreciated. A chest radiograph revealed non‐specific bronchial wall thickening.</p><p>Testing for PCD included measurement of nNO with a velum closure procedure, which was 20 nL/min. TEM analysis did not reveal ultrastructure abnormalities. High‐speed video showed disorganised beat pattern with cilia showing a rotational movement with limited clearance. Genetics analysis revealed two variants of unknown significance in <italic toggle="yes">HYDIN</italic> gene, inherited in trans from both parents. IF showed absent localisation of <italic toggle="yes">SPEF2</italic>.</p><p>Based on the clinical symptoms, positive adjunct test, but lack of definite genetic testing, he is designated as PCD highly‐likely.</p></disp-quote>
+</p><p>Re‐evaluation of the genetic evidence allowed the VUS to be upgraded to pathogenic based on the additional available in vitro tests. This allowed the designation of this patient to be changed to <italic toggle="yes">confirmed PCD</italic>.</p><p>Case 3 demonstrates the utility of multiple tests when investigations are inconclusive. IF is helpful in cases where genes are associated with normal or near‐normal electron microscopy (other examples include <italic toggle="yes">DNAH11</italic>). Confirming the specific genetic cause of PCD will be relevant when genetic therapies become available.</p><p>When a diagnosis of PCD cannot be confirmed using genetics or TEM, additional tests are needed. Not all tests are always needed, however limiting the number of tests may reduce the diagnostic accuracy. The guideline strongly advises that the quality and technique of the test conducted follow accepted standards. Referral to an expert centre for diagnosis should be conducted whenever possible.</p></sec><sec id="ppul71577-sec-0190"><label>1.16</label><title>How Do We Facilitate Diagnosis PCD in Resource Limited Areas?</title><p>The guideline described a multiple‐test approach to diagnosing PCD which requires highly specialised teams and the availability of investigations which are not available in resource limited settings.</p><p>Six studies addressed diagnostic strategies in resource limited settings. Two main areas were identified to aid PCD diagnosis in these settings. The first focused on utilising the previously described symptom tools such as PICADAR or the scoring tool by Leigh et al. [<xref rid="ppul71577-bib-0012" ref-type="bibr">12</xref>, <xref rid="ppul71577-bib-0013" ref-type="bibr">13</xref>]. These are cheap and evidence‐based to help prioritise which patients have a high likelihood of having PCD necessitating further tests. This recommendation was based on a study in Egypt, however further validation in other settings outside the UK are needed [<xref rid="ppul71577-bib-0027" ref-type="bibr">27</xref>]. It should be emphasized that the scoring tools are only screening tools and should not be used to rule out PCD. These tools will likely be updated to better capture PCD cases in light of newly described genes associated with PCD.</p><p>The other emphasis is on the importance of international collaboration for PCD diagnosis. In centres/countries with inadequate funding for genetic testing and insufficient healthcare system infrastructure it was shown that collaboration with established centres help with education, procedural training, diagnostic expertise, and access to funding mechanisms for expanded genetic testing. Networks such as the BEAT‐PCD, ERN‐LUNG, the Genetic Disorders of Mucociliary Clearance Consortium, and patient foundations can help with the diagnosis and management of PCD by supporting local physicians.</p></sec><sec id="ppul71577-sec-0200"><label>1.17</label><title>Future Methods for PCD Diagnostics</title><p>Although the best evidence was used at the time of writing of these guidelines, there remain knowledge gaps in the diagnosis of PCD.There are a number of improvements and alternative methods being trialled in research environments which may improve PCD diagnosis in the future. These include the use of radiolabelled mucociliary clearance, optical coherence tomography, improvements in microscopy technology for TEM and IF, digital augmentation of images by machine learning techniques, new cell culture techniques, and advances in genetic data acquisition and analysis [<xref rid="ppul71577-bib-0028" ref-type="bibr">28</xref>, <xref rid="ppul71577-bib-0029" ref-type="bibr">29</xref>, <xref rid="ppul71577-bib-0030" ref-type="bibr">30</xref>, <xref rid="ppul71577-bib-0031" ref-type="bibr">31</xref>, <xref rid="ppul71577-bib-0032" ref-type="bibr">32</xref>].</p></sec></sec><sec sec-type="conclusions" id="ppul71577-sec-0210"><label>2</label><title>Conclusion's and Future Perspectives</title><p>The recently published ERS/ATS joint guidelines for the diagnosis of PCD aim to assists health professionals in the pathway of diagnosis in a patient with PCD from the initial clinical presentation to which tests to perform. The guideline also covers how this can be extrapolated to resource poor areas. By achieving early and accurate diagnosis we can optimise mangement in children, preserve lung growth, and minimise and prevent complications.</p></sec><sec id="ppul71577-sec-0220"><title>Author Contributions</title><p>Writing and approval of manuscript: all authors.</p></sec><sec id="ppul71577-sec-0230"><title>Funding</title><p>The authors received no specific funding for this work.</p></sec><sec sec-type="COI-statement" id="ppul71577-sec-0230a"><title>Conflicts of Interest</title><p>Amelia Shoemark reports grants from AstraZeneca and Lifearc; consultancy fees from Spirovant, Translate Bio and ReCode Therapeutics; payment or honoraria for lectures, presentations, manuscript writing or educational events from Translate Bio, Ethris and Insmed; a leadership role as Chair BEAT‐PCD ERS CRC; and involvement in European Respiratory Society Clinical Research Collaborations (EMBARC and AMR Lung). Amjad Horani reports leadership roles with the PCD Foundation and PCD Research. Katharine Harman has no potential conflicts of interest to disclose.</p></sec><sec id="ppul71577-sec-0240"><title>Educational Aims</title><p>This article is intended for those involved in assessing and managing patients with wet cough/bronchiectasis and would refer patients for PCD diagnostic testing. It aims to inform:
+<list list-type="bullet"><list-item><p>Who to refer for PCD diagnostic testing.</p></list-item><list-item><p>What tests are available and how they can be used clinically to diagnose or exclude PCD.</p></list-item><list-item><p>How to optimise diagnostics in resource limited settings.</p></list-item></list>
+</p></sec></body><back><sec sec-type="data-availability" id="ppul71577-sec-0260"><title>Data Availability Statement</title><p>Data sharing not applicable to this article as no datasets were generated or analysed during the current study.</p></sec><ref-list content-type="cited-references" id="ppul71577-bibl-0001"><title>References</title><ref id="ppul71577-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="ppul71577-cit-0001">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Omran</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, “<article-title>Primary Ciliary Dyskinesia in the Genomics Age</article-title>,” <source>Lancet Respiratory Medicine</source>
+<volume>8</volume>, no. <issue>2</issue> (<year>2020</year>): <fpage>202</fpage>–<lpage>216</lpage>.<pub-id pub-id-type="pmid">31624012</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2213-2600(19)30374-1</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="ppul71577-cit-0002">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>Meier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Halbeisen</surname>
+</string-name>, et al., “<article-title>Clinical Manifestations in Primary Ciliary Dyskinesia: Systematic Review and Meta‐Analysis</article-title>,” <source>European Respiratory Journal</source>
+<volume>48</volume>, no. <issue>4</issue> (<year>2016</year>): <fpage>1081</fpage>–<lpage>1095</lpage>.<pub-id pub-id-type="pmid">27492829</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00736-2016</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ppul71577-cit-0003">
+<string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Vanaken</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Bassinet</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boon</surname>
+</string-name>, et al., “<article-title>Infertility in An Adult Cohort With Primary Ciliary Dyskinesia: Phenotype–Gene Association</article-title>,” <source>European Respiratory Journal</source>
+<volume>50</volume>, no. <issue>5</issue> (<year>2017</year>): <elocation-id>1700314</elocation-id>.<pub-id pub-id-type="pmid">29122913</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00314-2017</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ppul71577-cit-0004">
+<string-name name-style="western">
+<given-names>W. B.</given-names>
+<surname>Hannah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. A.</given-names>
+<surname>Seifert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Truty</surname>
+</string-name>, et al., “<article-title>The Global Prevalence and Ethnic Heterogeneity of Primary Ciliary Dyskinesia Gene Variants: A Genetic Database Analysis</article-title>,” <source>Lancet Respiratory Medicine</source>
+<volume>10</volume> (<year>2022</year>): <fpage>459</fpage>–<lpage>468</lpage>.<pub-id pub-id-type="pmid">35051411</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2213-2600(21)00453-7</pub-id><pub-id pub-id-type="pmcid">PMC9064931</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ppul71577-cit-0005">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Raidt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Riepenhausen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Pennekamp</surname>
+</string-name>, et al., “<article-title>Analyses of 1,236 Genotyped Primary Ciliary Dyskinesia Individuals Identify Regional Clusters of Distinct DNA Variants and Significant Genotype‐Phenotype Correlations</article-title>,” <source>European Respiratory Journal</source>
+<volume>64</volume> (<year>2024</year>): <elocation-id>2301769</elocation-id>.<pub-id pub-id-type="pmid">38871375</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01769-2023</pub-id><pub-id pub-id-type="pmcid">PMC11306806</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ppul71577-cit-0006">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Behan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Dunn Galvin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Rubbo</surname>
+</string-name>, et al., “<article-title>Diagnosing Primary Ciliary Dyskinesia: An International Patient Perspective</article-title>,” <source>European Respiratory Journal</source>
+<volume>48</volume>, no. <issue>4</issue> (<year>2016</year>): <fpage>1096</fpage>–<lpage>1107</lpage>.<pub-id pub-id-type="pmid">27492837</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.02018-2015</pub-id><pub-id pub-id-type="pmcid">PMC5045441</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ppul71577-cit-0007">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Goutaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Kinghorn</surname>
+</string-name>, et al., “<article-title>European Respiratory Society and American Thoracic Society Guidelines for the Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>66</volume> (<year>2025</year>): <elocation-id>2500745</elocation-id>.<pub-id pub-id-type="pmid">41005984</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00745-2025</pub-id><pub-id pub-id-type="pmcid">PMC13101888</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ppul71577-cit-0008">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Barbato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Collins</surname>
+</string-name>, et al., “<article-title>European Respiratory Society Guidelines for the Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>49</volume>, no. <issue>1</issue> (<year>2017</year>): <elocation-id>1601090</elocation-id>.<pub-id pub-id-type="pmid">27836958</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01090-2016</pub-id><pub-id pub-id-type="pmcid">PMC6054534</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="ppul71577-cit-0009">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Brochhausen</surname>
+</string-name>, et al., “<article-title>International Consensus Guideline for Reporting Transmission Electron Microscopy Results in the Diagnosis of Primary Ciliary Dyskinesia (BEAT PCD TEM Criteria)</article-title>,” <source>European Respiratory Journal</source>
+<volume>55</volume>, no. <issue>4</issue> (<year>2020</year>): <elocation-id>1900725</elocation-id>.<pub-id pub-id-type="pmid">32060067</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00725-2019</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="ppul71577-cit-0010">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gatt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shaw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Kritzinger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Solomon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dell</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ratjen</surname>
+</string-name>, “<article-title>The Impact of Age of Diagnosis in Children With Primary Ciliary Dyskinesia</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>22</volume>, no. <issue>2</issue> (<year>2025</year>): <fpage>208</fpage>–<lpage>215</lpage>.<pub-id pub-id-type="pmid">39269367</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.202403-230OC</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ppul71577-cit-0011">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Polineni</surname>
+</string-name>, et al., “<article-title>Diagnosis of Primary Ciliary Dyskinesia. An Official American Thoracic Society Clinical Practice Guideline</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>197</volume>, no. <issue>12</issue> (<year>2018</year>): <fpage>e24</fpage>–<lpage>e39</lpage>.<pub-id pub-id-type="pmid">29905515</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201805-0819ST</pub-id><pub-id pub-id-type="pmcid">PMC6006411</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ppul71577-cit-0012">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Behan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>Dimitrov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. E.</given-names>
+<surname>Kuehni</surname>
+</string-name>, et al., “<article-title>PICADAR: A Diagnostic Predictive Tool for Primary Ciliary Dyskinesia</article-title>,” <source>European Respiratory Journal</source>
+<volume>47</volume>, no. <issue>4</issue> (<year>2016</year>): <fpage>1103</fpage>–<lpage>1112</lpage>.<pub-id pub-id-type="pmid">26917608</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01551-2015</pub-id><pub-id pub-id-type="pmcid">PMC4819882</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ppul71577-cit-0013">
+<string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. W.</given-names>
+<surname>Ferkol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, et al., “<article-title>Clinical Features and Associated Likelihood of Primary Ciliary Dyskinesia in Children and Adolescents</article-title>,” <source>Annals of the American Thoracic Society</source>
+<volume>13</volume>, no. <issue>8</issue> (<year>2016</year>): <fpage>1305</fpage>–<lpage>1313</lpage>.<pub-id pub-id-type="pmid">27070726</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.201511-748OC</pub-id><pub-id pub-id-type="pmcid">PMC5021075</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ppul71577-cit-0014">
+<string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Chalmers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>Haworth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Flume</surname>
+</string-name>, et al., “<article-title>European Respiratory Society Clinical Practice Guideline for the Management of Adult Bronchiectasis</article-title>,” <source>European Respiratory Journal</source>
+<volume>66</volume>, no. <issue>6</issue> (<year>2025</year>): <elocation-id>2501126</elocation-id>, <pub-id pub-id-type="doi">10.1183/13993003.01126-2025</pub-id>.<pub-id pub-id-type="pmid">41016738</pub-id>
+</mixed-citation></ref><ref id="ppul71577-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ppul71577-cit-0015">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Beydon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Kouis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Marthin</surname>
+</string-name>, et al., “<article-title>Nasal Nitric Oxide Measurement in Children for the Diagnosis of Primary Ciliary Dyskinesia: European Respiratory Society Technical Standard</article-title>,” <source>European Respiratory Journal</source>
+<volume>61</volume> (<year>2023</year>): <elocation-id>2202031</elocation-id>.<pub-id pub-id-type="pmid">36822632</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.02031-2022</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ppul71577-cit-0016">
+<string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. K.</given-names>
+<surname>Chawla</surname>
+</string-name>, et al., “<article-title>Tidal Breathing Nasal Nitric Oxide Measurement as a Test for Primary Ciliary Dyskinesia in Young Children</article-title>,” <source>European Respiratory Journal</source>, <italic toggle="yes">ahead of print</italic> (<year>2026</year>): <elocation-id>2501540</elocation-id>.<pub-id pub-id-type="pmid">41611251</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01540-2025</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ppul71577-cit-0017">
+<string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Collins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Behan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Harris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Gove</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lucas</surname>
+</string-name>, “<article-title>The Dangers of Widespread Nitric Oxide Screening for Primary Ciliary Dyskinesia</article-title>,” <source>Thorax</source>
+<volume>71</volume>, no. <issue>6</issue> (<year>2016</year>): <fpage>560</fpage>–<lpage>561</lpage>.<pub-id pub-id-type="pmid">26896442</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2015-208056</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ppul71577-cit-0018">
+<string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Coles</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Thompson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Horton</surname>
+</string-name>, et al., “<article-title>A Revised Protocol for Culture of Airway Epithelial Cells as a Diagnostic Tool for Primary Ciliary Dyskinesia</article-title>,” <source>Journal of Clinical Medicine</source>
+<volume>9</volume>, no. <issue>11</issue> (<year>2020</year>): <fpage>3753</fpage>.<pub-id pub-id-type="pmid">33233428</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jcm9113753</pub-id><pub-id pub-id-type="pmcid">PMC7700393</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ppul71577-cit-0019">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Chilvers</surname>
+</string-name>, “<article-title>Ciliary Beat Pattern Is Associated With Specific Ultrastructural Defects in Primary Ciliary Dyskinesia</article-title>,” <source>Journal of Allergy and Clinical Immunology</source>
+<volume>112</volume>, no. <issue>3</issue> (<year>2003</year>): <fpage>518</fpage>–<lpage>524</lpage>.<pub-id pub-id-type="pmid">13679810</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0091-6749(03)01799-8</pub-id><pub-id pub-id-type="pmcid">PMC7126607</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ppul71577-cit-0020">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Onoufriadis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Schmidts</surname>
+</string-name>, et al., “<article-title>Targeted NGS Gene Panel Identifies Mutations in RSPH1 Causing Primary Ciliary Dyskinesia and a Common Mechanism for Ciliary Central Pair Agenesis Due to Radial Spoke Defects</article-title>,” <source>Human Molecular Genetics</source>
+<volume>23</volume>, no. <issue>13</issue> (<year>2014</year>): <fpage>3362</fpage>–<lpage>3374</lpage>.<pub-id pub-id-type="pmid">24518672</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/hmg/ddu046</pub-id><pub-id pub-id-type="pmcid">PMC4049301</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ppul71577-cit-0021">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Olbrich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Schmidts</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Werner</surname>
+</string-name>, et al., “<article-title>Recessive HYDIN Mutations Cause Primary Ciliary Dyskinesia Without Randomization of Left‐Right Body Asymmetry</article-title>,” <source>American Journal of Human Genetics</source>
+<volume>91</volume>, no. <issue>4</issue> (<year>2012</year>): <fpage>672</fpage>–<lpage>684</lpage>.<pub-id pub-id-type="pmid">23022101</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajhg.2012.08.016</pub-id><pub-id pub-id-type="pmcid">PMC3484652</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="ppul71577-cit-0022">
+<string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Knowles</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Carson</surname>
+</string-name>, et al., “<article-title>Mutations of DNAH11 in Patients With Primary Ciliary Dyskinesia With Normal Ciliary Ultrastructure</article-title>,” <source>Thorax</source>
+<volume>67</volume>, no. <issue>5</issue> (<year>2012</year>): <fpage>433</fpage>–<lpage>441</lpage>.<pub-id pub-id-type="pmid">22184204</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2011-200301</pub-id><pub-id pub-id-type="pmcid">PMC3739700</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="ppul71577-cit-0023">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Frost</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Dixon</surname>
+</string-name>, et al., “<article-title>Accuracy of Immunofluorescence in the Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>196</volume>, no. <issue>1</issue> (<year>2017</year>): <fpage>94</fpage>–<lpage>101</lpage>.<pub-id pub-id-type="pmid">28199173</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201607-1351OC</pub-id><pub-id pub-id-type="pmcid">PMC5519960</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="ppul71577-cit-0024">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Baz‐Redón</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rovira‐Amigo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Fernández‐Cancio</surname>
+</string-name>, et al., “<article-title>Immunofluorescence Analysis as a Diagnostic Tool in a Spanish Cohort of Patients With Suspected Primary Ciliary Dyskinesia</article-title>,” <source>Journal of Clinical Medicine</source>
+<volume>9</volume>, no. <issue>11</issue> (<year>2020</year>): <fpage>3603</fpage>.<pub-id pub-id-type="pmid">33182294</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jcm9113603</pub-id><pub-id pub-id-type="pmcid">PMC7695268</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="ppul71577-cit-0025">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shoemark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Frost</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Dixon</surname>
+</string-name>, et al., “<article-title>Accuracy of Immunofluorescence in the Diagnosis of Primary Ciliary Dyskinesia</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>196</volume>, no. <issue>1</issue> (<year>2017</year>): <fpage>94</fpage>–<lpage>101</lpage>.<pub-id pub-id-type="pmid">28199173</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201607-1351OC</pub-id><pub-id pub-id-type="pmcid">PMC5519960</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="ppul71577-cit-0026">
+<string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Barber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Boutros</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zariwala</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Knowles</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Leigh</surname>
+</string-name>, “<article-title>Use Caution Interpreting Nasal Nitric Oxide: Overlap in Primary Ciliary Dyskinesia and Primary Immunodeficiency</article-title>,” <source>Pediatric Pulmonology</source>
+<volume>56</volume>, no. <issue>12</issue> (<year>2021</year>): <fpage>4045</fpage>–<lpage>4047</lpage>.<pub-id pub-id-type="pmid">34473915</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ppul.25636</pub-id><pub-id pub-id-type="pmcid">PMC8629834</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="ppul71577-cit-0027">
+<string-name name-style="western">
+<given-names>A. G.</given-names>
+<surname>Elbanna</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Shoman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A. R.</given-names>
+<surname>Elheneidy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Elsawy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kantar</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Fasseeh</surname>
+</string-name>, “<article-title>Evaluation of Screening Tools for Primary Ciliary Dyskinesia in Egypt: Single Center Study</article-title>,” <source>Multidisciplinary Respiratory Medicine</source>
+<volume>19</volume>, no. <issue>1</issue> (<year>2024</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.5826/mrm.2024.966</pub-id><pub-id pub-id-type="pmcid">PMC11229824</pub-id><pub-id pub-id-type="pmid">38963223</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="ppul71577-cit-0028">
+<string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Marthin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Holgersen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Nielsen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Mortensen</surname>
+</string-name>, “<article-title>Pulmonary Radioaerosol Mucociliary Clearance Assessment: Searching for Genotype‐Specific Differences and Potential as An Outcome Measure in Primary Ciliary Dyskinesia</article-title>,” <source>ERJ Open Research</source>
+<volume>9</volume>, no. <issue>6</issue> (December <year>2023</year>): <elocation-id>00685‐2023</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/23120541.00685-2023</pub-id><pub-id pub-id-type="pmcid">PMC10702481</pub-id><pub-id pub-id-type="pmid">38076675</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="ppul71577-cit-0029">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Huo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wu</surname>
+</string-name>, et al., “<article-title>Lentiviral Gene Delivery Rescues Ciliary Defects in Patient‐Derived Airway Organoids From Primary Ciliary Dyskinesia</article-title>,” <source>Human Gene Therapy</source>
+<volume>36</volume>, no. <issue>23–24</issue> (December <year>2025</year>): <fpage>1481</fpage>–<lpage>1492</lpage>, <pub-id pub-id-type="doi">10.1177/10430342251378128</pub-id>.<pub-id pub-id-type="pmid">40947900</pub-id>
+</mixed-citation></ref><ref id="ppul71577-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="ppul71577-cit-0030">
+<string-name name-style="western">
+<given-names>G. M.</given-names>
+<surname>Solomon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Francis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. K.</given-names>
+<surname>Chu</surname>
+</string-name>, et al., “<article-title>Assessment of Ciliary Phenotype in Primary Ciliary Dyskinesia by Micro‐Optical Coherence Tomography</article-title>,” <source>JCI Insight</source>
+<volume>2</volume>, no. <issue>5</issue> (March <year>2017</year>): <elocation-id>e91702</elocation-id>.<pub-id pub-id-type="pmid">28289722</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/jci.insight.91702</pub-id><pub-id pub-id-type="pmcid">PMC5333960</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="ppul71577-cit-0031">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Briggs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Brandão</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Fleming</surname>
+</string-name>, et al., “<article-title>Noncoding DNA Variants Increase the Genetic Diagnostic Yield in Primary Ciliary Dyskinesia</article-title>,” <source>American Journal of Respiratory and Critical Care Medicine</source>
+<volume>211</volume>, no. <issue>11</issue> (November <year>2025</year>): <fpage>2043</fpage>–<lpage>2052</lpage>.<pub-id pub-id-type="pmid">40758541</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.202501-0186OC</pub-id></mixed-citation></ref><ref id="ppul71577-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="ppul71577-cit-0032">
+<string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Brody</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Huang</surname>
+</string-name>, et al., “<article-title>Undocking of An Extensive Ciliary Network Induces Proteostasis and Cell Fate Switching Resulting in Severe Primary Ciliary Dyskinesia</article-title>,” <source>Science Translational Medicine</source>
+<volume>17</volume>, no. <issue>783</issue> (January <year>2025</year>): <elocation-id>eadp5173</elocation-id>.<pub-id pub-id-type="pmid">39879322</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/scitranslmed.adp5173</pub-id><pub-id pub-id-type="pmcid">PMC12108131</pub-id></mixed-citation></ref></ref-list></back></article>

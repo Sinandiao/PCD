@@ -1,0 +1,146 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Molecular Insights into Outer Dynein Arm Defects in Primary Ciliary Dyskinesia: Involvement of ZMYND10 and GRP78 † |\n| PMID                       | 40558543 |\n| DOI                        | 10.3390/cells14120916 |\n| Publication year           | 2025 |\n| Country                    | Turkey |\n| Study design               | Case series / Observational study |\n| Total study population     | 8 PCD individuals + age/sex-matched healthy controls (number of controls not explicitly stated, but implied to be matched) |\n| PCD population             | 8 |\n| Non-PCD/control population | Not reported (stated as \"age- and sex-matched healthy controls\") |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A1 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article provides individual patient-level data for 8 patients (Individuals 1-8). It links specific clinical phenotypes (e.g., situs inversus, bronchiectasis, hearing deficit), diagnostic results (HSVM findings, nNO levels, IF patterns), and genetic variants (DNAH5 mutations with HGVS notation) to each identified individual. This allows for the extraction of a complete patient-level dataset suitable for screening analysis. |\n| Main limitation               | Detailed demographic data (exact age, birth weight, gestational age) are not provided for each individual, only age ranges and sex distribution for the cohort. Neonatal history is not explicitly detailed per patient. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 8                                       | Results Sections 3.1, 3.2, 3.3 |\n| Age                 | Partial      | Group-level | 0                                       | Methods 2.1 (Range 14-22) |\n| Sex                 | Partial      | Group-level | 0                                       | Methods 2.1 (3 males, 5 females); Results 3.1 implies sex for some symptoms |\n| Birth history       | No           | Not reported | 0                                       | N/A |\n| Clinical phenotypes | Yes          | Individual | 8                                       | Results Section 3.1 |\n| Neonatal history    | No           | Not reported | 0                                       | N/A |\n| Situs abnormalities | Yes          | Individual | 3                                       | Results Section 3.1 |\n| nNO                 | Yes          | Individual | 8                                       | Results Section 3.1 |\n| TEM                 | No           | Not reported | 0                                       | N/A |\n| HSVM                | Yes          | Individual | 7                                       | Results Section 3.2 |\n| IF                  | Yes          | Individual | 8                                       | Results Section 3.4 |\n| Genetic variants    | Yes          | Individual | 8                                       | Results Section 3.3 |\n| Final diagnosis     | Yes          | Individual | 8                                       | Methods 2.1; Results 3.3 |\n| Symptom onset       | No           | Not reported | 0                                       | N/A |\n\n### Section 4. Patient-level linkage assessment\n\n1. **Total number of patients reported in the study:** 8 PCD individuals.\n2. **Number of individually identifiable patients:** 8 (labeled Individuals 1 through 8).\n3. **Number of patients with individual clinical phenotype information:** 8 (Symptoms like rhinitis, sinusitis, lung infection, bronchiectasis, situs inversus, hearing deficit are attributed to specific individuals in Section 3.1).\n4. **Number of patients with individual diagnostic information:** 8 (All have nNO, IF, and Genetic data; 7 have HSVM data explicitly linked or inferred from context where Individual 8's HSVM status is less clear in text but likely included in Table 2 which is referenced).\n5. **Number of patients with both individual clinical and diagnostic information:** 8.\n6. **Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion:** 8 (Clinical features are described alongside diagnostic confirmation, allowing reconstruction of the patient profile).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Eight individuals aged 14–22... were included.\" \"Individuals 1, 2, and 8 had rhinitis...\" | Abstract; Results 3.1 | Patients are numbered 1-8, allowing individual tracking. |\n| Clinical Phenotype Linkage | \"Individuals 3, 4, and 5 had situs inversus...\" \"Individuals 5 and 8 had a hearing deficit...\" | Results 3.1 | Specific clinical signs are attributed to specific patient IDs. |\n| Diagnostic Linkage (Genetics) | \"Individual 1... carried a monoallelic missense variant in DNAH5 (c.11740G>A; p.Glu3914Lys).\" | Results 3.3 | Genetic variants are explicitly linked to patient IDs. |\n| Diagnostic Linkage (HSVM) | \"individuals 1, 2, 4, 5, and 6 displayed almost immotile cilia... individuals 3 and 7 had slightly reduced amplitude\" | Results 3.2 | HSVM results are linked to specific patient IDs. |\n| Diagnostic Linkage (IF) | \"Individuals 1, 2, 3, 4, and 6 displayed no detectable DNAH5 expression... Individual 5 exhibited reduced DNAH5 expression... Individual 7 demonstrated expression predominantly in the distal region. Individual 8 exhibited DNAH5 expression extending along the entire cilium.\" | Results 3.4.1 | Immunofluorescence patterns are linked to specific patient IDs. |\n| Demographic Limitation | \"The study population consisted of 8 participants aged between 14 and 22 years (3 males and 5 females)\" | Methods 2.1 | Exact age and sex per patient are not listed, only aggregate counts. |\n\n### Section 6. Supplementary materials\n\n- **Whether supplementary materials are mentioned:** Yes.\n- **Whether their actual contents are included in the Markdown:** No, only titles/descriptions are present (Table S1, S2, Videos S1-S6).\n- **Whether additional patient-level information may be available:** Yes, Table S2 likely contains detailed genetic characteristics, and Videos contain raw HSVM data. However, the main text already provides sufficient patient-level linkage for classification A1.\n- **Whether the current classification may need revision after supplementary material review:** Unlikely to change from A1, as the core patient-level data is already extracted from the main text. Supplementary materials might add granularity (e.g., exact ages if in Table S2, though unlikely for genetics table).\n\n### Section 7. Final recommendation\n\n**Priority 1: Suitable for detailed patient-level clinical data extraction.**\n\n**Reason:** The study clearly identifies 8 individual patients and provides linked data across multiple domains: clinical symptoms (respiratory, ENT, situs), diagnostic tests (nNO, HSVM, IF), and genetic results (specific DNAH5 variants). This structure supports the creation of high-quality patient records for a PCD screening dataset.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Molecular Insights into Outer Dynein Arm Defects in Primary Ciliary Dyskinesia: Involvement of ZMYND10 and GRP78 †",
+    "doi": "10.3390/cells14120916",
+    "pmid": "40558543",
+    "publication_year": 2025,
+    "country": "Turkey",
+    "study_design": "Case series",
+    "study_population": {
+      "total_population": 8,
+      "pcd_population": 8,
+      "non_pcd_population": null,
+      "control_population": null
+    },
+    "classification": {
+      "category": "A1",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article provides explicit patient-level data for 8 individuals (Individuals 1-8), linking specific clinical phenotypes, diagnostic test results (HSVM, nNO, IF), and genetic variants to each identified patient.",
+      "main_limitation": "Exact demographics (age, sex) are not provided for each individual, only for the cohort. Neonatal history is not reported.",
+      "priority": 1
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 8,
+      "patients_with_individual_phenotypes": 8,
+      "patients_with_individual_diagnostic_data": 8,
+      "patients_with_linked_clinical_and_diagnostic_data": 8,
+      "patients_with_pre_diagnostic_information": 8
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Partial",
+        "data_level": "Group-level",
+        "patient_count": 0
+      },
+      "clinical_phenotypes": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 3
+      },
+      "nNO": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 7
+      },
+      "IF": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "genetic_data": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 8
+      },
+      "temporal_information": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": true,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Section 3.1 lists clinical features (rhinitis, sinusitis, lung infections, etc.) for specific individuals prior to or concurrent with diagnostic testing descriptions.",
+      "limitations": "Exact dates of symptom onset are not provided."
+    },
+    "supplementary_materials": {
+      "mentioned": true,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": true,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient identification",
+        "original_text": "Individuals 1, 2, and 8 had rhinitis... Individuals 1, 2, 3, 5, and 7 had sinusitis...",
+        "section_or_table": "Results 3.1",
+        "interpretation": "Patients are individually numbered and clinical symptoms are attributed to them."
+      },
+      {
+        "judgment": "Genetic linkage",
+        "original_text": "Individual 1... carried a monoallelic missense variant in DNAH5 (c.11740G>A; p.Glu3914Lys).",
+        "section_or_table": "Results 3.3",
+        "interpretation": "Specific genetic variants are linked to specific patient IDs."
+      },
+      {
+        "judgment": "Diagnostic linkage (HSVM)",
+        "original_text": "individuals 1, 2, 4, 5, and 6 displayed almost immotile cilia... individuals 3 and 7 had slightly reduced amplitude",
+        "section_or_table": "Results 3.2",
+        "interpretation": "HSVM results are linked to specific patient IDs."
+      },
+      {
+        "judgment": "Diagnostic linkage (IF)",
+        "original_text": "Individuals 1, 2, 3, 4, and 6 displayed no detectable DNAH5 expression... Individual 5 exhibited reduced DNAH5 expression... Individual 7 demonstrated expression predominantly in the distal region. Individual 8 exhibited DNAH5 expression extending along the entire cilium.",
+        "section_or_table": "Results 3.4.1",
+        "interpretation": "Immunofluorescence patterns are linked to specific patient IDs."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 1",
+      "reason": "Suitable for detailed patient-level clinical data extraction due to clear linkage of clinical, diagnostic, and genetic data to individual patients."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "40558543",
+    "model": "qwen3.8-flash",
+    "content_sha256": "626ab26ffbc4eb7f41a972553882880d025017acce8030f0948dca9db5eaa4a0",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:55:31.266409+00:00"
+  }
+}

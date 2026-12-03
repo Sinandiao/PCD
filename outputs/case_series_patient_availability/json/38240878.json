@@ -1,0 +1,152 @@
+{
+  "report_markdown": "### Section 1. Publication information\n\n| Field                      | Result |\n| -------------------------- | ------ |\n| Title                      | Unveiling the complexities of lung transplantation in situs inversus |\n| PMID                       | 38240878 |\n| DOI                        | 10.1186/s40792-024-01812-1 |\n| Publication year           | 2024 |\n| Country                    | Not reported (Authors affiliated with US institutions based on NIH funding, but country not explicitly stated in text) |\n| Study design               | Case Report |\n| Total study population     | 2 |\n| PCD population             | 1 (Case 1: Kartagener syndrome) |\n| Non-PCD/control population | 1 (Case 2: Scleroderma-associated ILD with situs inversus) |\n\n### Section 2. Final classification\n\n| Field                         | Result                |\n| ----------------------------- | --------------------- |\n| Final category                | A2 |\n| Classification confidence     | High |\n| Manual review required        | No |\n| Main classification rationale | The article presents two distinct individual cases. Case 1 is a patient with Kartagener syndrome (a form of PCD). Individual demographic data (age, sex), clinical history (bronchiectasis, pneumonia), and diagnostic confirmation (situs inversus totalis via imaging) are available for this specific patient. However, detailed PCD-specific diagnostic metrics (nNO, TEM, HSVM, genetic variants) are not reported at the individual level, limiting it to partial extractability for a comprehensive PCD screening dataset. |\n| Main limitation               | Lack of individual-level PCD-specific diagnostic data (genetics, ciliary function tests) for the PCD patient. |\n\n### Section 3. Patient-level data availability\n\n| Data domain         | Availability | Data level | Number of patients with individual data | Evidence location |\n| ------------------- | ------------ | ---------- | --------------------------------------- | ----------------- |\n| Patient identifiers | Yes          | Individual | 2                                       | Abstract, Case presentation sections |\n| Age                 | Yes          | Individual | 2                                       | Abstract, Case presentation sections |\n| Sex                 | Yes          | Individual | 2                                       | Abstract, Case presentation sections |\n| Birth history       | No           | Not reported | 0                                     | N/A |\n| Clinical phenotypes | Partial      | Individual | 1 (PCD patient)                         | Case 1 section |\n| Neonatal history    | No           | Not reported | 0                                     | N/A |\n| Situs abnormalities | Yes          | Individual | 2                                       | Abstract, Case 1 & 2 sections |\n| nNO                 | No           | Not reported | 0                                     | N/A |\n| TEM                 | No           | Not reported | 0                                     | N/A |\n| HSVM                | No           | Not reported | 0                                     | N/A |\n| IF                  | No           | Not reported | 0                                     | N/A |\n| Genetic variants    | No           | Not reported | 0                                     | N/A |\n| Final diagnosis     | Yes          | Individual | 2                                       | Abstract, Case presentation sections |\n| Symptom onset       | Partial      | Individual | 1 (PCD patient)                         | Case 1 section (\"advanced bronchiectasis... repeated hospital admissions\") |\n\n### Section 4. Patient-level linkage assessment\n\n1. Total number of patients reported in the study: 2.\n2. Number of individually identifiable patients: 2.\n3. Number of patients with individual clinical phenotype information: 1 (Case 1 has specific respiratory history; Case 2 has general ILD history).\n4. Number of patients with individual diagnostic information: 2 (Both have confirmed situs inversus; Case 1 has Kartagener syndrome diagnosis).\n5. Number of patients with both individual clinical and diagnostic information: 1 (Case 1).\n6. Number of patients with sufficient pre-diagnostic clinical information for potential screening dataset inclusion: 1 (Case 1 provides history of bronchiectasis and pneumonia prior to transplant, though specific ages of onset are not given).\n\n### Section 5. Evidence-based findings\n\n| Judgment | Original text from Markdown | Section/Table | Interpretation |\n| -------- | --------------------------- | ------------- | -------------- |\n| Patient Identification | \"Our first patient was a 28-year-old, non-smoking woman with Kartagener syndrome...\" | Abstract / Case 1 | Identifies one specific PCD patient with demographics. |\n| Clinical Phenotype | \"...advanced bronchiectasis that developed into pneumonia and required repeated hospital admissions.\" | Abstract / Case 1 | Provides individual clinical history for the PCD patient. |\n| Diagnostic Finding | \"Fig. 1 Chest X-ray and computed tomographic images... showing evidence of interstitial lung disease changes with situs inversus totalis\" | Figure 1 Caption | Confirms situs inversus for Case 1 via imaging. |\n| Diagnosis | \"Kartagener syndrome\" | Abstract / Case 1 | Explicitly diagnoses Case 1 with Kartagener syndrome (PCD). |\n| Non-PCD Control | \"Our second patient was a 51-year-old man who had scleroderma-associated interstitial lung disease with situs inversus.\" | Abstract / Case 2 | Identifies a second patient with situs inversus but different etiology (not PCD). |\n\n### Section 6. Supplementary materials\n\n- Whether supplementary materials are mentioned: No explicit supplementary files listed in the provided markdown, though figures are referenced.\n- Whether their actual contents are included in the Markdown: Figures are described in captions, but image files are not included.\n- Whether additional patient-level information may be available: Unlikely to contain PCD-specific diagnostics like genetics or nNO as this is a surgical case report focused on transplantation technique.\n- Whether the current classification may need revision after supplementary material review: No, the focus is surgical; diagnostic workup details are typically absent in such reports unless specified.\n\n### Section 7. Final recommendation\n\nPriority 2: Suitable for partial patient-level extraction.\n\nReason: The article provides clear individual-level data for one PCD patient (Kartagener syndrome), including age, sex, and major clinical manifestations (bronchiectasis, pneumonia, situs inversus). This allows for the creation of a basic patient record. However, it lacks the detailed diagnostic biomarkers (nNO, TEM, genetics) required for a high-fidelity PCD screening dataset, making it suitable for partial extraction rather than full priority.",
+  "assessment": {
+    "publication_id": null,
+    "title": "Unveiling the complexities of lung transplantation in situs inversus",
+    "doi": "10.1186/s40792-024-01812-1",
+    "pmid": "38240878",
+    "publication_year": 2024,
+    "country": null,
+    "study_design": "Case Report",
+    "study_population": {
+      "total_population": 2,
+      "pcd_population": 1,
+      "non_pcd_population": 1,
+      "control_population": 0
+    },
+    "classification": {
+      "category": "A2",
+      "confidence": "High",
+      "manual_review_required": false,
+      "classification_rationale": "The article presents two distinct individual cases. Case 1 is a patient with Kartagener syndrome (a form of PCD). Individual demographic data (age, sex), clinical history (bronchiectasis, pneumonia), and diagnostic confirmation (situs inversus totalis via imaging) are available for this specific patient. However, detailed PCD-specific diagnostic metrics (nNO, TEM, HSVM, genetic variants) are not reported at the individual level, limiting it to partial extractability for a comprehensive PCD screening dataset.",
+      "main_limitation": "Lack of individual-level PCD-specific diagnostic data (genetics, ciliary function tests) for the PCD patient.",
+      "priority": 2
+    },
+    "patient_level_data": {
+      "patient_identifiers_available": true,
+      "total_identifiable_patients": 2,
+      "patients_with_individual_phenotypes": 1,
+      "patients_with_individual_diagnostic_data": 2,
+      "patients_with_linked_clinical_and_diagnostic_data": 1,
+      "patients_with_pre_diagnostic_information": 1
+    },
+    "data_availability": {
+      "demographics": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "clinical_phenotypes": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      },
+      "neonatal_history": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "situs_abnormalities": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "nNO": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "TEM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "HSVM": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "IF": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "genetic_data": {
+        "availability": "No",
+        "data_level": "Not reported",
+        "patient_count": 0
+      },
+      "final_diagnosis": {
+        "availability": "Yes",
+        "data_level": "Individual",
+        "patient_count": 2
+      },
+      "temporal_information": {
+        "availability": "Partial",
+        "data_level": "Individual",
+        "patient_count": 1
+      }
+    },
+    "patient_linkage": {
+      "clinical_to_patient_linkage": true,
+      "diagnostic_to_patient_linkage": true,
+      "genetic_to_patient_linkage": false,
+      "clinical_to_diagnostic_linkage": true,
+      "linkage_ambiguities": []
+    },
+    "pre_diagnostic_information": {
+      "available": true,
+      "evidence": "Case 1 description mentions 'advanced bronchiectasis that developed into pneumonia and required repeated hospital admissions' prior to transplant.",
+      "limitations": "Specific ages of symptom onset are not reported."
+    },
+    "supplementary_materials": {
+      "mentioned": false,
+      "content_included_in_markdown": false,
+      "potential_additional_patient_data": false,
+      "requires_further_review": false
+    },
+    "evidence": [
+      {
+        "judgment": "Patient Identification",
+        "original_text": "Our first patient was a 28-year-old, non-smoking woman with Kartagener syndrome...",
+        "section_or_table": "Abstract / Case 1",
+        "interpretation": "Identifies one specific PCD patient with demographics."
+      },
+      {
+        "judgment": "Clinical Phenotype",
+        "original_text": "...advanced bronchiectasis that developed into pneumonia and required repeated hospital admissions.",
+        "section_or_table": "Abstract / Case 1",
+        "interpretation": "Provides individual clinical history for the PCD patient."
+      },
+      {
+        "judgment": "Diagnostic Finding",
+        "original_text": "Fig. 1 Chest X-ray and computed tomographic images... showing evidence of interstitial lung disease changes with situs inversus totalis",
+        "section_or_table": "Figure 1 Caption",
+        "interpretation": "Confirms situs inversus for Case 1 via imaging."
+      },
+      {
+        "judgment": "Diagnosis",
+        "original_text": "Kartagener syndrome",
+        "section_or_table": "Abstract / Case 1",
+        "interpretation": "Explicitly diagnoses Case 1 with Kartagener syndrome (PCD)."
+      },
+      {
+        "judgment": "Non-PCD Control",
+        "original_text": "Our second patient was a 51-year-old man who had scleroderma-associated interstitial lung disease with situs inversus.",
+        "section_or_table": "Abstract / Case 2",
+        "interpretation": "Identifies a second patient with situs inversus but different etiology (not PCD)."
+      }
+    ],
+    "extraction_recommendation": {
+      "decision": "Priority 2",
+      "reason": "The article provides clear individual-level data for one PCD patient (Kartagener syndrome), including age, sex, and major clinical manifestations (bronchiectasis, pneumonia, situs inversus). This allows for the creation of a basic patient record. However, it lacks the detailed diagnostic biomarkers (nNO, TEM, genetics) required for a high-fidelity PCD screening dataset, making it suitable for partial extraction rather than full priority."
+    }
+  },
+  "_metadata": {
+    "input_pmid": "38240878",
+    "model": "qwen3.8-flash",
+    "content_sha256": "95846e790af2d53dc8a7e334ffe9a84c3a9873060ede8c131c679c7e5a519926",
+    "prompt_sha256": "e0f847f778b8978cf4880d77d762e2398cc41a66d89cfe649369b9fc77017b4e",
+    "assessed_at": "2026-12-01T14:54:39.054794+00:00"
+  }
+}
